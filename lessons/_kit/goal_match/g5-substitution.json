@@ -1,0 +1,101 @@
+{
+ "id": "G5_Substitution",
+ "module": "g5_substitution",
+ "gap": "The Exit says “Show the substitution” but printed 5 × 6, so there was nothing to substitute.",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"a = 6. Find the value of 5a + 2. Show the substitution.\", work=AN(frs(\"5 × {B} = {B}\", \"5a + 2 = {B}\"),\"6\",\"30\",\"32\"), a=\"5 × 6 = 30; 32\")",
+   "fix": [
+    [
+     "5 × 6 = [30].",
+     "5 × [6] = [30]."
+    ]
+   ],
+   "g3": {
+    "ask": "What number do you write for a?",
+    "right": "1: 5 × 6 = 30; 32 · 2: 24; 19",
+    "mistake": "Writes 58 for 1: puts 6 next to 5 and reads 56."
+   },
+   "line": "Writes 6 for a: 5 × 6 + 2 = 32.",
+   "materials": "32 counters, 5 linking cubes"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"a = 5 and b = 12. Find the value of 2b&nbsp;−&nbsp;a.\")",
+   "fix": []
+  },
+  "ido-1": {
+   "item": "dict(prompt=\"x = 10. Find the value of each expression.\", work=AN(frs(\"x + 4 = {B}\",\"2x − 1 = {B}\"),\"14\",\"19\"), a=\"14; 19\", notes=\"x is 10 in both. 10 + 4 = 14. 2 × 10 = 20, then 20 − 1 = 19.\")",
+   "g": {
+    "intro": "In this problem we substitute into 2 expressions.",
+    "teach": "x = 10 in both. x + 4 = 10 + 4 = 14. 2x − 1 = 2 × 10 − 1 = 19. Multiply first, then subtract.",
+    "how": [
+     "Cover x. Write 10.",
+     "10 + 4 = 14.",
+     "2 × 10 = 20.",
+     "20 − 1 = 19."
+    ],
+    "say": "I cover x / and *write 10*. | 10 + 4 = [14]. / 2 × 10 = 20. / 20 − 1 = [19].",
+    "tier": "Fewer: do x + 4 only (14). Then 2x − 1.",
+    "watch": "Writing 1 for 2x − 1 (2 − 1). Response: “Where did the x go? Write 10.”",
+    "concrete": [
+     "Write 10 on a card. Put it over x in each expression.",
+     "10 + 4 = 14.",
+     "2 cards of 10 make 20. Take 1 away: 19."
+    ],
+    "visual": [
+     "Draw a bar: 10 and 4.",
+     "Draw 2 bars of 10. Cross out 1."
+    ],
+    "words": "Replace x with 10 every time.",
+    "best": [
+     {
+      "k": "functionmachine",
+      "input": 10,
+      "rules": [
+       "× 2",
+       "− 1"
+      ],
+      "output": "?",
+      "answer": 19
+     },
+     {
+      "k": "ruletable",
+      "rule": "× 2 − 1",
+      "inputs": [
+       10
+      ]
+     },
+     {
+      "k": "expression",
+      "expr": "2 × 10 − 1",
+      "steps": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "I put 10 in place of x. I multiply first.",
+    "ask": "What does 2x mean?",
+    "right": "14; 19",
+    "mistake": "Writes 1 for 2x − 1: does 2 − 1 and loses the x."
+   },
+   "steps": {
+    "goal": "We find: x + 4 and 2x − 1 when x = 10.",
+    "steps": [
+     "x is 10. x + 4 becomes 10 + 4.",
+     "2x means 2 × x. 2x − 1 becomes 2 × 10 − 1.",
+     "× first: 2 × 10 = 20.",
+     "Then add or subtract: 10 + 4 and 20 − 1.",
+     "So x + 4 = 14 and 2x − 1 = 19."
+    ],
+    "why": "We put 10 in place of x each time. 2x means 2 × x.",
+    "say": [
+     "Write 10 for x.",
+     "2x means 2 × x.",
+     "× first, then −."
+    ],
+    "answer": "x + 4 = 14; 2x − 1 = 19."
+   },
+   "materials": "2 cards with 10, 20 counters"
+  }
+ }
+}

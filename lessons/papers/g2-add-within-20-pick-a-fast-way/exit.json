@@ -21,25 +21,23 @@
   {
    "id": "G2_Add_within_20_pick_a_fast_way-exit-1",
    "n": 1,
-   "prompt": "9 + 6: make 10 first.",
+   "prompt": "9 + 6: pick a fast way. Then add.",
    "kind": "text",
-   "answer_line": "9 + 1 + ___ = ___",
-   "read_aloud": "Say: \"9 + 6: make 10 first.\" Point to the picture.",
+   "answer_line": "make 10 use a double count on\n9 + 6 = ___",
+   "read_aloud": "Say: \"9 + 6: pick a fast way. Then add.\"",
    "ccss": "2.OA.B.2",
    "source_lesson": {
     "title": "Add within 20: pick a fast way",
     "url": "lessons/g2-add-within-20-pick-a-fast-way/",
     "problem": "Exit 1"
    },
-   "answer": "9 + 1 + 5 = 15",
-   "answer_full": "9 + 1 + 5 = 15",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 484 76\" width=\"484\" height=\"76\"><rect x=\"59\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"212.0\" cy=\"21.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"59\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"76.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"93\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"110.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"127\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"144.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"161\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"178.0\" cy=\"55.0\" r=\"12.9\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"195\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"255\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"306.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"323\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"340.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"357\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"374.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"391\" y=\"4\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"408.0\" cy=\"21.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"255\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"272.0\" cy=\"55.0\" r=\"12.9\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.8\"/><rect x=\"289\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"323\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"357\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"391\" y=\"38\" width=\"34\" height=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
-   "work": "<p class=\"frame\">9 + 1 + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "answer": "9 + 6 = 15 · One fast way: make 10",
+   "answer_full": "9 + 6 = 15 · One fast way: make 10",
+   "work": "<p class=\"choices\"><span class=\"ch\">make 10</span><span class=\"ch\">use a double</span><span class=\"ch\">count on</span></p><p class=\"frame\">9 + 6 = <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we add 9 and 6.",
-    "say": "“What does 9 need to make 10?”",
-    "ell": "Frame: “9 needs ___ to make 10.”",
-    "tier2": "Read it aloud. Allow cubes. No prompting."
+    "introduce": "In this problem we pick a way to add 9 and 6.",
+    "ell": "Students say: “*9 is close to 10*, / so I make 10. | 9 + 1 = 10. / 10 + 5 = [15].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

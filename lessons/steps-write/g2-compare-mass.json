@@ -76,21 +76,27 @@
   "answer": "2 kg 400 g < 2 kg 900 g."
  },
  "ido-2": {
-  "asks": {"n": 4, "3": "Which is lighter: 100 g or 100,000 g?"},
-  "goal": "We find: <, > or = for 100 g and 100 kg.",
+  "asks": {"n": 4, "2": "Which bar is shorter: 700 g or 1,000 g?"},
+  "goal": "We find: <, > or = for 700 g and 1 kg.",
   "steps": [
-   "The numbers are the same: 100 and 100.",
-   "Look at the units: g and kg.",
-   "1 kg is heavier than 1 g.",
-   "So write <: 100 g < 100 kg."
+   "The units are different: g and kg.",
+   "1 kg = 1,000 g. That is 10 weights of 100 g.",
+   "Draw 700 g and 1,000 g as bars. 700 g is shorter.",
+   "So write <: 700 g < 1 kg."
   ],
   "why": "The open side of the sign faces the heavier amount.",
   "say": [
-   "Same number.",
-   "Look at the unit.",
-   "kg is heavier than g."
+   "Look at the unit first.",
+   "1 kg is 1,000 g.",
+   "700 g < 1 kg."
   ],
-  "answer": "100 g < 100 kg."
+  "answer": "1 kg = 1,000 g, so 700 g < 1 kg.",
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["bar", [["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "1 kg = {b:1,000 g}", 34]]}, {"k": "gk", "p": [["bar", [["700 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "{r:700 g}   ?   {b:1,000 g}", 34]]}, {"k": "gk", "p": [["bar", [["700 g", [[100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"], [100, "100", "r"]]], ["1 kg", [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]]]]], ["eq", "{r:700 g} < {b:1,000 g}", 34]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "1,000",
+   "<"
+  ]
  },
  "wedo-1": {
   "asks": {"n": 4, "3": "Which is less: 750 g or 50,000 g?"},
@@ -189,20 +195,21 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["500 g > 3 g"]}]], "write": [{"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g"]}, {"k": "eq", "rows": ["500 g > 3 g", "500 kg > 3 kg", "500 kg > 3 g"]}]}
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "How many grams is 1 kg?"},
-  "goal": "We find: <, > or = for 900 g and 1 kg.",
+  "asks": {"n": 4, "2": "How many grams are in 1 kg?"},
+  "goal": "We find: <, > or = for 1 kg and 600 g.",
   "steps": [
+   "The units are different: kg and g.",
    "1 kg = 1,000 g.",
-   "1,000 has more digits than 900, so 1,000 is greater.",
-   "So write <: 900 g < 1 kg."
+   "1,000 is greater than 600.",
+   "So write >: 1 kg > 600 g."
   ],
   "why": "The open side of the sign faces the heavier amount.",
   "say": [
    "Look at the unit first.",
-   "1 kg is 1,000 g."
+   "1 kg is 1,000 g.",
+   "1 kg > 600 g."
   ],
-  "answer": "900 g < 1 kg.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "answer": "1 kg > 600 g."
  },
  "exit-1": {
   "asks": {"n": 4, "3": "Which is less: 1,300 g or 3,300 g?"},

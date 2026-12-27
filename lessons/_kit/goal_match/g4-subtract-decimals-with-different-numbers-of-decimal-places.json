@@ -1,0 +1,230 @@
+{
+ "id": "G4_Subtract_decimals_with_different_numbers_of_decimal_places",
+ "module": "g4_subtract_decimals_with_different_numbers_of_decimal_places",
+ "gap": "The Exit needs a placeholder 0 in the top number, then an exchange in columns. No I Do column problem had this.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-1"
+  ],
+  [
+   "youdo-3",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"A ribbon is 6.5 m long. Dana cuts off 2.24 m. How long is the ribbon now?\", svg=dcol([\"6.5_\", \"2.24\", \"?.??\"]), work=AN(fr(\"{B} m\"), \"4.26\"), a=\"6.50 − 2.24 = 4.26 m\")",
+   "g": {
+    "intro": "In this problem we subtract to find how much ribbon is left.",
+    "teach": "6.5 has no hundredths. Write 6.50, then exchange 1 tenth.",
+    "how": [
+     "Write the 0: 6.50.",
+     "Exchange 1 tenth: 10 − 4 = 6 hundredths.",
+     "Tenths: 4 − 2 = 2. Ones: 6 − 2 = 4.",
+     "4.26 m is left."
+    ],
+    "say": "6.5 is the same as 6.50. / 0 − 4: I *exchange* 1 tenth. | 6.50 − 2.24 = [4.26]. / The ribbon is [4.26] m.",
+    "tier": "Give the first step: 6.50 is written. Student exchanges and subtracts.",
+    "watch": "Writing 4.34 (4 − 0 and 5 − 2). Response: “Start at the top. 0 take away 4: enough?”",
+    "concrete": [
+     "Build 6.50 with place value counters.",
+     "Exchange 1 tenth for 10 hundredths. Take away 4.",
+     "Take away 2 tenths and 2 ones. 4.26 is left."
+    ],
+    "visual": [
+     "Write 6.5 over 2.24. Line up the points. Write the 0.",
+     "Cross out 5, write 4. Write 10 hundredths."
+    ],
+    "words": "The top number needs the 0, so we can exchange.",
+    "best": [
+     {
+      "k": "column",
+      "op": "-",
+      "a": "6.5",
+      "b": "2.24",
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "digits": "6.5",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     },
+     {
+      "k": "base10",
+      "a": "6.5",
+      "b": "2.24",
+      "op": "-",
+      "whole": "flat",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "She cuts off a piece, so we subtract. Write the 0 first.",
+    "ask": "How many hundredths does 6.5 have?",
+    "right": "4.26 m",
+    "mistake": "Writes 4.34: takes the top digit from the bottom digit."
+   },
+   "steps": {
+    "goal": "We find: how long the ribbon is now.",
+    "steps": [
+     "She cuts off 2.24 m, so subtract. Write 6.5 over 2.24. Line up the decimal points.",
+     "6.5 has no hundredths. Write 0 there: 6.50.",
+     "Hundredths: 0 is less than 4. Exchange 1 tenth for 10 hundredths: 10 − 4 = 6.",
+     "Tenths: 4 − 2 = 2. Ones: 6 − 2 = 4.",
+     "So 6.5 − 2.24 = 4.26. The ribbon is 4.26 m long."
+    ],
+    "why": "1 of a place makes 10 of the place to its right. Check: 4.26 + 2.24 = 6.50.",
+    "say": [
+     "6.5 is the same as 6.50.",
+     "Not enough: I exchange.",
+     "4.26 m is left."
+    ],
+    "answer": "6.50 − 2.24 = 4.26. The ribbon is 4.26 m long.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "6.5",
+       "2.24"
+      ],
+      "ans": "",
+      "heads": true
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "6.50",
+       "2.24"
+      ],
+      "ans": "",
+      "heads": true
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "6.50",
+       "2.24"
+      ],
+      "ans": "_._6",
+      "heads": true,
+      "hi": [
+       -2
+      ],
+      "ex": {
+       "-1": "4",
+       "-2": "10"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "6.50",
+       "2.24"
+      ],
+      "ans": "4.26",
+      "heads": true,
+      "hi": [
+       -1,
+       0
+      ],
+      "ex": {
+       "-1": "4",
+       "-2": "10"
+      }
+     },
+     [
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "6.50",
+        "2.24"
+       ],
+       "ans": "4.26",
+       "heads": true,
+       "ex": {
+        "-1": "4",
+        "-2": "10"
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4.26 m is left"
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "place value counters, 1 ribbon",
+   "draw": [
+    [
+     "t",
+     211,
+     75,
+     "0",
+     "r",
+     61
+    ],
+    [
+     "t",
+     87,
+     199,
+     "4",
+     "r",
+     61
+    ],
+    [
+     "t",
+     149,
+     199,
+     "2",
+     "r",
+     61
+    ],
+    [
+     "t",
+     211,
+     199,
+     "6",
+     "r",
+     61
+    ],
+    [
+     "svg",
+     "<path d=\"M137 90L161 61\" stroke=\"#C62828\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
+    ],
+    [
+     "svg",
+     "<text x=\"128\" y=\"55\" font-size=\"20\" font-family=\"Andika, sans-serif\" font-weight=\"700\" fill=\"#C62828\" text-anchor=\"middle\" dominant-baseline=\"central\" stroke=\"#fff\" stroke-width=\"2.4\" paint-order=\"stroke\">4</text>"
+    ],
+    [
+     "svg",
+     "<path d=\"M199 90L223 61\" stroke=\"#C62828\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
+    ],
+    [
+     "svg",
+     "<text x=\"193\" y=\"55\" font-size=\"20\" font-family=\"Andika, sans-serif\" font-weight=\"700\" fill=\"#C62828\" text-anchor=\"middle\" dominant-baseline=\"central\" stroke=\"#fff\" stroke-width=\"2.4\" paint-order=\"stroke\">10</text>"
+    ]
+   ]
+  }
+ }
+}

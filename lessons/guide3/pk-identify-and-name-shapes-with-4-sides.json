@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "Which shape has 4 sides?",
+   "say": "Find the rectangle.",
+   "ask": "Which has 2 long sides and 2 short sides?",
    "look_for": {
-    "right": "the tall rectangle (on the right)",
-    "mistake": "Mixes up the shape names."
+    "right": "C, the tall rectangle",
+    "mistake": "Circles the square: it has 4 sides too."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Find the shapes with 4 sides.",
-   "ask": "Which shapes have 4 sides?",
+   "say": "Find the square, then the rectangle.",
+   "ask": "Which is the square? Which is the rectangle?",
    "look_for": {
-    "right": "The square and the rectangle.",
-    "mistake": "Circles only the square."
+    "right": "The square is colored. The rectangle is circled.",
+    "mistake": "Mixes up the 2 names: both have 4 sides."
    }
   },
   {

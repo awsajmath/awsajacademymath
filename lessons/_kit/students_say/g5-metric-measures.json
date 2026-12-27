@@ -27,6 +27,8 @@
   "9c2d01321d": "A gram is *very light*. / A car is very heavy. | Hamad is [not right]. / I use [t] or [kg].",
   "d7b09a1d37": "A glass holds / a *small amount*. | The best unit is [mL], / about 200 mL.",
   "df1dfe0c90": "cm is for *length*. / g is for mass. | my thing: [water bottle]",
-  "57d69dd934": "The number is always 2, / but the units are different. | [a door] is about 2 m tall."
+  "57d69dd934": "The number is always 2, / but the units are different. | [a door] is about 2 m tall.",
+  "84e5e6758e": "What do I *measure*? / Is it small or big? | Length of a pool: [m]. / Mass of a car: [t]. / A can holds [mL].",
+  "c1275b430d": "What do I *measure*? / Is it small or big? | Length of a book: [cm]. / A fish tank holds [L]."
  }
 }

@@ -29,6 +29,7 @@
   "6f890bf112": "Smaller: draw 2 rows of 4 first, 2 × 4 = 8. Then 6 rows.",
   "02fa1f6d9c": "Smaller: 1 row of 6 first. Then 2 rows: 6 + 6.",
   "9f26c83226": "Give the first number. The student finds the rest, then tries a different first number.",
-  "ec75c6d073": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "ec75c6d073": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "1ff3380743": "Do the rows first. Lay a pencil on each column, then count the pencils."
  }
 }

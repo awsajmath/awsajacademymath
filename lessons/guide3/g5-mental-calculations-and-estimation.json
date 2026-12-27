@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Move both numbers up by 1.",
-   "ask": "What is 35 − 30?",
+   "say": "First I estimate. Then I pick a quick way.",
+   "ask": "Is our answer close to our estimate?",
    "look_for": {
-    "right": "5",
-    "mistake": "Moving only one number: 6."
+    "right": "About 400 − 300 = 100. The answer is 105.",
+    "mistake": "Adds 2 to 298 only: 403 − 300 = 103."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 57 + 35?",
+   "ask": "About how much is 398 + 213? Which strategy did you use?",
    "look_for": {
-    "right": "92 (e.g. 50 + 30 = 80, 7 + 5 = 12, 80 + 12 = 92)",
-    "mistake": "Writes 82: forgets the new ten from 7 + 5 = 12."
+    "right": "400 + 200 = 600; 611 (e.g. 400 + 213 − 2)",
+    "mistake": "Writes 613: adds 400 + 213 and does not take away the 2."
    }
   },
   {

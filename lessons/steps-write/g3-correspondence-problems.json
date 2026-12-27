@@ -62,22 +62,22 @@
   "answer": "5 × 4 = 20."
  },
  "exit-1": {
-  "goal": "We decide: who has more combinations, Aisha or Khadija?",
+  "goal": "We find: the missing meals, and how many meals in all.",
   "steps": [
-   "Aisha: 3 bands, 5 clips each. 3 × 5 = 15.",
-   "Khadija: 2 bands, 6 clips each. 2 × 6 = 12.",
-   "Compare: 15 is more than 12.",
-   "So Aisha has more combinations: 15, and Khadija has 12."
+   "Look at the rice row. It has no egg yet: rice + egg.",
+   "Look at the corn row. No fish yet: corn + fish.",
+   "The last empty box: corn + beef.",
+   "So 2 rows of 3 is 2 × 3 = 6 meals."
   ],
-  "why": "Each band goes with every clip, so we multiply.",
+  "why": "Rice goes with 3 foods. Corn goes with 3 foods. 2 groups of 3 is 6.",
   "say": [
-   "Aisha: 3 × 5 = 15.",
-   "Khadija: 2 × 6 = 12.",
-   "Aisha has more."
+   "One from the side.",
+   "One from the top.",
+   "2 × 3 = 6 meals."
   ],
-  "answer": "Aisha has more: 15 combinations. Khadija has 12.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [[{"k": "arr", "r": 3, "c": 5, "top": "Aisha: 5 clips", "side": "3", "h": 170}, {"k": "eq", "rows": ["3 × 5 = 15"]}], [{"k": "arr", "r": 2, "c": 6, "top": "Khadija: 6 clips", "side": "2", "h": 140}, {"k": "eq", "rows": ["2 × 6 = 12"]}], {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[15, "15", "b"]]}, {"lab": "Khadija", "parts": [[12, "12", "g"]]}], "h": 210}, {"k": "eq", "rows": ["15 [>] 12", ["Aisha: 15", "has more"]]}]]
+  "answer": "rice + egg, corn + fish, corn + beef. 6 meals in all.",
+  "keep": [{"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24]]}, {"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24], ["t", 147.0, 140.0, "corn + fish", "r", 24]]}, {"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24], ["t", 147.0, 140.0, "corn + fish", "r", 24], ["t", 415.0, 140.0, "corn + beef", "r", 24]]}, [{"k": "own", "marks": [["t", 281.0, 86.0, "rice + egg", "r", 24], ["t", 147.0, 140.0, "corn + fish", "r", 24], ["t", 415.0, 140.0, "corn + beef", "r", 24]], "h": 230}, {"k": "eq", "rows": ["2 × 3 = 6"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: all the combinations of 1 shirt and 1 cap.",

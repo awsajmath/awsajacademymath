@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "Let's find how many more apples Fatima has.",
-   "ask": "How many more does Fatima have?",
+   "say": "Line them up. Match one to one.",
+   "ask": "Which apples have no partner?",
    "look_for": {
-    "right": "Fatima has 2 more than Mo",
-    "mistake": "Writes 8: adds all the apples."
+    "right": "2 more, 2 fewer. The difference is 2.",
+    "mistake": "Writes 8: counts all the apples."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Hamad has 2 more than Khawla.",
-   "ask": "How many marbles does Khawla have?",
+   "say": "Match them one to one.",
+   "ask": "How many marbles have no partner?",
    "look_for": {
-    "right": "4. 6 − 2 = 4.",
-    "mistake": "Writes 8: adds 2 because it says more."
+    "right": "2",
+    "mistake": "Writes 4: counts Khawla's marbles, not the difference."
    }
   },
   {
@@ -159,8 +159,8 @@
    "say": "Show me what you learned today.",
    "ask": "How many more does Ali have?",
    "look_for": {
-    "right": "4",
-    "mistake": "Writes 14: adds 5 and 9."
+    "right": "6",
+    "mistake": "Writes 14: adds 4 and 10."
    }
   },
   {

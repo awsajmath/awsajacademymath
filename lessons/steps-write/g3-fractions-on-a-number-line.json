@@ -49,22 +49,22 @@
   "answer": "The time is 9:20."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "7 equal intervals make 1 whole. What fraction is each one?"},
-  "goal": "We find: the fraction for each interval.",
+  "asks": {"n": 4, "2": "How many equal intervals did we make?"},
+  "goal": "We find: the marks for 7 equal intervals, and the name of each interval.",
   "steps": [
-   "Draw a line from 0 to 1 with 7 equal intervals.",
-   "Count the intervals: 7. Together they make 1 whole.",
-   "So each one is 1 out of 7. Each interval is 1/7."
+   "0 and 1 have marks already. They are the ends.",
+   "Draw a mark at each dot. Count the marks: 1 to 6.",
+   "Count the intervals: 1 to 7. They are equal.",
+   "So I drew 6 marks. Each interval is 1/7."
   ],
   "why": "The whole from 0 to 1 is split into 7 equal parts. Each part is 1 seventh.",
   "say": [
+   "Count the intervals.",
    "7 equal intervals.",
-   "They make the whole.",
-   "Each interval is 1/7."
+   "Each one is 1/7."
   ],
-  "answer": "1/7",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": []}, {"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": [[0.0, 0.14285714285714285, "1"], [0.14285714285714285, 0.2857142857142857, "2"], [0.2857142857142857, 0.42857142857142855, "3"], [0.42857142857142855, 0.5714285714285714, "4"], [0.5714285714285714, 0.7142857142857143, "5"], [0.7142857142857143, 0.8571428571428571, "6"], [0.8571428571428571, 1.0, "7"]]}, [{"k": "line", "lo": 0, "hi": 1, "step": 0.14285714285714285, "lab": "ends", "jumps": [[0, 0.14285714285714285, "1/7"]]}, {"k": "gk", "p": [["eq", "1 ÷ 7 = {b:1/7}", 36]]}]]
+  "answer": "I drew 6 marks. Each interval is 1/7.",
+  "keep": [{"k": "own", "marks": [["ring", 20, 10, 28, 40], ["ring", 500, 10, 28, 40]], "crop": [0, -50, 548, 150]}, {"k": "own", "marks": [["path", "M102.6 20V48", "r"], ["path", "M171.1 20V48", "r"], ["path", "M239.7 20V48", "r"], ["path", "M308.3 20V48", "r"], ["path", "M376.9 20V48", "r"], ["path", "M445.4 20V48", "r"], ["t", 102.6, 2, "1", "r", 28], ["t", 171.1, 2, "2", "r", 28], ["t", 239.7, 2, "3", "r", 28], ["t", 308.3, 2, "4", "r", 28], ["t", 376.9, 2, "5", "r", 28], ["t", 445.4, 2, "6", "r", 28]], "crop": [0, -50, 548, 150]}, {"k": "own", "marks": [["path", "M102.6 20V48", "r"], ["path", "M171.1 20V48", "r"], ["path", "M239.7 20V48", "r"], ["path", "M308.3 20V48", "r"], ["path", "M376.9 20V48", "r"], ["path", "M445.4 20V48", "r"], ["path", "M34.0 30Q68.3 -14 102.6 30", "o"], ["path", "M102.6 30Q136.8 -14 171.1 30", "o"], ["path", "M171.1 30Q205.4 -14 239.7 30", "o"], ["path", "M239.7 30Q274.0 -14 308.3 30", "o"], ["path", "M308.3 30Q342.6 -14 376.9 30", "o"], ["path", "M376.9 30Q411.1 -14 445.4 30", "o"], ["path", "M445.4 30Q479.7 -14 514.0 30", "o"], ["t", 68.3, -10, "1", "o", 24], ["t", 136.8, -10, "2", "o", 24], ["t", 205.4, -10, "3", "o", 24], ["t", 274.0, -10, "4", "o", 24], ["t", 342.6, -10, "5", "o", 24], ["t", 411.1, -10, "6", "o", 24], ["t", 479.7, -10, "7", "o", 24]], "crop": [0, -50, 548, 150]}, {"k": "own", "marks": [["path", "M102.6 20V48", "r"], ["path", "M171.1 20V48", "r"], ["path", "M239.7 20V48", "r"], ["path", "M308.3 20V48", "r"], ["path", "M376.9 20V48", "r"], ["path", "M445.4 20V48", "r"], ["path", "M34.0 30Q68.3 -14 102.6 30", "o"], ["t", 68.3, -14, "1/7", "o", 28]], "crop": [0, -50, 548, 150]}]
  },
  "ido-0": {
   "goal": "We find: how many equal intervals, and the fraction for each.",
@@ -99,21 +99,21 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
-  "boxes": ["4", "5"],
-  "goal": "We find: how many marks and how many intervals.",
+  "asks": {"n": 4, "1": "Which 2 numbers have marks already?"},
+  "goal": "We find: how many marks make 4 equal intervals.",
   "steps": [
-   "Count the marks between 0 and 1. Do not count the marks at 0 and 1.",
-   "Count the intervals: the gaps from one mark to the next. Touch each one.",
-   "So there are 4 marks and 5 intervals. Each interval is 1/5."
+   "An interval is the space between 2 marks.",
+   "0 and 1 have marks already. They are the ends.",
+   "Draw a mark at each dot. Now there are 4 equal intervals.",
+   "So count the new marks: 1, 2, 3. I drew 3 marks."
   ],
-  "why": "There is always 1 more interval than marks in between.",
+  "why": "The ends are there already, so we need 1 mark less than the number of intervals.",
   "say": [
-   "Do not count the ends.",
-   "Count the gaps.",
-   "1 more interval than marks."
+   "There are 4 equal intervals.",
+   "I drew 3 marks."
   ],
-  "answer": "4 marks. 5 intervals: each is 1/5.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "I drew 3 marks, one at each dot.",
+  "pic": {"fp": "4kja1w", "make": [["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34Z", "n"]], "crop": [0, -50, 388, 150]}], ["Fold it in half. Fold it in half again. Open it. Now it has 4 equal parts.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM114.0 -40v26M194.0 -40v26M274.0 -40v26", "n"]], "crop": [0, -50, 388, 150]}], ["Hold the strip on the line. Draw a mark at the first fold. Then do the other folds.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM114.0 -40v26M194.0 -40v26M274.0 -40v26", "n"], ["line", 114, -14, 114, 18, "r"], ["path", "M114 20V48", "r"]], "crop": [0, -50, 388, 150]}]], "see": [["Look at the line from 0 to 1. The dots show where the marks go.", {"k": "own", "marks": [["ring", 102, 32, 24, 24], ["ring", 182, 32, 24, 24], ["ring", 262, 32, 24, 24]]}], ["Draw a mark at the first dot. 0 to this mark is 1 interval.", {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["t", 74, -10, "1", "o"]], "crop": [0, -50, 388, 150]}], ["Look at the next dots. The spaces are all the same size.", {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["path", "M114 30Q154.0 -14 194 30", "o"], ["path", "M194 30Q234.0 -14 274 30", "o"], ["path", "M274 30Q314.0 -14 354 30", "o"]], "crop": [0, -50, 388, 150]}], ["So draw a mark at each dot. Count the marks you drew. Do not count 0 and 1.", {"k": "own", "marks": [["path", "M114 20V48", "r"]], "crop": [0, -50, 388, 150]}]], "write": [{"k": "own", "marks": [["path", "M34 30Q74.0 -14 114 30", "o"]], "crop": [0, -50, 388, 150]}, {"k": "own", "marks": [["ring", 20, 10, 28, 40], ["ring", 340, 10, 28, 40]], "crop": [0, -50, 388, 150]}, {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M274 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["path", "M114 30Q154.0 -14 194 30", "o"], ["path", "M194 30Q234.0 -14 274 30", "o"], ["path", "M274 30Q314.0 -14 354 30", "o"], ["t", 74, -10, "1", "o", 24], ["t", 154, -10, "2", "o", 24], ["t", 234, -10, "3", "o", 24], ["t", 314, -10, "4", "o", 24]], "crop": [0, -50, 388, 150]}, {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M274 20V48", "r"], ["t", 114, 2, "1", "b", 28], ["t", 194, 2, "2", "b", 28], ["t", 274, 2, "3", "b", 28]], "crop": [0, -50, 388, 150]}]}
  },
  "ido-2": {
   "asks": {"n": 3, "2": "Count each jump in fourths. Which fraction is at the arrow?"},
@@ -305,40 +305,24 @@
   }
  },
  "wedo-1": {
-  "asks": {"n": 4, "1": "Which 2 numbers have marks already?"},
-  "goal": "We find: how many marks make 4 equal intervals.",
+  "boxes": [
+   "4",
+   "5"
+  ],
+  "goal": "We find: how many marks and how many intervals.",
   "steps": [
-   "An interval is the space between 2 marks.",
-   "0 and 1 have marks already. They are the ends.",
-   "Draw a mark at each dot. Now there are 4 equal intervals.",
-   "So count the new marks: 1, 2, 3. I drew 3 marks."
+   "Count the marks between 0 and 1. Do not count the marks at 0 and 1.",
+   "Count the intervals: the gaps from one mark to the next. Touch each one.",
+   "So there are 4 marks and 5 intervals. Each interval is 1/5."
   ],
-  "why": "The ends are there already, so we need 1 mark less than the number of intervals.",
+  "why": "There is always 1 more interval than marks in between.",
   "say": [
-   "There are 4 equal intervals.",
-   "I drew 3 marks."
+   "Do not count the ends.",
+   "Count the gaps.",
+   "1 more interval than marks."
   ],
-  "answer": "I drew 3 marks, one at each dot.",
-  "pic": {
-   "fp": "4kja1w",
-   "make": [
-    ["Cut a paper strip as long as the line from 0 to 1.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34Z", "n"]], "crop": [0, -50, 388, 150]}],
-    ["Fold it in half. Fold it in half again. Open it. Now it has 4 equal parts.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM114.0 -40v26M194.0 -40v26M274.0 -40v26", "n"]], "crop": [0, -50, 388, 150]}],
-    ["Hold the strip on the line. Draw a mark at the first fold. Then do the other folds.", {"k": "own", "marks": [["fill", 34, -40, 320, 26, "w"], ["path", "M34 -40H354V-14H34ZM114.0 -40v26M194.0 -40v26M274.0 -40v26", "n"], ["line", 114, -14, 114, 18, "r"], ["path", "M114 20V48", "r"]], "crop": [0, -50, 388, 150]}]
-   ],
-   "see": [
-    ["Look at the line from 0 to 1. The dots show where the marks go.", {"k": "own", "marks": [["ring", 102, 32, 24, 24], ["ring", 182, 32, 24, 24], ["ring", 262, 32, 24, 24]]}],
-    ["Draw a mark at the first dot. 0 to this mark is 1 interval.", {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["t", 74, -10, "1", "o"]], "crop": [0, -50, 388, 150]}],
-    ["Look at the next dots. The spaces are all the same size.", {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["path", "M114 30Q154.0 -14 194 30", "o"], ["path", "M194 30Q234.0 -14 274 30", "o"], ["path", "M274 30Q314.0 -14 354 30", "o"]], "crop": [0, -50, 388, 150]}],
-    ["So draw a mark at each dot. Count the marks you drew. Do not count 0 and 1.", {"k": "own", "marks": [["path", "M114 20V48", "r"]], "crop": [0, -50, 388, 150]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M34 30Q74.0 -14 114 30", "o"]], "crop": [0, -50, 388, 150]},
-    {"k": "own", "marks": [["ring", 20, 10, 28, 40], ["ring", 340, 10, 28, 40]], "crop": [0, -50, 388, 150]},
-    {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M274 20V48", "r"], ["path", "M34 30Q74.0 -14 114 30", "o"], ["path", "M114 30Q154.0 -14 194 30", "o"], ["path", "M194 30Q234.0 -14 274 30", "o"], ["path", "M274 30Q314.0 -14 354 30", "o"], ["t", 74, -10, "1", "o", 24], ["t", 154, -10, "2", "o", 24], ["t", 234, -10, "3", "o", 24], ["t", 314, -10, "4", "o", 24]], "crop": [0, -50, 388, 150]},
-    {"k": "own", "marks": [["path", "M114 20V48", "r"], ["path", "M194 20V48", "r"], ["path", "M274 20V48", "r"], ["t", 114, 2, "1", "b", 28], ["t", 194, 2, "2", "b", 28], ["t", 274, 2, "3", "b", 28]], "crop": [0, -50, 388, 150]}
-   ]
-  }
+  "answer": "4 marks. 5 intervals: each is 1/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
   "asks": {"n": 4, "2": "Look at the first and second intervals. Are they equal?"},

@@ -84,44 +84,22 @@
   "keep": [{"k": "gk", "p": [["cmp", "7 days", "8 days"], ["col", ["cu", [[7, "r"]]], ["cu", [[8, "b"]]]]]}, {"k": "gk", "p": [["cmp", "12 months", "12 months"], ["col", ["cu", [[12, "r"]], {"per": 12}], ["cu", [[12, "b"]], {"per": 12}]]]}, {"k": "gk", "p": [["eq", "1 week {b:<} 8 days", 38], ["t", "7 days is less than 8 days", "n", 24], ["eq", "12 months {b:=} 1 year", 38], ["t", "1 year is 12 months", "n", 24]]}]
  },
  "wedo-1": {
-  "asks": {"n": 4, "3": "What date is in the 3rd Friday box?"},
-  "goal": "We find: the date of the third Friday in September.",
+  "goal": "We find: 49 days in weeks.",
   "steps": [
-   "Find Fri at the top of the calendar.",
-   "Go down the Friday column: 1st, 2nd, 3rd Friday.",
-   "Read the date in the 3rd box.",
-   "So Jassim’s family trip is September 19."
+   "1 week is 7 days.",
+   "How many 7s make 49? Jump in 7s to 49.",
+   "Count the jumps: 7. 49 ÷ 7 = 7.",
+   "So 49 days = 7 weeks."
   ],
-  "why": "The third Friday is the 3rd date in the Friday column: 19.",
+  "why": "7 weeks is 7 × 7 = 49 days.",
   "say": [
-   "Fridays are in one column.",
-   "1st, 2nd, 3rd.",
-   "It is September 19."
+   "1 week is 7 days.",
+   "49 ÷ 7 = 7.",
+   "It is 7 weeks."
   ],
-  "answer": "Jassim’s family trip is September 19.",
-  "note": "Card text has no calendar; the date 19 is from the key.",
-  "pic": {
-   "fp": "enm65l",
-   "make": [
-    ["Put a finger on Fri at the top of the calendar. Fri means Friday.", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"]]}],
-    ["Slide your finger down 1 box. What is the date of the first Friday?", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]}],
-    ["The first Friday is 5. Put a counter on it. Go down 1 box. What date is this?", {"k": "own", "marks": [["dot", 408, 110, "r"], ["arrow", 406, 122, 406, 168, "r"]]}],
-    ["The second Friday is 12. Put a counter on it. Go down 1 more box.", {"k": "own", "marks": [["dot", 408, 110, "r"], ["dot", 408, 158, "r"], ["arrow", 406, 168, 406, 216, "r"]]}]
-   ],
-   "see": [
-    ["Read the story two times. The trip is the third Friday. Look at the calendar for September.", {"k": "own"}],
-    ["Find Fri at the top. Look at the first date in this column. What is it?", {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]}],
-    ["The 1st Friday is 5. Go down 1 box. What is the date of the 2nd Friday?", {"k": "own", "marks": [["path", "M394,96 h78 v48 h-78 Z", "r"], ["t", 458, 106, "1st", "b", 13], ["arrow", 406, 122, 406, 168, "r"]]}],
-    ["The 2nd Friday is 12.", {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["path", "M394,144 h78 v48 h-78 Z", "r"]]}],
-    ["So go down 1 more box to the 3rd Friday. Write the date.", {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["arrow", 406, 168, 406, 216, "r"]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M394,54 h78 v42 h-78 Z", "r"], ["arrow", 406, 76, 406, 122, "r"]]},
-    {"k": "own", "marks": [["path", "M394,96 h78 v48 h-78 Z", "r"], ["t", 458, 106, "1st", "b", 13], ["arrow", 406, 122, 406, 168, "r"]]},
-    {"k": "own", "marks": [["t", 458, 106, "1st", "b", 13], ["t", 459, 154, "2nd", "b", 13], ["arrow", 406, 168, 406, 216, "r"]]},
-    {"k": "own", "marks": [["t", 588, 120, "1st", "b", 30], ["t", 588, 168, "2nd", "b", 30], ["t", 588, 216, "3rd", "b", 30], ["path", "M394,192 h78 v48 h-78 Z", "b"]], "crop": [0, 0, 628, 340]}
-   ]
-  }
+  "answer": "49 days = 7 weeks.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "bar", "rows": [{"n": [7, 1, "", "b"], "top": "1 week = 7 days"}]}, {"k": "line", "lo": 0, "hi": 49, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"], [42, 49, "+7"]]}, [{"k": "line", "lo": 0, "hi": 49, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"], [42, 49, "+7"], [0, 7, "1", "b"], [7, 14, "2", "b"], [14, 21, "3", "b"], [21, 28, "4", "b"], [28, 35, "5", "b"], [35, 42, "6", "b"], [42, 49, "7", "b"]]}, {"k": "eq", "rows": ["49 ÷ 7 = 7"]}], {"k": "eq", "rows": ["49 days = 7 weeks"]}]
  },
  "wedo-2": {
   "asks": {"n": 5, "3": "How many days does July have?"},

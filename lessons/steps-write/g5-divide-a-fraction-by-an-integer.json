@@ -96,24 +96,23 @@
   "keep": [{"k": "frac", "items": [[6, 7, "6/7", "b"]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "o"], [1, "", "o"], [1, "", "w"]], "under": [[0, 1, "share 1"], [2, 3, "share 2"], [4, 5, "share 3"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"]], "under": [[0, 1, "1 share"]]}]}, {"k": "gk", "p": [["eq", "6 ÷ 3 = [?] parts", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"]], "under": [[0, 1, "1 share"]]}]}, {"k": "gk", "p": [["eq", "1 share = ?/7", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "w"]], "under": [[0, 1, "2/7"]]}]}, {"k": "gk", "p": [["eq", "6/7 ÷ 3 = {b:2/7}", 36]]}]]
  },
  "exit-1": {
-  "boxes": ["1", "27"],
-  "goal": "We find: 1/9 ÷ 3.",
+  "goal": "We find: 1/5 ÷ 4.",
   "steps": [
-   "Draw a bar of 9 equal parts. Shade 1 part: 1/9.",
-   "1 part will not share into 3 equal groups. Split every part into 3.",
+   "Draw a bar of 5 equal parts. Shade 1 part: 1/5.",
+   "1 part will not share into 4 equal groups. Split every part into 4.",
    "1 share is 1 small part of the shaded part.",
-   "Count the small parts in 1 share. Then count all the small parts in the whole: 9 × 3.",
-   "So 9 × 3 = 27 small parts, and 1 ninth ÷ 3 = 1/27."
+   "Count all the small parts in the whole: 5 × 4.",
+   "So 5 × 4 = 20 small parts, and 1 fifth ÷ 4 = 1/20."
   ],
-  "why": "Splitting every part into 3 makes 27 equal parts in the whole. 1 share takes 1 small part of the shaded part.",
+  "why": "Splitting every part into 4 makes 20 equal parts in the whole. 1 share is 1 of them.",
   "say": [
-   "I split every part into 3.",
-   "9 × 3 = 27 small parts.",
-   "1 share is 1/27."
+   "I split every part into 4.",
+   "5 × 4 = 20 small parts.",
+   "1 share is 1/20."
   ],
-  "answer": "1 ninth ÷ 3 = 1/27.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "frac", "items": [[1, 9, "1/9"]]}, {"k": "frac", "items": [[1, 9, "1/9", "o", 3]]}, {"k": "frac", "items": [[1, 9, "1/9", "o", 3], [1, 27, "1 share", "b"]]}, [{"k": "frac", "items": [[1, 9, "1/9", "o", 3], [1, 27, "1 share", "b"]]}, {"k": "eq", "rows": ["9 × 3 = ?"]}], [{"k": "frac", "items": [[1, 9, "1/9", "o", 3], [1, 27, "1/27", "b"]]}, {"k": "eq", "rows": ["1/9 ÷ 3 = 1/27"]}]]
+  "answer": "1 fifth ÷ 4 = 1/20.",
+  "keep": [{"k": "frac", "items": [[1, 5, "1/5"]]}, {"k": "frac", "items": [[1, 5, "1/5", "o", 4]]}, {"k": "frac", "items": [[1, 5, "1/5", "o", 4], [1, 20, "1 share", "b"]]}, [{"k": "frac", "items": [[1, 5, "1/5", "o", 4], [1, 20, "1 share", "b"]]}, {"k": "eq", "rows": ["5 × 4 = ?"]}], [{"k": "frac", "items": [[1, 5, "1/5", "o", 4], [1, 20, "1/20", "b"]]}, {"k": "eq", "rows": ["1/5 ÷ 4 = 1/20"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: 6/7 ÷ 2.",

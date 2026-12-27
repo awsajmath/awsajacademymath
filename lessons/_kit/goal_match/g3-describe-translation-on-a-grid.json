@@ -1,0 +1,352 @@
+{
+ "id": "G3_Describe_translation_on_a_grid",
+ "module": "g3_describe_translation_on_a_grid",
+ "gap": "The goal is across, then up or down. The exit asks only 2 squares right.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Describe the translation from A to B.\", svg=cg(6, 6, 30, pts=[(5, 5, \"A\"), (3, 1, \"B\")]), work=AN(fr(\"{B} squares {B}\") + fr(\"{B} squares {B}\"), \"2\", \"left\", \"4\", \"down\"), a=\"2 squares left and 4 squares down\")",
+   "g": {
+    "intro": "In this problem the point moves 2 ways.",
+    "teach": "Across first: 2 squares left. Then 4 squares down.",
+    "how": [
+     "Put a finger on A.",
+     "Count across: 2 left.",
+     "Count down to B: 4 down."
+    ],
+    "say": "*Across* first, / then up or down. | [2] squares [left] / and [4] squares [down].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing right and up (goes from B to A). Response: “Where do we start?”",
+    "concrete": [
+     "Put a counter on A.",
+     "Slide it left 1 square at a time. Count: 2.",
+     "Slide it down to B. Count: 4."
+    ],
+    "visual": [
+     "Draw an arrow across from A. Then draw an arrow down to B.",
+     "Count the squares under each arrow, not the dots."
+    ],
+    "words": "Start at A. Across first, then up or down.",
+    "best": [
+     {
+      "k": "coordgrid",
+      "xmax": 6,
+      "ymax": 6,
+      "points": [
+       [
+        5,
+        5,
+        "A"
+       ],
+       [
+        3,
+        1,
+        "B"
+       ]
+      ]
+     },
+     {
+      "k": "gridmap"
+     },
+     {
+      "k": "grid",
+      "cols": 6,
+      "rows": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Where do you start? Which way first?",
+    "right": "2 squares left, 4 squares down",
+    "mistake": "Writes 3 left and 5 down: counts the lines, not the jumps."
+   },
+   "steps": {
+    "boxes": [
+     "2",
+     "left",
+     "4",
+     "down"
+    ],
+    "goal": "We find: how A moves to B.",
+    "steps": [
+     "Start at A. Go left until you are right above B.",
+     "Count the jumps: 2 squares left.",
+     "Then go down to B. Count the jumps: 4 squares down.",
+     "So the translation is 2 squares left and 4 squares down."
+    ],
+    "why": "A translation slides a point. We count the squares across first, then up or down.",
+    "say": [
+     "Across first, then up or down.",
+     "2 squares left.",
+     "4 squares down."
+    ],
+    "answer": "2 squares left and 4 squares down",
+    "keep": [
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        6
+       ],
+       "y": [
+        0,
+        6
+       ],
+       "pts": [
+        [
+         5,
+         5,
+         "A",
+         "r"
+        ],
+        [
+         3,
+         1,
+         "B",
+         "b"
+        ]
+       ],
+       "arrows": [],
+       "h": 250
+      }
+     ],
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        6
+       ],
+       "y": [
+        0,
+        6
+       ],
+       "pts": [
+        [
+         5,
+         5,
+         "A",
+         "r"
+        ],
+        [
+         3,
+         1,
+         "B",
+         "b"
+        ]
+       ],
+       "arrows": [
+        [
+         5,
+         5,
+         4,
+         5,
+         ""
+        ],
+        [
+         4,
+         5,
+         3,
+         5,
+         ""
+        ]
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "left: 1, 2",
+         "k",
+         30
+        ]
+       ],
+       "h": 50
+      }
+     ],
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        6
+       ],
+       "y": [
+        0,
+        6
+       ],
+       "pts": [
+        [
+         5,
+         5,
+         "A",
+         "r"
+        ],
+        [
+         3,
+         1,
+         "B",
+         "b"
+        ]
+       ],
+       "arrows": [
+        [
+         5,
+         5,
+         4,
+         5,
+         ""
+        ],
+        [
+         4,
+         5,
+         3,
+         5,
+         ""
+        ],
+        [
+         3,
+         5,
+         3,
+         4,
+         ""
+        ],
+        [
+         3,
+         4,
+         3,
+         3,
+         ""
+        ],
+        [
+         3,
+         3,
+         3,
+         2,
+         ""
+        ],
+        [
+         3,
+         2,
+         3,
+         1,
+         ""
+        ]
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "down: 1, 2, 3, 4",
+         "k",
+         30
+        ]
+       ],
+       "h": 50
+      }
+     ],
+     [
+      {
+       "k": "grid",
+       "x": [
+        0,
+        6
+       ],
+       "y": [
+        0,
+        6
+       ],
+       "pts": [
+        [
+         5,
+         5,
+         "A",
+         "r"
+        ],
+        [
+         3,
+         1,
+         "B",
+         "b"
+        ]
+       ],
+       "arrows": [
+        [
+         5,
+         5,
+         4,
+         5,
+         ""
+        ],
+        [
+         4,
+         5,
+         3,
+         5,
+         ""
+        ],
+        [
+         3,
+         5,
+         3,
+         4,
+         ""
+        ],
+        [
+         3,
+         4,
+         3,
+         3,
+         ""
+        ],
+        [
+         3,
+         3,
+         3,
+         2,
+         ""
+        ],
+        [
+         3,
+         2,
+         3,
+         1,
+         ""
+        ]
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "2 left and 4 down",
+         "k",
+         30
+        ]
+       ],
+       "h": 50
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Describes a move with 2 parts: across, then down.",
+   "materials": "a printed grid, 1 counter",
+   "show": [
+    "left",
+    "down"
+   ]
+  }
+ }
+}

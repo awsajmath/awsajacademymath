@@ -31,6 +31,9 @@
   "86110ef20e": "Each coin is 5 dh. / I *count in 5s*. | 6 × 5 = [30]. / That is [30] dirhams.",
   "4a2d270fdb": "How many *jumps* of 5 / make 45? | I count [9] jumps. / [9] × 5 = 45.",
   "0b969f279b": "Count in 5s. / Stop before 25. | The numbers are 1, / 2, 3 and [4].",
-  "3859ef8375": "Count in 5s. / Stop at 30. | [4] × 5 dh = [20] dh"
+  "3859ef8375": "Count in 5s. / Stop at 30. | [4] × 5 dh = [20] dh",
+  "68c9b57c71": "7 *fives* is [35]. / 8 *fives* is [40]. | 7 × 5 is [less than] 8 × 5.",
+  "abbcd09167": "I *count in 5s*. | [55] = 11 × 5. / 35 = [7] × 5.",
+  "3b8e98f45a": "I *count in 5s*. | 10 × 5 = [50]. / [12] × 5 = 60."
  }
 }

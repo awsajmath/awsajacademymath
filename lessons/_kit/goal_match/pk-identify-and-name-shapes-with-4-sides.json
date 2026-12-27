@@ -1,0 +1,693 @@
+{
+ "id": "PK_Identify_and_name_shapes_with_4_sides",
+ "module": "pk_identify_and_name_shapes_with_4_sides",
+ "gap": "The Exit asked only for shapes with 4 sides. Now students find the square and the rectangle by name. You Do 3 has a square to tell apart from the rectangle.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Color the square. Circle the rectangle.\", svg=side(shape(\"rect\", 110, fill=False), shape(\"tri\", 110, col=\"white\"), shape(\"square\", 110, fill=False), shape(\"circle\", 100, col=\"white\"), gap=50, write=True), a=\"the square is colored; the rectangle is circled\")",
+   "g": {
+    "intro": "In this problem we find the square and the rectangle.",
+    "teach": "Both have 4 sides. The square: all the same. The rectangle: 2 long, 2 short.",
+    "how": [
+     "Count the sides of each shape.",
+     "4 sides, all the same: color the square.",
+     "2 long, 2 short: circle the rectangle."
+    ],
+    "say": "All sides *the same*: / it is the [square]. | 2 long, 2 short: / it is the [rectangle].",
+    "tier": "Put out only a square and a circle first. Which is the square?",
+    "watch": "Coloring the rectangle. Response: “Look at the sides. Are they all the same?”",
+    "concrete": [
+     "Hold a square tile and a rectangle tile.",
+     "Trace the sides. Count 4 on each.",
+     "Find the one with 2 long sides."
+    ],
+    "visual": [
+     "Point to each shape. Count its sides.",
+     "Trace the 2 long sides of the rectangle."
+    ],
+    "words": "Which is the square? Which is the rectangle? How do you know?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle",
+       "triangle",
+       "square",
+       "circle"
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 6,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       [
+        [
+         2,
+         0
+        ],
+        [
+         4,
+         0
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         2,
+         3
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "shapehunt",
+      "mode": "2d",
+      "shapes": [
+       "rectangle",
+       "circle",
+       "triangle"
+      ],
+      "objects": [
+       "door",
+       "window",
+       "book",
+       "plate",
+       "pizza slice"
+      ],
+      "ask": "rectangle"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the square, then the rectangle.",
+    "ask": "Which is the square? Which is the rectangle?",
+    "right": "The square is colored. The rectangle is circled.",
+    "mistake": "Mixes up the 2 names: both have 4 sides."
+   },
+   "steps": {
+    "goal": "We find: the square and the rectangle.",
+    "steps": [
+     "Count the sides of each shape.",
+     "4 sides, all the same: the square. Color it.",
+     "4 sides, 2 long and 2 short. What is it?",
+     "So it is the rectangle. Circle it."
+    ],
+    "why": "A square has 4 sides the same. This rectangle has 2 long sides and 2 short sides.",
+    "say": [
+     "4 sides, all the same: square.",
+     "2 long, 2 short: rectangle."
+    ],
+    "answer": "The square is colored. The rectangle is circled.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        74.4,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        257.8,
+        122,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        414.8,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        566.8,
+        122,
+        "0",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       -10,
+       -8,
+       639,
+       148.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        74.4,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        257.8,
+        122,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        414.8,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        566.8,
+        122,
+        "0",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M370.8 10h88v88h-88Z",
+        "b",
+        1
+       ]
+      ],
+      "crop": [
+       -10,
+       -8,
+       639,
+       148.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        74.4,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        257.8,
+        122,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        414.8,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        566.8,
+        122,
+        "0",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M370.8 10h88v88h-88Z",
+        "b",
+        1
+       ],
+       [
+        "line",
+        4,
+        14.4,
+        144.8,
+        14.4,
+        "r"
+       ],
+       [
+        "line",
+        4,
+        93.6,
+        144.8,
+        93.6,
+        "r"
+       ],
+       [
+        "line",
+        4,
+        14.4,
+        4,
+        93.6,
+        "y"
+       ],
+       [
+        "line",
+        144.8,
+        14.4,
+        144.8,
+        93.6,
+        "y"
+       ]
+      ],
+      "crop": [
+       -10,
+       -8,
+       639,
+       148.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        74.4,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        257.8,
+        122,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        414.8,
+        122,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        566.8,
+        122,
+        "0",
+        "k",
+        30
+       ],
+       [
+        "paint",
+        "M370.8 10h88v88h-88Z",
+        "b",
+        1
+       ],
+       [
+        "ring",
+        -6,
+        4,
+        161,
+        100,
+        "b"
+       ]
+      ],
+      "crop": [
+       -10,
+       -8,
+       639,
+       148.0
+      ]
+     }
+    ]
+   },
+   "materials": "1 square tile, 1 rectangle tile",
+   "draw": [
+    [
+     "paint",
+     "M370.8 10h88v88h-88Z",
+     "b",
+     1
+    ],
+    [
+     "ring",
+     -6,
+     4,
+     161,
+     100,
+     "r"
+    ]
+   ],
+   "line": "Colors the square and circles the rectangle: knows both names."
+  },
+  "youdo-2": {
+   "item": "dict(OLD, svg=opts(shape(\"square\", 100), shape(\"tri\", 100), shape(\"tall\", 100), write=True), a=\"the tall rectangle (on the right)\")",
+   "g": {
+    "intro": "Now find the rectangle.",
+    "teach": "A rectangle can stand up tall. It has 2 long sides and 2 short sides.",
+    "how": [
+     "Count the sides: A has 4, B has 3, C has 4.",
+     "A: all the same. That is a square.",
+     "C: 2 long, 2 short. Circle C."
+    ],
+    "say": "2 long sides, / 2 short sides. | C is the [rectangle].",
+    "tier": "Only A and C first. Which has 2 long sides?",
+    "watch": "Circling A (the square). Response: “Are all 4 sides the same? That is a square.”",
+    "concrete": [
+     "Stand a rectangle tile up tall.",
+     "Put a square tile next to it.",
+     "Find the 2 long sides."
+    ],
+    "visual": [
+     "Trace the 2 long sides of C.",
+     "Trace the 2 short sides of C."
+    ],
+    "words": "A and C have 4 sides. Which has 2 long sides?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "square",
+       "triangle",
+       {
+        "name": "rectangle",
+        "rotate": 90
+       }
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         0,
+         4
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "shapehunt",
+      "mode": "2d",
+      "shapes": [
+       "rectangle",
+       "circle",
+       "triangle"
+      ],
+      "objects": [
+       "door",
+       "window",
+       "book",
+       "plate",
+       "pizza slice"
+      ],
+      "ask": "rectangle"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the rectangle.",
+    "ask": "Which has 2 long sides and 2 short sides?",
+    "right": "C, the tall rectangle",
+    "mistake": "Circles the square: it has 4 sides too."
+   },
+   "steps": {
+    "goal": "We find: the rectangle.",
+    "steps": [
+     "Look at A, B and C.",
+     "Count the sides. A has 4. C has 4.",
+     "Which has 2 long sides?",
+     "So C is the rectangle. Circle it."
+    ],
+    "why": "C has 2 long sides and 2 short sides. A is a square: all its sides are the same.",
+    "say": [
+     "2 long, 2 short.",
+     "C is the rectangle."
+    ],
+    "answer": "C, the tall shape on the right, is the rectangle.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "crop": [
+       -8,
+       -8,
+       557,
+       172.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        107.5,
+        146,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        310.5,
+        146,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        499.6,
+        146,
+        "4",
+        "k",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       557,
+       172.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        107.5,
+        146,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        310.5,
+        146,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        499.6,
+        146,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "line",
+        474.8,
+        17,
+        474.8,
+        109,
+        "r"
+       ],
+       [
+        "line",
+        524.4,
+        17,
+        524.4,
+        109,
+        "r"
+       ],
+       [
+        "line",
+        474.8,
+        17,
+        524.4,
+        17,
+        "y"
+       ],
+       [
+        "line",
+        474.8,
+        109,
+        524.4,
+        109,
+        "y"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       557,
+       172.0
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        107.5,
+        146,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "t",
+        310.5,
+        146,
+        "3",
+        "k",
+        30
+       ],
+       [
+        "t",
+        499.6,
+        146,
+        "4",
+        "k",
+        30
+       ],
+       [
+        "line",
+        474.8,
+        17,
+        474.8,
+        109,
+        "r"
+       ],
+       [
+        "line",
+        524.4,
+        17,
+        524.4,
+        109,
+        "r"
+       ],
+       [
+        "line",
+        474.8,
+        17,
+        524.4,
+        17,
+        "y"
+       ],
+       [
+        "line",
+        474.8,
+        109,
+        524.4,
+        109,
+        "y"
+       ],
+       [
+        "ring",
+        455,
+        -3,
+        89,
+        132,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       557,
+       172.0
+      ]
+     }
+    ]
+   },
+   "materials": "1 square tile, 1 rectangle tile",
+   "draw": [
+    [
+     "ring",
+     455,
+     -3,
+     89,
+     132,
+     "r"
+    ]
+   ]
+  }
+ }
+}

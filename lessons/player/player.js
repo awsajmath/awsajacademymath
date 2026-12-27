@@ -1893,6 +1893,7 @@
     const h = on ? LUW('eye-off', 'Hide') : LUW('eye', 'Answer'); if (ab.innerHTML !== h) ab.innerHTML = h;
   }
   function ansToggle() {
+    try { if (window.AwsajWarmAns && window.AwsajWarmAns.toggle && window.AwsajWarmAns.toggle()) return; } catch (e) { }      // a Warm-up slide: in each box, as the button does
     const m = MANS();
     if (m) { try { m.toggle(); } catch (e) { console.warn('answer', e); } }
     else { const a = slides[cur].querySelector('.answer'); if (a) a.hidden = !a.hidden; }

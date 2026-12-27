@@ -1,0 +1,228 @@
+{
+ "id": "K_Compare_lengths_and_heights",
+ "module": "k_compare_lengths_and_heights",
+ "gap": "The Exit asked for heavy, light, large and small. The goal is longer, shorter and taller, and no I Do showed taller.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ],
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the longer pencil. Circle the taller child.\", svg=__import__(\"svg\").side_by_side(lens([(\"A\", 230), (\"B\", 170)], kind=\"pencil\", fs=34, h=40), tall([(\"C\", \"kid\", 130), (\"D\", \"kid\", 190)], H=190, gap=50), gap=60), work=\"\", a=\"Longer: A. Taller: D.\")",
+   "g": {
+    "intro": "In this problem we compare 2 pencils and 2 children.",
+    "teach": "Longer goes further. Taller goes higher.",
+    "how": [
+     "The pencils start at the same line.",
+     "A goes further. Circle A.",
+     "The children stand on the same floor.",
+     "D goes higher. Circle D."
+    ],
+    "say": "A goes *further*. / A is [longer]. | D goes *higher*. / D is [taller].",
+    "tier": "First task: compare 2 real pencils only.",
+    "watch": "Circling B, the shorter pencil. Response: “Which one goes further?”",
+    "concrete": [
+     "Line up 2 pencils at 1 end.",
+     "Find the pencil that goes further.",
+     "2 children stand up. Look at the tops."
+    ],
+    "visual": [
+     "Draw 2 lines from the same start.",
+     "Circle the longer line.",
+     "Draw 2 towers on 1 floor. Circle the taller."
+    ],
+    "words": "Do they start at the same place? Which goes further? Which goes higher?",
+    "best": [
+     {
+      "k": "unitmeasure",
+      "mode": "length",
+      "items": [
+       {
+        "name": "A",
+        "len": 9,
+        "color": "red"
+       },
+       {
+        "name": "B",
+        "len": 7,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "unitmeasure",
+      "mode": "height",
+      "items": [
+       {
+        "name": "C",
+        "len": 6,
+        "color": "red"
+       },
+       {
+        "name": "D",
+        "len": 9,
+        "color": "blue"
+       }
+      ]
+     },
+     {
+      "k": "compare",
+      "a": 9,
+      "b": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which pencil is longer? Which child is taller?",
+    "right": "Pencil A and child D",
+    "mistake": "Circles pencil B: mixes up longer and shorter."
+   },
+   "steps": {
+    "goal": "We find: the longer pencil and the taller child.",
+    "steps": [
+     "The pencils start at the same line.",
+     "A goes further. A is longer.",
+     "The children stand on the same floor.",
+     "D goes higher.",
+     "So circle A and D."
+    ],
+    "why": "Longer goes further. Taller goes higher.",
+    "say": [
+     "A goes further. A is longer.",
+     "D goes higher. D is taller."
+    ],
+    "answer": "A is longer. D is taller.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        47,
+        -4,
+        47,
+        124,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        277,
+        0,
+        277,
+        120,
+        "r"
+       ],
+       [
+        "ring",
+        42,
+        0,
+        242,
+        52,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        42,
+        0,
+        242,
+        52,
+        "b"
+       ],
+       [
+        "line",
+        349,
+        196,
+        569,
+        196,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        42,
+        0,
+        242,
+        52,
+        "b"
+       ],
+       [
+        "line",
+        460,
+        5,
+        560,
+        5,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        42,
+        0,
+        242,
+        52,
+        "b"
+       ],
+       [
+        "ring",
+        459,
+        1,
+        100,
+        200,
+        "b"
+       ]
+      ]
+     }
+    ]
+   },
+   "line": "Circles the longer pencil (A) and the taller child (D).",
+   "materials": "2 pencils, 1 long and 1 short",
+   "draw": [
+    [
+     "ring",
+     42,
+     0,
+     242,
+     52,
+     "r"
+    ],
+    [
+     "ring",
+     459,
+     1,
+     100,
+     200,
+     "r"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "id": "PK_Give_instructions_to_build",
+ "module": "pk_give_instructions_to_build",
+ "gap": "The Exit asked for inside and on top of, but the I Do showed next to and under. The Exit also repeated 2 We Do problems.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Say where to put the cow. Draw a ball on top of the box.\", svg=FW(__import__('defs._pk_b9c', fromlist=['scene']).scene([(\"tree\", 110, 226, 200), (\"cow\", 230, 226, 96), (\"box\", 400, 226, 96)], 500, 256)), work=\"\", a=\"“Put the cow next to the tree.” A ball is drawn on top of the box.\")",
+   "g": {
+    "intro": "In this problem you tell me where the cow goes. Then you draw a ball.",
+    "teach": "Say what and where. Use a place word: next to, on top of.",
+    "how": [
+     "Look at the cow. What is it near?",
+     "Say: “Put the cow next to the tree.”",
+     "Find the box.",
+     "Draw a ball on top of it."
+    ],
+    "say": "Say *what* / and *where*. | Put the cow / [next to] the tree. / The ball is / [on top of] the box.",
+    "tier": "Do the cow only. Say: “next to the tree.”",
+    "watch": "Saying “there”. Response: “My eyes are closed. Next to what?”",
+    "concrete": [
+     "Put a toy cow next to a toy tree.",
+     "The child tells you where it is.",
+     "The child puts a ball on top of a box."
+    ],
+    "visual": [
+     "Point to the cow, then the tree.",
+     "Point to the top of the box.",
+     "Draw the ball there."
+    ],
+    "words": "Where does the cow go? Use a place word.",
+    "best": [
+     {
+      "k": "gridmap",
+      "job": "cell",
+      "obj": "ball",
+      "base": "box",
+      "word": "on",
+      "words": "Say: “Put the cow *next to the tree*.” Draw the ball *on top of the box*."
+     },
+     {
+      "k": "topview",
+      "items": [
+       [
+        0,
+        1,
+        "tree"
+       ],
+       [
+        1,
+        1,
+        "cow"
+       ],
+       [
+        3,
+        1,
+        "box"
+       ],
+       [
+        3,
+        1,
+        "ball"
+       ]
+      ],
+      "cols": 4,
+      "rows": 3,
+      "view": "side",
+      "copy": true,
+      "words": true
+     },
+     {
+      "k": "placescene",
+      "scene": "park",
+      "items": [
+       [
+        "cow",
+        "next to",
+        "tree"
+       ],
+       [
+        "ball",
+        "on",
+        "box"
+       ]
+      ],
+      "ask": "next to, on",
+      "hide": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Tell me where the cow goes. Then draw the ball.",
+    "ask": "Where does the cow go?",
+    "right": "“Put the cow next to the tree.” Ball on top of the box.",
+    "mistake": "Says “there”, with no place word."
+   },
+   "steps": {
+    "goal": "We find: the word for the cow and the place for the ball.",
+    "steps": [
+     "Look at the cow. What is it near?",
+     "Say: “Put the cow next to the tree.”",
+     "Look at the box. Where is the top?",
+     "So draw a ball on top of the box."
+    ],
+    "why": "Place words tell a friend where: next to, on top of.",
+    "say": [
+     "The cow is next to the tree.",
+     "The ball is on top of the box."
+    ],
+    "answer": "Put the cow next to the tree. The ball is on top of the box.",
+    "keep": [
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       530,
+       286
+      ],
+      "marks": [
+       [
+        "ring",
+        196,
+        144,
+        92,
+        96
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       530,
+       286
+      ],
+      "marks": [
+       [
+        "ring",
+        196,
+        144,
+        92,
+        96,
+        "b"
+       ],
+       [
+        "ring",
+        46,
+        32,
+        150,
+        208
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       530,
+       286
+      ],
+      "marks": [
+       [
+        "line",
+        368,
+        167,
+        456,
+        167,
+        "y"
+       ],
+       [
+        "t",
+        414,
+        130,
+        "?",
+        "k",
+        36
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "crop": [
+       -4,
+       -4,
+       530,
+       286
+      ],
+      "marks": [
+       [
+        "paint",
+        "M394 139a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z",
+        "y",
+        1
+       ],
+       [
+        "paint",
+        "M394 139Q414 126.0 434 139Q414 126.0 394 139Z",
+        "y",
+        1
+       ],
+       [
+        "oval",
+        385,
+        110,
+        58,
+        58,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 toy cow, 1 toy tree, 1 box, 1 ball",
+   "line": "Says next to the tree. Draws the ball on top of the box.",
+   "draw": [
+    [
+     "paint",
+     "M394 139a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z",
+     "y",
+     1
+    ],
+    [
+     "paint",
+     "M394 139Q414 126.0 434 139Q414 126.0 394 139Z",
+     "y",
+     1
+    ]
+   ]
+  }
+ }
+}

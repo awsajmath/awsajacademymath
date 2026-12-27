@@ -204,21 +204,22 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "exit-0": {
-  "goal": "We find: how many tens are in 100 and in 600.",
+  "goal": "We find: the next number, and the tens in 600.",
   "steps": [
-   "Split 1 hundred into tens. Count the tens: 100 = 10 tens.",
+   "Count in 100s: 700, 800. Each number is 100 more.",
+   "100 more than 800 is 900.",
    "600 is 6 hundreds. Each hundred is 10 tens.",
-   "Count 10 tens for each hundred: 10, 20, 30, 40, 50 ...",
-   "So 100 = 10 tens and 600 = 60 tens."
+   "Count 10 tens for each hundred: 10, 20, 30, 40, 50, 60.",
+   "So write 900. 600 = 60 tens."
   ],
-  "why": "Each hundred is 10 tens. 6 hundreds is 6 groups of 10 tens.",
+  "why": "The count goes up 100 each time. 6 hundreds is 6 groups of 10 tens.",
   "say": [
-   "Each hundred is 10 tens.",
+   "700, 800, 900.",
    "600 is 60 tens."
   ],
-  "answer": "100 = 10 tens. 600 = 60 tens.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["t", "=", "k", 40], ["b10", 0, 10, 0, {"lab": "10 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 6, 0, 0, {"lab": "600"}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "?"], {"j": "+10"}], ["t", "tens", "k", 24]]}, {"k": "eq", "rows": ["100 = 10 tens", "600 = 60 tens"]}]
+  "answer": "900. 600 = 60 tens.",
+  "keep": [{"k": "gk", "p": [["trk", ["700", "800", "?"], {"j": "+100"}]]}, {"k": "gk", "p": [["trk", ["700", "800", "900"], {"j": "+100"}]]}, {"k": "gk", "p": [["b10", 6, 0, 0, {"lab": "600"}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "60"], {"j": "+10"}], ["t", "tens", "k", 24]]}, {"k": "eq", "rows": ["700, 800, 900", "600 = 60 tens"]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-2": {
   "asks": {"n": 4, "2": "How many hundreds are there in all?"},
@@ -389,34 +390,22 @@
   }
  },
  "wedo-3": {
-  "goal": "We find: how many pencils are in 4 boxes.",
+  "asks": {"n": 4, "2": "1 hundred is 10 tens. How many tens are in 3 hundreds?"},
+  "goal": "We find: how many tens are in 300.",
   "steps": [
-   "Each box has 100 pencils.",
-   "There are 4 boxes. That is 4 hundreds.",
-   "Count in 100s: 100, 200, 300, and 100 more.",
-   "So 4 hundreds = 400. There are 400 pencils."
+   "300 is 3 hundreds.",
+   "Split 1 hundred: 10 tens.",
+   "Count 10 tens for each hundred: 10, 20, 30.",
+   "So 300 = 30 tens."
   ],
-  "why": "Count hundreds like ones: 1 hundred, 2 hundreds, 3 hundreds.",
+  "why": "3 hundreds is 3 groups of 10 tens.",
   "say": [
-   "There are 4 boxes.",
-   "Count in hundreds.",
-   "There are 4 hundred pencils."
+   "Each hundred is 10 tens.",
+   "300 is 30 tens."
   ],
-  "answer": "There are 400 pencils.",
-  "pic": {
-   "fp": "pzjt4f",
-   "make": [
-    ["Take 1 hundred flat for 1 box. It is 100 pencils.", {"k": "gk", "p": [["b10", 1, 0, 0]]}],
-    ["Take 1 flat for each box. Put out 4 flats.", {"k": "gk", "p": [["b10", 4, 0, 0]]}],
-    ["Touch each flat. Count in 100s: 100, 200, and go on to the last flat.", {"k": "gk", "p": [["b10", 4, 0, 0]]}]
-   ],
-   "see": [
-    ["Read the story two times. Look at the boxes. Each box has 100 pencils.", {"k": "own"}],
-    ["Look at the picture. Touch each box. Count the boxes.", {"k": "own", "marks": [["t", 43, -14, "1", "r", 26], ["t", 133, -14, "2", "r", 26], ["t", 223, -14, "3", "r", 26], ["t", 313, -14, "4", "r", 26]], "crop": [0, -32, 356, 100]}],
-    ["Make 1 jump of 100 for each box: 4 jumps.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 500, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"]], "ask": [400]}]],
-    ["So write the number where the last jump lands.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 500, "step": 100, "jumps": [[0, 100, "100"], [100, 200, "100"], [200, 300, "100"], [300, 400, "100"]], "ask": [400]}]]
-   ]
-  }
+  "answer": "300 = 30 tens.",
+  "keep": [{"k": "gk", "p": [["b10", 3, 0, 0, {"lab": "300"}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["t", "=", "k", 40], ["b10", 0, 10, 0, {"lab": "10 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30"], {"j": "+10"}], ["t", "tens", "k", 24]]}, {"k": "eq", "rows": ["300 = 30 tens"]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: how many balloons are in 6 bags.",

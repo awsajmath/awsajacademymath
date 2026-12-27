@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "What fraction is the same as 1 fourth?",
+   "ask": "How many small parts are the same as 1 fourth?",
    "look_for": {
     "right": "2/8",
     "mistake": "Writes 1/8: keeps the 1 and does not count the shaded eighths."

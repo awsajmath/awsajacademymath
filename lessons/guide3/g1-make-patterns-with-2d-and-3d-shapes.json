@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What comes next?",
+   "ask": "What repeats? What comes next?",
    "look_for": {
-    "right": "1: circle · 2: cone (positions 1, 4, 7, 10 are cones)",
-    "mistake": "Counts to the 10th and loses count."
+    "right": "1: repeating part circle, triangle, square; next: circle · 2: cone",
+    "mistake": "Circles only circle, triangle: leaves out the square."
    }
   },
   {

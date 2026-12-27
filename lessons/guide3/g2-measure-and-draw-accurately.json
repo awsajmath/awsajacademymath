@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Each cm is 10 mm, so I count the small marks too.",
-   "ask": "How long is the line in mm?",
+   "say": "I measure first. Then I draw: dot at 0, dot at the end, join.",
+   "ask": "Where do I put the first dot?",
    "look_for": {
-    "right": "45 mm",
-    "mistake": "Writes 4: reads the cm and forgets the small mm marks."
+    "right": "45 mm; a 45 mm line",
+    "mistake": "Draws from the end of the ruler, not from 0."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone, then check how you feel.",
-   "ask": "How long is the line?",
+   "ask": "How long is the line? Where does a 10 cm line start and end?",
    "look_for": {
-    "right": "7 cm",
-    "mistake": "Writes 8: counts the marks, not the spaces."
+    "right": "7 cm; a line from 0 to 10 cm",
+    "mistake": "Draws from 1 to 10: the line is only 9 cm."
    }
   },
   {

@@ -92,23 +92,22 @@
   "answer": "4 tens and 3 ones is 43."
  },
  "exit-1": {
-  "asks": {"n": 4, "3": "How many 2s do we count to get to 12?"},
-  "goal": "We find: how many circles show 12.",
+  "asks": {"n": 4, "2": "We have 8 days. How many more make 9?"},
+  "goal": "We find: how many circles show 9 days.",
   "steps": [
-   "The key says 1 circle = 2.",
-   "Count in 2s up to 12.",
-   "Draw 1 circle for each 2 you say.",
-   "So 2, 4, 6, 8, 10, 12. That is 6 counts. 6 circles show 12."
+   "Look at the key: 1 circle = 2 days.",
+   "Count in 2s: 2, 4, 6, 8. Draw a circle for each 2.",
+   "9 is 1 more than 8. 1 is half of 2.",
+   "So draw 4 circles and half a circle."
   ],
-  "why": "Each circle shows 2, so we count in 2s and draw 1 circle for each count.",
+  "why": "1 circle is 2 days, so half a circle is 1 day.",
   "say": [
-   "1 circle is 2.",
-   "Count in 2s to 12.",
-   "6 circles show 12."
+   "2, 4, 6, 8: 4 circles.",
+   "1 more is half a circle."
   ],
-  "answer": "6 circles.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
-  "keep": [{"k": "gk", "p": [["cu", [[1, "y"]], {"per": 11}], ["t", "1 circle = 2", "k", 28]]}, {"k": "line", "lo": 0, "hi": 14, "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]], "ring": [12]}, {"k": "gk", "p": [["row", ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "2", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "4", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "6", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "8", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "10", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "12", "k", 26]], {"gap": 26}]]}, [{"k": "gk", "p": [["row", ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "2", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "4", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "6", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "8", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "10", "k", 26]], ["col", ["cu", [[1, "y"]], {"per": 11}], ["t", "12", "k", 26]], {"gap": 26}], ["t", "6 circles show 12", "b", 30]]}]]
+  "answer": "4 circles and half a circle.",
+  "keep": [{"k": "own", "marks": [["ring", 262, 4, 222, 52]]}, {"k": "own", "marks": [["ring", 136, 131, 94, 54], ["path", "M246,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M292,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M338,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M384,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["t", 262, 206, "2", "k", 22], ["t", 308, 206, "4", "k", 22], ["t", 354, 206, "6", "k", 22], ["t", 400, 206, "8", "k", 22]], "crop": [0, 0, 505, 222]}, {"k": "own", "marks": [["path", "M246,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M292,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M338,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M384,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["t", 262, 206, "2", "k", 22], ["t", 308, 206, "4", "k", 22], ["t", 354, 206, "6", "k", 22], ["t", 400, 206, "8", "k", 22], ["t", 446, 206, "9", "r", 22], ["t", 446, 158, "?", "r", 30]], "crop": [0, 0, 505, 222]}, {"k": "own", "marks": [["path", "M246,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M292,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M338,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M384,158 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z", "b"], ["path", "M446,142 a16,16 0 0,0 0,32 Z", "b"], ["t", 262, 206, "2", "k", 22], ["t", 308, 206, "4", "k", 22], ["t", 354, 206, "6", "k", 22], ["t", 400, 206, "8", "k", 22], ["t", 446, 206, "9", "k", 22]], "crop": [0, 0, 505, 222]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: how many circles show 10 votes.",

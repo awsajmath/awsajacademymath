@@ -138,6 +138,7 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-why{display:block;margin-top:.3em;font-weight:700;color:#6E4300}
 .ps-pill{display:inline-block;padding:0 .45em;margin-right:.25em;border-radius:1em;background:#FFE08A;border:2px solid #C98A00;color:#6E4300;font-size:.85em}
 .ps-fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-size:.9em;margin:0 .15em}
+.ps-cards .ps-cw .ps-fr{font-size:max(14px,.9em)}
 .ps-fr>span>*{border:0!important;padding:0!important;margin:0!important;background:none!important;text-decoration:none!important}
 .ps-fr .ps-fn{border-bottom:2px solid currentColor;padding:0 .1em}
 .ps-fr .ps-fd{padding:0 .1em}

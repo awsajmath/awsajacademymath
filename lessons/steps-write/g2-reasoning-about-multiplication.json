@@ -31,23 +31,27 @@
   "answer": "4 × 5 = 20."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "The numbers change places. Does the total change?"},
-  "boxes": ["="],
-  "goal": "We decide: <, > or = for 4 × 5 and 5 × 4. We explain.",
+  "asks": {"n": 4, "2": "30 ÷ 3 makes 3 equal parts. How big is each part?"},
+  "goal": "We decide: <, > or = for each pair. We explain.",
   "steps": [
-   "4 × 5 is 4 groups of 5: 20.",
-   "5 × 4 is 5 groups of 4: 20.",
-   "The numbers change places. The total stays the same.",
-   "So 4 × 5 = 5 × 4. Write =."
+   "4 × 5 and 5 × 4: the numbers change places. Both are 20.",
+   "30 ÷ 5: 5 equal parts. Each part is 6.",
+   "30 ÷ 3: 3 equal parts. Each part is 10.",
+   "So 4 × 5 = 5 × 4, and 30 ÷ 5 < 30 ÷ 3."
   ],
-  "why": "Both make 20: the factors change places.",
+  "why": "The same whole in more parts makes each part smaller. 6 is less than 10.",
   "say": [
    "20 = 20.",
-   "4 × 5 = 5 × 4."
+   "30 ÷ 5 = 6. 30 ÷ 3 = 10.",
+   "30 ÷ 5 < 30 ÷ 3."
   ],
-  "answer": "4 × 5 = 5 × 4. I know because both are 20.",
-  "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", -2, 30, 168, 140], ["t", 82, 230, "20", "r", 43]], "crop": [-4, -6, 374, 250]}, {"k": "own", "marks": [["ring", 232, -3, 136, 170], ["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "eq", "rows": ["20 = 20"]}], [{"k": "own", "marks": [["t", 82, 230, "20", "r", 43], ["t", 300, 230, "20", "b", 43]], "crop": [-4, -6, 374, 250]}, {"k": "gk", "p": [["eq", "4 × 5 {b:=} 5 × 4", 38]]}]]
+  "answer": "4 × 5 = 5 × 4. 30 ÷ 5 < 30 ÷ 3. I know because more parts means smaller parts.",
+  "keep": [{"k": "gk", "p": [["row", ["arr", 4, 5, {"lab": 1}], ["arr", 5, 4, {"lab": 1}], {"gap": 60}], ["eq", "20 = 20", 36]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "30"}], ["eq", "30 ÷ 5 = {b:6}", 36]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"], [6, "6", "r"]]]], {"top": "30"}], ["bar", [["", [[10, "10", "b"], [10, "10", "b"], [10, "10", "b"]]]], {"top": "30"}], ["eq", "30 ÷ 3 = {b:10}", 36]]}, {"k": "gk", "p": [["eq", "4 × 5 {b:=} 5 × 4", 36], ["eq", "30 ÷ 5 {b:<} 30 ÷ 3", 36]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "=",
+   "<"
+  ]
  },
  "exit-1": {
   "asks": {"n": 4, "2": "Do fewer parts make each part smaller or bigger?"},

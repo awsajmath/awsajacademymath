@@ -1,0 +1,451 @@
+{
+ "id": "G5_Form_equations",
+ "module": "g5_form_equations",
+ "gap": "The goal is to write an equation. The I Do and the Exit printed “= 21” and “= 35”, so students wrote only the left side.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, svg=(__import__('defs._g5_algebra',fromlist=['vstack']).vstack(OLD['svg'],'<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 74\" width=\"492\" height=\"74\" data-write=\"1\"><text x=\"6\" y=\"49\" font-size=\"36\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">Equation:</text><rect x=\"190\" y=\"4\" width=\"296\" height=\"66\" rx=\"5\" fill=\"white\" stroke=\"#1c1c1c\" stroke-width=\"3.5\"/></svg>',gap=18)).replace('<svg ','<svg data-write=\"1\" ',1), work=\"\")",
+   "fix": [],
+   "steps": {
+    "goal": "We find: an equation for the bar model.",
+    "steps": [
+     "The bottom bar has 3 equal parts. Each part is a.",
+     "a + a + a is 3 groups of a. We write 3a.",
+     "The parts and the whole are the same length. The whole is 21.",
+     "So the equation is 3a = 21."
+    ],
+    "why": "The parts of a bar make the whole. 3a means 3 × a.",
+    "say": [
+     "3 parts of a are 3a.",
+     "The whole is 21.",
+     "3a equals 21."
+    ],
+    "answer": "3a = 21.",
+    "pic": {
+     "fp": "exjh09",
+     "make": [
+      [
+       "Take a paper strip. Write 21 on it. This is the whole.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            21,
+            "21",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take another strip, the same length. Fold it into 3 equal parts. Write a on each part.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            21,
+            "21",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            7,
+            "a"
+           ],
+           [
+            7,
+            "a"
+           ],
+           [
+            7,
+            "a"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put it under the 21 strip. Point to each part and say: a, a, a. Then point to the whole.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            21,
+            "21",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            7,
+            "a"
+           ],
+           [
+            7,
+            "a"
+           ],
+           [
+            7,
+            "a"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            2,
+            "the same length as 21"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 bars. They are the same length. The top bar is 21.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          1,
+          488,
+          98
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the bottom bar. Each part is a. How many parts?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          97,
+          488,
+          98
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 3 equal parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          86,
+          118,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "t",
+          246,
+          118,
+          "2",
+          "r",
+          22
+         ],
+         [
+          "t",
+          406,
+          118,
+          "3",
+          "r",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Add the parts: a + a + a. The top bar tells us they make 21.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           86,
+           118,
+           "1",
+           "r",
+           22
+          ],
+          [
+           "t",
+           246,
+           118,
+           "2",
+           "r",
+           22
+          ],
+          [
+           "t",
+           406,
+           118,
+           "3",
+           "r",
+           22
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "a + a + a = 21"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write a + a + a the short way. Then write = 21.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 200
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "a + a + a = 21",
+          "3a = 21"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "boxes": [
+     "3a = 21"
+    ]
+   },
+   "show": {
+    "v": [],
+    "at": {
+     "4": "3a = 21"
+    }
+   }
+  },
+  "exit-0": {
+   "item": "dict(OLD, svg=(__import__('defs._g5_algebra',fromlist=['vstack']).vstack(OLD['svg'],'<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 74\" width=\"492\" height=\"74\" data-write=\"1\"><text x=\"6\" y=\"49\" font-size=\"36\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">Equation:</text><rect x=\"190\" y=\"4\" width=\"296\" height=\"66\" rx=\"5\" fill=\"white\" stroke=\"#1c1c1c\" stroke-width=\"3.5\"/></svg>',gap=18)).replace('<svg ','<svg data-write=\"1\" ',1), work=\"\")",
+   "fix": [],
+   "steps": {
+    "goal": "We find: the equation for the bar model.",
+    "steps": [
+     "Count the b parts: b + b + b + b + b. That is 5 × b.",
+     "The whole bar is 35. The 5 parts make the whole.",
+     "So the equation is 5b = 35."
+    ],
+    "why": "5 equal parts of b are as long as 35.",
+    "say": [
+     "5 parts of b is 5b.",
+     "The whole is 35.",
+     "5b = 35."
+    ],
+    "answer": "5b = 35",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        2,
+        97,
+        488,
+        97
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         1,
+         488,
+         97
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "[?] = 35",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:5b} = 35",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "5b = 35"
+    ]
+   },
+   "show": {
+    "v": [],
+    "at": {
+     "6": "5b = 35",
+     "7": "4m + 3 = 23"
+    }
+   },
+   "line": "Writes the whole equation: 5b = 35.",
+   "g3": {
+    "ask": "What equation does the bar model show?",
+    "right": "1: 5b = 35 · 2: 4m + 3 = 23",
+    "mistake": "Writes b + 5 = 35 for 1: adds 5 instead of writing 5 groups of b."
+   }
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"I think of a number, m. I multiply it by 4. I add 3. The answer is 23. Write the equation.\", svg='<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 492 84\" width=\"492\" height=\"84\" data-write=\"1\"><text x=\"6\" y=\"54\" font-size=\"36\" font-family=\"Andika,Lexend,sans-serif\" fill=\"#1c1c1c\">Equation:</text><rect x=\"190\" y=\"4\" width=\"296\" height=\"76\" rx=\"5\" fill=\"white\" stroke=\"#1c1c1c\" stroke-width=\"3.5\"/></svg>', work=\"\")",
+   "fix": [],
+   "steps": {
+    "goal": "We find: the equation for the number story.",
+    "steps": [
+     "Start with m. Multiply by 4, then add 3.",
+     "m × 4 is 4m. Write 4m.",
+     "Then add 3: 4m + 3. The answer in the story is 23.",
+     "So the equation is 4m + 3 = 23."
+    ],
+    "why": "We write each step of the story in order: × 4, then + 3.",
+    "say": [
+     "m times 4 is 4m.",
+     "Add 3.",
+     "4m + 3 = 23."
+    ],
+    "answer": "4m + 3 = 23",
+    "keep": [
+     {
+      "k": "mach",
+      "in": "m",
+      "ops": [
+       "× 4",
+       "+ 3"
+      ],
+      "out": "?",
+      "mid": [
+       "?"
+      ]
+     },
+     {
+      "k": "mach",
+      "in": "m",
+      "ops": [
+       "× 4",
+       "+ 3"
+      ],
+      "out": "?",
+      "mid": [
+       "4m"
+      ]
+     },
+     [
+      {
+       "k": "mach",
+       "in": "m",
+       "ops": [
+        "× 4",
+        "+ 3"
+       ],
+       "out": "23",
+       "mid": [
+        "4m"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4m + 3 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "mach",
+       "in": "m",
+       "ops": [
+        "× 4",
+        "+ 3"
+       ],
+       "out": "23",
+       "mid": [
+        "4m"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:4m + 3 = 23}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "4m + 3 = 23"
+    ]
+   },
+   "show": {
+    "v": [],
+    "at": {
+     "6": "5b = 35",
+     "7": "4m + 3 = 23"
+    }
+   },
+   "line": "Writes the whole equation: 4m + 3 = 23.",
+   "g3": {
+    "ask": "What equation does the bar model show?",
+    "right": "1: 5b = 35 · 2: 4m + 3 = 23",
+    "mistake": "Writes b + 5 = 35 for 1: adds 5 instead of writing 5 groups of b."
+   }
+  }
+ }
+}

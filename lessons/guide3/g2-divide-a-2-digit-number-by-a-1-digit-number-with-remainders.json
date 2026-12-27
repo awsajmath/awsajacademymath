@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is 26 ÷ 4?",
+   "ask": "Can 5 be left when we make groups of 5?",
    "look_for": {
-    "right": "1: 6 r 2 · 2: No. 5 makes 1 more group. 23 ÷ 5 = 4 r 3.",
-    "mistake": "Writing 6 with no remainder."
+    "right": "1: 6 r 2 · 2: No. 5 makes 1 more group. 19 ÷ 5 = 3 r 4.",
+    "mistake": "1: writes 6 with no remainder."
    }
   },
   {

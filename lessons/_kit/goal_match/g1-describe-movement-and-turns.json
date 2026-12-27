@@ -1,0 +1,231 @@
+{
+ "id": "G1_Describe_movement_and_turns",
+ "module": "g1_describe_movement_and_turns",
+ "gap": "The goal is to describe a route. The Exit asked only which way a left turn goes.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Trace the route. Complete the route to the tree.\", svg=\"\", work=vis(W(route(4,2,(0,0,\"right\"),[(1,0),(2,0),(3,0),(3,1)],{(3,1):\"tree\"},s=66)))+AN(fr(\"<span style='white-space:nowrap'>Move {B} squares.</span> <span style='white-space:nowrap'>\"+pick(\"left\",\"right\")+\" turn.</span> <span style='white-space:nowrap'>Move {B} square.</span>\"),\"3\",\"1\"), a=\"3 squares forward, turn right, 1 square forward\")",
+   "g": {
+    "intro": "In this problem we describe the route to the tree.",
+    "teach": "Count the squares it moves, not the start square. At the corner, say left or right.",
+    "how": [
+     "The arrow faces right. Count to the corner: 3.",
+     "At the corner it goes down: a right turn.",
+     "Count to the tree: 1."
+    ],
+    "say": "Move [3] squares forward. | *Turn* [right]. / Move [1] square forward.",
+    "tier": "First task: trace the route with a finger. Say each square.",
+    "watch": "Writing 4 (counts the start square). Response: “The start is 0. The first move is 1.”",
+    "concrete": [
+     "Make the grid on the floor. Stand at the start.",
+     "Walk 3 squares. Turn right.",
+     "Walk 1 square to the tree."
+    ],
+    "visual": [
+     "Write 1, 2, 3 in the squares to the corner.",
+     "Draw an arrow at the corner.",
+     "Write 1 in the square of the tree."
+    ],
+    "words": "Which way do you face? How many squares? Now which way do you turn?",
+    "best": [
+     {
+      "k": "turns",
+      "job": "walk",
+      "cols": 4,
+      "rows": 2,
+      "at": [
+       0,
+       1
+      ],
+      "face": "right",
+      "moves": [
+       "F3",
+       "R",
+       "F1"
+      ],
+      "goal": [
+       3,
+       0,
+       "tree"
+      ],
+      "ask": "route"
+     },
+     {
+      "k": "gridmap",
+      "cols": 4,
+      "rows": 2,
+      "start": [
+       0,
+       1
+      ],
+      "face": "right",
+      "mode": "turns",
+      "char": "arrow",
+      "goal": [
+       3,
+       0
+      ],
+      "route": "3 forward, turn right, 1 forward"
+     },
+     {
+      "k": "turns",
+      "start": "right",
+      "turn": "quarter",
+      "dir": "clockwise",
+      "end": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many squares to the corner?",
+    "right": "3 squares, right turn, 1 square",
+    "mistake": "Writes 4: counts the start square."
+   },
+   "steps": {
+    "goal": "We find: the route to the tree.",
+    "steps": [
+     "The arrow faces right. Count the squares to the corner: 1, 2, 3.",
+     "At the corner, turn right. Now face down.",
+     "Count the squares to the tree: 1.",
+     "So move 3 squares, turn right, then move 1 square."
+    ],
+    "why": "Forward is the way you face. A turn changes the way you face.",
+    "say": [
+     "Move 3 squares forward.",
+     "Turn right.",
+     "Move 1 square forward."
+    ],
+    "answer": "Move 3 squares forward, turn right, move 1 square forward.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        105,
+        24,
+        "1",
+        "b",
+        24
+       ],
+       [
+        "t",
+        171,
+        24,
+        "2",
+        "b",
+        24
+       ],
+       [
+        "t",
+        237,
+        24,
+        "3",
+        "b",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         206,
+         8,
+         62,
+         62
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "turn",
+         90,
+         90,
+         "turn right"
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        259,
+        105,
+        "1",
+        "b",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         105,
+         24,
+         "1",
+         "b",
+         24
+        ],
+        [
+         "t",
+         171,
+         24,
+         "2",
+         "b",
+         24
+        ],
+        [
+         "t",
+         237,
+         24,
+         "3",
+         "b",
+         24
+        ],
+        [
+         "t",
+         259,
+         105,
+         "1",
+         "b",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "3 squares, turn right, 1 square",
+         "b",
+         26
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts 3 squares, turns right, counts 1 square.",
+   "materials": "1 counter, squared paper",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

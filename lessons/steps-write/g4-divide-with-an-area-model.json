@@ -148,22 +148,22 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["92 = 80 + ?"]}]], "write": [{"k": "eq", "rows": ["92 = 80 + ?"]}, {"k": "eq", "rows": ["92 = 80 + 12"]}, {"k": "eq", "rows": ["92 = 80 + 12"]}, {"k": "eq", "rows": ["92 = 80 + 12", "92 = 40 + 52", "92 = 60 + 32"]}]}
  },
  "exit-0": {
-  "goal": "We find: 72 ÷ 3 = ?",
+  "goal": "We find: 87 ÷ 3 = ?",
   "steps": [
-   "Write 3 on the side and 72 inside.",
-   "Tens of 3: count in 30s: 30, 60. Take 60 away. 12 is left.",
-   "Count in 3s to 12: 3, 6, 9, 12. Nothing is left.",
-   "So 20 + 4 = 24. 72 ÷ 3 = 24."
+   "Write 3 on the side and 87 inside.",
+   "Tens of 3: count in 30s: 30, 60. Take 60 away. 27 is left.",
+   "3 × 9 = 27. Take 27 away. Nothing is left.",
+   "So 20 + 9 = 29. 87 ÷ 3 = 29."
   ],
   "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
   "say": [
    "Take away big groups of 3.",
    "Add the parts on top.",
-   "72 ÷ 3 = 24."
+   "87 ÷ 3 = 29."
   ],
-  "answer": "72 ÷ 3 = 24.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "area", "w": [24], "h": [3], "wl": ["?"], "cells": [["72"]]}, [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "?"], "cells": [["60", "?"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "72 − 60 = 12", 34], ["eq", "12 − 12 = 0", 34]]}], [{"k": "area", "w": [20, 4], "h": [3], "wl": ["20", "4"], "cells": [["60", "12"]]}, {"k": "gk", "p": [["eq", "20 + 4 = {b:24}", 36], ["eq", "72 ÷ 3 = {b:24}", 36]]}]]
+  "answer": "87 ÷ 3 = 29.",
+  "keep": [{"k": "area", "w": [29], "h": [3], "wl": ["?"], "cells": [["87"]]}, [{"k": "area", "w": [20, 9], "h": [3], "wl": ["20", "?"], "cells": [["60", "?"]]}, {"k": "gk", "p": [["eq", "87 − 60 = 27", 34]]}], [{"k": "area", "w": [20, 9], "h": [3], "wl": ["20", "9"], "cells": [["60", "27"]]}, {"k": "gk", "p": [["eq", "87 − 60 = 27", 34], ["eq", "27 − 27 = 0", 34]]}], [{"k": "area", "w": [20, 9], "h": [3], "wl": ["20", "9"], "cells": [["60", "27"]]}, {"k": "gk", "p": [["eq", "20 + 9 = {b:29}", 36], ["eq", "87 ÷ 3 = {b:29}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: 345 ÷ 5 = ?",

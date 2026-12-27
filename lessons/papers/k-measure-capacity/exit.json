@@ -21,25 +21,25 @@
   {
    "id": "K_Measure_capacity-exit-1",
    "n": 1,
-   "prompt": "2 cups fill 1 glass. How many cups fill 2 glasses?",
+   "prompt": "Count the full cups that fill the pot.",
    "kind": "number",
-   "answer_line": "___ cups",
-   "read_aloud": "Say: \"2 cups fill 1 glass. How many cups fill 2 glasses?\" Point to the picture.",
+   "answer_line": "⟦8⟧ cups fill the pot.",
+   "read_aloud": "Say: \"Count the full cups that fill the pot.\" Point to the picture.",
    "ccss": "K.MD.A.1, K.MD.A.2 (readiness)",
    "source_lesson": {
     "title": "Measure capacity",
     "url": "lessons/k-measure-capacity/",
     "problem": "Exit 1"
    },
-   "answer": "4",
-   "answer_full": "4",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 325.0 166.0\" width=\"325.0\" height=\"166.0\"><g transform=\"translate(0,0.0)\"><rect x=\"12\" y=\"16.0\" width=\"41.0\" height=\"134.5\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,152.5 L55.0,152.5 L55.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><text x=\"99.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><g transform=\"translate(131.0,90.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(226.0,90.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g></svg>",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> cups</p>",
+   "answer": "8",
+   "answer_full": "8",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 693.0 154.0\" width=\"693.0\" height=\"154.0\"><g transform=\"translate(0,48.0)\"><rect x=\"12\" y=\"16.0\" width=\"108.5\" height=\"74.5\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,92.5 L122.5,92.5 L122.5,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><line x1=\"4\" y1=\"22\" x2=\"10\" y2=\"22\" stroke=\"#222\" stroke-width=\"6\"/><line x1=\"122.5\" y1=\"22\" x2=\"138.5\" y2=\"22\" stroke=\"#222\" stroke-width=\"6\"/></g><text x=\"182.0\" y=\"88.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><g transform=\"translate(214.0,4.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(309.0,4.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(404.0,4.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(499.0,4.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(594.0,4.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(214.0,78.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(309.0,78.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g><g transform=\"translate(404.0,78.0)\"><rect x=\"12\" y=\"16.0\" width=\"44.0\" height=\"40.0\" fill=\"#8cc8f0\" data-cell=\"0\"/><path d=\"M10,10 L10,58.0 L58.0,58.0 L58.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/><path d=\"M58.0,22.0 Q77.2,22.0 74.8,34.0 Q72.4,44.6 58.0,43.6\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></g></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"8\"></span> cups fill the pot.</p>",
    "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we fill 2 glasses.",
-    "ell": "Read it aloud.",
-    "tier2": "Read aloud; allow counters."
+    "introduce": "In this problem we count the cups that fill a pot.",
+    "ell": "Students say: “Each cup is *full*. | [8] cups / fill the pot.”",
+    "tier2": "First task: count the 5 cups in the top row."
    }
   },
   {

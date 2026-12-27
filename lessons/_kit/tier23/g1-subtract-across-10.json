@@ -29,6 +29,7 @@
   "9bfe0a5bfb": "Give the first step: the jump 17 − 7 = 10 is drawn. Student jumps back 2 more.",
   "ffc7ec59d4": "Choice of 2: is the answer more or less than 12? Then do 12 − 2 = 10 together.",
   "2098e1882e": "Give the first number. The student finds the rest, then tries a different first number.",
-  "d50c54f28e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "d50c54f28e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "af177ba69f": "Give the split: 7 is 2 and 5. Then draw the 2 jumps."
  }
 }

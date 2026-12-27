@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Look at the line on each scale.",
-   "ask": "Which scale is balanced?",
+   "say": "I add 1 cube at a time.",
+   "ask": "Is it balanced yet? How do you know?",
    "look_for": {
-    "right": "The second scale is balanced; the first tips.",
-    "mistake": "Calls the tipped scale balanced."
+    "right": "With 4 cubes. The line is flat.",
+    "mistake": "Stops when the scale still tips."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Count the cubes on the scale.",
-   "ask": "How many cubes?",
+   "say": "Find the scale that is balanced.",
+   "ask": "Which one is balanced? How many cubes?",
    "look_for": {
-    "right": "3: The mass of the plum is 3 cubes.",
-    "mistake": "Circles 2 or 4: touches a cube twice or misses one."
+    "right": "The scale on the right. 3 cubes.",
+    "mistake": "Circles the scale that tips."
    }
   },
   {

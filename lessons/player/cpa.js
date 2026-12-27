@@ -288,9 +288,9 @@
     if (!ask && SS._picTexts) st.picTx = SS._picTexts(host);
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
     const big = box.querySelector('.ps-big');
-    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${esc((ask ? ask.text : x.text).replace(/\u00a0(?=\d{1,3},\d{3})|(?<=,\d{3})\u00a0/g, ' '))}</span></div>`;   // long numbers may wrap: "from 420,000 to 430,000" ran out of the card
+    big.innerHTML = `<div class="ps-note ps-now cpa-${x.stage}"><span class="ps-n">${i + 1}</span><span class="ps-w">${tagH(x.stage)} ${frs(esc((ask ? ask.text : x.text).replace(/\u00a0(?=\d{1,3},\d{3})|(?<=,\d{3})\u00a0/g, ' ')))}</span></div>`;   // long numbers may wrap: "from 420,000 to 430,000" ran out of the card
     const prev = box.querySelector('.ps-prev'), from = Math.max(0, i - 3);
-    if (prev) prev.innerHTML = L2.slice(from, i).map((y, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${esc(y.text)}</li>`).join('');
+    if (prev) prev.innerHTML = L2.slice(from, i).map((y, j) => `<li><span class="ps-pn">${from + j + 1}</span> ${frs(esc(y.text))}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(i, N);
     const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === i ? 'ps-on' : ''}"></i>`).join('');
     box.querySelectorAll('.ps-back').forEach(b => { b.disabled = i === 0; });
@@ -467,7 +467,7 @@
     const h = [...d.querySelectorAll('h4')].find(x => /^\s*ELL/i.test(x.textContent)), n = h && h.nextElementSibling, q = n ? SS.sayOf(n.textContent) : '';
     if (!q || /_{2,}/.test(q)) return null;
     return q.split(/\s*\|\s*/).filter(Boolean).map(x => ({ t: x.replace(/[*[\]]/g, '').replace(/\s+\/\s+/g, ' ').trim(),
-      h: SS.sayHtml(x, true).replace(/<span class="st-n">(\d{1,3})<\/span>\/<span class="st-n">(\d{1,4})<\/span>/g, '<span class="st-n">$1/$2</span>')   // 3/4 is one number: it is drawn as a fraction
+      h: SS.sayHtml(x, true)   // its fractions come stacked
         .split('<span class="st-cut"></span>').map(c => `<span class="cpa-ch">${c}</span>`).join('<span class="st-cut"></span>') }));   // an echo chunk stays on one line
   }
   function sayOf(st) {
@@ -495,7 +495,7 @@
     (function step() { if (!note.isConnected || n++ > 8 || room()) return; note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .9) + 'px'; requestAnimationFrame(step); })();
   }
   // the reason (steps-write "why"), the last line of the walk: students see it, one short line (it was only in the Guide)
-  const frs = h => h.replace(/(^|[^\d\/.,])(\d{1,3})\/(\d{1,4})(?![\d\/])/g, '$1<span class="ps-fr"><span class="ps-fn">$2</span><span class="ps-fd">$3</span></span>');
+  const frs = h => h.replace(/(^|[^\d\/.,])(\d{1,3})\/(\d{1,4})(?![\d\/])/g, '$1<span class="ps-fr"><span class="ps-fn">$2</span><span class="ps-fd">$3</span></span>').replace(/(\d+) (<span class="ps-fr"><span class="ps-fn">\d+<\/span><span class="ps-fd">\d+<\/span><\/span>)/g, '<span class="st-mx">$1 $2</span>');
   function whyH(st) { let w = txt(String((st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
     return `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
   function paintKnow(st, show) {
@@ -509,7 +509,7 @@
       + (say.length ? `<span class="cpa-echo-h">Class echo</span>${html.map(x => `<span class="cpa-echo">${frs(x)}</span>`).join('')}` : '')
       + (ans ? `<span class="cpa-ans">${frs(esc(ans))}</span>` : '') + whyH(st) + `</span></div>`;
     const prev = box.querySelector('.ps-prev'), steps = (st.data.src.steps || []).map(x => txt(String(x.text || ''))), from = Math.max(0, M - 3);
-    if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${esc(y)}</li>`).join('');
+    if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${frs(esc(y))}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(N - 1, N);
     const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === N - 1 ? 'ps-on' : ''}"></i>`).join('');
     box.querySelectorAll('.ps-back').forEach(b => { b.disabled = false; });

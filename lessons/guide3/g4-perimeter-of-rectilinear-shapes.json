@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the perimeter?",
+   "ask": "How long is a? What is the perimeter?",
    "look_for": {
-    "right": "30 cm",
-    "mistake": "Writes 27: misses a side."
+    "right": "a = 8 cm · Perimeter = 32 cm",
+    "mistake": "Writes 24 cm: leaves out side a."
    }
   },
   {

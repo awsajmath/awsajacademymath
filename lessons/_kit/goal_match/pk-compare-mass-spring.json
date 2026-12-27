@@ -1,0 +1,220 @@
+{
+ "id": "PK_Compare_mass_spring",
+ "module": "pk_compare_mass_spring",
+ "gap": "The Exit and both easy You Do problems asked only for heavier. The goal is heavier and lighter.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-1"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Circle the lighter object. Which is heavier?\", svg=_w(scale(\"ball\", \"brick\", \"right\", s=110)), a=\"the ball is circled. “The brick is heavier.”\")",
+   "g": {
+    "intro": "In this problem we find the lighter object and the heavier object.",
+    "teach": "The side that goes up is lighter. The side that goes down is heavier.",
+    "how": [
+     "Look at the 2 sides of the scale.",
+     "The ball side is up. Circle the ball.",
+     "Say: “The brick is heavier.”"
+    ],
+    "say": "The *up* side / is lighter: [the ball]. | The *down* side / is heavier: [the brick].",
+    "tier": "Hold a ball and a brick. Which hand goes down?",
+    "watch": "Circling the brick. Response: “Lighter goes up. Which side is up?”",
+    "concrete": [
+     "Put a ball and a brick on a balance scale.",
+     "Watch: which side goes up? Which goes down?"
+    ],
+    "visual": [
+     "Draw an arrow up on the ball side.",
+     "Draw an arrow down on the brick side."
+    ],
+    "words": "Which side is up? Which side is down?",
+    "best": [
+     {
+      "k": "scale",
+      "mode": "balance",
+      "left": [
+       "ball"
+      ],
+      "right": [
+       "cube",
+       "cube",
+       "cube",
+       "cube"
+      ],
+      "label": "Balance: ball and brick"
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "ball",
+       "brick"
+      ],
+      "groups": [
+       "heavier",
+       "lighter"
+      ],
+      "answers": [
+       "lighter",
+       "heavier"
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 2,
+      "b": 2,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "work": {
+       "do": "join",
+       "left": [
+        "ball",
+        "brick"
+       ],
+       "right": [
+        "word lighter",
+        "word heavier"
+       ],
+       "to": [
+        0,
+        1
+       ],
+       "ask": "Think of the 2 sides of a scale. Down is heavier. Up is lighter.",
+       "why": [
+        "The ball: this side goes up. That is lighter.",
+        "The brick: this side goes down. That is heavier."
+       ],
+       "wh": "The heavier side goes down.",
+       "echo": "The ball is <b>lighter</b>.",
+       "eq": "ball, lighter"
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Look at the balance scale.",
+    "ask": "Which is lighter? Which is heavier?",
+    "right": "The ball is circled. “The brick is heavier.”",
+    "mistake": "Circles the brick: mixes up lighter and heavier."
+   },
+   "steps": {
+    "goal": "We find: which one is lighter and which one is heavier.",
+    "steps": [
+     "Look at the ball and the brick.",
+     "Which side is up? That is lighter.",
+     "The ball is lighter. Circle it.",
+     "So the brick is heavier. It is down."
+    ],
+    "why": "The lighter side goes up. The heavier side goes down.",
+    "say": [
+     "The ball is up: lighter.",
+     "The brick is down: heavier."
+    ],
+    "answer": "The ball is lighter. The brick is heavier.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "crop": [
+       -8,
+       -8,
+       412,
+       280
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        28,
+        170,
+        28,
+        110,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       412,
+       280
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "arrow",
+        28,
+        170,
+        28,
+        110,
+        "r"
+       ],
+       [
+        "ring",
+        38,
+        62,
+        101,
+        101,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       412,
+       280
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        38,
+        62,
+        101,
+        101,
+        "b"
+       ],
+       [
+        "arrow",
+        378,
+        130,
+        378,
+        190,
+        "r"
+       ]
+      ],
+      "crop": [
+       -8,
+       -8,
+       412,
+       280
+      ]
+     }
+    ]
+   },
+   "materials": "1 balance scale, 1 ball, 1 brick",
+   "draw": [
+    [
+     "ring",
+     38,
+     62,
+     101,
+     101,
+     "r"
+    ]
+   ],
+   "line": "Circles the ball and says the brick is heavier."
+  }
+ }
+}

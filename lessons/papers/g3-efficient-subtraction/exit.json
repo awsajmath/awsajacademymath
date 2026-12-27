@@ -36,9 +36,9 @@
    "work": "<p class=\"big\">2,907 − 1,999 = <span class=\"box\"></span></p>",
    "boxes": 3,
    "teacher": {
-    "introduce": "In this problem we work out 2,907 − 1,999.",
-    "ell": "Read the problem aloud once.",
-    "tier2": "Allow a blank number line."
+    "introduce": "In this problem we subtract 1,999 in a quick way.",
+    "ell": "Students say: “1,999 is 1 less / than *2,000*. / I add 1 back. | 2,907 − 2,000 = [907]. / 907 + 1 = [908].”",
+    "tier2": "Do 2,907 − 2,000 first. Then add 1."
    }
   },
   {

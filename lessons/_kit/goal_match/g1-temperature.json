@@ -1,0 +1,266 @@
+{
+ "id": "G1_Temperature",
+ "module": "g1_temperature",
+ "gap": "We Do 4 asked how warm it is after a change. That is not the goal and no I Do shows it. Now it is the same kind of question as the Exit.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(wide=True, prompt=\"Read the thermometer.\", svg=hthermo(30, 2, 10, value=22), work=big(\"1 mark = {B}\") + big(\"{B} °C\"), a=\"2 · 22 °C\")",
+   "g": {
+    "intro": "In this problem we find what 1 mark is worth. Then we read the thermometer.",
+    "teach": "5 jumps from 0 to 10, so each mark is 2. The red line is 1 mark after 20: 22 °C.",
+    "how": [
+     "Count the jumps from 0 to 10: 5 jumps.",
+     "2, 4, 6, 8, 10. Each mark is 2.",
+     "Start at 20. Count on 1 mark: 22."
+    ],
+    "say": "0 to 10 is 5 jumps. / Each mark is [2]. | I start at *20*. / It is [22] °C.",
+    "tier": "Count in 2s from 0 to 10 first. Then from 20 to 30.",
+    "watch": "Writing 21. Response: “What is each mark worth?”",
+    "concrete": [
+     "Lay a paper number line 0 to 30 by the thermometer.",
+     "Count the jumps from 0 to 10: 5 jumps of 2.",
+     "Run a finger to the end of the red line."
+    ],
+    "visual": [
+     "Draw a number line 0 to 30 with the same marks.",
+     "Jump in 2s from 20 to the end of the red line."
+    ],
+    "words": "Each mark is worth 2. The temperature is 22 °C.",
+    "best": [
+     {
+      "k": "thermometer",
+      "min": 0,
+      "max": 30,
+      "step": 2,
+      "unit": "°C",
+      "value": 22
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 30,
+      "step": 2,
+      "labels": [
+       0,
+       10,
+       20,
+       30
+      ],
+      "marks": [
+       {
+        "at": 22,
+        "show": "?",
+        "answer": 22
+       }
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 2,
+      "ask": [
+       1
+      ],
+      "answer": 22,
+      "from": 20
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I find what 1 mark is worth. Then I read.",
+    "ask": "How many jumps from 0 to 10?",
+    "right": "1 mark = 2; 22 °C",
+    "mistake": "Writes 21 °C: counts the mark after 20 as 1."
+   },
+   "steps": {
+    "goal": "We find: what 1 mark is worth, then the temperature.",
+    "steps": [
+     "Look from 0 to 10. There are 5 jumps.",
+     "2, 4, 6, 8, 10. Each jump is 2. 1 mark = 2.",
+     "The red line stops 1 mark after 20.",
+     "So 20 + 2 = 22. It is 22 °C."
+    ],
+    "why": "5 equal jumps make 10, so each jump is 2.",
+    "say": [
+     "1 mark is 2.",
+     "I start at 20.",
+     "1 mark more is 22.",
+     "It is 22 °C."
+    ],
+    "answer": "1 mark = 2. It is 22 °C.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        30,
+        2,
+        {
+         "l": [
+          0,
+          10,
+          20,
+          30
+         ],
+         "j": [
+          [
+           0,
+           2,
+           "1"
+          ],
+          [
+           2,
+           4,
+           "2"
+          ],
+          [
+           4,
+           6,
+           "3"
+          ],
+          [
+           6,
+           8,
+           "4"
+          ],
+          [
+           8,
+           10,
+           "5"
+          ]
+         ],
+         "m": {}
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        30,
+        2,
+        {
+         "l": [
+          0,
+          10,
+          20,
+          30
+         ],
+         "j": [
+          [
+           0,
+           2,
+           "+2"
+          ],
+          [
+           2,
+           4,
+           "+2"
+          ],
+          [
+           4,
+           6,
+           "+2"
+          ],
+          [
+           6,
+           8,
+           "+2"
+          ],
+          [
+           8,
+           10,
+           "+2"
+          ]
+         ],
+         "m": {}
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        30,
+        2,
+        {
+         "l": [
+          0,
+          10,
+          20,
+          30
+         ],
+         "j": [
+          [
+           20,
+           22,
+           "+2"
+          ]
+         ],
+         "m": {
+          "20": "r",
+          "22": "?"
+         }
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         30,
+         2,
+         {
+          "l": [
+           0,
+           10,
+           20,
+           30
+          ],
+          "j": [
+           [
+            20,
+            22,
+            "+2",
+            0
+           ]
+          ],
+          "m": {
+           "20": "r"
+          }
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "20 + 2 = {b:22} °C",
+         40
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 paper number line 0 to 30"
+  }
+ }
+}

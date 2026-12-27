@@ -21,24 +21,25 @@
   {
    "id": "K_Build_and_draw_shapes-exit-1",
    "n": 1,
-   "prompt": "1. Count the sides. 2. Circle the shape.",
-   "kind": "text",
-   "answer_line": "___ sides\ntriangle square",
-   "read_aloud": "Say: \"1. Count the sides. 2. Circle the shape.\" Point to the picture.",
+   "prompt": "Count the sides. Draw the same shape. Use the dots.",
+   "kind": "number",
+   "answer_line": "___ sides",
+   "read_aloud": "Say: \"Count the sides. Draw the same shape. Use the dots.\" Point to the picture.",
    "ccss": "K.G.B.5",
    "source_lesson": {
     "title": "Build and draw shapes",
     "url": "lessons/k-build-and-draw-shapes/",
     "problem": "Exit 1"
    },
-   "answer": "4 sticks · square",
-   "answer_full": "4 sticks · square",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 164 164\" width=\"164\" height=\"164\"><line x1=\"22.0\" y1=\"22.0\" x2=\"142.0\" y2=\"22.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"22.0\" y1=\"22.0\" x2=\"142.0\" y2=\"22.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"22.0\" x2=\"142.0\" y2=\"142.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"22.0\" x2=\"142.0\" y2=\"142.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"142.0\" x2=\"22.0\" y2=\"142.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"142.0\" y1=\"142.0\" x2=\"22.0\" y2=\"142.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"22.0\" y1=\"142.0\" x2=\"22.0\" y2=\"22.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"22.0\" y1=\"142.0\" x2=\"22.0\" y2=\"22.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"22.0\" cy=\"22.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"142.0\" cy=\"22.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"142.0\" cy=\"142.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"22.0\" cy=\"142.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
-   "work": "<p class=\"frame\"><span class=\"box sm\"></span> sides</p><p class=\"choices\"><span class=\"ch\">triangle</span><span class=\"ch\">square</span></p>",
+   "answer": "4 sides · a rectangle on the dots",
+   "answer_full": "4 sides · a rectangle on the dots",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 472 188\" width=\"472\" height=\"188\"><g transform=\"translate(0.0,22.0)\"><line x1=\"22.0\" y1=\"22.0\" x2=\"172.0\" y2=\"22.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"22.0\" y1=\"22.0\" x2=\"172.0\" y2=\"22.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"22.0\" x2=\"172.0\" y2=\"122.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"22.0\" x2=\"172.0\" y2=\"122.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"122.0\" x2=\"22.0\" y2=\"122.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"172.0\" y1=\"122.0\" x2=\"22.0\" y2=\"122.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"22.0\" y1=\"122.0\" x2=\"22.0\" y2=\"22.0\" stroke=\"#c98a3d\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"22.0\" y1=\"122.0\" x2=\"22.0\" y2=\"22.0\" stroke=\"#e7b877\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"22.0\" cy=\"22.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"172.0\" cy=\"22.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"172.0\" cy=\"122.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"22.0\" cy=\"122.0\" r=\"11\" fill=\"#f28c28\" stroke=\"#222\" stroke-width=\"2\"/></g><g transform=\"translate(244.0,0.0)\"><circle cx=\"14\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"14\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"14\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"14\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"14\" cy=\"174\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"54\" cy=\"174\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"94\" cy=\"174\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"134\" cy=\"174\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"174\" cy=\"174\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"14\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"54\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"94\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"134\" r=\"3.6\" fill=\"#56616c\"/><circle cx=\"214\" cy=\"174\" r=\"3.6\" fill=\"#56616c\"/></g></svg>",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span> sides</p>",
+   "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we count the sticks and name the shape.",
-    "ell": "Read the prompt aloud.",
-    "tier2": "Allow a counter on each stick."
+    "introduce": "In this problem we count the sides. Then we draw the same shape.",
+    "ell": "Students say: “Each stick / is 1 *side*. | It has [4] sides. / I draw [4] sides.”",
+    "tier2": "Draw over a dashed rectangle first."
    }
   },
   {

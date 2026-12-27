@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Write one part for each digit.",
-   "ask": "What is 0.25 in expanded form?",
+   "say": "Name the place of each digit. Each digit times its place.",
+   "ask": "Which place is the 4 in?",
    "look_for": {
-    "right": "0.2 + 0.05",
-    "mistake": "Writes 0.2 + 0.5: puts the 5 in the tenths."
+    "right": "6, 4, 8",
+    "mistake": "Writes 0.6, 0.04 and 0.008 in the boxes: the fraction already names the place."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 0.637 in word form?",
    "look_for": {
-    "right": "1: 7 tenths · 2: 0.2 + 0.05 · 3: 637 thousandths · 4: Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
+    "right": "1: 7 tenths · 2: 3 × 1 + 6 × 1/10 + 4 × 1/100 + 8 × 1/1000 · 3: 637 thousandths · 4: Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
     "mistake": "Says 637 hundredths for 2: names the wrong last place."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 5.093 in expanded form?",
+   "ask": "Which place is the last digit in?",
    "look_for": {
-    "right": "5 × 1 + 9 × 1/100 + 3 × 1/1,000 (0 tenths)",
-    "mistake": "Writing 9 × 1/10 and missing the 0 tenths."
+    "right": "0, 9, 3 · 5 and 93 thousandths",
+    "mistake": "Writes 9 × 1/10: misses the 0 tenths."
    }
   },
   {

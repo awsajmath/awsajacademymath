@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's finish a square.",
-   "ask": "Where does the last side go?",
+   "say": "Let's draw a square on dot paper.",
+   "ask": "Can you draw a square?",
    "look_for": {
-    "right": "a line along the dashed side",
-    "mistake": "Draws a curved line, not a straight side."
+    "right": "any square, for example 3 dots by 3 dots",
+    "mistake": "Draws long and short sides: makes a rectangle."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Let's draw a square on dot paper.",
-   "ask": "Can you draw a square?",
+   "say": "Let's finish a square.",
+   "ask": "Where does the last side go?",
    "look_for": {
-    "right": "any square, for example 3 dots by 3 dots",
-    "mistake": "Draws long and short sides: makes a rectangle."
+    "right": "a line along the dashed side",
+    "mistake": "Draws a curved line, not a straight side."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today.",
-   "ask": "What shape is it?",
+   "ask": "How many sides? Can you draw it?",
    "look_for": {
-    "right": "4 sticks · square",
-    "mistake": "Writes 8 (sticks and balls)."
+    "right": "4 sides · a rectangle on the dots",
+    "mistake": "Draws a square: does not see long and short sides."
    }
   },
   {

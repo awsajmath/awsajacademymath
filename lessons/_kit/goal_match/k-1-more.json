@@ -1,0 +1,162 @@
+{
+ "id": "K_1_more",
+ "module": "k_1_more",
+ "gap": "We Do 5 asked for the number before (1 less). The goal is 1 more, and no I Do shows 1 less.",
+ "new": {
+  "wedo-4": {
+   "item": "dict(prompt=\"Use the track. Find 1 more than 1.\", svg=TRK([0, 1, 2, 3, 4], ring=(1,)), work=AN(fr(\"1 more than 1 is {B}.\"), \"2\"), a=\"1 more than 1 is 2.\", notes=\"Finger on 1. Jump 1 box to the right: 2.\")",
+   "g": {
+    "intro": "In this problem we use the track to find 1 more than 1.",
+    "teach": "1 more is the next number on the track. After 1 comes 2.",
+    "how": [
+     "Put a finger on 1.",
+     "Jump 1 box to the right.",
+     "Write 2."
+    ],
+    "say": "I jump *1 box* right. | 1 more than 1 / is [2].",
+    "tier": "Show 1 finger. Show 1 more. Count: 1, 2.",
+    "watch": "Writing 0 (goes left). Response: “More: the numbers get bigger.”",
+    "concrete": [
+     "Put 1 counter on a ten frame.",
+     "Put 1 more counter.",
+     "Count: 1, 2."
+    ],
+    "visual": [
+     "Find 1 on the track.",
+     "Draw 1 jump to the right.",
+     "Read the number: 2."
+    ],
+    "words": "Start on 1. Jump 1 box. Where do I land?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 4,
+      "hide": [
+       2
+      ],
+      "marker": 1
+     },
+     {
+      "k": "cube",
+      "towers": [
+       1,
+       2
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Finger on 1. Jump 1 box.",
+    "ask": "What is 1 more than 1?",
+    "right": "2",
+    "mistake": "Writes 0: goes left."
+   },
+   "steps": {
+    "goal": "We find: 1 more than 1.",
+    "steps": [
+     "Find 1 on the track.",
+     "Jump 1 box to the right.",
+     "So 1 more than 1 is 2."
+    ],
+    "why": "The next number on the track is 1 more.",
+    "say": [
+     "I jump 1 box right.",
+     "1 more than 1 is 2."
+    ],
+    "answer": "1 more than 1 is 2.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "0",
+         "1",
+         "2",
+         "3",
+         "4"
+        ],
+        {
+         "now": 1,
+         "per": 5
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "0",
+         "1",
+         "2",
+         "3",
+         "4"
+        ],
+        {
+         "now": 1,
+         "per": 5
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          1,
+          "r"
+         ],
+         [
+          1,
+          "y"
+         ]
+        ]
+       ],
+       [
+        "eq",
+        "1 and 1 more",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "0",
+         "1",
+         "2",
+         "3",
+         "4"
+        ],
+        {
+         "now": 2,
+         "per": 5
+        }
+       ],
+       [
+        "eq",
+        "1 more than 1 is {b:2}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "1 number track, 2 counters"
+  }
+ }
+}

@@ -195,22 +195,26 @@
   "answer": "The angle is acute."
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "Is the angle bigger or smaller than the paper corner?"},
-  "goal": "We decide: the name of the angle between the hands at 10 o'clock.",
+  "asks": {"n": 4, "1": "What do we call an angle smaller than a right angle?"},
+  "goal": "We decide: acute or obtuse for each clock.",
   "steps": [
-   "Put a paper corner at the middle of the clock, one side on the minute hand.",
-   "The hour hand is inside the paper corner. The angle is smaller.",
-   "So the angle is acute. Circle acute."
+   "A: put a paper corner on the hands. The hour hand is inside. Smaller.",
+   "Smaller than a right angle is acute.",
+   "B: put a paper corner on the hands. The hour hand is outside. Greater.",
+   "So A is acute and B is obtuse."
   ],
-  "why": "The angle between the hands is smaller than a square corner.",
+  "why": "Acute is smaller than a square corner. Obtuse is greater.",
   "say": [
-   "Check with a paper corner.",
-   "It is smaller than a right angle.",
-   "It is acute."
+   "Smaller: acute.",
+   "Greater: obtuse."
   ],
-  "answer": "The angle is acute.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card.",
-  "keep": [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"]]}, {"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]]}, [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]], "h": 300}, {"k": "gk", "p": [["opt", [["acute", "now"], "obtuse"], {"per": 4}]]}]]
+  "answer": "A is acute. B is obtuse.",
+  "boxes": [
+   "acute",
+   "obtuse"
+  ],
+  "keep": [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]]}, [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"]], "h": 230}, {"k": "gk", "p": [["t", "A: acute", "b", 28]]}], {"k": "own", "marks": [["path", "M360,100 V30 H430 V100 Z", "g"], ["path", "M360,62 A38,38 0 0 1 379,132.9", "r"]]}, [{"k": "own", "marks": [["path", "M100,100 V30 H30 V100 Z", "g"], ["path", "M100,62 A38,38 0 0 0 67,81", "r"], ["path", "M360,100 V30 H430 V100 Z", "g"], ["path", "M360,62 A38,38 0 0 1 379,132.9", "r"]], "h": 230}, {"k": "gk", "p": [["t", "A: acute.  B: obtuse.", "b", 28]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Does the other line stay inside the paper corner?"},

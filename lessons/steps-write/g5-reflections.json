@@ -49,23 +49,28 @@
   "answer": "5,280 rounds to 5,300."
  },
  "exit-0": {
-  "asks": {"n": 4, "1": "How far is (1, 4) from the x-axis?"},
-  "goal": "We find: the new vertices after reflecting in the x-axis.",
+  "asks": {"n": 5, "1": "Where does (1, 4) go?"},
+  "goal": "We draw: the triangle after it flips. We find: where P goes.",
   "steps": [
-   "(1, 1) and (3, 1) are 1 square above the x-axis. Count 1 below it.",
-   "(1, 4) is 4 squares above the x-axis. Count 4 below it.",
-   "Each new vertex stays in the same column.",
-   "So the new vertices are (1, −1), (3, −1), (1, −4)."
+   "The mirror is the x-axis. (1, 1) and (3, 1) are 1 above. Mark them 1 below.",
+   "(1, 4) is 4 above. Mark it 4 below.",
+   "Join the 3 new vertices.",
+   "For P the mirror is the y-axis. P is 4 left of it. Count 4 right of it.",
+   "So P goes to (4, −2)."
   ],
-  "why": "A reflection is a flip: each vertex is the same distance from the x-axis on the other side.",
+  "why": "A reflection keeps the same distance from the mirror, on the other side.",
   "say": [
-   "In the x-axis, y changes sign.",
-   "x stays.",
-   "(1, −1), (3, −1), (1, −4)."
+   "x-axis: flip down.",
+   "y-axis: flip across.",
+   "P goes to (4, −2)."
   ],
-  "answer": "(1, −1) (3, −1) (1, −4)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["arrow", 250, 162, 250, 246, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"]]}, {"k": "own", "marks": [["arrow", 250, 30, 250, 378, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"]]}, {"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]]}, [{"k": "own", "marks": [["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"], ["path", "M250,250 L338,250 L250,382 Z", "b"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:(1, −1)}   {b:(3, −1)}   {b:(1, −4)}", 34]]}]]
+  "answer": "Triangle (1, −1), (3, −1), (1, −4). P goes to (4, −2).",
+  "keep": [{"k": "own", "marks": [["arrow", 250, 162, 250, 246, "r"], ["arrow", 338, 162, 338, 246, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"]]}, {"k": "own", "marks": [["arrow", 250, 30, 250, 378, "r"], ["dot", 250, 250, "b"], ["dot", 338, 250, "b"], ["dot", 250, 382, "b"]]}, {"k": "own", "marks": [["path", "M250,250 L338,250 L250,382 Z", "b"]]}, {"k": "own", "marks": [["path", "M250,250 L338,250 L250,382 Z", "b"], ["arrow", 30, 294, 378, 294, "o"], ["dot", 382, 294, "r"]]}, [{"k": "own", "marks": [["path", "M250,250 L338,250 L250,382 Z", "b"], ["dot", 382, 294, "r"]], "h": 300}, {"k": "gk", "p": [["eq", "P goes to {b:(4, −2)}", 34]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "4",
+   "−2"
+  ]
  },
  "ido-0": {
   "asks": {"n": 4, "2": "Which number changes sign: x or y?"},

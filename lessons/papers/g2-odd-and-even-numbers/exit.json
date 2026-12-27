@@ -21,24 +21,24 @@
   {
    "id": "G2_Odd_and_even_numbers-exit-1",
    "n": 1,
-   "prompt": "Circle the pairs. Is 15 odd or even?",
+   "prompt": "1. Circle the pairs. Is 15 odd or even? 2. Write the even number as a double: 17 or 18.",
    "kind": "text",
-   "answer_line": "___ pairs. ___ left over.\n15 is odd even",
-   "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture.",
+   "answer_line": "⟦7⟧ pairs. ⟦1⟧ left over.\n15 is odd even\n⟦18⟧ = ⟦9⟧ + ⟦9⟧",
+   "read_aloud": "Say: \"1. Circle the pairs. Is 15 odd or even? 2. Write the even number as a double: 17 or 18.\" Point to the picture.",
    "ccss": "2.OA.C.3",
    "source_lesson": {
     "title": "Odd and even numbers",
     "url": "lessons/g2-odd-and-even-numbers/",
     "problem": "Exit 1"
    },
-   "answer": "7 pairs. 1 left over. 15 is odd.",
-   "answer_full": "7 pairs. 1 left over. 15 is odd.",
+   "answer": "7 pairs. 1 left over. 15 is odd. 18 = 9 + 9",
+   "answer_full": "7 pairs. 1 left over. 15 is odd. 18 = 9 + 9",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 436 142\" width=\"436\" height=\"142\"><circle cx=\"31\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"81\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"139\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"189\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"247\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"297\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"355\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"405\" cy=\"37\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"31\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"81\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"139\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"189\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"247\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"297\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"355\" cy=\"105\" r=\"17\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> pairs. <span class=\"box\"></span> left over.</p><p class=\"frame\">15 is <span class=\"pick\">odd</span> <span class=\"pick\">even</span></p>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"7\"></span> pairs. <span class=\"box\" data-an=\"1\"></span> left over.</p><p class=\"frame\">15 is <span class=\"pick\">odd</span> <span class=\"pick\">even</span></p><p class=\"frame\"><span class=\"box\" data-an=\"18\"></span> = <span class=\"box\" data-an=\"9\"></span> + <span class=\"box\" data-an=\"9\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we circle pairs in 15.",
-    "ell": "Students use the stem: “There are ___ pairs and ___ left over.”",
-    "tier2": "Allow cubes to place on the objects."
+    "introduce": "In this problem we decide odd or even. Then we write a double.",
+    "ell": "Students say: “[7] pairs, [1] left over. / 15 is [odd]. | 18 is *even*. / 18 = [9] + [9].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

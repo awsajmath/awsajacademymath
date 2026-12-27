@@ -1,0 +1,47 @@
+{
+ "id": "G4_Multiply_by_10_100_and_1000",
+ "module": "g4_multiply_by_10_100_and_1000",
+ "gap": "The Exit chart printed “2 places left” and the arrows, so it told students what to do.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, svg=pvd(C, [digits(C, \"45\"), {}], cw=68, rh=54, fs=38))",
+   "num": {
+    "45": "45"
+   },
+   "draw": [
+    [
+     "t",
+     106,
+     129,
+     "4",
+     "r",
+     36
+    ],
+    [
+     "t",
+     174,
+     129,
+     "5",
+     "r",
+     36
+    ],
+    [
+     "t",
+     242,
+     129,
+     "0",
+     "r",
+     36
+    ],
+    [
+     "t",
+     310,
+     129,
+     "0",
+     "r",
+     36
+    ]
+   ]
+  }
+ }
+}

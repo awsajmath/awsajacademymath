@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I take 1 cube off each tower.",
-   "ask": "Does the gap change?",
+   "say": "1,999 is 1 less than 2,000.",
+   "ask": "Did we take away too many or too few?",
    "look_for": {
-    "right": "2, 2, 2: the difference stays the same.",
-    "mistake": "Thinks the difference gets smaller each time."
+    "right": "5,385, then 5,386",
+    "mistake": "Subtracts 1 at the end and writes 5,384."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "1,999 is 1 less than 2,000.",
-   "ask": "Did we take away too many or too few?",
+   "say": "I take 1 cube off each tower.",
+   "ask": "Does the gap change?",
    "look_for": {
-    "right": "5,385, then 5,386",
-    "mistake": "Subtracts 1 at the end and writes 5,384."
+    "right": "2, 2, 2: the difference stays the same.",
+    "mistake": "Thinks the difference gets smaller each time."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What is 2,907 − 2,000?",
    "look_for": {
     "right": "1: 908 · 2: True: both are 1 less, so the difference is the same (1,276).",
-    "mistake": "Circles False for box 2: thinks new numbers make a new gap."
+    "mistake": "Writes 906 for 1: takes 1 more away. It must go back."
    }
   },
   {

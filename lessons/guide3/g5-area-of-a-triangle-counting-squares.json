@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "The triangle is half of the square.",
-   "ask": "What is half of 16?",
+   "say": "Count a square if more than half is inside.",
+   "ask": "About how big is the area?",
    "look_for": {
-    "right": "16 square cm. 8 square cm.",
-    "mistake": "Giving 16 for the triangle."
+    "right": "about 10 square cm (9 to 11)",
+    "mistake": "Counting every square the triangle touches."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Count a square if more than half is inside.",
-   "ask": "About how big is the area?",
+   "say": "The triangle is half of the square.",
+   "ask": "What is half of 16?",
    "look_for": {
-    "right": "about 10 square cm (9 to 11)",
-    "mistake": "Counting every square the triangle touches."
+    "right": "16 square cm. 8 square cm.",
+    "mistake": "Giving 16 for the triangle."
    }
   },
   {

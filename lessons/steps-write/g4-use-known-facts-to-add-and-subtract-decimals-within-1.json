@@ -115,22 +115,22 @@
   "answer": "456 + 378 = 834."
  },
  "exit-0": {
-  "goal": "We find: 0.56 + 0.12, using 56 + 12 = 68.",
+  "goal": "We find: 0.52 + 0.37 and 0.86 − 0.32.",
   "steps": [
-   "0.56 is 56 hundredths. 0.12 is 12 hundredths.",
-   "Shade 56 squares in orange. Then shade 12 more in green.",
-   "56 hundredths + 12 hundredths = 68 hundredths.",
-   "So 0.56 + 0.12 = 0.68."
+   "0.52 is 52 hundredths. 0.37 is 37 hundredths.",
+   "I know 52 + 37 = 89. So 0.52 + 0.37 = 0.89.",
+   "0.86 is 86 hundredths. Take away 32 hundredths.",
+   "I know 86 − 32 = 54. So 0.86 − 0.32 = 0.54."
   ],
-  "why": "The numbers are hundredths. 56 hundredths + 12 hundredths works like 56 + 12.",
+  "why": "All the numbers are hundredths, so the facts for whole numbers work.",
   "say": [
-   "0.56 is 56 hundredths.",
-   "56 + 12 = 68.",
-   "0.56 + 0.12 = 0.68."
+   "52 + 37 = 89.",
+   "0.52 + 0.37 = 0.89.",
+   "0.86 − 0.32 = 0.54."
   ],
-  "answer": "0.56 + 0.12 = 0.68.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "sq100", "n": [56, 12], "names": ["0.56", "0.12"]}, {"k": "sq100", "n": 56, "n2": 12}, [{"k": "sq100", "n": 56, "n2": 12, "h": 210}, {"k": "eq", "rows": ["56 + 12 = 68"]}], [{"k": "sq100", "n": 56, "n2": 12, "h": 210}, {"k": "eq", "rows": ["0.56 + 0.12 = 0.68"]}]]
+  "answer": "0.52 + 0.37 = 0.89 and 0.86 − 0.32 = 0.54.",
+  "keep": [{"k": "sq100", "n": [52, 37], "names": ["0.52", "0.37"]}, [{"k": "sq100", "n": 52, "n2": 37, "h": 210}, {"k": "eq", "rows": ["52 + 37 = 89", "0.52 + 0.37 = 0.89"]}], {"k": "sq100", "n": [86, 32], "names": ["0.86", "take away 0.32"]}, [{"k": "sq100", "n": 54, "h": 210}, {"k": "eq", "rows": ["86 − 32 = 54", "0.86 − 0.32 = 0.54"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: 0.5 + 0.12.",
@@ -169,22 +169,22 @@
   "seePics": [-1, -1, {"k": "eq", "rows": ["3 + 4 = 7", "3 tenths + 4 tenths = ?"]}, -1]
  },
  "ido-1": {
-  "goal": "We find: 0.34 + 0.15, using 34 + 15 = 49.",
+  "goal": "We find: 0.14 + 0.36.",
   "steps": [
-   "0.34 is 34 hundredths. 0.15 is 15 hundredths.",
-   "Shade 34 squares in red. Then shade 15 more in blue.",
-   "34 hundredths + 15 hundredths = 49 hundredths.",
-   "So 0.34 + 0.15 = 0.49."
+   "0.14 is 14 hundredths. 0.36 is 36 hundredths.",
+   "Shade 14 squares in red. Then shade 36 more in blue.",
+   "14 hundredths + 36 hundredths = 50 hundredths.",
+   "So 0.14 + 0.36 = 0.50, that is 0.5."
   ],
-  "why": "The numbers are hundredths. 34 hundredths + 15 hundredths works like 34 + 15.",
+  "why": "The numbers are hundredths. 14 hundredths + 36 hundredths works like 14 + 36.",
   "say": [
-   "0.34 is 34 hundredths.",
-   "34 + 15 = 49.",
-   "0.34 + 0.15 = 0.49."
+   "0.14 is 14 hundredths.",
+   "14 + 36 = 50.",
+   "0.14 + 0.36 = 0.5."
   ],
-  "answer": "0.34 + 0.15 = 0.49.",
-  "keep": [{"k": "sq100", "n": [34, 15], "names": ["0.34", "0.15"]}, 1, {"k": "eq", "rows": ["34 + 15 = 49", "34 hundredths + 15 hundredths", "= 49 hundredths"]}, {"k": "sq100", "n": 49, "names": ["0.34 + 0.15 = 0.49"]}],
-  "seePics": [-1, -1, {"k": "eq", "rows": ["34 + 15 = 49", "34 hundredths + 15 hundredths = ?"]}, -1]
+  "answer": "0.14 + 0.36 = 0.5 (0.50).",
+  "keep": [{"k": "sq100", "n": [14, 36], "names": ["0.14", "0.36"]}, 1, {"k": "eq", "rows": ["14 + 36 = 50", "14 hundredths + 36 hundredths", "= 50 hundredths"]}, {"k": "sq100", "n": 50, "names": ["0.14 + 0.36 = 0.50"]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["14 + 36 = ?", "14 hundredths + 36 hundredths = ?"]}, -1]
  },
  "ido-2": {
   "goal": "We find: 0.56 − 0.12, using 56 − 12 = 44.",
@@ -277,22 +277,22 @@
   "seePics": [-1, -1, {"k": "eq", "rows": ["67 − 25 = ?", "67 hundredths − 25 hundredths = ?"]}, -1]
  },
  "wedo-3": {
-  "goal": "We find: 0.14 + 0.36.",
+  "goal": "We find: 0.34 + 0.15, using 34 + 15 = 49.",
   "steps": [
-   "0.14 is 14 hundredths. 0.36 is 36 hundredths.",
-   "Shade 14 squares in red. Then shade 36 more in blue.",
-   "14 hundredths + 36 hundredths = 50 hundredths.",
-   "So 0.14 + 0.36 = 0.50, that is 0.5."
+   "0.34 is 34 hundredths. 0.15 is 15 hundredths.",
+   "Shade 34 squares in red. Then shade 15 more in blue.",
+   "34 hundredths + 15 hundredths = 49 hundredths.",
+   "So 0.34 + 0.15 = 0.49."
   ],
-  "why": "The numbers are hundredths. 14 hundredths + 36 hundredths works like 14 + 36.",
+  "why": "The numbers are hundredths. 34 hundredths + 15 hundredths works like 34 + 15.",
   "say": [
-   "0.14 is 14 hundredths.",
-   "14 + 36 = 50.",
-   "0.14 + 0.36 = 0.5."
+   "0.34 is 34 hundredths.",
+   "34 + 15 = 49.",
+   "0.34 + 0.15 = 0.49."
   ],
-  "answer": "0.14 + 0.36 = 0.5 (0.50).",
-  "keep": [{"k": "sq100", "n": [14, 36], "names": ["0.14", "0.36"]}, 1, {"k": "eq", "rows": ["14 + 36 = 50", "14 hundredths + 36 hundredths", "= 50 hundredths"]}, {"k": "sq100", "n": 50, "names": ["0.14 + 0.36 = 0.50"]}],
-  "seePics": [-1, -1, {"k": "eq", "rows": ["14 + 36 = ?", "14 hundredths + 36 hundredths = ?"]}, -1]
+  "answer": "0.34 + 0.15 = 0.49.",
+  "keep": [{"k": "sq100", "n": [34, 15], "names": ["0.34", "0.15"]}, 1, {"k": "eq", "rows": ["34 + 15 = 49", "34 hundredths + 15 hundredths", "= 49 hundredths"]}, {"k": "sq100", "n": 49, "names": ["0.34 + 0.15 = 0.49"]}],
+  "seePics": [-1, -1, {"k": "eq", "rows": ["34 + 15 = 49", "34 hundredths + 15 hundredths = ?"]}, -1]
  },
  "youdo-0": {
   "goal": "We find: 5 tenths + 3 tenths, using 5 + 3 = 8.",

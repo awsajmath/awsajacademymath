@@ -119,22 +119,23 @@
   "answer": "406 + 295 = 701."
  },
  "exit-0": {
-  "goal": "We find: 15 − 4.25.",
+  "goal": "We decide: which one is easier in jumps? Then we find it.",
   "steps": [
-   "Start at 15. Jump back 4: 15 − 4 = 11.",
-   "Then jump back 0.25 from 11.",
-   "11 is 10 and 1. 1 − 0.25 = 0.75.",
+   "Look at the numbers. 15.32 − 4.78 has 2 decimals and needs exchanges. Columns are better.",
+   "15 is a whole number. Jumps are easy. Circle 15 − 4.25.",
+   "Jump back 4: 15 − 4 = 11.",
+   "Then jump back 0.25. 11 is 10 and 1, and 1 − 0.25 = 0.75.",
    "So 15 − 4.25 = 10.75."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "Look at the numbers first. Then choose the way that is easy and safe.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Look at the numbers first.",
+   "15 is a whole number.",
    "15 − 4.25 = 10.75."
   ],
-  "answer": "15 − 4.25 = 10.75.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"]]}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, {"k": "eq", "rows": ["1 − 0.25 = 0.75", "11 − 0.25 = ?"]}], [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, {"k": "eq", "rows": ["15 − 4.25 = 10.75"]}]]
+  "answer": "Circle 15 − 4.25. 15 − 4.25 = 10.75.",
+  "keep": [{"k": "cards", "items": ["15 − 4.25", "15.32 − 4.78"], "dim": [1], "w": 2}, {"k": "cards", "items": ["15 − 4.25", "15.32 − 4.78"], "now": [0], "dim": [1], "w": 2}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"]]}, {"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, [{"k": "line", "lo": 10, "hi": 15, "step": 1, "lab": [10, 11, 12, 13, 14, 15], "jumps": [[15, 11, "− 4"], [11, 10.75, "− 0.25"]]}, {"k": "eq", "rows": ["15 − 4.25 = 10.75"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "boxes": ["4.4", "4.4", "4.39"],
@@ -172,20 +173,23 @@
   "answer": "3 + 1.76 = 4.76."
  },
  "ido-1": {
-  "goal": "We find: 16 − 6.33.",
+  "goal": "We decide: which one is easier in jumps? Then we find it.",
   "steps": [
-   "Start at 16. Jump back 6: 16 − 6 = 10.",
-   "Then jump back 0.33 from 10.",
-   "10 is 9 and 1. 1 − 0.33 = 0.67.",
+   "Look at the numbers. 16.42 − 6.85 has 2 decimals and needs exchanges. Columns are better.",
+   "16 is a whole number. Jumps are easy. Circle 16 − 6.33.",
+   "Jump back 6: 16 − 6 = 10.",
+   "Then jump back 0.33. 10 is 9 and 1, and 1 − 0.33 = 0.67.",
    "So 16 − 6.33 = 9.67."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "Look at the numbers first. Then choose the way that is easy and safe.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Look at the numbers first.",
+   "16 is a whole number.",
    "16 − 6.33 = 9.67."
   ],
-  "answer": "16 − 6 = 10, then 10 − 0.33 = 9.67. 16 − 6.33 = 9.67."
+  "answer": "Circle 16 − 6.33. 16 − 6.33 = 9.67.",
+  "keep": [{"k": "cards", "items": ["16.42 − 6.85", "16 − 6.33"], "dim": [0], "w": 2}, {"k": "cards", "items": ["16.42 − 6.85", "16 − 6.33"], "now": [1], "dim": [0], "w": 2}, {"k": "line", "lo": 9, "hi": 16, "step": 1, "lab": [9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[16, 10, "− 6"]]}, {"k": "line", "lo": 9, "hi": 16, "step": 1, "lab": [9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[16, 10, "− 6"], [10, 9.67, "− 0.33"]]}, [{"k": "line", "lo": 9, "hi": 16, "step": 1, "lab": [9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[16, 10, "− 6"], [10, 9.67, "− 0.33"]]}, {"k": "eq", "rows": ["16 − 6.33 = 9.67"]}]],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: 6 + 3.4.",

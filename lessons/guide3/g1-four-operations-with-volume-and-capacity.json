@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Each bottle has 2 L.",
-   "ask": "What is 3 × 2?",
+   "say": "Equal bottles: I count in 10s. Then I share equally into 2.",
+   "ask": "How many tens does each tank get?",
    "look_for": {
-    "right": "6 L",
-    "mistake": "Writes 5 L, adding 3 and 2."
+    "right": "40 L; 20 L",
+    "mistake": "Writes 14 L: adds 4 and 10."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 50 + 35?",
+   "ask": "Add or subtract? Then: how much is in each tank?",
    "look_for": {
-    "right": "1: 85 mL; 15 mL · 2: 8 L",
-    "mistake": "Writes 6 L for 4 × 2 L, adding."
+    "right": "1: 85 mL; 15 mL · 2: 60 L; 30 L",
+    "mistake": "Writes 16 L for 6 × 10 L, adding."
    }
   },
   {

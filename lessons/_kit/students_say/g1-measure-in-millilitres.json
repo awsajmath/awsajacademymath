@@ -28,6 +28,7 @@
   "a7b1969ab4": "Each line / is worth *5*. / I start at 80. | 80, [85]. / The volume is [85] mL.",
   "2041e6fbb6": "The lines / go up in *10s*. | 10, 20, 30, / 40, 50, [60]. / The volume is [60] mL.",
   "7adc8d3fd7": "Find 40 and 60 first. / Stay between them. | A [45] mL · B [50] mL",
-  "57f83613a7": "Least is the lowest water. / Most is the highest. | A [20] mL · B / [45] mL · C [80] mL"
+  "57f83613a7": "Least is the lowest water. / Most is the highest. | A [20] mL · B / [45] mL · C [80] mL",
+  "0f5c6fb10a": "Each line is *5 mL*. / I start at 60. | 65, 70, [75]. / The volume is [75] mL."
  }
 }

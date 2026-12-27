@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Ahmed looks at the wrong digit.",
-   "ask": "Which digit tells us how to round to the nearest 1,000?",
+   "say": "There is no number line. I look at the next digit, then I say why.",
+   "ask": "Is 6,420,000 before or past the midpoint?",
    "look_for": {
-    "right": "33,000 (look at the hundreds: 8)",
-    "mistake": "Looks at the 2 and writes 32,000."
+    "right": "6,000,000. It is before the midpoint, 6,500,000.",
+    "mistake": "Writes 6,400,000: rounds to the nearest 100,000."
    }
   },
   {

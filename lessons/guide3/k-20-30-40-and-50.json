@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Let's check Hamad's idea about 19 and 20.",
-   "ask": "Is Hamad right?",
+   "say": "Tell your partner how you know.",
+   "ask": "How many tens are in 40?",
    "look_for": {
-    "right": "No.",
-    "mistake": "Says yes: looks at the ones, 9 is greater than 0."
+    "right": "2 more tens. 40 is 4 tens.",
+    "mistake": "Writes 4: counts all the tens, not the new ones."
    }
   },
   {

@@ -31,20 +31,23 @@
   "answer": "2,400 ÷ 100 = 24."
  },
  "ido-1": {
-  "goal": "We find: 380 ÷ 10.",
+  "goal": "We find: 8,000 ÷ 10, 8,000 ÷ 100 and 8,000 ÷ 1,000.",
   "steps": [
-   "Write 380 in a place value chart: 3 hundreds and 8 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 hundreds become 3 tens. 8 tens become 8 ones.",
-   "So 380 ÷ 10 = 38."
+   "Write 8,000 in the chart. The 8 is in the thousands.",
+   "÷ 10: the 8 moves 1 place right: 800.",
+   "÷ 100: the 8 moves 2 places right: 80.",
+   "÷ 1,000: the 8 moves 3 places right: 8.",
+   "So 8,000 ÷ 10 = 800, 8,000 ÷ 100 = 80 and 8,000 ÷ 1,000 = 8."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 38 × 10 = 380.",
+  "why": "Each place to the right is 10 times less.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "380 ÷ 10 = 38."
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "800, 80, 8."
   ],
-  "answer": "380 ÷ 10 = 38."
+  "answer": "8,000 ÷ 10 = 800. 8,000 ÷ 100 = 80. 8,000 ÷ 1,000 = 8.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["8,000"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "8,000"], ["÷ 10", "800"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "8,000"], ["÷ 100", "80"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "8,000"], ["÷ 1,000", "8"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["÷ 10", "800"], ["÷ 100", "80"], ["÷ 1,000", "8"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: 150 ÷ 10.",
@@ -249,21 +252,21 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}]], "write": [{"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ ?"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ 100"]}, {"k": "eq", "rows": ["4,000 ÷ 10 = 40,000 ÷ 100", "4,000 ÷ 100 = 40,000 ÷ 1,000"]}]}
  },
  "exit-0": {
-  "goal": "We find: 4,700 ÷ 100.",
+  "goal": "We find: 4,700 ÷ 100 and 29,000 ÷ 1,000.",
   "steps": [
-   "Write 4,700 in a place value chart: 4 thousands and 7 hundreds.",
-   "÷ 100: every digit moves 2 places to the right.",
-   "4 thousands become 4 tens. 7 hundreds become 7 ones.",
-   "So 4,700 ÷ 100 = 47."
+   "÷ 100: every digit moves 2 places right.",
+   "4,700 ÷ 100 = 47.",
+   "÷ 1,000: every digit moves 3 places right.",
+   "So 4,700 ÷ 100 = 47 and 29,000 ÷ 1,000 = 29."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 47 × 100 = 4,700.",
+  "why": "÷ 100 makes a number 100 times smaller. Check: 47 × 100 = 4,700 and 29 × 1,000 = 29,000.",
   "say": [
-   "÷ 100: 2 places right.",
-   "The digits move.",
-   "4,700 ÷ 100 = 47."
+   "÷ 100: 2 places right. 47.",
+   "÷ 1,000: 3 places right. 29."
   ],
-  "answer": "4,700 ÷ 100 = 47.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2 places right", 34]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "47"]], "same": true, "move": [0, 1], "ring": [[1, "T"], [1, "O"]]}, {"k": "gk", "p": [["eq", "4,700 ÷ 100 = [?]", 34]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "47"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "4,700 ÷ 100 = {b:47}", 34]]}]]
+  "answer": "4,700 ÷ 100 = 47 and 29,000 ÷ 1,000 = 29.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "4,700"], ["÷ 100", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "4,700"], ["÷ 100", "47"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "29,000"], ["÷ 1,000", "??"]], "move": [0, 1]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "29,000"], ["÷ 1,000", "29"]], "move": [0, 1]}, {"k": "eq", "rows": ["4,700 ÷ 100 = 47", "29,000 ÷ 1,000 = 29"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: 4,500 ÷ 10, and why there is a 0 in the ones.",

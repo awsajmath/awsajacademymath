@@ -67,19 +67,21 @@
  "ido-1": {
   "goal": "We find: how much money in all.",
   "steps": [
-   "Count on the notes: QR 10, QR 15.",
-   "Then count on the coins in dirhams: 25, 50, 75, 100 dh.",
-   "That is 100 dh. Exchange 100 dh for QR 1.",
-   "So the total is QR 16."
+   "Count on the notes: QR 50, QR 55.",
+   "Count the 25 dh coins: 25, 50, 75, 100 dh.",
+   "100 dh is QR 1. QR 55 and QR 1 is QR 56.",
+   "So 10 dh is left. The total is QR 56 and 10 dh."
   ],
-  "why": "The notes make QR 15 and the coins make 100 dh, and 100 dh is QR 1.",
+  "why": "100 dh is QR 1. 10 dh is not enough for 1 more riyal.",
   "say": [
-   "Notes first.",
-   "The notes make QR 15.",
-   "The coins make 100 dh.",
-   "It is QR 16."
+   "Notes first: QR 55.",
+   "4 coins make QR 1.",
+   "10 dh is left.",
+   "It is QR 56 and 10 dh."
   ],
-  "answer": "The total is QR 16."
+  "answer": "The total is QR 56 and 10 dh.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["n50"], {"lab": "QR 50"}], ["mon", ["n5"], {"lab": "QR 55"}], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["mon", ["c25"], {"lab": "25"}], ["mon", ["c25"], {"lab": "50"}], ["mon", ["c25"], {"lab": "75"}], ["mon", ["c25"], {"lab": "100"}], {"gap": 18}]]}, {"k": "gk", "p": [["row", ["mon", ["c25", "c25", "c25", "c25"]], ["t", "=", "k", 40], ["mon", ["n1"]], {"gap": 24}], ["eq", "QR 55 + QR 1 = QR 56", 34]]}, {"k": "gk", "p": [["row", ["mon", ["n50"], {"lab": "QR 50"}], ["mon", ["n5"], {"lab": "QR 55"}], ["mon", ["n1"], {"lab": "QR 56"}], ["mon", ["c10"], {"lab": "10 dh"}], {"gap": 24}], ["eq", "{b:QR 56} and {b:10 dh}", 36]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: how much money in all.",

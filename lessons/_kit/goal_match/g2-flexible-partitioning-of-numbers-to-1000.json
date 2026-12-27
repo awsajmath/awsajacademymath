@@ -1,0 +1,232 @@
+{
+ "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+ "module": "g2_flexible_partitioning_of_numbers_to_1000",
+ "gap": "Exit 1 needed 2 hundreds exchanged at once. Every problem in the lesson exchanges 1.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Complete.\", work=AN(ex(345, {0: 200, 2: 5}), \"140\"), a=\"140\")",
+   "g": {
+    "intro": "In this problem the hundreds part is 200, not 300.",
+    "teach": "345 has 3 hundreds. 200 uses 2. Exchange the other hundred for 10 tens: 10 tens and 4 tens is 140.",
+    "how": [
+     "345 = 300 + 40 + 5.",
+     "Exchange 1 hundred for 10 tens.",
+     "10 tens and 4 tens is 14 tens.",
+     "Write 140."
+    ],
+    "say": "I *exchange* 1 hundred / for 10 tens. | 14 tens is [140]. / 345 = 200 + [140] + 5.",
+    "tier": "Do 145 = 100 + 40 + 5 first. Then 145 = 140 + 5.",
+    "watch": "Writing 40. Response: “Add the parts. Do you get 345?”",
+    "concrete": [
+     "Build 345: 3 flats, 4 rods, 5 cubes.",
+     "Exchange 1 flat for 10 rods.",
+     "Count the rods in 10s."
+    ],
+    "visual": [
+     "Draw 3 squares, 4 sticks and 5 dots.",
+     "Cross out 1 square. Draw 10 more sticks.",
+     "Count the sticks in 10s."
+    ],
+    "words": "Where did the other hundred go?",
+    "best": [
+     {
+      "k": "base10",
+      "a": 345,
+      "op": "show"
+     },
+     {
+      "k": "partwhole",
+      "whole": 345,
+      "parts": [
+       200,
+       "?",
+       5
+      ]
+     },
+     {
+      "k": "pvchart",
+      "digits": 345,
+      "show": "hidden"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Where did the other hundred go?",
+    "right": "1: 140 · 2: True. Both make 454.",
+    "mistake": "Writes 40 for 1: forgets to exchange 1 hundred."
+   },
+   "steps": {
+    "goal": "We find: the missing part in 345 = 200 + ? + 5.",
+    "steps": [
+     "345 is 3 hundreds, 4 tens and 5 ones.",
+     "200 uses 2 of the 3 hundreds. 1 hundred is left.",
+     "Exchange it for 10 tens.",
+     "10 tens and 4 tens make 14 tens.",
+     "So 345 = 200 + 140 + 5."
+    ],
+    "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+    "say": [
+     "Exchange 1 hundred for 10 tens.",
+     "Now 14 tens.",
+     "The whole stays 345."
+    ],
+    "answer": "The missing part is 140. 345 = 200 + 140 + 5.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        3,
+        4,
+        5,
+        {
+         "lab": "345"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         2,
+         0,
+         0,
+         {
+          "lab": "200"
+         }
+        ],
+        [
+         "b10",
+         1,
+         4,
+         0,
+         {
+          "lab": "?"
+         }
+        ],
+        [
+         "b10",
+         0,
+         0,
+         5,
+         {
+          "lab": "5"
+         }
+        ],
+        {
+         "gap": 36
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         1,
+         0,
+         0,
+         {
+          "lab": "1 hundred"
+         }
+        ],
+        [
+         "t",
+         "=",
+         "k",
+         40
+        ],
+        [
+         "b10",
+         0,
+         10,
+         0,
+         {
+          "lab": "10 tens"
+         }
+        ],
+        {
+         "gap": 36
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        10,
+        0,
+        {
+         "a": [
+          0,
+          4,
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         2,
+         0,
+         0,
+         {
+          "lab": "200"
+         }
+        ],
+        [
+         "b10",
+         0,
+         14,
+         0,
+         {
+          "lab": "140"
+         }
+        ],
+        [
+         "b10",
+         0,
+         0,
+         5,
+         {
+          "lab": "5"
+         }
+        ],
+        {
+         "gap": 36
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    0
+   ],
+   "line": "Exchanges 1 hundred for 10 tens: 140.",
+   "materials": "3 flats, 14 rods, 5 cubes"
+  }
+ }
+}

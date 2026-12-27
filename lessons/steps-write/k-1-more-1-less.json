@@ -46,20 +46,19 @@
   "answer": "1 more than 35 is 36."
  },
  "ido-1": {
-  "goal": "We find: 1 less than 35.",
+  "asks": {"n": 3, "1": "1 less: do we step left or right?"},
+  "goal": "We find: 1 less than 39 on the track.",
   "steps": [
-   "Start at 35.",
-   "Cross out 1 counter.",
-   "Count what is left.",
-   "So 1 less than 35 is 34."
+   "Find 39.",
+   "1 less is 1 step left.",
+   "So 38 is 1 less than 39."
   ],
-  "why": "1 less changes the ones: 5 ones become 4. The 3 tens stay.",
+  "why": "38 comes just before 39.",
   "say": [
-   "I take 1 counter.",
-   "It is 1 less.",
-   "1 less than 35 is 34."
+   "1 less is 1 step left.",
+   "38 is 1 less than 39."
   ],
-  "answer": "1 less than 35 is 34."
+  "answer": "38 is 1 less than 39."
  },
  "wedo-0": {
   "goal": "We find: 26 counters and 1 more.",
@@ -93,19 +92,20 @@
   "answer": "47 is 1 more than 46."
  },
  "wedo-2": {
-  "asks": {"n": 3, "1": "1 less: do we step left or right?"},
-  "goal": "We find: 1 less than 39 on the track.",
+  "goal": "We find: 1 less than 35.",
   "steps": [
-   "Find 39.",
-   "1 less is 1 step left.",
-   "So 38 is 1 less than 39."
+   "Start at 35.",
+   "Cross out 1 counter.",
+   "Count what is left.",
+   "So 1 less than 35 is 34."
   ],
-  "why": "38 comes just before 39.",
+  "why": "1 less changes the ones: 5 ones become 4. The 3 tens stay.",
   "say": [
-   "1 less is 1 step left.",
-   "38 is 1 less than 39."
+   "I take 1 counter.",
+   "It is 1 less.",
+   "1 less than 35 is 34."
   ],
-  "answer": "38 is 1 less than 39."
+  "answer": "1 less than 35 is 34."
  },
  "wedo-3": {
   "goal": "We find: 1 more than 49.",
@@ -183,20 +183,21 @@
   "answer": "1 less than 30 is 29."
  },
  "exit-0": {
-  "goal": "We find: 1 less than 40 on the track.",
+  "goal": "We find: 1 more and 1 less than 40.",
   "steps": [
    "Find 40 on the track.",
-   "1 less is 1 step left.",
-   "We go back past a ten.",
-   "So 1 less than 40 is 39."
+   "1 more is 1 step right: 41.",
+   "Go back to 40. 1 less is 1 step left: 39.",
+   "So 1 more is 41 and 1 less is 39."
   ],
-  "why": "39 comes just before 40.",
+  "why": "1 more is the next number. 1 less is the number before.",
   "say": [
-   "1 less is 1 step left.",
+   "1 more than 40 is 41.",
    "1 less than 40 is 39."
   ],
-  "answer": "1 less than 40 is 39.",
-  "note": "Exit answer key is empty; 39 is from the guide."
+  "answer": "1 more than 40 is 41. 1 less than 40 is 39.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 3, "per": 7}]]}, {"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 4, "per": 7}], ["eq", "1 more: {b:41}", 38]]}, {"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 2, "per": 7}], ["eq", "1 less: {b:39}", 38]]}, {"k": "gk", "p": [["trk", ["37", "38", "39", "40", "41", "42", "43"], {"now": 3, "per": 7}], ["eq", "1 more: {b:41}", 38], ["eq", "1 less: {b:39}", 38]]}]
  },
  "youdo-3": {
   "goal": "We find: 13 counters and 1 more.",

@@ -1,0 +1,542 @@
+{
+ "id": "K_Sort_3_D_shapes",
+ "module": "k_sort_3_d_shapes",
+ "gap": "The Exit asked only for the odd one out. The goal is to sort shapes and say the rule.",
+ "new": {
+  "ido-0": {
+   "item": "dict(wide=True, prompt=\"Sort the shapes. Write the letters. Circle the rule.\", svg=__import__(\"svg\").side_by_side(row3([(\"cylinder\", \"green\"), (\"cylinder\", \"green\"), (\"cylinder\", \"green\"), (\"cuboid\", \"green\")], per=2, size=84), hoops3([[], []], [FLAT, CURVED], w=250, h=230), gap=30).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work='<p class=\"frame\"><span class=\"pick\">by color</span> <span class=\"pick\">by shape</span></p>', a=f\"{FLAT}: D · {CURVED}: A, B, C · by shape\", notes=\"A, B and C have a curved surface. D has only flat faces. D is alone: it is the odd one out. All the shapes are green, so the rule is not color. The rule is by shape.\")",
+   "g": {
+    "intro": "In this problem we sort 4 shapes and say the rule.",
+    "teach": "A, B and C have a curved surface. D has only flat faces: it is the odd one out. All are green, so the rule is not color. The rule is by shape.",
+    "how": [
+     "Look at each shape: flat or curved?",
+     "Write its letter in the hoop.",
+     "D is alone. D is the odd one out.",
+     "Same color? Yes, all green. So the rule is by shape. Circle it."
+    ],
+    "say": "*Curved*: [A], [B], [C]. / *Only flat faces*: [D]. | My rule is / [by shape].",
+    "tier": "Fewer: sort only A and D first.",
+    "watch": "Circling by color (all are green). Response: “All the shapes are green. Are they all in 1 hoop?”",
+    "concrete": [
+     "Put 3 cans and 1 box on the table.",
+     "Feel each side. Is it curved?",
+     "Sort them in 2 hoops. Say the rule."
+    ],
+    "visual": [
+     "Point to each shape. Say curved or flat.",
+     "Write A, B, C in one hoop and D in the other.",
+     "Circle by shape."
+    ],
+    "words": "What is the same in this hoop? That is my rule.",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "A cylinder",
+       "B cylinder",
+       "C cylinder",
+       "D rectangular prism"
+      ],
+      "groups": [
+       "only flat faces",
+       "curved surface"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cylinder",
+       "cylinder",
+       "cuboid"
+      ],
+      "show": [
+       "faces"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cylinder",
+       "cylinder",
+       "cylinder",
+       "cuboid"
+      ],
+      "show": [
+       "faces2d"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "I sort the shapes. Then I say my rule.",
+    "ask": "What is my rule? Which one is the odd one out?",
+    "right": "only flat faces: D · curved surface: A, B, C · by shape. D is the odd one out.",
+    "mistake": "Says by color: but all the shapes are green."
+   },
+   "steps": {
+    "goal": "We find: the 2 groups and the rule.",
+    "steps": [
+     "A, B and C have a curved surface. Write A, B, C.",
+     "D has only flat faces. Write D.",
+     "D is alone. D is the odd one out.",
+     "Look at the color. All are green. The rule is not color.",
+     "So the rule is by shape. Circle by shape."
+    ],
+    "why": "The hoops tell about the shape: flat or curved.",
+    "say": [
+     "Curved: A, B, C.",
+     "Only flat faces: D.",
+     "My rule is by shape."
+    ],
+    "answer": "Only flat faces: D. Curved surface: A, B, C. The rule is by shape.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        7,
+        0,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "ring",
+        133,
+        0,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "ring",
+        7,
+        156,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        691,
+        172,
+        "ABC",
+        "b",
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        133,
+        156,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        415,
+        172,
+        "D",
+        "b",
+        56
+       ],
+       [
+        "t",
+        691,
+        172,
+        "ABC",
+        "b",
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        133,
+        156,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        415,
+        172,
+        "D",
+        "b",
+        56
+       ],
+       [
+        "t",
+        691,
+        172,
+        "ABC",
+        "b",
+        56
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         415,
+         172,
+         "D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         691,
+         172,
+         "ABC",
+         "b",
+         56
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "by color",
+          "by shape"
+         ]
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         415,
+         172,
+         "D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         691,
+         172,
+         "ABC",
+         "b",
+         56
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "Rule: {b:by shape}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "3 cans, 1 box, 2 hoops",
+   "pick": [
+    1
+   ],
+   "draw": [
+    [
+     "t",
+     415,
+     172,
+     "D",
+     "r",
+     56
+    ],
+    [
+     "t",
+     691,
+     172,
+     "ABC",
+     "r",
+     56
+    ]
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Sort the shapes. Write the letters. Circle the rule.\", svg=__import__(\"svg\").side_by_side(row3([(\"cube\", \"red\"), (\"sphere\", \"red\"), (\"cone\", \"blue\"), (\"cuboid\", \"blue\")], per=2, size=84), hoops3([[], []], [FLAT, CURVED], w=250, h=230), gap=30).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work='<p class=\"frame\"><span class=\"pick\">by color</span> <span class=\"pick\">by shape</span></p>', a=f\"{FLAT}: A, D · {CURVED}: B, C · by shape\")",
+   "g": {
+    "intro": "In this problem we sort 4 shapes and circle the rule.",
+    "teach": "A and D have only flat faces. B and C have a curved surface. The colors are mixed, so the rule is by shape.",
+    "how": [
+     "Look at each shape: flat or curved?",
+     "Only flat faces: write A, D.",
+     "Curved surface: write B, C.",
+     "Look at the colors: mixed. Circle by shape."
+    ],
+    "say": "Only *flat* faces: [A], [D]. / *Curved*: [B], [C]. | My rule is / [by shape].",
+    "tier": "Sort first. Then ask for the rule.",
+    "watch": "Writing C with the flat shapes (sees the flat circle). Response: “Feel the side of the cone. Is it curved?”",
+    "concrete": [
+     "Put out a cube, a ball, a cone and a box.",
+     "Feel each one. Is any part curved?",
+     "Sort them in 2 hoops. Say the rule."
+    ],
+    "visual": [
+     "Point to each shape. Say flat or curved.",
+     "Write each letter in a hoop.",
+     "Circle the rule."
+    ],
+    "words": "Where does it go? What is your rule?",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "A cube",
+       "B sphere",
+       "C cone",
+       "D rectangular prism"
+      ],
+      "groups": [
+       "only flat faces",
+       "curved surface"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cube",
+       "sphere",
+       "cone",
+       "cuboid"
+      ],
+      "show": [
+       "faces"
+      ]
+     },
+     {
+      "k": "shapes3d",
+      "shapes": [
+       "cube",
+       "sphere",
+       "cone",
+       "cuboid"
+      ],
+      "show": [
+       "faces2d"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which letters go in each hoop? What is the rule?",
+    "right": "only flat faces: A, D · curved surface: B, C · by shape",
+    "mistake": "Writes A, B in one hoop and C, D in the other: sorts by color."
+   },
+   "steps": {
+    "goal": "We find: the 2 groups and the rule.",
+    "steps": [
+     "A and D have only flat faces. Write A, D.",
+     "B and C have a curved surface. Write B, C.",
+     "Look at each hoop. The colors are mixed. The rule is not color.",
+     "So the rule is by shape. Circle by shape."
+    ],
+    "why": "The hoops tell about the shape: flat or curved.",
+    "say": [
+     "Only flat faces: A, D.",
+     "Curved: B, C.",
+     "My rule is by shape."
+    ],
+    "answer": "Only flat faces: A, D. Curved surface: B, C. The rule is by shape.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        7,
+        0,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "ring",
+        133,
+        156,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        415,
+        172,
+        "A D",
+        "b",
+        56
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        133,
+        0,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "ring",
+        7,
+        156,
+        112,
+        136,
+        "r"
+       ],
+       [
+        "t",
+        415,
+        172,
+        "A D",
+        "b",
+        56
+       ],
+       [
+        "t",
+        691,
+        172,
+        "B C",
+        "b",
+        56
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         415,
+         172,
+         "A D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         691,
+         172,
+         "B C",
+         "b",
+         56
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "by color",
+          "by shape"
+         ]
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         415,
+         172,
+         "A D",
+         "b",
+         56
+        ],
+        [
+         "t",
+         691,
+         172,
+         "B C",
+         "b",
+         56
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "Rule: {b:by shape}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Sorts 4 shapes by flat and curved, and knows the rule is by shape.",
+   "materials": "1 cube, 1 ball, 1 cone, 1 box, 2 hoops",
+   "pick": [
+    1
+   ],
+   "draw": [
+    [
+     "t",
+     415,
+     172,
+     "A D",
+     "r",
+     56
+    ],
+    [
+     "t",
+     691,
+     172,
+     "B C",
+     "r",
+     56
+    ]
+   ]
+  }
+ }
+}

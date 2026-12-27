@@ -182,23 +182,23 @@
   "answer": "d) 6,000. The 6 is worth 6,000."
  },
  "exit-0": {
-  "asks": {"n": 4, "1": "Is the 7 in the ones or the thousands?"},
-  "goal": "We find: the value of the 7 in 7,004.",
+  "asks": {"n": 4, "1": "How many are in each column?"},
+  "goal": "We find: the number in the chart and the value of the 2.",
   "steps": [
-   "Write 7,004 in a place value chart. Find the 7.",
-   "The 7 is in the thousands column.",
-   "A digit there is worth that many thousands.",
-   "So the 7 is worth 7,000."
+   "Count the counters in each column.",
+   "4 thousands, 2 hundreds, 6 tens and 3 ones: 4,263.",
+   "Find the 2. It is in the hundreds column.",
+   "So the number is 4,263 and the 2 is worth 200."
   ],
-  "why": "The 7 is in the thousands column: 7 thousands is 7,000.",
+  "why": "Each column tells one digit. The place of the digit gives its value.",
   "say": [
-   "Find the digit.",
-   "Its column tells its value.",
-   "7 thousands is 7,000."
+   "Count each place.",
+   "The 2 is 2 hundreds.",
+   "2 hundreds is 200."
   ],
-  "answer": "The 7 is worth 7,000.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "eq", "rows": ["7 thousands = ?"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "eq", "rows": ["7 thousands = 7,000"]}]]
+  "answer": "The number is 4,263. The 2 is worth 200.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 2, "T": 6, "O": 3}]}, [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 2, "T": 6, "O": 3}]}, {"k": "eq", "rows": ["4,263"]}], {"k": "pv", "cols": "Th H T O", "rows": ["4,263"], "ring": [[0, "H"]], "hl": ["H"]}, [{"k": "pv", "cols": "Th H T O", "rows": ["4,263"], "ring": [[0, "H"]], "hl": ["H"]}, {"k": "eq", "rows": ["2 hundreds = 200"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: the number shown.",

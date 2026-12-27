@@ -21,24 +21,24 @@
   {
    "id": "K_Recognise_notes-exit-1",
    "n": 1,
-   "prompt": "Which is worth more? Circle A or B.",
+   "prompt": "What is note A? Which is worth more?",
    "kind": "text",
-   "answer_line": "A B",
-   "read_aloud": "Say: \"Which is worth more? Circle A or B.\" Point to the picture.",
+   "answer_line": "A is a QR ⟦50⟧ note.\nA B",
+   "read_aloud": "Say: \"What is note A? Which is worth more?\" Point to the picture.",
    "ccss": "2.MD.C.8 (readiness)",
    "source_lesson": {
     "title": "Recognize notes (QR riyals)",
     "url": "lessons/k-recognise-notes-us-dollars-cents/",
     "problem": "Exit 1"
    },
-   "answer": "A. 10 riyals is more than 3 riyals.",
-   "answer_full": "A. 10 riyals is more than 3 riyals.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 272\" width=\"308\" height=\"272\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"120\" height=\"64\" rx=\"5\" fill=\"#f4f4f4\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"64.0\" y=\"45.6768\" font-size=\"27\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">QR 10</text><text x=\"64.0\" y=\"262\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">A</text><rect data-cell=\"0\" x=\"184\" y=\"4\" width=\"120\" height=\"64\" rx=\"5\" fill=\"#f4f4f4\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"244.0\" y=\"45.6768\" font-size=\"27\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">QR 1</text><rect data-cell=\"0\" x=\"184\" y=\"82\" width=\"120\" height=\"64\" rx=\"5\" fill=\"#f4f4f4\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"244.0\" y=\"123.6768\" font-size=\"27\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">QR 1</text><rect data-cell=\"0\" x=\"184\" y=\"160\" width=\"120\" height=\"64\" rx=\"5\" fill=\"#f4f4f4\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"244.0\" y=\"201.67680000000001\" font-size=\"27\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\">QR 1</text><text x=\"244.0\" y=\"262\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p>",
+   "answer": "A is a QR 50 note. A is worth more.",
+   "answer_full": "A is a QR 50 note. A is worth more.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 272\" width=\"308\" height=\"272\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"120\" height=\"64\" rx=\"4.0\" fill=\"#f4b3ac\" stroke=\"#1b1b1b\" stroke-width=\"1.12\"/><rect data-cell=\"0\" x=\"8.8\" y=\"8.8\" width=\"110.4\" height=\"54.4\" rx=\"2.6\" fill=\"#ffffff\" fill-opacity=\".55\" stroke=\"#1b1b1b\" stroke-width=\"0.48\"/><text x=\"64.0\" y=\"41.1\" font-size=\"26.9\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">QR 50</text><text x=\"64.0\" y=\"59.0\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1b1b1b\">50 riyals</text><text x=\"64.0\" y=\"262\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">A</text><rect data-cell=\"0\" x=\"184\" y=\"4\" width=\"120\" height=\"64\" rx=\"4.0\" fill=\"#e3d3b0\" stroke=\"#1b1b1b\" stroke-width=\"1.12\"/><rect data-cell=\"0\" x=\"188.8\" y=\"8.8\" width=\"110.4\" height=\"54.4\" rx=\"2.6\" fill=\"#ffffff\" fill-opacity=\".55\" stroke=\"#1b1b1b\" stroke-width=\"0.48\"/><text x=\"244.0\" y=\"41.1\" font-size=\"26.9\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">QR 1</text><text x=\"244.0\" y=\"59.0\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1b1b1b\">1 riyal</text><text x=\"198.4\" y=\"20.8\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">1</text><text x=\"289.6\" y=\"59.2\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">1</text><rect data-cell=\"0\" x=\"184\" y=\"82\" width=\"120\" height=\"64\" rx=\"4.0\" fill=\"#e3d3b0\" stroke=\"#1b1b1b\" stroke-width=\"1.12\"/><rect data-cell=\"0\" x=\"188.8\" y=\"86.8\" width=\"110.4\" height=\"54.4\" rx=\"2.6\" fill=\"#ffffff\" fill-opacity=\".55\" stroke=\"#1b1b1b\" stroke-width=\"0.48\"/><text x=\"244.0\" y=\"119.1\" font-size=\"26.9\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">QR 1</text><text x=\"244.0\" y=\"137.0\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1b1b1b\">1 riyal</text><text x=\"198.4\" y=\"98.8\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">1</text><text x=\"289.6\" y=\"137.2\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">1</text><rect data-cell=\"0\" x=\"184\" y=\"160\" width=\"120\" height=\"64\" rx=\"4.0\" fill=\"#e3d3b0\" stroke=\"#1b1b1b\" stroke-width=\"1.12\"/><rect data-cell=\"0\" x=\"188.8\" y=\"164.8\" width=\"110.4\" height=\"54.4\" rx=\"2.6\" fill=\"#ffffff\" fill-opacity=\".55\" stroke=\"#1b1b1b\" stroke-width=\"0.48\"/><text x=\"244.0\" y=\"197.1\" font-size=\"26.9\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">QR 1</text><text x=\"244.0\" y=\"215.0\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#1b1b1b\">1 riyal</text><text x=\"198.4\" y=\"176.8\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">1</text><text x=\"289.6\" y=\"215.2\" font-size=\"9.0\" font-family=\"Andika\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b1b1b\">1</text><text x=\"244.0\" y=\"262\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\">A is a QR <span class=\"box\" data-an=\"50\"></span> note.</p><p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p>",
    "teacher": {
-    "introduce": "In this problem we compare 1 note and 3 notes.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we name note A. Then we find which is worth more.",
+    "ell": "Students say: “This is a QR [50] note. | B is [3] riyals. | [A] is worth more.”",
+    "tier2": "1 QR 5 note and 1 QR 1 note first. Which is worth more?"
    }
   },
   {

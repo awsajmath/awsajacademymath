@@ -155,22 +155,23 @@
   "answer": "8 ÷ 2 = 4. There are 4 bags."
  },
  "ido-1": {
-  "asks": {"n": 5, "3": "How many jumps of 2 did we make to 18?"},
-  "goal": "We find: 18 ÷ 2 = ?",
+  "asks": {"n": 4, "2": "How many dots are on 1 plate?"},
+  "goal": "We find: how many on each plate when we share 10 onto 2 plates.",
   "steps": [
-   "Start at 0.",
-   "Draw jumps of 2: 2, 4, 6, 8, 10.",
-   "Keep jumping: 12, 14, 16, 18.",
-   "Count the jumps: 9.",
-   "So there are 9 jumps. 18 ÷ 2 = 9."
+   "Draw 1 dot on each plate.",
+   "Do it again and again. Stop at 10 dots.",
+   "Count 1 plate: 5.",
+   "So there are 5 on each plate. 10 ÷ 2 = 5."
   ],
-  "why": "9 jumps of 2 land on 18. 9 × 2 = 18.",
+  "why": "5 + 5 = 10, so each of the 2 plates gets 5.",
   "say": [
-   "Each jump is 1 group of 2.",
-   "9 jumps of 2 make 18.",
-   "18 ÷ 2 = 9."
+   "Divide is sharing equally.",
+   "10 shared by 2 is 5 each.",
+   "10 ÷ 2 = 5."
   ],
-  "answer": "There are 9 jumps. 18 ÷ 2 = 9."
+  "answer": "There are 5 on each plate. 10 ÷ 2 = 5.",
+  "keep": [{"k": "own", "marks": [["paint", "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"]]}, {"k": "own", "marks": [["paint", "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M89 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M119 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M74 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M104 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M299 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M329 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M284 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M314 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"]]}, {"k": "own", "marks": [["paint", "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M89 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M119 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M74 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M104 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M299 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M329 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M284 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M314 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["ring", 52, 38, 96, 70, "b"]]}, [{"k": "own", "marks": [["paint", "M59 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M89 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M119 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M74 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M104 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M269 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M299 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M329 58a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M284 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"], ["paint", "M314 88a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r"]]}, {"k": "gk", "p": [["eq", "10 ÷ 2 = {b:5}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "How many jumps of 2 are there to 12?"},
@@ -245,22 +246,22 @@
   "answer": "There are 6 groups. 12 ÷ 2 = 6."
  },
  "youdo-1": {
-  "asks": {"n": 5, "3": "We shared all 10. How many are on 1 plate?"},
-  "goal": "We find: how many on each plate when we share 10 onto 2 plates.",
+  "asks": {"n": 5, "3": "How many jumps of 2 did we make to 18?"},
+  "goal": "We find: 18 ÷ 2 = ?",
   "steps": [
-   "Draw 2 plates.",
-   "Deal 1 dot to each plate, around and around.",
-   "Stop when you have drawn 10 dots.",
-   "Count 1 plate: 5.",
-   "So there are 5 on each plate. 10 ÷ 2 = 5."
+   "Start at 0.",
+   "Draw jumps of 2: 2, 4, 6, 8, 10.",
+   "Keep jumping: 12, 14, 16, 18.",
+   "Count the jumps: 9.",
+   "So there are 9 jumps. 18 ÷ 2 = 9."
   ],
-  "why": "5 + 5 = 10, so each of the 2 plates gets 5.",
+  "why": "9 jumps of 2 land on 18. 9 × 2 = 18.",
   "say": [
-   "Divide is sharing equally.",
-   "10 shared by 2 is 5 each.",
-   "10 ÷ 2 = 5."
+   "Each jump is 1 group of 2.",
+   "9 jumps of 2 make 18.",
+   "18 ÷ 2 = 9."
   ],
-  "answer": "There are 5 on each plate. 10 ÷ 2 = 5."
+  "answer": "There are 9 jumps. 18 ÷ 2 = 9."
  },
  "youdo-2": {
   "goal": "We find: 6 ÷ 2 = ?",
@@ -279,24 +280,6 @@
   "answer": "6 ÷ 2 = 3."
  },
  "youdo-3": {
-  "asks": {"n": 5, "3": "How many groups of 2 are in 16?"},
-  "goal": "We find: ? × 2 = 16 and 16 ÷ 2 = ?",
-  "steps": [
-   "Count 1 row: 8. There are 2 rows.",
-   "That makes 8 columns of 2.",
-   "Count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16.",
-   "16 in groups of 2 is 8 groups.",
-   "So 8 × 2 = 16 and 16 ÷ 2 = 8."
-  ],
-  "why": "8 columns of 2 make 16, so 16 ÷ 2 = 8.",
-  "say": [
-   "Divide undoes multiply.",
-   "8 × 2 = 16.",
-   "So 16 ÷ 2 = 8."
-  ],
-  "answer": "8 × 2 = 16 and 16 ÷ 2 = 8."
- },
- "youdo-4": {
   "asks": {"n": 5, "3": "We shared all 6. How many are in 1 team?"},
   "goal": "We find: how many in each team?",
   "steps": [
@@ -313,6 +296,24 @@
    "6 ÷ 2 = 3."
   ],
   "answer": "There are 3 in each team. 6 ÷ 2 = 3."
+ },
+ "youdo-4": {
+  "asks": {"n": 5, "3": "How many groups of 2 are in 16?"},
+  "goal": "We find: ? × 2 = 16 and 16 ÷ 2 = ?",
+  "steps": [
+   "Count 1 row: 8. There are 2 rows.",
+   "That makes 8 columns of 2.",
+   "Count in 2s, 8 times: 2, 4, 6, 8, 10, 12, 14, 16.",
+   "16 in groups of 2 is 8 groups.",
+   "So 8 × 2 = 16 and 16 ÷ 2 = 8."
+  ],
+  "why": "8 columns of 2 make 16, so 16 ÷ 2 = 8.",
+  "say": [
+   "Divide undoes multiply.",
+   "8 × 2 = 16.",
+   "So 16 ÷ 2 = 8."
+  ],
+  "answer": "8 × 2 = 16 and 16 ÷ 2 = 8."
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "What is 6 × 2? Is it 14?"},
@@ -369,20 +370,22 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali ? + Sara ? = 12. 12 ÷ 2 = 6"]}]], "write": [{"k": "eq", "rows": ["Ali ? + Sara ? = 12. 12 ÷ 2 = 6"]}, {"k": "eq", "rows": ["Ali 7 + Sara ? = 12. 12 ÷ 2 = 6"]}, {"k": "eq", "rows": ["Ali 7 + Sara 5 = 12. 12 ÷ 2 = 6"]}, {"k": "eq", "rows": ["Ali 7 + Sara 5 = 12. 12 ÷ 2 = 6", "Ali 4 + Sara 8 = 12. 12 ÷ 2 = 6"]}]}
  },
  "exit-0": {
-  "goal": "We find: 16 ÷ 2 = ?",
+  "goal": "We find: 20 ÷ 2 with groups of 2. Then 16 ÷ 2 with sharing.",
   "steps": [
-   "Start at 0.",
-   "Count up in 2s: 2, 4, 6, 8, 10, 12, 14, 16.",
-   "Count the jumps: 8.",
-   "So 16 ÷ 2 = 8."
+   "Put 20 in groups of 2.",
+   "Count the groups: 10. 20 ÷ 2 = 10.",
+   "Share 16 onto 2 plates, 1 at a time.",
+   "So there are 8 on each plate. 16 ÷ 2 = 8."
   ],
-  "why": "8 jumps of 2 land on 16. 8 × 2 = 16.",
+  "why": "10 groups of 2 make 20. 2 groups of 8 make 16.",
   "say": [
-   "Count in 2s to 16.",
-   "That is 8 jumps.",
-   "16 ÷ 2 = 8."
+   "Groups of 2: 10 groups.",
+   "Share onto 2 plates.",
+   "8 on each plate."
   ],
-  "answer": "16 ÷ 2 = 8."
+  "answer": "20 ÷ 2 = 10 and 16 ÷ 2 = 8.",
+  "keep": [{"k": "arr", "r": 2, "c": 10, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]}, [{"k": "arr", "r": 2, "c": 10, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7, 8, 9], "h": 150}, {"k": "gk", "p": [["eq", "20 ÷ 2 = {b:10} groups", 36]]}], {"k": "own", "marks": [["paint", "M47 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M77 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M107 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M261 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M291 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M321 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"]]}, [{"k": "own", "marks": [["paint", "M47 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M77 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M107 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M137 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M47 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M77 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M107 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M137 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M261 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M291 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M321 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M351 60.400000000000006a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M261 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M291 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M321 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"], ["paint", "M351 88.4a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z", "r"]]}, {"k": "gk", "p": [["eq", "16 ÷ 2 = {b:8} on each plate", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: how many in each group, and if it is grouping or sharing.",

@@ -21,23 +21,23 @@
   {
    "id": "G4_Square_numbers-exit-1",
    "n": 1,
-   "prompt": "Is 81 a square number? Complete.",
+   "prompt": "Which is a square number, 72 or 81? Circle.",
    "kind": "text",
-   "answer_line": "81 = ___ × ___ = ___ ²",
-   "read_aloud": "Say: \"Is 81 a square number? Complete.\"",
+   "answer_line": "72 81\nIt is ⟦9⟧ × ⟦9⟧ = ⟦9⟧ ².",
+   "read_aloud": "Say: \"Which is a square number, 72 or 81? Circle.\"",
    "ccss": "6.EE.A.1",
    "source_lesson": {
     "title": "Square numbers",
     "url": "lessons/g4-square-numbers/",
     "problem": "Exit 1"
    },
-   "answer": "9 × 9 = 9². Yes.",
-   "answer_full": "9 × 9 = 9². Yes.",
-   "work": "<p class=\"frame\">81 = <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span>²</p>",
+   "answer": "81. 9 × 9 = 9².",
+   "answer_full": "81. 9 × 9 = 9².",
+   "work": "<p class=\"frame\"><span class=\"pick\">72</span> <span class=\"pick\">81</span></p><p class=\"frame\">It is <span class=\"box\" data-an=\"9\"></span> × <span class=\"box\" data-an=\"9\"></span> = <span class=\"box\" data-an=\"9\"></span>².</p>",
    "teacher": {
-    "introduce": "In this problem we test 81.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find which number is a square number.",
+    "ell": "Students say: “A *square number* / is a number times itself. | 81 = [9] × [9]. / 81 is [9] squared.”",
+    "tier2": "Do 16 or 20 first. 4 × 4 = 16, so 16 is a square number."
    }
   },
   {
@@ -45,7 +45,7 @@
    "n": 2,
    "prompt": "Find 6². Nasser says 12. Is Nasser right?",
    "kind": "text",
-   "answer_line": "6² = ___ × ___ = ___",
+   "answer_line": "6² = ⟦6⟧ × ⟦6⟧ = ⟦36⟧\nYes No",
    "read_aloud": "Say: \"Find 6². Nasser says 12. Is Nasser right?\"",
    "ccss": "6.EE.A.1",
    "source_lesson": {
@@ -55,7 +55,7 @@
    },
    "answer": "6 × 6 = 36. No, Nasser did 6 × 2.",
    "answer_full": "6 × 6 = 36. No, Nasser did 6 × 2.",
-   "work": "<p class=\"frame\">6² = <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "work": "<p class=\"frame\">6² = <span class=\"box\" data-an=\"6\"></span> × <span class=\"box\" data-an=\"6\"></span> = <span class=\"box\" data-an=\"36\"></span></p><p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
    "teacher": {
     "introduce": "In this problem we find 6².",
     "ell": "Read the question aloud.",

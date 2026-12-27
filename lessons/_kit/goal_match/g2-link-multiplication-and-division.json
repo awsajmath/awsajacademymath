@@ -1,0 +1,520 @@
+{
+ "id": "G2_Link_multiplication_and_division",
+ "module": "g2_link_multiplication_and_division",
+ "gap": "The Exit asked only division with tens. The goal is multiplication and division facts from a known fact. No I Do started from a given fact.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Use 2 × 7 = 14.\", work=AN(frs(\"2 × 70 = {B}\", \"14 ÷ 2 = {B}\"), \"140\", \"7\"), a=\"140; 7\")",
+   "g": {
+    "intro": "In this problem we use 2 × 7 = 14.",
+    "teach": "70 is 7 tens, so 2 × 70 is 14 tens: 140. Division undoes multiplication: 14 ÷ 2 = 7.",
+    "how": [
+     "Say 2 × 70 in tens: 2 × 7 tens = 14 tens = 140.",
+     "Share 14 into 2 groups: 7 in each group."
+    ],
+    "say": "2 × 7 = 14, / so 2 × 7 *tens* / = 14 *tens*. | 2 × 70 = [140]. / 14 ÷ 2 = [7].",
+    "tier": "Build 2 rows of 7 counters first.",
+    "watch": "Writing 14 for 2 × 70. Response: “14 what? 14 tens.”",
+    "concrete": [
+     "Make 2 rows of 7 counters: 14.",
+     "Look at 1 row for 14 ÷ 2.",
+     "Change each counter for a ten rod. Count in 10s."
+    ],
+    "visual": [
+     "Draw 2 rows of 7 dots.",
+     "Circle 1 row for 14 ÷ 2.",
+     "Write 10 in each dot. Count the tens."
+    ],
+    "words": "I know one fact. It helps me with the next one.",
+    "best": [
+     {
+      "k": "array",
+      "rows": 2,
+      "cols": 7,
+      "showTotal": true
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 70,
+      "total": "?",
+      "answer": 140
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 14,
+      "groups": 2,
+      "each": "?",
+      "answer": 7
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "How does 2 × 7 = 14 help you?",
+    "right": "1: 140; 7 · 2: False. 120 ÷ 4 = 30.",
+    "mistake": "1: writes 14 for 2 × 70: forgets 70 is 7 tens."
+   },
+   "steps": {
+    "goal": "We find: 2 × 70 and 14 ÷ 2.",
+    "steps": [
+     "Read the fact: 2 × 7 = 14. That is 2 rows of 7.",
+     "70 is 7 tens. 2 × 7 tens = 14 tens. 2 × 70 = 140.",
+     "Share 14 into 2 rows. Each row has 7.",
+     "So 2 × 70 = 140 and 14 ÷ 2 = 7."
+    ],
+    "why": "14 tens is 140. Division undoes multiplication.",
+    "say": [
+     "2 × 7 = 14.",
+     "2 × 7 tens = 14 tens.",
+     "14 ÷ 2 = 7."
+    ],
+    "answer": "2 × 70 = 140 and 14 ÷ 2 = 7.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 7
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2 × 7 = 14"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "b10",
+         0,
+         7,
+         0,
+         {
+          "lab": "70"
+         }
+        ],
+        [
+         "b10",
+         0,
+         7,
+         0,
+         {
+          "lab": "70"
+         }
+        ]
+       ],
+       [
+        "eq",
+        "2 × 7 tens = {b:14 tens}",
+        34
+       ]
+      ]
+     },
+     [
+      {
+       "k": "grp",
+       "n": 2,
+       "each": 7
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14 ÷ 2 = 7"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "2 × 70 = {b:140}",
+        44
+       ],
+       [
+        "eq",
+        "14 ÷ 2 = {b:7}",
+        44
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Uses 1 fact to find a multiplication fact and a division fact.",
+   "materials": "14 counters, 14 ten rods",
+   "pick": [
+    1
+   ]
+  },
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"The counters are tens. Use 3 × 4 = 12.\")",
+   "g": {
+    "intro": "In this problem we use a fact we know: 3 × 4 = 12. Now the counters are tens.",
+    "teach": "Each counter is 10, so 3 × 4 tens = 12 tens = 120. 12 tens ÷ 3 = 4 tens = 40.",
+    "how": [
+     "Read the fact: 3 × 4 = 12.",
+     "Each counter is 10: 3 × 4 tens = 12 tens. 3 × 40 = 120.",
+     "Share 12 tens into 3 rows: 4 tens. 120 ÷ 3 = 40."
+    ],
+    "say": "3 × 4 = 12, / so 3 × 4 *tens* = 12 *tens*. | 3 × 40 = [120]. / 120 ÷ 3 = [40].",
+    "tier": "Do 3 × 4 = 12 with ones first. Then say 3 × 4 tens = 12 tens.",
+    "watch": "Writing 12. Response: “12 tens. What is 12 tens?”",
+    "concrete": [
+     "Make 3 rows of 4 ten rods.",
+     "Count the rods in 10s: 120.",
+     "Look at 1 row: 4 rods is 40."
+    ],
+    "visual": [
+     "Point to the 3 rows of 4 counters marked 10.",
+     "Count 1 row in 10s: 10, 20, 30, 40.",
+     "Count the 3 rows in 40s: 40, 80, 120."
+    ],
+    "words": "I know 3 × 4 = 12. What if the counters are tens?",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": 120,
+      "cols": [
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 3,
+      "cols": 4,
+      "showTotal": true
+     },
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 40,
+      "total": "?",
+      "answer": 120
+     }
+    ]
+   },
+   "g3": {
+    "say": "I know 3 × 4 = 12. I use it to find the tens facts.",
+    "ask": "What is each counter worth?",
+    "right": "120; 40",
+    "mistake": "Writes 12: forgets each counter is 10."
+   },
+   "steps": {
+    "goal": "We find: 3 × 40 and 120 ÷ 3.",
+    "steps": [
+     "Use the fact: 3 × 4 = 12.",
+     "3 × 4 tens = 12 tens. So 3 × 40 = 120.",
+     "Share 12 tens into 3 rows. Each row has 4 tens.",
+     "So 3 × 40 = 120 and 120 ÷ 3 = 40."
+    ],
+    "why": "The fact is the same, but each counter is 10. Division undoes multiplication.",
+    "say": [
+     "3 × 4 = 12.",
+     "3 × 4 tens = 12 tens.",
+     "120 ÷ 3 = 40."
+    ],
+    "answer": "3 × 40 = 120 and 120 ÷ 3 = 40.",
+    "keep": [
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 4
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 4 = 12"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "40"
+         }
+        ],
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "40"
+         }
+        ],
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "40"
+         }
+        ]
+       ],
+       [
+        "eq",
+        "3 × 4 tens = {b:12 tens}",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "40"
+         }
+        ],
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "40"
+         }
+        ],
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {
+          "lab": "40"
+         }
+        ]
+       ],
+       [
+        "eq",
+        "12 tens ÷ 3 = {b:4 tens}",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "3 × 40 = {b:120}",
+        44
+       ],
+       [
+        "eq",
+        "120 ÷ 3 = {b:40}",
+        44
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "12 ten rods, 12 counters"
+  },
+  "wedo-2": {
+   "item": "dict(prompt=\"Amal says: “160 ÷ 4 = 4.” Circle True or False.\", work=TF + AN(frs(\"16 ÷ 4 = {B}\", \"So 160 ÷ 4 = {B}\"), \"4\", \"40\"), a=\"False. 16 ÷ 4 = 4, so 160 ÷ 4 = 40.\")",
+   "g": {
+    "intro": "In this problem we check what Amal says.",
+    "teach": "16 ÷ 4 = 4, so 16 tens ÷ 4 = 4 tens. That is 40, not 4.",
+    "how": [
+     "Use the fact: 16 ÷ 4 = 4.",
+     "160 is 16 tens. 16 tens ÷ 4 = 4 tens.",
+     "4 tens is 40. Circle False."
+    ],
+    "say": "16 ÷ 4 = 4, / so 16 *tens* ÷ 4 / = 4 *tens*. | 160 ÷ 4 = [40]. / It is [False].",
+    "tier": "Do 16 ÷ 4 with 16 counters first.",
+    "watch": "Circling True. Response: “Is it 4 ones or 4 tens?”",
+    "concrete": [
+     "Make 160 with 16 ten rods.",
+     "Share them into 4 equal groups.",
+     "Count 1 group in 10s: 40."
+    ],
+    "visual": [
+     "Draw 16 sticks for 16 tens.",
+     "Circle them in 4 equal groups.",
+     "Count 1 group in 10s: 40."
+    ],
+    "words": "Same fact, but now we share tens.",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 4,
+      "each": "?",
+      "total": 160,
+      "answer": 40
+     },
+     {
+      "k": "pvchart",
+      "digits": 160
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 160,
+      "groups": 4,
+      "each": "?",
+      "answer": 40
+     }
+    ]
+   },
+   "g3": {
+    "say": "Talk to your partner. Is it 4 ones or 4 tens?",
+    "ask": "What is 160 in tens?",
+    "right": "False. 16 ÷ 4 = 4, so 160 ÷ 4 = 40.",
+    "mistake": "Circles True: forgets 160 is 16 tens."
+   },
+   "steps": {
+    "goal": "We decide: is 160 ÷ 4 = 4 true or false?",
+    "steps": [
+     "Use a fact you know: 16 ÷ 4 = 4.",
+     "160 is 16 tens. 16 tens ÷ 4 = 4 tens.",
+     "4 tens is 40, not 4.",
+     "So circle False. 160 ÷ 4 = 40."
+    ],
+    "why": "We share 16 tens, not 16 ones. Each group gets 4 tens.",
+    "say": [
+     "16 ÷ 4 = 4.",
+     "16 tens ÷ 4 = 4 tens.",
+     "160 ÷ 4 = 40. False."
+    ],
+    "answer": "False. 16 ÷ 4 = 4 and 160 ÷ 4 = 40.",
+    "keep": [
+     [
+      {
+       "k": "grp",
+       "n": 4,
+       "each": 4
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "16 ÷ 4 = 4"
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "col",
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {}
+        ],
+        [
+         "b10",
+         0,
+         4,
+         0,
+         {}
+        ]
+       ],
+       [
+        "eq",
+        "16 tens ÷ 4 = {b:4 tens}",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        0,
+        {}
+       ],
+       [
+        "eq",
+        "4 tens = {b:40}",
+        40
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "160 ÷ 4 = {b:40}",
+        42
+       ],
+       [
+        "opt",
+        [
+         "True",
+         [
+          "False",
+          "now"
+         ]
+        ],
+        {
+         "per": 4
+        }
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    1
+   ],
+   "materials": "16 ten rods, 16 counters"
+  }
+ }
+}

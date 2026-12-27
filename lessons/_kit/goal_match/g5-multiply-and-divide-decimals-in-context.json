@@ -1,0 +1,1212 @@
+{
+ "id": "G5_Multiply_and_divide_decimals_in_context",
+ "module": "g5_multiply_and_divide_decimals_in_context",
+ "gap": "The goal is to decide × or ÷ with a bar model, but the Exit printed the × and the ÷ and had no bar.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, work=choices([\"×\", \"÷\"]) + AN(fr(\"QR {B} each time\"), \"4.20\"), a=\"÷. QR 29.40 ÷ 7 = QR 4.20\")",
+   "g": {
+    "intro": "In this problem we decide: × or ÷? Then we find how much Rashid got each time.",
+    "teach": "The whole is QR 29.40. One part is missing, so we divide: QR 29.40 ÷ 7 = QR 4.20.",
+    "how": [
+     "Look at the bar. The whole is QR 29.40.",
+     "? is one part. Circle ÷.",
+     "Short division: 29.40 ÷ 7.",
+     "Write QR 4.20."
+    ],
+    "say": "One *part* is missing, / so I [divide]. | QR 29.40 ÷ 7 = QR [4.20]. / Rashid got QR [4.20] each time.",
+    "tier": "Give the first step: 29 ÷ 7 = 4 r 1 is written. Student exchanges and does 14 tenths ÷ 7.",
+    "watch": "Circling ×. Response: “Is one part more or less than QR 29.40? Less: divide.”",
+    "concrete": [
+     "Show QR 29.40 with place value counters (or play money).",
+     "Share them into 7 equal groups. Exchange a counter when it will not share.",
+     "Each group: QR 4.20."
+    ],
+    "visual": [
+     "Bar model: the whole 29.40 in 7 equal parts. One part is ?.",
+     "One part is missing, so divide: 29.40 ÷ 7 = 4.20."
+    ],
+    "words": "Is the whole missing, or one part? One part: divide.",
+    "best": [
+     {
+      "k": "barbuilder",
+      "story": "Rashid helped wash the car 7 times. Rashid earned QR 29.40 and got the same amount each time. How much did Rashid get each time?",
+      "target": {
+       "mode": "share",
+       "total": 29.4,
+       "groups": 7,
+       "each": "?",
+       "unit": "QR",
+       "k": "barmodel"
+      }
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 29.4,
+      "groups": 7,
+      "each": "?",
+      "unit": "QR"
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "29.40",
+      "b": 7,
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "say": "I look at the bar. One part is missing, so I divide.",
+    "ask": "Is the whole missing, or one part?",
+    "right": "÷. QR 29.40 ÷ 7 = QR 4.20",
+    "mistake": "Circles ×: sees 2 numbers and does not look for the missing part."
+   },
+   "steps": {
+    "goal": "We find: how much Rashid got each time.",
+    "steps": [
+     "Read the story two times. Circle 7 and 29.40.",
+     "Draw a bar: QR 29.40 in 7 equal parts. 1 part is missing: circle ÷.",
+     "Write 7 outside and 29.40 inside. Put the decimal point on top. 2 tens will not share into 7. Look at 29 ones.",
+     "Ones: 29 ÷ 7 = 4 r 1. Exchange the 1 one left for 10 tenths: 10 + 4 = 14 tenths.",
+     "Tenths: 14 ÷ 7 = 2. There are no hundredths: write 0.",
+     "So Rashid got QR 4.20 each time."
+    ],
+    "why": "We know the whole and one part is missing, so we divide.",
+    "say": [
+     "One part is missing.",
+     "I divide 29.40 by 7.",
+     "Rashid got QR 4.20."
+    ],
+    "answer": "QR 29.40 ÷ 7 = QR 4.20. Rashid got QR 4.20 each time.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "story",
+      "nums": [
+       "7 times",
+       "QR 29.40"
+      ],
+      "q": "How much each time?"
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ]
+         ],
+         "top": "QR 29.40"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 part is missing: ÷"
+       ],
+       "size": 30
+      }
+     ],
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "T",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "",
+        "",
+        ".",
+        "",
+        ""
+       ],
+       [
+        "7 )",
+        "2",
+        "9",
+        ".",
+        "4",
+        "0"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "T",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "",
+        "4",
+        ".",
+        "",
+        ""
+       ],
+       [
+        "7 )",
+        "2",
+        "9",
+        ".",
+        "14",
+        "0"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "T",
+       "O",
+       ".",
+       "t",
+       "h"
+      ],
+      "rows": [
+       [
+        "answer",
+        "",
+        "4",
+        ".",
+        "2",
+        "0"
+       ],
+       [
+        "7 )",
+        "2",
+        "9",
+        ".",
+        "14",
+        "0"
+       ]
+      ],
+      "first": true
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "4.20",
+           "g"
+          ],
+          [
+           1,
+           "4.20",
+           "g"
+          ],
+          [
+           1,
+           "4.20",
+           "g"
+          ],
+          [
+           1,
+           "4.20",
+           "g"
+          ],
+          [
+           1,
+           "4.20",
+           "g"
+          ],
+          [
+           1,
+           "4.20",
+           "g"
+          ],
+          [
+           1,
+           "4.20",
+           "g"
+          ]
+         ],
+         "top": "QR 29.40"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "QR 29.40 ÷ 7 = QR 4.20"
+       ],
+       "size": 32
+      }
+     ]
+    ]
+   },
+   "pick": [
+    1
+   ],
+   "materials": "paper strip, play money"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"7 rods are 0.84 m long in all. Finish the bar. How long is 1 rod?\", svg=bar_model([\"\"], total=\"&nbsp;\", fs=20, w=520, h=60).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work=choices([\"×\", \"÷\"]) + AN(fr(\"1 rod = {B} m\"), \"0.12\"), a=\"÷. 0.84 ÷ 7 = 0.12 m\")",
+   "g": {
+    "intro": "In this problem we draw a bar and choose × or ÷.",
+    "teach": "The whole is 0.84 m. One part is missing, so divide: 0.84 ÷ 7 = 0.12 m.",
+    "how": [
+     "Cut the bar into 7 equal parts. Write 0.84 m on top.",
+     "One part is ?. Circle ÷.",
+     "84 hundredths ÷ 7 = 12 hundredths.",
+     "One rod is 0.12 m long."
+    ],
+    "say": "One *part* is missing, / so I [divide]. | 0.84 ÷ 7 = [0.12]. / One rod is [0.12] m.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling ×. Note it: re-teach “whole or part missing?”.",
+    "concrete": [
+     "Show 0.84 m with place value counters: 8 tenths and 4 hundredths.",
+     "Share them into 7 equal groups. Exchange 1 tenth for 10 hundredths.",
+     "Each group: 0.12 m."
+    ],
+    "visual": [
+     "Bar model: the whole is 0.84. Cut it into 7 equal parts. One part is ?.",
+     "One part is missing, so divide: 0.84 ÷ 7 = 0.12."
+    ],
+    "words": "We know the whole and the number of equal parts, so we divide to find 1 rod.",
+    "best": [
+     {
+      "k": "barbuilder",
+      "story": "7 rods are 0.84 m long in all. How long is 1 rod?",
+      "target": {
+       "mode": "share",
+       "total": 0.84,
+       "groups": 7,
+       "each": "?",
+       "unit": "m",
+       "k": "barmodel"
+      }
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 0.84,
+      "groups": 7,
+      "each": "?",
+      "unit": "m"
+     },
+     {
+      "k": "column",
+      "op": "÷",
+      "a": "0.84",
+      "b": 7,
+      "mode": "steps"
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Is the whole missing, or one part?",
+    "right": "1: ÷, 0.12 m · 2: ×, QR 5.45",
+    "mistake": "Circles × for 1: does not see that 0.84 m is all 7 rods."
+   },
+   "steps": {
+    "goal": "We find: the length of 1 rod.",
+    "steps": [
+     "Read the story two times. Circle 7 and 0.84.",
+     "Cut the bar into 7 equal parts. All 7 parts are 0.84 m. 1 part is missing: circle ÷.",
+     "0.84 is 84 hundredths. Work out 84 ÷ 7.",
+     "So 84 hundredths ÷ 7 = 12 hundredths. 1 rod is 0.12 m long."
+    ],
+    "why": "We know the whole and one part is missing, so we divide. Check: 0.12 × 7 = 0.84.",
+    "say": [
+     "One part is missing.",
+     "I divide 0.84 by 7.",
+     "1 rod is 0.12 m."
+    ],
+    "answer": "0.84 m ÷ 7 = 0.12 m. 1 rod is 0.12 m long.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "story",
+      "nums": [
+       "7 rods",
+       "0.84 m"
+      ],
+      "q": "How long is 1 rod?"
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ]
+         ],
+         "top": "0.84 m"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 part is missing: ÷"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ],
+          [
+           1,
+           "?",
+           "w"
+          ]
+         ],
+         "top": "0.84 m"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "84 hundredths ÷ 7 = ?"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "0.12",
+           "g"
+          ],
+          [
+           1,
+           "0.12",
+           "g"
+          ],
+          [
+           1,
+           "0.12",
+           "g"
+          ],
+          [
+           1,
+           "0.12",
+           "g"
+          ],
+          [
+           1,
+           "0.12",
+           "g"
+          ],
+          [
+           1,
+           "0.12",
+           "g"
+          ],
+          [
+           1,
+           "0.12",
+           "g"
+          ]
+         ],
+         "top": "0.84 m"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.84 ÷ 7 = 0.12"
+       ],
+       "size": 34
+      }
+     ]
+    ]
+   },
+   "draw": [
+    [
+     "line",
+     82.3,
+     46,
+     82.3,
+     106,
+     "r"
+    ],
+    [
+     "line",
+     156.6,
+     46,
+     156.6,
+     106,
+     "r"
+    ],
+    [
+     "line",
+     230.9,
+     46,
+     230.9,
+     106,
+     "r"
+    ],
+    [
+     "line",
+     305.1,
+     46,
+     305.1,
+     106,
+     "r"
+    ],
+    [
+     "line",
+     379.4,
+     46,
+     379.4,
+     106,
+     "r"
+    ],
+    [
+     "line",
+     453.7,
+     46,
+     453.7,
+     106,
+     "r"
+    ],
+    [
+     "t",
+     268,
+     24,
+     "0.84 m",
+     "r",
+     30
+    ],
+    [
+     "t",
+     45,
+     76,
+     "?",
+     "r",
+     32
+    ]
+   ],
+   "pick": [
+    1,
+    2
+   ],
+   "line": "Circles ÷ and writes 0.12 m: one part is missing.",
+   "materials": "paper strip, place value counters"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"1 bottle of milk costs QR 1.09. How much do 5 bottles cost?\", work=choices([\"×\", \"÷\"]) + AN(fr(\"5 bottles = QR {B}\"), \"5.45\"), a=\"×. QR 1.09 × 5 = QR 5.45\")",
+   "g": {
+    "intro": "In this problem we choose × or ÷ and find the cost of 5 bottles.",
+    "teach": "We know one part. The whole is missing, so multiply: QR 1.09 × 5 = QR 5.45.",
+    "how": [
+     "Draw 5 equal parts. Write 1.09 in each.",
+     "The whole is ?. Circle ×.",
+     "5 × 1 riyal = 5 riyals. 5 × 9 dirhams = 45 dirhams.",
+     "Write QR 5.45."
+    ],
+    "say": "The *whole* is missing, / so I [multiply]. | QR 1.09 × 5 = QR [5.45].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing QR 5.9 or QR 9.50. Note it: re-teach 9 hundredths × 5 = 45 hundredths.",
+    "concrete": [
+     "Put QR 1 and 9 dirhams in play money for 1 bottle.",
+     "Make 5 of them. Join the money: 5 riyals and 45 dirhams.",
+     "Total: QR 5.45."
+    ],
+    "visual": [
+     "Bar model: 5 equal parts of 1.09. The whole is ?.",
+     "The whole is missing, so multiply: 1.09 × 5 = 5.45."
+    ],
+    "words": "We know one part and the whole is missing, so we multiply.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 5,
+      "each": 1.09,
+      "total": "?",
+      "unit": "QR"
+     },
+     {
+      "k": "column",
+      "op": "x",
+      "a": "1.09",
+      "b": "5",
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "digits": "1.09",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: the cost of 5 bottles.",
+    "steps": [
+     "Draw a bar with 5 equal parts. Each part is QR 1.09. The whole is missing: circle ×.",
+     "Multiply the riyals: 5 × QR 1 = QR 5.",
+     "Multiply the dirhams: 5 × 9 dirhams = 45 dirhams.",
+     "So 5 bottles cost 5 riyals and 45 dirhams: QR 5.45."
+    ],
+    "why": "Each bottle costs the same. We know one part, and the whole is missing, so we multiply.",
+    "say": [
+     "The whole is missing.",
+     "Multiply riyals, then dirhams.",
+     "QR 5.45."
+    ],
+    "answer": "QR 1.09 × 5 = QR 5.45",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "the whole is missing: ×"
+       ],
+       "size": 30
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "Riyals",
+        "Dirhams"
+       ],
+       "rows": [
+        [
+         "1 bottle",
+         "1",
+         "9"
+        ],
+        [
+         "5 bottles",
+         "5",
+         "?"
+        ]
+       ],
+       "first": true,
+       "hc": [
+        1
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "Riyals",
+        "Dirhams"
+       ],
+       "rows": [
+        [
+         "1 bottle",
+         "1",
+         "9"
+        ],
+        [
+         "5 bottles",
+         "5",
+         "45"
+        ]
+       ],
+       "first": true,
+       "hc": [
+        2
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "",
+         "parts": [
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ],
+          [
+           1,
+           "QR 1.09",
+           "g"
+          ]
+         ],
+         "top": "QR 5.45"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "QR 1.09 × 5 = QR 5.45"
+       ],
+       "size": 32
+      }
+     ]
+    ]
+   },
+   "pick": [
+    1,
+    2
+   ],
+   "line": "Circles × and writes QR 5.45: the whole is missing.",
+   "materials": "play money: riyals and dirhams"
+  },
+  "wedo-2": {
+   "item": "dict(OLD, prompt=\"Comics cost QR 3.29 each. Saad buys 5 comics. Saad pays with 2 QR 10 notes. How much change does Saad get?\")",
+   "g": {
+    "intro": "In this problem we find Saad's change.",
+    "teach": "2 steps: multiply to find the cost, then subtract from QR 20.",
+    "how": [
+     "2 QR 10 notes make QR 20.",
+     "The cost of 5 comics: QR 3.29 × 5 = QR 16.45.",
+     "The change: QR 20 − QR 16.45 = QR 3.55."
+    ],
+    "say": "*2 steps*: / multiply, then subtract. | QR 3.29 × 5 = QR [16.45]. / 20 − [16.45] = [3.55]. / Saad gets QR [3.55] change.",
+    "tier": "Give the first step: 5 comics cost QR 16.45 is written. Student finds 20 − 16.45.",
+    "watch": "Stopping at QR 16.45. Response: “You found the cost. Now the change.”",
+    "concrete": [
+     "Play money: put down 2 QR 10 notes.",
+     "5 comics cost QR 16.45. Count up: 55 dirhams to QR 17.",
+     "Then QR 3 to QR 20. The change is QR 3.55."
+    ],
+    "visual": [
+     "Bar: 5 parts of 3.29 = 16.45.",
+     "Number line from 16.45 to 20: jumps 0.55 and 3."
+    ],
+    "words": "Step 1: the cost. Step 2: the change.",
+    "best": [
+     {
+      "k": "column",
+      "op": "x",
+      "a": "3.29",
+      "b": "5",
+      "mode": "steps"
+     },
+     {
+      "k": "pvchart",
+      "digits": "3.29",
+      "cols": [
+       "O",
+       "t",
+       "h"
+      ]
+     },
+     {
+      "k": "numberline",
+      "from": 16,
+      "to": 20,
+      "step": 0.05,
+      "labels": [
+       16,
+       17,
+       20
+      ],
+      "open": true,
+      "jumps": [
+       [
+        16.45,
+        17,
+        "+0.55"
+       ],
+       [
+        17,
+        20,
+        "+3"
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Find the cost, then subtract from QR 20.",
+    "ask": "How much change does Saad get?",
+    "right": "QR 16.45. QR 20 − QR 16.45 = QR 3.55.",
+    "mistake": "Stops at QR 16.45: forgets to find the change from QR 20."
+   },
+   "steps": {
+    "goal": "We find: 5 × QR 3.29, then the change from QR 20.",
+    "steps": [
+     "Draw a bar model. 2 QR 10 notes make QR 20. The whole is QR 20.",
+     "Riyals: 5 × QR 3 = QR 15. Dirhams: 5 × 29 dh = 145 dh.",
+     "Exchange 100 dh for QR 1. The cost is QR 16.45.",
+     "Count up. Jump from QR 16.45 to QR 17: 55 dh.",
+     "Jump from QR 17 to QR 20: QR 3.",
+     "So the jumps make QR 3 and 55 dh. Saad gets QR 3.55 change."
+    ],
+    "why": "First we find the total cost. Then we count up to the money paid.",
+    "say": [
+     "5 comics cost QR 16.45.",
+     "Count up to QR 20.",
+     "The change is QR 3.55."
+    ],
+    "answer": "QR 16.45; QR 3.55",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16.45,
+          "5 comics",
+          "b"
+         ],
+         [
+          3.55,
+          "change ?",
+          "w"
+         ]
+        ],
+        "top": "QR 20"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ],
+         [
+          1,
+          "QR 3",
+          "b"
+         ]
+        ],
+        "top": "QR 15"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ],
+         [
+          1,
+          "29 dh",
+          "g"
+         ]
+        ],
+        "top": "145 dh"
+       }
+      ],
+      "fit": true
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           100,
+           "100 dh",
+           "g"
+          ],
+          [
+           45,
+           "45 dh",
+           "b"
+          ]
+         ],
+         "top": "145 dh"
+        },
+        {
+         "parts": [
+          [
+           100,
+           "QR 1",
+           "y"
+          ],
+          [
+           45,
+           "45 dh",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "QR 15 + QR 1 + 45 dh = QR 16.45"
+       ]
+      }
+     ],
+     {
+      "k": "open",
+      "stops": [
+       "QR 16.45",
+       "QR 17",
+       "QR 20"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "55 dh"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "QR 16.45",
+       "QR 17",
+       "QR 20"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "55 dh"
+       ],
+       [
+        1,
+        2,
+        "QR 3"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "QR 16.45",
+       "QR 17",
+       "QR 20"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "55 dh"
+       ],
+       [
+        1,
+        2,
+        "QR 3"
+       ],
+       [
+        0,
+        2,
+        "QR 3.55",
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "play money: 2 QR 10 notes, riyals and dirhams"
+  }
+ }
+}

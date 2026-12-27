@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Count back 13 from 19.",
-   "ask": "What is 19 − 13?",
+   "say": "I start at 19. I jump back 1 each time.",
+   "ask": "How many jumps do I make?",
    "look_for": {
-    "right": "6",
-    "mistake": "Counts 19 as the first step and ends on 7."
+    "right": "15",
+    "mistake": "Ends at 16: counts 19 as the first jump."
    }
   },
   {

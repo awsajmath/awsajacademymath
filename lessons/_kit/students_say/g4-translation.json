@@ -31,6 +31,7 @@
   "9049ded8fe": "A *translation* keeps / the same size. / B is bigger. | It is not a translation. / I circle [No].",
   "c6acb8a27d": "*Every vertex* moves / 5 squares left. | Each vertex moves / [5] squares [left].",
   "5629e060ca": "Left takes away from right. / Up takes away from down. | [1 right, 1 down]. / Then [2 right, 1 down].",
-  "64cc89dda3": "Move 1 *vertex* at a time. | [6] squares right and [2] squares down"
+  "64cc89dda3": "Move 1 *vertex* at a time. | [6] squares right and [2] squares down",
+  "444fdb948f": "I count from the *same vertex*. | [6] squares right / and [2] squares down. | Every vertex of B moves / [5] left and [1] down."
  }
 }

@@ -29,6 +29,7 @@
   "849f3ca4ff": "Each jump is / *one group* of 4. | [12], [16], [20]. / 5 × 4 = [20].",
   "974f738142": "*Double*, then / double again. | 7, [14], [28]. / 4 rows of 7: [28]. / 7 columns of 4: [28].",
   "6d3ea0b7da": "*Double*. / Then double the answer again. | [6] → [12] → [24]",
-  "63d1109cf5": "First choose how many go / in each row. | 4 × [6] / = [24] [6] × 4 = [24]"
+  "63d1109cf5": "First choose how many go / in each row. | 4 × [6] / = [24] [6] × 4 = [24]",
+  "508af83403": "Double 12 is [24]. / *Double again*: [48]. | 12 columns of 4. / [12] × 4 = [48]."
  }
 }

@@ -29,6 +29,8 @@
   "3889ec8bcf": "÷ 20 is ÷ 2, / then *÷ 10*. | 40.8 ÷ 2 = [20.4]. / [20.4] ÷ 10 = [2.04].",
   "6daba3bb27": "÷ 100 moves / the digits 2 *places* right. | [47] ÷ [100] = 0.47",
   "877dd8072c": "÷ 100 moves every / digit 2 *places* right. | [608] ÷ 100 = [6.08]",
-  "4a6b5f5d61": "The digits *stay the same*. / Each time they move / 1 more place right. | [123], [12.3], / [1.23], [0.123]. / 123 ÷ 1,000 = [0.123]."
+  "4a6b5f5d61": "The digits *stay the same*. / Each time they move / 1 more place right. | [123], [12.3], / [1.23], [0.123]. / 123 ÷ 1,000 = [0.123].",
+  "336cfdb674": "÷ 100: every digit moves / *2 places right*. / 0 holds the empty places. | 3.2 ÷ 100 = [0.032].",
+  "acfe48272f": "÷ 100: every digit moves / *2 places right*. | 4.5 ÷ 100 = [0.045]. / Faisal is [not] right."
  }
 }

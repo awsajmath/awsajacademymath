@@ -455,22 +455,22 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 6, "4": "How many steps of 10 make 60?"},
-  "goal": "We decide: the best scale for the data.",
+  "asks": {"n": 4, "2": "Where do the points for hours 3 and 4 go?"},
+  "goal": "We find: the 4 points for the line graph.",
   "steps": [
-   "Find the greatest number: 60. The scale must go up to 60.",
-   "Try 1s: 60 is 60 steps. That is too many steps.",
-   "Try 100s: all the data is inside 1 step. It is hard to read.",
-   "Try 10s: 60 is only 6 steps. Each number is on a mark.",
-   "So circle b) 10s."
+   "Hour 1 is 20 cars. Go across to 1, then up to 20.",
+   "Hour 2 is 50 cars. Go across to 2, then up to 50.",
+   "Hour 3 is 40. Hour 4 is 60. Mark them.",
+   "So join the 4 points in order with a ruler."
   ],
-  "why": "10, 30, 50 and 60 are all in the 10s count.",
+  "why": "Each row of the table is 1 point: the hour across, the cars up.",
   "say": [
-   "The greatest number is 60.",
-   "Every number is on a mark.",
-   "The best scale is 10s."
+   "Across to the hour.",
+   "Up to the cars.",
+   "Join with a ruler."
   ],
-  "answer": "The best scale is b) 10s.",
-  "keep": [{"k": "gk", "p": [["opt", ["a) 1s", "b) 10s", "c) 100s"], {"per": 4}]]}, {"k": "cards", "items": ["10", "30", "50", "60"], "now": [3]}, [{"k": "line", "lo": 0, "hi": 60, "step": 1, "lab": 10}, {"k": "gk", "p": [["t", "1s: 60 steps", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 100, "step": 100, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["t", "100s: less than 1 step", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 60, "step": 10, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["t", "10s: 6 steps", "k", 28]]}], [{"k": "line", "lo": 0, "hi": 60, "step": 10, "lab": 1, "pts": [[10, ""], [30, ""], [50, ""], [60, ""]]}, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 10s", "now"], "c) 100s"], {"per": 4}]]}]]
+  "answer": "Points (1, 20), (2, 50), (3, 40) and (4, 60), joined with a ruler.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 114, 170, 48], ["arrow", 311.5, 284.8, 394.8, 284.8, "o"], ["arrow", 394.8, 284.8, 394.8, 213.1, "o"], ["x", 385.8, 192.1, 18, 18]]}, {"k": "own", "marks": [["ring", 4, 166, 170, 48], ["arrow", 311.5, 284.8, 478.2, 284.8, "o"], ["arrow", 478.2, 284.8, 478.2, 87.5, "o"], ["x", 385.8, 192.1, 18, 18], ["x", 469.2, 66.5, 18, 18]]}, {"k": "own", "marks": [["ring", 4, 218, 170, 48], ["ring", 4, 270, 170, 48], ["x", 385.8, 192.1, 18, 18], ["x", 469.2, 66.5, 18, 18], ["x", 552.5, 108.3, 18, 18], ["x", 635.8, 24.6, 18, 18]]}, {"k": "own", "marks": [["line", 394.8, 201.1, 478.2, 75.5, "g"], ["line", 478.2, 75.5, 561.5, 117.3, "g"], ["line", 561.5, 117.3, 644.8, 33.6, "g"], ["x", 385.8, 192.1, 18, 18], ["x", 469.2, 66.5, 18, 18], ["x", 552.5, 108.3, 18, 18], ["x", 635.8, 24.6, 18, 18]]}],
+  "pic": {"first": true, "see": []}
  }
 }

@@ -142,25 +142,22 @@
   "keep": [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8 cm", "side": "3 cm"}, {"k": "eq", "rows": ["8 × 3 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8 cm", "side": "3 cm"}, {"k": "eq", "rows": ["8 × 3 = 24", "Area = 24 square cm"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 3], [0, 3]], "sides": ["8 cm", "3 cm", "8 cm", "3 cm"], "trace": [0, 1, 2], "in": "24 square cm"}]}, {"k": "eq", "rows": ["8 + 3 = 11      11 + 8 = 19"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 3], [0, 3]], "sides": ["8 cm", "3 cm", "8 cm", "3 cm"], "trace": [0, 1, 2, 3], "in": "24 square cm"}]}, {"k": "eq", "rows": ["19 + 3 = 22      Perimeter = 22 cm"], "size": 30}]]
  },
  "exit-0": {
-  "goal": "We find: the area and the perimeter.",
+  "goal": "We find: the area and the perimeter of the shape.",
   "steps": [
-   "The sides are 7 cm and 4 cm. That makes 4 rows of 7 squares.",
-   "4 rows of 7: 7 × 4.",
-   "Count in 7s on the number line, 4 jumps: 7, 14, 21.",
-   "7 × 4 = 28. The area is 28 square cm.",
-   "Now the perimeter. Start at a corner. Add each side once: 7 + 4 = 11. 11 + 7 = 18.",
-   "So 18 + 4 = 22. The perimeter is 22 cm. The area is 28 square cm."
+   "Split the shape into 2 rectangles.",
+   "4 × 7 = 28 and 6 × 2 = 12. Add these for the area.",
+   "Perimeter: add the 6 sides, 4 + 5 + 6 + 2 + 10 + 7.",
+   "So the area is 28 + 12 = 40 square cm. The perimeter is 34 cm."
   ],
-  "why": "Area counts the squares inside: 7 × 4. Perimeter adds every side once.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
-   "4 rows of 7.",
-   "Area is 28 square cm.",
-   "Add each side once.",
-   "Perimeter is 22 cm."
+   "Split the shape into 2 rectangles.",
+   "Add the 2 areas.",
+   "Add all 6 sides once."
   ],
-  "answer": "The area is 28 square cm. The perimeter is 22 cm.",
-  "note": "The answer key is empty. The answer (28 square cm; perimeter 22 cm) is worked out from the card's numbers.",
-  "keep": [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, {"k": "eq", "rows": ["7 × 4 = ?"]}], {"k": "line", "lo": 0, "hi": 28, "step": 7, "lab": [0, 7, 14, 21], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"]], "ask": [28]}, [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, {"k": "eq", "rows": ["7 × 4 = 28"]}], [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["7 + 4 + 7 = 18"]}], [{"k": "shape", "shapes": [{"p": [[0, 4], [7, 4], [7, 0], [0, 0]], "sides": ["7 cm", "4 cm", "7 cm", "4 cm"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["18 + 4 = 22"]}]]
+  "answer": "Area = 40 square cm. Perimeter = 34 cm.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["line", 203.5, 188, 203.5, 248, "r"]]}, {"k": "own", "marks": [["line", 203.5, 188, 203.5, 248, "r"], ["t", 143.5, 143.0, "28", "n", 28], ["t", 293.5, 218, "12", "n", 28]]}, {"k": "own", "marks": [["line", 83.5, 38, 203.5, 38, "r"], ["line", 203.5, 38, 203.5, 188, "r"], ["line", 203.5, 188, 383.5, 188, "r"], ["line", 383.5, 188, 383.5, 248, "r"], ["line", 383.5, 248, 83.5, 248, "r"], ["line", 83.5, 248, 83.5, 38, "r"]]}, [{"k": "own", "marks": [["line", 203.5, 188, 203.5, 248, "r"], ["t", 143.5, 143.0, "28", "n", 28], ["t", 293.5, 218, "12", "n", 28]]}, {"k": "eq", "rows": ["28 + 12 = 40"], "size": 34}, {"k": "eq", "rows": ["4 + 5 + 6 + 2 + 10 + 7 = 34"], "size": 30}]]
  },
  "youdo-1": {
   "goal": "We find: the area and the perimeter of the square.",

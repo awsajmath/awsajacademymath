@@ -368,36 +368,33 @@
   "fill": ["3", "2", "1", "0"]
  },
  "ido-1": {
-  "goal": "We find: every pair of whole numbers with a × b = 15.",
+  "boxes": [
+   "1",
+   "15",
+   "3",
+   "5",
+   "5",
+   "3",
+   "15",
+   "1"
+  ],
+  "goal": "We find: every pair for ab = 15.",
   "steps": [
-   "1 × 15 = 15. For a = 1, b is 15.",
-   "3 × 5 = 15. For a = 3, b is 5.",
-   "Turn the pairs around: a = 5 and a = 15.",
-   "So b is 15, 5, 3, 1. The pairs are 1 × 15, 3 × 5, 5 × 3 and 15 × 1."
+   "ab means a × b. We need 2 numbers that multiply to 15.",
+   "Go in order. Start at a = 1: 1 × 15 = 15.",
+   "Next: 3 × 5 = 15. (2 and 4 leave some over.)",
+   "Turn the arrays around for the other 2 pairs.",
+   "So the pairs are 1 × 15, 3 × 5, 5 × 3 and 15 × 1."
   ],
-  "why": "Only the factors of 15 work: 1, 3, 5 and 15. With 2 or 4 rows, some counters are left over.",
+  "why": "Only the factors of 15 work: 1, 3, 5 and 15.",
   "say": [
-   "1 times 15 is 15.",
-   "3 times 5 is 15.",
-   "Then turn them around."
+   "ab means a times b.",
+   "I go in order from 1.",
+   "Then I turn the pairs around."
   ],
-  "answer": "b = 15, 5, 3, 1. The pairs are 1 × 15, 3 × 5, 5 × 3 and 15 × 1.",
-  "pic": {
-   "fp": "ogmgt3",
-   "make": [
-    ["Take 15 counters. Make 1 row. How many are in the row?", {"k": "arr", "r": 1, "c": 15, "as": "dot", "side": "1", "top": "?"}],
-    ["Make 3 equal rows. Put 1 counter in each row. Share the other 12. How many in each row?", [{"k": "arr", "r": 3, "c": 1, "as": "dot"}, {"k": "arr", "r": 1, "c": 12, "as": "dot"}]],
-    ["Start again. Make 5 equal rows. Put 1 counter in each row. Share the other 10. How many in each row?", [{"k": "arr", "r": 5, "c": 1, "as": "dot"}, {"k": "arr", "r": 1, "c": 10, "as": "dot"}]]
-   ],
-   "see": [
-    ["Look at the table. a times b must make 15 every time.", {"k": "own", "marks": []}],
-    ["a = 1: 1 row of b makes 15. How big is b?", [{"k": "own", "marks": [["path", "M99,7 H171 V129 H99 Z", "y"], ["t", 135.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"top": "15", "n": [1, 15, "?"]}]}]],
-    ["a = 3: cut 15 into 3 equal parts. How big is 1 part?", [{"k": "own", "marks": [["path", "M177,7 H249 V129 H177 Z", "y"], ["t", 135.0, 100, "?", "r", 32], ["t", 213.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"top": "15", "n": [3, 5, "?"]}]}]],
-    ["a = 5: cut 15 into 5 equal parts. Then do the same for a = 15.", [{"k": "own", "marks": [["path", "M255,7 H327 V129 H255 Z", "y"], ["path", "M333,7 H405 V129 H333 Z", "y"], ["t", 135.0, 100, "?", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32]], "h": 150}, {"k": "bar", "rows": [{"top": "15", "n": [5, 3, "?"]}]}]],
-    ["So write b under every a. Check: a × b = 15.", {"k": "own", "marks": [["t", 135.0, 100, "?", "r", 32], ["t", 213.0, 100, "?", "r", 32], ["t", 291.0, 100, "?", "r", 32], ["t", 369.0, 100, "?", "r", 32]]}]
-   ]
-  },
-  "fill": ["15", "5", "3", "1"]
+  "answer": "1 × 15, 3 × 5, 5 × 3 and 15 × 1.",
+  "keep": [{"k": "gk", "p": [["eq", "ab = 15", 44], ["eq", "a × b = 15", 44]]}, [{"k": "arr", "r": 1, "c": 15, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 15 = 15", 34]]}], [{"k": "arr", "r": 3, "c": 5, "as": "sq"}, {"k": "gk", "p": [["eq", "3 × 5 = 15", 34]]}], [{"k": "arr", "r": 5, "c": 3, "as": "sq"}, {"k": "gk", "p": [["eq", "5 × 3 = 15", 34], ["eq", "15 × 1 = 15", 34]]}], {"k": "gk", "p": [["eq", "{b:1 × 15}", 40], ["eq", "{b:3 × 5}", 40], ["eq", "{b:5 × 3}", 40], ["eq", "{b:15 × 1}", 40]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: every pair with e − f = 6 when e is 10 or less.",
@@ -502,23 +499,33 @@
   "keep": [[{"k": "own", "marks": [["ring", 96, 4, 66, 128], ["t", 129, 102, "?", "o", 30]]}, {"k": "gk", "p": [["eq", "0 + [?] = 8", 38]]}], [{"k": "own", "marks": [["t", 129, 102, "8", "b", 30], ["ring", 162, 4, 66, 128], ["t", 195, 102, "?", "o", 30]]}, {"k": "gk", "p": [["eq", "0 + 8 = 8", 38], ["eq", "1 + [?] = 8", 38]]}], [{"k": "own", "marks": [["t", 129, 102, "8", "b", 30], ["t", 195, 102, "7", "b", 30], ["t", 261, 102, "6", "b", 30], ["t", 327, 102, "5", "b", 30]]}, {"k": "gk", "p": [["t", "a goes up 1, b goes down 1", "k", 28]]}], {"k": "own", "marks": [["t", 129, 102, "8", "b", 30], ["t", 195, 102, "7", "b", 30], ["t", 261, 102, "6", "b", 30], ["t", 327, 102, "5", "b", 30], ["t", 393, 102, "4", "b", 30], ["t", 459, 102, "3", "b", 30], ["t", 525, 102, "2", "b", 30], ["t", 591, 102, "1", "b", 30], ["t", 657, 102, "0", "b", 30]]}]
  },
  "exit-1": {
-  "boxes": ["1", "24", "2", "12", "3", "8"],
-  "goal": "We find: 3 pairs for ab = 24.",
-  "steps": [
-   "ab means a × b. Find 2 numbers that multiply to make 24.",
-   "Go in order. Start at 1: 1 × 24 = 24.",
-   "Try 2. Count the squares in each row.",
-   "Try 3. Count the squares in each row.",
-   "So 3 pairs are 1 × 24, 2 × 12 and 3 × 8. (4 × 6 works too.)"
+  "boxes": [
+   "1",
+   "14",
+   "2",
+   "7",
+   "7",
+   "2",
+   "14",
+   "1"
   ],
-  "why": "Each pair multiplies to 24.",
+  "goal": "We find: every pair for ab = 14.",
+  "steps": [
+   "ab means a × b. We need 2 numbers that multiply to 14.",
+   "Go in order. Start at a = 1: 1 × 14 = 14.",
+   "Next: 2 × 7 = 14. (3, 4, 5 and 6 leave some over.)",
+   "Turn the arrays around for the other 2 pairs.",
+   "So the pairs are 1 × 14, 2 × 7, 7 × 2 and 14 × 1."
+  ],
+  "why": "Only the factors of 14 work: 1, 2, 7 and 14.",
   "say": [
    "ab means a times b.",
    "I go in order from 1.",
-   "1 × 24, 2 × 12, 3 × 8."
+   "Then I turn the pairs around."
   ],
-  "answer": "1 × 24, 2 × 12 and 3 × 8 (4 × 6 works too).",
-  "keep": [{"k": "gk", "p": [["eq", "ab = 24", 46], ["eq", "a × b = 24", 46]]}, [{"k": "arr", "r": 1, "c": 24, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 24 = 24", 38]]}], [{"k": "arr", "r": 2, "c": 12, "as": "sq"}, {"k": "gk", "p": [["eq", "2 × [?] = 24", 38]]}], [{"k": "arr", "r": 3, "c": 8, "as": "sq"}, {"k": "gk", "p": [["eq", "3 × [?] = 24", 38]]}], {"k": "gk", "p": [["eq", "{b:1 × 24}", 42], ["eq", "{b:2 × 12}", 42], ["eq", "{b:3 × 8}", 42]]}]
+  "answer": "1 × 14, 2 × 7, 7 × 2 and 14 × 1.",
+  "keep": [{"k": "gk", "p": [["eq", "ab = 14", 44], ["eq", "a × b = 14", 44]]}, [{"k": "arr", "r": 1, "c": 14, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 14 = 14", 34]]}], [{"k": "arr", "r": 2, "c": 7, "as": "sq"}, {"k": "gk", "p": [["eq", "2 × 7 = 14", 34]]}], [{"k": "arr", "r": 7, "c": 2, "as": "sq"}, {"k": "gk", "p": [["eq", "7 × 2 = 14", 34], ["eq", "14 × 1 = 14", 34]]}], {"k": "gk", "p": [["eq", "{b:1 × 14}", 40], ["eq", "{b:2 × 7}", 40], ["eq", "{b:7 × 2}", 40], ["eq", "{b:14 × 1}", 40]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: an answer that works.",

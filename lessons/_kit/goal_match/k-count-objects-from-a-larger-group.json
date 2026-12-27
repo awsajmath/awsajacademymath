@@ -1,0 +1,11 @@
+{
+ "id": "K_Count_objects_from_a_larger_group",
+ "module": "k_count_objects_from_a_larger_group",
+ "gap": "The Exit asks students to count out a set number. The only easy You Do problem asked them to count red cubes.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-3"
+  ]
+ ]
+}

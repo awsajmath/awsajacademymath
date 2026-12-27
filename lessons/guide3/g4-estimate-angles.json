@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "A reflex angle is more than 180°.",
-   "ask": "What is the best estimate?",
+   "say": "All 3 choices are more than 90°. Which one is the closest?",
+   "ask": "Is it close to 90°, 135° or 180°?",
    "look_for": {
-    "right": "c) 260°",
-    "mistake": "Picks b) 190°: does not see how big the turn is."
+    "right": "b) 140°",
+    "mistake": "Picks c) 175°: does not compare with a straight line."
    }
   },
   {
@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the best estimate for the angle?",
+   "ask": "Is it more or less than 45°? More or less than 90°?",
    "look_for": {
-    "right": "c) 140°",
-    "mistake": "Picks a) 40°: does not see the angle is obtuse."
+    "right": "About 60° (accept 50 to 70).",
+    "mistake": "Writes 120: does not see that the angle is less than 90°."
    }
   },
   {

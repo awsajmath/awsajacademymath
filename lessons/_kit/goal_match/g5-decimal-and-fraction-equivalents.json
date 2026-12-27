@@ -1,0 +1,418 @@
+{
+ "id": "G5_Decimal_and_fraction_equivalents",
+ "module": "g5_decimal_and_fraction_equivalents",
+ "gap": "The goal also asks for a decimal as a fraction. No I Do, We Do, You Do or Exit asked it.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-2"
+  ]
+ ],
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"1 small square is 1 hundredth. Write 0.09 as a fraction.\", svg=W(hsq(9, cell=30)), work=AN(fr(\"0.09 = {F}\"), \"9\", \"100\"), a=\"0.09 = 9/100\")",
+   "g": {
+    "intro": "In this problem we write a decimal as a fraction.",
+    "teach": "The last digit of 0.09 is in the hundredths. 0.09 is 9 hundredths: 9 over 100.",
+    "how": [
+     "Read the places: 0 tenths, 9 hundredths.",
+     "Count the shaded squares: 9 out of 100.",
+     "Write 9 over 100."
+    ],
+    "say": "0.09 is *9 hundredths*. / Hundredths are over 100. | 0.09 = [9] over [100].",
+    "tier": "Do 0.9 first: 9 full columns, 9 over 10. Then 0.09: 9 small squares, 9 over 100.",
+    "watch": "Writing 9 over 10. Response: “9 over 10 is 9 full columns. Point to the 9: which place?”",
+    "concrete": [
+     "Cover 9 small squares of a hundred square with counters.",
+     "Put 0.09 on a place value chart with counters.",
+     "Say it: 9 out of 100."
+    ],
+    "visual": [
+     "Shade 9 squares of a hundred square.",
+     "Write under it: 0.09 = 9 hundredths = 9 over 100."
+    ],
+    "words": "Which place is the last digit in? That place gives the bottom number.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 9
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.09"
+     },
+     {
+      "k": "thousandgrid",
+      "shaded": 90
+     }
+    ]
+   },
+   "g3": {
+    "say": "The place of the last digit gives the bottom number.",
+    "ask": "Which place is the 9 in?",
+    "right": "0.09 = 9/100",
+    "mistake": "Writes 9/10: reads 9 hundredths as 9 tenths."
+   },
+   "steps": {
+    "boxes": [
+     "9",
+     "100"
+    ],
+    "goal": "We find: 0.09 as a fraction.",
+    "steps": [
+     "Read the places: 0.09 has 0 tenths and 9 hundredths.",
+     "1 hundredth is 1 small square. 9 squares are shaded.",
+     "Hundredths are over 100.",
+     "So 0.09 = 9/100."
+    ],
+    "why": "0.09 is 9 out of 100 equal parts.",
+    "say": [
+     "0.09 is 9 hundredths.",
+     "Hundredths are over 100.",
+     "0.09 = 9/100."
+    ],
+    "answer": "0.09 = 9/100.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.09"
+      ],
+      "hl": [
+       "h"
+      ]
+     },
+     {
+      "k": "sq100",
+      "n": 9,
+      "names": [
+       "9 squares"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": 9,
+       "names": [
+        "9 hundredths"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.09 = ?/100"
+       ],
+       "size": 38
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": 9,
+       "names": [
+        "9 hundredths"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.09 = 9/100"
+       ],
+       "size": 38
+      }
+     ]
+    ]
+   },
+   "materials": "hundred square, 9 counters"
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Write each decimal as a fraction.\", work=AN(fr(\"0.8 = {F} &nbsp;&nbsp;&nbsp; 0.08 = {F}\"), \"8\", \"10\", \"8\", \"100\"), a=\"0.8 = 8/10 and 0.08 = 8/100\")",
+   "g": {
+    "intro": "In this problem we write 2 decimals as fractions.",
+    "teach": "0.8 is 8 tenths: 8 over 10. 0.08 is 8 hundredths: 8 over 100.",
+    "how": [
+     "Find the place of the last digit.",
+     "0.8: tenths, so over 10.",
+     "0.08: hundredths, so over 100."
+    ],
+    "say": "The *last place* / gives the bottom number. | 0.8 is 8 [tenths]. / 0.08 is 8 [hundredths].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 8 over 10 for both. Note it; reteach the 2 places on a hundred square.",
+    "concrete": [
+     "Cover 8 full columns of a hundred square: 0.8.",
+     "Cover 8 small squares of another: 0.08.",
+     "Say each one as a fraction."
+    ],
+    "visual": [
+     "2 hundred squares: 8 columns shaded, 8 small squares shaded.",
+     "Write 8 over 10 and 8 over 100 under them."
+    ],
+    "words": "Tenths are over 10. Hundredths are over 100.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 8
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 80
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.08"
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Which place is the 8 in?",
+    "right": "1: 85/100 = 0.85 · 2: 8/10 and 8/100",
+    "mistake": "Writes 8/10 for 0.08: reads hundredths as tenths."
+   },
+   "steps": {
+    "boxes": [
+     "8",
+     "10",
+     "8",
+     "100"
+    ],
+    "goal": "We find: 0.8 and 0.08 as fractions.",
+    "steps": [
+     "0.8 has 1 place after the point: 8 tenths.",
+     "0.08 has 2 places after the point: 8 hundredths.",
+     "Tenths are over 10. Hundredths are over 100.",
+     "So 0.8 = 8/10 and 0.08 = 8/100."
+    ],
+    "why": "The place of the last digit tells the size of the parts.",
+    "say": [
+     "0.8 is 8 tenths.",
+     "0.08 is 8 hundredths."
+    ],
+    "answer": "0.8 = 8/10 and 0.08 = 8/100.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "sq100",
+      "n": 80,
+      "names": [
+       "0.8 = 8 tenths"
+      ]
+     },
+     {
+      "k": "sq100",
+      "n": [
+       80,
+       8
+      ],
+      "names": [
+       "0.8",
+       "0.08 = 8 hundredths"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": [
+        80,
+        8
+       ],
+       "names": [
+        "0.8",
+        "0.08"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.8 = ?/10",
+        "0.08 = ?/100"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": [
+        80,
+        8
+       ],
+       "names": [
+        "0.8",
+        "0.08"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.8 = 8/10",
+        "0.08 = 8/100"
+       ],
+       "size": 34
+      }
+     ]
+    ]
+   },
+   "line": "8/10 and 8/100: reads the place of the last digit.",
+   "materials": "2 hundred squares, 80 counters"
+  },
+  "wedo-1": {
+   "item": "dict(prompt=\"Write each decimal as a fraction.\", work=AN(fr(\"0.6 = {F} &nbsp;&nbsp;&nbsp; 0.06 = {F}\"), \"6\", \"10\", \"6\", \"100\"), a=\"0.6 = 6/10 and 0.06 = 6/100\")",
+   "g": {
+    "intro": "In this problem we write 2 decimals as fractions.",
+    "teach": "0.6 is 6 tenths: 6 over 10. 0.06 is 6 hundredths: 6 over 100.",
+    "how": [
+     "Find the place of the last digit.",
+     "0.6: tenths, so over 10.",
+     "0.06: hundredths, so over 100."
+    ],
+    "say": "The *last place* / gives the bottom number. | 0.6 is 6 [tenths]. / 0.06 is 6 [hundredths].",
+    "tier": "Do 0.6 first: shade 6 full columns. Then 0.06: shade 6 small squares.",
+    "watch": "Writing 6 over 10 for both. Response: “Point to the 6 in 0.06. Which place?”",
+    "concrete": [
+     "Cover 6 full columns of a hundred square: 0.6.",
+     "Cover 6 small squares of another: 0.06.",
+     "Say each one as a fraction."
+    ],
+    "visual": [
+     "Draw 2 hundred squares: shade 6 columns, then 6 small squares.",
+     "Write 6 over 10 and 6 over 100 under them."
+    ],
+    "words": "Tenths are over 10. Hundredths are over 100.",
+    "best": [
+     {
+      "k": "decimalgrid",
+      "shaded": 6
+     },
+     {
+      "k": "decimalgrid",
+      "shaded": 60
+     },
+     {
+      "k": "pvchart",
+      "cols": [
+       "O",
+       "t",
+       "h",
+       "th"
+      ],
+      "digits": "0.06"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say each decimal by its place, then write the fraction.",
+    "ask": "Which place is the 6 in?",
+    "right": "6/10 and 6/100",
+    "mistake": "Writes 6/10 for 0.06: reads hundredths as tenths."
+   },
+   "steps": {
+    "boxes": [
+     "6",
+     "10",
+     "6",
+     "100"
+    ],
+    "goal": "We find: 0.6 and 0.06 as fractions.",
+    "steps": [
+     "0.6 has 1 place after the point: 6 tenths.",
+     "0.06 has 2 places after the point: 6 hundredths.",
+     "Tenths are over 10. Hundredths are over 100.",
+     "So 0.6 = 6/10 and 0.06 = 6/100."
+    ],
+    "why": "The place of the last digit tells the size of the parts.",
+    "say": [
+     "0.6 is 6 tenths.",
+     "0.06 is 6 hundredths."
+    ],
+    "answer": "0.6 = 6/10 and 0.06 = 6/100.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "sq100",
+      "n": 60,
+      "names": [
+       "0.6 = 6 tenths"
+      ]
+     },
+     {
+      "k": "sq100",
+      "n": [
+       60,
+       6
+      ],
+      "names": [
+       "0.6",
+       "0.06 = 6 hundredths"
+      ]
+     },
+     [
+      {
+       "k": "sq100",
+       "n": [
+        60,
+        6
+       ],
+       "names": [
+        "0.6",
+        "0.06"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.6 = ?/10",
+        "0.06 = ?/100"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "sq100",
+       "n": [
+        60,
+        6
+       ],
+       "names": [
+        "0.6",
+        "0.06"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.6 = 6/10",
+        "0.06 = 6/100"
+       ],
+       "size": 34
+      }
+     ]
+    ]
+   },
+   "materials": "2 hundred squares, 66 counters"
+  }
+ }
+}

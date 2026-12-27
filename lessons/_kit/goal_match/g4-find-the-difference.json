@@ -1,0 +1,279 @@
+{
+ "id": "G4_Find_the_difference",
+ "module": "g4_find_the_difference",
+ "gap": "We Do 4 had 2 negative numbers. The goal is a positive and a negative number, and no I Do shows 2 negative numbers.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(OLD, prompt=\"What is the difference between −7 and 11? Circle.\", a=\"b) 18\")",
+   "g": {
+    "intro": "In this problem we choose the difference.",
+    "teach": "−7 is below 0 and 11 is above 0. Jump to 0, then to 11: 7 + 11 = 18.",
+    "how": [
+     "Jump from −7 to 0: 7.",
+     "Jump from 0 to 11: 11.",
+     "7 + 11 = 18. Circle b)."
+    ],
+    "say": "I *jump to 0*, / then from 0. | 7 + 11 = [18]. / The difference is [18].",
+    "tier": "Give the split: −7 to 0 is 7 and 0 to 11 is 11 are written. Student adds.",
+    "watch": "Circling 4 (11 − 7). Response: “Are the numbers on the same side of 0?”",
+    "concrete": [
+     "Make a floor number line with 0 in the middle.",
+     "Stand on −7. Step to 0: 7 steps.",
+     "Step on to 11: 11 steps. Add: 18."
+    ],
+    "visual": [
+     "Draw 2 jumps: −7 to 0 and 0 to 11.",
+     "Write 7 and 11 on the jumps. Add: 18."
+    ],
+    "words": "The difference is how many steps apart. Jump to 0, then from 0.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": -8,
+      "to": 12,
+      "jumps": [
+       [
+        -7,
+        0,
+        "7"
+       ],
+       [
+        0,
+        11,
+        "11"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       7,
+       11
+      ],
+      "answer": 18
+     },
+     {
+      "k": "barchart",
+      "cats": [
+       "how far"
+      ],
+      "vals": [
+       18
+      ],
+      "step": 1,
+      "max": 19,
+      "work": {
+       "do": "bars",
+       "bars": [
+        [
+         "how far",
+         [
+          [
+           7,
+           "b",
+           1,
+           "7"
+          ],
+          [
+           11,
+           "o",
+           2,
+           "11"
+          ]
+         ]
+        ]
+       ],
+       "max": 19,
+       "say": [
+        "Build up from −7 to 11. The blue line is {0}.",
+        "From −7 up to 0: |7| steps.",
+        "From 0 up to 11: ~11~ steps. 7 + 11 = [18]. // One number is below 0 and one is above 0, so add the 2 parts. // The difference is *18*."
+       ],
+       "eq": [
+        "The difference:",
+        "18"
+       ],
+       "noaxis": true,
+       "lines": [
+        [
+         7,
+         "0",
+         0
+        ]
+       ],
+       "sq": 1
+      }
+     }
+    ]
+   },
+   "g3": {
+    "say": "Now we choose the answer. First, picture the number line.",
+    "ask": "Is −7 on the same side of 0 as 11?",
+    "right": "b) 18",
+    "mistake": "Circles 4: does 11 − 7 and forgets it is −7."
+   },
+   "steps": {
+    "goal": "We decide: which choice is the difference between −7 and 11.",
+    "steps": [
+     "Mark −7 and 11 on the number line. 0 is between them.",
+     "Jump to 0. From −7 to 0 is 7.",
+     "From 0 to 11 is 11.",
+     "Add the 2 parts: 7 + 11.",
+     "So 7 + 11 = 18. Circle b) 18."
+    ],
+    "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+    "say": [
+     "I jump to 0.",
+     "Then I jump from 0.",
+     "Circle b) 18."
+    ],
+    "answer": "b) 18",
+    "keep": [
+     {
+      "k": "line",
+      "lo": -12,
+      "hi": 12,
+      "step": 1,
+      "pts": [
+       [
+        -7,
+        "",
+        "r"
+       ],
+       [
+        11,
+        "",
+        "b"
+       ]
+      ],
+      "jumps": []
+     },
+     {
+      "k": "line",
+      "lo": -12,
+      "hi": 12,
+      "step": 1,
+      "pts": [
+       [
+        -7,
+        "",
+        "r"
+       ],
+       [
+        11,
+        "",
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        -7,
+        0,
+        "7"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": -12,
+      "hi": 12,
+      "step": 1,
+      "pts": [
+       [
+        -7,
+        "",
+        "r"
+       ],
+       [
+        11,
+        "",
+        "b"
+       ]
+      ],
+      "jumps": [
+       [
+        -7,
+        0,
+        "7"
+       ],
+       [
+        0,
+        11,
+        "11"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": -12,
+       "hi": 12,
+       "step": 1,
+       "pts": [
+        [
+         -7,
+         "",
+         "r"
+        ],
+        [
+         11,
+         "",
+         "b"
+        ]
+       ],
+       "jumps": [
+        [
+         -7,
+         0,
+         "7"
+        ],
+        [
+         0,
+         11,
+         "11"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 + 11 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "7 + 11 = 18"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 4",
+        "b) 18",
+        "c) −4",
+        "d) 7"
+       ],
+       "w": 4,
+       "now": [
+        1
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "a number line from −12 to 12",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

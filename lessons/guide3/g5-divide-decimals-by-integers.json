@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Exchange the 1 one for 10 tenths.",
-   "ask": "What is 5.28 ÷ 4?",
+   "say": "I exchange what is left, 2 times.",
+   "ask": "How many are left? What do we do with them?",
    "look_for": {
-    "right": "1.32",
-    "mistake": "Writes 1.02: drops each leftover instead of exchanging it."
+    "right": "1.42",
+    "mistake": "Writes 1.02: drops the 2 ones left over."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Do the exit ticket on your own, then check how you feel.",
    "ask": "What is 7.32 ÷ 3?",
    "look_for": {
-    "right": "1: 2.44 · 2: 20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
+    "right": "1: 2.44 · 2: 2.06. 8.24 is 100 times smaller than 824, so the answer is 100 times smaller.",
     "mistake": "Writes 2.1 for 1: drops the 1 one left over instead of exchanging it."
    }
   },

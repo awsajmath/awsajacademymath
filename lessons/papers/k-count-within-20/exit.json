@@ -21,26 +21,24 @@
   {
    "id": "K_Count_within_20-exit-1",
    "n": 1,
-   "prompt": "Fill in the track.",
+   "prompt": "Count. Write the next 2 numbers.",
    "kind": "text",
-   "answer_line": "",
-   "read_aloud": "Say: \"Fill in the track.\" Point to the picture.",
+   "answer_line": "There are ⟦17⟧.\nNext: ⟦18⟧, ⟦19⟧",
+   "read_aloud": "Say: \"Count. Write the next 2 numbers.\" Point to the picture.",
    "ccss": "K.CC.A.1, K.CC.A.2, K.CC.B.5",
    "source_lesson": {
     "title": "Count within 20",
     "url": "lessons/k-count-within-20/",
     "problem": "Exit 1"
    },
-   "answer": "18 and 19",
-   "answer_full": "18 and 19",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 72\" width=\"328\" height=\"72\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"36.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">16</text><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"100.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">17</text><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"292.0\" y=\"46.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" text-anchor=\"middle\">20</text></svg>",
-   "inline_answer": true,
+   "answer": "There are 17. Next: 18, 19",
+   "answer_full": "There are 17. Next: 18, 19",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 208 180\" width=\"208\" height=\"180\"><rect x=\"4\" y=\"4\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"24.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"44\" y=\"4\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"64.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"84\" y=\"4\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"104.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"124\" y=\"4\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"144.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"164\" y=\"4\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"184.0\" cy=\"24.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"44\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"24.0\" cy=\"64.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"44\" y=\"44\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"64.0\" cy=\"64.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"84\" y=\"44\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"104.0\" cy=\"64.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"124\" y=\"44\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"144.0\" cy=\"64.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"164\" y=\"44\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"184.0\" cy=\"64.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"96\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"24.0\" cy=\"116.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"44\" y=\"96\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"64.0\" cy=\"116.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"84\" y=\"96\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"104.0\" cy=\"116.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"124\" y=\"96\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"144.0\" cy=\"116.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"164\" y=\"96\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"184.0\" cy=\"116.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"4\" y=\"136\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"24.0\" cy=\"156.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"44\" y=\"136\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"64.0\" cy=\"156.0\" r=\"14.8\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"84\" y=\"136\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"124\" y=\"136\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"164\" y=\"136\" width=\"40\" height=\"40\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/></svg>",
+   "work": "<p class=\"frame\">There are <span class=\"box\" data-an=\"17\"></span>.</p><p class=\"frame\">Next: <span class=\"box\" data-an=\"18\"></span>, <span class=\"box\" data-an=\"19\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we fill in the track.",
-    "say": "“Read it yourself. Say each number.”",
-    "ell": "Read the numbers aloud.",
-    "tier2": "Allow a number track.",
-    "if_stuck": "Reteach the prerequisite: count to 20 on a number track, finger on each box, then count back from 20."
+    "introduce": "In this problem we count the counters. Then we count on 2 more.",
+    "ell": "Students say: “The full frame is *10*. / I count on to [17]. | *Next* comes [18], / then [19].”",
+    "tier2": "Count the counters only. Then find 1 next number."
    }
   },
   {

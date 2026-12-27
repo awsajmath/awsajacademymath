@@ -1,0 +1,11 @@
+{
+ "id": "G3_Partition_numbers_to_1000",
+ "module": "g3_partition_numbers_to_1000",
+ "gap": "The Exit has numbers with a 0. No You Do has one; You Do 1, 2 and 3 are the same task.",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-6"
+  ]
+ ]
+}

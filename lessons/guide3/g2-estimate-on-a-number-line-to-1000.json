@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone, then check how you feel.",
-   "ask": "Is 934 closer to 900 or 1,000?",
+   "ask": "What is halfway? Is 934 before or after it?",
    "look_for": {
-    "right": "900 (halfway is 950; 934 is less than halfway)",
-    "mistake": "Circling 1,000 because 934 is big."
+    "right": "Halfway is 950. The arrow is a little before 950.",
+    "mistake": "Draws the arrow near 1,000: thinks 934 is big."
    }
   },
   {

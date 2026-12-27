@@ -21,24 +21,23 @@
   {
    "id": "G3_Flexible_partitioning_of_numbers_to_10000-exit-1",
    "n": 1,
-   "prompt": "Complete.",
-   "kind": "number",
-   "answer_line": "2,339 = 2,000 + 300 + ___ + 19",
-   "read_aloud": "Say: \"Complete.\"",
+   "prompt": "Break apart 5,846 in 2 ways.",
+   "kind": "text",
+   "answer_line": "5,000 + 800 + ⟦40⟧ + 6\n5,000 + 700 + ⟦140⟧ + 6",
+   "read_aloud": "Say: \"Break apart 5,846 in 2 ways.\"",
    "ccss": "4.NBT.A.2",
    "source_lesson": {
     "title": "Break apart numbers to 10,000 in different ways",
     "url": "lessons/g3-flexible-partitioning-of-numbers-to-10000/",
     "problem": "Exit 1"
    },
-   "answer": "20",
-   "answer_full": "20",
-   "work": "<p class=\"frame\">2,339 = 2,000 + 300 + <span class=\"box\"></span> + 19</p>",
-   "boxes": 2,
+   "answer": "40 · 140",
+   "answer_full": "40 · 140",
+   "work": "<p class=\"frame\">5,000 + 800 + <span class=\"box\" data-an=\"40\"></span> + 6</p><p class=\"frame\">5,000 + 700 + <span class=\"box\" data-an=\"140\"></span> + 6</p>",
    "teacher": {
-    "introduce": "In this problem we find a non-standard part.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we break apart 5,846 in 2 ways.",
+    "ell": "Students say: “I exchange 1 hundred / for *10 tens*. | The first part is [40]. / The second part is [140]. / The total is still 5,846.”",
+    "tier2": "Start with 146 = 100 + 40 + 6. Then 146 = 140 + 6."
    }
   },
   {

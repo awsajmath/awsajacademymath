@@ -221,22 +221,23 @@
   ]
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Is 934 more or less than 950?"},
-  "goal": "We decide: is 934 closer to 900 or 1,000?",
+  "goal": "We find: halfway, and where 934 goes.",
   "steps": [
-   "934 is between 900 and 1,000.",
-   "Halfway is 950.",
-   "934 is less than 950.",
-   "So 934 is closer to 900."
+   "The line goes from 900 to 1,000.",
+   "Half of 100 is 50. Halfway is 950.",
+   "934 is less than 950. It goes before halfway.",
+   "950 − 934 = 16. It is a little before halfway.",
+   "So halfway is 950. Draw the arrow a little before 950."
   ],
-  "why": "Less than halfway means closer to the start, 900.",
+  "why": "934 is only 16 less than halfway.",
   "say": [
    "Halfway is 950.",
    "934 is less than 950.",
-   "Closer to 900."
+   "Draw it just before halfway."
   ],
-  "answer": "934 is closer to 900.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "answer": "Halfway is 950. The arrow to 934 goes a little before 950.",
+  "keep": [{"k": "line", "lo": 900, "hi": 1000, "step": 50, "lab": "ends", "ring": [900, 1000]}, {"k": "line", "lo": 900, "hi": 1000, "step": 50, "lab": [900, 950, 1000], "half": 950}, {"k": "line", "lo": 900, "hi": 1000, "step": 50, "lab": [900, 950, 1000], "half": 950, "shade": [[900, 950, "y"]]}, {"k": "line", "lo": 900, "hi": 1000, "step": 50, "lab": [900, 950, 1000], "half": 950, "jumps": [[934, 950, "16"]]}, {"k": "line", "lo": 900, "hi": 1000, "step": 50, "lab": [900, 950, 1000], "half": 950, "pts": [[934, "934", "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "goal": "We find: the number halfway between 100 and 200.",

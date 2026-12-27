@@ -1,0 +1,325 @@
+{
+ "id": "K_Recognise_and_name_2D_shapes",
+ "module": "k_recognise_and_name_2d_shapes",
+ "gap": "The Exit had 1 shape and 2 names to pick from. The goal is to name 4 shapes.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the rectangle and the square.\", svg=pics([(TRI, \"pink\"), (turn(RECT, 90), \"blue\"), (DIA, \"yellow\"), (\"circle\", \"green\"), (HOUSE, \"orange\")], size=86, per=5, letters=True, box=None, write=False, gap=36), a=\"rectangle: B · square: C\")",
+   "g": {
+    "intro": "In this problem we find 2 shapes by name.",
+    "teach": "This rectangle has 2 long sides and 2 short sides. A square has 4 sides, all the same, in any turn.",
+    "how": [
+     "Say the name of the shapes you know.",
+     "Count the sides. 4 sides: B and C.",
+     "B: 2 long, 2 short. It is the rectangle.",
+     "C: all the same. It is the square. Circle both."
+    ],
+    "say": "[B] has 2 long, 2 short sides: / a *rectangle*. | [C] has 4 sides, all the same: / a *square*.",
+    "tier": "Find the shapes with 4 sides first. Then name each one.",
+    "watch": "Leaving out C because it is turned. Response: “Turn it back. 4 sides, all the same. What is it?”",
+    "concrete": [
+     "Put out a triangle, a rectangle, a square, a circle and a 5-sided shape.",
+     "Turn the square on a corner.",
+     "Say “rectangle”, then “square”. Students hold it up."
+    ],
+    "visual": [
+     "Point to each shape. Count its sides.",
+     "Find the 2 shapes with 4 sides.",
+     "Circle the rectangle and the square."
+    ],
+    "words": "Which one is the rectangle? Which one is the square?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "triangle",
+       {
+        "name": "rectangle",
+        "rotate": 90
+       },
+       {
+        "name": "square",
+        "rotate": 45
+       },
+       "circle"
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         0
+        ],
+        [
+         2,
+         0
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         0,
+         4
+        ]
+       ],
+       [
+        [
+         2,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "sorter",
+      "items": [
+       "A triangle",
+       "B rectangle",
+       "C square",
+       "D circle"
+      ],
+      "groups": [
+       "4 sides",
+       "not 4 sides"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which one is the rectangle? Which one is the square?",
+    "right": "rectangle: B · square: C",
+    "mistake": "Leaves out C: thinks a turned square is not a square."
+   },
+   "steps": {
+    "goal": "We find: the rectangle and the square.",
+    "steps": [
+     "Count the sides of each shape. B and C have 4 sides.",
+     "B has 2 long sides and 2 short sides. It is the rectangle.",
+     "C is turned. Its 4 sides are all the same. It is the square.",
+     "So circle B, the rectangle, and C, the square."
+    ],
+    "why": "Turning a shape does not change its name. We look at the sides.",
+    "say": [
+     "B has 2 long, 2 short sides.",
+     "It is the rectangle.",
+     "C has 4 sides, all the same.",
+     "It is the square."
+    ],
+    "answer": "B is the rectangle. C is the square.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        61,
+        172,
+        "3 sides",
+        "k",
+        22
+       ],
+       [
+        "t",
+        183,
+        172,
+        "4 sides",
+        "k",
+        22
+       ],
+       [
+        "t",
+        305,
+        172,
+        "4 sides",
+        "k",
+        22
+       ],
+       [
+        "t",
+        427,
+        172,
+        "round",
+        "k",
+        22
+       ],
+       [
+        "t",
+        549,
+        172,
+        "5 sides",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        127,
+        1,
+        112,
+        140,
+        "r"
+       ],
+       [
+        "t",
+        183,
+        172,
+        "rectangle",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        127,
+        1,
+        112,
+        140,
+        "b"
+       ],
+       [
+        "t",
+        183,
+        172,
+        "rectangle",
+        "k",
+        22
+       ],
+       [
+        "ring",
+        249,
+        1,
+        112,
+        140,
+        "r"
+       ],
+       [
+        "t",
+        305,
+        172,
+        "square",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       190
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        127,
+        1,
+        112,
+        140,
+        "r"
+       ],
+       [
+        "t",
+        183,
+        172,
+        "rectangle",
+        "k",
+        22
+       ],
+       [
+        "ring",
+        249,
+        1,
+        112,
+        140,
+        "r"
+       ],
+       [
+        "t",
+        305,
+        172,
+        "square",
+        "k",
+        22
+       ]
+      ],
+      "crop": [
+       0,
+       0,
+       610,
+       190
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Knows the names rectangle and square, also when they are turned.",
+   "materials": "5 flat shapes: triangle, rectangle, square, circle, 5-sided shape",
+   "draw": [
+    [
+     "ring",
+     127,
+     1,
+     112,
+     140,
+     "r"
+    ],
+    [
+     "ring",
+     249,
+     1,
+     112,
+     140,
+     "r"
+    ]
+   ]
+  }
+ }
+}

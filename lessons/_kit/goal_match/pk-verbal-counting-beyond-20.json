@@ -1,0 +1,160 @@
+{
+ "id": "PK_Verbal_counting_beyond_20",
+ "module": "pk_verbal_counting_beyond_20",
+ "gap": "The Exit had only 1 wrong choice, 52, and nobody who counts 23, 24 picks 52.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"What comes after 28? Circle it.\", svg=stack(ntrack(22, 29, s=90, hide=(29,)), cards([30, 27, 29], w=90, h=104, fs=62, gap=70), gap=36), a=\"29 (on the right)\")",
+   "g": {
+    "intro": "In this problem we count on from 22.",
+    "teach": "The next number is 1 more. After 28 comes 29.",
+    "how": [
+     "Start at 22.",
+     "Count on: 23, 24, 25, 26, 27, 28.",
+     "What comes next? Circle 29."
+    ],
+    "say": "After 20 / we *keep counting*. | 28, / [29].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling 30: skips 29. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Stand on 22 on a floor track.",
+     "Step and count on to 29."
+    ],
+    "visual": [
+     "Put a finger on 22.",
+     "Move 1 box for each number. Say the one after 28."
+    ],
+    "words": "Start at 22. Count on. What comes after 28?",
+    "best": [
+     {
+      "k": "numbertrack",
+      "from": 20,
+      "to": 30,
+      "hide": [
+       29
+      ],
+      "marker": 22
+     },
+     {
+      "k": "hundred",
+      "end": 100,
+      "window": [
+       21,
+       30
+      ],
+      "hide": [
+       29
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 1,
+      "from": 22
+     }
+    ]
+   },
+   "g3": {
+    "say": "Start at 22 and count on.",
+    "ask": "What comes after 28?",
+    "right": "29",
+    "mistake": "Circles 30: skips 29."
+   },
+   "steps": {
+    "goal": "We find: the number that comes after 28.",
+    "steps": [
+     "Point and say: 22, 23 ... 28.",
+     "What number comes after 28?",
+     "So 29 comes after 28. Circle 29."
+    ],
+    "why": "When we count, 29 comes right after 28.",
+    "say": [
+     "28, then 29.",
+     "29 comes after 28."
+    ],
+    "answer": "29 comes after 28.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        1,
+        1,
+        636,
+        96
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        543,
+        1,
+        92,
+        96
+       ],
+       [
+        "path",
+        "M590 -4Q634 -52 678 -4M675 -16L678 -4L666 -7",
+        "o"
+       ]
+      ],
+      "crop": [
+       -8,
+       -46,
+       744,
+       300
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        640,
+        12,
+        78,
+        74,
+        "w"
+       ],
+       [
+        "t",
+        679,
+        49,
+        "29",
+        "b",
+        46
+       ],
+       [
+        "ring",
+        480,
+        131,
+        104,
+        118,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "ring",
+     480,
+     131,
+     104,
+     118,
+     "r"
+    ]
+   ],
+   "line": "Counts on in the 20s and circles 29. Note who circles 30 or 27.",
+   "materials": "a number track to 30"
+  }
+ }
+}

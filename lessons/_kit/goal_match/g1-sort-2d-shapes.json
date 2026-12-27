@@ -1,0 +1,425 @@
+{
+ "id": "G1_Sort_2D_shapes",
+ "module": "g1_sort_2d_shapes",
+ "gap": "The goal is to sort and say the rule. The Exit asked only for the name of a triangle.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Sort into 2 groups. Write the letters. Write the rule.\", svg=(lambda C: C.W(__import__(\"defs._cc_b1\", fromlist=[\"cstack\"]).cstack(pics([(RECT, \"yellow\"), (HEX, \"pink\"), (C_HEX, \"blue\"), (KITE, \"green\")], size=100, per=4), C.tchart(heads=(\"Group 1\", \"Group 2\"), w=250, h=74), gap=6)))(__import__(\"defs._yb14_c\", fromlist=[\"S\"])), work=AN(frame(f\"{BOX} sides and\") + frame(f\"{BOX} sides\"), \"4\", \"6\"), a=\"Group 1: A, D (4 sides) · Group 2: B, C (6 sides)\")",
+   "g": {
+    "intro": "In this problem we sort 4 shapes and write the rule.",
+    "teach": "The rule is what is the same in each group. Count the sides.",
+    "how": [
+     "Count the sides: A 4, B 6, C 6, D 4.",
+     "A and D go together: 4 sides.",
+     "B and C go together: 6 sides."
+    ],
+    "say": "I count the *sides*. | A and [D] have [4] sides. / B and C have [6] sides.",
+    "tier": "First task: count the sides of A and D.",
+    "watch": "Putting C with A because it looks different from B. Response: “Count the sides of C.”",
+    "concrete": [
+     "Put out 4 card shapes.",
+     "Lay a straw on each side. Count.",
+     "Put the shapes with the same number together."
+    ],
+    "visual": [
+     "Make a check mark on each side as you count.",
+     "Write 4 or 6 next to each shape.",
+     "Write the letters and the rule."
+    ],
+    "words": "What is the same in this group?",
+    "best": [
+     {
+      "k": "shapes2d",
+      "shapes": [
+       "rectangle",
+       "hexagon",
+       {
+        "name": "hexagon",
+        "regular": false
+       },
+       "kite"
+      ],
+      "show": [
+       "sides"
+      ]
+     },
+     {
+      "k": "patternblocks",
+      "job": "sort",
+      "given": true,
+      "items": [
+       {
+        "n": "rectangle",
+        "in": 0
+       },
+       {
+        "n": "kite",
+        "in": 0
+       },
+       {
+        "n": "hexagon",
+        "in": 1
+       },
+       {
+        "n": "hexagon",
+        "r": 30,
+        "in": 1
+       }
+      ],
+      "groups": [
+       {
+        "t": "4 sides",
+        "l": []
+       },
+       {
+        "t": "6 sides",
+        "l": []
+       }
+      ],
+      "titles": false,
+      "words": "The rule: 4 sides and 6 sides."
+     },
+     {
+      "k": "geoboard",
+      "size": 5,
+      "shapes": [
+       [
+        [
+         0,
+         1
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         0,
+         3
+        ]
+       ],
+       [
+        [
+         1,
+         0
+        ],
+        [
+         3,
+         0
+        ],
+        [
+         4,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         0,
+         2
+        ]
+       ]
+      ],
+      "show": [
+       "sides"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many sides does each shape have?",
+    "right": "A and D: 4 sides. B and C: 6 sides. The groups can change places.",
+    "mistake": "Puts C with A: goes by the look and does not count the sides."
+   },
+   "steps": {
+    "goal": "We find: 2 groups and the rule.",
+    "steps": [
+     "Count the sides of each shape.",
+     "A and D have 4 sides.",
+     "B and C have 6 sides.",
+     "So the rule is 4 sides and 6 sides."
+    ],
+    "why": "All the shapes in a group have the same number of sides.",
+    "say": [
+     "Count the sides.",
+     "A and D: 4 sides.",
+     "B and C: 6 sides."
+    ],
+    "answer": "A and D: 4 sides. B and C: 6 sides.",
+    "boxes": [
+     "4",
+     "6"
+    ],
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        107,
+        30,
+        "4",
+        "r",
+        26
+       ],
+       [
+        "t",
+        241,
+        30,
+        "6",
+        "b",
+        26
+       ],
+       [
+        "t",
+        368,
+        30,
+        "6",
+        "b",
+        26
+       ],
+       [
+        "t",
+        509,
+        30,
+        "4",
+        "r",
+        26
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        107,
+        30,
+        "4",
+        "r",
+        26
+       ],
+       [
+        "t",
+        241,
+        30,
+        "6",
+        "b",
+        26
+       ],
+       [
+        "t",
+        368,
+        30,
+        "6",
+        "b",
+        26
+       ],
+       [
+        "t",
+        509,
+        30,
+        "4",
+        "r",
+        26
+       ],
+       [
+        "ring",
+        8,
+        4,
+        118,
+        148,
+        "r"
+       ],
+       [
+        "ring",
+        410,
+        4,
+        118,
+        148,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        107,
+        30,
+        "4",
+        "r",
+        26
+       ],
+       [
+        "t",
+        241,
+        30,
+        "6",
+        "b",
+        26
+       ],
+       [
+        "t",
+        368,
+        30,
+        "6",
+        "b",
+        26
+       ],
+       [
+        "t",
+        509,
+        30,
+        "4",
+        "r",
+        26
+       ],
+       [
+        "ring",
+        8,
+        4,
+        118,
+        148,
+        "r"
+       ],
+       [
+        "ring",
+        410,
+        4,
+        118,
+        148,
+        "r"
+       ],
+       [
+        "ring",
+        142,
+        4,
+        118,
+        148,
+        "b"
+       ],
+       [
+        "ring",
+        276,
+        4,
+        118,
+        148,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         107,
+         30,
+         "4",
+         "r",
+         26
+        ],
+        [
+         "t",
+         241,
+         30,
+         "6",
+         "b",
+         26
+        ],
+        [
+         "t",
+         368,
+         30,
+         "6",
+         "b",
+         26
+        ],
+        [
+         "t",
+         509,
+         30,
+         "4",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         8,
+         4,
+         118,
+         148,
+         "r"
+        ],
+        [
+         "ring",
+         410,
+         4,
+         118,
+         148,
+         "r"
+        ],
+        [
+         "ring",
+         142,
+         4,
+         118,
+         148,
+         "b"
+        ],
+        [
+         "ring",
+         276,
+         4,
+         118,
+         148,
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "A and D: {r:4} sides",
+         30
+        ],
+        [
+         "eq",
+         "B and C: {b:6} sides",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Counts the sides. A and D: 4 sides. B and C: 6 sides.",
+   "materials": "4 paper shapes, straws",
+   "show": {
+    "v": [],
+    "at": {
+     "1": "A, D",
+     "3": "B, C"
+    }
+   }
+  }
+ }
+}

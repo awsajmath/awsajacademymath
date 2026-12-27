@@ -21,25 +21,23 @@
   {
    "id": "G4_Multiply_divide_multiples_of_10_basic_facts-exit-1",
    "n": 1,
-   "prompt": "Find 70 × 60.",
+   "prompt": "Use the basic facts.",
    "kind": "text",
-   "answer_line": "7 × 6 = ___\n7 tens × 6 tens\n= ___ hundreds\n70 × 60 = ___",
-   "read_aloud": "Say: \"Find 70 × 60.\"",
+   "answer_line": "7 × 6 = ⟦42⟧\n70 × 60 = ⟦4,200⟧\n32 tens ÷ 4 tens = ⟦8⟧\n320 ÷ 40 = ⟦8⟧",
+   "read_aloud": "Say: \"Use the basic facts.\"",
    "ccss": "4.NBT.A.1, 4.NBT.B.5, 4.NBT.B.6",
    "source_lesson": {
     "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
     "url": "lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
     "problem": "Exit 1"
    },
-   "answer": "42; 42 hundreds; 4,200",
-   "answer_full": "42; 42 hundreds; 4,200",
-   "work": "<p class=\"frame\">7 × 6 = <span class=\"box\"></span></p><p class=\"big\">7 tens × 6 tens</p><p class=\"frame\">= <span class=\"box\"></span> hundreds</p><p class=\"frame\">70 × 60 = <span class=\"box\"></span></p>",
+   "answer": "42; 4,200 · 8; 8",
+   "answer_full": "42; 4,200 · 8; 8",
+   "work": "<p class=\"frame\">7 × 6 = <span class=\"box\" data-an=\"42\"></span></p><p class=\"frame\">70 × 60 = <span class=\"box\" data-an=\"4,200\"></span></p><p class=\"frame\">32 tens ÷ 4 tens = <span class=\"box\" data-an=\"8\"></span></p><p class=\"frame\">320 ÷ 40 = <span class=\"box\" data-an=\"8\"></span></p>",
    "teacher": {
-    "introduce": "Find 70 × 60.",
-    "say": "“Read it yourself. Say the fact, then the place.”",
-    "ell": "Read aloud. Frame: “___ tens × ___ tens = ___ hundreds.”",
-    "tier2": "Allow a multiplication chart.",
-    "if_stuck": "Reteach the prerequisite: tens × tens = hundreds. 1 ten × 1 ten is 1 hundred: show a 10 by 10 square."
+    "introduce": "We multiply and divide with basic facts.",
+    "ell": "Students say: “7 × 6 = [42]. / *Tens × tens* = hundreds. / 70 × 60 = [4,200]. | 32 tens ÷ 4 tens = [8]. / 320 ÷ 40 = [8].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

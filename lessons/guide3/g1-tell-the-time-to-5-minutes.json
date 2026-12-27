@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many minutes past is the 4?",
+   "ask": "Is the long hand on the past side or the to side?",
    "look_for": {
-    "right": "20 minutes past 3",
-    "mistake": "Writes 4 minutes past 3."
+    "right": "A: 20 minutes past 11 · B: 10 minutes to 2",
+    "mistake": "Writes 10 minutes to 1: gives the hour it has passed."
    }
   },
   {

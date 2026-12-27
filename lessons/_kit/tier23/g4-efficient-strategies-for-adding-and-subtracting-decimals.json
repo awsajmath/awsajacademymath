@@ -28,6 +28,8 @@
   "b01f60275c": "Fewer: add the hundredths and tenths only (0.46 + 0.87). Then the ones and tens.",
   "349557bfe9": "Smaller: 8 + 3 first. Then 8 + 3.1.",
   "221055c90a": "Give the first number. The student finds the rest, then tries a different first number.",
-  "7f32fa7999": "Give the first number. The student finds the rest, then tries a different first number."
+  "7f32fa7999": "Give the first number. The student finds the rest, then tries a different first number.",
+  "1530b77e53": "Give the first step: circle 16 − 6.33 together. Then jump back 6.",
+  "deaa581859": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

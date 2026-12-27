@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I take one part from the whole to check.",
-   "ask": "Is 39 + 43 = 82 correct?",
+   "say": "Check + with −. Check − with +.",
+   "ask": "What is the inverse of adding?",
    "look_for": {
-    "right": "43, so Yes, correct (82 − 43 = 39 also checks it)",
-    "mistake": "Adds 39 + 43 again: checks with the same addition, not subtraction."
+    "right": "A. 82 − 39 = 43. B. 65 + 26 = 91, not 81.",
+    "mistake": "Adds 39 + 43 again: that is not the inverse."
    }
   },
   {
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Work alone, then check how you feel.",
-   "ask": "What are the two subtractions for the bar?",
+   "ask": "Which sign do you use to check each one?",
    "look_for": {
-    "right": "45 − 32 = 13 · 45 − 13 = 32",
-    "mistake": "Writing 32 − 13: taking the whole from a part."
+    "right": "A: − 24 · B: + 60 · B is correct",
+    "mistake": "Circles A: does not see that 24 is not 34."
    }
   },
   {

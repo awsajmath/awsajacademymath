@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What type of angle is 122°?",
+   "ask": "Which scale starts at 0? Is it more or less than 90°?",
    "look_for": {
-    "right": "obtuse",
-    "mistake": "Circles acute: mixes up acute and obtuse."
+    "right": "75°; acute",
+    "mistake": "Writes 105°: reads the wrong scale."
    }
   },
   {

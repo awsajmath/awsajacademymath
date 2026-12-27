@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "What number divided by 7 gives 10?",
+   "ask": "What number divided by 6 gives 3?",
    "look_for": {
-    "right": "1: 6; 70 · 2: 9; 6",
-    "mistake": "Writes 17 in ___ ÷ 7 = 10: adds 7 and 10, not multiplies."
+    "right": "1: 6; 18 · 2: 9; 6",
+    "mistake": "Writes 2 in ? ÷ 6 = 3: does 6 ÷ 3, but the total is missing."
    }
   },
   {

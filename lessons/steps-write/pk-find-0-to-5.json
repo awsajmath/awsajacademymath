@@ -316,28 +316,22 @@
   "pic": {"fp": "j93her", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, -2, 240, 396]}, {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 0, 220, 120], ["t", 66, 93, "1", "k", 24], ["t", 110, 97, "2", "k", 24], ["t", 154, 93, "3", "k", 24]]}, {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 136, 220, 120, "b"]]}]}
  },
  "exit-0": {
-  "goal": "We find: the card that shows zero.",
+  "goal": "We find: how many on each card.",
   "steps": [
-   "Zero means none. Look at each card.",
-   "Count here: 4 dots. Is that zero?",
-   "So this card has 0 dots. Circle it."
+   "Count the dots. How many?",
+   "3 dots. Look at this card. How many?",
+   "No dots is 0. Count the fingers.",
+   "So there are 4 fingers. Draw a line to 4."
   ],
-  "why": "Zero means none. An empty card has no dots.",
+  "why": "We count, then we find the number. None is 0.",
   "say": [
-   "4 dots. 2 fingers.",
-   "No dots: zero."
+   "3 dots.",
+   "No dots: 0.",
+   "4 fingers."
   ],
-  "answer": "The empty card in the middle shows zero.",
-  "pic": {
-   "fp": "13svq7f",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -4, 500, 152]},
-    {"k": "own", "crop": [-8, -4, 500, 152], "marks": [["path", "M18 6h92a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-92a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"]]},
-    {"k": "own", "crop": [-8, -4, 500, 152], "marks": [["path", "M206 6h92a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-92a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "b"]]}
-   ]
-  }
+  "answer": "The card with 3 dots goes to 3. The empty card goes to 0. The 4 fingers go to 4.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", -3, -1, 118, 118]], "crop": [-8, -8, 488, 312]}, {"k": "own", "marks": [["line", 56, 132, 428, 198, "b"], ["ring", 189, -1, 118, 118]], "crop": [-8, -8, 488, 312]}, {"k": "own", "marks": [["line", 56, 132, 428, 198, "b"], ["line", 248, 132, 44, 198, "b"], ["ring", 381, -3, 94, 122]], "crop": [-8, -8, 488, 312]}, {"k": "own", "marks": [["line", 56, 132, 428, 198, "b"], ["line", 248, 132, 44, 198, "b"], ["line", 428, 134, 236, 198, "b"]], "crop": [-8, -8, 488, 312]}]
  },
  "youdo-2": {
   "goal": "We find: how many dots there are.",

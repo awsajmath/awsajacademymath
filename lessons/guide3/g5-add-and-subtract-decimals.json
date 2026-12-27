@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Write 1.5 as 1.50 to subtract.",
+   "say": "Write 0.9 as 0.90 to subtract.",
    "ask": "How much water is left?",
    "look_for": {
-    "right": "0.85 L",
-    "mistake": "Writes 1.15 L: takes the smaller digit from the bigger in each column."
+    "right": "0.65 L",
+    "mistake": "Writes 1.46 L: lines up the last digits, not the points."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is 12.25 + 3.09?",
+   "ask": "What is 12.25 + 3.09? What is 8.47 − 2.9?",
    "look_for": {
-    "right": "15.34",
-    "mistake": "Forgetting to exchange: 15.214."
+    "right": "15.34; 5.57",
+    "mistake": "Writes 6.57 for 8.47 − 2.9: exchanges 1 one but does not cross it out."
    }
   },
   {

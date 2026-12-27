@@ -1,0 +1,719 @@
+{
+ "id": "G1_Block_diagrams",
+ "module": "g1_block_diagrams",
+ "gap": "The goal is read and shade a block diagram. No I Do shaded one and the Exit asked only to read.",
+ "new": {
+  "ido-1": {
+   "item": "dict(prompt=\"Shade the block diagram. How many more chose rice than soup?\", wide=True, svg=svg.side_by_side(dtable([\"Food\",\"Children\"],[[\"rice\",9],[\"soup\",4]],widths=[150,150]), blocks([\"rice\",\"soup\"],[None,None],top=10,cw=110,lab_fs=20), gap=40).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work=AN(big(\"{B} more\"),\"5\"), a=\"rice 9 blocks, soup 4 blocks; 9 − 4 = 5 more\", notes=\"Find 9 on the scale. Draw a line across the rice column. Shade from the bottom up to the line. Do the same for soup: 4. Then point to the gap: 5 blocks.\")",
+   "g": {
+    "intro": "In this problem we shade the blocks. Then we find how many more.",
+    "teach": "1 block is 1 child. We shade up to the number. The gap between the 2 tops is how many more: 9 − 4 = 5.",
+    "how": [
+     "Rice is 9. Find 9 on the scale. Shade up to 9.",
+     "Soup is 4. Shade up to 4.",
+     "Look at the gap: 9 − 4 = 5.",
+     "Write 5."
+    ],
+    "say": "Rice is [9] blocks. / Soup is [4] blocks. | The *gap* is how many more. / 9 − 4 = [5].",
+    "tier": "Give the first step: draw the line at 9. Student shades up to it.",
+    "watch": "Shading 1 block for 9. Response: “1 block is 1 child. Shade 9 blocks.”",
+    "concrete": [
+     "Build a tower of 9 cubes for rice and 4 cubes for soup.",
+     "Stand them side by side.",
+     "Count the extra cubes: 5."
+    ],
+    "visual": [
+     "Draw a line across the column at the number.",
+     "Shade from the bottom up to the line.",
+     "Point to the gap between the 2 tops."
+    ],
+    "words": "Find the number on the scale first. Then shade up to it.",
+    "best": [
+     {
+      "k": "cube",
+      "towers": [
+       9,
+       4
+      ],
+      "work": {
+       "do": "graph",
+       "names": [
+        "rice",
+        "soup"
+       ],
+       "vals": [
+        9,
+        4
+       ],
+       "from": "table"
+      }
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "rice",
+        "value": 9
+       },
+       {
+        "label": "soup",
+        "value": 4
+       }
+      ],
+      "diff": "?",
+      "answer": 5
+     },
+     {
+      "k": "cube",
+      "towers": [
+       9,
+       4
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Read the table. Then shade up to the number.",
+    "ask": "What number do I shade up to for rice?",
+    "right": "rice 9 blocks, soup 4 blocks; 5 more",
+    "mistake": "Writes 13: adds the 2 columns."
+   },
+   "steps": {
+    "goal": "We find: the blocks to shade, and how many more chose rice.",
+    "steps": [
+     "Rice is 9. Find 9 on the scale. Draw a line.",
+     "Shade from the bottom up to 9.",
+     "Soup is 4. Shade up to 4.",
+     "Look at the gap between the 2 tops.",
+     "So 9 − 4 = 5. 5 more chose rice than soup."
+    ],
+    "why": "1 block is 1 child. The gap is the extra children.",
+    "say": [
+     "Rice: shade 9.",
+     "Soup: shade 4.",
+     "9 − 4 = 5. 5 more."
+    ],
+    "answer": "Rice 9 blocks, soup 4 blocks. 9 − 4 = 5. 5 more chose rice.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        56,
+        296,
+        48
+       ],
+       [
+        "ring",
+        358,
+        36,
+        28,
+        28
+       ],
+       [
+        "line",
+        390,
+        51,
+        500,
+        51,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        56,
+        296,
+        48
+       ],
+       [
+        "fill",
+        390,
+        51,
+        110,
+        234,
+        "y"
+       ],
+       [
+        "line",
+        390,
+        51,
+        500,
+        51,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        66,
+        "9",
+        "r",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        108,
+        296,
+        48
+       ],
+       [
+        "fill",
+        390,
+        51,
+        110,
+        234,
+        "y"
+       ],
+       [
+        "line",
+        390,
+        51,
+        500,
+        51,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        66,
+        "9",
+        "r",
+        24
+       ],
+       [
+        "fill",
+        500,
+        181,
+        110,
+        104,
+        "y"
+       ],
+       [
+        "line",
+        500,
+        181,
+        610,
+        181,
+        "r"
+       ],
+       [
+        "t",
+        555,
+        196,
+        "4",
+        "r",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        390,
+        51,
+        110,
+        234,
+        "y"
+       ],
+       [
+        "line",
+        390,
+        51,
+        500,
+        51,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        66,
+        "9",
+        "r",
+        24
+       ],
+       [
+        "fill",
+        500,
+        181,
+        110,
+        104,
+        "y"
+       ],
+       [
+        "line",
+        500,
+        181,
+        610,
+        181,
+        "r"
+       ],
+       [
+        "t",
+        555,
+        196,
+        "4",
+        "r",
+        24
+       ],
+       [
+        "arrow",
+        555,
+        175,
+        555,
+        57,
+        "b"
+       ],
+       [
+        "t",
+        585,
+        115,
+        "?",
+        "b",
+        30
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         390,
+         51,
+         110,
+         234,
+         "y"
+        ],
+        [
+         "line",
+         390,
+         51,
+         500,
+         51,
+         "r"
+        ],
+        [
+         "t",
+         445,
+         66,
+         "9",
+         "r",
+         24
+        ],
+        [
+         "fill",
+         500,
+         181,
+         110,
+         104,
+         "y"
+        ],
+        [
+         "line",
+         500,
+         181,
+         610,
+         181,
+         "r"
+        ],
+        [
+         "t",
+         555,
+         196,
+         "4",
+         "r",
+         24
+        ],
+        [
+         "arrow",
+         555,
+         175,
+         555,
+         57,
+         "b"
+        ],
+        [
+         "t",
+         585,
+         115,
+         "5",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "9 − 4 = {b:5}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "13 cubes in 2 colors",
+   "draw": [
+    [
+     "fill",
+     390,
+     51,
+     110,
+     234,
+     "y"
+    ],
+    [
+     "line",
+     390,
+     51,
+     500,
+     51,
+     "r"
+    ],
+    [
+     "t",
+     445,
+     66,
+     "9",
+     "r",
+     24
+    ],
+    [
+     "fill",
+     500,
+     181,
+     110,
+     104,
+     "y"
+    ],
+    [
+     "line",
+     500,
+     181,
+     610,
+     181,
+     "r"
+    ],
+    [
+     "t",
+     555,
+     196,
+     "4",
+     "r",
+     24
+    ]
+   ]
+  },
+  "exit-1": {
+   "item": "dict(prompt=\"Shade the block diagram. Use the table.\", wide=True, svg=svg.side_by_side(dtable([\"Food\",\"Children\"],[[\"apple\",6],[\"banana\",8]],widths=[150,150]), blocks([\"apple\",\"banana\"],[None,None],top=10,cw=110,lab_fs=20), gap=40).replace(\"<svg \", '<svg data-write=\"1\" ', 1), work=\"\", a=\"apple 6 blocks, banana 8 blocks\")",
+   "g": {
+    "intro": "In this problem we shade a block diagram.",
+    "teach": "1 block is 1 child. We shade up to the number in the table.",
+    "how": [
+     "Apple is 6. Find 6 on the scale. Shade up to 6.",
+     "Banana is 8. Shade up to 8."
+    ],
+    "say": "*1 block* is 1 child. | Apple: shade [6]. / Banana: shade [8].",
+    "tier": "First task: point to 6 on the scale.",
+    "watch": "Shading only block number 6. Response: “6 children need 6 blocks.”",
+    "concrete": [
+     "Build a tower of 6 cubes for apple.",
+     "Build a tower of 8 cubes for banana.",
+     "Shade as many blocks as cubes."
+    ],
+    "visual": [
+     "Draw a line across the apple column at 6.",
+     "Draw a line across the banana column at 8.",
+     "Shade from the bottom up to each line."
+    ],
+    "words": "Read the number. Find it on the scale. Shade up to it.",
+    "best": [
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       8
+      ],
+      "work": {
+       "do": "graph",
+       "names": [
+        "apple",
+        "banana"
+       ],
+       "vals": [
+        6,
+        8
+       ],
+       "from": "table"
+      }
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       8
+      ]
+     },
+     {
+      "k": "tally",
+      "cats": [
+       "apple",
+       "banana"
+      ],
+      "counts": [
+       6,
+       8
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "How many more like yellow? What do I shade up to for apple?",
+    "right": "1: 10 − 3 = 7 more · 2: apple 6 blocks, banana 8 blocks",
+    "mistake": "Writes 13, adding the columns. Shades only 1 block for 6."
+   },
+   "steps": {
+    "goal": "We find: how many blocks to shade for each fruit.",
+    "steps": [
+     "Read the table. Apple is 6.",
+     "Find 6 on the scale. Shade up to 6.",
+     "Banana is 8. Find 8 on the scale.",
+     "So shade 6 blocks for apple and 8 blocks for banana."
+    ],
+    "why": "1 block is 1 child.",
+    "say": [
+     "Read the number.",
+     "Find it on the scale.",
+     "Shade up to it."
+    ],
+    "answer": "Apple 6 blocks, banana 8 blocks.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        56,
+        296,
+        48
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        358,
+        114,
+        28,
+        28
+       ],
+       [
+        "fill",
+        390,
+        129,
+        110,
+        156,
+        "y"
+       ],
+       [
+        "line",
+        390,
+        129,
+        500,
+        129,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        144,
+        "6",
+        "r",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        108,
+        296,
+        48
+       ],
+       [
+        "ring",
+        358,
+        62,
+        28,
+        28
+       ],
+       [
+        "fill",
+        390,
+        129,
+        110,
+        156,
+        "y"
+       ],
+       [
+        "line",
+        390,
+        129,
+        500,
+        129,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        144,
+        "6",
+        "r",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        390,
+        129,
+        110,
+        156,
+        "y"
+       ],
+       [
+        "line",
+        390,
+        129,
+        500,
+        129,
+        "r"
+       ],
+       [
+        "t",
+        445,
+        144,
+        "6",
+        "r",
+        24
+       ],
+       [
+        "fill",
+        500,
+        77,
+        110,
+        208,
+        "y"
+       ],
+       [
+        "line",
+        500,
+        77,
+        610,
+        77,
+        "r"
+       ],
+       [
+        "t",
+        555,
+        92,
+        "8",
+        "r",
+        24
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Shades 1 block for each child: apple 6, banana 8.",
+   "materials": "14 cubes in 2 colors",
+   "draw": [
+    [
+     "fill",
+     390,
+     129,
+     110,
+     156,
+     "y"
+    ],
+    [
+     "line",
+     390,
+     129,
+     500,
+     129,
+     "r"
+    ],
+    [
+     "t",
+     445,
+     144,
+     "6",
+     "r",
+     24
+    ],
+    [
+     "fill",
+     500,
+     77,
+     110,
+     208,
+     "y"
+    ],
+    [
+     "line",
+     500,
+     77,
+     610,
+     77,
+     "r"
+    ],
+    [
+     "t",
+     555,
+     92,
+     "8",
+     "r",
+     24
+    ]
+   ]
+  }
+ }
+}

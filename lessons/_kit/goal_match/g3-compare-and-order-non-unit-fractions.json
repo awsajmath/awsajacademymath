@@ -1,0 +1,178 @@
+{
+ "id": "G3_Compare_and_order_non_unit_fractions",
+ "module": "g3_compare_order_non_unit_fractions",
+ "gap": "The Exit only compares fractions with the same denominator. The goal is also the same numerator, and to order.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"1. Compare. 2. Order.\", svg=__import__('defs._yb24', fromlist=['hstack']).hstack(cmpc((4, 8), (7, 8), fs=44), ordr([(6, 7), (6, 10), (6, 8)]), gap=36), work=\"\", a=\"4/8 < 7/8. 6/10, 6/8, 6/7\")",
+   "g": {
+    "intro": "In this problem we compare 2 fractions, then order 3 fractions.",
+    "teach": "Same denominator: more parts is greater. Same numerator: more equal parts in the whole means smaller parts.",
+    "how": [
+     "4 eighths and 7 eighths: same-size parts. 4 is less than 7.",
+     "6 sevenths, 6 tenths, 6 eighths: 6 parts each.",
+     "Tenths are the smallest parts. Sevenths are the biggest."
+    ],
+    "say": "4 eighths is [less than] / 7 eighths. | All have 6 parts. / Tenths are the *smallest* parts. / [6 tenths], [6 eighths], / [6 sevenths].",
+    "tier": "Use the printed strips. Compare 6 tenths and 6 sevenths first. Then place 6 eighths.",
+    "watch": "Writing 6/7 first because 7 is the smallest number. Response: “Which parts are smaller, sevenths or tenths?”",
+    "concrete": [
+     "Take 2 printed eighths strips. Shade 4 parts and 7 parts.",
+     "Shade 6 parts on a sevenths, a tenths and an eighths strip.",
+     "Line them up: shortest first."
+    ],
+    "visual": [
+     "Draw 2 bars in 8 parts. Shade 4 and 7.",
+     "Draw 3 bars of the same length in 7, 10 and 8 parts.",
+     "Shade 6 parts of each. Order by the length shaded."
+    ],
+    "words": "Is the denominator the same, or the numerator?",
+    "best": [
+     {
+      "k": "fractionstrips",
+      "dens": [
+       1,
+       7,
+       8,
+       10
+      ]
+     },
+     {
+      "k": "fractionlines",
+      "dens": [
+       7,
+       8,
+       10
+      ]
+     },
+     {
+      "k": "compare",
+      "a": "4/8",
+      "b": "7/8"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "Which parts are the smallest: sevenths, tenths or eighths?",
+    "right": "4/8 < 7/8. 6/10, 6/8, 6/7",
+    "mistake": "Writes 6/7, 6/8, 6/10: thinks a greater denominator is a greater fraction."
+   },
+   "steps": {
+    "goal": "We find: < or >, then the order.",
+    "steps": [
+     "4/8 and 7/8: same-size parts. 4 parts is less than 7 parts.",
+     "6/7, 6/10 and 6/8: 6 parts each. Look at the size of the parts.",
+     "More equal parts means smaller parts. Tenths are the smallest, then eighths, then sevenths.",
+     "So 4/8 < 7/8, and the order is 6/10, 6/8, 6/7."
+    ],
+    "why": "With the same denominator we compare the numerators. With the same numerator, the greatest denominator is the smallest fraction.",
+    "say": [
+     "Same denominator: more parts.",
+     "Same numerator: bigger parts."
+    ],
+    "answer": "4/8 < 7/8. From smallest to greatest: 6/10, 6/8, 6/7.",
+    "keep": [
+     {
+      "k": "frac",
+      "items": [
+       [
+        4,
+        8,
+        "4/8",
+        "o"
+       ],
+       [
+        7,
+        8,
+        "7/8",
+        "g"
+       ]
+      ],
+      "h": 210
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        6,
+        7,
+        "6/7",
+        "o"
+       ],
+       [
+        6,
+        10,
+        "6/10",
+        "g"
+       ],
+       [
+        6,
+        8,
+        "6/8",
+        "b"
+       ]
+      ],
+      "h": 210
+     },
+     {
+      "k": "frac",
+      "items": [
+       [
+        6,
+        10,
+        "6/10",
+        "g"
+       ],
+       [
+        6,
+        8,
+        "6/8",
+        "b"
+       ],
+       [
+        6,
+        7,
+        "6/7",
+        "o"
+       ]
+      ],
+      "h": 210
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "4/8 [<] 7/8",
+       "6/10 < 6/8 < 6/7"
+      ]
+     }
+    ]
+   },
+   "line": "Compares with the same denominator; orders with the same numerator.",
+   "materials": "fraction strips: eighths, sevenths, tenths",
+   "show": {
+    "v": [
+     "<"
+    ],
+    "at": {
+     "4": "6",
+     "5": "10",
+     "6": "6",
+     "7": "8",
+     "8": "6",
+     "9": "7"
+    }
+   }
+  }
+ }
+}

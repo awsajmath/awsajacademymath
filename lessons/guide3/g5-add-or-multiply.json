@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Each bottom number is 3 times the top number above it.",
-   "ask": "What is 6 × 3?",
+   "say": "First link 4 and 20 by adding. Then link them by multiplying.",
+   "ask": "How many more is 20? How many times the size?",
    "look_for": {
-    "right": "12, 18, 24",
-    "mistake": "Adding 3 each time: 9, 12, 15."
+    "right": "+ 16 and − 16. × 5 and ÷ 5.",
+    "mistake": "Writes + 5: mixes up “more than” and “times”."
    }
   },
   {

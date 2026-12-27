@@ -21,23 +21,23 @@
   {
    "id": "G5_Fractions_to_percentages-exit-1",
    "n": 1,
-   "prompt": "Change 9 tenths to a percentage.",
+   "prompt": "Change 7/25 to a percentage.",
    "kind": "text",
-   "answer_line": "9/10 = ___ /100 = ___ %",
-   "read_aloud": "Say: \"Change 9 tenths to a percentage.\"",
+   "answer_line": "7/25 = ⟦28⟧ /100 = ⟦28⟧ %",
+   "read_aloud": "Say: \"Change 7/25 to a percentage.\"",
    "ccss": "6.RP.A.3",
    "source_lesson": {
     "title": "Fractions to percentages",
     "url": "lessons/g5-fractions-to-percentages/",
     "problem": "Exit 1"
    },
-   "answer": "90 hundredths = 90%.",
-   "answer_full": "90 hundredths = 90%.",
-   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">9</span><span class=\"fd\">10</span></span> = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> = <span class=\"box\"></span>%</p>",
+   "answer": "7/25 = 28/100 = 28%",
+   "answer_full": "7/25 = 28/100 = 28%",
+   "work": "<p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">25</span></span> = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box\" data-an=\"28\"></span></span><span class=\"fd\">100</span></span> = <span class=\"box\" data-an=\"28\"></span>%</p>",
    "teacher": {
-    "introduce": "In this problem we change 9 tenths.",
-    "ell": "Read it aloud.",
-    "tier2": "Allow a hundred square."
+    "introduce": "In this problem we change 7 twenty-fifths to a percentage.",
+    "ell": "Students say: “25 × 4 = 100. / I multiply *top and bottom* / by 4. | [28] hundredths = [28]%.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

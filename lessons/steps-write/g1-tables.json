@@ -137,24 +137,22 @@
   "keep": [{"k": "cards", "items": ["16", "8"]}, {"k": "gk", "p": [["col", ["row", ["cu", [[16, "r"]], {"per": 20}], ["t", "16", "r", 30]], ["row", ["cu", [[8, "b"]], {"per": 20}], ["t", "8", "b", 30]]]]}, 0, 0, {"k": "cards", "items": ["16", "8"], "now": [0]}]
  },
  "exit-0": {
-  "goal": "We find: how many more chose chocolate than vanilla.",
+  "goal": "We find: the totals, and how many more chose water.",
   "steps": [
-   "Find chocolate and vanilla in the table.",
-   "Chocolate is 13 and vanilla is 7.",
+   "Water: count the 5s, then 3 more: 5, 10, 11, 12, 13.",
+   "Juice: 1 group of 5.",
    "Draw 2 bars. Line them up. Find the extra part.",
-   "Subtract: 13 − 7.",
-   "So 13 − 7 = 6. 6 more chose chocolate than vanilla."
+   "So 13 − 5 = 8. 8 more chose water than juice."
   ],
-  "why": "We match the 7 with 7. The part left over is the extra part.",
+  "why": "We match the 5 with 5. The part left over is the extra part.",
   "say": [
-   "I line up the 2 bars.",
-   "I find the extra part.",
-   "13 − 7 = 6.",
-   "6 more chose chocolate."
+   "Water is 13. Juice is 5.",
+   "13 − 5 = 8.",
+   "8 more chose water."
   ],
-  "answer": "13 − 7 = 6. 6 more chose chocolate.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 4, 56, 186, 48], ["ring", 4, 108, 186, 48]]}, {"k": "own", "marks": [["ring", 194, 56, 156, 48], ["ring", 194, 108, 156, 48]]}, {"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "13 − 7 = ?", 38]]}], [{"k": "bar", "rows": [{"lab": "chocolate", "parts": [[13, "13", "r"]]}, {"lab": "vanilla", "parts": [[7, "7", "b"], [6, "6 more", "g"]]}]}, {"k": "gk", "p": [["eq", "13 − 7 = {b:6}", 38]]}]]
+  "answer": "Water 13, juice 5. 13 − 5 = 8. 8 more chose water.",
+  "keep": [[{"k": "own", "marks": [["ring", 156, 58, 192, 44]]}, {"k": "tab", "head": ["Drink", "Total"], "rows": [["water", "13"], ["juice", "?"]]}], [{"k": "own", "marks": [["ring", 156, 110, 192, 44]]}, {"k": "tab", "head": ["Drink", "Total"], "rows": [["water", "13"], ["juice", "5"]]}], {"k": "bar", "rows": [{"lab": "water", "parts": [[13, "13", "b"]]}, {"lab": "juice", "parts": [[5, "5", "y"], [8, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "water", "parts": [[13, "13", "b"]]}, {"lab": "juice", "parts": [[5, "5", "y"], [8, "8 more", "g"]]}]}, {"k": "gk", "p": [["eq", "13 − 5 = {b:8}", 38]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 4, "1": "We found tennis. Which column do we read next?"},

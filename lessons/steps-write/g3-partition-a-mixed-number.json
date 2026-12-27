@@ -84,23 +84,29 @@
   "answer": "456 + 238 = 694."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "The full bars make the whole number. What makes the fraction?"},
-  "goal": "We find: the whole number and the fraction in 4 2/3.",
+  "goal": "We find: 2 ways to break apart 3 4/9.",
   "steps": [
-   "Draw 4 2/3: the full bars and the part bar.",
-   "The full bars make the whole number.",
-   "The part bar makes the fraction.",
-   "So 4 2/3 = 4 + 2/3."
+   "3 4/9 is 3 wholes and 4 ninths.",
+   "First way: take 3 wholes. 4 ninths are left.",
+   "Second way: take 2 wholes. 3 − 2 = 1. 1 whole and 4 ninths are left.",
+   "So 3 4/9 = 3 + 4/9 and 3 4/9 = 2 + 1 4/9."
   ],
-  "why": "A mixed number is wholes and a fraction put together.",
+  "why": "The amount does not change. We only move 1 whole to the other part.",
   "say": [
-   "Full bars make the whole number.",
-   "The part bar makes the fraction.",
-   "4 2/3 = 4 + 2/3."
+   "3 and 4 ninths.",
+   "2 and 1 and 4 ninths.",
+   "Both make 3 and 4 ninths."
   ],
-  "answer": "Whole number 4, fraction 2/3: 4 2/3 = 4 + 2/3.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "frac", "items": [[14, 3, "4 2/3", "b"]]}, {"k": "frac", "items": [[12, 3, "?", "b"], [2, 3, "", "g"]], "ring": [0]}, {"k": "frac", "items": [[12, 3, "", "b"], [2, 3, "?", "g"]], "ring": [1]}, {"k": "frac", "items": [[12, 3, "4", "b"], [2, 3, "2/3", "g"]]}]
+  "answer": "3 4/9 = 3 + 4/9 and 3 4/9 = 2 + 1 4/9.",
+  "boxes": [
+   "4",
+   "9",
+   "1",
+   "4",
+   "9"
+  ],
+  "keep": [{"k": "frac", "items": [[27, 9, "3 wholes", "b"], [4, 9, "4/9", "g"]]}, [{"k": "frac", "items": [[27, 9, "3", "b"], [4, 9, "4/9", "g"]]}, {"k": "eq", "rows": ["3 + 4/9"]}], [{"k": "frac", "items": [[18, 9, "2", "b"], [9, 9, "1", "g"], [4, 9, "4/9", "g"]]}, {"k": "eq", "rows": ["2 + 1 4/9"]}], {"k": "eq", "rows": ["3 4/9 = 3 + 4/9", "3 4/9 = 2 + 1 4/9"]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-5": {
   "goal": "We decide: which ways make 3 5/8?",

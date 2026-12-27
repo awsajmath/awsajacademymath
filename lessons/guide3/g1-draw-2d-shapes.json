@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now the next problem, on your own.",
-   "ask": "What is your answer to problem 3?",
+   "say": "Count each side as you draw, then make the second one different.",
+   "ask": "How many sides does each hexagon have?",
    "look_for": {
-    "right": "octagon (any shape with 8 straight sides)",
-    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
+    "right": "any two different 6-sided shapes. Each has 6 sides and 6 vertices.",
+    "mistake": "Draws 2 hexagons that are the same."
    }
   },
   {
@@ -150,17 +150,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is a shape with 8 vertices called?",
    "look_for": {
-    "right": "1: A square, like 3 by 3: 4 sides, 4 vertices · 2: Two squares, like 2 by 2 and 4 by 4 · 3: octagon (8 straight sides)",
+    "right": "1: A square, like 3 by 3: 4 sides, 4 vertices · 2: Two squares, like 2 by 2 and 4 by 4 · 3: any two different 6-sided shapes. Each has 6 sides and 6 vertices.",
     "mistake": "Calls an 8-sided shape a hexagon."
    }
   },
   {
    "n": 18,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is a shape with 5 sides called?",
+   "ask": "How many sides do you need?",
    "look_for": {
-    "right": "pentagon (5 sides and 5 vertices)",
-    "mistake": "Calls it a hexagon: mixes up 5 sides and 6 sides."
+    "right": "A closed shape with 5 straight sides. It has 5 vertices.",
+    "mistake": "Writes 4: does not count the vertex where the shape starts."
    }
   },
   {
@@ -201,20 +201,20 @@
   },
   {
    "n": 23,
-   "say": "Count each side as you draw, then make the second one different.",
-   "ask": "How many sides does each hexagon have?",
-   "look_for": {
-    "right": "any two different 6-sided shapes. Each has 6 sides and 6 vertices.",
-    "mistake": "Draws 2 hexagons that are the same."
-   }
-  },
-  {
-   "n": 24,
    "say": "Look at the bottom and count the sides.",
    "ask": "How many sides does it have?",
    "look_for": {
     "right": "No. It has 4 sides, so it is not a triangle.",
     "mistake": "Agrees with Saad because it looks like a triangle."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Now the next problem, on your own.",
+   "ask": "What is your answer to problem 3?",
+   "look_for": {
+    "right": "octagon (any shape with 8 straight sides)",
+    "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."
    }
   },
   {

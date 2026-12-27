@@ -80,22 +80,23 @@
   "answer": "The time is half past 4."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "How far is it from 80 dh to 100 dh?"},
-  "goal": "We find: 100 dh − 80 dh = ?",
+  "asks": {"n": 4, "3": "How many more is it from QR 3 to QR 10?"},
+  "goal": "We find: the change for the pear and the change for the cap.",
   "steps": [
-   "QR 1 is 100 dh. Draw a number line from 80 dh to QR 1.",
-   "Jump from 80 dh to QR 1 in jumps of 10 dh. Count the jumps.",
-   "So 2 jumps of 10 dh make 20 dh. Tariq gets 20 dh change."
+   "Pear: QR 1 is 100 dh. Start at 54 dh.",
+   "Jump to 60 dh: 6 dh. Jump to 100 dh: 40 dh. The change is 46 dh.",
+   "Cap: start at QR 3. Stop at QR 10.",
+   "So count on 7 more. The change is QR 7."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
-   "QR 1 is 100 dh.",
-   "Count in 10s to 100.",
-   "The change is 20 dh."
+   "Start at the price. Count on.",
+   "The pear: 46 dh change.",
+   "The cap: QR 7 change."
   ],
-  "answer": "20 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "line", "lo": 80, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]]}, {"k": "line", "lo": 80, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 80, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[80, 50, "10"], [50, 20, "10"], [20, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"], [80, 100, "20 dh", "b"]]}]
+  "answer": "46 dh; QR 7",
+  "keep": [{"k": "open", "stops": ["54 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["54 dh", "60 dh", "100 dh"], "jumps": [[0, 1, "6 dh"], [1, 2, "40 dh"], [0, 2, "46 dh", "b"]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"m": {"3": "r", "10": "?"}, "l": 1}]]}, [{"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "m": {"3": "r"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "QR 10 − QR 3 = {b:QR 7}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: the change from QR 1 for 65 dh.",
@@ -115,21 +116,22 @@
   "keep": [{"k": "open", "stops": ["65 dh", "QR 1"], "at": [0, 2]}, {"k": "open", "stops": ["65 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["65 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["65 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"], [0, 2, "35 dh", "b"]]}]
  },
  "ido-1": {
-  "goal": "We find: 100 dh − 28 dh = ?",
+  "goal": "We find: the change for the pear and the change for the cap.",
   "steps": [
-   "QR 1 is 100 dh. Draw a number line from 28 dh to QR 1.",
-   "Jump from 28 dh to 30 dh: 2 dh.",
-   "Jump from 30 dh to QR 1: 70 dh.",
-   "So 2 dh + 70 dh = 72 dh. Tariq gets 72 dh change."
+   "Pear: QR 1 is 100 dh. Start at 28 dh.",
+   "Jump to 30 dh: 2 dh. Jump to 100 dh: 70 dh. The change is 72 dh.",
+   "Cap: start at QR 7. Stop at QR 10.",
+   "So count on 8, 9, 10. The change is QR 3."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
-   "QR 1 is 100 dh.",
-   "Jump to 30, then to 100.",
-   "The change is 72 dh."
+   "Start at the price. Count on.",
+   "The pear: 72 dh change.",
+   "The cap: QR 3 change."
   ],
-  "answer": "72 dh",
-  "keep": [{"k": "open", "stops": ["28 dh", "QR 1"], "at": [0, 2]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"]]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"], [1, 2, "70 dh"]]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"], [1, 2, "70 dh"], [0, 2, "72 dh", "b"]]}]
+  "answer": "72 dh; QR 3",
+  "keep": [{"k": "open", "stops": ["28 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["28 dh", "30 dh", "100 dh"], "jumps": [[0, 1, "2 dh"], [1, 2, "70 dh"], [0, 2, "72 dh", "b"]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"m": {"7": "r", "10": "?"}, "l": 1}]]}, [{"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "m": {"7": "r"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "QR 10 − QR 7 = {b:QR 3}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 3, "2": "How many jumps of 10 dh are there from 30 dh to 100 dh?"},
@@ -164,22 +166,22 @@
   "answer": "QR 4"
  },
  "wedo-2": {
-  "goal": "We find: the change, by subtracting in columns.",
+  "goal": "We find: 100 dh − 45 dh = ?",
   "steps": [
-   "QR 1 is 100 dh. Write 100 on top, 45 under it.",
-   "Ones: 0 is not enough, and there are 0 tens. Exchange 1 hundred for 10 tens.",
-   "Then exchange 1 ten for 10 ones: 9 tens and 10 ones.",
-   "Ones: 10 − 5 = 5. Tens: 9 − 4 = 5.",
-   "So 100 − 45 = 55. The change is 55 dh."
+   "QR 1 is 100 dh. Start at 45 dh.",
+   "Jump from 45 dh to 50 dh: 5 dh.",
+   "Jump from 50 dh to 100 dh: 50 dh.",
+   "So 5 dh + 50 dh = 55 dh. The change is 55 dh."
   ],
-  "why": "There were not enough ones and no tens. The exchanges give 9 tens and 10 ones.",
+  "why": "Change is the gap from the price up to the money paid.",
   "say": [
-   "I exchange 1 hundred,",
-   "then 1 ten.",
+   "45 to 50 is 5.",
+   "50 to 100 is 50.",
    "The change is 55 dh."
   ],
   "answer": "55 dh",
-  "keep": [{"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true, "hi": [2, 1], "ex": {"2": "0", "1": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_?5", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_55", "heads": true, "ex": {"2": "0", "1": "9", "0": "10"}}]
+  "keep": [{"k": "open", "stops": ["45 dh", "100 dh"], "at": [0, 2]}, {"k": "open", "stops": ["45 dh", "50 dh", "100 dh"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["45 dh", "50 dh", "100 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"]]}, {"k": "open", "stops": ["45 dh", "50 dh", "100 dh"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"], [0, 2, "55 dh", "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "asks": {"n": 3, "2": "We counted the jumps of 10 dh. How much is the change?"},

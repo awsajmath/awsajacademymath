@@ -1,0 +1,684 @@
+{
+ "id": "K_Subtraction_finding_the_difference",
+ "module": "k_subtraction_finding_the_difference",
+ "gap": "No I Do showed how many fewer, We Do 4 was a harder story type that is not the goal, and the Exit used 9 and 5 again.",
+ "new": {
+  "ido-0": {
+   "item": "dict(OLD, work=AN(fr(\"Fatima: {B} more. Mo: {B} fewer.\") + fr(\"The difference between 5 and 3 is {B}.\"), \"2\", \"2\", \"2\"), a=\"Fatima has 2 more. Mo has 2 fewer. The difference is 2.\")",
+   "g": {
+    "intro": "In this problem we line up 2 groups and find the difference.",
+    "teach": "Line them up: 3 apples have a partner, 2 do not. The 2 extra apples are the difference.",
+    "how": [
+     "Match the apples one to one.",
+     "Count the apples with no partner: 2.",
+     "Fatima has 2 more. Mo has 2 fewer.",
+     "The difference is 2."
+    ],
+    "say": "I match *one to one*. | Fatima has [2] more. / Mo has [2] fewer. / The *difference* is [2].",
+    "tier": "Partly done: 3 apples are matched. Student counts the apples with no partner.",
+    "watch": "Writing 8 (all the apples). Response: “Count only the extra ones.”",
+    "concrete": [
+     "Build a tower of 3 cubes and a tower of 5.",
+     "Stand them side by side.",
+     "Snap off the extra cubes on the tall tower. Count: 2."
+    ],
+    "visual": [
+     "Point to Mo's 3 apples and Fatima's 5 apples.",
+     "Match each of Mo's apples to one of Fatima's.",
+     "Point to the 2 apples in the dashed box."
+    ],
+    "words": "Which apples have no partner? 2 more, 2 fewer, a difference of 2.",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 3,
+      "b": 5,
+      "kind_a": "apple",
+      "kind_b": "apple",
+      "spread": "even"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       3,
+       5
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Mo",
+        "value": 3
+       },
+       {
+        "label": "Fatima",
+        "value": 5
+       }
+      ],
+      "diff": "?",
+      "answer": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "Line them up. Match one to one.",
+    "ask": "Which apples have no partner?",
+    "right": "2 more, 2 fewer. The difference is 2.",
+    "mistake": "Writes 8: counts all the apples."
+   },
+   "steps": {
+    "goal": "We find: how many more, how many fewer, and the difference.",
+    "steps": [
+     "Look at 3 apples and 5 apples. Line them up.",
+     "Match them 1 to 1.",
+     "How many have no match? 2.",
+     "Fatima has 2 more. Mo has 2 fewer.",
+     "So the difference between 5 and 3 is 2."
+    ],
+    "why": "The 2 apples with no match are the difference.",
+    "say": [
+     "Match 1 to 1.",
+     "Fatima has 2 more. Mo has 2 fewer.",
+     "The difference is 2."
+    ],
+    "answer": "Fatima has 2 more. Mo has 2 fewer. The difference between 5 and 3 is 2.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        133,
+        66,
+        133,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        197,
+        66,
+        197,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        261,
+        66,
+        261,
+        86,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        133,
+        66,
+        133,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        197,
+        66,
+        197,
+        86,
+        "r"
+       ],
+       [
+        "line",
+        261,
+        66,
+        261,
+        86,
+        "r"
+       ],
+       [
+        "ring",
+        288,
+        73,
+        137,
+        72,
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         133,
+         66,
+         133,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         197,
+         66,
+         197,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         261,
+         66,
+         261,
+         86,
+         "r"
+        ],
+        [
+         "ring",
+         288,
+         73,
+         137,
+         72,
+         "r"
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "2 more. 2 fewer.",
+         "k",
+         30
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         133,
+         66,
+         133,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         197,
+         66,
+         197,
+         86,
+         "r"
+        ],
+        [
+         "line",
+         261,
+         66,
+         261,
+         86,
+         "r"
+        ],
+        [
+         "ring",
+         288,
+         73,
+         137,
+         72,
+         "r"
+        ]
+       ],
+       "h": 190
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "The difference is 2.",
+         "b",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   }
+  },
+  "wedo-3": {
+   "item": "dict(prompt=\"Hamad has 6 marbles. Khawla has 4 marbles. How many fewer does Khawla have?\", svg=diff_rows(6, 4, \"marble\", (\"Hamad\", \"Khawla\"), s=44), work=AN(fr(\"Khawla has {B} fewer.\") + fr(\"6 − 4 = {B}\"), \"2\", \"2\"), a=\"Khawla has 2 fewer. 6 − 4 = 2.\")",
+   "g": {
+    "intro": "In this problem we find how many fewer marbles Khawla has.",
+    "teach": "4 marbles have a partner. 2 of Hamad's do not: Khawla has 2 fewer.",
+    "how": [
+     "Match the marbles one to one.",
+     "Count Hamad's marbles with no partner: 2.",
+     "Write 2 and 6 − 4 = 2."
+    ],
+    "say": "I match *one to one*. | Khawla has [2] fewer. / 6 − 4 = [2].",
+    "tier": "Smaller: 3 marbles and 2 marbles first. How many fewer?",
+    "watch": "Writing 4 (Khawla's marbles). Response: “How many have no partner?”",
+    "concrete": [
+     "Build a tower of 6 cubes and a tower of 4.",
+     "Stand them side by side.",
+     "Snap off the extra cubes: 2."
+    ],
+    "visual": [
+     "Point to the 6 marbles and the 4 marbles.",
+     "Draw a line from each marble to its partner.",
+     "Circle the 2 with no partner."
+    ],
+    "words": "Which marbles have no partner? That is how many fewer.",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 4,
+      "kind_a": "counter",
+      "kind_b": "counter",
+      "spread": "even"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       4
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Hamad",
+        "value": 6
+       },
+       {
+        "label": "Khawla",
+        "value": 4
+       }
+      ],
+      "diff": "?",
+      "answer": 2
+     }
+    ]
+   },
+   "g3": {
+    "say": "Match them one to one.",
+    "ask": "How many marbles have no partner?",
+    "right": "2",
+    "mistake": "Writes 4: counts Khawla's marbles, not the difference."
+   },
+   "steps": {
+    "goal": "We find: how many fewer marbles Khawla has.",
+    "steps": [
+     "Hamad has 6. Khawla has 4.",
+     "Line them up. Find the extra piece.",
+     "The extra piece is 6 − 4.",
+     "So 6 − 4 = 2. Khawla has 2 fewer."
+    ],
+    "why": "The extra piece is the difference. Check: 4 + 2 = 6.",
+    "say": [
+     "I find the extra piece.",
+     "6 − 4 = 2.",
+     "Khawla has 2 fewer."
+    ],
+    "answer": "6 − 4 = 2. Khawla has 2 fewer.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Hamad",
+        "top": "6",
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          2,
+          "?",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Khawla",
+        "parts": [
+         [
+          4,
+          "4",
+          "r"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Hamad",
+         "top": "6",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           2,
+           "?",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "Khawla",
+         "parts": [
+          [
+           4,
+           "4",
+           "r"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 − 4 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Hamad",
+         "top": "6",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           2,
+           "2",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "Khawla",
+         "parts": [
+          [
+           4,
+           "4",
+           "r"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "6 − 4 = {b:2}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "10 cubes in 2 colors"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Mo has 4 cars. Ali has 10 cars. How many more does Ali have?\", svg=diff_rows(4, 10, \"car\", (\"Mo\", \"Ali\"), s=32), work=AN(fr(\"Ali has {B} more.\"), \"6\"), a=\"6\")",
+   "g": {
+    "intro": "In this problem we find how many more cars Ali has.",
+    "teach": "Line them up: 6 cars have no partner.",
+    "how": [
+     "Match the cars.",
+     "Count the extra ones: 6."
+    ],
+    "say": "I match *one to one*. / I count the extra cars. | 10 − 4 = [6]. / Ali has [6] more.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 14 (adds 4 and 10). Response: “Count only the extra cars.”",
+    "concrete": [
+     "Build a tower of 4 cubes and a tower of 10.",
+     "Stand them side by side.",
+     "Snap off the extra cubes. Count: 6."
+    ],
+    "visual": [
+     "Point to Mo's 4 cars and Ali's 10 cars.",
+     "Match each of Mo's cars to one of Ali's.",
+     "Count the cars with no partner."
+    ],
+    "words": "6 cars have no partner: Ali has 6 more.",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 4,
+      "b": 10,
+      "kind_a": "car",
+      "kind_b": "car",
+      "spread": "even"
+     },
+     {
+      "k": "cube",
+      "towers": [
+       4,
+       10
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Mo",
+        "value": 4
+       },
+       {
+        "label": "Ali",
+        "value": 10
+       }
+      ],
+      "diff": "?",
+      "answer": 6
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: how many more cars Ali has than Mo.",
+    "steps": [
+     "Mo has 4. Ali has 10.",
+     "Line them up. Find the extra piece.",
+     "The extra piece is 10 − 4.",
+     "So 10 − 4 = 6. Ali has 6 more."
+    ],
+    "why": "The extra piece is the difference. Check: 4 + 6 = 10.",
+    "say": [
+     "I find the extra piece.",
+     "10 − 4 = 6.",
+     "Ali has 6 more."
+    ],
+    "answer": "10 − 4 = 6. Ali has 6 more cars.",
+    "keep": [
+     {
+      "k": "own"
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Ali",
+        "top": "10",
+        "parts": [
+         [
+          4,
+          "4",
+          "b"
+         ],
+         [
+          6,
+          "?",
+          "y"
+         ]
+        ]
+       },
+       {
+        "lab": "Mo",
+        "parts": [
+         [
+          4,
+          "4",
+          "r"
+         ]
+        ]
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Ali",
+         "top": "10",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           6,
+           "?",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "Mo",
+         "parts": [
+          [
+           4,
+           "4",
+           "r"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 − 4 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Ali",
+         "top": "10",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           6,
+           "6",
+           "y"
+          ]
+         ]
+        },
+        {
+         "lab": "Mo",
+         "parts": [
+          [
+           4,
+           "4",
+           "r"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "10 − 4 = {b:6}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "14 cubes in 2 colors",
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "How many more does Ali have?",
+    "right": "6",
+    "mistake": "Writes 14: adds 4 and 10."
+   },
+   "line": "Lines up and counts the extra ones: 6."
+  }
+ }
+}

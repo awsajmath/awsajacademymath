@@ -1,0 +1,327 @@
+{
+ "id": "G4_Use_fractions_as_operators",
+ "module": "g4_use_fractions_as_operators",
+ "gap": "The goal says to choose the easier way, but no I Do shows choosing and the Exit does not ask it.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, svg=\"\", prompt=\"Find both. Then circle the easier way.\", work=AN(frs(\"2/3 of 6 = 6 ÷ 3 × 2 = {B}\", \"2/3 × 6 = 12/3 = {B}\"), \"4\", \"4\") + f'<p class=\"frame\">{pick(\"2/3 of 6\", \"2/3 × 6\")}</p>' + AN(fr(\"It is easier because {B} is a factor of 6.\"), \"3\"), a=\"4. 4. 2/3 of 6 is easier: 3 is a factor of 6.\", notes=\"Both ways give 4. THINK ALOUD: “Can I divide 6 by 3? Yes. So I divide first. The numbers stay small.” If the denominator is not a factor, as in 1/5 × 7, multiplying is easier.\")",
+   "g": {
+    "intro": "In this problem we find 2 thirds of 6 in 2 ways. Then we choose the easier way.",
+    "teach": "Both ways give 4. 3 is a factor of 6, so dividing first is easy. If it is not a factor, we multiply.",
+    "how": [
+     "“Of”: 6 ÷ 3 = 2. 2 × 2 = 4.",
+     "×: 2 × 6 = 12 thirds. 12 ÷ 3 = 4.",
+     "Same answer: 4.",
+     "3 is a factor of 6, so “of” is easier."
+    ],
+    "say": "2 thirds of 6 is [4]. / 2 thirds × 6 is [4]. | 3 is a *factor* of 6, / so I can [divide] first.",
+    "tier": "Give the first step: 1 third of 6 = 2 is written. Student finds 2 thirds.",
+    "watch": "Writing 2. Response: “That is 1 part. We want 2 parts.”",
+    "concrete": [
+     "Take 6 counters. Share them into 3 groups: 2 in each.",
+     "Take 2 groups: 4.",
+     "× way: 2 × 6 = 12 thirds pieces. 3 pieces make 1 whole: 4 wholes."
+    ],
+    "visual": [
+     "Draw a bar of 6 in 3 equal parts.",
+     "Write 2 in each part.",
+     "Shade 2 parts: 4."
+    ],
+    "words": "Is the denominator a factor of the number? Then divide first.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 6,
+      "groups": 3,
+      "each": "?",
+      "answer": 2
+     },
+     {
+      "k": "fractionofset",
+      "total": 6,
+      "num": 2,
+      "den": 3
+     },
+     {
+      "k": "fractionbar",
+      "den": 3,
+      "shaded": 12,
+      "bars": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "Both ways give the same answer. I choose the easier way.",
+    "ask": "Is 3 a factor of 6? Which way is easier?",
+    "right": "4. 4. 2/3 of 6 is easier.",
+    "mistake": "Writes 2: finds only 1 part."
+   },
+   "steps": {
+    "goal": "We find: 2/3 of 6 and 2/3 × 6. Which way is easier?",
+    "steps": [
+     "2/3 of 6: split 6 into 3 equal parts. 6 ÷ 3 = 2. 2 parts are 2 × 2 = 4.",
+     "2/3 × 6: 2 × 6 = 12 thirds. 12 ÷ 3 = 4.",
+     "Both answers are 4. Now choose the easier way.",
+     "3 is a factor of 6. We can divide first, and the numbers stay small.",
+     "So 2/3 of 6 = 4 and 2/3 × 6 = 4. Circle 2/3 of 6."
+    ],
+    "why": "When the denominator is a factor of the number, dividing first is easier. When it is not, multiply.",
+    "say": [
+     "Both ways give 4.",
+     "3 is a factor of 6.",
+     "I divide first."
+    ],
+    "answer": "2/3 of 6 = 4. 2/3 × 6 = 4. 2/3 of 6 is easier.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          3,
+          2,
+          "2",
+          "o"
+         ],
+         "shade": 2,
+         "top": "6"
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 ÷ 3 = 2",
+        "2 × 2 = 4"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "2/3 × 6 = 12/3",
+       "12 ÷ 3 = 4"
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "2/3 of 6 = 4",
+       "2/3 × 6 = 4"
+      ]
+     },
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "2/3 of 6:  6 ÷ 3,  then  2 × 2",
+        "2/3 × 6:  2 × 6,  then  12 ÷ 3"
+       ],
+       "size": 28
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 = 3 × 2"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "2/3 of 6 = 4",
+        "2/3 × 6 = 4"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "2/3 of 6",
+           "now"
+          ],
+          "2/3 × 6"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "4",
+     "4",
+     "3"
+    ]
+   },
+   "materials": "6 counters, 3 cups",
+   "pick": [
+    0
+   ]
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Find both. Circle the easier way.\", work=AN(frs(\"3/5 of 10 = {B}\", \"10 × 3/5 = {B}\"), \"6\", \"6\") + f'<p class=\"frame\">{pick(\"3/5 of 10\", \"10 × 3/5\")}</p>' + fr(\"It is easier because ___.\"), a=\"6. 6. 3/5 of 10 is easier: 5 is a factor of 10. (× is right too, with a good reason.)\")",
+   "g": {
+    "intro": "In this problem we find both answers. Then we choose the easier way and say why.",
+    "teach": "10 ÷ 5 × 3 = 6 and 30 fifths = 6: the same. 5 is a factor of 10, so dividing first is easier.",
+    "how": [
+     "3 fifths of 10: 10 ÷ 5 = 2, 2 × 3 = 6.",
+     "10 × 3 fifths = 30 fifths = 6.",
+     "Choose a way. Say why."
+    ],
+    "say": "10 ÷ 5 × 3 = [6]. / 30 fifths = [6]. | 5 is a *factor* of 10, / so I can [divide] first.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying. A good reason for × is right too.",
+    "watch": "Writing 2. Note it; reteach “3 parts, not 1”.",
+    "concrete": [
+     "Take 10 counters.",
+     "Share them into 5 equal groups: 2 in each.",
+     "Take 3 groups: 6."
+    ],
+    "visual": [
+     "Draw a bar of 10 in 5 equal parts.",
+     "Write 2 in each part.",
+     "Shade 3 parts: 6."
+    ],
+    "words": "Is 5 a factor of 10? Which way uses small numbers?",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 10,
+      "groups": 5,
+      "each": "?",
+      "answer": 2
+     },
+     {
+      "k": "fractionofset",
+      "total": 10,
+      "num": 3,
+      "den": 5
+     },
+     {
+      "k": "fractionbar",
+      "den": 5,
+      "shaded": 30,
+      "bars": 6
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "Which way is easier? Why?",
+    "right": "6. 6. 3/5 of 10 is easier: 5 is a factor of 10.",
+    "mistake": "Writes 2 for 3/5 of 10: finds only 1 part."
+   },
+   "steps": {
+    "goal": "We find: 3/5 of 10 and 10 × 3/5. Which way is easier?",
+    "steps": [
+     "3/5 of 10: split 10 into 5 equal parts. 10 ÷ 5 = 2. 3 parts are 2 × 3 = 6.",
+     "10 × 3/5 is 10 groups of 3 fifths: 30 fifths. 30 ÷ 5 = 6.",
+     "Both answers are 6. Now choose the easier way.",
+     "So 3/5 of 10 is easier: 5 is a factor of 10. The numbers stay small."
+    ],
+    "why": "Both ways give 6. When the denominator is a factor, dividing first uses small numbers.",
+    "say": [
+     "Both ways give 6.",
+     "5 is a factor of 10.",
+     "I divide first."
+    ],
+    "answer": "3/5 of 10 = 6. 10 × 3/5 = 6. 3/5 of 10 is easier.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          5,
+          2,
+          "2",
+          "o"
+         ],
+         "shade": 3,
+         "top": "10"
+        }
+       ],
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 ÷ 5 = 2",
+        "2 × 3 = 6"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "10 × 3/5 = 30/5",
+       "30 ÷ 5 = 6"
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "3/5 of 10 = 6",
+       "10 × 3/5 = 6"
+      ]
+     },
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "3/5 of 10:  10 ÷ 5,  then  2 × 3",
+        "10 × 3/5:  10 × 3,  then  30 ÷ 5"
+       ],
+       "size": 28
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "3/5 of 10",
+           "now"
+          ],
+          "10 × 3/5"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds 6 both ways and gives a reason for the easier way.",
+   "materials": "10 counters, 5 cups",
+   "pick": [
+    0
+   ],
+   "show": [
+    "5 is a factor of 10"
+   ]
+  }
+ }
+}

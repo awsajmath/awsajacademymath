@@ -45,26 +45,24 @@
   {
    "id": "G4_Partition_numbers_to_1000000-exit-2",
    "n": 2,
-   "prompt": "Write the number in standard form.",
+   "prompt": "Complete.",
    "kind": "number",
-   "answer_line": "70,000 + 500 + 9 = ___",
-   "read_aloud": "Say: \"Write the number in standard form.\"",
+   "answer_line": "58,274 = 50,000 + 7,000\n+ ⟦1,200⟧ + 70 + 4",
+   "read_aloud": "Say: \"Complete.\"",
    "ccss": "4.NBT.A.2",
    "source_lesson": {
     "title": "Break apart numbers to 1,000,000",
     "url": "lessons/g4-partition-numbers-to-1000000/",
     "problem": "Exit 2"
    },
-   "answer": "70,509",
-   "answer_full": "70,509",
-   "work": "<p class=\"big\">70,000 + 500 + 9 = <span class=\"box\" data-aw=\"6\"></span></p>",
-   "boxes": 5,
+   "answer": "1,200",
+   "answer_full": "1,200",
+   "work": "<p class=\"frame\">58,274 = 50,000 + 7,000</p><p class=\"frame\">+ <span class=\"box\" data-an=\"1,200\"></span> + 70 + 4</p>",
+   "boxes": 4,
    "teacher": {
-    "introduce": "In this problem we write standard form.",
-    "say": "“Read it yourself. Fill the empty columns with 0.”",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud.",
-    "if_stuck": "Reteach the prerequisite: 0 holds a place. Build the number with counters and write 0 in each empty column."
+    "introduce": "In this problem we break apart 58,274 in a different way.",
+    "ell": "Students say: “I *exchange* 1 thousand / for 10 hundreds. | 10 and 2 is [12] hundreds. / That is [1,200].”",
+    "tier2": "Smaller: 8,274 = 7,000 + ___ + 70 + 4. Exchange with counters."
    }
   }
  ]

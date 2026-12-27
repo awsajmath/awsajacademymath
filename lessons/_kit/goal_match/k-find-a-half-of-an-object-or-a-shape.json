@@ -1,0 +1,162 @@
+{
+ "id": "K_Find_a_half_of_an_object_or_a_shape",
+ "module": "k_find_a_half_of_an_object_or_a_shape",
+ "gap": "We Do and You Do asked for the other half of a picture on a grid. No I Do shows it and it is not the goal.",
+ "swap": [
+  [
+   "youdo-5",
+   "youdo-6"
+  ]
+ ],
+ "new": {
+  "wedo-3": {
+   "item": "dict(wide=True, prompt=\"Which circle is split in half? Circle A, B or C.\", svg=row([dict(shape=\"circle\", cut=(V, 0.5)), dict(shape=\"circle\", cut=(45, 0)), dict(shape=\"circle\", cut=(H, 0.5))], size=120, gap=40), work=choices([\"A\", \"B\", \"C\"]), a=\"B: the 2 parts are equal.\", notes=\"Look at the 2 parts of each circle. Only B has 2 equal parts. The line goes through the middle.\")",
+   "g": {
+    "intro": "In this problem we find the circle that is split in half.",
+    "teach": "A half is 1 of 2 equal parts. The line goes through the middle.",
+    "how": [
+     "Look at the 2 parts of each circle.",
+     "Ask: are they equal?",
+     "Circle B."
+    ],
+    "say": "A *half* is 1 of / 2 equal parts. | Circle [B] is / split in half.",
+    "tier": "Look at A and B only.",
+    "watch": "Circling A because it has 2 parts. Response: “Are the 2 parts equal?”",
+    "concrete": [
+     "Cut out 3 paper circles. Draw the 3 lines.",
+     "Fold each circle on its line.",
+     "Do the parts match? Only B matches."
+    ],
+    "visual": [
+     "Point to the 2 parts of each circle.",
+     "Say equal or not equal.",
+     "Circle B."
+    ],
+    "words": "2 parts is not enough. The 2 parts must be equal.",
+    "best": [
+     {
+      "k": "partition",
+      "shape": "circle",
+      "parts": 2
+     },
+     {
+      "k": "shapes2d",
+      "shape": "circle",
+      "show": [
+       "symmetry"
+      ]
+     },
+     {
+      "k": "fractioncircles",
+      "den": 2,
+      "shaded": 1
+     }
+    ]
+   },
+   "g3": {
+    "say": "Fold it in your head. Do the 2 parts match?",
+    "ask": "Which circle has 2 equal parts?",
+    "right": "B",
+    "mistake": "Circles A or C: does not check that the parts are equal."
+   },
+   "steps": {
+    "goal": "We find: the circle that is split in half.",
+    "steps": [
+     "Look at A. 1 part is big and 1 part is small. Not equal.",
+     "Look at C. The parts are not equal.",
+     "Look at B. The line goes through the middle. The 2 parts are equal.",
+     "So circle B."
+    ],
+    "why": "Only B has 2 equal parts, so each part is a half.",
+    "say": [
+     "A half is 1 of 2 equal parts.",
+     "The line goes through the middle.",
+     "B is split in half."
+    ],
+    "answer": "B",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        14,
+        40,
+        132,
+        132
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        334,
+        40,
+        132,
+        132
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        174,
+        40,
+        132,
+        132
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         174,
+         40,
+         132,
+         132
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "A",
+          [
+           "B",
+           "now"
+          ],
+          "C"
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "3 paper circles",
+   "draw": [
+    [
+     "ring",
+     212,
+     2,
+     56,
+     40,
+     "r"
+    ]
+   ]
+  }
+ }
+}

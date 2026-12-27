@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "105 went down 5, so 783 goes up 5.",
-   "ask": "What number goes in the box?",
+   "say": "Look at how 2,342 changes, then change 676 the same way.",
+   "ask": "What is 2,342 − 676 = 2,542 − □?",
    "look_for": {
-    "right": "788",
-    "mistake": "Writes 778: takes 5 from both numbers, so the total changes."
+    "right": "876",
+    "mistake": "Writes 476: moves the numbers opposite ways."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 46 · 2: 788 · 3: False. 199 went up 1 but 5,238 went down 1. For the same difference, both go up 1: 5,239 − 200. · 4: 45 + 10 = 40 + 15 · 45 + 20 = 40 + 25 · 45 + 38 = 40 + 43. The second number is always 5 more.",
+    "right": "1: 46 · 2: 876 · 3: False. 199 went up 1 but 5,238 went down 1. For the same difference, both go up 1: 5,239 − 200. · 4: 45 + 10 = 40 + 15 · 45 + 20 = 40 + 25 · 45 + 38 = 40 + 43. The second number is always 5 more.",
     "mistake": "1: writes 44: moves both numbers down 1, so the total changes."
    }
   },
@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Look at how 2,342 changes, then change 676 the same way.",
-   "ask": "What is 2,342 − 676 = 2,542 − □?",
+   "say": "105 went down 5, so 783 goes up 5.",
+   "ask": "What number goes in the box?",
    "look_for": {
-    "right": "876",
-    "mistake": "Writes 476: moves the numbers opposite ways."
+    "right": "788",
+    "mistake": "Writes 778: takes 5 from both numbers, so the total changes."
    }
   },
   {

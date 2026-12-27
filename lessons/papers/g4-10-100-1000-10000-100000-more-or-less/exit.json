@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "1,000 less than 20,417 is ___ .\n___ is 10 less than 20,417.",
+   "answer_line": "1,000 less than 20,417 is ___.\n10 less than 20,417 is ___.",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "4.NBT.A.1",
    "source_lesson": {
@@ -33,7 +33,7 @@
    },
    "answer": "19,417; 20,407",
    "answer_full": "19,417; 20,407",
-   "work": "<p class=\"frame\">1,000 less than 20,417 is <span class=\"box\"></span>.</p><p class=\"frame\"><span class=\"box\"></span> is 10 less than 20,417.</p>",
+   "work": "<p class=\"frame\">1,000 less than 20,417 is <span class=\"box\"></span>.</p><p class=\"frame\">10 less than 20,417 is <span class=\"box\"></span>.</p>",
    "teacher": {
     "introduce": "In this problem we find 1,000 less and 10 less.",
     "say": "“Read it yourself. Find the column first.”",

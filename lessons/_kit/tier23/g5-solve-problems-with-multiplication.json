@@ -29,6 +29,8 @@
   "717fa682d1": "Fewer: check the first statement only (48 × 10 = 480, then halve). Then the third.",
   "251ac2269e": "Give the first step: 16 × 6 = 8 × 2 × 6 is written. Student does 2 × 6, then 8 × 12.",
   "7021bd84d1": "Give the first number. The student finds the rest, then tries a different first number.",
-  "239e93a520": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "239e93a520": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "191556b7c2": "Smaller: 9 pens at QR 5 first. 5 × 10 = 50, then 50 − 5 = 45.",
+  "e884725c29": "Smaller: 9 boxes of 6 dates first. 6 × 10 = 60, then 60 − 6 = 54."
  }
 }

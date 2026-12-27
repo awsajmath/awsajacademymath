@@ -1,0 +1,228 @@
+{
+ "id": "G2_Count_in_50s",
+ "module": "g2_count_in_50s",
+ "gap": "The goal is forward and backward. No I Do and no ★ or ★★ You Do counted back, and the Exit only counted forward.",
+ "swap": [
+  [
+   "ido-1",
+   "wedo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count on in 50s. Then count back.\", svg=_w(svg.stack(t50([400, 450, None, None, 600], cell=84, h=62, fs=30), t50([350, 300, None, None, 150], cell=84, h=62, fs=30), gap=26)), work='', a=\"500, 550 · 250, 200\")",
+   "g": {
+    "intro": "In this problem we count on in 50s. Then we count back in 50s.",
+    "teach": "Count on: add 50 each time. Count back: subtract 50 each time.",
+    "how": [
+     "Track 1 goes up: 450, 500, 550, 600.",
+     "Track 2 goes down: 300, 250, 200, 150.",
+     "Check: each jump is 50."
+    ],
+    "say": "Count on: *50 more*. / 400, 450, [500], [550], 600. | Count back: *50 less*. / 350, 300, [250], [200], 150.",
+    "tier": "Do 50, 100, ? first. Then 200, 150, ?.",
+    "watch": "Counting on in track 2 (300, 350). Response: “Are the numbers going up or down?”",
+    "concrete": [
+     "Put out 8 coins of 50 dh: 400.",
+     "Add 1 coin each time. Say the total.",
+     "Take 1 coin away each time to count back from 350."
+    ],
+    "visual": [
+     "Draw jumps of +50 over track 1.",
+     "Draw jumps of −50 over track 2.",
+     "Write the number under each jump."
+    ],
+    "words": "Up or down? 50 more or 50 less?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 100,
+      "to": 600,
+      "step": 50,
+      "labels": [
+       150,
+       300,
+       350,
+       400,
+       450,
+       600
+      ],
+      "marks": [
+       {
+        "at": 500,
+        "show": "?"
+       },
+       {
+        "at": 550,
+        "show": "?"
+       },
+       {
+        "at": 250,
+        "show": "?"
+       },
+       {
+        "at": 200,
+        "show": "?"
+       }
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 50,
+      "from": 150
+     },
+     {
+      "k": "coins",
+      "coins": [
+       50,
+       50,
+       50,
+       50,
+       50,
+       50,
+       50,
+       50
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Does track 2 go up or down?",
+    "right": "500, 550 · 250, 200",
+    "mistake": "Writes 460 after 450: adds 10, not 50."
+   },
+   "steps": {
+    "goal": "We find: the missing numbers on both tracks.",
+    "steps": [
+     "Track 1 goes up. 400 to 450 is 50 more.",
+     "Count on: 450 + 50 = 500 and 500 + 50 = 550.",
+     "Track 2 goes down. 350 to 300 is 50 less.",
+     "Count back: 300 − 50 = 250 and 250 − 50 = 200.",
+     "So the missing numbers are 500, 550 and 250, 200."
+    ],
+    "why": "550 and 50 more is 600. 200 and 50 less is 150. Both tracks fit.",
+    "say": [
+     "Count on: 50 more.",
+     "Count back: 50 less."
+    ],
+    "answer": "Track 1: 500, 550. Track 2: 250, 200.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "400",
+         "450",
+         "?",
+         "?",
+         "600"
+        ],
+        {
+         "j": "+50"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "400",
+         "450",
+         "500",
+         "550",
+         "600"
+        ],
+        {
+         "j": "+50"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "350",
+         "300",
+         "?",
+         "?",
+         "150"
+        ],
+        {
+         "j": "−50"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "350",
+         "300",
+         "250",
+         "200",
+         "150"
+        ],
+        {
+         "j": "−50"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "400",
+         "450",
+         "500",
+         "550",
+         "600"
+        ]
+       ],
+       [
+        "trk",
+        [
+         "350",
+         "300",
+         "250",
+         "200",
+         "150"
+        ]
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "show": [
+    "500",
+    "550",
+    "250",
+    "200"
+   ],
+   "line": "Counts on and counts back in 50s.",
+   "materials": "12 coins of 50 dh"
+  }
+ }
+}

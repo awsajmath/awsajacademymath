@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "1 star is 10, so half a star is 5.",
-   "ask": "How many ice creams were sold on Thursday?",
+   "say": "First I read each row. Then I compare and add.",
+   "ask": "What is half a star worth?",
    "look_for": {
-    "right": "15 ice creams",
-    "mistake": "Writes 11: counts half a star as 1, not 5."
+    "right": "5 more; 35 in all",
+    "mistake": "Reads Thursday as 11: counts half a star as 1."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many were sold on Friday?",
+   "ask": "What is half a circle worth?",
    "look_for": {
-    "right": "25 ice creams",
-    "mistake": "Writes 21: counts half a star as 1, not 5."
+    "right": "1: 25 more · 2: 55 in all",
+    "mistake": "Writes 2 and a half more: counts circles, not shells."
    }
   },
   {

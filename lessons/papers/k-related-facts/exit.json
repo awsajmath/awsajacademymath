@@ -21,23 +21,24 @@
   {
    "id": "K_Related_facts-exit-1",
    "n": 1,
-   "prompt": "6 + 2 = 8. True or false?",
+   "prompt": "Write 4 facts.",
    "kind": "text",
-   "answer_line": "2 + 6 = 8   True False\n8 − 6 = 2   True False\n6 − 8 = 2   True False",
-   "read_aloud": "Say: \"6 + 2 = 8. True or false?\"",
+   "answer_line": "",
+   "read_aloud": "Say: \"Write 4 facts.\" Point to the picture.",
    "ccss": "K.OA.A.3, 1.OA.B.3, 1.OA.B.4",
    "source_lesson": {
     "title": "Related facts",
     "url": "lessons/k-related-facts/",
     "problem": "Exit 1"
    },
-   "answer": "True · True · False",
-   "answer_full": "True · True · False",
-   "work": "<p class=\"frame\">2 + 6 = 8&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p><p class=\"frame\">8 − 6 = 2&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p><p class=\"frame\">6 − 8 = 2&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p>",
+   "answer": "7 + 2 = 9, 2 + 7 = 9, 9 − 7 = 2, 9 − 2 = 7",
+   "answer_full": "7 + 2 = 9, 2 + 7 = 9, 9 − 7 = 2, 9 − 2 = 7",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 164\" width=\"660\" height=\"164\"><g transform=\"translate(0.0,0.0)\"><line x1=\"81.0\" y1=\"38\" x2=\"38\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"81.0\" y1=\"38\" x2=\"124\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"81.0\" cy=\"38\" r=\"34\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"81.0\" y=\"45.92\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">9</text><circle cx=\"38\" cy=\"126.4\" r=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"38\" y=\"134.32\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">7</text><circle cx=\"124\" cy=\"126.4\" r=\"34\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"124\" y=\"134.32\" font-family=\"Andika, sans-serif\" font-size=\"22\" text-anchor=\"middle\">2</text></g><g transform=\"translate(192.0,21.2)\"><text x=\"28.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">7</text><text x=\"67.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><text x=\"106.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">2</text><text x=\"145.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"162\" y=\"4\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"282.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">9</text><text x=\"321.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">−</text><text x=\"360.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">7</text><text x=\"399.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"416\" y=\"4\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"6\" y=\"66\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"67.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><rect x=\"84\" y=\"66\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"145.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"162\" y=\"66\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"260\" y=\"66\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"321.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">−</text><rect x=\"338\" y=\"66\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"399.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"416\" y=\"66\" width=\"44\" height=\"50\" fill=\"#fffffe\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/></g></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we decide true or false.",
-    "ell": "Teach “true” (thumbs up) and “false” (thumbs down).",
-    "tier2": "Read aloud; allow counters."
+    "introduce": "In this problem we write 4 facts for 7, 2 and 9.",
+    "ell": "Students say: “*Same 3 numbers*, / 4 facts. | 7 + 2 = [9]. / 2 + 7 = [9]. / 9 − 7 = [2]. / 9 − 2 = [7].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   }
  ]

@@ -29,6 +29,8 @@
   "66f2dd0318": "Fewer: do 7 + 3 only. Then 10 − 4: 4 and what make 10?",
   "378fccd532": "Fewer: do 8 + ? = 10 only. Then 10 = 5 + ?.",
   "3466299ed1": "Give the first number. The student finds the rest, then tries a different first number.",
-  "7805a56c38": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "7805a56c38": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "7cc7312c26": "Say 10 + 0 and 9 + 1 only. Ask, what changed? Then 8 + 2.",
+  "59dbc5124e": "Use 3 cards only: 4, 9, 6."
  }
 }

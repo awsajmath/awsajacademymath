@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Compare the 9 in 900 and the 9 in 90. Then find one tenth of 500.",
    "kind": "text",
-   "answer_line": "900 is ___ times 90.\n500 ÷ 10 = ___",
+   "answer_line": "From 90 to 900, the 9 moves ⟦1⟧ place(s) left.\n900 is ⟦10⟧ times 90.\n500 ÷ 10 = ⟦50⟧",
    "read_aloud": "Say: \"Compare the 9 in 900 and the 9 in 90. Then find one tenth of 500.\"",
    "ccss": "4.NBT.A.1, 5.NBT.A.1",
    "source_lesson": {
@@ -31,9 +31,9 @@
     "url": "lessons/g4-place-value-10-times-and-one-tenth-of-a-digit-s-value/",
     "problem": "Exit 1"
    },
-   "answer": "10 · 50",
-   "answer_full": "10 · 50",
-   "work": "<p class=\"frame\">900 is <span class=\"box\"></span> times 90.</p><p class=\"frame\">500 ÷ 10 = <span class=\"box\"></span></p>",
+   "answer": "1 place · 10 times · 50",
+   "answer_full": "1 place · 10 times · 50",
+   "work": "<p class=\"frame\">From 90 to 900, the 9 moves <span class=\"box\" data-an=\"1\"></span> place(s) left.</p><p class=\"frame\">900 is <span class=\"box\" data-an=\"10\"></span> times 90.</p><p class=\"frame\">500 ÷ 10 = <span class=\"box\" data-an=\"50\"></span></p>",
    "teacher": {
     "introduce": "In this problem we compare 900 and 90, then find one tenth of 500.",
     "say": "“Read it yourself. Which way does the digit move?”",

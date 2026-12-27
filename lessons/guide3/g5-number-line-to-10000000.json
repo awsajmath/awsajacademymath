@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "There are 5 intervals.",
-   "ask": "Where does the arrow point?",
+   "say": "First I find 1 interval. Then I count on to 6,000,000.",
+   "ask": "What is each interval worth?",
    "look_for": {
-    "right": "2,000,000; 6,000,000",
-    "mistake": "Using 1,000,000 for each interval: 3,000,000."
+    "right": "2,000,000. The arrow is at the 3rd mark after 0.",
+    "mistake": "Draws the arrow at the 6th mark: counts each interval as 1,000,000."
    }
   },
   {
@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Now try this one on your own.",
-   "ask": "Where does the arrow point?",
+   "say": "Find 4,000,000 and 5,000,000 on the line first.",
+   "ask": "Where do you draw the arrow?",
    "look_for": {
-    "right": "2,000,000",
-    "mistake": "Counts the marks but not what each jump is worth."
+    "right": "Halfway between 4,000,000 and 5,000,000",
+    "mistake": "Draws it at 4,000,000: leaves out the 500,000."
    }
   },
   {
@@ -177,17 +177,17 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is each interval worth?",
    "look_for": {
-    "right": "1: 4,000,000 · 2: 100,000; 300,000 · 3: 2,000,000; 4,000,000 · 4: 2 parts: each interval is 5,000,000 · 4 parts: each interval is 2,500,000 · 5 parts: each interval is 2,000,000. Also 8 parts of 1,250,000 or 10 parts of 1,000,000, and more.",
+    "right": "1: 4,000,000 · 2: 100,000; 300,000 · 3: Halfway between 4,000,000 and 5,000,000 · 4: 2 parts: each interval is 5,000,000 · 4 parts: each interval is 2,500,000 · 5 parts: each interval is 2,000,000. Also 8 parts of 1,250,000 or 10 parts of 1,000,000, and more.",
     "mistake": "Using 1,000,000 for every line."
    }
   },
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is each interval worth?",
+   "ask": "What is each interval worth? What number is at A?",
    "look_for": {
-    "right": "2,000,000",
-    "mistake": "Writing 1,000,000 by dividing by 10."
+    "right": "A = 2,800,000. The arrow is at the 3rd mark after 0.",
+    "mistake": "Writes 700,000: counts each interval as 100,000."
    }
   },
   {
@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Now try this one on your own.",
+   "ask": "Where does the arrow point?",
+   "look_for": {
+    "right": "2,000,000",
+    "mistake": "Counts the marks but not what each jump is worth."
+   }
+  },
+  {
+   "n": 25,
    "say": "The difference is 1,000,000 in 10 intervals.",
    "ask": "What are the 2 marks?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "There are 4 intervals.",
    "ask": "Where does the arrow point?",
    "look_for": {
     "right": "2,500,000; 7,500,000",
     "mistake": "Writes 6,000,000: uses 2,000,000 for each interval, not 2,500,000."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Find 4,000,000 and 5,000,000 on the line first.",
-   "ask": "Where do you draw the arrow?",
-   "look_for": {
-    "right": "Halfway between 4,000,000 and 5,000,000",
-    "mistake": "Draws it at 4,000,000: leaves out the 500,000."
    }
   },
   {

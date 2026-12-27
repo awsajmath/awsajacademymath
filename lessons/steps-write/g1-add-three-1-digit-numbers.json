@@ -94,22 +94,22 @@
   "keep": [{"k": "gk", "p": [["tf", 6, 4], ["eq", "{r:6} + 8 + {b:4}", 38]]}, {"k": "gk", "p": [["nl", 5, 19, 1, {"j": [[6, 10, "+4"]], "m": {"6": "r"}, "l": 1}], ["eq", "6 + 8 + 4 = [?]", 38]]}, {"k": "gk", "p": [["nl", 5, 19, 1, {"j": [[6, 10, "+4", 0], [10, 18, "+8"]], "m": {"6": "r", "18": "?"}, "l": 1}], ["eq", "6 + 8 + 4 = [?]", 38]]}, {"k": "gk", "p": [["nl", 5, 19, 1, {"j": [[6, 10, "+4", 0], [10, 18, "+8", 0]], "m": {"6": "r", "18": "b"}, "l": 1}], ["eq", "6 + 8 + 4 = {b:18}", 38]]}]
  },
  "exit-1": {
-  "goal": "We find: 8 + ? = 15",
+  "goal": "We find: 2 + 9 + 8 = ?",
   "steps": [
-   "Draw a part-whole model. The whole is 15. One part is 8.",
-   "Count on from 8 to 15: 9, 10, 11, 12, 13, 14, 15.",
-   "How many jumps did you make? That is the missing part.",
-   "So 8 + 7 = 15."
+   "Write the 3 numbers: 2, 9 and 8.",
+   "2 and 8 make 10. Add them first.",
+   "Then add the 9.",
+   "So 10 + 9 = 19. Reem has 19 pens."
   ],
-  "why": "8 and 7 make 15. Check: 15 − 8 = 7.",
+  "why": "We can add in any order. We make 10 first.",
   "say": [
-   "The whole is 15.",
-   "One part is 8.",
-   "8 and 7 make 15."
+   "2 and 8 make 10.",
+   "10 + 9 = 19.",
+   "Reem has 19 pens."
   ],
-  "answer": "8 + 7 = 15. The missing number is 7.",
-  "note": "Exit key is empty on the card; the answer 7 is from the teaching point (8 and 7 make 15).",
-  "keep": [{"k": "gk", "p": [["pw", "15", ["8", "?"]]]}, {"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[8, 9, "1"], [9, 10, "2"], [10, 11, "3"], [11, 12, "4"], [12, 13, "5"], [13, 14, "6"], [14, 15, "7"]], "ring": [8]}, [{"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[8, 15, "?"]], "ring": [15]}, {"k": "gk", "p": [["eq", "8 + [?] = 15", 36]]}], {"k": "gk", "p": [["pw", "15", ["8", "7"]], ["eq", "8 + {b:7} = 15", 36]]}]
+  "answer": "Reem has 19 pens.",
+  "keep": [{"k": "gk", "p": [["eq", "2 + 9 + 8 = ?", 44]]}, {"k": "gk", "p": [["tf", 2, 8, {"c2": "g"}], ["eq", "{r:2} + {b:9} + {g:8}", 38]]}, {"k": "gk", "p": [["row", ["tf", 2, 8, {"c2": "g"}], ["tf", 0, 9]], ["eq", "10 + 9 = ?", 38]]}, {"k": "gk", "p": [["row", ["tf", 2, 8, {"c2": "g"}], ["tf", 0, 9]], ["eq", "10 + 9 = {b:19}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "goal": "We find: 9 + 2 + 3.",
@@ -237,38 +237,23 @@
   "answer": "2 + 5 + 8 = 15."
  },
  "youdo-1": {
-  "goal": "We find: 9 + 2 + 1.",
+  "goal": "We find: 7 + ? = 11",
   "steps": [
-   "9 and 1 make 10. Add them first.",
-   "Start on 9 on the number track. Jump 1 to 10.",
-   "Then jump 2 more from 10.",
-   "So 10 + 2 = 12. 9 + 2 + 1 = 12."
+   "Look at the ten frame. There are 7. The total is 11.",
+   "Fill the frame first: 7 + 3 = 10.",
+   "Put 1 more in the next frame: 10 + 1 = 11.",
+   "We put in 3 and 1 more. 3 + 1 = 4.",
+   "So 7 + 4 = 11. The missing number is 4."
   ],
-  "why": "We can add in any order. We make 10 first. Then we add 2 to 10.",
+  "why": "7 and 4 make 11. Check: 11 − 7 = 4.",
   "say": [
-   "9 and 1 make 10.",
-   "Then add 2.",
-   "10 + 2 = 12."
+   "7 + 3 = 10.",
+   "10 + 1 = 11.",
+   "3 + 1 = 4. 7 + 4 = 11."
   ],
-  "answer": "9 + 2 + 1 = 12."
+  "answer": "7 + 4 = 11. The missing number is 4."
  },
  "youdo-2": {
-  "goal": "We find: 6 + 4 + 7.",
-  "steps": [
-   "6 and 4 make 10. Add them first.",
-   "Start on 6 on the number track. Jump 4 to 10. 6 + 4 = 10.",
-   "Then jump 7 more from 10.",
-   "So 10 + 7 = 17. 6 + 4 + 7 = 17."
-  ],
-  "why": "We can add in any order. We make 10 first. Then we add 7 to 10.",
-  "say": [
-   "6 and 4 make 10.",
-   "Then add 7.",
-   "10 + 7 = 17."
-  ],
-  "answer": "6 + 4 + 7 = 17."
- },
- "youdo-3": {
   "asks": {"n": 4, "3": "How many jumps is it from 9 to 14?"},
   "goal": "We find: 9 + ? = 14",
   "steps": [
@@ -286,22 +271,37 @@
   "answer": "9 + 5 = 14. The missing number is 5.",
   "keep": [0, {"k": "line", "lo": 8, "hi": 15, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"]], "pts": [[9, "start", "r"]]}, [{"k": "gk", "p": [["pw", "14", ["9", "?"]]]}, {"k": "eq", "rows": ["9 + ? = 14"]}], [{"k": "gk", "p": [["pw", "14", ["9", "5"]]]}, {"k": "eq", "rows": ["9 + 5 = 14"]}]]
  },
- "ido-1": {
-  "goal": "We find: 7 + ? = 11",
+ "youdo-3": {
+  "goal": "We find: 6 + 4 + 7.",
   "steps": [
-   "Look at the ten frame. There are 7. The total is 11.",
-   "Fill the frame first: 7 + 3 = 10.",
-   "Put 1 more in the next frame: 10 + 1 = 11.",
-   "We put in 3 and 1 more. 3 + 1 = 4.",
-   "So 7 + 4 = 11. The missing number is 4."
+   "6 and 4 make 10. Add them first.",
+   "Start on 6 on the number track. Jump 4 to 10. 6 + 4 = 10.",
+   "Then jump 7 more from 10.",
+   "So 10 + 7 = 17. 6 + 4 + 7 = 17."
   ],
-  "why": "7 and 4 make 11. Check: 11 − 7 = 4.",
+  "why": "We can add in any order. We make 10 first. Then we add 7 to 10.",
   "say": [
-   "7 + 3 = 10.",
-   "10 + 1 = 11.",
-   "3 + 1 = 4. 7 + 4 = 11."
+   "6 and 4 make 10.",
+   "Then add 7.",
+   "10 + 7 = 17."
   ],
-  "answer": "7 + 4 = 11. The missing number is 4."
+  "answer": "6 + 4 + 7 = 17."
+ },
+ "ido-1": {
+  "goal": "We find: 9 + 2 + 1.",
+  "steps": [
+   "9 and 1 make 10. Add them first.",
+   "Start on 9 on the number track. Jump 1 to 10.",
+   "Then jump 2 more from 10.",
+   "So 10 + 2 = 12. 9 + 2 + 1 = 12."
+  ],
+  "why": "We can add in any order. We make 10 first. Then we add 2 to 10.",
+  "say": [
+   "9 and 1 make 10.",
+   "Then add 2.",
+   "10 + 2 = 12."
+  ],
+  "answer": "9 + 2 + 1 = 12."
  },
  "wedo-3": {
   "goal": "We decide: is 4 + 3 + 6 = 6 + 3 + 4 true or false?",

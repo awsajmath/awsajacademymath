@@ -689,21 +689,21 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "Which picture comes after 2nd?"},
-  "goal": "We find: which one is 3rd.",
+  "goal": "We find: the 3rd one and the last one.",
   "steps": [
    "Start at the front. The flag shows the front.",
-   "Count from the front: 1st, 2nd, and the next one.",
-   "So the apple is 3rd. Circle the apple."
+   "Count: 1st, 2nd, 3rd. Circle the ball.",
+   "Last is at the end of the line.",
+   "So the ball is 3rd and the book is last."
   ],
-  "why": "3rd is number 3 when we count from the front.",
+  "why": "We count from the front. Last is the one at the end.",
   "say": [
-   "Start at the front.",
    "1st, 2nd, 3rd.",
-   "The apple is 3rd."
+   "The ball is 3rd.",
+   "The book is last."
   ],
-  "answer": "The apple is 3rd.",
-  "keep": [{"k": "own", "marks": [["ring", 2, 2, 62, 120]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "?", "b", 26]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "3rd", "b", 26], ["ring", 264, 6, 84, 86]]}]
+  "answer": "3rd: the ball. Last: the book.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 62, 122]]}, {"k": "own", "marks": [["t", 112, 116, "1st", "b", 26], ["t", 214, 116, "2nd", "b", 26], ["t", 316, 116, "3rd", "b", 26], ["ring", 270, 4, 92, 86, "r"]]}, {"k": "own", "marks": [["t", 112, 116, "1st", "b", 26], ["t", 214, 116, "2nd", "b", 26], ["t", 316, 116, "3rd", "b", 26], ["ring", 270, 4, 92, 86, "r"], ["arrow", 520, 124, 520, 98, "b"]], "crop": [0, 0, 568, 130]}, {"k": "own", "marks": [["t", 112, 116, "1st", "b", 26], ["t", 214, 116, "2nd", "b", 26], ["t", 316, 116, "3rd", "b", 26], ["ring", 270, 4, 92, 86, "r"], ["ring", 474, 4, 92, 86, "r"], ["t", 520, 116, "last", "b", 26]]}]
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Which cube is 1st now?"},

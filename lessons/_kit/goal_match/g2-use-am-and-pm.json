@@ -1,0 +1,602 @@
+{
+ "id": "G2_Use_am_and_pm",
+ "module": "g2_use_am_and_pm",
+ "gap": "The Exit was one choice of 2 and only a.m. We Do 4 drew clock hands, which is not this goal.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write a.m. or p.m.\", svg=\"\", work=AN(fr(\"Eat breakfast: 8:00 {B}\") + fr(\"Eat dinner: 7:00 {B}\"), \"a.m.\", \"p.m.\"), a=\"8:00 a.m.; 7:00 p.m.\")",
+   "g": {
+    "intro": "In this problem we use a.m. and p.m.",
+    "teach": "Breakfast is in the morning, before 12 noon: a.m. Dinner is in the evening, after 12 noon: p.m.",
+    "how": [
+     "Find the clue: breakfast.",
+     "Morning is before noon: a.m.",
+     "Find the clue: dinner.",
+     "Evening is after noon: p.m."
+    ],
+    "say": "Breakfast is / in the morning: [a.m.] | Dinner is / in the evening. / *After noon* is [p.m.]",
+    "tier": "Ask: before lunch, or after lunch? Then write.",
+    "watch": "Writing a.m. for both. Response: “Is dinner before noon, or after noon?”",
+    "concrete": [
+     "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+     "Put a breakfast card in the morning part.",
+     "Put a dinner card in the evening part."
+    ],
+    "visual": [
+     "Draw a day line from 12 midnight to 12 midnight.",
+     "Color the a.m. half yellow and the p.m. half blue.",
+     "Draw a dot for breakfast and a dot for dinner."
+    ],
+    "words": "Before noon is a.m. After noon is p.m.",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "breakfast",
+       "dinner"
+      ],
+      "groups": [
+       "a.m.: before noon",
+       "p.m.: after noon"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word breakfast",
+         0,
+         "Breakfast is in the morning"
+        ],
+        [
+         "word dinner",
+         1,
+         "Dinner is in the evening"
+        ]
+       ],
+       "boxes": [
+        "a.m.: before noon",
+        "p.m.: after noon"
+       ],
+       "ask": "12 noon is the middle of the day. a.m. is [before] noon. p.m. is [after] noon.",
+       "fin": "8:00 [a.m.] 7:00 [p.m.]",
+       "why": "a.m. starts at midnight. p.m. starts at noon.",
+       "echo": "Breakfast: <b>a.m.</b> Dinner: <b>p.m.</b>",
+       "eq": [
+        "8:00, 7:00:",
+        "a.m., p.m."
+       ]
+      }
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": "none",
+      "marks": [
+       {
+        "at": 0,
+        "label": "midnight"
+       },
+       {
+        "at": 12,
+        "label": "noon"
+       },
+       {
+        "at": 24,
+        "label": "midnight"
+       }
+      ]
+     },
+     {
+      "k": "clock",
+      "time": "8:00"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "Is breakfast before or after noon? Is dinner before or after noon?",
+    "right": "8:00 a.m.; 7:00 p.m.",
+    "mistake": "Writes p.m. for breakfast: mixes up morning and evening."
+   },
+   "steps": {
+    "goal": "We find: a.m. or p.m. for breakfast at 8:00 and for dinner at 7:00.",
+    "steps": [
+     "a.m. is from midnight to 12 noon. p.m. is after 12 noon.",
+     "Breakfast is in the morning. 8:00 is before noon.",
+     "Dinner is in the evening. 7:00 is after noon.",
+     "So write 8:00 a.m. for breakfast and 7:00 p.m. for dinner."
+    ],
+    "why": "The morning is before noon. The evening is after noon.",
+    "say": [
+     "Breakfast is in the morning.",
+     "Dinner is in the evening.",
+     "8:00 a.m. and 7:00 p.m."
+    ],
+    "answer": "Breakfast is at 8:00 a.m. Dinner is at 7:00 p.m.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "shade": [
+       [
+        0,
+        12,
+        "y"
+       ],
+       [
+        12,
+        24,
+        "b"
+       ]
+      ],
+      "pts": [
+       [
+        6,
+        "a.m.",
+        "o"
+       ],
+       [
+        12,
+        "noon",
+        "g"
+       ],
+       [
+        18,
+        "p.m.",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "shade": [
+       [
+        0,
+        12,
+        "y"
+       ],
+       [
+        12,
+        24,
+        "b"
+       ]
+      ],
+      "pts": [
+       [
+        8,
+        "breakfast",
+        "r"
+       ],
+       [
+        12,
+        "noon",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "shade": [
+       [
+        0,
+        12,
+        "y"
+       ],
+       [
+        12,
+        24,
+        "b"
+       ]
+      ],
+      "pts": [
+       [
+        8,
+        "breakfast",
+        "r"
+       ],
+       [
+        12,
+        "noon",
+        "g"
+       ],
+       [
+        19,
+        "dinner",
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 24,
+       "step": 1,
+       "lab": [
+        0,
+        12,
+        24
+       ],
+       "shade": [
+        [
+         0,
+         12,
+         "y"
+        ],
+        [
+         12,
+         24,
+         "b"
+        ]
+       ],
+       "pts": [
+        [
+         8,
+         "breakfast",
+         "r"
+        ],
+        [
+         12,
+         "noon",
+         "g"
+        ],
+        [
+         19,
+         "dinner",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8:00 a.m.",
+        "7:00 p.m."
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "a.m.",
+     "p.m."
+    ]
+   },
+   "materials": "1 day line strip, 2 picture cards",
+   "line": "Uses the clue: breakfast a.m., dinner p.m.",
+   "show": [
+    "a.m.",
+    "p.m."
+   ]
+  },
+  "wedo-3": {
+   "item": "dict(prompt=\"Write a.m. or p.m.\", svg=\"\", work=AN(fr(\"The sun comes up: 5:00 {B}\") + fr(\"Eat lunch: 1:00 {B}\"), \"a.m.\", \"p.m.\"), a=\"5:00 a.m.; 1:00 p.m.\", notes=\"ASK: “Is it before or after 12 noon?” The sun comes up in the morning: a.m. We eat lunch at 1:00, after noon: p.m.\")",
+   "g": {
+    "intro": "In this problem we write a.m. or p.m. for 2 times.",
+    "teach": "The sun comes up in the morning, before 12 noon: a.m. Lunch at 1:00 is after 12 noon: p.m.",
+    "how": [
+     "Find the clue: the sun comes up.",
+     "Morning is before noon: a.m.",
+     "1:00 is just after 12 noon.",
+     "Write p.m."
+    ],
+    "say": "The sun comes up / in the morning: [a.m.] | Lunch at 1:00 / is *after noon*: [p.m.]",
+    "tier": "Put each picture card on the day line first.",
+    "watch": "Writing a.m. for lunch. Response: “Is 1:00 before noon, or after noon?”",
+    "concrete": [
+     "Lay a day line strip: 12 midnight, 12 noon, 12 midnight.",
+     "Put a sun card at 5:00 in the a.m. half.",
+     "Put a lunch card just after noon."
+    ],
+    "visual": [
+     "Draw a day line from 12 midnight to 12 midnight.",
+     "Draw a dot for 5:00 in the a.m. half.",
+     "Draw a dot for lunch just after noon."
+    ],
+    "words": "Is it before 12 noon, or after 12 noon?",
+    "best": [
+     {
+      "k": "sorter",
+      "items": [
+       "sun comes up",
+       "lunch"
+      ],
+      "groups": [
+       "a.m.: before noon",
+       "p.m.: after noon"
+      ],
+      "answers": [
+       0,
+       1
+      ],
+      "work": {
+       "do": "boxes",
+       "items": [
+        [
+         "word sun comes up",
+         0,
+         "The sun comes up in the morning"
+        ],
+        [
+         "word lunch",
+         1,
+         "Lunch at 1:00 is after 12 noon"
+        ]
+       ],
+       "boxes": [
+        "a.m.: before noon",
+        "p.m.: after noon"
+       ],
+       "ask": "12 noon is the middle of the day. a.m. is [before] noon. p.m. is [after] noon.",
+       "fin": "5:00 [a.m.] 1:00 [p.m.]",
+       "why": "a.m. starts at midnight. p.m. starts at noon.",
+       "echo": "Sun comes up: <b>a.m.</b> Lunch: <b>p.m.</b>",
+       "eq": [
+        "5:00, 1:00:",
+        "a.m., p.m."
+       ]
+      }
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 24,
+      "step": 1,
+      "labels": "none",
+      "marks": [
+       {
+        "at": 0,
+        "label": "midnight"
+       },
+       {
+        "at": 12,
+        "label": "noon"
+       },
+       {
+        "at": 24,
+        "label": "midnight"
+       }
+      ]
+     },
+     {
+      "k": "clock",
+      "time": "1:00"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Is it before 12 noon, or after 12 noon?",
+    "ask": "Is 1:00 before noon or after noon?",
+    "right": "5:00 a.m.; 1:00 p.m.",
+    "mistake": "Writes a.m. for lunch: thinks all of the day is a.m."
+   },
+   "steps": {
+    "goal": "We find: a.m. or p.m. for 5:00 and for 1:00.",
+    "steps": [
+     "a.m. is from midnight to 12 noon. p.m. is after 12 noon.",
+     "The sun comes up in the morning. 5:00 is before noon.",
+     "Lunch at 1:00 is just after noon.",
+     "So write 5:00 a.m. and 1:00 p.m."
+    ],
+    "why": "The morning is before noon. Lunch at 1:00 is after noon.",
+    "say": [
+     "Morning is before noon.",
+     "1:00 is after noon.",
+     "5:00 a.m. and 1:00 p.m."
+    ],
+    "answer": "The sun comes up at 5:00 a.m. We eat lunch at 1:00 p.m.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "shade": [
+       [
+        0,
+        12,
+        "y"
+       ],
+       [
+        12,
+        24,
+        "b"
+       ]
+      ],
+      "pts": [
+       [
+        6,
+        "a.m.",
+        "o"
+       ],
+       [
+        12,
+        "noon",
+        "g"
+       ],
+       [
+        18,
+        "p.m.",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "shade": [
+       [
+        0,
+        12,
+        "y"
+       ],
+       [
+        12,
+        24,
+        "b"
+       ]
+      ],
+      "pts": [
+       [
+        5,
+        "sun",
+        "r"
+       ],
+       [
+        12,
+        "noon",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 24,
+      "step": 1,
+      "lab": [
+       0,
+       12,
+       24
+      ],
+      "shade": [
+       [
+        0,
+        12,
+        "y"
+       ],
+       [
+        12,
+        24,
+        "b"
+       ]
+      ],
+      "pts": [
+       [
+        5,
+        "sun",
+        "r"
+       ],
+       [
+        12,
+        "noon",
+        "g"
+       ],
+       [
+        13,
+        "lunch",
+        "r"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 24,
+       "step": 1,
+       "lab": [
+        0,
+        12,
+        24
+       ],
+       "shade": [
+        [
+         0,
+         12,
+         "y"
+        ],
+        [
+         12,
+         24,
+         "b"
+        ]
+       ],
+       "pts": [
+        [
+         5,
+         "sun",
+         "r"
+        ],
+        [
+         12,
+         "noon",
+         "g"
+        ],
+        [
+         13,
+         "lunch",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5:00 a.m.",
+        "1:00 p.m."
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "a.m.",
+     "p.m."
+    ]
+   },
+   "materials": "1 day line strip, 2 picture cards",
+   "show": [
+    "a.m.",
+    "p.m."
+   ]
+  }
+ }
+}

@@ -173,31 +173,22 @@
   }
  },
  "ido-1": {
-  "goal": "We find: where teddy is.",
+  "goal": "We find: where teddy is in each picture.",
   "steps": [
-   "Look at teddy. Where is teddy?",
-   "Point to the 2 cones.",
-   "Is teddy in the middle?",
-   "So teddy is between the 2 cones."
+   "Teddy is inside. Teddy is in the box.",
+   "Teddy is on top. Teddy is on the box.",
+   "Teddy is at the back. Teddy is behind the box.",
+   "So here teddy is between the 2 cones."
   ],
-  "why": "Between means in the middle of 2 things.",
+  "why": "Each word tells a different place.",
   "say": [
-   "A cone on this side.",
-   "A cone on that side.",
-   "Teddy is between the cones."
+   "In the box. On the box.",
+   "Behind the box.",
+   "Between the cones."
   ],
-  "answer": "Teddy is between the cones.",
-  "pic": {
-   "fp": "n0tak3",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [30, 116, 362, 144]},
-    {"k": "own", "crop": [30, 116, 362, 144], "marks": [["path", "M54 124h76a10 10 0 0 1 10 10v108a10 10 0 0 1 -10 10h-76a10 10 0 0 1 -10 -10v-108a10 10 0 0 1 10 -10Z", "y"], ["path", "M290 124h76a10 10 0 0 1 10 10v108a10 10 0 0 1 -10 10h-76a10 10 0 0 1 -10 -10v-108a10 10 0 0 1 10 -10Z", "y"]]},
-    {"k": "own", "crop": [30, 116, 362, 144], "marks": [["path", "M54 124h76a10 10 0 0 1 10 10v108a10 10 0 0 1 -10 10h-76a10 10 0 0 1 -10 -10v-108a10 10 0 0 1 10 -10Z", "y"], ["path", "M290 124h76a10 10 0 0 1 10 10v108a10 10 0 0 1 -10 10h-76a10 10 0 0 1 -10 -10v-108a10 10 0 0 1 10 -10Z", "y"], ["arrow", 142, 210, 168, 210], ["arrow", 278, 210, 252, 210]]},
-    {"k": "own", "crop": [30, 116, 362, 144], "marks": [["path", "M183 157h54a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "Teddy is in the box, on the box, behind the box and between the cones.",
+  "keep": [{"k": "own", "marks": [["ring", 1.0, 2, 230.0, 228.0], ["t", 116.0, 258.0, "in", "b", 27]]}, {"k": "own", "marks": [["t", 116.0, 258.0, "in", "b", 27], ["ring", 249.0, 2, 230.0, 228.0], ["t", 364.0, 258.0, "on", "b", 27]]}, {"k": "own", "marks": [["t", 116.0, 258.0, "in", "b", 27], ["t", 364.0, 258.0, "on", "b", 27], ["ring", 497.0, 2, 230.0, 228.0], ["t", 612.0, 258.0, "behind", "b", 27]]}, {"k": "own", "marks": [["t", 116.0, 258.0, "in", "b", 27], ["t", 364.0, 258.0, "on", "b", 27], ["t", 612.0, 258.0, "behind", "b", 27], ["ring", 745.0, 2, 230.0, 228.0], ["t", 860.0, 258.0, "between", "b", 27]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: where teddy is.",
@@ -353,30 +344,25 @@
   }
  },
  "exit-0": {
-  "boxes": ["under", "chair"],
-  "goal": "We find: where teddy is.",
+  "goal": "We find: where teddy is and where the cat is.",
   "steps": [
-   "Look at teddy. Where is teddy?",
-   "Point to the seat. Is teddy lower?",
-   "So teddy is under the chair."
+   "Point to the seat of the chair.",
+   "Teddy is lower down. Teddy is under the chair.",
+   "Look at the cat. Is it on top?",
+   "So the cat is on the chair."
   ],
-  "why": "Under means lower down. Teddy is below the seat.",
+  "why": "Under means lower down. On means on top.",
   "say": [
-   "Point to the seat.",
-   "Teddy is lower down.",
-   "Teddy is under the chair."
+   "Teddy is under the chair.",
+   "The cat is on the chair."
   ],
-  "answer": "Teddy is under the chair.",
-  "pic": {
-   "fp": "b9fmkm",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [20, 50, 400, 210]},
-    {"k": "own", "crop": [20, 50, 400, 210], "marks": [["path", "M86.5 145h267a4 4 0 0 1 4 4v15a4 4 0 0 1 -4 4h-267a4 4 0 0 1 -4 -4v-15a4 4 0 0 1 4 -4Z", "y"], ["arrow", 285, 174, 285, 236]]},
-    {"k": "own", "crop": [20, 50, 400, 210], "marks": [["path", "M194 160h52a14 14 0 0 1 14 14v67a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-67a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "Teddy is under the chair. The cat is on the chair.",
+  "keep": [{"k": "own", "marks": [["ring", 82, 146, 284, 28]]}, {"k": "own", "marks": [["ring", 168, 168, 104, 96, "b"]]}, {"k": "own", "marks": [["ring", 186, 60, 100, 94]]}, {"k": "own", "marks": [["ring", 168, 168, 104, 96, "b"], ["ring", 186, 60, 100, 94, "b"]]}],
+  "boxes": [
+   "under",
+   "on"
+  ],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "goal": "We find: the duck under the chair.",

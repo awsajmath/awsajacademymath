@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Huda spends 20 dh, so take it away.",
-   "ask": "What is 50 − 20?",
+   "say": "More coins is not more money. Count the value.",
+   "ask": "Is 3 coins always more than 1 coin?",
    "look_for": {
-    "right": "30 dh",
-    "mistake": "Writes 70, adding instead of taking away."
+    "right": "Majid · 5 dh",
+    "mistake": "Says Huda: counts the coins, not the value."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is 30 dh − 22 dh?",
+   "ask": "Who has more? How much more?",
    "look_for": {
-    "right": "1: QR 9 · 2: 8 dh",
-    "mistake": "Writes 52 dh, adding instead of subtracting."
+    "right": "1: QR 9 · 2: 6 dh",
+    "mistake": "Writes 74 dh: adds to find how much more."
    }
   },
   {

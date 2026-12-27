@@ -248,37 +248,26 @@
   "fill": ["95"]
  },
  "ido-1": {
-  "goal": "We find: how many cookies are left.",
+  "goal": "We find: how many cookies are left. We use a quick way.",
   "steps": [
-   "The whole is 64. One part is 26. Find the other part: subtract.",
-   "26 is 20 and 6. 64 − 20 = 44.",
-   "Take away 6 more.",
-   "So 44 − 6 = 38. 38 cookies are left."
+   "The whole is 64. One part is 29. Find the other part: subtract.",
+   "29 is close to 30. Take away 30: 64 − 30 = 34.",
+   "30 is 1 too many. Put 1 back.",
+   "So 34 + 1 = 35. 64 − 29 = 35."
   ],
-  "why": "We know the whole and one part. We subtract to find the other part.",
+  "why": "29 is 1 less than 30. We take 30 and put 1 back.",
   "say": [
-   "64 is the whole.",
-   "Take away 26: subtract.",
-   "64 − 26 = 38."
+   "64 is the whole: subtract.",
+   "64 − 30 = 34.",
+   "Put 1 back: 35."
   ],
-  "answer": "Subtract. 64 − 26 = 38. 38 cookies are left.",
-  "pic": {
-   "fp": "z370v8",
-   "make": [
-    ["Build 64 with rods and cubes. Each cube is 1 cookie.", {"k": "gk", "p": [["b10", 0, 6, 4, {"lab": "64 cookies"}]]}],
-    ["The baker sells 26. Take 2 rods away. That is 20 cookies.", {"k": "gk", "p": [["b10", 0, 6, 4, {"x": [0, 2, 0]}]]}],
-    ["Now 4 rods and 4 cubes are left. Take 6 more. 4 cubes are not enough.", {"k": "gk", "p": [["b10", 0, 4, 4, {"lab": "44 cookies"}]]}],
-    ["Exchange 1 rod for 10 cubes. Take 6 cubes away. Count what is left.", {"k": "gk", "p": [["b10", 0, 3, 4, {"a": [0, 0, 10], "lab": "take 6 cubes away"}]]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 64 and 26. Find them in the bar.", {"k": "own"}],
-    ["64 is the whole. 26 is one part. Find the other part. Put together or take away?", [{"k": "own", "marks": [["path", "M142,50 H344 V96 H142 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"]}]],
-    ["Start at 64. Jump back 20.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["44", "64"], "jumps": [[1, 0, "− 20"]]}]],
-    ["26 is 20 and 6. Jump back 6 more.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["?", "44", "64"], "jumps": [[2, 1, "− 20"], [1, 0, "− 6"]], "at": [38, 44, 64]}]],
-    ["So circle add or subtract. Write how many cookies are left.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
-   ]
-  },
-  "fill": ["38"]
+  "answer": "Subtract. 64 − 29 = 35. 35 cookies are left.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[29, "29", "r"], [35, "?", "e"]]]], {"top": "64"}], ["eq", "64 − 29 = [?]", 36]]}, [{"k": "own", "marks": [["t", 189, 140, "34", "b", 28]]}, {"k": "gk", "p": [["eq", "64 − 30 = {b:34}", 36]]}], {"k": "gk", "p": [["bar", [["", [[30, "30", "b"]]], ["", [[29, "29", "r"], [1, "", "e"]]]], {}], ["eq", "30 is 1 more than 29", 30]]}, [{"k": "own", "marks": [["t", 189, 140, "34", "b", 28], ["t", 343, 140, "35", "r", 28]]}, {"k": "gk", "p": [["eq", "64 − 29 = {b:35}", 36]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−",
+   "35"
+  ]
  },
  "wedo-0": {
   "goal": "We find: how many riyals Nouf has.",
@@ -509,22 +498,26 @@
   "fill": ["53"]
  },
  "exit-0": {
-  "goal": "We find: how many boxes in all.",
+  "goal": "We find: how much money is left. We show a quick way.",
   "steps": [
-   "Read it two times. Circle 46 and 37.",
-   "37 more boxes: the parts go together. So we add.",
-   "Draw a Put together bar. The parts are 46 and 37.",
-   "Write 46 + 37 = ?",
-   "So 46 + 37 = 83. The whole is 83 boxes."
+   "The whole is 73. Noor spends 49. Find the part left: subtract.",
+   "49 is close to 50. Take away 50: 73 − 50 = 23.",
+   "50 is 1 too many. Put 1 back.",
+   "So 23 + 1 = 24. 73 − 49 = 24."
   ],
-  "why": "The 2 parts are put together to make the whole, so we add.",
+  "why": "49 is 1 less than 50. We take 50 and put 1 back.",
   "say": [
-   "The parts are 46 and 37.",
-   "I need to add.",
-   "46 + 37 = 83."
+   "73 is the whole: subtract.",
+   "73 − 50 = 23.",
+   "Put 1 back: 24."
   ],
-  "answer": "Add. 46 + 37 = 83.",
-  "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "?"}], ["eq", "46 + 37 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "83"}], ["eq", "46 + 37 = {b:83}", 38]]}]
+  "answer": "Subtract. 73 − 49 = 24. 24 riyals are left.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[49, "49", "r"], [24, "?", "e"]]]], {"top": "73"}], ["eq", "73 − 49 = [?]", 36]]}, [{"k": "own", "marks": [["t", 112, 33, "− 50", "r", 20], ["t", 189, 46, "23", "r", 28]]}, {"k": "gk", "p": [["eq", "73 − 50 = {b:23}", 36]]}], {"k": "gk", "p": [["bar", [["", [[50, "50", "b"]]], ["", [[49, "49", "r"], [1, "", "e"]]]], {}], ["eq", "50 is 1 more than 49", 30]]}, [{"k": "own", "marks": [["t", 112, 33, "− 50", "r", 20], ["t", 189, 46, "23", "r", 28], ["t", 266, 33, "+ 1", "r", 20], ["t", 343, 46, "24", "r", 28]]}, {"k": "gk", "p": [["eq", "73 − 49 = {b:24}", 36]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "−",
+   "24"
+  ]
  },
  "youdo-8": {
   "goal": "We find: 54 + 39.",

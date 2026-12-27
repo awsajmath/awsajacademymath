@@ -64,34 +64,39 @@
   "answer": "The time is 8:20."
  },
  "exit-0": {
-  "goal": "We find: what each interval is worth.",
+  "goal": "We find: what 1 interval is worth, and the number at the arrow.",
   "steps": [
-   "Find 2 labeled marks: 0 and 100. There are 5 small steps between them.",
-   "From 0 to 100 is 100. The 5 steps are all the same size.",
-   "So 100 ÷ 5 = 20. Each interval is worth 20."
+   "From 0 to 120 there are 4 equal gaps.",
+   "120 ÷ 4 = 30. Each interval is 30.",
+   "Start at 0. Count on 3 gaps of 30: 30, 60, 90.",
+   "So each interval is 30. The arrow is at 90."
   ],
-  "why": "The 5 equal steps share the jump from 0 to 100.",
+  "why": "The 4 equal gaps share 120. We count on from 0 to the arrow.",
   "say": [
-   "I count the steps, not the marks.",
-   "100 ÷ 5 = 20."
+   "4 gaps share 120.",
+   "Each interval is 30.",
+   "30, 60, 90."
   ],
-  "answer": "Each interval is 20.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
-  "keep": [{"k": "own", "marks": [["ring", 28, 114, 36, 44], ["ring", 392, 114, 68, 44], ["t", 84.0, 50, "1", "o", 30], ["t", 160.0, 50, "2", "o", 30], ["t", 236.0, 50, "3", "o", 30], ["t", 312.0, 50, "4", "o", 30], ["t", 388.0, 50, "5", "o", 30]]}, {"k": "line", "lo": 0, "hi": 100, "step": 20, "lab": "ends", "jumps": [[0, 20, "?"], [20, 40, "?"], [40, 60, "?"], [60, 80, "?"], [80, 100, "?"]]}, [{"k": "line", "lo": 0, "hi": 100, "step": 20, "jumps": [[0, 20, "20"], [20, 40, "20"], [40, 60, "20"], [60, 80, "20"], [80, 100, "20"]], "h": 210}, {"k": "eq", "rows": ["100 ÷ 5 = 20"]}]]
+  "answer": "Each interval is 30. The arrow is at 90.",
+  "keep": [{"k": "line", "lo": 0, "hi": 120, "step": 30, "lab": "ends", "jumps": [[0, 30, "1"], [30, 60, "2"], [60, 90, "3"], [90, 120, "4"]]}, [{"k": "line", "lo": 0, "hi": 120, "step": 30, "lab": "ends", "jumps": [[0, 30, "30"], [30, 60, "30"], [60, 90, "30"], [90, 120, "30"]]}, {"k": "eq", "rows": ["120 ÷ 4 = 30"]}], {"k": "line", "lo": 0, "hi": 120, "step": 30, "lab": [0, 30, 60, 120], "jumps": [[0, 30, "30"], [30, 60, "30"], [60, 90, "30"]], "pts": [[90, "?", "r"]]}, {"k": "line", "lo": 0, "hi": 120, "step": 30, "lab": [0, 30, 60, 90, 120], "jumps": [[0, 30, "30"], [30, 60, "30"], [60, 90, "30"]], "pts": [[90, "90", "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
-  "goal": "We find: what each interval is worth.",
+  "goal": "We find: the number at the arrow.",
   "steps": [
-   "Find 2 labeled marks: 0 and 200. There are 5 small steps between them.",
-   "From 0 to 200 is 200. The 5 steps are all the same size.",
-   "So 200 ÷ 5 = 40. Each interval is worth 40."
+   "Find 2 labeled marks: 100 and 200. There are 10 small steps between them.",
+   "100 ÷ 10 = 10. Each step is 10.",
+   "Start at 100. Count on 5 steps of 10.",
+   "So 110, 120, 130, 140, 150. The arrow points to 150."
   ],
-  "why": "The 5 equal steps share the jump from 0 to 200.",
+  "why": "The 10 equal steps share 100. We count on from the last label.",
   "say": [
-   "I count the steps, not the marks.",
-   "200 ÷ 5 = 40."
+   "Each step is 10.",
+   "I start at 100.",
+   "I count on 5 steps.",
+   "The arrow points to 150."
   ],
-  "answer": "Each interval is 40."
+  "answer": "150"
  },
  "wedo-0": {
   "goal": "We find: what each interval is worth.",
@@ -156,21 +161,18 @@
   "answer": "60"
  },
  "wedo-2": {
-  "goal": "We find: the number at the arrow.",
+  "goal": "We find: what each interval is worth.",
   "steps": [
-   "Find 2 labeled marks: 100 and 200. There are 10 small steps between them.",
-   "100 ÷ 10 = 10. Each step is 10.",
-   "Start at 100. Count on 5 steps of 10.",
-   "So 110, 120, 130, 140, 150. The arrow points to 150."
+   "Find 2 labeled marks: 0 and 200. There are 5 small steps between them.",
+   "From 0 to 200 is 200. The 5 steps are all the same size.",
+   "So 200 ÷ 5 = 40. Each interval is worth 40."
   ],
-  "why": "The 10 equal steps share 100. We count on from the last label.",
+  "why": "The 5 equal steps share the jump from 0 to 200.",
   "say": [
-   "Each step is 10.",
-   "I start at 100.",
-   "I count on 5 steps.",
-   "The arrow points to 150."
+   "I count the steps, not the marks.",
+   "200 ÷ 5 = 40."
   ],
-  "answer": "150"
+  "answer": "Each interval is 40."
  },
  "youdo-1": {
   "goal": "We find: the number at the arrow.",

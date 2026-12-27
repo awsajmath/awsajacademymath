@@ -21,23 +21,24 @@
   {
    "id": "G2_Right_angles-exit-1",
    "n": 1,
-   "prompt": "Complete.",
+   "prompt": "Circle all the right angles.",
    "kind": "text",
-   "answer_line": "A half turn is ___ right angles.\nA three-quarter turn is ___ right angles.",
-   "read_aloud": "Say: \"Complete.\"",
+   "answer_line": "A three-quarter turn is ___ right angles.",
+   "read_aloud": "Say: \"Circle all the right angles.\" Point to the picture.",
    "ccss": "2.G.A.1",
    "source_lesson": {
     "title": "Right angles",
     "url": "lessons/g2-right-angles/",
     "problem": "Exit 1"
    },
-   "answer": "2. 3.",
-   "answer_full": "2. 3.",
-   "work": "<p class=\"frame\">A half turn is <span class=\"box\"></span> right angles.</p><p class=\"frame\">A three-quarter turn is <span class=\"box\"></span> right angles.</p>",
+   "answer": "B and D; 3",
+   "answer_full": "B and D; 3",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 779.4337062573059 202.0\" width=\"779.4337062573059\" height=\"202.0\"><g transform=\"translate(0.0,3.3)\"><line x1=\"24.0\" y1=\"127.4\" x2=\"130.3\" y2=\"98.9\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"24.0\" y1=\"127.4\" x2=\"61.6\" y2=\"24.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"24.0\" cy=\"127.4\" r=\"5\" fill=\"#222\"/></g><text x=\"77.1\" y=\"196.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><g transform=\"translate(174.3,5.2)\"><line x1=\"70.5\" y1=\"123.7\" x2=\"170.2\" y2=\"77.2\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"70.5\" y1=\"123.7\" x2=\"24.0\" y2=\"24.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"70.5\" cy=\"123.7\" r=\"5\" fill=\"#222\"/></g><text x=\"271.3\" y=\"196.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><g transform=\"translate(388.4,7.4)\"><line x1=\"79.0\" y1=\"119.3\" x2=\"189.0\" y2=\"119.3\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"79.0\" y1=\"119.3\" x2=\"24.0\" y2=\"24.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"79.0\" cy=\"119.3\" r=\"5\" fill=\"#222\"/></g><text x=\"494.9\" y=\"196.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">C</text><g transform=\"translate(621.4,0.0)\"><line x1=\"134.0\" y1=\"24.0\" x2=\"24.0\" y2=\"24.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"134.0\" y1=\"24.0\" x2=\"134.0\" y2=\"134.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"134.0\" cy=\"24.0\" r=\"5\" fill=\"#222\"/></g><text x=\"700.4\" y=\"196.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">D</text></svg>",
+   "work": "<p class=\"frame\">A three-quarter turn is <span class=\"box\"></span> right angles.</p>",
    "teacher": {
-    "introduce": "In this problem we link turns and right angles.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we find right angles. Then we count the right angles in a turn.",
+    "ell": "Students say: “The checker *fits* / [B] and [D]. | A three-quarter turn / is [3] right angles.”",
+    "tier2": "Check A and B only. Which one does the checker fit?"
    }
   },
   {

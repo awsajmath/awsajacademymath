@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Find the area and the perimeter.",
    "kind": "text",
-   "answer_line": "Area = ___ square cm\nPerimeter = ___ cm",
+   "answer_line": "Area = ⟦40⟧ square cm\nPerimeter = ⟦34⟧ cm",
    "read_aloud": "Say: \"Find the area and the perimeter.\" Point to the picture.",
    "ccss": "3.MD.D.8, 4.MD.A.3",
    "source_lesson": {
@@ -31,14 +31,14 @@
     "url": "lessons/g5-area-and-perimeter/",
     "problem": "Exit 1"
    },
-   "answer": "Area: 28 square cm. Perimeter: 22 cm.",
-   "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 355.6 196\" width=\"355.6\" height=\"196\"><polygon points=\"86.8,46.0 268.8,46.0 268.8,150.0 86.8,150.0\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M86.8,62.0 L102.8,62.0 L102.8,46.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M252.8,46.0 L252.8,62.0 L268.8,62.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M268.8,134.0 L252.8,134.0 L252.8,150.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M102.8,150.0 L102.8,134.0 L86.8,134.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"177.8\" y=\"191.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text><text x=\"318.2\" y=\"110.2\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text></svg>",
-   "work": "<p class=\"frame\">Area = <span class=\"box\"></span> square&nbsp;cm</p><p class=\"frame\">Perimeter = <span class=\"box\"></span> cm</p>",
+   "answer": "Area 40 square cm. Perimeter 34 cm.",
+   "answer_full": "Area 40 square cm. Perimeter 34 cm.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 467.0 286\" width=\"467.0\" height=\"286\"><polygon points=\"83.5,38.0 203.5,38.0 203.5,188.0 383.5,188.0 383.5,248.0 83.5,248.0\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M83.5,54.0 L99.5,54.0 L99.5,38.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M187.5,38.0 L187.5,54.0 L203.5,54.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M367.5,188.0 L367.5,204.0 L383.5,204.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M383.5,232.0 L367.5,232.0 L367.5,248.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><path d=\"M99.5,248.0 L99.5,232.0 L83.5,232.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"143.5\" y=\"22.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"244.1\" y=\"122.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 cm</text><text x=\"293.5\" y=\"172.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 cm</text><text x=\"424.1\" y=\"227.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"233.5\" y=\"282.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10 cm</text><text x=\"42.9\" y=\"152.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7 cm</text></svg>",
+   "work": "<p class=\"frame\">Area = <span class=\"box\" data-an=\"40\"></span> square&nbsp;cm</p><p class=\"frame\">Perimeter = <span class=\"box\" data-an=\"34\"></span> cm</p>",
    "teacher": {
-    "introduce": "In this problem we find both alone.",
-    "ell": "Read aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we find the area and the perimeter of a rectilinear shape.",
+    "ell": "Students say: “I *split* the shape / into 2 rectangles. / Each side counts once. | 28 + 12 = [40] square cm. / The 6 sides / add to [34] cm.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

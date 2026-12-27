@@ -186,8 +186,8 @@
    "say": "Show me what you learned today on your own.",
    "ask": "What is each line worth?",
    "look_for": {
-    "right": "20 mL",
-    "mistake": "Writes 2 mL: counts the lines, not what each is worth."
+    "right": "75 mL",
+    "mistake": "Writes 63 mL: counts each line as 1."
    }
   },
   {

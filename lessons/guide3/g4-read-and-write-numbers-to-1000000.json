@@ -75,10 +75,10 @@
   },
   {
    "n": 9,
-   "say": "402 goes before the comma. Eighteen needs 3 digits: 018.",
-   "ask": "How do we write four hundred two thousand, eighteen?",
+   "say": "One part for each digit that is not 0. Then 402 goes before the comma.",
+   "ask": "What are the 4 parts of 508,061?",
    "look_for": {
-    "right": "402,018 (part 1: 8,000)",
+    "right": "500,000 + 8,000 + 60 + 1; 402,018",
     "mistake": "Writes 402,18: leaves out the 0 in the hundreds."
    }
   },
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
-   "ask": "How do we write 735,148 in words?",
+   "say": "Write the value of each digit.",
+   "ask": "What is 362,519 in expanded form?",
    "look_for": {
-    "right": "seven hundred thirty-five thousand, one hundred forty-eight",
-    "mistake": "Leaves out the word thousand."
+    "right": "300,000 + 60,000 + 2,000 + 500 + 10 + 9",
+    "mistake": "Writes 3 + 6 + 2 + 5 + 1 + 9: uses digits."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How do we write 426,281 in words?",
    "look_for": {
-    "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: seven hundred thirty-five thousand, one hundred forty-eight · 3: b) 700,011 · 4: 506,100 = 500,000 + 6,000 + 100 · 520,030 = 500,000 + 20,000 + 30. Check: 5 and 2 more digits are not 0.",
+    "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: 300,000 + 60,000 + 2,000 + 500 + 10 + 9 · 3: b) 700,011 · 4: 506,100 = 500,000 + 6,000 + 100 · 520,030 = 500,000 + 20,000 + 30. Check: 5 and 2 more digits are not 0.",
     "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Write the value of each digit.",
-   "ask": "What is 362,519 in expanded form?",
+   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
+   "ask": "How do we write 735,148 in words?",
    "look_for": {
-    "right": "300,000 + 60,000 + 2,000 + 500 + 10 + 9",
-    "mistake": "Writes 3 + 6 + 2 + 5 + 1 + 9: uses digits."
+    "right": "seven hundred thirty-five thousand, one hundred forty-eight",
+    "mistake": "Leaves out the word thousand."
    }
   },
   {

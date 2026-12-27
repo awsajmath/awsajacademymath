@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now break apart on page 4.",
-   "ask": "What part goes with 3,000, 400 and 12 to make 3,472?",
+   "say": "Add the parts back to check.",
+   "ask": "How many hundreds are used? How many are left?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writes 70 for box 1: forgets 1 ten became 10 ones."
+    "right": "120",
+    "mistake": "Writes 20: forgets the other hundred."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Let's check your parts.",
    "ask": "How many hundreds are in 4,136 after the exchange?",
    "look_for": {
-    "right": "1: 60 · 2: True. False (32 tens = 320). True. · 3: 1,100 · 4: For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72",
+    "right": "1: 120 · 2: True. False (32 tens = 320). True. · 3: 1,100 · 4: For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72",
     "mistake": "Writes 100 for box 3: forgets the 10 new hundreds."
    }
   },
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What are 10 tens worth?",
+   "ask": "What changed: 800 or 700? Where did 1 hundred go?",
    "look_for": {
-    "right": "1: 20 · 2: False. 10 tens = 100, so 50 tens = 500, not 5,000.",
-    "mistake": "Circles True for 50 tens = 5,000: thinks 10 tens make 1,000."
+    "right": "1: 40 and 140 · 2: False. 10 tens = 100, so 50 tens = 500, not 5,000.",
+    "mistake": "Writes 40 two times: forgets the other hundred."
    }
   },
   {

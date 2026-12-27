@@ -226,21 +226,22 @@
   "answer": "Yes, Jassim is right, because 6 × 8 = 48."
  },
  "wedo-3": {
-  "goal": "We find: how many seeds does Rashid have?",
+  "goal": "We find: 8 packets, 8 seeds in each. How many seeds?",
   "steps": [
-   "Ali has 10 packets. Each packet has 8 seeds.",
-   "Rashid has 4 fewer packets: 10 − 4 = 6 packets.",
-   "6 packets of 8 is 6 × 8.",
-   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
-   "So Rashid has 48 seeds."
+   "8 packets. 8 seeds in each packet. That is 8 × 8.",
+   "8 × 4 = 32.",
+   "8 × 8 is double 8 × 4: 32 + 32.",
+   "So 8 × 8 = 64. There are 64 seeds."
   ],
-  "why": "Rashid has 6 packets, and 6 × 8 = 48 seeds.",
+  "why": "A group of 8 is 2 groups of 4, so × 8 is double × 4.",
   "say": [
-   "First find Rashid's packets.",
-   "10 − 4 = 6.",
-   "6 × 8 = 48."
+   "8 groups of 8.",
+   "8 × 4 = 32.",
+   "Double 32 is 64."
   ],
-  "answer": "Rashid has 48 seeds."
+  "answer": "There are 64 seeds. 8 × 8 = 64.",
+  "keep": [[{"k": "arr", "r": 8, "c": 8, "h": 210}, {"k": "eq", "rows": ["8 × 8 = ?"]}], [{"k": "arr", "r": 8, "c": 4, "h": 210}, {"k": "eq", "rows": ["8 × 4 = 32"]}], [{"k": "arr", "r": 8, "c": 8, "cuts": [4], "h": 210}, {"k": "eq", "rows": ["32 + 32 = ?"]}], [{"k": "arr", "r": 8, "c": 8, "cuts": [4], "h": 210}, {"k": "eq", "rows": ["32 + 32 = 64", "8 × 8 = 64"], "size": 30}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "asks": {"n": 3, "1": "Count in 8s, 2 times. What numbers do you say?"},

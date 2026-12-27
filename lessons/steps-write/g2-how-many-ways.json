@@ -80,22 +80,22 @@
   "answer": "The time is 7:30 (half past 7)."
  },
  "exit-0": {
-  "goal": "We find: how many combinations.",
+  "goal": "We find: all the ways to wear 1 shirt and 1 pair of shorts.",
   "steps": [
-   "Draw a table: 6 hats down the side, 2 scarves across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6, 8, 10, 12.",
-   "So 6 × 2 = 12. There are 12 combinations."
+   "White shirt: red, blue, green, gray. That is 4 ways.",
+   "The black shirt goes with the same 4 shorts.",
+   "Write them in the same order: red, blue, green, gray.",
+   "So 4 + 4 = 8. There are 8 ways."
   ],
-  "why": "For every hat, there are 2 scarves, so we multiply.",
+  "why": "Every shirt goes with every pair of shorts. 2 groups of 4 ways.",
   "say": [
-   "For every hat, 2 scarves.",
-   "Multiply is equal groups.",
-   "6 × 2 = 12 combinations."
+   "Every shirt goes with 4 shorts.",
+   "4 ways and 4 more ways.",
+   "There are 8 ways."
   ],
-  "answer": "6 × 2 = 12 combinations",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "", ""], ["hat 2", "", ""], ["hat 3", "", ""], ["hat 4", "", ""], ["hat 5", "", ""], ["hat 6", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "✓", "✓"], ["hat 2", "", ""], ["hat 3", "", ""], ["hat 4", "", ""], ["hat 5", "", ""], ["hat 6", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"], ["hat 4", "✓", "✓", "8"], ["hat 5", "✓", "✓", "10"], ["hat 6", "✓", "✓", "12"]], "first": true}, [{"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"], ["hat 4", "✓", "✓", "8"], ["hat 5", "✓", "✓", "10"], ["hat 6", "✓", "✓", "12"]], "first": true}, {"k": "eq", "rows": ["6 × 2 = 12"]}]]
+  "answer": "Black + red, black + blue, black + green, black + gray. There are 8 ways.",
+  "keep": [{"k": "tab", "first": true, "head": ["shirt", "red", "blue", "green", "gray"], "rows": [["white", "way 1", "way 2", "way 3", "way 4"], ["black", "", "", "", ""]]}, {"k": "tab", "first": true, "head": ["shirt", "red", "blue", "green", "gray"], "rows": [["white", "way 1", "way 2", "way 3", "way 4"], ["black", "?", "?", "?", "?"]]}, {"k": "tab", "first": true, "head": ["shirt", "red", "blue", "green", "gray"], "rows": [["white", "way 1", "way 2", "way 3", "way 4"], ["black", "way 5", "way 6", "way 7", "way 8"]]}, [{"k": "tab", "first": true, "head": ["shirt", "red", "blue", "green", "gray"], "rows": [["white", "way 1", "way 2", "way 3", "way 4"], ["black", "way 5", "way 6", "way 7", "way 8"]]}, {"k": "eq", "rows": ["4 + 4 = 8"]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-1": {
   "goal": "We find: how many ways.",
@@ -150,21 +150,26 @@
   "keep": [0, 1, 2, [{"k": "tab", "first": true, "head": ["", "gray shorts", "blue shorts", "count"], "rows": [["red shirt", "1 way", "1 way", "2"], ["blue shirt", "1 way", "1 way", "4"], ["green shirt", "1 way", "1 way", "6"]], "ring": [[2, 3]]}, {"k": "eq", "rows": ["3 × 2 = 6"]}]]
  },
  "youdo-0": {
-  "goal": "We find: how many ways.",
+  "goal": "We find: all the ways to wear 1 hat and 1 scarf.",
   "steps": [
-   "Draw a table: 2 hats down the side, 2 scarves across the top.",
-   "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2. Then 2 more.",
-   "So 2 × 2 = 4. There are 4 ways."
+   "Red hat: green, yellow, purple. That is 3 ways.",
+   "The blue hat goes with the same 3 scarves.",
+   "Write them in the same order. That is 3 more ways.",
+   "So write blue + green, blue + yellow, blue + purple. 3 + 3 = 6. There are 6 ways."
   ],
-  "why": "For every hat, there are 2 scarves, so we multiply.",
+  "why": "Each hat goes with every scarf. 2 groups of 3 ways.",
   "say": [
-   "For every hat, 2 scarves.",
-   "Multiply is equal groups.",
-   "2 × 2 = 4 ways."
+   "Each hat goes with 3 scarves.",
+   "3 and 3 more.",
+   "There are 6 ways."
   ],
-  "answer": "2 × 2 = 4 ways",
-  "keep": [0, 1, 2, [{"k": "tab", "first": true, "head": ["", "green scarf", "yellow scarf", "count"], "rows": [["red hat", "1 way", "1 way", "2"], ["blue hat", "1 way", "1 way", "4"]], "ring": [[1, 3]]}, {"k": "eq", "rows": ["2 × 2 = 4"]}]]
+  "answer": "Blue + green, blue + yellow, blue + purple. There are 6 ways.",
+  "pic": {"fp": "1sglkfj", "make": [["Make 2 hat cards and 3 scarf cards.", [{"k": "cards", "items": ["red hat", "blue hat"]}, {"k": "cards", "items": ["green scarf", "yellow scarf", "purple scarf"]}]], ["Take the red hat. Put it with each scarf. Count the ways: 1, 2, 3.", {"k": "tab", "head": ["hat", "green scarf", "yellow scarf", "purple scarf"], "rows": [["red", "way 1", "way 2", "way 3"], ["blue", "", "", ""]], "first": true}], ["Now take the blue hat. Put it with each scarf too. Go on counting the ways.", {"k": "tab", "head": ["hat", "green scarf", "yellow scarf", "purple scarf"], "rows": [["red", "way 1", "way 2", "way 3"], ["blue", "?", "?", "?"]], "first": true}]], "see": [["Look at the red rows. The red hat goes with each scarf one time.", {"k": "own", "marks": [["ring", 1, 49, 286, 130]]}], ["Look at the blue rows. The blue hat is there. The scarves are missing.", {"k": "own", "marks": [["ring", 1, 181, 286, 132]]}], ["Use the same 3 scarves in the same order for the blue hat.", {"k": "own", "marks": [["ring", 146, 50, 136, 128], ["path", "M286,114 H308 V246 H292", "r"], ["arrow", 308, 246, 288, 246, "r"], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]], "crop": [0, 0, 316, 316]}], ["So write 1 scarf in each empty box. Then count all the rows.", {"k": "own", "marks": [["ring", 1, 181, 286, 132], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]]}]]},
+  "fill": [
+   "green",
+   "yellow",
+   "purple"
+  ]
  },
  "youdo-1": {
   "goal": "We find: how many ways.",
@@ -370,35 +375,21 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? fruits"]}]], "write": [{"k": "eq", "rows": ["? fruits"]}, {"k": "eq", "rows": ["? fruits"]}, {"k": "eq", "rows": ["? fruits"]}, {"k": "eq", "rows": ["? fruits"]}]}
  },
  "youdo-2": {
-  "goal": "We find: all the ways to wear 1 hat and 1 scarf.",
+  "goal": "We find: how many ways.",
   "steps": [
-   "Red hat: green, yellow, purple. That is 3 ways.",
-   "The blue hat goes with the same 3 scarves.",
-   "Write them in the same order. That is 3 more ways.",
-   "So write blue + green, blue + yellow, blue + purple. 3 + 3 = 6. There are 6 ways."
+   "Draw a table: 2 hats down the side, 2 scarves across the top.",
+   "Each box is 1 way. Each row has 2 ways.",
+   "Count in 2s, row by row: 2. Then 2 more.",
+   "So 2 × 2 = 4. There are 4 ways."
   ],
-  "why": "Each hat goes with every scarf. 2 groups of 3 ways.",
+  "why": "For every hat, there are 2 scarves, so we multiply.",
   "say": [
-   "Each hat goes with 3 scarves.",
-   "3 and 3 more.",
-   "There are 6 ways."
+   "For every hat, 2 scarves.",
+   "Multiply is equal groups.",
+   "2 × 2 = 4 ways."
   ],
-  "answer": "Blue + green, blue + yellow, blue + purple. There are 6 ways.",
-  "pic": {
-   "fp": "1sglkfj",
-   "make": [
-    ["Make 2 hat cards and 3 scarf cards.", [{"k": "cards", "items": ["red hat", "blue hat"]}, {"k": "cards", "items": ["green scarf", "yellow scarf", "purple scarf"]}]],
-    ["Take the red hat. Put it with each scarf. Count the ways: 1, 2, 3.", {"k": "tab", "head": ["hat", "green scarf", "yellow scarf", "purple scarf"], "rows": [["red", "way 1", "way 2", "way 3"], ["blue", "", "", ""]], "first": true}],
-    ["Now take the blue hat. Put it with each scarf too. Go on counting the ways.", {"k": "tab", "head": ["hat", "green scarf", "yellow scarf", "purple scarf"], "rows": [["red", "way 1", "way 2", "way 3"], ["blue", "?", "?", "?"]], "first": true}]
-   ],
-   "see": [
-    ["Look at the red rows. The red hat goes with each scarf one time.", {"k": "own", "marks": [["ring", 1, 49, 286, 130]]}],
-    ["Look at the blue rows. The blue hat is there. The scarves are missing.", {"k": "own", "marks": [["ring", 1, 181, 286, 132]]}],
-    ["Use the same 3 scarves in the same order for the blue hat.", {"k": "own", "marks": [["ring", 146, 50, 136, 128], ["path", "M286,114 H308 V246 H292", "r"], ["arrow", 308, 246, 288, 246, "r"], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]], "crop": [0, 0, 316, 316]}],
-    ["So write 1 scarf in each empty box. Then count all the rows.", {"k": "own", "marks": [["ring", 1, 181, 286, 132], ["t", 214, 202, "?", "r", 28], ["t", 214, 246, "?", "r", 28], ["t", 214, 290, "?", "r", 28]]}]
-   ]
-  },
-  "fill": ["green", "yellow", "purple"]
+  "answer": "2 × 2 = 4 ways",
+  "keep": [0, 1, 2, [{"k": "tab", "first": true, "head": ["", "green scarf", "yellow scarf", "count"], "rows": [["red hat", "1 way", "1 way", "2"], ["blue hat", "1 way", "1 way", "4"]], "ring": [[1, 3]]}, {"k": "eq", "rows": ["2 × 2 = 4"]}]]
  },
  "exit-1": {
   "goal": "We decide: is Ali correct? Then we find how many ways.",

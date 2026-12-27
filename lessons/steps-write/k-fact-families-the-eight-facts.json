@@ -474,21 +474,24 @@
   "box": ["4", "4", "4", "4", "3", "3", "1", "1"]
  },
  "exit-0": {
-  "goal": "We find: the subtract facts. The whole is 7. The parts are 2 and 5.",
+  "goal": "We find: 4 facts for 2, 5 and 7.",
   "steps": [
-   "The whole is 7. It goes first.",
+   "7 is the whole. 2 and 5 are the parts.",
+   "Add the parts: 2 + 5 = 7. 7 = 5 + 2.",
    "Take away 2 from 7: 5 are left.",
    "Take away 5 from 7: 2 are left.",
-   "So 7 − 2 = 5 and 7 − 5 = 2."
+   "So 2 + 5 = 7, 7 = 5 + 2, 7 − 2 = 5, 2 = 7 − 5."
   ],
-  "why": "2 and 5 make 7, so taking away one part leaves the other.",
+  "why": "2 and 5 make 7. Take 1 part away and the other part is left.",
   "say": [
-   "The whole goes first.",
-   "7 − 2 = 5.",
-   "7 − 5 = 2."
+   "2 and 5 are parts.",
+   "7 is the whole.",
+   "2 + 5 = 7.",
+   "7 − 2 = 5."
   ],
-  "answer": "7 − 2 = 5 and 7 − 5 = 2.",
-  "keep": [[{"k": "own", "marks": [["ring", 47, 1, 74, 74]], "h": 250}, {"k": "gk", "p": [["eq", "7 − [?] = [?]", 38]]}], [{"k": "own", "marks": [["ring", 1, 89, 74, 74]], "h": 190}, {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 2, "per": 11}], ["eq", "7 − 2 = {b:5}", 38]]}], [{"k": "own", "marks": [["ring", 93, 89, 74, 74]], "h": 190}, {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 5, "per": 11}], ["eq", "7 − 5 = {b:2}", 38]]}], [{"k": "own", "marks": [], "h": 240}, {"k": "gk", "p": [["eq", "7 − 2 = {b:5}", 38], ["eq", "7 − 5 = {b:2}", 38]]}]]
+  "answer": "2 + 5 = 7, 7 = 5 + 2, 7 − 2 = 5, 2 = 7 − 5.",
+  "keep": [{"k": "own", "marks": [["ring", 47, 1, 74, 74]], "h": 250}, [{"k": "own", "marks": [["ring", 1, 89, 74, 74], ["ring", 93, 89, 74, 74]], "h": 190}, {"k": "gk", "p": [["cu", [[2, "r"], [5, "y"]], {"per": 11}], ["eq", "2 + 5 = {b:7}", 36], ["eq", "7 = 5 + {b:2}", 36]]}], [{"k": "own", "marks": [["ring", 1, 89, 74, 74]], "h": 190}, {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 2, "per": 11}], ["eq", "7 − 2 = {b:5}", 38]]}], [{"k": "own", "marks": [["ring", 93, 89, 74, 74]], "h": 190}, {"k": "gk", "p": [["cu", [[7, "r"]], {"x": 5, "per": 11}], ["eq", "{b:2} = 7 − 5", 38]]}], [{"k": "own", "marks": [], "h": 150}, {"k": "gk", "p": [["row", ["col", ["eq", "2 + 5 = {b:7}", 32], ["eq", "7 = 5 + {b:2}", 32]], ["col", ["eq", "7 − 2 = {b:5}", 32], ["eq", "{b:2} = 7 − 5", 32]]]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "asks": {"n": 4, "3": "1 and what number make 5?"},

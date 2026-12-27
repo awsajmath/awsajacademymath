@@ -33,6 +33,7 @@
   "56eed5690c": "Start 0, end 30. / *6 intervals*. | 30 ÷ 6 = [5] each. / [5], [10], [15], [20], [25].",
   "d2631d2049": "4 intervals share 40. / Each *interval* is worth 10. | [10], [20], [30].",
   "ee0d42ce6c": "Share the end number / into 5 equal *intervals*. | 0 to [50]: / each interval is worth [10]",
-  "c51e1fb197": "Find halfway first. | It can be 66, / 67, 68 or [69]."
+  "c51e1fb197": "Find halfway first. | It can be 66, / 67, 68 or [69].",
+  "c5fbfaa1f2": "5 *intervals* share 50. / Each one is worth [10]. | 10, 20, 30. / The arrow is at [30]."
  }
 }

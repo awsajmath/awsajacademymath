@@ -43,23 +43,23 @@
   {
    "id": "G5_Square_and_cube_numbers-exit-2",
    "n": 2,
-   "prompt": "Circle True or False: 4² = 8. Explain.",
+   "prompt": "Write with a small ² or ³.",
    "kind": "text",
-   "answer_line": "True False\nbecause ___",
-   "read_aloud": "Say: \"Circle True or False: 4² = 8. Explain.\"",
+   "answer_line": "9 × 9 × 9 = ___\n12 × 12 = ___",
+   "read_aloud": "Say: \"Write with a small ² or ³.\"",
    "ccss": "6.EE.A.1",
    "source_lesson": {
     "title": "Square and cube numbers",
     "url": "lessons/g5-square-and-cube-numbers/",
     "problem": "Exit 2"
    },
-   "answer": "False. 4² = 4 × 4 = 16.",
-   "answer_full": "False. 4² = 4 × 4 = 16.",
-   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">because <span class=\"box\"></span></p>",
+   "answer": "9³ and 12²",
+   "answer_full": "9³ and 12²",
+   "work": "<p class=\"big\">9 × 9 × 9 = <span class=\"box sm\" data-an=\"9³\"></span></p><p class=\"big\">12 × 12 = <span class=\"box sm\" data-an=\"12²\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we explain.",
-    "ell": "Read the problem aloud.",
-    "tier2": "Allow a sentence frame."
+    "introduce": "In this problem we write with a small ² or ³.",
+    "ell": "Students say: “I *count* the same numbers. / 3 nines: [9³]. | 2 twelves: [12²].”",
+    "tier2": "Do 5 × 5 first: 2 fives, so 5²."
    }
   }
  ]

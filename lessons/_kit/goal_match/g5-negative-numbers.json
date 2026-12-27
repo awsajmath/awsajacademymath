@@ -1,0 +1,408 @@
+{
+ "id": "G5_Negative_numbers",
+ "module": "g5_negative_numbers",
+ "gap": "Exit 2 asks for a reason, but no I Do showed one.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"The temperature is 9 °C. At night it is −4 °C. Find the difference. Explain.\", a=\"13 degrees. 9 to 0 is 9, 0 to −4 is 4.\")",
+   "g": {
+    "intro": "In this problem we find a difference across 0 and say how we know.",
+    "teach": "9 down to 0 is 9 degrees. 0 down to −4 is 4 more. 9 + 4 = 13 degrees.",
+    "how": [
+     "9 to 0: 9.",
+     "0 to −4: 4.",
+     "9 + 4 = 13.",
+     "Explain: say the 2 parts."
+    ],
+    "say": "*Difference* is how far apart. / I find each part to 0. | 9 to 0 is [9]. / 0 to −4 is [4]. / The difference is [13] degrees.",
+    "tier": "Give the first step: 9 to 0 is 9 is written. Student counts 0 to −4, then adds.",
+    "watch": "Writing 5 (9 − 4). Response: “Count down to 0, then past it.”",
+    "concrete": [
+     "Use a thermometer or a vertical floor line.",
+     "Count the steps from −4 up to 0: 4.",
+     "Count from 0 up to 9: 9. Add: 13 degrees."
+    ],
+    "visual": [
+     "Draw a vertical line with 0 marked.",
+     "Draw 2 jumps: 9 to 0 and 0 to −4.",
+     "9 + 4 = 13."
+    ],
+    "words": "How far to 0? How far past 0? The 2 parts are my reason.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": -6,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "marks": [],
+      "jumps": [
+       [
+        9,
+        0,
+        "9"
+       ],
+       [
+        0,
+        -4,
+        "4"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": "?",
+      "parts": [
+       9,
+       4
+      ],
+      "answer": 13
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       9,
+       4
+      ],
+      "answer": 13
+     }
+    ]
+   },
+   "g3": {
+    "say": "I count from 9 to 0, then from 0 to −4. The 2 parts are my reason.",
+    "ask": "What is the difference? How do you know?",
+    "right": "13 degrees. 9 to 0 is 9, 0 to −4 is 4.",
+    "mistake": "Writes 5: does 9 − 4."
+   },
+   "steps": {
+    "goal": "We find: the difference between 9 °C and −4 °C, and why.",
+    "steps": [
+     "Read the story two times.",
+     "Circle 9 and −4.",
+     "Mark 9 and −4 on the thermometer.",
+     "Jump to 0. From −4 to 0 is 4 degrees. From 0 to 9 is 9 degrees.",
+     "Add the 2 parts: 4 + 9.",
+     "So 4 + 9 = 13. The difference is 13 degrees."
+    ],
+    "why": "The 2 numbers are on each side of 0. We jump to 0, then on, and add the 2 parts.",
+    "say": [
+     "I jump to 0.",
+     "Then I jump from 0.",
+     "4 + 9 = 13."
+    ],
+    "answer": "13 degrees. 9 to 0 is 9, 0 to −4 is 4.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "h": 360
+     },
+     {
+      "k": "story",
+      "nums": [
+       "9 °C",
+       "−4 °C"
+      ],
+      "q": "What is the difference?"
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        162,
+        374,
+        "b"
+       ],
+       [
+        "dot",
+        162,
+        49,
+        "r"
+       ]
+      ],
+      "h": 360
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "dot",
+        162,
+        374,
+        "b"
+       ],
+       [
+        "dot",
+        162,
+        49,
+        "r"
+       ],
+       [
+        "arrow",
+        20,
+        374,
+        20,
+        274,
+        "b"
+       ],
+       [
+        "t",
+        46,
+        324.0,
+        "4",
+        "b",
+        30
+       ],
+       [
+        "line",
+        8,
+        274,
+        162,
+        274,
+        "k"
+       ],
+       [
+        "arrow",
+        20,
+        274,
+        20,
+        49,
+        "r"
+       ],
+       [
+        "t",
+        46,
+        161.5,
+        "9",
+        "r",
+        30
+       ]
+      ],
+      "h": 360
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         162,
+         374,
+         "b"
+        ],
+        [
+         "dot",
+         162,
+         49,
+         "r"
+        ],
+        [
+         "arrow",
+         20,
+         374,
+         20,
+         274,
+         "b"
+        ],
+        [
+         "t",
+         46,
+         324.0,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "line",
+         8,
+         274,
+         162,
+         274,
+         "k"
+        ],
+        [
+         "arrow",
+         20,
+         274,
+         20,
+         49,
+         "r"
+        ],
+        [
+         "t",
+         46,
+         161.5,
+         "9",
+         "r",
+         30
+        ]
+       ],
+       "h": 300
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 9 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         162,
+         374,
+         "b"
+        ],
+        [
+         "dot",
+         162,
+         49,
+         "r"
+        ],
+        [
+         "arrow",
+         20,
+         374,
+         20,
+         274,
+         "b"
+        ],
+        [
+         "t",
+         46,
+         324.0,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "line",
+         8,
+         274,
+         162,
+         274,
+         "k"
+        ],
+        [
+         "arrow",
+         20,
+         274,
+         20,
+         49,
+         "r"
+        ],
+        [
+         "t",
+         46,
+         161.5,
+         "9",
+         "r",
+         30
+        ]
+       ],
+       "h": 300
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 9 = 13"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     -1,
+     {
+      "k": "story",
+      "nums": [
+       "9 °C",
+       "−4 °C"
+      ],
+      "q": "What is the difference?"
+     },
+     -1,
+     -1,
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         162,
+         374,
+         "b"
+        ],
+        [
+         "dot",
+         162,
+         49,
+         "r"
+        ],
+        [
+         "arrow",
+         20,
+         374,
+         20,
+         274,
+         "b"
+        ],
+        [
+         "t",
+         46,
+         324.0,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "line",
+         8,
+         274,
+         162,
+         274,
+         "k"
+        ],
+        [
+         "arrow",
+         20,
+         274,
+         20,
+         49,
+         "r"
+        ],
+        [
+         "t",
+         46,
+         161.5,
+         "9",
+         "r",
+         30
+        ]
+       ],
+       "h": 300
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 + 9 = ?"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "difference: ? degrees"
+      ]
+     }
+    ]
+   },
+   "materials": "1 thermometer or a vertical number line"
+  }
+ }
+}

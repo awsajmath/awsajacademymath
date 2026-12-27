@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "18 and 21 are both in the 3 times table.",
-   "ask": "What is 18/21 divided by 3?",
+   "say": "Find the top arrow first. The bottom arrow is the same.",
+   "ask": "5 times what is 20?",
    "look_for": {
-    "right": "18/21 = 6/7",
-    "mistake": "Writes 6/21: divides only the top."
+    "right": "× 4 on both arrows: 5/6 = 20/24",
+    "mistake": "Writes 5/6 = 20/21: adds 15 to the top and the bottom."
    }
   },
   {

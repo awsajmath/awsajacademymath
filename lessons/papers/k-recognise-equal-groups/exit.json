@@ -21,24 +21,24 @@
   {
    "id": "K_Recognise_equal_groups-exit-1",
    "n": 1,
-   "prompt": "Are the groups equal? Circle Yes or No.",
+   "prompt": "Count each group. Are the groups equal?",
    "kind": "text",
-   "answer_line": "Yes No",
-   "read_aloud": "Say: \"Are the groups equal? Circle Yes or No.\" Point to the picture.",
+   "answer_line": "⟦5⟧ ⟦4⟧ ⟦5⟧\nYes No",
+   "read_aloud": "Say: \"Count each group. Are the groups equal?\" Point to the picture.",
    "ccss": "K.OA.A.1, 3.OA.A.1",
    "source_lesson": {
     "title": "Recognize equal groups",
     "url": "lessons/k-recognise-equal-groups/",
     "problem": "Exit 1"
    },
-   "answer": "No",
-   "answer_full": "No",
+   "answer": "5, 4, 5. No, the groups are not equal.",
+   "answer_full": "5, 4, 5. No, the groups are not equal.",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 534.0 174.0\" width=\"534.0\" height=\"174.0\"><circle cx=\"87.0\" cy=\"87.0\" r=\"81.0\" fill=\"#fafafa\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"87.0\" cy=\"87.0\" r=\"64.8\" fill=\"none\" stroke=\"#bbb\" stroke-width=\"1.6\"/><circle cx=\"45.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"87.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"129.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"66.0\" cy=\"108.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"108.0\" cy=\"108.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"267.0\" cy=\"87.0\" r=\"81.0\" fill=\"#fafafa\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"267.0\" cy=\"87.0\" r=\"64.8\" fill=\"none\" stroke=\"#bbb\" stroke-width=\"1.6\"/><circle cx=\"225.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"267.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"309.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"267.0\" cy=\"108.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"447.0\" cy=\"87.0\" r=\"81.0\" fill=\"#fafafa\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"447.0\" cy=\"87.0\" r=\"64.8\" fill=\"none\" stroke=\"#bbb\" stroke-width=\"1.6\"/><circle cx=\"405.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"447.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"489.0\" cy=\"66.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"426.0\" cy=\"108.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/><circle cx=\"468.0\" cy=\"108.0\" r=\"15.1\" fill=\"#e04a3a\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
-   "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
+   "work": "<p class=\"frame\"><span class=\"box\" data-an=\"5\"></span> <span class=\"box\" data-an=\"4\"></span> <span class=\"box\" data-an=\"5\"></span></p><p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>",
    "teacher": {
-    "introduce": "In this problem we check equal.",
-    "ell": "Read the problem aloud.",
-    "tier2": "No prompting."
+    "introduce": "In this problem we count each group. Then we say if they are equal.",
+    "ell": "Students say: “I count: [5], [4], [5]. | *Equal* is the same number. / I circle [No].”",
+    "tier2": "First task: count 2 plates. Same or not the same?"
    }
   },
   {

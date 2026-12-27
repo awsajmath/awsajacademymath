@@ -77,19 +77,22 @@
   "answer": "3 × 5 = 15."
  },
  "ido-2": {
-  "goal": "We find: how tall is a tower of 3 cubes, 5 cm each?",
+  "goal": "We find: double 6 cm, and half of 6 cm.",
   "steps": [
-   "There are 3 cubes. Each cube is 5 cm tall.",
-   "Add the cubes: 5 + 5 + 5.",
-   "Count in 5s, 3 times: 5, 10, 15.",
-   "So 3 × 5 = 15. The tower is 15 cm tall."
+   "Double means 2 of the same: 6 cm and 6 cm.",
+   "6 + 6 = 12. Double 6 cm is 12 cm.",
+   "Half means 2 equal parts. Cut 6 cm in the middle.",
+   "3 + 3 = 6. So half of 6 cm is 3 cm."
   ],
-  "why": "3 equal cubes of 5 cm make 15 cm.",
+  "why": "Double is 2 times 6. Half is 1 of 2 equal parts of 6.",
   "say": [
-   "5, 10, 15.",
-   "The tower is 15 cm."
+   "6 + 6 = 12.",
+   "Half of 6 is 3.",
+   "Say cm."
   ],
-  "answer": "The tower is 15 cm tall."
+  "answer": "Double 6 cm is 12 cm. Half of 6 cm is 3 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[6, "6 cm", "b"], [6, "6 cm", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "b"], [6, "6 cm", "b"]], "top": "12 cm"}]}, {"k": "own", "marks": [["line", 160, 0, 160, 60, "r"]]}, {"k": "own", "marks": [["line", 160, 0, 160, 60, "r"], ["t", 85, 29, "3 cm", "r", 28], ["t", 235, 29, "3 cm", "r", 28]]}],
+  "pic": {"first": true, "see": []}
  },
  "pre-1": {
   "goal": "We find: half of 6. 6 ÷ 2 = ?",
@@ -107,19 +110,22 @@
   "answer": "6 ÷ 2 = 3."
  },
  "wedo-3": {
-  "goal": "We find: how tall is each block? The wall is 12 cm. It has 6 equal blocks.",
+  "goal": "We find: how long the 2 ribbons are altogether.",
   "steps": [
-   "The wall is 12 cm tall. It has 6 equal blocks.",
-   "Split 12 into 6 equal parts.",
-   "Try 2 in each part: 2, 4, 6, 8, 10, 12.",
-   "So 12 ÷ 6 = 2. Each block is 2 cm tall."
+   "The parts are 40 cm and 30 cm.",
+   "Altogether is the whole. We add.",
+   "4 tens + 3 tens = 7 tens.",
+   "So 40 cm + 30 cm = 70 cm."
   ],
-  "why": "6 blocks of 2 cm make 12 cm: 6 × 2 = 12.",
+  "why": "Altogether means we join the parts.",
   "say": [
-   "12 ÷ 6 = 2.",
-   "Each block is 2 cm."
+   "Altogether means add.",
+   "4 tens + 3 tens = 7 tens.",
+   "It is 70 cm."
   ],
-  "answer": "Each block is 2 cm tall."
+  "answer": "40 + 30 = 70 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[40, "40 cm", "r"], [30, "30 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[40, "40 cm", "r"], [30, "30 cm", "b"]], "top": "?"}]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["b10", 0, 3, 0, {"lab": "3 tens"}], {"gap": 50}]]}, {"k": "bar", "rows": [{"parts": [[40, "40 cm", "r"], [30, "30 cm", "b"]], "top": "70 cm"}]}],
+  "pic": {"first": true, "see": []}
  },
  "warm-3": {
   "goal": "We find: 37 − 12 = .",
@@ -139,24 +145,22 @@
   "keep": [{"k": "col", "op": "−", "rows": ["37", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "25", "heads": true}]
  },
  "exit-0": {
-  "goal": "We find: 45 cm + 30 cm = ? cm",
+  "goal": "We find: how long altogether, and how much longer A is.",
   "steps": [
-   "Draw a bar. The parts are 45 cm and 30 cm.",
-   "The whole is the total.",
-   "Ones: 5 + 0 = 5.",
-   "Tens: 4 + 3 = 7. That is 70.",
-   "So 45 cm + 30 cm = 75 cm."
+   "Altogether: put the ribbons end to end.",
+   "Add the tens: 70 + 20 = 90 cm.",
+   "How much longer is A? Find the gap.",
+   "Subtract the tens: 70 − 20 = 50 cm.",
+   "So it is 90 cm altogether. A is 50 cm longer."
   ],
-  "why": "Altogether means we join the parts to make the whole.",
+  "why": "Altogether joins the 2 parts. How much longer is the gap.",
   "say": [
-   "Altogether means add.",
-   "Ones: 5 + 0 = 5.",
-   "Tens: 4 + 3 = 7.",
-   "It is 75 cm."
+   "Altogether: 70 + 20 = 90.",
+   "How much longer: 70 − 20 = 50."
   ],
-  "answer": "45 + 30 = 75 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["45", "30"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["45", "30"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]], "top": "75 cm"}]}]
+  "answer": "90 cm altogether. A is 50 cm longer.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[70, "70 cm", "r"], [20, "20 cm", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[70, "70 cm", "r"], [20, "20 cm", "b"]], "top": "90 cm"}]}, {"k": "bar", "rows": [{"parts": [[70, "70 cm", "r"]], "lab": "A"}, {"parts": [[20, "20 cm", "b"], [50, "?", "y", "d"]], "lab": "B"}]}, {"k": "bar", "rows": [{"parts": [[70, "70 cm", "r"]], "lab": "A"}, {"parts": [[20, "20 cm", "b"], [50, "50 cm", "y"]], "lab": "B"}]}, {"k": "gk", "p": [["eq", "70 + 20 = {b:90} cm", 38], ["eq", "70 − 20 = {b:50} cm", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: how much taller tower A is.",

@@ -26,6 +26,8 @@
   "9922301311": "I *test* a = 2, / b = 6. | 12 + 6 = [18]. / Both are even. / Ahmed is [not right].",
   "70eaaf6b95": "f is always / *6 less* than e. | f is [0], [1], [2], / [3] and [4].",
   "7bd02993ec": "List the pairs in order. / Then multiply. | a = [3], / b = [7] a = [4], / b = [6]",
-  "b0fc0cac66": "Put in 2 and 6. / Then add, subtract, multiply or divide. | [a + b = 8]"
+  "b0fc0cac66": "Put in 2 and 6. / Then add, subtract, multiply or divide. | [a + b = 8]",
+  "84fb43f62c": "*ab means a × b*. / I go in order from 1. | 1 × [15], 3 × [5], / 5 × [3], 15 × [1].",
+  "3f6f811a65": "*ab means a × b*. / I go in order from 1. | 1 × [14], 2 × [7], / 7 × [2], 14 × [1]."
  }
 }

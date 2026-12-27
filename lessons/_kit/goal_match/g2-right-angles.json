@@ -1,0 +1,231 @@
+{
+ "id": "G2_Right_angles",
+ "module": "g2_right_angles",
+ "gap": "The Exit had no angle to look at. The goal is to find right angles.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle all the right angles.\", svg=W(angles((55, 15), (90, 25), (120, 0), (90, 180), gap=20).replace(\" data-cell=\\\"0\\\"\", \"\")), work=fr(\"A three-quarter turn is {B} right angles.\"), a=\"B and D; 3\")",
+   "g": {
+    "intro": "In this problem we find right angles. Then we count the right angles in a turn.",
+    "teach": "A right angle is a square corner, also when it is turned. Each quarter turn is 1 right angle.",
+    "how": [
+     "Put the checker on each angle.",
+     "It fits B and D. Circle them.",
+     "Three-quarter turn: count 1, 2, 3."
+    ],
+    "say": "The checker *fits* / [B] and [D]. | A three-quarter turn / is [3] right angles.",
+    "tier": "Check A and B only. Which one does the checker fit?",
+    "watch": "Leaving out B because it is turned. Response: “Turn the checker too. Does it fit?”",
+    "concrete": [
+     "Hold a paper corner on each angle.",
+     "Circle the angles it fits: B and D.",
+     "Stand up. Make 3 quarter turns. Count 1, 2, 3."
+    ],
+    "visual": [
+     "Draw a small square in the corner of B and D.",
+     "Draw a circle in 4 quarters.",
+     "Color 3 quarters: 3 right angles."
+    ],
+    "words": "Does the checker fit? How many quarter turns?",
+    "best": [
+     {
+      "k": "turns",
+      "start": "up",
+      "turn": 3,
+      "dir": "clockwise"
+     },
+     {
+      "k": "angle",
+      "deg": 90,
+      "hideDeg": true
+     },
+     {
+      "k": "fractioncircles",
+      "den": 4,
+      "shaded": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Which angles does the checker fit?",
+    "right": "B and D; 3 right angles",
+    "mistake": "Circles only D: thinks a turned angle is not a right angle."
+   },
+   "steps": {
+    "goal": "We find: the right angles, and how many are in a three-quarter turn.",
+    "steps": [
+     "Put a paper corner on each angle.",
+     "It fits B and D. A is too small. C is too big.",
+     "A three-quarter turn is 3 quarters. Count: 1, 2, 3.",
+     "So circle B and D, and write 3."
+    ],
+    "why": "A right angle is a square corner. Each quarter turn is 1 right angle.",
+    "say": [
+     "The paper corner fits B and D.",
+     "A three-quarter turn",
+     "is 3 right angles."
+    ],
+    "answer": "B and D. A three-quarter turn is 3 right angles.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M24,130.7 L82,115.2 L66.4,57.2 L8.5,72.7 Z",
+        "g"
+       ],
+       [
+        "path",
+        "M244.8,128.9 L299.2,103.5 L273.8,49.1 L219.4,74.5 Z",
+        "g"
+       ],
+       [
+        "path",
+        "M467.4,126.7 H527.4 V66.7 H467.4 Z",
+        "g"
+       ],
+       [
+        "path",
+        "M755.4,24 H695.4 V84 H755.4 Z",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M244.8,128.9 L299.2,103.5 L273.8,49.1 L219.4,74.5 Z",
+        "g"
+       ],
+       [
+        "path",
+        "M755.4,24 H695.4 V84 H755.4 Z",
+        "g"
+       ],
+       [
+        "ring",
+        186,
+        8,
+        184,
+        150,
+        "r"
+       ],
+       [
+        "ring",
+        632,
+        4,
+        138,
+        154,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "angle",
+      "from": 0,
+      "parts": [
+       [
+        90,
+        "1",
+        "y"
+       ],
+       [
+        90,
+        "2",
+        "y"
+       ],
+       [
+        90,
+        "3",
+        "y"
+       ]
+      ],
+      "turn": 270
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M244.8,128.9 L299.2,103.5 L273.8,49.1 L219.4,74.5 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M755.4,24 H695.4 V84 H755.4 Z",
+         "g"
+        ],
+        [
+         "ring",
+         186,
+         8,
+         184,
+         150,
+         "r"
+        ],
+        [
+         "ring",
+         632,
+         4,
+         138,
+         154,
+         "r"
+        ]
+       ],
+       "h": 200
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "three-quarter turn = {b:3}",
+         30
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds B and D with the checker; a three-quarter turn is 3.",
+   "materials": "1 paper corner for each student",
+   "draw": [
+    [
+     "path",
+     "M244.8,128.9 L299.2,103.5 L273.8,49.1 L219.4,74.5 Z",
+     "g"
+    ],
+    [
+     "path",
+     "M755.4,24 H695.4 V84 H755.4 Z",
+     "g"
+    ],
+    [
+     "ring",
+     186,
+     8,
+     184,
+     150,
+     "r"
+    ],
+    [
+     "ring",
+     632,
+     4,
+     138,
+     154,
+     "r"
+    ]
+   ]
+  }
+ }
+}

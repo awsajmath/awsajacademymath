@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's find the month after April.",
-   "ask": "Which month comes after April?",
+   "say": "I find April. I go back 1. I go on 1.",
+   "ask": "Which month is before? Which month is after?",
    "look_for": {
-    "right": "May",
-    "mistake": "Circles June: skips May."
+    "right": "Before: March. After: May.",
+    "mistake": "Circles only May: does not find the month before."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Let's read a calendar.",
-   "ask": "What day is June 14?",
+   "say": "Say the months. Go back 1.",
+   "ask": "Which month is just before November?",
    "look_for": {
-    "right": "Sunday",
-    "mistake": "Circles Monday: reads the day for 15."
+    "right": "October",
+    "mistake": "Circles September: goes back 2 months."
    }
   },
   {
@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "How many months in a year?",
+   "say": "Let's find the month before.",
+   "ask": "Which month comes before October?",
    "look_for": {
-    "right": "12",
-    "mistake": "Says 7 or 10: mixes up days and months."
+    "right": "September",
+    "mistake": "Circles November: picks the month after, not before."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: January · 2: 12 · 3: April · 4: June · 5: Circle May. Colored April, circled May. After December comes January.",
+    "right": "1: January · 2: September · 3: April · 4: June · 5: Circle May. Colored April, circled May. After December comes January.",
     "mistake": "1: circles December, mixes up first and last."
    }
   },
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "Which month comes after May?",
+   "ask": "Which month is before? Which month is after?",
    "look_for": {
-    "right": "June",
-    "mistake": "Circles March: mixes up May and March."
+    "right": "Before: August. After: October.",
+    "mistake": "Circles only October: does not find the month before."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Let's find the month before.",
-   "ask": "Which month comes before October?",
+   "say": "Now try this one on your own.",
+   "ask": "How many months in a year?",
    "look_for": {
-    "right": "September",
-    "mistake": "Circles November: picks the month after, not before."
+    "right": "12",
+    "mistake": "Says 7 or 10: mixes up days and months."
    }
   },
   {

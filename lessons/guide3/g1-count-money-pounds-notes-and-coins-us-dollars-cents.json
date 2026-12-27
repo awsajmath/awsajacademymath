@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Add the ones first, then the tens.",
-   "ask": "What is QR 45 + QR 38?",
+   "say": "Start with the note worth the most.",
+   "ask": "Which note is worth the most?",
    "look_for": {
-    "right": "QR 83",
-    "mistake": "Writes QR 73, forgetting to exchange 10 ones for a ten."
+    "right": "QR 67",
+    "mistake": "Writes QR 5: counts the 5 notes, not their value."
    }
   },
   {
@@ -195,7 +195,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How much does Sara have?",
    "look_for": {
-    "right": "1: QR 50 · 2: QR 15 · 3: QR 50 · 4: QR 27 · 5: QR 85 · 6: QR 83 · 7: Sara (QR 16). Omar has QR 15. · 8: 10 + 10 + 5 + 1 = QR 26 · 10 + 5 + 5 + 5 + 1 = QR 26. Notes: QR 10, QR 5 and QR 1. Check: QR 26.",
+    "right": "1: QR 50 · 2: QR 15 · 3: QR 50 · 4: QR 27 · 5: QR 85 · 6: QR 67 · 7: Sara (QR 16). Omar has QR 15. · 8: 10 + 10 + 5 + 1 = QR 26 · 10 + 5 + 5 + 5 + 1 = QR 26. Notes: QR 10, QR 5 and QR 1. Check: QR 26.",
     "mistake": "Writes QR 75, missing a QR 10 note."
    }
   },

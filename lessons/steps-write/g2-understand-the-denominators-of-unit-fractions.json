@@ -1,48 +1,23 @@
 {
  "exit-0": {
-  "asks": {"n": 5, "2": "We have halves now. Which line makes 4 equal parts?"},
-  "goal": "We find: how to split a circle into 4 equal parts (fourths).",
+  "asks": {"n": 5, "2": "We have 2 equal parts. How do we make 4?"},
+  "goal": "We find: how to split a circle into fourths, and the denominator.",
   "steps": [
    "Draw a circle.",
-   "Draw a line from top to bottom, through the middle.",
-   "Draw a line from side to side, through the middle.",
-   "Check: 4 parts, all the same size.",
-   "So the circle is split into 4 equal parts: fourths."
+   "Draw 1 line through the middle. That is 2 equal parts.",
+   "Draw 1 more line across the middle.",
+   "Count the equal parts: 1, 2, 3, 4.",
+   "So the circle is in fourths. The denominator is 4."
   ],
-  "why": "One line up and one line across, both through the middle, make 4 parts of the same size.",
+  "why": "The denominator is the number of equal parts in the whole.",
   "say": [
    "Fourths are 4 equal parts.",
-   "I draw 2 lines through the middle.",
-   "4 equal parts."
+   "2 lines through the middle.",
+   "The denominator is 4."
   ],
-  "answer": "The circle is split into 4 equal parts (fourths).",
-  "note": "Answer key is empty; the answer comes from the guide (2 lines through the middle make 4 equal parts).",
-  "pic": {
-   "fp": "14fl6ja",
-   "first": true,
-   "make": [
-    ["Fold a paper circle in half, then in half again.", {"k": "frac", "items": [[0, 2]], "as": "circle"}],
-    ["Open it. Count 4 equal parts.", {"k": "frac", "items": [[0, 4]], "as": "circle"}]
-   ],
-   "see": [
-    ["Draw a circle.", {"k": "frac", "items": [[0, 1]], "as": "circle"}],
-    ["Split it into 4 equal parts with 2 lines through the middle.", {"k": "frac", "items": [[0, 4]], "as": "circle"}]
-   ],
-   "w": [
-    0,
-    0,
-    1,
-    1,
-    1
-   ],
-   "write": [
-    {"k": "frac", "items": [[0, 1]], "as": "circle"},
-    {"k": "frac", "items": [[0, 2]], "as": "circle"},
-    {"k": "frac", "items": [[0, 4]], "as": "circle"},
-    {"k": "frac", "items": [[4, 4, "4 equal parts"]], "as": "circle"},
-    {"k": "frac", "items": [[4, 4, "fourths"]], "as": "circle"}
-   ]
-  }
+  "answer": "2 lines through the middle make 4 equal parts. The denominator is 4.",
+  "keep": [{"k": "frac", "items": [[0, 1]], "as": "circle"}, {"k": "frac", "items": [[0, 2]], "as": "circle"}, {"k": "frac", "items": [[0, 4]], "as": "circle"}, {"k": "frac", "items": [[0, 4, "4 equal parts"]], "as": "circle"}, {"k": "frac", "items": [[0, 4, "denominator: 4"]], "as": "circle"}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 4, "2": "Which parts do we count for the denominator?"},

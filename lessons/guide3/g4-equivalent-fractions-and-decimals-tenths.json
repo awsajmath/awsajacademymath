@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 3/10 as a decimal?",
+   "ask": "What is 0.8 as a fraction? What is 2 7/10 as a decimal?",
    "look_for": {
-    "right": "1: 0.3 · 2: 2.7",
-    "mistake": "Writes 3.10: copies the digits."
+    "right": "1: 8/10 · 2: 2.7",
+    "mistake": "Writes 8/100: mixes up tenths and hundredths."
    }
   },
   {
