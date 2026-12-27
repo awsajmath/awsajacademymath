@@ -390,31 +390,22 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: a thing that fits in the box.",
+  "goal": "We find: one that works.",
   "steps": [
-   "Look at the big box.",
-   "What is smaller than the box?",
-   "So here is 1 way. Draw a ball."
+   "Color a small cup.",
+   "Look for a bigger cup.",
+   "So the bigger cup holds more."
   ],
-  "why": "A small thing fits inside a big box.",
+  "why": "A bigger cup has more room inside.",
   "say": [
-   "The ball is smaller.",
-   "It fits in the box."
+   "The bigger cup holds more.",
+   "The bigger cup holds more."
   ],
-  "answer": "A ball fits in the box.",
-  "pic": {
-   "fp": "mu4qyy",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -4, 254, 190]},
-    {"k": "own", "crop": [-6, -4, 254, 190], "marks": [["t", 114, 98, "?", "k", 60]]},
-    {"k": "own", "crop": [-6, -4, 254, 190], "marks": [["paint", "M66 112a48 48 0 1 0 96 0a48 48 0 1 0 -96 0Z", "r", 1], ["path", "M68 98Q114 74 160 98", "k"]]}
-   ]
-  },
-  "note": "Any thing that is smaller than the box is right."
+  "answer": "The bigger cup holds more. The circled cup must be bigger than the colored cup.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M148.48 186L195.52 186L187.99 242L156.01 242z", "b"]]}, {"k": "own", "marks": [["paint", "M148.48 186L195.52 186L187.99 242L156.01 242z", "b"], ["ring", 224, 58, 218, 192, "r"]]}, {"k": "own", "marks": [["paint", "M148.48 186L195.52 186L187.99 242L156.01 242z", "b"], ["ring", 224, 58, 218, 192, "r"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How do we draw a bigger cup?"},
   "goal": "We find: one that works.",
   "steps": [
    "Look at the cup in the middle.",
@@ -429,6 +420,6 @@
    "The bigger cup holds more."
   ],
   "answer": "The bigger cup holds more. Bigger means taller and wider than the middle cup.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M77.28 176L132.72 176L123.85 242L86.15 242z", "r"], ["path", "M131.06 186.56q19.8 -1.32 16.5 17.82q-2.64 13.2 -19.14 13.86", "r"], ["path", "M411.48 36L584.52 36L556.83 242L439.17 242z", "b"], ["path", "M579.33 68.96q61.8 -4.12 51.5 55.62q-8.24 41.2 -59.74 43.26", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 236.1, 110.6, 150.9, 142]]}, {"k": "own", "marks": [["path", "M77.28 176L132.72 176L123.85 242L86.15 242z", "r"], ["path", "M131.06 186.56q19.8 -1.32 16.5 17.82q-2.64 13.2 -19.14 13.86", "r"]]}, {"k": "own", "marks": [["path", "M77.28 176L132.72 176L123.85 242L86.15 242z", "r"], ["path", "M131.06 186.56q19.8 -1.32 16.5 17.82q-2.64 13.2 -19.14 13.86", "r"], ["path", "M411.48 36L584.52 36L556.83 242L439.17 242z", "b"], ["path", "M579.33 68.96q61.8 -4.12 51.5 55.62q-8.24 41.2 -59.74 43.26", "b"]]}, {"k": "own", "marks": [["path", "M77.28 176L132.72 176L123.85 242L86.15 242z", "r"], ["path", "M131.06 186.56q19.8 -1.32 16.5 17.82q-2.64 13.2 -19.14 13.86", "r"], ["path", "M411.48 36L584.52 36L556.83 242L439.17 242z", "b"], ["path", "M579.33 68.96q61.8 -4.12 51.5 55.62q-8.24 41.2 -59.74 43.26", "b"]]}]}
  }
 }

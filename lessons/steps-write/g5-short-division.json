@@ -345,6 +345,7 @@
   "mid": {"4": ["9"]}
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,562,318 rounded to the nearest million.",
   "steps": [
    "Circle the millions digit: 4.",
@@ -503,18 +504,194 @@
  "youdo-11": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "Choose 4 to divide by.",
-   "Try 352 ÷ 4.",
-   "35 tens ÷ 4 = 8 tens, with 3 tens left. 32 ÷ 4 = 8.",
-   "So 352 ÷ 4 = 88 with no remainder."
+   "Divide by 4. The cards left are 2, 3 and 5.",
+   "The number must be even, so 2 goes last: 352.",
+   "Find 352 ÷ 4 with short division.",
+   "So 352 ÷ 4 = 88."
   ],
-  "why": "No remainder means the number is a multiple of the divisor.",
+  "why": "An odd number never divides by 2 or 4 with no remainder.",
   "say": [
-   "Look at the ones digit.",
-   "Can you divide with nothing left?",
+   "Even numbers divide",
+   "by 2 with no remainder.",
    "352 ÷ 4 = 88"
   ],
-  "answer": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Divide by 2 or by 4. 6 ways work.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3?? ÷ 4 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["352 ÷ 4 = 88", "534 ÷ 2 = 267"]}]]}
+  "answer": "352 ÷ 4 = 88 · 534 ÷ 2 = 267. Also 532 ÷ 4 = 133 and 354 ÷ 2 = 177. Only 4 ways work: 352 ÷ 4, 532 ÷ 4, 354 ÷ 2, 534 ÷ 2.",
+  "pic": {
+   "first": true,
+   "see": [
+    [
+     "Look at the picture. What can we choose?",
+     [
+      {
+       "k": "own"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "352 ÷ 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        324.9,
+        0,
+        72.8,
+        88.8
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "??? ÷ 4 = ?"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        246.8,
+        0,
+        72.8,
+        88.8
+       ],
+       [
+        "ring",
+        403,
+        0,
+        72.8,
+        88.8
+       ],
+       [
+        "ring",
+        168.6,
+        0,
+        72.8,
+        88.8
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "352 ÷ 4 = ?"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own"
+     },
+     {
+      "k": "pad",
+      "h": 130,
+      "marks": [
+       [
+        "line",
+        250,
+        60,
+        250,
+        125,
+        "k"
+       ],
+       [
+        "line",
+        250,
+        60,
+        430,
+        60,
+        "k"
+       ],
+       [
+        "t",
+        215,
+        94,
+        "4",
+        "k",
+        42
+       ],
+       [
+        "t",
+        285,
+        94,
+        "3",
+        "k",
+        42
+       ],
+       [
+        "t",
+        341,
+        94,
+        "5",
+        "k",
+        42
+       ],
+       [
+        "t",
+        397,
+        94,
+        "2",
+        "k",
+        42
+       ],
+       [
+        "t",
+        341,
+        30,
+        "8",
+        "r",
+        42
+       ],
+       [
+        "t",
+        397,
+        30,
+        "8",
+        "r",
+        42
+       ],
+       [
+        "t",
+        375,
+        78,
+        "3",
+        "b",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "352 ÷ 4 = 88"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": []
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "352 ÷ 4 = 88",
+       "534 ÷ 2 = 267"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

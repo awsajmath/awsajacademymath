@@ -30,6 +30,7 @@
   "answer": "3 + 7 = 10."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Count on from 10 dh. What do we say next?"},
   "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -45,6 +46,7 @@
   "answer": "The total is 25 dh."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Start at 25 dh. What do we say for each next coin?"},
   "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -60,6 +62,7 @@
   "answer": "The total is 41 dh."
  },
  "pre-1": {
+  "asks": {"n": 2, "0": "Start with the biggest note. What do we say for each note?"},
   "goal": "We find: the total of QR 10, QR 5 and QR 1.",
   "steps": [
    "Count on the notes: QR 10, QR 15, QR 16.",
@@ -74,6 +77,7 @@
   "answer": "The total is QR 16."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "How many dirhams are the coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -90,6 +94,7 @@
   "answer": "The total is QR 6 and 21 dh."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Now count the coins. How many dirhams are there?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -106,6 +111,7 @@
   "answer": "The total is QR 6 and 80 dh."
  },
  "wedo-0": {
+  "asks": {"n": 3, "1": "Start with the big coin. How much are the coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 10, QR 11.",
@@ -122,6 +128,7 @@
   "answer": "The total is QR 11 and 75 dh."
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "How much are 25 dh, 10 dh and 1 dh together?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 10, QR 15.",
@@ -138,6 +145,7 @@
   "answer": "The total is QR 15 and 36 dh."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "Start with the big coin. How much are the coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6.",
@@ -154,6 +162,7 @@
   "answer": "The total is QR 6 and 15 dh."
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "Now count the coins. Where do we stop?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count the notes in 10s: QR 10, QR 20.",
@@ -170,6 +179,7 @@
   "answer": "The total is QR 20 and 51 dh."
  },
  "youdo-3": {
+  "asks": {"n": 3, "1": "The notes are QR 7. How many dirhams are the coins?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6, QR 7.",
@@ -186,6 +196,7 @@
   "answer": "The total is QR 7 and 40 dh."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "Start at 25 dh. What do we say for each next coin?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count the QR 1 notes: QR 1, QR 2.",
@@ -202,6 +213,7 @@
   "answer": "The total is QR 2 and 66 dh."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many more is 15 than 10?"},
   "goal": "We find: the missing note.",
   "steps": [
    "Look at the riyals: QR 10 + ? = QR 15.",
@@ -218,6 +230,7 @@
   "answer": "The missing note is QR 5."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Are riyals and dirhams the same unit?"},
   "goal": "We decide: is QR 5 and 10 dh the same as 15 dh?",
   "steps": [
    "QR 5 is a note: 5 riyals.",
@@ -248,6 +261,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "What is 25 + 25?"},
   "goal": "We find: the amount, and circle it.",
   "steps": [
    "Read the note: QR 5.",
@@ -283,6 +297,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which is more: 5 riyals or 3 riyals?"},
   "goal": "We find: who has more money.",
   "steps": [
    "Count Huda's money: QR 5 and 50 dh.",
@@ -315,6 +330,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "Count the coins, big ones first. How many dirhams?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count on the notes: QR 5, QR 6, QR 7.",
@@ -333,6 +349,7 @@
   "keep": [{"k": "own", "crop": [0, -4, 821, 180], "marks": [["ring", 0.0, 11, 158, 88], ["ring", 284.0, 11, 158, 88], ["ring", 450.0, 11, 158, 88], ["t", 79, 140, "QR 5", "k", 28], ["t", 363, 140, "QR 6", "k", 28], ["t", 529, 140, "QR 7", "k", 28]]}, {"k": "own", "crop": [0, -4, 821, 180], "marks": [["ring", 169.0, 1, 104, 108], ["ring", 616.0, 1, 104, 108], ["ring", 722.0, 1, 104, 108], ["t", 221, 140, "25", "k", 28], ["t", 668, 140, "35", "k", 28], ["t", 774, 140, "36", "k", 28]]}, [{"k": "own", "crop": [0, -4, 821, 180], "marks": [["t", 79, 140, "QR 5", "k", 28], ["t", 363, 140, "QR 6", "k", 28], ["t", 529, 140, "QR 7", "k", 28], ["t", 221, 140, "25", "k", 28], ["t", 668, 140, "35", "k", 28], ["t", 774, 140, "36", "k", 28]]}, {"k": "gk", "p": [["eq", "{b:QR 7} and {b:36 dh}", 36]]}]]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many more is 11 than 10?"},
   "goal": "We find: the missing note.",
   "steps": [
    "Look at the riyals: QR 10 + ? = QR 11.",
@@ -349,6 +366,7 @@
   "answer": "The missing note is QR 1."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Is 25 dh more or less than QR 1?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw QR 5 and QR 1: QR 6.",
@@ -363,7 +381,7 @@
    "QR 6 and 25 dh"
   ],
   "answer": "QR 6 and 25 dh. QR 6 and any coins less than 100 dh works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M112 90h130v70h-130z", "g"], ["t", 177, 125, "QR 5", "k", 30], ["paint", "M258 90h130v70h-130z", "g"], ["t", 323, 125, "QR 1", "k", 30], ["paint", "M420 125a44 44 0 1 0 88 0a44 44 0 1 0 -88 0z", "y"], ["t", 464, 125, "25 dh", "k", 24]]}, {"k": "eq", "rows": ["QR 6 and 25 dh"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}]]], "write": [[{"k": "own", "marks": [["paint", "M112 90h130v70h-130z", "g"], ["t", 177, 125, "QR 5", "k", 30], ["paint", "M258 90h130v70h-130z", "g"], ["t", 323, 125, "QR 1", "k", 30]]}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], [{"k": "own", "marks": [["paint", "M112 90h130v70h-130z", "g"], ["t", 177, 125, "QR 5", "k", 30], ["paint", "M258 90h130v70h-130z", "g"], ["t", 323, 125, "QR 1", "k", 30], ["paint", "M420 125a44 44 0 1 0 88 0a44 44 0 1 0 -88 0z", "y"], ["t", 464, 125, "25 dh", "k", 24]]}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], [{"k": "own", "marks": [["paint", "M112 90h130v70h-130z", "g"], ["t", 177, 125, "QR 5", "k", 30], ["paint", "M258 90h130v70h-130z", "g"], ["t", 323, 125, "QR 1", "k", 30], ["paint", "M420 125a44 44 0 1 0 88 0a44 44 0 1 0 -88 0z", "y"], ["t", 464, 125, "25 dh", "k", 24]]}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], [{"k": "own", "marks": [["paint", "M112 90h130v70h-130z", "g"], ["t", 177, 125, "QR 5", "k", 30], ["paint", "M258 90h130v70h-130z", "g"], ["t", 323, 125, "QR 1", "k", 30], ["paint", "M420 125a44 44 0 1 0 88 0a44 44 0 1 0 -88 0z", "y"], ["t", 464, 125, "25 dh", "k", 24]]}, {"k": "eq", "rows": ["QR 6 and 25 dh"]}]]}
  },
  "exit-1": {
   "goal": "We find: the missing note.",
@@ -408,6 +426,7 @@
   "fill": ["50", "55"]
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which word is on the note?"},
   "goal": "We find: which one is riyals.",
   "steps": [
    "The coin says dh. That means dirhams.",
@@ -436,6 +455,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "Can we add 10 and 25? Are the units the same?"},
   "goal": "We decide: is QR 10 and 25 dh the same as 35 dh?",
   "steps": [
    "QR 10 is a note: 10 riyals.",

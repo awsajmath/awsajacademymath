@@ -250,7 +250,7 @@
       bar.querySelectorAll('.sb-press').forEach(x => x.classList.remove('sb-press'));
       if (Math.hypot(e.clientX - r.x, e.clientY - r.y) > 40 && e.type !== 'pointercancel') return;
       const it = byId(r.id); if (!it) return;
-      tapSkip = Date.now() + 600; run(it); later();
+      run(it); tapSkip = Date.now() + 600; later();      // counted from AFTER the slide is drawn: on a slow board that took longer than 0.6 s and the click counted too, so one press skipped a slide (27 Dec)
     };
     document.addEventListener('pointerup', end, true); document.addEventListener('pointercancel', end, true);
   }

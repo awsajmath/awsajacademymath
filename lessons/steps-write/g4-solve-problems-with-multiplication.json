@@ -19,6 +19,7 @@
   "keep": [{"k": "eq", "rows": ["100 × 35 = 35 × 100"]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "35__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "35??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "35"], ["× 100", "3,500"]], "ring": [[1, "Th"], [1, "H"], [1, "T"], [1, "O"]]}]
  },
  "warm-1": {
+  "asks": {"n": 6, "3": "Do we say 18 when we count in 4s?"},
   "goal": "We decide: which numbers are multiples of 4?",
   "steps": [
    "Count in 4s: 4, 8, 12, 16, 20, 24.",
@@ -45,6 +46,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "We found 3 × 4. Do we need to try 4?"},
   "goal": "We find: all the factors of 12.",
   "steps": [
    "Go in order. Start at 1: 1 × 12 = 12.",
@@ -132,6 +134,7 @@
   "makePics": [-1, -1, -1, -1, {"k": "tab", "head": ["", "TTh", "Th", "H", "T", "O"], "rows": [["× 2", "", "2", "8", "18", "14"], ["× 10", "1", "4", "9", "7", ""], ["together", "1", "6", "17", "25", "14"]], "first": true, "hr": [2]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 4, "T": 6, "H": 9, "Th": 7, "TTh": 1}], "rows": ["?????"]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which operation gives the total of equal groups?"},
   "goal": "We decide: which operation finds all the miles?",
   "steps": [
    "Each flight is the same: 1,497 miles.",
@@ -157,6 +160,7 @@
   "fill": ["×"]
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "How many jumps of 10 minutes make 40 minutes?"},
   "goal": "We find: the time Ali stops.",
   "steps": [
    "Start at 5:05.",

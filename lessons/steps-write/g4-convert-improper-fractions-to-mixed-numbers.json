@@ -251,6 +251,7 @@
   "keep": [0, 1, 1, {"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24", "27"], "at": [0, 4, 8, 12, 16, 20, 24, 27], "jumps": [[0, 1, null], [1, 2, null], [2, 3, null], [3, 4, null], [4, 5, null], [5, 6, null], [6, 7, "?", "b"]]}, [{"k": "open", "stops": ["0", "4", "8", "12", "16", "20", "24", "27"], "at": [0, 4, 8, 12, 16, 20, 24, 27], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "3", "b"]]}, {"k": "eq", "rows": ["27 ÷ 4 = 6 r 3", "27/4 = 6 3/4"]}]]
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "Which one has a whole number and a fraction?"},
   "goal": "We decide: which one is the mixed number?",
   "steps": [
    "A mixed number has a whole number and a fraction.",
@@ -343,6 +344,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many equal parts are in the whole circle?"},
   "goal": "We find: how many fourths make 1 whole.",
   "steps": [
    "The whole circle is cut into equal parts.",
@@ -484,7 +486,7 @@
    "9/2 = 4 1/2"
   ],
   "answer": "9/2 = 4 1/2 · 7/5 = 1 2/5. Also 5 halves, 7 halves, 9 fifths and 9 sevenths.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 1/2", "7/5 = 1 2/5"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["9/? = ? ?/?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["9/2 = ? ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 ?/?"]}], [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 1/2"]}], [{"k": "own"}, {"k": "eq", "rows": ["9/2 = 4 1/2", "7/5 = 1 2/5"]}]]}
  },
  "exit-1": {
   "goal": "We find: 31/8 as a mixed number. Does the denominator change?",
@@ -524,6 +526,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "1 whole is 4 fourths. How many fourths are 2 wholes?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "1 whole is 4 fourths.",

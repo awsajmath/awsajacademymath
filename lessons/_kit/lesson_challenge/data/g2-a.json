@@ -2553,25 +2553,35 @@
   },
   "e": {
    "mode": "add",
-   "p": "The parts are equal. A is on the second line inside 0 and 1. Find 3 fractions for A.",
+   "p": "Choose how many lines go inside 0 and 1. The parts are equal. Name each interval.",
    "lines": [
-    "A = [2/{3}]",
-    "A = [2/{5}]",
-    "A = [2/{10}]"
+    "3 lines inside: each interval is [1/{4}]",
+    "{4} lines inside: each interval is [1/{5}]"
    ],
-   "test": "v[0]>=3",
-   "find": "[n for n in range(3,13)]",
-   "also": "Any denominator that is 3 or more.",
-   "say": "5 equal parts: A is at 2 fifths.",
-   "ask": "How many equal parts will your line have?",
-   "mistake": "Writes 2 halves. That is 1, not inside.",
+   "draw": {
+    "line": [
+     0,
+     1,
+     0.25,
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "test": "v[0]==4 if len(v)==1 else v[1]==v[0]+1",
+   "find": "[(k,k+1) for k in range(1,12)]",
+   "also": "The number of parts is always 1 more than the lines.",
+   "say": "Count the intervals, not the lines.",
+   "ask": "How many equal parts do the lines make?",
+   "mistake": "Writes 1 third for 3 lines. Counts lines, not parts.",
    "steps": [
-    "Pick how many equal parts: 5.",
-    "Each interval is 1 fifth.",
-    "The second line is 2 fifths.",
-    "So A could be 2 fifths."
+    "Look at the line. 3 lines are inside 0 and 1.",
+    "Count the equal parts: 4.",
+    "Each part is 1 fourth.",
+    "So 3 lines make intervals of 1 fourth."
    ],
-   "why": "The second line is 2 intervals from 0."
+   "why": "Each line inside makes 1 more part."
   }
  },
  "g2-horizontal-and-vertical": {
@@ -3314,25 +3324,27 @@
   "y": {
    "mode": "swap",
    "slide": 18,
-   "p": "A 1,000 mL pitcher has equal intervals. How many? What is each worth? Find 3 ways.",
+   "p": "Draw equal intervals on the empty pitcher. How much is each one? Find 2 ways.",
    "lines": [
-    "{5} intervals of {200} mL",
-    "{4} intervals of {250} mL",
-    "{10} intervals of {100} mL"
+    "10 intervals of {100} mL",
+    "{5} intervals of {200} mL"
    ],
-   "test": "v[0]*v[1]==1000 and v[0]>1",
-   "find": "[(n,1000//n) for n in (2,4,5,10,20)]",
-   "also": "Also 2 intervals of 500 mL.",
-   "say": "1,000 ÷ 5 = 200.",
-   "ask": "How many equal parts will your pitcher have?",
-   "mistake": "Says every interval is 100 mL.",
+   "draw": {
+    "pic": "2 pitchers. Each scale goes from 0 to 1,000 mL. The first has 10 equal intervals. The second has only 1,000 mL at the top. Finished: the second pitcher has 5 equal intervals, 200 mL each."
+   },
+   "test": "v[0]==100 if len(v)==1 else v[0]*v[1]==1000",
+   "find": "[(k,1000//k) for k in (2,4,5,10)]",
+   "also": "4 intervals of 250 mL, or 2 of 500 mL, work too.",
+   "say": "Equal intervals share 1,000 mL.",
+   "ask": "Count up in your number. Do you land on 1,000?",
+   "mistake": "Draws 5 lines and says each one is 100 mL.",
    "steps": [
-    "Pick 5 equal intervals.",
-    "1,000 ÷ 5 = 200.",
-    "Check: 200, 400, 600, 800, 1,000.",
-    "So 5 intervals of 200 mL make 1,000 mL."
+    "The top is 1,000 mL.",
+    "Make 5 equal intervals.",
+    "Count in 200s: 200, 400, 600, 800, 1,000.",
+    "So 5 intervals are 200 mL each."
    ],
-   "why": "The intervals share 1,000 mL equally."
+   "why": "All the intervals together make 1,000 mL."
   },
   "e": {
    "mode": "swap",

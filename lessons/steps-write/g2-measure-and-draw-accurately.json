@@ -48,6 +48,7 @@
   "answer": "36 + 27 = 63."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Do we count the jumps or the marks?"},
   "goal": "We find: how long the line is.",
   "steps": [
    "One end of the line is lined up with 0.",
@@ -204,6 +205,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-3": {
+  "asks": {"n": 4, "2": "The minute hand starts at 6. Where does it stop?"},
   "goal": "We find: 15 minutes after 2:30.",
   "steps": [
    "Start at 2:30.",
@@ -234,6 +236,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 0, 6, {"lab": "6"}], {"gap": 80}]]}, 0, {"k": "gk", "p": [["nl", 38, 48, 1, {"j": [[40, 46, "+6", 0]], "m": {"40": "r", "46": "b"}, "l": [38, 48]}], ["eq", "40 + 6 = {b:46}", 38]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "The line starts at 0. Where does it end?"},
   "goal": "We find: how to draw a line 5 cm long.",
   "steps": [
    "Draw a dot. Put 0 on the dot.",
@@ -251,6 +254,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["ruler", 10, {"o": [0, 5, ""], "u": "cm"}]]}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 5, "5 cm"], "u": "cm"}]]}]
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Where does the second dot go?"},
   "goal": "We find: how to draw a line 6 cm long.",
   "steps": [
    "Draw a dot. Put 0 on the dot.",
@@ -268,6 +272,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["ruler", 10, {"o": [0, 6, ""], "u": "cm"}]]}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 6, "6 cm"], "u": "cm"}]]}]
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How do we know the line is 7 cm long?"},
   "goal": "We find: how to draw a line 7 cm long.",
   "steps": [
    "Draw a dot. Put 0 on the dot.",
@@ -285,6 +290,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["ruler", 10, {"o": [0, 7, ""], "u": "cm"}]]}, {"k": "gk", "p": [["ruler", 10, {"o": [0, 7, "7 cm"], "u": "cm"}]]}]
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "How many cm are in 40 mm?"},
   "goal": "We find: how to draw a line 40 mm long.",
   "steps": [
    "10 mm = 1 cm.",
@@ -303,6 +309,7 @@
   "keep": [{"k": "gk", "p": [["ruler", 10, {"o": [0, 1, "10 mm"], "u": "cm", "mm": 1}]]}, 0, {"k": "gk", "p": [["bar", [["", [[10, "10", "r"], [10, "10", "r"], [10, "10", "r"], [10, "10", "r"]]]], {"top": "40 mm", "under": "4 cm"}]]}, 3, {"k": "gk", "p": [["ruler", 10, {"o": [0, 4, "40 mm"], "u": "cm", "mm": 1}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "8 tens of mm is how many cm?"},
   "goal": "We find: how to draw a line 80 mm long.",
   "steps": [
    "10 mm = 1 cm.",
@@ -335,7 +342,7 @@
    "6 cm long and 4 cm wide"
   ],
   "answer": "6 cm long and 4 cm wide. Check with a ruler: length − width = 2 cm.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M186 65h228v152h-228z", "r"], ["t", 300.0, 41.0, "6 cm", "k", 28], ["t", 462.0, 141.0, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm long and 4 cm wide"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}]]], "write": [[{"k": "own", "marks": [["path", "M414 65v152", "r"], ["t", 462, 141, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], [{"k": "own", "marks": [["path", "M186 65h228", "r"], ["path", "M414 65v152", "r"], ["t", 300, 41, "6 cm", "k", 28], ["t", 462, 141, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], [{"k": "own", "marks": [["path", "M186 65h228", "r"], ["path", "M414 65v152", "r"], ["t", 300, 41, "6 cm", "k", 28], ["t", 462, 141, "4 cm", "k", 28], ["dot", 187.3, 65.7, "r"], ["dot", 414.5, 65.7, "r"]]}, {"k": "eq", "rows": ["? cm long and 4 cm wide"]}], [{"k": "own", "marks": [["path", "M186 65h228", "r"], ["path", "M414 65v152", "r"], ["path", "M414 217h-228v-152", "r"], ["t", 300, 41, "6 cm", "k", 28], ["t", 462, 141, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm long and 4 cm wide"]}]]}
  },
  "youdo-7": {
   "goal": "We find: an answer that works.",
@@ -353,7 +360,7 @@
    "= 10 cm"
   ],
   "answer": "6 cm + 4 cm = 10 cm. Not 5 cm and 5 cm. The lengths are different.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["line", 25.0, 129.0, 289.0, 129.0, "r"], ["line", 25.0, 118.0, 25.0, 140.0, "r"], ["line", 289.0, 118.0, 289.0, 140.0, "r"], ["t", 157.0, 93.0, "6 cm", "k", 28], ["line", 395.0, 129.0, 571.0, 129.0, "r"], ["line", 395.0, 118.0, 395.0, 140.0, "r"], ["line", 571.0, 118.0, 571.0, 140.0, "r"], ["t", 483.0, 93.0, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm + 4 cm = 10 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}]]], "write": [[{"k": "own", "marks": [["line", 25.0, 129.0, 289.0, 129.0, "r"], ["line", 25.0, 118.0, 25.0, 140.0, "r"], ["line", 289.0, 118.0, 289.0, 140.0, "r"], ["t", 157.0, 93.0, "6 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}], [{"k": "own", "marks": [["line", 25.0, 129.0, 289.0, 129.0, "r"], ["line", 25.0, 118.0, 25.0, 140.0, "r"], ["line", 289.0, 118.0, 289.0, 140.0, "r"], ["t", 157.0, 93.0, "6 cm", "k", 28], ["t", 483.0, 93.0, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}], [{"k": "own", "marks": [["line", 25.0, 129.0, 289.0, 129.0, "r"], ["line", 25.0, 118.0, 25.0, 140.0, "r"], ["line", 289.0, 118.0, 289.0, 140.0, "r"], ["t", 157.0, 93.0, "6 cm", "k", 28], ["line", 395.0, 118.0, 395.0, 140.0, "r"], ["t", 483.0, 93.0, "4 cm", "k", 28], ["t", 24.8, 166.9, "0", "k", 30], ["t", 395.9, 166.9, "0", "k", 30]]}, {"k": "eq", "rows": ["6 cm + ? cm = 10 cm"]}], [{"k": "own", "marks": [["line", 25.0, 129.0, 289.0, 129.0, "r"], ["line", 25.0, 118.0, 25.0, 140.0, "r"], ["line", 289.0, 118.0, 289.0, 140.0, "r"], ["t", 157.0, 93.0, "6 cm", "k", 28], ["line", 395.0, 129.0, 571.0, 129.0, "r"], ["line", 395.0, 118.0, 395.0, 140.0, "r"], ["line", 571.0, 118.0, 571.0, 140.0, "r"], ["t", 483.0, 93.0, "4 cm", "k", 28]]}, {"k": "eq", "rows": ["6 cm + 4 cm = 10 cm"]}]]}
  },
  "warm-1": {
   "goal": "We find: how many the 4 circles show.",
@@ -417,6 +424,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "Where do the dots go on the ruler?"},
   "goal": "We find: how to draw a line 90 mm long.",
   "steps": [
    "10 mm = 1 cm.",

@@ -46,6 +46,7 @@
   "answer": "Half of 8 is 4."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "What is 10 dh and 10 dh and 5 dh?"},
   "goal": "We find: the total of 10 dh, 10 dh and 5 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -61,6 +62,7 @@
   "answer": "The total is 25 dh."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Start at 10 dh. What do you say for each coin?"},
   "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
   "steps": [
    "Start with the biggest coin: 10 dh.",
@@ -107,6 +109,7 @@
   "note": "Any one of the two QR 5 notes is right."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How much more is 35 than 25?"},
   "goal": "We find: the coins that make 35 dh.",
   "steps": [
    "Start with the biggest coin: 25 dh.",
@@ -138,6 +141,7 @@
   "note": "Any one of the two 10 dh coins is right."
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "How can only 10 dh coins make 40 dh?"},
   "boxes": ["25", "10", "5", "", "10", "10", "10", "10"],
   "goal": "We find: 2 ways to make 40 dh.",
   "steps": [
@@ -155,6 +159,7 @@
   "answer": "Way 1: 25 + 10 + 5. Way 2: 10 + 10 + 10 + 10."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How much more is 30 than 25?"},
   "goal": "We find: coins that make 30 dh.",
   "steps": [
    "Start with the biggest coin that fits: 25 dh.",
@@ -201,6 +206,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "What is 1 more than 15?"},
   "goal": "We decide: do the 3 coins make 3 dh?",
   "steps": [
    "Read each value: 1 dh, 5 dh, 10 dh.",
@@ -232,6 +238,7 @@
   "fill": ["16"]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How much money is in set C?"},
   "goal": "We find: all the sets that make 60 dh.",
   "steps": [
    "Count set A, the biggest coin first. It makes 60 dh.",
@@ -265,6 +272,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "QR 10 is too much. Which note can we start with?"},
   "goal": "We find: the notes that make QR 6.",
   "steps": [
    "QR 10 is more than QR 6. It is too much.",
@@ -297,6 +305,7 @@
   "note": "Any one of the two QR 1 notes is right."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How much money is in set C?"},
   "goal": "We find: all the sets that make 75 dh.",
   "steps": [
    "Count set A, the biggest coin first. It makes 75 dh.",
@@ -348,6 +357,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["25 + 25 + ? = 60 dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["25 + 25 + ? = 60 dh"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["25 + 25 + 10 = 60 dh", "50 + 5 + 5 = 60 dh"]}]]}
  },
  "youdo-5": {
+  "asks": {"n": 4, "3": "What is 1 more than 30?"},
   "goal": "We decide: do the 3 coins make 3 dh?",
   "steps": [
    "Read each value: 25 dh, 5 dh, 1 dh.",
@@ -398,6 +408,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}]]}
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How much more is 15 than 10?"},
   "goal": "We find: coins that make 15 dh.",
   "steps": [
    "Start with the biggest coin that fits: 10 dh.",
@@ -414,6 +425,7 @@
   "answer": "Circle 10 dh and 5 dh."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How much more is 50 than 25?"},
   "goal": "We find: coins that make 50 dh.",
   "steps": [
    "Start with a 25 dh coin.",
@@ -430,6 +442,7 @@
   "answer": "Circle the 2 coins of 25 dh."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How much more is 45 than 25?"},
   "goal": "We find: coins that make 45 dh.",
   "steps": [
    "Start with the biggest coin that fits: 25 dh.",
@@ -448,6 +461,7 @@
   "keep": [{"k": "gk", "p": [["mon", ["c25"]]]}, {"k": "gk", "p": [["mon", ["c25", "c10", "c10"]]]}, [{"k": "gk", "p": [["mon", ["c25", "c10", "c10"]]]}, {"k": "gk", "p": [["trk", ["25", "35", "45"], {"j": "+10"}]]}], [{"k": "gk", "p": [["mon", ["c25", "c10", "c10"]]]}, {"k": "gk", "p": [["eq", "25 + 10 + 10 = {b:45} dh", 36]]}]]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How can only 5 dh coins make 20 dh?"},
   "boxes": ["10", "10", "", "", "5", "5", "5", "5"],
   "goal": "We find: 2 ways to make 20 dh.",
   "steps": [
@@ -465,6 +479,7 @@
   "answer": "Way 1: 10 + 10. Way 2: 5 + 5 + 5 + 5."
  },
  "exit-1": {
+  "asks": {"n": 3, "1": "How can QR 5 notes make QR 10?"},
   "boxes": ["10", "", "", "", "5", "5", "", ""],
   "goal": "We find: 2 ways to make QR 10.",
   "steps": [
@@ -481,6 +496,7 @@
   "answer": "Way 1: QR 10. Way 2: QR 5 + QR 5."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "What number do you say for the last mark?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -497,6 +513,7 @@
   "answer": "There are 8 tally marks."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which digits do you see on the coin?"},
   "goal": "We find: the value of the coin.",
   "steps": [
    "Look at the big number on the coin.",

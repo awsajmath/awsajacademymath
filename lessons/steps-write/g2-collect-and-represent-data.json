@@ -1,4 +1,20 @@
 {
+ "warm-1": {
+  "asks": {"n": 3, "2": "How many red ones have no match?"},
+  "goal": "We find: how many more chose red than blue.",
+  "steps": [
+   "Count red. Count blue.",
+   "Match them up.",
+   "Count the extra red ones. So 2 more chose red than blue."
+  ],
+  "why": "The red ones with no blue partner are the extra ones.",
+  "say": [
+   "Count both.",
+   "Match them up.",
+   "2 more chose red."
+  ],
+  "answer": "2 more chose red."
+ },
  "warm-0": {
   "goal": "We find: 8 + 7 = ?",
   "steps": [
@@ -86,6 +102,7 @@
   "answer": "46 + 27 = 73."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "The gates make 10. What do we get with the single marks?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -118,6 +135,7 @@
   "answer": "5 children chose blue."
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many circles do we draw for each child?"},
   "goal": "We find: how many circles show 5 children.",
   "steps": [
    "The key says 1 circle = 1 child.",
@@ -152,6 +170,7 @@
   "answer": "The missing numbers are 15 and 20."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How do we draw the 5th mark?"},
   "goal": "We find: how many of each shape there are.",
   "steps": [
    "Cross out each shape. Make 1 mark in its row.",
@@ -189,6 +208,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "2 children chose blue. How many circles do we draw?"},
   "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Read the key: 1 circle is 1 child.",
@@ -225,6 +245,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "3 children chose run. How many circles do we draw?"},
   "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Read the key: 1 circle is 1 child.",
@@ -261,6 +282,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "6 children chose car. How many circles do we draw?"},
   "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Read the key: 1 circle is 1 child.",
@@ -311,7 +333,7 @@
    "Dog 5 and Fish 2."
   ],
   "answer": "The totals are Cat 3, Dog 5 and Fish 2. Check: 10 tally marks in all. Dog has the most.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 315.0, 73.0, 315.0, 107.0, "r"], ["line", 330.0, 73.0, 330.0, 107.0, "r"], ["line", 345.0, 73.0, 345.0, 107.0, "r"], ["t", 540.0, 90.0, 3, "r", 30], ["line", 307.5, 131.0, 307.5, 165.0, "r"], ["line", 322.5, 131.0, 322.5, 165.0, "r"], ["line", 337.5, 131.0, 337.5, 165.0, "r"], ["line", 352.5, 131.0, 352.5, 165.0, "r"], ["line", 298.5, 159.0, 361.5, 137.0, "r"], ["t", 540.0, 148.0, 5, "r", 30], ["line", 322.5, 189.0, 322.5, 223.0, "r"], ["line", 337.5, 189.0, 337.5, 223.0, "r"], ["t", 540.0, 206.0, 2, "r", 30]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 307.5, 131.0, 307.5, 165.0, "r"], ["line", 322.5, 131.0, 322.5, 165.0, "r"], ["line", 337.5, 131.0, 337.5, 165.0, "r"], ["line", 352.5, 131.0, 352.5, 165.0, "r"], ["line", 298.5, 159.0, 361.5, 137.0, "r"]]}, {"k": "own", "marks": [["line", 307.5, 131.0, 307.5, 165.0, "r"], ["line", 322.5, 131.0, 322.5, 165.0, "r"], ["line", 337.5, 131.0, 337.5, 165.0, "r"], ["line", 352.5, 131.0, 352.5, 165.0, "r"], ["line", 298.5, 159.0, 361.5, 137.0, "r"], ["ring", 292.5, 125, 75, 46]]}, {"k": "own", "marks": [["line", 315.0, 73.0, 315.0, 107.0, "r"], ["line", 330.0, 73.0, 330.0, 107.0, "r"], ["line", 345.0, 73.0, 345.0, 107.0, "r"], ["line", 307.5, 131.0, 307.5, 165.0, "r"], ["line", 322.5, 131.0, 322.5, 165.0, "r"], ["line", 337.5, 131.0, 337.5, 165.0, "r"], ["line", 352.5, 131.0, 352.5, 165.0, "r"], ["line", 298.5, 159.0, 361.5, 137.0, "r"], ["line", 322.5, 189.0, 322.5, 223.0, "r"], ["line", 337.5, 189.0, 337.5, 223.0, "r"]]}, {"k": "own", "marks": [["line", 315.0, 73.0, 315.0, 107.0, "r"], ["line", 330.0, 73.0, 330.0, 107.0, "r"], ["line", 345.0, 73.0, 345.0, 107.0, "r"], ["t", 540.0, 90.0, 3, "r", 30], ["line", 307.5, 131.0, 307.5, 165.0, "r"], ["line", 322.5, 131.0, 322.5, 165.0, "r"], ["line", 337.5, 131.0, 337.5, 165.0, "r"], ["line", 352.5, 131.0, 352.5, 165.0, "r"], ["line", 298.5, 159.0, 361.5, 137.0, "r"], ["t", 540.0, 148.0, 5, "r", 30], ["line", 322.5, 189.0, 322.5, 223.0, "r"], ["line", 337.5, 189.0, 337.5, 223.0, "r"], ["t", 540.0, 206.0, 2, "r", 30]]}]}
  },
  "wedo-2": {
   "goal": "We find: how many children in all, and how many more chose Jump than Run.",
@@ -404,9 +426,10 @@
    "Blue 2 and Green 4."
   ],
   "answer": "Draw Red 5, Blue 2 and Green 4. Check: the Red row has 3 more circles than Blue.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M118.2 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M170.6 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M223 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M275.4 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M327.8 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M118.2 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M170.6 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M118.2 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M170.6 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M223 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M275.4 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M118.2 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M170.6 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M223 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M275.4 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"]]}, {"k": "own", "marks": [["paint", "M118.2 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M170.6 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M118.2 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M170.6 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M223 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M275.4 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"]]}, {"k": "own", "marks": [["paint", "M118.2 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M170.6 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M223 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M275.4 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M327.8 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M118.2 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M170.6 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M118.2 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M170.6 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M223 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M275.4 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["ring", 217, 5, 158.8, 54]]}, {"k": "own", "marks": [["paint", "M118.2 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M170.6 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M223 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M275.4 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M327.8 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M118.2 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M170.6 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M118.2 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M170.6 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M223 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M275.4 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"]]}]}
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Can the bus row and the car row use the same key?"},
   "goal": "We decide: does each row need a different key picture?",
   "steps": [
    "The key says 1 circle is 1 child.",
@@ -468,6 +491,7 @@
   "fill": ["|||"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Where does the 5th mark go?"},
   "goal": "We find: how many circles and how many stars there are.",
   "steps": [
    "Cross out each shape. Make 1 mark in its row.",
@@ -504,6 +528,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "We have 10 marks. How many more make 13?"},
   "goal": "We find: the tally marks for 13.",
   "steps": [
    "Tally marks go in groups of 5. Draw 4 lines, then 1 line across them.",
@@ -521,6 +546,7 @@
   "keep": [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"]]}, {"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"]]}, [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"]]}, {"k": "eq", "rows": ["10 + ? = 13"]}], [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"], ["line", 260, 98, 260, 146, "b"], ["line", 280, 98, 280, 146, "b"], ["line", 300, 98, 300, 146, "b"]]}, {"k": "eq", "rows": ["5 + 5 + 3 = 13"]}]]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "How many pictures are in the blue row?"},
   "goal": "We find: how many children chose blue.",
   "steps": [
    "Read the key. 1 picture is 1 child.",

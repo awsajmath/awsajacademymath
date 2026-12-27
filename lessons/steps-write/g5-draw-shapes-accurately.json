@@ -45,6 +45,7 @@
   "answer": "9 × 6 = 54."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 8. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 6,482 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -81,6 +82,7 @@
   "answer": "The angle is 50°."
  },
  "ido-1": {
+  "asks": {"n": 6, "3": "Where is the top corner of the triangle?"},
   "goal": "We find: how to draw the triangle from its base and 2 angles.",
   "steps": [
    "Draw the base with a ruler, from 0 to 8 cm.",
@@ -158,6 +160,7 @@
   "keep": [{"k": "rule", "hi": 6, "unit": "cm", "obj": [0, 5, "5 cm"]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, {"k": "angle", "from": 110, "parts": [[70, "70°", "g"]], "prot": "l"}, {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "?"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "?"]}]}, {"k": "gk", "p": [["eq", "180 − 45 − 70 = [?]", 38]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3.666, 3.666]], "sides": ["5 cm", "", ""], "ang": ["45°", "70°", "65°"]}]}, {"k": "gk", "p": [["eq", "180 − 45 − 70 = {b:65}", 38]]}]]
  },
  "youdo-2": {
+  "asks": {"n": 6, "4": "Is 70° smaller or bigger than a square corner?"},
   "goal": "We find: how to draw a 7 cm line with a 70° angle at one end.",
   "steps": [
    "Put the 0 of the ruler at the start. Draw a line to 7 cm.",
@@ -192,7 +195,7 @@
    "40° + 60° + 80° = 180°"
   ],
   "answer": "40° + 60° + 80° = 180° · 50° + 50° + 80° = 180°. The 2 base angles add to 100°.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?° + ?° + 80° = 180°"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?° + ?° + 80° = 180°"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M32 185L282 185L200.41 43.69z", "k"], ["t", 157.0, 207, "6 cm", "b", 24], ["t", 95.89909821344177, 161.74263025385454, "40°", "r", 24], ["t", 236.96667900320918, 159.0, "60°", "r", 24], ["t", 191.3823391780522, 94.89551880074282, "80°", "r", 24], ["path", "M358 185L608 185L483 36.03z", "k"], ["t", 483.0, 207, "6 cm", "b", 24], ["t", 419.6289295184922, 156.26195820163244, "50°", "r", 24], ["t", 560.8719950740942, 163.02385038948364, "50°", "r", 24], ["t", 483.0, 88.03080092572375, "80°", "r", 24]]}, {"k": "eq", "rows": ["40° + 60° + 80° = 180°", "50° + 50° + 80° = 180°"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?° + ?° + 80° = 180°"]}]]], "write": [[{"k": "own", "marks": [["t", 157, 110, "? + ? = 100°", "k", 30]]}, {"k": "eq", "rows": ["?° + ?° + 80° = 180°"]}], [{"k": "own", "marks": [["t", 157, 110, "40° + 60° = 100°", "k", 30]]}, {"k": "eq", "rows": ["40° + 60° + 80° = 180°"]}], [{"k": "own", "marks": [["t", 157.0, 207, "6 cm", "b", 24], ["t", 95.89909821344177, 161.74263025385454, "40°", "r", 24], ["t", 236.96667900320918, 159.0, "60°", "r", 24], ["path", "M136.4 97.4L32 185H282L231.4 97.4", "k"]]}, {"k": "eq", "rows": ["40° + 60° + 80° = 180°"]}], [{"k": "own", "marks": [["path", "M32 185L282 185L200.41 43.69z", "k"], ["t", 157.0, 207, "6 cm", "b", 24], ["t", 95.89909821344177, 161.74263025385454, "40°", "r", 24], ["t", 236.96667900320918, 159.0, "60°", "r", 24], ["t", 191.3823391780522, 94.89551880074282, "80°", "r", 24], ["path", "M358 185L608 185L483 36.03z", "k"], ["t", 483.0, 207, "6 cm", "b", 24], ["t", 419.6289295184922, 156.26195820163244, "50°", "r", 24], ["t", 560.8719950740942, 163.02385038948364, "50°", "r", 24], ["t", 483.0, 88.03080092572375, "80°", "r", 24]]}, {"k": "eq", "rows": ["40° + 60° + 80° = 180°", "50° + 50° + 80° = 180°"]}]]}
  },
  "ido-2": {
   "goal": "We find: the 3rd angle of the triangle. Then we check the drawing.",
@@ -342,6 +345,7 @@
   "fill": ["70°"]
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "Which number is under the tip of the pencil?"},
   "goal": "We find: how long the pencil is in cm.",
   "steps": [
    "The pencil starts at 0.",
@@ -364,6 +368,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "What kind of angle must all 4 corners be?"},
   "goal": "We find: how to draw a rectangle 6 squares long and 4 squares wide.",
   "steps": [
    "Put a dot where 2 grid lines cross.",
@@ -400,6 +405,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How long must the other 2 sides be?"},
   "goal": "We find: how to draw a square with sides of 5 squares.",
   "steps": [
    "Put a dot where 2 grid lines cross.",
@@ -436,6 +442,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Where does the second short side start?"},
   "goal": "We find: how to draw a right triangle with short sides of 5 and 3 squares.",
   "steps": [
    "Put a dot where 2 grid lines cross. This is the right angle.",
@@ -473,6 +480,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "How do we make the third side?"},
   "goal": "We find: how to draw a right triangle with short sides of 4 and 6 squares.",
   "steps": [
    "Put a dot where 2 grid lines cross. This is the right angle.",
@@ -510,6 +518,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Do we know how long the 3rd side is?"},
   "goal": "We decide: what do we draw first?",
   "steps": [
    "The 50° angle needs a line to sit on. Not a).",
@@ -583,6 +592,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 6, "1": "What must a tool show to draw 45°?"},
   "goal": "We decide: which tool draws a 45° angle?",
   "steps": [
    "We want to draw a 45° angle. We need a tool that shows degrees.",
@@ -633,6 +643,6 @@
    "= 16"
   ],
   "answer": "6 + 2 + 6 + 2 = 16 · 5 + 3 + 5 + 3 = 16. Also 7 by 1 and 4 by 4. A square works.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["fill", 45.25, 120.75, 235.5, 78.5, "y"], ["path", "M45.25 120.75h235.5v78.5h-235.5z", "r"], ["t", 163.0, 101.125, 6, "k", 24], ["t", 300.375, 160.0, 2, "k", 24], ["fill", 359.25, 81.5, 196.25, 117.75, "y"], ["path", "M359.25 81.5h196.25v117.75h-196.25z", "b"], ["t", 457.375, 61.875, 5, "k", 24], ["t", 575.125, 140.375, 3, "k", 24]]}, {"k": "eq", "rows": ["6 + 2 + 6 + 2 = 16", "5 + 3 + 5 + 3 = 16"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}]]], "write": [[{"k": "own", "marks": [["t", 320, 150, "length + width = 8", "k", 34]]}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}], [{"k": "own", "marks": [["t", 320, 150, "6 + 2 = 8", "k", 34]]}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}], [{"k": "own", "marks": [["fill", 45.25, 120.75, 235.5, 78.5, "y"], ["path", "M45.25 120.75h235.5v78.5h-235.5z", "r"], ["t", 163.0, 101.125, 6, "k", 24], ["t", 300.375, 160.0, 2, "k", 24]]}, {"k": "eq", "rows": ["? + ? + ? + ? = 16"]}], [{"k": "own", "marks": [["fill", 45.25, 120.75, 235.5, 78.5, "y"], ["path", "M45.25 120.75h235.5v78.5h-235.5z", "r"], ["t", 163.0, 101.125, 6, "k", 24], ["t", 300.375, 160.0, 2, "k", 24], ["fill", 359.25, 81.5, 196.25, 117.75, "y"], ["path", "M359.25 81.5h196.25v117.75h-196.25z", "b"], ["t", 457.375, 61.875, 5, "k", 24], ["t", 575.125, 140.375, 3, "k", 24]]}, {"k": "eq", "rows": ["6 + 2 + 6 + 2 = 16", "5 + 3 + 5 + 3 = 16"]}]]}
  }
 }

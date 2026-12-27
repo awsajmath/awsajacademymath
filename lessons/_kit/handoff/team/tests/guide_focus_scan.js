@@ -6,6 +6,7 @@
 //    and a sideways scroll on one problem per sheet.
 //   node guide_focus_scan.js PORT [--every=N] [--jobs=4] [--q=10] [--out=file.jsonl]
 //   --every=N: every Nth lesson of each grade (1 = all); each picked lesson's sheet and its papers are scanned.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

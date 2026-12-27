@@ -5,6 +5,7 @@
 // year:   every grade, pacing and path (and the Intervention pathway's own dates), every school day of the year: the step, My
 //         Teaching's week, its next assessment and its dates agree, and no lesson comes before a required assessment.
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const B = `http://127.0.0.1:${process.argv[2] || 8741}/`, only = process.argv[3] || '';
 let pass = 0, fail = 0; const bad = {}; const ok = (c, m, k) => { if (c) pass++; else { fail++; k = k || m; bad[k] = (bad[k] || 0) + 1; if (bad[k] <= 3) console.log('  FAIL ' + m); } };
@@ -69,7 +70,7 @@ async function year(grades) {
           if (/lesson|full/.test(r.kind) && !taught && !(b && b.test) && (q || (T.nextLesson(v, b ? b.d : t) || {}).q || {}).key !== r.key) F('lesson', `${id}: card ${r.key}, week ${q && q.key} on ${b && b.d}`);
           if (!/lesson|full|practice|check|wait|end/.test(r.kind) && b && b.d === t && q) F('lesson too early', `${id}: "${r.title}", but the week shows ${q.key}`);
           if (/start|retest|domain/.test(r.kind)) { const x = A.all.find(y => y.key === r.key); if (!x) F('no assessment', `${id}: ${r.key} is not on My Teaching`); else { if (x.date !== r.date) F('date', `${id}: ${r.key} card ${r.date}, My Teaching ${x.date}`); if (!A.up || A.up.key !== r.key) F('upcoming', `${id}: card ${r.key}, soonest ${A.up && A.up.key}`); } if (r.date < t) F('late', `${id}: ${r.key} ${r.date}`); }
-          if (/lesson|practice/.test(r.kind)) { const x = A.up; if (x && x.key.startsWith('strand2') && x.date !== r.order[2].date) F('date', `${id}: retest card ${r.order[2].date}, My Teaching ${x.date}`); }
+          if (/lesson|practice/.test(r.kind)) { const x = A.up; if (x && x.key === 'strand2:' + r.sl + ':' + r.cur && x.date !== r.order[2].date) F('date', `${id}: retest card ${r.order[2].date}, My Teaching ${x.date}`); }
           const ov = r.kind === 'lesson' || r.kind === 'full';
           if (/start|retest|domain|check/.test(r.kind)) { if (r.date > t) break; T.store.give('g1', r.key, 'g'); if (r.kind !== 'check') taught = 1; }
           else if (r.kind === 'place') { T.store.patch('g1', { strand: r.strand, start: low, dom: '', ok: Object.assign({}, g.ok, { [r.block_id]: 1 }) }); }

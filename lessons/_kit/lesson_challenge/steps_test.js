@@ -1,6 +1,7 @@
 // The Steps of the challenge problems: each opens from its own data (lessons/steps-write/<slug>.json), with its goal, Why and
 // last ("So ...") step as written. Like handoff/team/tests/steps_write_test.js, for these problems only.
 //   python3 -m http.server PORT (from the repo root), then: node steps_test.js PORT slug,slug ...
+require('../handoff/team/tests/teacher_view.js');
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const PORT = +(process.argv[2] || 8977), ROOT = path.resolve(__dirname, '../../..'), DIR = path.join(ROOT, 'lessons/steps-write');
 let pass = 0, fail = 0; const bad = m => { fail++; console.log('FAIL ' + m); };

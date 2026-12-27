@@ -76,6 +76,7 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 1}], "gone": {"T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 4}, {"H": 4}], "gone": {"T": 4}, "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 4}], "rows": ["???"]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 3,456.",
   "steps": [
    "Find the 4 in 3,456.",
@@ -120,6 +121,7 @@
   "answer": "6 × 9 = 54."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Are 1⁄3 and 3⁄4 more or less than half?"},
   "goal": "We find: the fraction equal to 1/2.",
   "steps": [
    "1/2 is half of the whole.",
@@ -239,6 +241,7 @@
   "fill": ["0.05"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "3": "Which is 10 times the other: 0.4 or 0.04?"},
   "goal": "We find: how the two 4s in 0.44 compare.",
   "steps": [
    "The first 4 is in the tenths place. It is worth 0.4.",
@@ -285,6 +288,7 @@
   "fill": ["55", "55"]
  },
  "ido-0": {
+  "asks": {"n": 4, "3": "3 tens is how many times 3 ones?"},
   "goal": "We find: how many times 3 the left 3 is worth.",
   "steps": [
    "The left 3 is in the tens place: 3 tens.",
@@ -395,6 +399,7 @@
   "fill": ["10", "10"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "Is the tenths place left or right of the ones place?"},
   "goal": "We decide: is 0.6 10 times 6, or 1/10 of 6?",
   "steps": [
    "The 6 in the ones place is worth 6.",
@@ -458,6 +463,7 @@
   "fill": ["7,000", "700", "10"]
  },
  "youdo-0": {
+  "asks": {"n": 3, "2": "How much is 5 tens? How much is 5 ones?"},
   "goal": "We find: the value of each 5 in 55.",
   "steps": [
    "The left 5 is in the tens place: 5 tens.",
@@ -501,9 +507,10 @@
    "164 and 316"
   ],
   "answer": "164 and 316 · 2,650 and 4,063. Check: the first 6 is 1 place more to the left.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and 316"]}]], "write": [{"k": "eq", "rows": ["? and 316"]}, {"k": "eq", "rows": ["? and 316"]}, {"k": "eq", "rows": ["164 and 316"]}, {"k": "eq", "rows": ["164 and 316", "2,650 and 4,063"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? and 316"]}]], "write": [[{"k": "pv", "cols": "H T O", "rows": ["316"], "ring": [[0, "O"]]}, {"k": "eq", "rows": ["? and 316"]}], [{"k": "pv", "cols": "H T O", "rows": ["316"], "ring": [[0, "O"]]}, {"k": "eq", "rows": ["10 × 6 = 60"]}], [{"k": "pv", "cols": "H T O", "rows": ["164", "316"], "ring": [[0, "T"]]}, {"k": "eq", "rows": ["164 and 316"]}], [{"k": "pv", "cols": "H T O", "rows": ["164", "316"], "ring": [[0, "T"], [1, "O"]]}, {"k": "eq", "rows": ["164 and 316", "2,650 and 4,063"]}]]}
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Can 800 be 1⁄10 of 80?"},
   "goal": "We decide: is 800 10 times 80, or 1/10 of 80?",
   "steps": [
    "The left 8 is in the hundreds place. It is worth 800.",
@@ -567,6 +574,7 @@
   "fill": ["0.3", "0.03", "10"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "Which is worth less: 7 ones or 7 tenths?"},
   "goal": "We decide: is Sami right or wrong?",
   "steps": [
    "The 7 in the ones place is worth 7.",
@@ -598,6 +606,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "4 is how many times 0.4?"},
   "goal": "We find: how many times 0.4 the 4 is.",
   "steps": [
    "The 4 in the ones place is worth 4.",
@@ -683,6 +692,6 @@
    "7,442"
   ],
   "answer": "7,442 · 4,472 · 2,744. Also 4,427, 7,244 and 2,447. The 4s are side by side.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,442", "4,472", "2,744"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "h": 90}, {"k": "pv", "cols": "Th H T O", "rows": ["__4_"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "Th H T O", "rows": ["_44_"]}], [{"k": "own", "h": 90}, {"k": "pv", "cols": "Th H T O", "rows": ["7442"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,442", "4,472", "2,744"]}]]}
  }
 }

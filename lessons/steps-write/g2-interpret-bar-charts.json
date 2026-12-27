@@ -17,6 +17,7 @@
   "answer": "50 − 30 = 20."
  },
  "warm-0": {
+  "asks": {"n": 10, "5": "What number is 300 and 6 tens?"},
   "goal": "We find: the number for 3 hundreds, 6 tens, 9 ones.",
   "steps": [
    "Hundreds: 3. Tens: 6. Ones: 9.",
@@ -31,6 +32,7 @@
   "answer": "3 hundreds, 6 tens, 9 ones = 369."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Count on from 5. What number is the next mark?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -81,6 +83,7 @@
   "answer": "60 − 24 = 36."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "What number is level with the top of the bar?"},
   "goal": "We find: how many points Ali got.",
   "steps": [
    "Find the Ali bar. The scale goes up in 1s.",
@@ -119,6 +122,7 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"]]}, {"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"], ["arrow", 117.8, 79.0, 93.4, 79.0], ["arrow", 389.8, 178.0, 93.4, 178.0], ["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["path", "M115.8 75.0L208.1 75.0L208.1 314.0L115.8 314.0z", "o"], ["path", "M387.8 174.0L480.1 174.0L480.1 314.0L387.8 314.0z", "o"], ["arrow", 117.8, 79.0, 93.4, 79.0], ["arrow", 389.8, 178.0, 93.4, 178.0], ["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25]]}, {"k": "eq", "rows": ["70 − 40"]}], [{"k": "own", "h": 290, "marks": [["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25], ["line", 119.8, 178.0, 476.1, 178.0, "b"], ["path", "M116.8 76.0L207.1 76.0L207.1 181.0L116.8 181.0z", "o"], ["t", 241.3, 128.5, "?", "r", 30]]}, {"k": "eq", "rows": ["70 − 40 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 161.9, 100.1, "70", "k", 25], ["t", 433.9, 199.1, "40", "k", 25], ["line", 119.8, 178.0, 476.1, 178.0, "b"], ["path", "M116.8 76.0L207.1 76.0L207.1 181.0L116.8 181.0z", "o"], ["t", 241.3, 128.5, "?", "r", 30]]}, {"k": "eq", "rows": ["70 − 40 = ?"]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "How do we read the number for a bar?"},
   "goal": "We find: how many children chose apple.",
   "steps": [
    "Find the apple bar.",
@@ -136,6 +140,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Which bar is taller: apple or grapes?"},
   "goal": "We find: how many more children chose apple than grapes.",
   "steps": [
    "Find the apple bar and the grapes bar. The scale goes up in 1s.",
@@ -196,6 +201,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "What number is across from the top of the bar?"},
   "goal": "We find: how many children have a dog.",
   "steps": [
    "Find the dog bar.",
@@ -287,9 +293,10 @@
    "Noor 4 + Hamad 8 = 12"
   ],
   "answer": "Noor 4 + Hamad 8 = 12 · Sara 7 + Ali 5 = 12. These are the only 2 pairs.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "eq", "rows": ["Noor 4 + Hamad 8 = 12", "Sara 7 + Ali 5 = 12"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28], ["ring", 157.7, 156, 29.7, 42], ["ring", 282.7, 56, 29.7, 42]]}, [{"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "eq", "rows": ["Noor 4 + Hamad 8 = 12", "Sara 7 + Ali 5 = 12"]}]]}
  },
  "warm-1": {
+  "asks": {"n": 5, "1": "The gate is 5. What number do we say next?"},
   "goal": "We find: how many tally marks there are.",
   "steps": [
    "Each gate is 5 marks: 4 marks and 1 across.",
@@ -321,6 +328,7 @@
   "answer": "The missing number is 40."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How can we find the day with the most children?"},
   "goal": "We find: the day with the most children.",
   "steps": [
    "Monday is 40.",
@@ -352,6 +360,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How can we find the pet with the fewest children?"},
   "goal": "We find: the pet with the fewest children.",
   "steps": [
    "Cat is 5.",
@@ -383,6 +392,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Does the Tuesday bar stop at 25?"},
   "goal": "We decide: did 25 children come on Tuesday?",
   "steps": [
    "The numbers at the side go up in 10s.",
@@ -414,6 +424,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Which bar is the tallest?"},
   "goal": "We decide: is each sentence True or False?",
   "steps": [
    "The Ali bar stops at 6. True.",
@@ -460,6 +471,6 @@
    "dog has 4 more than fish."
   ],
   "answer": "Dog has 4 more than fish · cat has 2 more than bird · fish has 1 more than bird. The heights are cat 4, dog 7, fish 3, bird 2.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}], {"k": "own"}, [{"k": "own", "marks": [["t", 172.5, 152.0, 4, "r", 28], ["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["t", 547.5, 214.5, 2, "r", 28]]}, {"k": "eq", "rows": ["dog has 4 more than fish.", "cat has 2 more than bird.", "fish has 1 more than bird."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}]]], "write": [[{"k": "own", "marks": [["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28]]}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own", "marks": [["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["ring", 254.8, 32, 87, 264.5]]}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own", "marks": [["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["arrow", 471.4, 198.8, 471.4, 76.3, "o"], ["t", 496.2, 133.2, "4", "k", 30]]}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own", "marks": [["t", 172.5, 152.0, 4, "r", 28], ["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["t", 547.5, 214.5, 2, "r", 28]]}, {"k": "eq", "rows": ["dog has 4 more than fish.", "cat has 2 more than bird.", "fish has 1 more than bird."]}]]}
  }
 }

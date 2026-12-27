@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "How many jumps of 5 did we make?"},
   "goal": "We find: how long from 8:10 to 8:45.",
   "steps": [
    "Start at 8:10.",
@@ -183,6 +184,7 @@
   "makePics": [-1, -1, {"k": "gk", "p": [["row", ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "4", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "8", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "12", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "b"], [0, 1, "b"], [0, 2, "b"], [0, 3, "b"]]}], ["t", "16", "k", 26]], ["col", ["grid", 1, 4, {"f": [[0, 0, "r"], [0, 1, "r"], [0, 2, "r"], [0, 3, "r"]]}], ["t", "20", "k", 26]], {"gap": 14}]]}]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "Which numbers end in 0 or 5?"},
   "goal": "We decide: which numbers are multiples of 5?",
   "steps": [
    "Multiples of 5 end in 0 or 5.",
@@ -484,6 +486,7 @@
   "answer": "5 × 6 = 30."
  },
  "warm-0": {
+  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 372 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 3.",

@@ -16,6 +16,7 @@
   "answer": "7/10 = 0.7."
  },
  "pre-1": {
+  "asks": {"n": 4, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 3.45.",
   "steps": [
    "Find the 4 in 3.45.",
@@ -32,6 +33,7 @@
   "answer": "The 4 in 3.45 is worth 0.4 (4 tenths)."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "Which place is the 6 in, in 0.06?"},
   "goal": "We decide: which number is 6 hundredths?",
   "steps": [
    "6 hundredths: 6 in the hundredths, the second place after the point.",
@@ -49,6 +51,7 @@
   "answer": "0.06"
  },
  "ido-0": {
+  "asks": {"n": 6, "3": "Which place does each digit of 456 hold?"},
   "goal": "We find: 0.456 in word form and in expanded form.",
   "steps": [
    "Write 0.456 in a place value chart.",
@@ -109,6 +112,7 @@
   "answer": "5 + 0.3 + 0.008 = 5.308."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "Which column is the last digit in? What word do we say?"},
   "goal": "We find: 0.384 in word form.",
   "steps": [
    "Write 0.384 in a place value chart.",
@@ -124,6 +128,7 @@
   "answer": "384 thousandths (three hundred eighty-four thousandths)."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Which place is the 2 in? How do we write its value?"},
   "goal": "We find: 4.62 in expanded form.",
   "steps": [
    "Write 4.62 in a place value chart.",
@@ -174,6 +179,7 @@
   "answer": "6 + 0.04 + 0.009 = 6.049."
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Is 7 hundredths the same as 0.7?"},
   "goal": "We decide: which is the word form of 0.7?",
   "steps": [
    "Write 0.7 in a place value chart. The 7 is in the tenths column.",
@@ -190,6 +196,7 @@
   "answer": "7 tenths"
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "Which place is the 5 in? Does its value need a 0 first?"},
   "goal": "We find: 0.25 in expanded form.",
   "steps": [
    "Write 0.25 in a place value chart.",
@@ -206,6 +213,7 @@
   "answer": "0.25 = 0.2 + 0.05."
  },
  "youdo-3": {
+  "asks": {"n": 4, "3": "How do we say 637 with the word \"thousandths\"?"},
   "goal": "We find: 0.637 in word form.",
   "steps": [
    "Write 0.637 in a place value chart.",
@@ -221,6 +229,7 @@
   "answer": "637 thousandths (six hundred thirty-seven thousandths)."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many tenths, hundredths and thousandths are in 42 thousandths?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Put “six” before “and”: 6 ones.",
@@ -234,9 +243,10 @@
    "six and forty-two thousandths = 6.042"
   ],
   "answer": "Six and forty-two thousandths = 6.042 · forty-two and six thousandths = 42.006. These are the only 2 ways.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and ? = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.042"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What are the tenths, hundredths and thousandths digits?"},
   "goal": "We find: 5.093 in expanded form with fractions.",
   "steps": [
    "Write 5.093 in a place value chart.",
@@ -271,6 +281,7 @@
   "answer": "3 + 0.4 + 0.06 = 3.46."
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "The last digit is 7. Which word do we say at the end?"},
   "goal": "We find: 3.27 in word form and in expanded form.",
   "steps": [
    "Write 3.27 in a place value chart.",
@@ -289,6 +300,7 @@
   "answer": "3 and 27 hundredths (three and twenty-seven hundredths); 3.27 = 3 + 0.2 + 0.07."
  },
  "youdo-5": {
+  "asks": {"n": 6, "3": "Does 8.502 have a hundredths part?"},
   "goal": "We find: 8.502 in expanded form.",
   "steps": [
    "Write 8.502 in a place value chart.",
@@ -323,6 +335,7 @@
   "answer": "Nine and forty-two thousandths = 9.042."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Is the last digit in the tenths or the hundredths?"},
   "goal": "We find: 4.09 in word form.",
   "steps": [
    "Write 4.09 in a place value chart.",
@@ -438,6 +451,7 @@
   "fill": ["3"]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Look at 5.6. Which place did Ali write the 6 in?"},
   "goal": "We decide: is five and six hundredths the same as 5.6?",
   "steps": [
    "“Five” means 5 ones.",
@@ -491,6 +505,7 @@
   "ask": "Write the number. // 7 + 0.05 + 0.002 = [7.052]"
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "We have 4 ones and 6 thousandths. What goes in between?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "3 decimal places means the last digit is thousandths. Pick 6.",
@@ -504,6 +519,6 @@
    "4.006 = 4 + 0.006"
   ],
   "answer": "4.006 = 4 + 0.006 · 0.305 = 0.3 + 0.005. Check: only 2 digits are not 0. One is the thousandths.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [{"k": "eq", "rows": ["? = ? + ?"]}, {"k": "eq", "rows": ["? = 4 + ?"]}, {"k": "eq", "rows": ["? = 4 + ?"]}, {"k": "eq", "rows": ["4.006 = 4 + 0.006", "0.305 = 0.3 + 0.005"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? = ? + ?"]}]], "write": [[{"k": "pv", "cols": "O . t h th", "rows": ["_.__6"]}, {"k": "eq", "rows": ["? = ? + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["4.__6"]}, {"k": "eq", "rows": ["? = 4 + ?"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["4.006"]}, {"k": "eq", "rows": ["? = 4 + ?"]}], {"k": "eq", "rows": ["4.006 = 4 + 0.006", "0.305 = 0.3 + 0.005"]}]}
  }
 }

@@ -229,3 +229,7 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 .pm-nfk.on{background:#e6f4ea;border-color:#2E7D32;color:#1b1b1b}.pm-nfk .lu,.pm-nfm .lu{width:16px;height:16px}
 .pm-nfm{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:38px;margin:8px 0 0;background:none;border:0;color:#1F4E8C;font:700 14px Lexend,sans-serif;cursor:pointer}
 .pm-nfm+.pm-nfg{margin-top:4px}
+
+a.pm-chip.pm-key{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#1F4E8C}
+/* the Print button stays in sight while the rows scroll */
+#navPrintBox .pp-go{position:sticky;bottom:0;z-index:2}

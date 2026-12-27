@@ -15,6 +15,7 @@
   "answer": "627 + 30 = 657."
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "What place is the 3 in?"},
   "goal": "We find: the missing part of 5,830 = 5,000 + 800 + ?",
   "steps": [
    "5,000 is the thousands.",
@@ -231,6 +232,7 @@
   "note": "Exit answer key is empty; 3,775 is from the guide."
  },
  "youdo-1": {
+  "asks": {"n": 5, "3": "Which numbers have 9 hundreds?"},
   "goal": "We decide: which numbers have a new thousands digit when we add 100.",
   "steps": [
    "Look at each hundreds digit.",
@@ -330,6 +332,7 @@
   "answer": "36 ÷ 9 = 4."
  },
  "warm-3": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 4.",
@@ -348,6 +351,7 @@
   "answer": "462 rounds to 500."
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Which are bigger parts: fifths or eighths?"},
   "goal": "We decide: which is greater, 3/5 or 3/8.",
   "steps": [
    "Draw 2 bars the same length, in 5 and 8 equal parts.",

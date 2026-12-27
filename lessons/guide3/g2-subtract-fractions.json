@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "1 whole is 10 tenths.",
-   "ask": "How many tenths go away in all?",
+   "say": "Take away tenths. The denominator stays 10.",
+   "ask": "How many tenths are left after you take 3 away?",
    "look_for": {
-    "right": "1 − 3/10 − 5/10 = 2/10 · 1 − 1/10 − 7/10 = 2/10 · 1 − 4/10 − 4/10 = 2/10. The 2 numerators add to 8.",
-    "mistake": "Takes away 2 tenths, not leaving 2 tenths."
+    "right": "9/10 − 3/10 − 4/10 = 2/10 · 9/10 − 1/10 − 6/10 = 2/10. The 2 numerators add to 7.",
+    "mistake": "Takes away 7 tenths and then 3 tenths more."
    }
   },
   {

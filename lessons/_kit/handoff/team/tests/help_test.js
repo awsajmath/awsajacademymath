@@ -10,6 +10,7 @@
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/help_test.js PORT [only]
 //   SHOTS=folder saves a picture of each area; LIST=1 lists every part that is not on the screen (it shows in the middle).
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv[2] || 8762), B = `http://127.0.0.1:${PORT}/`, ONLY = process.argv[3] || '', SHOTS = process.env.SHOTS || '', LIST = !!process.env.LIST;
@@ -40,7 +41,7 @@ const A = [
   ['lesson', LES, 0, nx(2)],
   ['support', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=support]'); }], ['tools', LES, 0, async p => { await nx(2)(p); await p.click('.ap-tab[data-id=tools]'); }],
   ['tool', LES, 0, async p => { await nx(3)(p); await p.locator('.g3mtb:visible').first().click(); await wait(p, 1500); }],
-  ['pdf', LES, 0, p => p.click('[data-lv=pdf]')], ['resources', LES, 0, p => p.click('#apRes')], ['corrections', LES, 0, async p => { await p.click('#flFin'); await wait(p, 500); await p.click('.fe-tm'); }], ['print-lesson', LES, 0, p => p.click('#apHdrPrint')],
+  ['pdf', LES, 0, p => p.click('[data-lv=pdf]')], ['resources', LES, 0, p => p.click('#apRes')], ['corrections', LES, 0, async p => { await p.click('#flFin'); await wait(p, 500); await p.click('.fe-t.tm button'); }], ['print-lesson', LES, 0, p => p.click('#apHdrPrint')],
   ['stations', LES, 0, p => p.click('#stChip')], ['finish', LES, 0, p => p.click('#flFin')], ['more', LES, 0, p => p.click('#sbMoreBtn')], ['clock', LES, 0, p => p.click('#coachChip')],
   ['steps', LES, 0, async p => { await nx(3)(p); await p.locator('.g3show:visible').first().click(); await wait(p, 900); }],
   ['nf-lesson', LES, 0, async p => { await p.click('#aphdr [data-sw=nf]'); await wait(p, 1200); }]

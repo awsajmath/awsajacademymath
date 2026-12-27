@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "2": "How much are 6 hundreds worth?"},
   "goal": "We find: the value of the 6 in 4,682.",
   "steps": [
    "Find the 6 in 4,682.",

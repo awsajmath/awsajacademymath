@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Which number is greater: 800 or 1,000? How do you know?"},
   "goal": "We decide: which is heavier: 800 g or 1 kg?",
   "steps": [
    "1 kg = 1,000 g.",
@@ -14,6 +15,7 @@
   "answer": "1 kg is heavier than 800 g."
  },
  "pre-1": {
+  "asks": {"n": 5, "3": "We counted 300. What number is one more hundred?"},
   "goal": "We find: the number for 4 hundreds.",
   "steps": [
    "Hundreds: 4. Tens: 0. Ones: 0.",
@@ -30,6 +32,7 @@
   "answer": "4 hundreds = 400."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How can we find what is missing in each place?"},
   "goal": "We find: the counters Sara still needs to make 563.",
   "steps": [
    "563 needs 5 hundreds, 6 tens and 3 ones.",
@@ -48,6 +51,7 @@
   "pic": {"first": true, "make": [["Take Sara's counters. Put them on a mat.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}], ["Make 563 on a second mat. Put it under the first mat.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}]}]], ["Compare the 2 mats, one column at a time. How many more counters does Sara need?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}], "hl": ["H"]}]]], "see": [["Look at Sara's counters. Sara wants to make 563.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}], ["563 needs 5 hundreds, 6 tens and 3 ones. How many of each does Sara have?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 3, "O": 1}]}, {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"]], "hl": []}]], ["Look at the hundreds. Sara has 3. 563 needs 5. How many more?", {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "???"]], "hl": ["H"]}], ["Look at the tens. Sara has 3. 563 needs 6. How many more?", {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "2??"]], "hl": ["T"]}], ["So look at the ones too. Write how many of each counter are missing.", {"k": "pv", "cols": "H T O", "rows": [["Needs", "563"], ["Has", "331"], ["Missing", "23?"]], "hl": ["O"]}]]}
  },
  "ido-2": {
+  "asks": {"n": 8, "2": "There are no tens. What digit do we write there?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of block. Write each count in its box.",
@@ -67,6 +71,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-0": {
+  "asks": {"n": 12, "4": "We have 400. What number comes after we add one ten?"},
   "goal": "We find: the number for 4 hundreds, 2 tens and 5 ones.",
   "steps": [
    "Write each count in its column.",
@@ -83,6 +88,7 @@
   "answer": "The number is 425."
  },
  "wedo-1": {
+  "asks": {"n": 11, "10": "What number has 3 hundreds, 4 tens and 7 ones?"},
   "goal": "We find: the number shown.",
   "steps": [
    "The pieces are mixed up. Put each kind in its own column.",
@@ -101,6 +107,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-3": {
+  "asks": {"n": 11, "5": "We have 500. What number comes after we add one ten?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of counter. Write each count in its box.",
@@ -118,6 +125,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-4": {
+  "asks": {"n": 5, "3": "The ones digit is 0. What do we draw there?"},
   "goal": "We find: how to draw 340.",
   "steps": [
    "Write 340 in a place value chart.",
@@ -135,6 +143,7 @@
   "answer": "Draw 3 squares and 4 lines: 3 hundreds, 4 tens and 0 ones."
  },
  "exit-0": {
+  "asks": {"n": 8, "3": "There are no tens. What digit do we write there?"},
   "goal": "We find: the number for 3 hundred counters, 0 ten counters and 6 one counters.",
   "steps": [
    "Write each count in its column.",
@@ -153,6 +162,7 @@
   "note": "The Exit key is empty; the answer is worked out from the card's numbers."
  },
  "youdo-3": {
+  "asks": {"n": 9, "2": "We have 200. What number comes after we add one ten?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of block. Write each count in its box.",
@@ -170,6 +180,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-4": {
+  "asks": {"n": 9, "7": "What number has 4 hundreds, 1 ten and 7 ones?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of counter. Write each count in its box.",
@@ -187,6 +198,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-5": {
+  "asks": {"n": 5, "3": "We have 300. What is 1 more ten?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count each kind of block. Write each count in its box.",
@@ -206,6 +218,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-6": {
+  "asks": {"n": 10, "5": "How many tens are there? What digit do we write?"},
   "goal": "We find: the number shown.",
   "steps": [
    "The counters are mixed up. Put each kind in its own column.",
@@ -225,6 +238,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "What do we draw in the tens column?"},
   "goal": "We find: how to draw 606.",
   "steps": [
    "Write 606 in a place value chart.",
@@ -242,6 +256,7 @@
   "answer": "Draw 6 hundred counters and 6 one counters: 6 hundreds, 0 tens and 6 ones."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
@@ -258,6 +273,7 @@
   "answer": "The time is 6:30."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many more hundreds, tens and ones does Rami need?"},
   "goal": "We find: the counters Rami still needs to make 634.",
   "steps": [
    "634 needs 6 hundreds, 3 tens, 4 ones.",
@@ -431,6 +447,7 @@
   ]
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What number is 4 hundreds, 0 tens and 6 ones?"},
   "goal": "We decide: who is right, Mona (64), Amir (406) or Noor (460)?",
   "steps": [
    "Count the 100s: 4.",
@@ -515,6 +532,7 @@
   "answer": "The missing number is 50."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How much is 10 tens?"},
   "goal": "We find: what one flat is worth.",
   "steps": [
    "One row has 10 small cubes.",
@@ -570,6 +588,7 @@
   "fill": ["5"]
  },
  "youdo-10": {
+  "asks": {"n": 4, "3": "What number is 2 hundreds, 1 ten and 1 one?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Put 2 counters in the hundreds.",
@@ -584,9 +603,10 @@
    "1 ones = 211"
   ],
   "answer": "2 hundreds, 1 tens, 1 ones = 211 · 1 hundreds, 0 tens, 3 ones = 103 · 4 hundreds, 0 tens, 0 ones = 400. The hundreds need 1 or more. There are 10 numbers.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, ? tens, ? ones = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, ? tens, ? ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = ?"]}], [{"k": "own", "marks": [["paint", "M44 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M112 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = 211", "1 hundreds, 0 tens, 3 ones = 103", "4 hundreds, 0 tens, 0 ones = 400"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["2 hundreds, ? tens, ? ones = ?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M44 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M112 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["2 hundreds, ? tens, ? ones = ?"]}], [{"k": "own", "marks": [["paint", "M44 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M112 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = ?"]}], [{"k": "own", "marks": [["paint", "M44 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M112 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 74, 121, "1", "k", 34], ["t", 142, 121, "2", "k", 34], ["t", 320, 121, "3", "k", 34], ["t", 532, 121, "4", "k", 34]]}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = ?"]}], [{"k": "own", "marks": [["paint", "M44 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M112 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"]]}, {"k": "eq", "rows": ["2 hundreds, 1 tens, 1 ones = 211", "1 hundreds, 0 tens, 3 ones = 103", "4 hundreds, 0 tens, 0 ones = 400"]}]]}
  },
  "youdo-11": {
+  "asks": {"n": 4, "2": "The ones digit is 1. What is the tens digit?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Write 4 in the hundreds.",

@@ -14,6 +14,7 @@
   "answer": "1 liter = 1,000 milliliters."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "What is half of 1,000 mL?"},
   "goal": "We find: <, > or = for half a liter and 300 mL.",
   "steps": [
    "1 L = 1,000 mL.",
@@ -35,6 +36,7 @@
   "pic": {"first": true, "make": [["Fill a 1 liter pitcher with water. 1 L = 1,000 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 liter"}]}], ["Pour half into another pitcher. How many mL is half?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}]}], ["Fill a pitcher to 300 mL. Stand it next to half a liter.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 300, "unit": "mL", "t": "300 mL"}]}]], "see": [["Draw a bar for 1 L. Split it into 2 equal parts.", {"k": "bar", "rows": [{"top": "1 L = 1,000 mL", "parts": [[1, "?", "r"], [1, "?", "y"]]}]}], ["Find both water lines. Which one is higher?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 500, "unit": "mL", "t": "half a liter"}, {"max": 1000, "step": 100, "lab": 500, "lev": 300, "unit": "mL", "t": "300 mL"}]}], ["So compare the 2 amounts in mL.", {"k": "gk", "p": [["bar", [["half a liter", [[500, "? mL", "r"]]], ["300 mL", [[300, "300 mL", "b"]]]], {}]]}]]}
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How many milliliters are 3 groups of 1,000 mL?"},
   "boxes": ["1,000", ">"],
   "goal": "We find: <, > or = for 3 L and 300 mL.",
   "steps": [
@@ -51,6 +53,7 @@
   "answer": "3 L > 300 mL."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "Which is greater: 600 or 400? Which digits tell you?"},
   "goal": "We find: <, > or = for the water in A and B.",
   "steps": [
    "Read the numbers, not the height.",
@@ -68,6 +71,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "What is the order of 300, 1,000 and 750, greatest first?"},
   "goal": "We find: the volumes in order, greatest first.",
   "steps": [
    "1 L = 1,000 mL.",
@@ -83,6 +87,7 @@
   "answer": "The order is 1 L, 750 mL, 300 mL."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Which is greater: 700 mL or 300 mL?"},
   "goal": "We decide: which pitcher has more water?",
   "steps": [
    "Read the numbers, not the height.",
@@ -100,6 +105,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many milliliters is 5 L?"},
   "goal": "We find: <, > or = for 5 L and 200 mL.",
   "steps": [
    "1 L = 1,000 mL.",
@@ -116,6 +122,7 @@
   "note": "Empty Exit key; the answer is from the guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "The unit is the same. Which is less: 200 or 500?"},
   "goal": "We find: <, > or = for 200 mL and 500 mL.",
   "steps": [
    "Compare the hundreds: 2 and 5. 200 is less than 500.",
@@ -129,6 +136,7 @@
   "answer": "200 mL < 500 mL."
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "How many milliliters is 1 L?"},
   "goal": "We find: <, > or = for 1 L and 900 mL.",
   "steps": [
    "1 L = 1,000 mL.",
@@ -143,6 +151,7 @@
   "answer": "1 L > 900 mL."
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "What are all the volumes in mL?"},
   "goal": "We decide: which is the greatest volume: 450 mL, 1 L or 800 mL?",
   "steps": [
    "1 L = 1,000 mL.",
@@ -203,6 +212,7 @@
   "answer": "250 mL"
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "Which is less: 500 mL or 1,000 mL?"},
   "goal": "We decide: is Tamim right that 500 mL is more than 1 L?",
   "steps": [
    "Tamim compares 500 and 1, but the units are not the same.",
@@ -234,6 +244,7 @@
   "answer": "400 mL"
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Which is less: 500 mL or 600 mL?"},
   "goal": "We find: <, > or = for half a liter and 600 mL.",
   "steps": [
    "1 L = 1,000 mL.",
@@ -250,6 +261,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["", [[1, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, {"k": "gk", "p": [["bar", [["", [[1, "500 mL", "r"], [1, "500 mL", "k"]]]], {"top": "1 L = 1,000 mL"}], ["t", "half a liter = 500 mL", "k", 24]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["600 mL", [[600, "600 mL", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["half a liter", [[500, "500 mL", "r"]]], ["600 mL", [[600, "600 mL", "b"]]]], {}], ["cmp", "half a liter", "600 mL"]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which is more: 500 mL or 400 mL?"},
   "goal": "We decide: which is more, half a liter or 400 mL?",
   "steps": [
    "1 L = 1,000 mL.",
@@ -296,6 +308,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many mL is 4 L? Is it less than 400?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "1 L = 1,000 mL.",
@@ -375,6 +388,7 @@
   "answer": "56 + 32 = 88."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is more: 3 hundreds or 4 hundreds?"},
   "goal": "We decide: which is more, 350 or 400?",
   "steps": [
    "Start with the greatest place.",
@@ -390,6 +404,7 @@
   "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {"hl": 0}], ["cmp", "350", "400"]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "0"], ["4", "0", "0"]], {"hl": 0}], ["cmp", "350", "400"]]}]
  },
  "warm-3": {
+  "asks": {"n": 3, "2": "We counted the inches. How many inches make 1 foot?"},
   "goal": "We find: how many inches are in 1 foot.",
   "steps": [
    "A foot ruler is 1 foot long.",
@@ -423,6 +438,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}]], "write": [{"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}, {"k": "eq", "rows": ["half a liter < ? mL < 1 L"]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "B is 600 mL. How much water can A have?"},
   "goal": "We find: one that works.",
   "steps": [
    "Half a liter is 500 mL.",
@@ -437,6 +453,6 @@
    "A: 800 mL > B: 600 mL"
   ],
   "answer": "A: 800 mL > B: 600 mL. Check: both are above 500 mL. A is higher.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: ? mL > B: ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["A: ? mL > B: ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["A: ? mL > B: 600 mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 92, 88.80000000000001, 146, 209.2, "b"], ["line", 93, 88.80000000000001, 237, 88.80000000000001, "b"], ["fill", 412, 141.6, 146, 156.4, "b"], ["line", 413, 141.6, 557, 141.6, "b"]]}, {"k": "eq", "rows": ["A: 800 mL > B: 600 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["A: ? mL > B: ? mL"]}]]], "write": [[{"k": "own", "marks": [["ring", 84.3, 156, 53.3, 24.9], ["t", 180.2, 168.4, "500", "k", 30], ["ring", 405.7, 156, 53.3, 24.9], ["t", 501.5, 168.4, "500", "k", 30]]}, {"k": "eq", "rows": ["A: ? mL > B: ? mL"]}], [{"k": "own", "marks": [["fill", 412, 141.6, 146, 156.4, "b"], ["line", 413, 141.6, 557, 141.6, "b"]]}, {"k": "eq", "rows": ["A: ? mL > B: 600 mL"]}], [{"k": "own", "marks": [["fill", 92, 88.80000000000001, 146, 209.2, "b"], ["line", 93, 88.80000000000001, 237, 88.80000000000001, "b"], ["fill", 412, 141.6, 146, 156.4, "b"], ["line", 413, 141.6, 557, 141.6, "b"]]}, {"k": "eq", "rows": ["A: ? mL > B: 600 mL"]}], [{"k": "own", "marks": [["fill", 92, 88.80000000000001, 146, 209.2, "b"], ["line", 93, 88.80000000000001, 237, 88.80000000000001, "b"], ["fill", 412, 141.6, 146, 156.4, "b"], ["line", 413, 141.6, 557, 141.6, "b"]]}, {"k": "eq", "rows": ["A: 800 mL > B: 600 mL"]}]]}
  }
 }

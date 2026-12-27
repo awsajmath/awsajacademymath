@@ -12,6 +12,7 @@
 //   --pslides=file,file     the paper player's question slides for these papers
 //   node missing_slot_browser.js PORT [--slides=..] [--papers=..] [--pslides=..] [--out=hits.jsonl] [--jobs=4]
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

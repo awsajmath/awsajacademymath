@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "0": "How much money do the notes make?"},
   "goal": "We find: the total of QR 5, QR 5 and 50 dh.",
   "steps": [
    "Count the notes in 5s: QR 5, QR 10.",
@@ -16,6 +17,7 @@
   "answer": "The total is QR 10 and 50 dh."
  },
  "wedo-2": {
+  "asks": {"n": 2, "0": "Count the notes in 100s. Where do we stop?"},
   "goal": "We find: how much money in all.",
   "steps": [
    "Count the notes in 100s: QR 100, QR 200, QR 300, QR 400, QR 500, QR 600.",
@@ -960,6 +962,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which is more: 4,500 or 450?"},
   "goal": "We decide: the sign between 45 × 100 and 45 × 10.",
   "steps": [
    "45 × 100: digits move 2 places left. 4,500.",
@@ -1527,6 +1530,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Both sides are 6,000. Which sign do we write?"},
   "goal": "We decide: the sign between 60 × 100 and 600 × 10.",
   "steps": [
    "60 × 100: digits move 2 places left. 6,000.",
@@ -1700,6 +1704,7 @@
   ]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "What do 100 + 7 and 7 + 100 make?"},
   "goal": "We find: all the ways to find the total crayons.",
   "steps": [
    "7 boxes of 100: 7 equal groups of 100.",
@@ -2367,39 +2372,38 @@
     {
      "k": "eq",
      "rows": [
-      "? × 100"
+      "24 × 100 = 2,400"
      ]
     },
     {
      "k": "eq",
      "rows": [
-      "? × 100"
+      "25 × 100 = 2,500"
      ]
     },
     {
      "k": "eq",
      "rows": [
-      "? × 100"
+      "26 × 100 = 2,600",
+      "27 × 100 = 2,700",
+      "28 × 100 = 2,800",
+      "29 × 100 = 2,900"
      ]
     },
     {
      "k": "eq",
      "rows": [
-      "? × 100"
+      "25 × 100 = 2,500",
+      "26 × 100 = 2,600",
+      "27 × 100 = 2,700",
+      "28 × 100 = 2,800"
      ]
     }
-   ]
-  },
-  "mid": {
-   "1": [
-    "1,700"
-   ],
-   "3": [
-    "120"
    ]
   }
  },
  "pre-0": {
+  "asks": {"n": 5, "3": "We are at 300. What is one more hundred?"},
   "goal": "We find: the number for 4 hundreds.",
   "steps": [
    "Hundreds: 4. Tens: 0. Ones: 0.",
@@ -2416,6 +2420,7 @@
   "answer": "4 hundreds = 400."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which column is the 3 in?"},
   "goal": "We find: the value of the 3 in 1,350.",
   "steps": [
    "Find the 3 in 1,350.",
@@ -2459,6 +2464,7 @@
   "answer": "10 × 10 = 100."
  },
  "warm-3": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",

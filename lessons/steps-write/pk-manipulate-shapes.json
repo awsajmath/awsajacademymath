@@ -24,6 +24,7 @@
   }
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How can we make the corners match?"},
   "goal": "We find: which way to turn the triangle.",
   "steps": [
    "Look at the space. Find its square corner.",
@@ -225,6 +226,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "Which space fits the square?"},
   "goal": "We find: how to move the shapes to make the house.",
   "steps": [
    "Look at the 2 spaces in the house.",
@@ -252,6 +254,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Slide the piece in. Does it fit?"},
   "goal": "We find: how to move the shape to make the boat.",
   "steps": [
    "Look at the space under the boat.",
@@ -380,6 +383,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How can the other triangles fit?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "The space is a triangle.",
@@ -393,9 +397,10 @@
    "3 pieces fit."
   ],
   "answer": "There are 3 pieces: all the triangles.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["oval", 267, 15, 126, 126, "r"], ["oval", 509, 15, 126, 126, "r"], ["oval", 457, 149, 126, 126, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["ring", 60.4, 98.2, 106.5, 92.3]]}, {"k": "own", "marks": [["oval", 457, 149, 126, 126, "r"]]}, {"k": "own", "marks": [["oval", 267, 15, 126, 126, "r"], ["oval", 509, 15, 126, 126, "r"], ["oval", 457, 149, 126, 126, "r"]]}, {"k": "own", "marks": [["oval", 267, 15, 126, 126, "r"], ["oval", 509, 15, 126, 126, "r"], ["oval", 457, 149, 126, 126, "r"]]}]}
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How can the triangles move to fit?"},
   "goal": "We find: how each shape moves to make a picture.",
   "steps": [
    "Here are 4 pieces.",
@@ -455,6 +460,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "?", "k", 22]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["path", "M232.8 88h80v80h-80Z", "r"], ["t", 272, 106, "1", "k", 26], ["t", 298, 130, "2", "k", 26], ["t", 272, 154, "3", "k", 26], ["t", 248, 130, "4", "k", 26], ["path", "M77 215h58a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M256 215h72a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"]]}, {"k": "own", "crop": [-9, -9, 564, 336], "marks": [["paint", "M232.8 88h80v80h-80Z", "o", 1], ["path", "M451 211h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "What can a square and triangle make?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw 1 square.",
@@ -468,6 +474,6 @@
    "I made a house and a tree."
   ],
   "answer": "I made a house and a tree. A boat, a fish or a kite also works.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"], ["line", 430, 176, 430, 222, "k"], ["paint", "M366 176L430 48L494 176z", "g"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"]]}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"]]}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"], ["line", 430, 176, 430, 222, "k"], ["paint", "M366 176L430 48L494 176z", "g"]]}, {"k": "own", "marks": [["paint", "M292 118L292 222L188 222L188 118z", "y"], ["paint", "M172 118L240 34L308 118z", "r"], ["line", 430, 176, 430, 222, "k"], ["paint", "M366 176L430 48L494 176z", "g"]]}]}
  }
 }

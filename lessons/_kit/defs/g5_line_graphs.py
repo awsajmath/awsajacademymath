@@ -52,7 +52,7 @@ HOT_F = finish(["8:00", "10:00", "12:00", "14:00", "16:00"], [20, 24, 30, 32, 28
 
 WARM4 = [
     calc("11 × 7 =", "77", "Multiply", "fluency"),
-    Wm(wq("2 angles make a straight line. One is 40°. Find the other.", None, "{B}°"), "140", "180 − 40 = ___", "Angles", "last week"),   # off-grade audit 27 Nov: was isosceles base angles (triangle sum 180° is 8.G.A.5)
+    Wm(wq("2 angles make a straight line. One is 40°. Find the other.", None, "{B}°"), "140", "2 angles make a straight line. One is 40°. Find the other. ___°", "Angles", "last week"),   # off-grade audit 27 Nov: was isosceles base angles (triangle sum 180° is 8.G.A.5)
     Wm(wq("Find the mean of 10, 20 and 30.", None, "{B}"), "20", "Mean of 10, 20, 30?", "Statistics", "last month"),
     calc("2,476 + 3,859 =", "6,335", "Addition", "last term"),
 ]

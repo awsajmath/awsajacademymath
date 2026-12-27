@@ -47,6 +47,7 @@
   "answer": "1 ten = 10 ones."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many of the 2 equal parts are shaded?"},
   "goal": "We decide: is 1 half shaded?",
   "steps": [
    "Count the equal parts: 2. They are halves.",
@@ -80,6 +81,7 @@
   "keep": [[{"k": "own", "h": 130}, {"k": "gk", "p": [["cu", [[18, "r"]], {"lab": "18"}]]}], {"k": "gk", "p": [["grp", 3, 1, {"k": "ring", "lab": ["1", "1", "1"]}], ["cu", [[15, "r"]], {"lab": "15 left to share"}]]}, [{"k": "gk", "p": [["grp", 3, 6, {"k": "ring", "lab": ["?", "?", "?"]}]]}, {"k": "gk", "p": [["eq", "18 ÷ 3 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 3, 6, {"k": "ring", "lab": ["6", "6", "6"]}]]}, {"k": "gk", "p": [["eq", "18 ÷ 3 = {b:6}", 36]]}]]
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "When do we stop sharing?"},
   "goal": "We find: 15 counters shared onto 3 plates.",
   "steps": [
    "There are 15 counters and 3 plates.",
@@ -96,6 +98,7 @@
   "answer": "There are 5 in each group. 15 ÷ 3 = 5."
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which number can we count 4 times to make 12?"},
   "goal": "We find: 12 shared into 4 equal parts on the bar.",
   "steps": [
    "The whole bar is 12. It has 4 equal parts.",
@@ -112,6 +115,7 @@
   "answer": "There are 3 in each part. 12 ÷ 4 = 3."
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "20 counters are in 4 equal groups. How many are in each?"},
   "goal": "We find: 20 counters shared into 4 equal groups.",
   "steps": [
    "There are 20 counters and 4 groups.",
@@ -127,6 +131,7 @@
   "answer": "There are 5 in each group. 20 ÷ 4 = 5."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "Share 18 onto 2 plates. How many are on 1 plate?"},
   "goal": "We decide: is 18 ÷ 2 = 8 true or false?",
   "steps": [
    "Share 18 onto 2 plates, 1 at a time.",
@@ -300,9 +305,10 @@
    "= 4 on each plate"
   ],
   "answer": "12 ÷ 3 = 4 on each plate · 12 ÷ 2 = 6 on each plate · 12 ÷ 6 = 2 on each plate. 4 plates of 3 and 12 plates of 1 also work.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["12 ÷ 3 = ? on each plate"]}]], "write": [{"k": "eq", "rows": ["12 ÷ 3 = ? on each plate"]}, {"k": "eq", "rows": ["12 ÷ 3 = ? on each plate"]}, {"k": "eq", "rows": ["12 ÷ 3 = 4 on each plate"]}, {"k": "eq", "rows": ["12 ÷ 3 = 4 on each plate", "12 ÷ 2 = 6 on each plate", "12 ÷ 6 = 2 on each plate"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["12 ÷ 3 = ? on each plate"]}]], "write": [[{"k": "pad", "h": 190, "marks": [["oval", 14, 9, 192, 172, "b"], ["oval", 224, 9, 192, 172, "b"], ["oval", 434, 9, 192, 172, "b"]]}, {"k": "eq", "rows": ["12 ÷ 3 = ? on each plate"]}], [{"k": "pad", "h": 190, "marks": [["oval", 14, 9, 192, 172, "b"], ["oval", 224, 9, 192, 172, "b"], ["oval", 434, 9, 192, 172, "b"], ["paint", "M52 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M262 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M472 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M120 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M330 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M540 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M52 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M262 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M472 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M120 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M330 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M540 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"]]}, {"k": "eq", "rows": ["12 ÷ 3 = ? on each plate"]}], [{"k": "pad", "h": 190, "marks": [["oval", 14, 9, 192, 172, "b"], ["oval", 224, 9, 192, 172, "b"], ["oval", 434, 9, 192, 172, "b"], ["paint", "M52 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M262 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M472 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M120 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M330 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M540 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M52 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M262 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M472 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M120 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M330 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M540 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["t", 76, 63, "1", "k", 32], ["t", 144, 63, "2", "k", 32], ["t", 76, 127, "3", "k", 32], ["t", 144, 127, "4", "k", 32]]}, {"k": "eq", "rows": ["12 ÷ 3 = 4 on each plate"]}], [{"k": "pad", "h": 190, "marks": [["oval", 14, 9, 192, 172, "b"], ["oval", 224, 9, 192, 172, "b"], ["oval", 434, 9, 192, 172, "b"], ["paint", "M52 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M262 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M472 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M120 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M330 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M540 63a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M52 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M262 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M472 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M120 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M330 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"], ["paint", "M540 127a24 24 0 1 0 48 0a24 24 0 1 0 -48 0z", "o"]]}, {"k": "eq", "rows": ["12 ÷ 3 = 4 on each plate", "12 ÷ 2 = 6 on each plate", "12 ÷ 6 = 2 on each plate"]}]]}
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Can we share 10 into 3 equal groups?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Use counters. Share 9 into 3 groups: 3 in each.",
@@ -345,6 +351,7 @@
   "fill": ["8", "10"]
  },
  "pre-0": {
+  "asks": {"n": 4, "3": "Do all the plates have the same number?"},
   "goal": "We decide: are the groups equal?",
   "steps": [
    "The first plate has 3.",
@@ -371,6 +378,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "C has 5, 4 and 3. Are the groups equal?"},
   "mid": {"3": ["5", "4", "3"]},
   "goal": "We decide: which pictures show 12 shared equally into 3 groups?",
   "steps": [

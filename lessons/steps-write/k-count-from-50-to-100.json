@@ -148,6 +148,7 @@
   "answer": "Saad should say seventy, 70."
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "Is 70 before or after 71?"},
   "goal": "We decide: which numbers does Aisha say?",
   "steps": [
    "Aisha starts at 71 and counts on. Aisha says bigger numbers only.",
@@ -333,6 +334,7 @@
   "answer": "The missing numbers are 92, 91 and 90."
  },
  "youdo-5": {
+  "asks": {"n": 6, "4": "Is 56 before or after 57?"},
   "goal": "We decide: which numbers does Asma say?",
   "steps": [
    "Asma starts at 57 and counts on. Asma says bigger numbers only.",
@@ -350,6 +352,7 @@
   "answer": "Asma says 59, 84, 60 and 100."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "We said 80. What numbers come next?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Count: 76, 77, 78, 79, 80.",
@@ -367,6 +370,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["77, 80, ?"]}]], "write": [{"k": "eq", "rows": ["77, 80, ?"]}, {"k": "eq", "rows": ["77, 80, 83"]}, {"k": "eq", "rows": ["77, 80, 83"]}, {"k": "eq", "rows": ["77, 80, 83"]}]}
  },
  "youdo-7": {
+  "asks": {"n": 5, "4": "Start at 78. What numbers come next?"},
   "goal": "We find: the numbers in order, starting at 78.",
   "steps": [
    "Start at 78.",
@@ -417,6 +421,7 @@
   "answer": "False: after 79 comes 80."
  },
  "warm-1": {
+  "asks": {"n": 5, "2": "Which shape has 4 straight sides?"},
   "goal": "We find: which shape is the square.",
   "steps": [
    "Look at each shape.",
@@ -434,6 +439,7 @@
   "answer": "The square is in the middle."
  },
  "warm-0": {
+  "asks": {"n": 3, "1": "Start at 5. What numbers come next?"},
   "goal": "We find: how many counters?",
   "steps": [
    "The top row is full: 5.",
@@ -524,6 +530,7 @@
   ]
  },
  "youdo-10": {
+  "asks": {"n": 4, "1": "Count back. What comes after 80?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Write 80 in box 3.",

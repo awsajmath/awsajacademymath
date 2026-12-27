@@ -194,6 +194,7 @@
   "answer": "2.5 miles ≈ 4 km."
  },
  "ido-0": {
+  "asks": {"n": 4, "2": "Fewer mile blocks fill it. Is each one longer or shorter?"},
   "goal": "We decide: is 1 mile longer than 1 km?",
   "steps": [
    "Look at the bars. They are the same length.",
@@ -289,6 +290,7 @@
   "fill": ["48"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many km marks are there from 0 to the end?"},
   "goal": "We find: 5 miles ≈ ? km.",
   "steps": [
    "1 mile is about 1 km and a bit more.",
@@ -343,6 +345,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? miles + ? miles ≈ 40 km"]}]], "write": [{"k": "eq", "rows": ["? miles + ? miles ≈ 40 km"]}, {"k": "eq", "rows": ["? miles + ? miles ≈ 40 km"]}, {"k": "eq", "rows": ["10 miles + 15 miles ≈ 40 km"]}, {"k": "eq", "rows": ["10 miles + 15 miles ≈ 40 km", "5 miles + 20 miles ≈ 40 km"]}]}
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "Can 1 km be longer than 1 mile?"},
   "goal": "We decide: which sentence is true.",
   "steps": [
    "5 miles ≈ 8 km. The rows are about the same length.",
@@ -448,6 +451,7 @@
   "answer": "8 × 4 = 32."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Does ≈ mean exact, or close but not exact?"},
   "goal": "We decide: what the ≈ sign means.",
   "steps": [
    "= means exactly the same.",
@@ -471,6 +475,7 @@
   }
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "How many tenths does each number have?"},
   "goal": "We decide: <, > or = for 0.46 and 0.6.",
   "steps": [
    "Look at the biggest place that is different: the tenths.",

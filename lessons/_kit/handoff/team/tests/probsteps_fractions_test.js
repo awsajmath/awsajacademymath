@@ -8,6 +8,7 @@
 //   value ("4 and 62 hundredths"), the problem line and the steps keep its digits.
 //   node lessons/_kit/handoff/team/tests/probsteps_fractions_test.js PORT
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require('./long_steps');
 const PORT = +(process.argv[2] || 8977);

@@ -161,6 +161,7 @@
   "answer": "No. 1/4 is 25 hundredths: 0.25."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "1⁄4 is 25 hundredths. How many hundredths is 3⁄4?"},
   "goal": "We decide: which decimal is equal to 3/4?",
   "steps": [
    "1/4 is 25 hundredths.",
@@ -290,6 +291,7 @@
   "keep": [[{"k": "sq100", "n": 25}, {"k": "gk", "p": [["eq", "25 hundredths", 36]]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "w"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25", "o"], [25, "25", "w"], [25, "25", "w"], [25, "25", "w"]], "top": "100 squares"}]}], [{"k": "sq100", "n": 25}, {"k": "eq", "rows": ["0.25 = 25/100 = 1/4"], "size": 36}]]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Are 50⁄100 and 5⁄10 both equal to 1⁄2?"},
   "goal": "We decide: which are equal to 1/2?",
   "steps": [
    "1/2 is 50 hundredths, or 5 tenths.",
@@ -308,6 +310,7 @@
   "keep": [0, 1, 2, 3, [{"k": "gk", "p": [["opt", [["0.5", "now"], ["0.2", "dim"], ["50/100", "now"], ["5/10", "now"], ["0.12", "dim"]], {}]]}, {"k": "sq100", "n": [50, 50, 50], "names": ["0.5", "50/100", "5/10"]}]]
  },
  "youdo-5": {
+  "asks": {"n": 4, "0": "How many hundredths is 1⁄4? Is that the same as 0.4?"},
   "goal": "We decide: is each one true or false?",
   "steps": [
    "1/4 is 25 hundredths, not 4 tenths. 1/4 = 0.4: False.",
@@ -324,6 +327,7 @@
   "answer": "1/4 = 0.4 is false (1/4 = 0.25); 3/4 = 0.75 is true; 0.5 = 1/2 is true."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Sara gets 1 fourth. How many fourths are left for Omar?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Sara gets 1 fourth. That is 25 hundredths: 0.25.",
@@ -386,6 +390,7 @@
   "answer": "503 − 247 = 256."
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "1 fourth is 25 hundredths. How many hundredths are 3 fourths?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Pick a fraction: 3 fourths.",

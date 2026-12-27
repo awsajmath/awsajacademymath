@@ -50,6 +50,7 @@
   "pic": {"first": 1, "make": [["Put 2 ones and 9 hundredths on the chart. Which column is empty?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}], ["The tenths are empty. Write a 0 there. Read the number.", {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "hl": ["t"]}], ["Take only the 9 counters. Each one is 0.01. How much are they?", {"k": "pv", "cols": "O . t h", "cnt": [{"h": 9}], "hl": ["h"]}]], "see": [["Draw the chart. Count each column.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}], ["Write 2, 0 and 9. Where is the 9?", {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "ring": [[0, "h"]]}], ["The 9 is in the hundredths. Write only its value.", {"k": "pv", "rows": ["2.09", "?.??"], "cols": "O . t h", "hl": ["h"]}]], "write": [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 2, "h": 9}]}, {"k": "pv", "rows": ["2.09"], "cols": "O . t h"}, {"k": "pv", "rows": ["2.09"], "cols": "O . t h", "hl": ["h"], "ring": [[0, "h"]]}, {"k": "pv", "rows": ["2.09", "0.0?"], "cols": "O . t h", "hl": ["h"]}, {"k": "pv", "rows": ["2.09", "0.09"], "cols": "O . t h", "hl": ["h"]}]}
  },
  "wedo-3": {
+  "asks": {"n": 7, "4": "What digit is in the tenths column of 0.53?"},
   "goal": "We decide: which number has 5 in the tenths?",
   "steps": [
    "Look at the tenths column in each number.",
@@ -87,6 +88,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "exit-0": {
+  "asks": {"n": 5, "4": "Put the digits and the point together. What is the number?"},
   "goal": "We find: the number with 0 ones, 5 tenths and 6 hundredths.",
   "steps": [
    "0 ones: write 0 in the ones. The 0 holds the place.",
@@ -106,6 +108,7 @@
   "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0"], "same": true, "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.5"], "same": true, "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.56"], "same": true, "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.56"], "same": true, "hl": ["."]}, [{"k": "pv", "cols": "O . t h", "rows": ["0.56"], "same": true}, {"k": "gk", "p": [["eq", "The number is {b:0.56}.", 34]]}]]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which column is the 7 in?"},
   "goal": "We find: the value of the 7 in 3.07.",
   "steps": [
    "Write 3.07 in a place value chart.",
@@ -209,6 +212,7 @@
   "answer": "35 × 4 = 140."
  },
  "warm-1": {
+  "asks": {"n": 5, "3": "Which parts are smaller: thirds or fifths?"},
   "goal": "We decide: <, > or = for 1 third and 1 fifth.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
@@ -261,6 +265,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "How many hundredths is 0.03?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "0.5 is 5 tenths. 0.50 is 50 hundredths. Same: True.",
@@ -384,6 +389,7 @@
   "fill": ["3", "5"]
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many hundredths are the same as 8 tenths?"},
   "goal": "We find: the tenths and hundredths in 0.83.",
   "steps": [
    "Count the 0.1 counters. There are 8 tenths.",
@@ -446,6 +452,7 @@
   "fill": ["0"]
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "C is 0.02. Is it close to 0 or close to 1?"},
   "goal": "We find: the place of A, B, C and D on the number line.",
   "steps": [
    "Each mark is 1 tenth. A is 4 tenths.",
@@ -485,6 +492,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Which column is the 4 in for 8.04?"},
   "boxes": ["4", "0.04", "40"],
   "goal": "We find: the value of the 4 in each number.",
   "steps": [
@@ -547,6 +555,6 @@
    "0.13"
   ],
   "answer": "0.13 · 0.22 · 0.40. Also 0.31 and 0.04. There are 5 decimals.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0.1?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["0.1?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.13", "0.22", "0.40"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["0.1?"]}]]], "write": [[{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.1?"]}], [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.1?"]}], [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48], ["ring", 283, 84, 74, 74], ["ring", 462, 51, 140, 140]]}, {"k": "eq", "rows": ["0.1?"]}], [{"k": "own", "marks": [["paint", "M290 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M468 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M536 87a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["paint", "M502 155a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["x", 185.0, 212, 48, 48], ["x", 259.0, 212, 48, 48], ["x", 333.0, 212, 48, 48], ["x", 407.0, 212, 48, 48]]}, {"k": "eq", "rows": ["0.13", "0.22", "0.40"]}]]}
  }
 }

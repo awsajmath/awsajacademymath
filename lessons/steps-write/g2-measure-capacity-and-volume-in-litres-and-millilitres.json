@@ -58,6 +58,7 @@
   "answer": "1,000 ÷ 5 = 200."
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
@@ -93,6 +94,7 @@
   "keep": [{"k": "own"}, {"k": "eq", "rows": ["1,000 ÷ 10 = ?"]}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": [0, 500, 1000], "jumps": [[500, 600, ""], [600, 700, ""]]}, {"k": "gk", "p": [["eq", "500 + 200 = {b:700} mL", 34]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many mL is each small step?"},
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
    "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
@@ -110,6 +112,7 @@
   "answer": "1 L 200 mL"
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "5 steps make 1,000 mL. How much is each step?"},
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
    "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
@@ -127,6 +130,7 @@
   "answer": "1 L 400 mL"
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "How many steps past 1 L is the water?"},
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
    "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
@@ -144,6 +148,7 @@
   "answer": "1 L 600 mL"
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "How many mL do 4 steps of 200 mL make?"},
   "goal": "We find: the volume in liters and milliliters.",
   "steps": [
    "Find 2 labeled marks: 1 L and 2 L. There are 5 small steps between them.",
@@ -161,6 +166,7 @@
   "answer": "1 L 800 mL"
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How can we find how much 1 step is?"},
   "goal": "We find: what 1 interval is worth, then the volume.",
   "steps": [
    "Find 0 at the bottom of the pitcher and the first labeled mark, 1 L. There are 5 small steps between them.",
@@ -212,6 +218,7 @@
   "answer": "400 mL"
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "5 steps make 500 mL. How much is each step?"},
   "goal": "We find: the volume of water.",
   "steps": [
    "Find 0 at the bottom of the pitcher and the first labeled mark, 500 mL. There are 5 small steps between them.",
@@ -261,6 +268,7 @@
   "answer": "500 mL"
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How much more than 400 mL is halfway?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Each interval is 200 mL.",
@@ -274,7 +282,7 @@
    "300 mL"
   ],
   "answer": "300 mL · 500 mL · 900 mL. Also 700 mL. 100 mL is halfway from 0 to 200.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["fill", 252, 178.0, 186, 140.0, "b"], ["line", 253, 178.0, 437, 178.0, "b"]]}, {"k": "eq", "rows": ["300 mL", "500 mL", "900 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? mL"]}]]], "write": [[{"k": "own", "marks": [["arrow", 299.1, 262.8, 299.1, 209.5, "o"], ["t", 363.1, 236.1, "200 mL", "k", 30]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["ring", 137.6, 131.4, 106.5, 35.5], ["ring", 137.6, 188.2, 106.5, 35.5]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["arrow", 299.1, 205.9, 299.1, 181.1, "o"], ["t", 366.6, 191.7, "100 mL", "k", 30], ["ring", 137.6, 188.2, 106.5, 35.5]]}, {"k": "eq", "rows": ["? mL"]}], [{"k": "own", "marks": [["fill", 252, 178.0, 186, 140.0, "b"], ["line", 253, 178.0, 437, 178.0, "b"]]}, {"k": "eq", "rows": ["300 mL", "500 mL", "900 mL"]}]]}
  },
  "warm-2": {
   "goal": "We find: 64 + 29 = .",
@@ -421,6 +429,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which is less: 700 mL or 1 L?"},
   "goal": "We decide: which pitcher has more water?",
   "steps": [
    "Pitcher A: 1 space is 100 mL. 500, 600, 700. A has 700 mL.",
@@ -494,6 +503,7 @@
   "pic": {"fp": "23h8jo", "first": true, "make": [["Fill 2 bottles of 1 L. Fill a pitcher to 900 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 900, "unit": "mL", "t": "900 mL"}]}], ["Look at the pitcher. Is 900 mL more or less than 1 bottle?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 900, "unit": "mL", "t": "900 mL"}]}], ["Now look at the 2 bottles. How many mL are in 2 L?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1,000 mL"}, {"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1,000 mL"}]}]], "see": [["1 L is 1,000 mL. Jump 1 L.", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"]]}], ["Jump 1 L more. How many mL is 2 L?", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000]}], ["Mark 900 mL on the line.", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000], "pts": [[900, "900 mL"]]}], ["So write the mL in 2 L. Is 900 mL more? Circle True or False.", [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000], "pts": [[900, "900 mL"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"]]}, {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000]}, {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": 1000, "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "pts": [[900, "900 mL"]]}, [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": 1000, "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "pts": [[900, "900 mL"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
  },
  "youdo-10": {
+  "asks": {"n": 4, "2": "How many mL do 2 more marks make?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Each mark is 200 mL.",
@@ -508,6 +518,6 @@
    "1 L 400 mL"
   ],
   "answer": "1 L 400 mL. Check: the water is between 1 L and 2 L.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}], [{"k": "own"}, {"k": "eq", "rows": ["1 L ? mL"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 252, 121.19999999999999, 186, 196.8, "b"], ["line", 253, 121.19999999999999, 437, 121.19999999999999, "b"]]}, {"k": "eq", "rows": ["1 L 400 mL"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? L ? mL"]}]]], "write": [[{"k": "own", "marks": [["arrow", 301.8, 320.2, 301.8, 293.6, "o"], ["t", 362.2, 304.3, "200 mL", "k", 30]]}, {"k": "eq", "rows": ["? L ? mL"]}], [{"k": "own", "marks": [["fill", 252, 178, 186, 140, "b"]]}, {"k": "eq", "rows": ["1 L ? mL"]}], [{"k": "own", "marks": [["fill", 252, 178, 186, 140, "b"], ["fill", 252, 121.2, 186, 56.8, "b"], ["line", 253, 121.2, 437, 121.2, "b"], ["t", 207.7, 149.8, "200", "k", 30], ["t", 207.7, 121.4, "400", "k", 30]]}, {"k": "eq", "rows": ["1 L ? mL"]}], [{"k": "own", "marks": [["fill", 252, 178, 186, 140, "b"], ["fill", 252, 121.2, 186, 56.8, "b"], ["line", 253, 121.2, 437, 121.2, "b"]]}, {"k": "eq", "rows": ["1 L 400 mL"]}]]}
  }
 }

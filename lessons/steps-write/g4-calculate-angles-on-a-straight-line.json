@@ -289,6 +289,7 @@
   "answer": "a = 36°."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How can we find 1 of 4 equal parts of 360°?"},
   "goal": "We find: how many degrees in a right angle.",
   "steps": [
    "A full turn is 360°.",
@@ -353,6 +354,7 @@
   "answer": "b) 155°"
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "One angle is 90°. How many degrees are left?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "A straight line is 180°.",
@@ -370,6 +372,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}]], "write": [{"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}, {"k": "eq", "rows": ["90° + ?° + ?° = 180°"]}, {"k": "eq", "rows": ["90° + 50° + 40° = 180°"]}, {"k": "eq", "rows": ["90° + 50° + 40° = 180°", "90° + 70° + 20° = 180°", "90° + 45° + 45° = 180°"]}]}
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What did Ebtisam do wrong?"},
   "goal": "We decide: is it true that a = 260°?",
   "steps": [
    "The 2 angles are on a straight line. The sum is 180°.",

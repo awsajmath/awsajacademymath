@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 2, "0": "Start with the biggest note. How do we count on?"},
   "goal": "We find: the total of QR 10, QR 5, QR 1 and QR 1.",
   "steps": [
    "Count on the notes: QR 10, QR 15, QR 16, QR 17.",
@@ -257,6 +258,7 @@
   "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["8"]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8???"]], "hl": ["Th"]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8,000"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}, [{"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8,000"]]}, {"k": "eq", "rows": ["8 × 1,000 = 8,000"]}]]
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How many places left did the 2 move?"},
   "goal": "We find: the missing number in 26 × ? = 2,600.",
   "steps": [
    "Find the 2 in each number.",
@@ -276,6 +278,7 @@
   "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {"H": 2, "T": 6}], "gone": {"T": 2, "O": 6}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "T": 6}, {"Th": 2, "H": 6}], "gone": {"H": 2, "T": 6}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {"H": 2, "T": 6}, {"Th": 2, "H": 6}]}]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What do 5 tens become when we multiply by 100?"},
   "goal": "We decide: is 58 × 100 = 5,800?",
   "steps": [
    "× 100: every digit moves 2 places left.",
@@ -356,6 +359,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["plant ? cm tree ? cm"]}]], "write": [{"k": "eq", "rows": ["plant ? cm tree ? cm"]}, {"k": "eq", "rows": ["plant 16 cm tree ? cm"]}, {"k": "eq", "rows": ["plant 16 cm tree 1,600 cm"]}, {"k": "eq", "rows": ["plant 16 cm tree 1,600 cm", "plant 17 cm tree 1,700 cm", "plant 19 cm tree 1,900 cm"]}]}
  },
  "pre-1": {
+  "asks": {"n": 2, "1": "How many ones can we exchange for 1 ten?"},
   "goal": "We find: 1 ten = ? ones.",
   "steps": [
    "Look at 1 ten rod.",
@@ -371,6 +375,7 @@
   "answer": "1 ten = 10 ones."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which column is the 4 in?"},
   "goal": "We find: the value of the 4 in 3,470.",
   "steps": [
    "Find the 4 in 3,470.",
@@ -415,6 +420,7 @@
   "answer": "6 × 10 = 60."
  },
  "warm-2": {
+  "asks": {"n": 6, "2": "Look at 5. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,562 rounded to the nearest 1,000.",
   "steps": [
    "Circle the thousands digit: 4.",
@@ -433,6 +439,7 @@
   "answer": "4,562 rounds to 5,000."
  },
  "warm-1": {
+  "asks": {"n": 4, "2": "Which number has fewer hundreds?"},
   "goal": "We find: the greater number, 4,056 or 4,506.",
   "steps": [
    "Line up the places. Start at the greatest place.",

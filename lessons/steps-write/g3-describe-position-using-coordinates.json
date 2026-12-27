@@ -29,6 +29,7 @@
   "answer": "9 × 3 = 27."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "How far up is P?"},
   "goal": "We find: the coordinates of P.",
   "steps": [
    "Start at 0. Go across the x-axis until you are right under P: 5.",
@@ -45,6 +46,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "wedo-1": {
+  "asks": {"n": 5, "3": "C is on the x-axis. How far up is it?"},
   "goal": "We find: the coordinates of A, B and C.",
   "steps": [
    "Start at 0 each time. Go across the x-axis, then up.",
@@ -64,6 +66,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "Which points have the same x?"},
   "goal": "We find: the coordinates of each vertex.",
   "steps": [
    "Start at 0 each time. Go across the x-axis, then up.",
@@ -82,6 +85,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How far up is the circle?"},
   "goal": "We find: the coordinates of the circle.",
   "steps": [
    "Start at 0. Go across the x-axis until you are right under the circle: 3.",
@@ -98,6 +102,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "asks": {"n": 4, "2": "How far across and up is B?"},
   "goal": "We find: the coordinates of A and B.",
   "steps": [
    "Start at 0 each time. Go across the x-axis, then up.",
@@ -115,6 +120,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "Which 2 points have the same x-coordinate?"},
   "goal": "We find: the coordinates of each point.",
   "steps": [
    "Start at 0 each time. Go across the x-axis, then up.",
@@ -133,6 +139,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-4": {
+  "asks": {"n": 3, "1": "H is on the x-axis. How far up is it?"},
   "goal": "We find: the coordinates of G and H.",
   "steps": [
    "G is on the y-axis. Do not go across: 0 across. Go up to 5.",
@@ -149,6 +156,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "How far across and up is the triangle?"},
   "goal": "We find: the coordinates of the square and the triangle.",
   "steps": [
    "Start at 0 each time. Look at the middle of the shape.",
@@ -166,6 +174,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "When y is 1 more, how does x change?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Start with y = 0. Then x is 2: (2, 0).",
@@ -180,9 +189,10 @@
    "There are 5 points on the grid."
   ],
   "answer": "There are 5 points on the grid. (2, 0), (3, 1), (4, 2), (5, 3) and (6, 4).",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own", "marks": [["dot", 277.3333333333333, 356.0, "r"], ["t", 325.3333333333333, 340.0, "(2, 0)", "r", 23], ["dot", 330.0, 303.3333333333333, "r"], ["t", 378.0, 287.3333333333333, "(3, 1)", "r", 23], ["dot", 382.66666666666663, 250.66666666666666, "r"], ["t", 430.66666666666663, 234.66666666666666, "(4, 2)", "r", 23], ["dot", 435.3333333333333, 198.0, "r"], ["t", 483.3333333333333, 182.0, "(5, 3)", "r", 23], ["dot", 488.0, 145.33333333333331, "r"], ["t", 536.0, 129.33333333333331, "(6, 4)", "r", 23]]}, {"k": "eq", "rows": ["(?, ?)"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?)"]}]]], "write": [[{"k": "own", "marks": [["dot", 277.3333333333333, 356.0, "r"], ["t", 325.3333333333333, 340.0, "(2, 0)", "r", 23]]}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own", "marks": [["dot", 277.3333333333333, 356.0, "r"], ["t", 325.3333333333333, 340.0, "(2, 0)", "r", 23], ["path", "M277 356V303H330V250H383V197H435V144H488", "o"]]}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own", "marks": [["dot", 277.3333333333333, 356.0, "r"], ["t", 325.3333333333333, 340.0, "(2, 0)", "r", 23], ["dot", 330.0, 303.3333333333333, "r"], ["t", 378.0, 287.3333333333333, "(3, 1)", "r", 23], ["dot", 382.66666666666663, 250.66666666666666, "r"], ["t", 430.66666666666663, 234.66666666666666, "(4, 2)", "r", 23], ["dot", 435.3333333333333, 198.0, "r"], ["t", 483.3333333333333, 182.0, "(5, 3)", "r", 23], ["dot", 488.0, 145.33333333333331, "r"], ["t", 536.0, 129.33333333333331, "(6, 4)", "r", 23]]}, {"k": "eq", "rows": ["(?, ?)"]}], [{"k": "own", "marks": [["dot", 277.3333333333333, 356.0, "r"], ["t", 325.3333333333333, 340.0, "(2, 0)", "r", 23], ["dot", 330.0, 303.3333333333333, "r"], ["t", 378.0, 287.3333333333333, "(3, 1)", "r", 23], ["dot", 382.66666666666663, 250.66666666666666, "r"], ["t", 430.66666666666663, 234.66666666666666, "(4, 2)", "r", 23], ["dot", 435.3333333333333, 198.0, "r"], ["t", 483.3333333333333, 182.0, "(5, 3)", "r", 23], ["dot", 488.0, 145.33333333333331, "r"], ["t", 536.0, 129.33333333333331, "(6, 4)", "r", 23]]}, {"k": "eq", "rows": ["(2, 0) (3, 1) (4, 2) (5, 3) (6, 4)"]}]]}
  },
  "warm-2": {
+  "asks": {"n": 5, "3": "Which are smaller parts: thirds or fifths?"},
   "goal": "We decide: <, > or = to compare 1/3 and 1/5.",
   "steps": [
    "Draw 2 bars the same length, in 3 and 5 equal parts.",
@@ -217,6 +227,7 @@
   "answer": "62 − 28 = 34."
  },
  "ido-0": {
+  "asks": {"n": 3, "1": "How far up is the triangle?"},
   "goal": "We find: the coordinates of the triangle.",
   "steps": [
    "Start at 0. Go across the x-axis until you are right under the triangle: 4.",
@@ -232,6 +243,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "The triangle is on the x-axis. How far up is it?"},
   "goal": "We find: the coordinates of the triangle.",
   "steps": [
    "The triangle is on the x-axis. Go across to it: 2.",
@@ -249,6 +261,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How far across and up is the star?"},
   "goal": "We find: the coordinates of the cross and the star.",
   "steps": [
    "Start at 0 each time. Go across the x-axis, then up.",
@@ -265,6 +278,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which lines are not flat?"},
   "goal": "We find: the horizontal line.",
   "steps": [
    "Horizontal means flat, like the floor.",
@@ -288,6 +302,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which lines do not go straight up?"},
   "goal": "We find: the vertical line.",
   "steps": [
    "Vertical means straight up and down, like a wall.",
@@ -311,6 +326,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "How many jumps is it from 0 to the arrow?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "Start at 0. Each jump is 1.",
@@ -335,6 +351,7 @@
   "fill": ["5"]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Which letter is 1 across and 3 up?"},
   "goal": "We find: the point at (1, 3).",
   "steps": [
    "(1, 3): the first number is across, the second is up. Start at 0.",
@@ -353,6 +370,7 @@
   "pic": {"first": true, "make": [["Put a counter on 0 on a printed grid.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"], [0, 0, "start", "r"]]}], ["Slide the counter 1 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"]]}], ["Slide it 3 up. Which letter is there?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}]], "see": [["Look at (1, 3). Which number tells how far across?", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]]}], ["The first number is 1. Draw an arrow 1 across.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"]]}], ["The second number is 3. Draw an arrow 3 up.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}], ["So read the letter where the arrows end. Write it.", {"k": "grid", "x": [0, 6], "y": [0, 6], "pts": [[1, 3, "A", "b"], [3, 1, "B", "o"]], "arrows": [[0, 0, 1, 0, "1"], [1, 0, 1, 3, "3"]]}]]}
  },
  "wedo-0": {
+  "asks": {"n": 4, "2": "How far across and up is the hexagon?"},
   "goal": "We decide: who is right about the hexagon, Sara or Omar?",
   "steps": [
    "The first number tells how far across.",
@@ -384,6 +402,7 @@
   "box": ["Sara"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "How far across is the star? How far up?"},
   "goal": "We decide: who is right about the star, Sara or Omar?",
   "steps": [
    "The first number tells how far across.",
@@ -415,6 +434,7 @@
   "box": ["Sara"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "1": "Which axis goes across?"},
   "goal": "We find: the name of the first number in (5, 2).",
   "steps": [
    "The first number is 5. It tells how far across.",
@@ -444,6 +464,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "Which letter is 2 across and 4 up?"},
   "goal": "We find: the point at (2, 4).",
   "steps": [
    "(2, 4): the first number is across, the second is up. Start at 0.",
@@ -461,6 +482,7 @@
   "keep": [{"k": "own", "marks": [["dot", 46.2, 213.6, "y"], ["ring", 33.2, 200.6, 26, 26]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"]], "crop": [20, -8, 262, 262]}, {"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"]], "crop": [20, -8, 262, 262]}, [{"k": "own", "marks": [["arrow", 46.2, 213.6, 76.2, 213.6, "b"], ["arrow", 76.2, 213.6, 106.2, 213.6, "b"], ["arrow", 106.2, 213.6, 106.2, 183.6, "r"], ["arrow", 106.2, 183.6, 106.2, 153.6, "r"], ["arrow", 106.2, 153.6, 106.2, 123.6, "r"], ["arrow", 106.2, 123.6, 106.2, 93.6, "r"], ["ring", 92.2, 65.6, 44, 42]], "h": 310, "crop": [20, -8, 262, 262]}, {"k": "gk", "p": [["eq", "(2, 4) is point {b:B}", 36]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What must be the same for all 3 points?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The y-coordinate is the second number.",
@@ -474,6 +496,6 @@
    "(1, 4) (3, 4) (5, 4)"
   ],
   "answer": "(1, 4) (3, 4) (5, 4). Check: the second number is the same 3 times.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?) (?, ?) (?, ?)"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["(?, ?) (?, ?) (?, ?)"]}], [{"k": "own"}, {"k": "eq", "rows": ["(?, 4) (?, 4) (?, 4)"]}], {"k": "own"}, [{"k": "own", "marks": [["dot", 224.66666666666666, 145.33333333333331, "r"], ["t", 224.66666666666666, 119.33333333333331, "(1, 4)", "r", 23], ["dot", 330.0, 145.33333333333331, "r"], ["t", 330.0, 119.33333333333331, "(3, 4)", "r", 23], ["dot", 435.3333333333333, 145.33333333333331, "r"], ["t", 435.3333333333333, 119.33333333333331, "(5, 4)", "r", 23]]}, {"k": "eq", "rows": ["(1, 4) (3, 4) (5, 4)"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["(?, ?) (?, ?) (?, ?)"]}]]], "write": [[{"k": "own", "marks": [["ring", 148.2, -3, 46.2, 35.5]]}, {"k": "eq", "rows": ["(?, ?) (?, ?) (?, ?)"]}], [{"k": "own", "marks": [["ring", 128.7, 128.4, 46.2, 35.5], ["line", 173.1, 146.1, 489.1, 146.1, "o"]]}, {"k": "eq", "rows": ["(?, 4) (?, 4) (?, 4)"]}], [{"k": "own", "marks": [["dot", 224.66666666666666, 145.33333333333331, "r"], ["dot", 330.0, 145.33333333333331, "r"], ["dot", 435.3333333333333, 145.33333333333331, "r"], ["ring", 201.5, 359.2, 46.2, 35.5], ["ring", 308, 359.2, 46.2, 35.5], ["ring", 412.8, 359.2, 46.2, 35.5]]}, {"k": "eq", "rows": ["(?, 4) (?, 4) (?, 4)"]}], [{"k": "own", "marks": [["dot", 224.66666666666666, 145.33333333333331, "r"], ["t", 224.66666666666666, 119.33333333333331, "(1, 4)", "r", 23], ["dot", 330.0, 145.33333333333331, "r"], ["t", 330.0, 119.33333333333331, "(3, 4)", "r", 23], ["dot", 435.3333333333333, 145.33333333333331, "r"], ["t", 435.3333333333333, 119.33333333333331, "(5, 4)", "r", 23]]}, {"k": "eq", "rows": ["(1, 4) (3, 4) (5, 4)"]}]]}
  }
 }

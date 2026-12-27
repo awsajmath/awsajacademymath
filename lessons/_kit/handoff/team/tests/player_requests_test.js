@@ -3,6 +3,7 @@
 //   shows the whole problem big; Esc, Close or a tap outside closes the picture;
 // - opening the pen menu does not move or resize the slide (the stage's rect is the same before and after).
 //   node lessons/_kit/handoff/team/tests/player_requests_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 // layout C (Tim, 6 Dec): in A+ the pens left the bottom bar for the pen rail; this presses the bar's button where it has one,

@@ -11332,6 +11332,746 @@
 "skill": 1,
 "step": "pk-sort-objects-to-a-type"
 }
+},
+"u27-g3-split": {
+"student": "<div data-q=\"youdo-2\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.NF.A.2 · 3.NF.A.3.A</span><span class=\"num\">3</span><span class=\"prompt\">Split each quarter into 2 equal parts. Complete.</span></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 228\" width=\"540\" height=\"228\" style=\"max-height:none !important;max-width:none !important;width:526.185px;height:222.167px;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><line x1=\"16\" y1=\"20\" x2=\"524.0\" y2=\"20\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"30.0\" y1=\"4\" x2=\"30.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"30.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"150.0\" y1=\"9\" x2=\"150.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"270.0\" y1=\"9\" x2=\"270.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"390.0\" y1=\"9\" x2=\"390.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"510.0\" y1=\"4\" x2=\"510.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"510.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text></g><g transform=\"translate(153.5,124) scale(1) translate(-0,-0)\"><text x=\"21.16\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"49.019999999999996\" y1=\"50.800000000000004\" x2=\"80.61999999999999\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"64.82\" y=\"41.800000000000004\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"64.82\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"114.22\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"152.28\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"171.44\" y1=\"50.800000000000004\" x2=\"224.64\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"175.54\" y=\"8.0\" width=\"45.0\" height=\"37.800000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"198.04\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">8</text></g></svg></div></div>",
+"key": "<div data-q=\"youdo-2\" class=\"cell full youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">3.NF.A.2 · 3.NF.A.3.A</span><span class=\"num\">3</span><span class=\"prompt\">Split each quarter into 2 equal parts. Complete.</span></div><div class=\"vis\"><svg data-wp=\"3\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 228\" width=\"540\" height=\"228\" style=\"max-height:none !important;max-width:none !important;width:474.821px;height:200.480px;margin-left:auto !important;margin-right:auto !important;min-height:30.0mm\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><line x1=\"16\" y1=\"20\" x2=\"524.0\" y2=\"20\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"30.0\" y1=\"4\" x2=\"30.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"30.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"150.0\" y1=\"9\" x2=\"150.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"270.0\" y1=\"9\" x2=\"270.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"390.0\" y1=\"9\" x2=\"390.0\" y2=\"31\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"510.0\" y1=\"4\" x2=\"510.0\" y2=\"36\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"510.0\" y=\"76.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text></g><g transform=\"translate(153.5,124) scale(1) translate(-0,-0)\"><text x=\"21.16\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"49.019999999999996\" y1=\"50.800000000000004\" x2=\"80.61999999999999\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"64.82\" y=\"41.800000000000004\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"64.82\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"114.22\" y=\"63.4\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"152.28\" y=\"67.0\" font-family=\"Andika, sans-serif\" font-size=\"45\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"171.44\" y1=\"50.800000000000004\" x2=\"224.64\" y2=\"50.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"175.54\" y=\"8.0\" width=\"45.0\" height=\"37.800000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"198.04\" y=\"86.08000000000001\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\">8</text></g></svg></div><div class=\"knote krow\">Answer: Each quarter splits into 2 eighths. <span class=\"mixw\">4</span>&nbsp;3/4 = <span class=\"mixw\">4</span>&nbsp;6/8</div></div>",
+"item": {
+"id": "G3_NF_1-priority-post-3",
+"n": 3,
+"ccss": [
+"3.NF.A.2",
+"3.NF.A.3.A"
+],
+"review": false,
+"ccss_label": "3.NF.A.2 · 3.NF.A.3.A",
+"prompt": "Split each quarter into 2 equal parts. Complete.",
+"form_prompt": "Split each quarter into 2 equal parts. Complete. 4 3/4 = 4 ___/8",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "6",
+"accept": [
+"6",
+"6/8",
+"4 6/8"
+],
+"paper_answer": "Each quarter splits into 2 eighths",
+"answer_full": "Each quarter splits into 2 eighths. 4 3/4 = 4 6/8",
+"points": 1,
+"help": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G3_Equivalent_fractions_on_a_number_line",
+"title": "Equivalent fractions on a number line",
+"url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
+"week": "W18",
+"problem": "You Do 8",
+"helper": "P"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
+},
+"u27-g5-mixed": {
+"student": "<div data-q=\"youdo-3\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.A.1</span><span class=\"num\">4</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"4\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 124\" width=\"447\" height=\"124\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:186.381px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.2mm\"><text x=\"23.64\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"56.58\" y1=\"61.2\" x2=\"92.98\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"74.78\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"74.78\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"131.38\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"160.48000000000002\" y=\"23.800000000000004\" width=\"57.599999999999994\" height=\"74.8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"226.08\" y1=\"61.2\" x2=\"288.88\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"229.98000000000002\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"257.48\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">10</text><text x=\"315.98\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"358.71999999999997\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"391.66\" y1=\"61.2\" x2=\"428.06\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"409.86\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"409.86\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg></div></div>",
+"key": "<div data-q=\"youdo-3\" class=\"cell full youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.A.1</span><span class=\"num\">4</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"4\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 447 124\" width=\"447\" height=\"124\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:186.381px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.2mm\"><text x=\"23.64\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"56.58\" y1=\"61.2\" x2=\"92.98\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"74.78\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"74.78\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"131.38\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"160.48000000000002\" y=\"23.800000000000004\" width=\"57.599999999999994\" height=\"74.8\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"226.08\" y1=\"61.2\" x2=\"288.88\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"229.98000000000002\" y=\"10.0\" width=\"55.0\" height=\"46.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"257.48\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">10</text><text x=\"315.98\" y=\"76.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"358.71999999999997\" y=\"81.0\" font-family=\"Andika, sans-serif\" font-size=\"55\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"391.66\" y1=\"61.2\" x2=\"428.06\" y2=\"61.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"409.86\" y=\"50.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"409.86\" y=\"104.32\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg></div><div class=\"knote krow\">Answer: <span class=\"mixw\">3</span>&nbsp;1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)</div></div>",
+"item": {
+"id": "G5_NF_1-priority-post-4",
+"n": 4,
+"ccss": [
+"5.NF.A.1"
+],
+"review": false,
+"ccss_label": "5.NF.A.1",
+"prompt": "Find the missing mixed number.",
+"form_prompt": "Find the missing mixed number.",
+"form": "as on paper",
+"kind": "fraction",
+"choices": [],
+"answer": "3 1/10",
+"accept": [
+"3 1/10"
+],
+"paper_answer": "3 1/10",
+"answer_full": "3 1/10 (2/5 = 4/10, 1/2 = 5/10; 1 + 3 = 4; 4/10 + 1/10 = 5/10)",
+"points": 1,
+"help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G5_Add_mixed_numbers",
+"title": "Add mixed numbers",
+"url": "/lessons/g5-add-mixed-numbers/",
+"week": "W11",
+"problem": "You Do 8",
+"helper": "E"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {}
+}
+},
+"u27-g5-part1": {
+"student": "<div data-q=\"youdo-5\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.NF.B.3</span><span class=\"num\">6</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"6\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 130\" width=\"462\" height=\"130\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:189.055px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.5mm\"><text x=\"24.259999999999998\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"58.47\" y1=\"63.800000000000004\" x2=\"96.07\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"77.27\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"77.27\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"135.67\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"165.32\" y=\"24.700000000000003\" width=\"60.39999999999999\" height=\"78.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"233.71999999999994\" y1=\"63.800000000000004\" x2=\"298.91999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"237.56999999999994\" y=\"10.5\" width=\"57.5\" height=\"48.300000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"266.31999999999994\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"326.56999999999994\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"370.47999999999996\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"404.68999999999994\" y1=\"63.800000000000004\" x2=\"442.28999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"423.48999999999995\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"423.48999999999995\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></div></div>",
+"key": "<div data-q=\"youdo-5\" class=\"cell full youdo kr\"><div class=\"qh\"><span class=\"ccss qc\">4.NF.B.3</span><span class=\"num\">6</span><span class=\"prompt\">Find the missing mixed number.</span></div><div class=\"vis\"><svg data-wp=\"6\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 462 130\" width=\"462\" height=\"130\" style=\"max-height:none !important;max-width:none !important;width:671.874px;height:189.055px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:22.5mm\"><text x=\"24.259999999999998\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"58.47\" y1=\"63.800000000000004\" x2=\"96.07\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"77.27\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"77.27\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"135.67\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">+</text><rect x=\"165.32\" y=\"24.700000000000003\" width=\"60.39999999999999\" height=\"78.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"233.71999999999994\" y1=\"63.800000000000004\" x2=\"298.91999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"237.56999999999994\" y=\"10.5\" width=\"57.5\" height=\"48.300000000000004\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"266.31999999999994\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"326.56999999999994\" y=\"79.9\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">=</text><text x=\"370.47999999999996\" y=\"84.5\" font-family=\"Andika, sans-serif\" font-size=\"58\" font-weight=\"700\" text-anchor=\"middle\">4</text><line x1=\"404.68999999999994\" y1=\"63.800000000000004\" x2=\"442.28999999999996\" y2=\"63.800000000000004\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"423.48999999999995\" y=\"52.300000000000004\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"423.48999999999995\" y=\"108.88\" font-family=\"Andika, sans-serif\" font-size=\"46\" font-weight=\"700\" text-anchor=\"middle\">5</text></svg></div><div class=\"knote krow\">Answer: <span class=\"mixw\">3</span>&nbsp;2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)</div></div>",
+"item": {
+"id": "G5_NF_1-part1-G4-2",
+"n": 6,
+"ccss": [
+"4.NF.B.3"
+],
+"review": false,
+"ccss_label": "4.NF.B.3",
+"prompt": "Find the missing mixed number.",
+"form_prompt": "Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2.",
+"form": "rephrased",
+"kind": "text",
+"choices": [],
+"answer": "3 2/5",
+"accept": [
+"3 2/5",
+"3; 2/5",
+"3, 2/5",
+"3 and 2/5",
+"3 + 2/5"
+],
+"paper_answer": "3 2/5",
+"answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",
+"points": 1,
+"help": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find the missing mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": null,
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G4_Add_two_mixed_numbers",
+"title": "Add two mixed numbers",
+"url": "/lessons/g4-add-two-mixed-numbers/",
+"week": "W00",
+"problem": "You Do 8",
+"helper": "E"
+},
+"how": "as in the lesson, no number to change",
+"numbers_changed": {},
+"grade": "G4",
+"skill": 2,
+"rung": "g4-add-two-mixed-numbers"
+}
+},
+"g3md-volume-a": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Read the jug. Then pour in 200 ml more. How much water now?</span></div><div class=\"besides\" style=\"display:table;width:100%;margin:6px 0 0\"><div style=\"display:table-cell;vertical-align:middle;text-align:center;width:50%\"><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:215px;height:166.5px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 284 220\" width=\"284\" height=\"220\"><path d=\"M100 14 L100 206 Q100 214 108 214 L232 214 Q240 214 240 206 L240 14\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3.5\"/><path d=\"M240 50 h22 q16 0 16 18 v66 q0 18 -16 18 h-22\" fill=\"none\" stroke=\"#222\" stroke-width=\"6\"/><path d=\"M102 98 H238 V206 Q238 212 232 212 H108 Q102 212 102 206 Z\" fill=\"#8ec9ef\"/><line x1=\"102\" y1=\"98\" x2=\"238\" y2=\"98\" stroke=\"#1f4e8c\" stroke-width=\"3\"/><line x1=\"102\" y1=\"188\" x2=\"118\" y2=\"188\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"170\" x2=\"130\" y2=\"170\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"177\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">200 ml</text><line x1=\"102\" y1=\"152\" x2=\"118\" y2=\"152\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"134\" x2=\"130\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"141\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">400 ml</text><line x1=\"102\" y1=\"116\" x2=\"118\" y2=\"116\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"98\" x2=\"130\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"105\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">600 ml</text><line x1=\"102\" y1=\"80\" x2=\"118\" y2=\"80\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"62\" x2=\"130\" y2=\"62\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"69\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">800 ml</text><line x1=\"102\" y1=\"44\" x2=\"118\" y2=\"44\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"26\" x2=\"130\" y2=\"26\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"33\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1,000 ml</text></svg></div></div><div style=\"display:table-cell;vertical-align:middle;text-align:center\"><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"800\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> ml</span></p></div></div></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Read the jug. Then pour in 200 ml more. How much water now?</span></div><div class=\"besides\" style=\"display:table;width:100%;margin:6px 0 0\"><div style=\"display:table-cell;vertical-align:middle;text-align:center;width:50%\"><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:215px;height:166.5px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 284 220\" width=\"284\" height=\"220\"><path d=\"M100 14 L100 206 Q100 214 108 214 L232 214 Q240 214 240 206 L240 14\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3.5\"/><path d=\"M240 50 h22 q16 0 16 18 v66 q0 18 -16 18 h-22\" fill=\"none\" stroke=\"#222\" stroke-width=\"6\"/><path d=\"M102 98 H238 V206 Q238 212 232 212 H108 Q102 212 102 206 Z\" fill=\"#8ec9ef\"/><line x1=\"102\" y1=\"98\" x2=\"238\" y2=\"98\" stroke=\"#1f4e8c\" stroke-width=\"3\"/><line x1=\"102\" y1=\"188\" x2=\"118\" y2=\"188\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"170\" x2=\"130\" y2=\"170\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"177\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">200 ml</text><line x1=\"102\" y1=\"152\" x2=\"118\" y2=\"152\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"134\" x2=\"130\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"141\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">400 ml</text><line x1=\"102\" y1=\"116\" x2=\"118\" y2=\"116\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"98\" x2=\"130\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"105\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">600 ml</text><line x1=\"102\" y1=\"80\" x2=\"118\" y2=\"80\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"62\" x2=\"130\" y2=\"62\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"69\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">800 ml</text><line x1=\"102\" y1=\"44\" x2=\"118\" y2=\"44\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"26\" x2=\"130\" y2=\"26\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"33\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1,000 ml</text></svg></div></div><div style=\"display:table-cell;vertical-align:middle;text-align:center\"><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"800\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">8</span></span><span class=\"dc\"><span class=\"kd\">0</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span> ml</span></p></div></div></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"3.MD.A.2"
+],
+"review": false,
+"ccss_label": "3.MD.A.2",
+"prompt": "Read the jug. Then pour in 200 ml more. How much water now?",
+"form_prompt": "Read the jug. Then pour in 200 ml more. How much water now? ___ ml",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "800",
+"accept": [
+"800",
+"800 ml"
+],
+"paper_answer": "800",
+"answer_full": "600 ml + 200 ml = 800 ml",
+"points": 1,
+"help": "Say: \"Read the jug. Then pour in 200 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Read the jug. Then pour in 200 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ ml",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+"title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+"url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+"week": "W24",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g3md-volume-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Read the jug. Then pour in 300 ml more. How much water now?</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:250px;height:193.7px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 284 220\" width=\"284\" height=\"220\"><path d=\"M100 14 L100 206 Q100 214 108 214 L232 214 Q240 214 240 206 L240 14\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3.5\"/><path d=\"M240 50 h22 q16 0 16 18 v66 q0 18 -16 18 h-22\" fill=\"none\" stroke=\"#222\" stroke-width=\"6\"/><path d=\"M102 134 H238 V206 Q238 212 232 212 H108 Q102 212 102 206 Z\" fill=\"#8ec9ef\"/><line x1=\"102\" y1=\"134\" x2=\"238\" y2=\"134\" stroke=\"#1f4e8c\" stroke-width=\"3\"/><line x1=\"102\" y1=\"188\" x2=\"118\" y2=\"188\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"170\" x2=\"130\" y2=\"170\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"177\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">200 ml</text><line x1=\"102\" y1=\"152\" x2=\"118\" y2=\"152\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"134\" x2=\"130\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"141\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">400 ml</text><line x1=\"102\" y1=\"116\" x2=\"118\" y2=\"116\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"98\" x2=\"130\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"105\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">600 ml</text><line x1=\"102\" y1=\"80\" x2=\"118\" y2=\"80\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"62\" x2=\"130\" y2=\"62\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"69\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">800 ml</text><line x1=\"102\" y1=\"44\" x2=\"118\" y2=\"44\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"26\" x2=\"130\" y2=\"26\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"33\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1,000 ml</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"700\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> ml</span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Read the jug. Then pour in 300 ml more. How much water now?</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:250px;height:193.7px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 284 220\" width=\"284\" height=\"220\"><path d=\"M100 14 L100 206 Q100 214 108 214 L232 214 Q240 214 240 206 L240 14\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"3.5\"/><path d=\"M240 50 h22 q16 0 16 18 v66 q0 18 -16 18 h-22\" fill=\"none\" stroke=\"#222\" stroke-width=\"6\"/><path d=\"M102 134 H238 V206 Q238 212 232 212 H108 Q102 212 102 206 Z\" fill=\"#8ec9ef\"/><line x1=\"102\" y1=\"134\" x2=\"238\" y2=\"134\" stroke=\"#1f4e8c\" stroke-width=\"3\"/><line x1=\"102\" y1=\"188\" x2=\"118\" y2=\"188\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"170\" x2=\"130\" y2=\"170\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"177\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">200 ml</text><line x1=\"102\" y1=\"152\" x2=\"118\" y2=\"152\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"134\" x2=\"130\" y2=\"134\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"141\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">400 ml</text><line x1=\"102\" y1=\"116\" x2=\"118\" y2=\"116\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"98\" x2=\"130\" y2=\"98\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"105\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">600 ml</text><line x1=\"102\" y1=\"80\" x2=\"118\" y2=\"80\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"62\" x2=\"130\" y2=\"62\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"69\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">800 ml</text><line x1=\"102\" y1=\"44\" x2=\"118\" y2=\"44\" stroke=\"#222\" stroke-width=\"2.6\"/><line x1=\"102\" y1=\"26\" x2=\"130\" y2=\"26\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"92\" y=\"33\" font-family=\"Andika, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1,000 ml</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"700\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">7</span></span><span class=\"dc\"><span class=\"kd\">0</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span> ml</span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"3.MD.A.2"
+],
+"review": false,
+"ccss_label": "3.MD.A.2",
+"prompt": "Read the jug. Then pour in 300 ml more. How much water now?",
+"form_prompt": "Read the jug. Then pour in 300 ml more. How much water now? ___ ml",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "700",
+"accept": [
+"700",
+"700 ml"
+],
+"paper_answer": "700",
+"answer_full": "400 ml + 300 ml = 700 ml",
+"points": 1,
+"help": "Say: \"Read the jug. Then pour in 300 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Read the jug. Then pour in 300 ml more. How much water now?\" Point to the picture. Read the answer line: \"blank ml\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ ml",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+"title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+"url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+"week": "W24",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g5nf-scale-a": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.5</span><span class=\"num\">1</span><span class=\"prompt\">Compare. Do not multiply. Write &lt;, &gt; or =.</span></div><p class=\"ans big\" style=\"font-size:9.4mm\"><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">7</span></span> × 40 <span class=\"box\" data-an=\"&lt;\" style=\"width:12mm;height:12mm\"></span> 40</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">4</span></span> × 40 <span class=\"box\" data-an=\"&gt;\" style=\"width:12mm;height:12mm\"></span> 40</span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.5</span><span class=\"num\">1</span><span class=\"prompt\">Compare. Do not multiply. Write &lt;, &gt; or =.</span></div><p class=\"ans big\" style=\"font-size:9.4mm\"><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">7</span></span> × 40 <span class=\"box\" data-an=\"&lt;\" style=\"width:12mm;height:12mm\"><span class=\"kan\">&lt;</span></span> 40</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">4</span></span> × 40 <span class=\"box\" data-an=\"&gt;\" style=\"width:12mm;height:12mm\"><span class=\"kan\">&gt;</span></span> 40</span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"5.NF.B.5"
+],
+"review": false,
+"ccss_label": "5.NF.B.5",
+"prompt": "Compare. Do not multiply. Write <, > or =.",
+"form_prompt": "Compare. Do not multiply. Write <, > or =. 4/7 × 40 ___ 40. 5/4 × 40 ___ 40 Type the answers in order, with a ; between them.",
+"form": "rephrased",
+"kind": "text",
+"choices": [],
+"answer": "<; >",
+"accept": [
+"<; >",
+"<, >"
+],
+"paper_answer": "<; >",
+"answer_full": "< (4/7 is less than 1). > (5/4 is greater than 1)",
+"points": 1,
+"help": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"4/7 × 40 blank 40. 5/4 × 40 blank 40\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"4/7 × 40 blank 40. 5/4 × 40 blank 40\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "4/7 × 40 ___ 40. 5/4 × 40 ___ 40",
+"scoring": "auto",
+"picture": false,
+"image": null,
+"source_lesson": {
+"id": "G5_Multiplication_as_scaling",
+"title": "Multiplication as scaling",
+"url": "/lessons/g5-multiplication-as-scaling/",
+"week": "W13",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g5nf-scale-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.5</span><span class=\"num\">1</span><span class=\"prompt\">Compare. Do not multiply. Write &lt;, &gt; or =.</span></div><p class=\"ans big\" style=\"font-size:9.4mm\"><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> × 60 <span class=\"box\" data-an=\"&lt;\" style=\"width:12mm;height:12mm\"></span> 60</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">2</span></span> × 60 <span class=\"box\" data-an=\"&gt;\" style=\"width:12mm;height:12mm\"></span> 60</span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.5</span><span class=\"num\">1</span><span class=\"prompt\">Compare. Do not multiply. Write &lt;, &gt; or =.</span></div><p class=\"ans big\" style=\"font-size:9.4mm\"><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> × 60 <span class=\"box\" data-an=\"&lt;\" style=\"width:12mm;height:12mm\"><span class=\"kan\">&lt;</span></span> 60</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\"><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">2</span></span> × 60 <span class=\"box\" data-an=\"&gt;\" style=\"width:12mm;height:12mm\"><span class=\"kan\">&gt;</span></span> 60</span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"5.NF.B.5"
+],
+"review": false,
+"ccss_label": "5.NF.B.5",
+"prompt": "Compare. Do not multiply. Write <, > or =.",
+"form_prompt": "Compare. Do not multiply. Write <, > or =. 2/3 × 60 ___ 60. 3/2 × 60 ___ 60 Type the answers in order, with a ; between them.",
+"form": "rephrased",
+"kind": "text",
+"choices": [],
+"answer": "<; >",
+"accept": [
+"<; >",
+"<, >"
+],
+"paper_answer": "<; >",
+"answer_full": "< (2/3 is less than 1). > (3/2 is greater than 1)",
+"points": 1,
+"help": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"2/3 × 60 blank 60. 3/2 × 60 blank 60\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Compare. Do not multiply. Write <, > or =.\" Read the answer line: \"2/3 × 60 blank 60. 3/2 × 60 blank 60\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "2/3 × 60 ___ 60. 3/2 × 60 ___ 60",
+"scoring": "auto",
+"picture": false,
+"image": null,
+"source_lesson": {
+"id": "G5_Multiplication_as_scaling",
+"title": "Multiplication as scaling",
+"url": "/lessons/g5-multiplication-as-scaling/",
+"week": "W13",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g5nf-share-a": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.3</span><span class=\"num\">1</span><span class=\"prompt\">3 children share 7 cakes equally. How much cake does each child get?</span></div><p class=\"ans big\" style=\"font-size:11.85mm\"><span class=\"u nu\">7 ÷ 3 = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"7\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span></span> = <span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"1\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span></span></span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.3</span><span class=\"num\">1</span><span class=\"prompt\">3 children share 7 cakes equally. How much cake does each child get?</span></div><p class=\"ans big\" style=\"font-size:11.85mm\"><span class=\"u nu\">7 ÷ 3 = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"7\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">7</span></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">3</span></span></span></span></span> = <span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">2</span></span></span> <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"1\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">1</span></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">3</span></span></span></span></span></span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"5.NF.B.3"
+],
+"review": false,
+"ccss_label": "5.NF.B.3",
+"prompt": "3 children share 7 cakes equally. How much cake does each child get?",
+"form_prompt": "3 children share 7 cakes equally. How much cake does each child get? 7 ÷ 3 = ___ = ___ Type the answers in order, with a ; between them.",
+"form": "rephrased",
+"kind": "text",
+"choices": [],
+"answer": "7/3; 2 1/3",
+"accept": [
+"7/3; 2 1/3",
+"7/3, 2 1/3"
+],
+"paper_answer": "7/3; 2 1/3",
+"answer_full": "7/3 = 2 1/3",
+"points": 1,
+"help": "Say: \"3 children share 7 cakes equally. How much cake does each child get?\" Read the answer line: \"7 ÷ 3 = blank = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"3 children share 7 cakes equally. How much cake does each child get?\" Read the answer line: \"7 ÷ 3 = blank = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "7 ÷ 3 = ___ = ___",
+"scoring": "auto",
+"picture": false,
+"image": null,
+"source_lesson": {
+"id": "G5_Fractions_as_division",
+"title": "Fractions as division",
+"url": "/lessons/g5-fractions-as-division/",
+"week": "W15",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g5nf-share-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.3</span><span class=\"num\">1</span><span class=\"prompt\">4 children share 9 pizzas equally. How much pizza does each child get?</span></div><p class=\"ans big\" style=\"font-size:11.85mm\"><span class=\"u nu\">9 ÷ 4 = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"9\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span></span> = <span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"1\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span></span></span></p><div class=\"gapfill\"></div></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">5.NF.B.3</span><span class=\"num\">1</span><span class=\"prompt\">4 children share 9 pizzas equally. How much pizza does each child get?</span></div><p class=\"ans big\" style=\"font-size:11.85mm\"><span class=\"u nu\">9 ÷ 4 = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"9\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">9</span></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">4</span></span></span></span></span> = <span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">2</span></span></span> <span class=\"sfrac\"><span class=\"fn\"><span class=\"box dstrip\" data-an=\"1\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">1</span></span></span></span><span class=\"fd\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">4</span></span></span></span></span></span></p><div class=\"gapfill\"></div></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"5.NF.B.3"
+],
+"review": false,
+"ccss_label": "5.NF.B.3",
+"prompt": "4 children share 9 pizzas equally. How much pizza does each child get?",
+"form_prompt": "4 children share 9 pizzas equally. How much pizza does each child get? 9 ÷ 4 = ___ = ___ Type the answers in order, with a ; between them.",
+"form": "rephrased",
+"kind": "text",
+"choices": [],
+"answer": "9/4; 2 1/4",
+"accept": [
+"9/4; 2 1/4",
+"9/4, 2 1/4"
+],
+"paper_answer": "9/4; 2 1/4",
+"answer_full": "9/4 = 2 1/4",
+"points": 1,
+"help": "Say: \"4 children share 9 pizzas equally. How much pizza does each child get?\" Read the answer line: \"9 ÷ 4 = blank = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"4 children share 9 pizzas equally. How much pizza does each child get?\" Read the answer line: \"9 ÷ 4 = blank = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "9 ÷ 4 = ___ = ___",
+"scoring": "auto",
+"picture": false,
+"image": null,
+"source_lesson": {
+"id": "G5_Fractions_as_division",
+"title": "Fractions as division",
+"url": "/lessons/g5-fractions-as-division/",
+"week": "W15",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g1oa-more-a": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">1.OA.A.1</span><span class=\"num\">1</span><span class=\"prompt\">Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:600px;height:174.0px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 116\" width=\"400\" height=\"116\"><text x=\"4\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Sam</text><rect x=\"84\" y=\"4\" width=\"300\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"234\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">11</text><text x=\"4\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Kim</text><rect x=\"84\" y=\"62\" width=\"136.364\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"152.182\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"220.364\" y=\"62\" width=\"163.636\" height=\"46\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"302.182\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"6\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> more stickers</span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">1.OA.A.1</span><span class=\"num\">1</span><span class=\"prompt\">Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:600px;height:174.0px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 116\" width=\"400\" height=\"116\"><text x=\"4\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Sam</text><rect x=\"84\" y=\"4\" width=\"300\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"234\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">11</text><text x=\"4\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Kim</text><rect x=\"84\" y=\"62\" width=\"136.364\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"152.182\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"220.364\" y=\"62\" width=\"163.636\" height=\"46\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"302.182\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"6\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">6</span></span></span> more stickers</span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"1.OA.A.1"
+],
+"review": false,
+"ccss_label": "1.OA.A.1",
+"prompt": "Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?",
+"form_prompt": "Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have? ___ more stickers",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "6",
+"accept": [
+"6"
+],
+"paper_answer": "6",
+"answer_full": "11 − 5 = 6 more stickers",
+"points": 1,
+"help": "Say: \"Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?\" Point to the picture. Read the answer line: \"blank more stickers\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Sam has 11 stickers. Kim has 5 stickers. How many more stickers does Sam have?\" Point to the picture. Read the answer line: \"blank more stickers\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ more stickers",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G1_Word_problems_how_many_more_how_many_fewer",
+"title": "Word problems: how many more, how many fewer",
+"url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
+"week": "W23",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g1oa-more-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">1.OA.A.1</span><span class=\"num\">1</span><span class=\"prompt\">Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:600px;height:174.0px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 116\" width=\"400\" height=\"116\"><text x=\"4\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Omar</text><rect x=\"84\" y=\"4\" width=\"300\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"234\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">13</text><text x=\"4\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Huda</text><rect x=\"84\" y=\"62\" width=\"92.3077\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"130.154\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"176.308\" y=\"62\" width=\"207.692\" height=\"46\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"280.154\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"9\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> more shells</span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">1.OA.A.1</span><span class=\"num\">1</span><span class=\"prompt\">Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:600px;height:174.0px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 116\" width=\"400\" height=\"116\"><text x=\"4\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Omar</text><rect x=\"84\" y=\"4\" width=\"300\" height=\"46\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"234\" y=\"36\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">13</text><text x=\"4\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">Huda</text><rect x=\"84\" y=\"62\" width=\"92.3077\" height=\"46\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"130.154\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><rect x=\"176.308\" y=\"62\" width=\"207.692\" height=\"46\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/><text x=\"280.154\" y=\"94\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"9\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">9</span></span></span> more shells</span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"1.OA.A.1"
+],
+"review": false,
+"ccss_label": "1.OA.A.1",
+"prompt": "Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?",
+"form_prompt": "Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have? ___ more shells",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "9",
+"accept": [
+"9"
+],
+"paper_answer": "9",
+"answer_full": "13 − 4 = 9 more shells",
+"points": 1,
+"help": "Say: \"Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?\" Point to the picture. Read the answer line: \"blank more shells\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Omar has 13 shells. Huda has 4 shells. How many more shells does Omar have?\" Point to the picture. Read the answer line: \"blank more shells\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "___ more shells",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G1_Word_problems_how_many_more_how_many_fewer",
+"title": "Word problems: how many more, how many fewer",
+"url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
+"week": "W23",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"kmd-length-a": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">K.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Circle the longer pencil.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:330px;height:141.4px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 150\" width=\"350\" height=\"150\"><text x=\"18\" y=\"44\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><path d=\"M44 16 H210 L244 33 L210 50 H44 Z\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M232 27 L244 33 L232 39Z\" fill=\"#222\"/><text x=\"18\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><path d=\"M44 86 H300 L334 103 L300 120 H44 Z\" fill=\"#5aa469\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M322 97 L334 103 L322 109Z\" fill=\"#222\"/></svg></div><p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">K.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Circle the longer pencil.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:330px;height:141.4px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 150\" width=\"350\" height=\"150\"><text x=\"18\" y=\"44\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><path d=\"M44 16 H210 L244 33 L210 50 H44 Z\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M232 27 L244 33 L232 39Z\" fill=\"#222\"/><text x=\"18\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><path d=\"M44 86 H300 L334 103 L300 120 H44 Z\" fill=\"#5aa469\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M322 97 L334 103 L322 109Z\" fill=\"#222\"/></svg></div><p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch kc\">B</span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"K.MD.A.2"
+],
+"review": false,
+"ccss_label": "K.MD.A.2",
+"prompt": "Circle the longer pencil.",
+"form_prompt": "Circle the longer pencil.",
+"form": "as on paper",
+"kind": "choice",
+"choices": [
+"A",
+"B"
+],
+"answer": "B",
+"accept": [
+"B",
+"b"
+],
+"paper_answer": "B",
+"answer_full": "B",
+"points": 1,
+"help": "Say: \"Circle the longer pencil.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+"read_aloud": "Say: \"Circle the longer pencil.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+"model_boxes": false,
+"answer_line": "A B",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "K_Compare_lengths_and_heights",
+"title": "Compare lengths and heights",
+"url": "/lessons/k-compare-lengths-and-heights/",
+"week": "W14",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"kmd-length-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">K.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Circle the longer ribbon.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:330px;height:141.4px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 150\" width=\"350\" height=\"150\"><text x=\"18\" y=\"44\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><rect x=\"44\" y=\"19\" width=\"290\" height=\"28\" fill=\"#e98ab0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"18\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><rect x=\"44\" y=\"89\" width=\"190\" height=\"28\" fill=\"#4a90d9\" stroke=\"#222\" stroke-width=\"3\"/></svg></div><p class=\"choices\"><span class=\"ch\">A</span><span class=\"ch\">B</span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">K.MD.A.2</span><span class=\"num\">1</span><span class=\"prompt\">Circle the longer ribbon.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:330px;height:141.4px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 150\" width=\"350\" height=\"150\"><text x=\"18\" y=\"44\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><rect x=\"44\" y=\"19\" width=\"290\" height=\"28\" fill=\"#e98ab0\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"18\" y=\"114\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text><rect x=\"44\" y=\"89\" width=\"190\" height=\"28\" fill=\"#4a90d9\" stroke=\"#222\" stroke-width=\"3\"/></svg></div><p class=\"choices\"><span class=\"ch kc\">A</span><span class=\"ch\">B</span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"K.MD.A.2"
+],
+"review": false,
+"ccss_label": "K.MD.A.2",
+"prompt": "Circle the longer ribbon.",
+"form_prompt": "Circle the longer ribbon.",
+"form": "as on paper",
+"kind": "choice",
+"choices": [
+"A",
+"B"
+],
+"answer": "A",
+"accept": [
+"A",
+"a"
+],
+"paper_answer": "A",
+"answer_full": "A",
+"points": 1,
+"help": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+"read_aloud": "Say: \"Circle the longer ribbon.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+"model_boxes": false,
+"answer_line": "A B",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "K_Compare_lengths_and_heights",
+"title": "Compare lengths and heights",
+"url": "/lessons/k-compare-lengths-and-heights/",
+"week": "W14",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g4nbt-four-a": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.NBT.B.6</span><span class=\"num\">1</span><span class=\"prompt\">Find 3,639 ÷ 3. Use the area model.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:440px;height:108.1px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 140\" width=\"570\" height=\"140\"><text x=\"32\" y=\"104\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"60\" y=\"58\" width=\"170\" height=\"74\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"145\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3,000</text><text x=\"145\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"230\" y=\"58\" width=\"140\" height=\"74\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"300\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">600</text><text x=\"300\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"370\" y=\"58\" width=\"110\" height=\"74\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"425\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30</text><text x=\"425\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"480\" y=\"58\" width=\"80\" height=\"74\" fill=\"#f8dfe8\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"520\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><text x=\"520\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\">3,639 ÷ 3 = <span class=\"box dstrip\" data-an=\"1213\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.NBT.B.6</span><span class=\"num\">1</span><span class=\"prompt\">Find 3,639 ÷ 3. Use the area model.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:440px;height:108.1px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 140\" width=\"570\" height=\"140\"><text x=\"32\" y=\"104\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"60\" y=\"58\" width=\"170\" height=\"74\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"145\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3,000</text><text x=\"145\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"230\" y=\"58\" width=\"140\" height=\"74\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"300\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">600</text><text x=\"300\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"370\" y=\"58\" width=\"110\" height=\"74\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"425\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30</text><text x=\"425\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"480\" y=\"58\" width=\"80\" height=\"74\" fill=\"#f8dfe8\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"520\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><text x=\"520\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\">3,639 ÷ 3 = <span class=\"box dstrip\" data-an=\"1213\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">1</span></span><span class=\"dc\"><span class=\"kd\">2</span></span><span class=\"dc\"><span class=\"kd\">1</span></span><span class=\"dc\"><span class=\"kd\">3</span></span></span></span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false,
+"ccss_label": "4.NBT.B.6",
+"prompt": "Find 3,639 ÷ 3. Use the area model.",
+"form_prompt": "Find 3,639 ÷ 3. Use the area model. 3,639 ÷ 3 = ___",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "1213",
+"accept": [
+"1213",
+"1,213"
+],
+"paper_answer": "1213",
+"answer_full": "1,213 (1,000 + 200 + 10 + 3)",
+"points": 1,
+"help": "Say: \"Find 3,639 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"3,639 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find 3,639 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"3,639 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "3,639 ÷ 3 = ___",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G4_Divide_4digit_by_1digit",
+"title": "Divide a 4-digit number by a 1-digit number",
+"url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
+"week": "W09",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g4nbt-four-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.NBT.B.6</span><span class=\"num\">1</span><span class=\"prompt\">Find 8,426 ÷ 2. Use the area model.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:440px;height:108.1px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 140\" width=\"570\" height=\"140\"><text x=\"32\" y=\"104\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"60\" y=\"58\" width=\"170\" height=\"74\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"145\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8,000</text><text x=\"145\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"230\" y=\"58\" width=\"140\" height=\"74\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"300\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">400</text><text x=\"300\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"370\" y=\"58\" width=\"110\" height=\"74\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"425\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><text x=\"425\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"480\" y=\"58\" width=\"80\" height=\"74\" fill=\"#f8dfe8\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"520\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"520\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\">8,426 ÷ 2 = <span class=\"box dstrip\" data-an=\"4213\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">4.NBT.B.6</span><span class=\"num\">1</span><span class=\"prompt\">Find 8,426 ÷ 2. Use the area model.</span></div><div class=\"vis\"><svg data-wp=\"1\" style=\"max-height:none !important;max-width:none !important;width:440px;height:108.1px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 140\" width=\"570\" height=\"140\"><text x=\"32\" y=\"104\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><rect x=\"60\" y=\"58\" width=\"170\" height=\"74\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"145\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8,000</text><text x=\"145\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"230\" y=\"58\" width=\"140\" height=\"74\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"300\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">400</text><text x=\"300\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"370\" y=\"58\" width=\"110\" height=\"74\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"425\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><text x=\"425\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text><rect x=\"480\" y=\"58\" width=\"80\" height=\"74\" fill=\"#f8dfe8\" stroke=\"#222\" stroke-width=\"2.8\"/><text x=\"520\" y=\"106\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"520\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">?</text></svg></div><p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\">8,426 ÷ 2 = <span class=\"box dstrip\" data-an=\"4213\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">4</span></span><span class=\"dc\"><span class=\"kd\">2</span></span><span class=\"dc\"><span class=\"kd\">1</span></span><span class=\"dc\"><span class=\"kd\">3</span></span></span></span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false,
+"ccss_label": "4.NBT.B.6",
+"prompt": "Find 8,426 ÷ 2. Use the area model.",
+"form_prompt": "Find 8,426 ÷ 2. Use the area model. 8,426 ÷ 2 = ___",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "4213",
+"accept": [
+"4213",
+"4,213"
+],
+"paper_answer": "4213",
+"answer_full": "4,213 (4,000 + 200 + 10 + 3)",
+"points": 1,
+"help": "Say: \"Find 8,426 ÷ 2. Use the area model.\" Point to the picture. Read the answer line: \"8,426 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Find 8,426 ÷ 2. Use the area model.\" Point to the picture. Read the answer line: \"8,426 ÷ 2 = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "8,426 ÷ 2 = ___",
+"scoring": "auto",
+"picture": true,
+"image": null,
+"source_lesson": {
+"id": "G4_Divide_4digit_by_1digit",
+"title": "Divide a 4-digit number by a 1-digit number",
+"url": "/lessons/g4-divide-a-4-digit-number-by-a-1-digit-number/",
+"week": "W09",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g3oa-n-a": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.D.8</span><span class=\"num\">1</span><span class=\"prompt\">Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.</span></div><p class=\"ans frame\" style=\"font-size:9.48mm\"><span class=\"u nu\">4 × 6 + 5 = n</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\">n = <span class=\"box dstrip\" data-an=\"29\" data-nd=\"2\" style=\"height:9.60mm;width:19.20mm;--dsq:9.60mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.D.8</span><span class=\"num\">1</span><span class=\"prompt\">Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.</span></div><p class=\"ans frame\" style=\"font-size:9.48mm\"><span class=\"u nu\">4 × 6 + 5 = n</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\">n = <span class=\"box dstrip\" data-an=\"29\" data-nd=\"2\" style=\"height:9.60mm;width:19.20mm;--dsq:9.60mm\"><span class=\"dc\"><span class=\"kd\">2</span></span><span class=\"dc\"><span class=\"kd\">9</span></span></span></span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"3.OA.D.8"
+],
+"review": false,
+"ccss_label": "3.OA.D.8",
+"prompt": "Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.",
+"form_prompt": "Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n. 4 × 6 + 5 = n. n = ___",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "29",
+"accept": [
+"29"
+],
+"paper_answer": "29",
+"answer_full": "4 × 6 = 24. 24 + 5 = 29. n = 29",
+"points": 1,
+"help": "Say: \"Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.\" Read the answer line: \"4 × 6 + 5 = n. n = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Kim has 4 boxes of 6 pens and 5 more pens. How many pens in all? Find n.\" Read the answer line: \"4 × 6 + 5 = n. n = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "4 × 6 + 5 = n. n = ___",
+"scoring": "auto",
+"picture": false,
+"image": null,
+"source_lesson": {
+"id": "G3_Two_step_word_problems_with_the_four_operations",
+"title": "Two-step word problems with the four operations",
+"url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+"week": "W15",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
+},
+"g3oa-n-b": {
+"student": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.D.8</span><span class=\"num\">1</span><span class=\"prompt\">Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.</span></div><p class=\"ans frame\" style=\"font-size:9.48mm\"><span class=\"u nu\">3 × 8 + 4 = n</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\">n = <span class=\"box dstrip\" data-an=\"28\" data-nd=\"2\" style=\"height:9.60mm;width:19.20mm;--dsq:9.60mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span></p></div>",
+"key": "<div data-q=\"youdo-0\" class=\"cell full youdo\"><div class=\"qh\"><span class=\"ccss qc\">3.OA.D.8</span><span class=\"num\">1</span><span class=\"prompt\">Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.</span></div><p class=\"ans frame\" style=\"font-size:9.48mm\"><span class=\"u nu\">3 × 8 + 4 = n</span><span style=\"display:inline-block;width:1.6em\"></span><span class=\"u nu\">n = <span class=\"box dstrip\" data-an=\"28\" data-nd=\"2\" style=\"height:9.60mm;width:19.20mm;--dsq:9.60mm\"><span class=\"dc\"><span class=\"kd\">2</span></span><span class=\"dc\"><span class=\"kd\">8</span></span></span></span></p></div>",
+"item": {
+"id": "ZZ",
+"n": 1,
+"ccss": [
+"3.OA.D.8"
+],
+"review": false,
+"ccss_label": "3.OA.D.8",
+"prompt": "Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.",
+"form_prompt": "Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n. 3 × 8 + 4 = n. n = ___",
+"form": "as on paper",
+"kind": "number",
+"choices": [],
+"answer": "28",
+"accept": [
+"28"
+],
+"paper_answer": "28",
+"answer_full": "3 × 8 = 24. 24 + 4 = 28. n = 28",
+"points": 1,
+"help": "Say: \"Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.\" Read the answer line: \"3 × 8 + 4 = n. n = blank\". Do not read out numbers that are only in the picture.",
+"read_aloud": "Say: \"Ali has 3 bags of 8 dates and 4 more dates. How many dates in all? Find n.\" Read the answer line: \"3 × 8 + 4 = n. n = blank\". Do not read out numbers that are only in the picture.",
+"model_boxes": false,
+"answer_line": "3 × 8 + 4 = n. n = ___",
+"scoring": "auto",
+"picture": false,
+"image": null,
+"source_lesson": {
+"id": "G3_Two_step_word_problems_with_the_four_operations",
+"title": "Two-step word problems with the four operations",
+"url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+"week": "W15",
+"problem": "New question",
+"helper": ""
+},
+"how": "written for this assessment",
+"numbers_changed": {}
+}
 }
 },
 "places": [
@@ -21725,17 +22465,17 @@
 {
 "dir": "g4-multiplication-and-division-b",
 "form": "priority-post",
-"n": "1",
+"n": "3",
 "was": "c2454ae46002",
 "q": "b45-g4-area1",
-"at": "1",
+"at": "3",
 "fit": [
-1,
-1
+0.66,
+0.8
 ],
 "kfit": [
-1,
-1
+0.6,
+0.75
 ],
 "week": "W09",
 "pacings": [
@@ -21749,17 +22489,17 @@
 {
 "dir": "g4-multiplication-and-division-b",
 "form": "priority-post",
-"n": "2",
+"n": "4",
 "was": "a4b2ae6b3777",
 "q": "b45-g4-area2",
-"at": "2",
+"at": "4",
 "fit": [
-1,
-1
+0.66,
+0.8
 ],
 "kfit": [
-1,
-1
+0.6,
+0.75
 ],
 "week": "W09",
 "pacings": [
@@ -23138,6 +23878,440 @@
 "E"
 ],
 "old": "the same question as on the Before form (25 Dec)",
+"refit": true
+},
+{
+"dir": "g3-fractions",
+"form": "priority-post",
+"n": "5",
+"was": "b9b632b3fa90",
+"q": "u27-g3-split",
+"at": "5",
+"fit": [
+0.66,
+0.8
+],
+"kfit": [
+0.66,
+0.8
+],
+"week": "W18",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)",
+"refit": true
+},
+{
+"dir": "g3-fractions",
+"form": "standard-post",
+"n": "5",
+"was": "b9b632b3fa90",
+"q": "u27-g3-split",
+"at": "5",
+"fit": [
+0.66,
+0.8
+],
+"kfit": [
+0.66,
+0.8
+],
+"week": "W18",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)"
+},
+{
+"dir": "g3-fractions",
+"form": "essential-post",
+"n": "3",
+"was": "b9b632b3fa90",
+"q": "u27-g3-split",
+"at": "3",
+"fit": [
+0.66,
+0.8
+],
+"kfit": [
+0.66,
+0.8
+],
+"week": "W18",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)"
+},
+{
+"dir": "g5-fractions-a",
+"form": "priority-post",
+"n": "2",
+"was": "572e7c46ba0f",
+"q": "u27-g5-mixed",
+"at": "2",
+"fit": [
+1.0,
+1.0
+],
+"kfit": [
+1.0,
+1.0
+],
+"week": "W11",
+"pacings": null,
+"old": "the same question as on Version A (27 Dec)",
+"refit": true
+},
+{
+"dir": "g5-fractions-a",
+"form": "priority-pre",
+"n": "6",
+"was": "4b29a171c0e7",
+"q": "u27-g5-part1",
+"at": "6",
+"fit": [
+1.0,
+1.0
+],
+"kfit": [
+1.0,
+1.0
+],
+"week": "W00",
+"pacings": null,
+"old": "Part 1 stays the same on the 3 pacings (27 Dec)",
+"refit": true
+},
+{
+"dir": "domain-g3-md",
+"form": "pre",
+"n": "10",
+"was": "4831eb7294f3",
+"q": "g3md-volume-a",
+"at": "10",
+"week": "W24",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g3-md",
+"form": "post",
+"n": "10",
+"was": "60d036862a61",
+"q": "g3md-volume-b",
+"at": "10",
+"week": "W24",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g5-nf",
+"form": "pre",
+"n": "5",
+"was": "3b48969321ca",
+"q": "g5nf-scale-a",
+"at": "5",
+"week": "W13",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g5-nf",
+"form": "post",
+"n": "5",
+"was": "160e094a3b10",
+"q": "g5nf-scale-b",
+"at": "5",
+"week": "W13",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g5-nf",
+"form": "pre",
+"n": "12",
+"was": "39171e799754",
+"q": "g5nf-share-a",
+"at": "12",
+"week": "W15",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g5-nf",
+"form": "post",
+"n": "12",
+"was": "d8c9f489173b",
+"q": "g5nf-share-b",
+"at": "12",
+"week": "W15",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g1-oa",
+"form": "pre",
+"n": "12",
+"was": "47609d2cc5ac",
+"q": "g1oa-more-a",
+"at": "12",
+"week": "W23",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g1-oa",
+"form": "post",
+"n": "12",
+"was": "f54b12263a9a",
+"q": "g1oa-more-b",
+"at": "12",
+"week": "W23",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-k-md",
+"form": "pre",
+"n": "5",
+"was": "2d7567406f6f",
+"q": "kmd-length-a",
+"at": "5",
+"week": "W14",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-k-md",
+"form": "post",
+"n": "5",
+"was": "bcfa4f2095fa",
+"q": "kmd-length-b",
+"at": "5",
+"week": "W14",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g4-nbt",
+"form": "pre",
+"n": "11",
+"was": "9e4ea88971b4",
+"q": "g4nbt-four-a",
+"at": "11",
+"week": "W09",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g4-nbt",
+"form": "post",
+"n": "11",
+"was": "52e1eb7ba0d7",
+"q": "g4nbt-four-b",
+"at": "11",
+"week": "W09",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g3-oa",
+"form": "pre",
+"n": "13",
+"was": "9c058d8e7672",
+"q": "g3oa-n-a",
+"at": "13",
+"week": "W15",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
+"refit": true
+},
+{
+"dir": "domain-g3-oa",
+"form": "post",
+"n": "13",
+"was": "a0e13f686266",
+"q": "g3oa-n-b",
+"at": "13",
+"week": "W15",
+"pacings": [
+"S",
+"P",
+"E"
+],
+"old": "one part of the standard was not asked (27 Dec, audit #32)",
+"fit": [
+1,
+1
+],
+"kfit": [
+1,
+1
+],
 "refit": true
 }
 ]

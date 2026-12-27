@@ -81,6 +81,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "3": "4 and how many more make 6?"},
   "goal": "We find: 2 plates that make 6.",
   "steps": [
    "Say the whole: 6.",
@@ -108,6 +109,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "3": "5 and what make 9?"},
   "goal": "We find: 2 plates that make 9.",
   "steps": [
    "Say the whole: 9.",
@@ -135,6 +137,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "Which plate goes with 6 to make 8?"},
   "goal": "We find: 2 plates that make 8.",
   "steps": [
    "Say the whole: 8.",
@@ -162,6 +165,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "3 and how many more make 5?"},
   "goal": "We find: 2 plates that make 5.",
   "steps": [
    "Say the whole: 5.",
@@ -189,6 +193,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "3": "Which plate goes with 4 to make 6?"},
   "goal": "We find: 2 plates that make 6.",
   "steps": [
    "Say the whole: 6.",
@@ -216,6 +221,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "5 and what make 8?"},
   "boxes": ["5", "3"],
   "goal": "We find: 2 plates that make 8.",
   "steps": [
@@ -244,6 +250,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "4 and how many more make 7?"},
   "goal": "We find: 2 plates that make 7.",
   "steps": [
    "Say the whole: 7.",
@@ -271,6 +278,7 @@
   }
  },
  "youdo-4": {
+  "asks": {"n": 4, "3": "7 and what make 10?"},
   "goal": "We find: 2 plates that make 10.",
   "steps": [
    "Say the whole: 10.",
@@ -495,6 +503,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 3, "2": "4 and how many more make 8?"},
   "goal": "We find: 2 parts that make 8.",
   "steps": [
    "Draw 4 dots on this side.",
@@ -521,20 +530,18 @@
   "note": "Other answers are right too: any 2 parts that make 8, such as 5 and 3 or 6 and 2."
  },
  "youdo-6": {
-  "goal": "We find: all the answers that work.",
+  "goal": "We find: an answer that works.",
   "steps": [
-   "2 and 3 make 5. Circle 5.",
-   "2 and 5 make 7. Circle 7.",
-   "3 and 5 make 8. Circle 8.",
-   "So the wholes are 5, 7 and 8."
+   "Circle the plate with 2 and the plate with 3.",
+   "Count all the dots on them: 1, 2, 3, 4, 5.",
+   "So 2 and 3 make 5."
   ],
-  "why": "New parts make a new whole.",
+  "why": "The whole is all the dots in the 2 parts.",
   "say": [
-   "Pick 2 plates. Count the whole.",
-   "Then change a plate.",
-   "The wholes are 5, 7 and 8."
+   "2 and 3 make 5.",
+   "2 and 3 make 5."
   ],
-  "answer": "The wholes are 5, 7 and 8. There are 3 wholes. Use just 2 plates each time.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 106.14285714285714, 177, 62, 62, "r"], ["ring", 289.0, 177, 62, 62, "r"], ["ring", 380.42857142857144, 177, 62, 62, "r"]]}]}
+  "answer": "2 and 3 make 5. 2 and 5 make 7. 3 and 5 make 8.",
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["oval", 26, 2, 168, 168, "r"], ["oval", 236, 2, 168, 168, "r"]]}, {"k": "own", "marks": [["oval", 26, 2, 168, 168, "r"], ["oval", 236, 2, 168, 168, "r"], ["paint", "M62 53.3a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["t", 79, 53.3, "1", "k", 26], ["paint", "M124.1 117.2a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["t", 141.1, 117.2, "2", "k", 26], ["paint", "M266.2 53.3a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["t", 283.2, 53.3, "3", "k", 26], ["paint", "M303.4 85.2a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["t", 320.4, 85.2, "4", "k", 26], ["paint", "M340.7 117.2a17 17 0 1 0 34 0a17 17 0 1 0 -34 0z", "y"], ["t", 357.7, 117.2, "5", "k", 26]]}, {"k": "own", "marks": [["oval", 26, 2, 168, 168, "r"], ["oval", 236, 2, 168, 168, "r"], ["ring", 75.66666666666667, 181, 62, 62, "r"]]}]}
  }
 }

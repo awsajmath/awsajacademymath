@@ -377,7 +377,7 @@
   function placeOf(j) {   // the calendar place of item j (a lesson on the grade level pathway), or null
     const W = window.AwsajWhen; if (!SEQ || SEQ.kind !== 'grade' || !W || !SEQ.items[j]) return null;
     const x = SEQ.items[j].it; if (x.k !== 'l' || !x.g) return null;
-    return W.lessonAt(slugOf(lessonOf(x)[0]), x.g, W.paceFor(x.g));
+    return W.lessonAt(slugOf(lessonOf(x)[0]), x.g, W.paceFor(x.g), x.y === 'Review' ? x.w : '');
   }
   // where this lesson is, in words (the one-top-bar layout: "Back to Grade 3 · Week 15", the kicker, the Unit button)
   function where() {

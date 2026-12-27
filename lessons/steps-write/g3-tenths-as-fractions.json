@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 3, "1": "Count on 25 and 10 from 50. Where do we stop?"},
   "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",
   "steps": [
    "Start with the biggest coin: 50 dh.",
@@ -49,6 +50,7 @@
   "fill": ["3", "10"]
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How many tenths are shaded? How many are not shaded?"},
   "goal": "We find: the shaded and not shaded fractions.",
   "steps": [
    "The bar has 10 equal parts: each part is 1 tenth.",
@@ -65,6 +67,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "We count in tenths. What changes and what stays the same?"},
   "goal": "We find: the missing tenths on the number line.",
   "steps": [
    "0 to 1 has 10 equal intervals. Each interval is 1 tenth.",
@@ -82,6 +85,7 @@
   "note": "The number line is only in the picture; the boxes are taken from the guide and key."
  },
  "wedo-0": {
+  "asks": {"n": 5, "1": "Picture A has 10 parts. Are the parts equal?"},
   "goal": "We decide: which pictures show tenths?",
   "steps": [
    "Tenths need 10 parts and equal parts.",
@@ -134,6 +138,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What do we call 1 of 10 equal parts?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "1 whole is split into 10 equal parts.",
@@ -183,6 +188,7 @@
   "fill": ["3/10"]
  },
  "youdo-0": {
+  "asks": {"n": 4, "2": "Which number goes on the bottom of the fraction?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "The bar has 10 equal parts: each part is 1 tenth.",
@@ -215,6 +221,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "What does the top number 3 tell us?"},
   "goal": "We find: how to color 3/10 of the bar.",
   "steps": [
    "The bar has 10 equal parts: each part is 1 tenth.",
@@ -230,6 +237,7 @@
   "answer": "Color any 3 of the 10 parts."
  },
  "youdo-3": {
+  "asks": {"n": 4, "1": "The top number goes up. What happens to the bottom number?"},
   "goal": "We find: the missing tenths.",
   "steps": [
    "Count in tenths: the top number goes up by 1.",
@@ -285,6 +293,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["Ali ?/10 Sara ?/10"]}]], "write": [{"k": "eq", "rows": ["Ali ?/10 Sara ?/10"]}, {"k": "eq", "rows": ["Ali ?/10 Sara ?/10"]}, {"k": "eq", "rows": ["Ali 2/10 Sara 5/10"]}, {"k": "eq", "rows": ["Ali 2/10 Sara 5/10", "Ali 6/10 Sara 1/10"]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What fraction is shaded? What fraction is not shaded?"},
   "goal": "We find: the shaded and not shaded fractions.",
   "steps": [
    "The bar has 10 equal parts: each part is 1 tenth.",
@@ -307,6 +316,7 @@
   "keep": [[{"k": "bar", "rows": [{"n": [10, 1, ["", "", "", "", "", "", "", "", "", ""], "y"], "shade": 7}]}, {"k": "eq", "rows": ["10 equal parts → each part is 1/10"], "size": 30}], [{"k": "bar", "rows": [{"n": [10, 1, ["1", "2", "3", "4", "5", "6", "7", "", "", ""], "y"], "shade": 7}]}, {"k": "eq", "rows": ["shaded = ?/10"]}], [{"k": "bar", "rows": [{"n": [10, 1, ["1", "2", "3", "4", "5", "6", "7", "1", "2", "3"], "y"], "shade": 7}]}, {"k": "eq", "rows": ["shaded = 7/10", "not shaded = ?/10"]}], [{"k": "bar", "rows": [{"n": [10, 1, ["1", "2", "3", "4", "5", "6", "7", "1", "2", "3"], "y"], "shade": 7}]}, {"k": "eq", "rows": ["shaded = 7/10", "not shaded = 3/10"]}]]
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How much is each jump?"},
   "goal": "We find: the fraction at each arrow.",
   "steps": [
    "The line goes from 0 to 1 in 10 equal jumps.",
@@ -345,6 +355,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Which picture has 10 parts that are not equal?"},
   "goal": "We decide: which pictures show 4/10?",
   "steps": [
    "4/10 needs 10 equal parts with 4 shaded.",
@@ -391,9 +402,10 @@
    "red 5/10 blue 3/10 green 2/10"
   ],
   "answer": "Red 5/10 blue 3/10 green 2/10. The numerators add to 10. All 3 are different.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ?/10 blue ?/10 green ?/10"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["red ?/10 blue ?/10 green ?/10"]}], [{"k": "own"}, {"k": "eq", "rows": ["red 5/10 blue 3/10 green ?/10"]}], {"k": "own"}, [{"k": "own", "marks": [["paint", "M7.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M70.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M133.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M197.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M260.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M323.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M386.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M449.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M513.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"], ["paint", "M576.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"]]}, {"k": "eq", "rows": ["red 5/10 blue 3/10 green 2/10"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["red ?/10 blue ?/10 green ?/10"]}]]], "write": [[{"k": "own", "marks": [["t", 35.5, 35, "1", "k", 34], ["t", 98.7, 35, "2", "k", 34], ["t", 161.9, 35, "3", "k", 34], ["t", 225.1, 35, "4", "k", 34], ["t", 288.3, 35, "5", "k", 34], ["t", 351.5, 35, "6", "k", 34], ["t", 414.7, 35, "7", "k", 34], ["t", 477.9, 35, "8", "k", 34], ["t", 541.1, 35, "9", "k", 34], ["t", 604.3, 35, "10", "k", 34]]}, {"k": "eq", "rows": ["red ?/10 blue ?/10 green ?/10"]}], [{"k": "own", "marks": [["paint", "M7.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M70.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M133.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M197.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M260.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M323.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M386.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M449.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"]]}, {"k": "eq", "rows": ["red 5/10 blue 3/10 green ?/10"]}], [{"k": "own", "marks": [["paint", "M7.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M70.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M133.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M197.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M260.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M323.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M386.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M449.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M513.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"], ["paint", "M576.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"]]}, {"k": "eq", "rows": ["red 5/10 blue 3/10 green ?/10"]}], [{"k": "own", "marks": [["paint", "M7.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M70.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M133.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M197.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M260.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "r"], ["paint", "M323.5 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M386.7 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M449.9 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "b"], ["paint", "M513.1 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"], ["paint", "M576.3 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0z", "g"]]}, {"k": "eq", "rows": ["red 5/10 blue 3/10 green 2/10"]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "3": "How many tenths come next? How many wholes is that?"},
   "goal": "We find: what comes next when we count in tenths.",
   "steps": [
    "Count in tenths: the top number goes up by 1.",
@@ -426,6 +438,7 @@
   "fill": ["1", "10/10", "1"]
  },
  "warm-1": {
+  "asks": {"n": 4, "1": "Which hour has the short hand gone past?"},
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
@@ -483,6 +496,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "How many parts are shaded? Is that the numerator or denominator?"},
   "goal": "We find: the fraction that is shaded.",
   "steps": [
    "Count all the equal parts: 8. This is the denominator.",

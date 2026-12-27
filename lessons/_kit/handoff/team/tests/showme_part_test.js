@@ -3,6 +3,7 @@
 // Checks: opens with Show me, 2 to 6 steps, every sum on every step is right, the blue answer only on the last step (the fact
 // family finds its missing number first), nothing out of the picture or the step card, the steps move, and stopping a motion
 // leaves the picture that is drawn without motion.
+require('./teacher_view.js');
 require('./tools_ready.js');
 const { chromium } = require('playwright');
 const ROWS = require('./showme_part_rows.json');

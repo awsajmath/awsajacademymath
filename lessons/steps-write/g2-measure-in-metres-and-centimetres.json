@@ -14,6 +14,7 @@
   "answer": "1 m = 100 cm."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Which is greater: 100 cm or 1 cm?"},
   "goal": "We decide: which is longer: 1 m or 1 cm?",
   "steps": [
    "1 m = 100 cm.",
@@ -44,6 +45,7 @@
   "answer": "36 + 25 = 61."
  },
  "warm-0": {
+  "asks": {"n": 5, "1": "Is the short hand on 9 or past 9?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way around: half past.",
@@ -61,6 +63,7 @@
   "answer": "The time is half past 9. Circle half past 9."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "How many jumps of 1 cm did we make?"},
   "goal": "We find: how long the purple line is in cm.",
   "steps": [
    "One end of the purple line is lined up with 0.",
@@ -214,7 +217,7 @@
    "from 2 cm to 11 cm"
   ],
   "answer": "From 2 cm to 11 cm · from 6 cm to 15 cm. It can start at 1, 2, 3, 4, 5 or 6.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M110.27 26h343.2v26h-343.2z", "g"], ["t", 281.8666666666667, 8, "from 2 cm to 11 cm", "k", 23], ["paint", "M262.8 88h343.2v26h-343.2z", "b"], ["t", 434.4, 70, "from 6 cm to 15 cm", "k", 23]]}, {"k": "eq", "rows": ["from 2 cm to 11 cm", "from 6 cm to 15 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}]]], "write": [[{"k": "own", "marks": [["dot", 110, 132.7, "r"], ["ring", 87, 152.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}], [{"k": "own", "marks": [["ring", 87, 152.3, 46.2, 35.5], ["t", 147.3, 100.8, "1", "k", 30], ["t", 186.4, 100.8, "2", "k", 30], ["t", 223.7, 100.8, "3", "k", 30], ["t", 262.7, 100.8, "4", "k", 30], ["t", 300, 100.8, "5", "k", 30], ["t", 339.1, 100.8, "6", "k", 30], ["t", 376.4, 100.8, "7", "k", 30], ["t", 415.4, 100.8, "8", "k", 30], ["t", 452.7, 100.8, "9", "k", 30]]}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}], [{"k": "own", "marks": [["ring", 431.4, 152.3, 46.2, 35.5]]}, {"k": "eq", "rows": ["from 2 cm to ? cm"]}], [{"k": "own", "marks": [["paint", "M110 26h344v26h-344z", "g"], ["t", 282, 39.5, "from 2 cm to 11 cm", "k", 21], ["paint", "M262 88h344v26h-344z", "b"], ["t", 434, 101.5, "from 6 cm to 15 cm", "k", 21]]}, {"k": "eq", "rows": ["from 2 cm to 11 cm", "from 6 cm to 15 cm"]}]]}
  },
  "warm-3": {
   "goal": "We find: 54 − 27.",
@@ -258,6 +261,7 @@
   "fill": ["26"]
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "How many cm past 1 m is the red line?"},
   "goal": "We find: the height of the bookcase.",
   "steps": [
    "The bookcase is taller than 1 m.",
@@ -294,6 +298,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "How do we count the part above 1 m?"},
   "goal": "We find: the height of the plant.",
   "steps": [
    "The plant is taller than 1 m.",
@@ -325,6 +330,7 @@
   "fill": ["30"]
  },
  "youdo-4": {
+  "asks": {"n": 4, "2": "Where do we stop counting?"},
   "goal": "We find: the height of the door.",
   "steps": [
    "The door is taller than 1 m.",
@@ -356,6 +362,7 @@
   "fill": ["90"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "The line starts at 0. Where does it end?"},
   "goal": "We find: where a line 9 cm long ends.",
   "steps": [
    "Put the pencil on the dot at 0.",
@@ -392,6 +399,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "Where do we make a mark for 12 cm?"},
   "goal": "We find: where a line 12 cm long ends.",
   "steps": [
    "Put the pencil on the dot at 0.",
@@ -464,6 +472,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "What thing in class is longer than 1 m?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Find a small thing: an eraser.",
@@ -480,6 +489,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["eraser: ? cm"]}]], "write": [{"k": "eq", "rows": ["eraser: ? cm"]}, {"k": "eq", "rows": ["eraser: 5 cm"]}, {"k": "eq", "rows": ["eraser: 5 cm"]}, {"k": "eq", "rows": ["eraser: 5 cm", "board: 1 m and 80 cm"]}]}
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Is it easy to measure a door with a ruler?"},
   "goal": "We decide: which tool do we use to measure the door?",
   "steps": [
    "A door is about 2 m tall.",
@@ -510,6 +520,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Is a 15 cm ruler long enough for a bookcase?"},
   "goal": "We decide: which tool do we use to measure the bookcase?",
   "steps": [
    "The ruler is only 15 cm long.",
@@ -540,6 +551,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "How many cm past 1 m is the red line?"},
   "goal": "We find: the height of the plant with its pot.",
   "steps": [
    "The plant is taller than 1 m.",

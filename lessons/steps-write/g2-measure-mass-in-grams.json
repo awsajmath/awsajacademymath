@@ -45,6 +45,7 @@
   "answer": "50 ÷ 5 = 10 g. The mass is 30 g."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "5 equal steps make 50 g. How much is 1 step?"},
   "goal": "We find: what 1 interval is worth, then the mass.",
   "steps": [
    "Find 2 labeled marks: 0 and 50 g. There are 5 small steps between them.",
@@ -141,6 +142,7 @@
   "answer": "800 g"
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "5 steps make 50 g. How much is each step?"},
   "goal": "We find: the mass on the scale.",
   "steps": [
    "Find 2 labeled marks: 150 g and 200 g. There are 5 small steps between them.",
@@ -241,6 +243,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["90 g + 140 g = ? g"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["90 g + 140 g = ? g"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["90 g + 140 g = 230 g", "90 g + 160 g = 250 g", "140 g + 160 g = 300 g"]}]]}
  },
  "pre-0": {
+  "asks": {"n": 4, "1": "10 steps make 100. How much is each step?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "Find 2 labeled marks: 0 and 100. There are 10 small steps between them.",
@@ -304,6 +307,7 @@
   "answer": "The missing numbers are 250 and 300."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "Is an apple heavier or lighter than 2,000 g?"},
   "goal": "We find: the best estimate for the mass of an apple.",
   "steps": [
    "2 g is 2 paper clips. An apple is much heavier.",
@@ -406,7 +410,7 @@
    "220 g, 230 g or 240 g."
   ],
   "answer": "210 g, 220 g, 230 g and 240 g.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The mass could be ? g."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The mass could be ? g."]}], [{"k": "own"}, {"k": "eq", "rows": ["The mass could be ? g."]}], [{"k": "own"}, {"k": "eq", "rows": ["The mass could be ? g."]}], [{"k": "own", "marks": [["paint", "M388.14 339.58a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M370.3 347.97a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M351.54 354.07a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M332.18 357.76a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"]]}, {"k": "eq", "rows": ["The mass could be ? g."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The mass could be ? g."]}]]], "write": [[{"k": "own", "marks": [["ring", 354.2, 275.2, 56.8, 32], ["ring", 292, 296.5, 56.8, 32]]}, {"k": "eq", "rows": ["The mass could be ? g."]}], [{"k": "own", "marks": [["arrow", 522.8, 348, 412.8, 335.5, "o"], ["t", 563.7, 348, "10 g", "k", 30]]}, {"k": "eq", "rows": ["The mass could be ? g."]}], [{"k": "own", "marks": [["paint", "M388.14 339.58a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M370.3 347.97a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M351.54 354.07a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M332.18 357.76a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"]]}, {"k": "eq", "rows": ["The mass could be ? g."]}], [{"k": "own", "marks": [["paint", "M388.14 339.58a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M370.3 347.97a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M351.54 354.07a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"], ["paint", "M332.18 357.76a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0z", "r"]]}, {"k": "eq", "rows": ["The mass could be ? g."]}]]}
  },
  "youdo-5": {
   "goal": "We decide: is the mass 700 g?",

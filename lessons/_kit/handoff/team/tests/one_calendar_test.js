@@ -5,6 +5,7 @@
 // following the Grade 3 calendar). The day is pretended to be Sun 3 Jan 2027 (window.AWSAJ_TODAY).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/one_calendar_test.js PORT
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8841), BASE = `http://127.0.0.1:${PORT}/`;
@@ -125,7 +126,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   ok(PL.k === 'Week 15 · lesson 38 of 40', 'player header: ' + PL.k);
   ok(PL.u === 'Operations and Algebra · lesson 2 of 4', 'player unit bar: ' + PL.u);
   await p.evaluate(() => window.AwsajEndLesson && AwsajEndLesson.open(true)); await p.waitForSelector('#flEnd .fe-meta', { timeout: 10000 });
-  const EC = await p.evaluate(() => ({ meta: document.querySelector('#flEnd .fe-meta').textContent, nl: (document.querySelector('#flEnd .fe-t.nl small') || {}).textContent,
+  const EC = await p.evaluate(() => ({ meta: document.querySelector('#flEnd .fe-meta').textContent, nl: (document.querySelector('#flEnd .fe-next small') || {}).textContent,
     ua: (document.querySelector('#flEnd .fe-t.ua') || {}).textContent || '', req: document.querySelectorAll('#flEnd .fe-t.ua [data-aw-req]').length, where: !!document.querySelector('#flEnd .fe-t.ua [data-aw-where]') }));
   ok(EC.meta.indexOf('Grade 3 · ' + LINE) === 0, 'End card: "Grade 3 · ' + LINE + '": ' + EC.meta);
   ok(/Week 15 · lesson 39 of 40/.test(EC.nl || ''), 'End card next lesson: ' + EC.nl);

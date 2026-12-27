@@ -6,6 +6,7 @@
 // carries it in the URL; the chip and its panel never overlap the slide card at 1366 x 768 and 1920 x 1080; 44 px
 // targets, AA contrast, no sound, no em dashes.
 //   node lessons/_kit/handoff/team/tests/station_timer_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

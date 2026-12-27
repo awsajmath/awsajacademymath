@@ -15,6 +15,7 @@
   "answer": "The next number is 30."
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "What do we call a shape with 5 sides?"},
   "goal": "We find: how many sides it has and its name.",
   "steps": [
    "Put a dot at one corner to start.",
@@ -43,6 +44,7 @@
     ["So write how many sides. Then write the name.", [{"k": "own", "marks": [["line", 31.1, 18, 161.8, 37.6, "r"], ["line", 161.8, 37.6, 188, 122.6, "r"], ["line", 188, 122.6, 83.4, 161.8, "r"], ["line", 83.4, 161.8, 18, 103, "r"], ["line", 18, 103, 31.1, 18, "r"], ["dot", 31.1, 18, "g"]], "h": 230}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["?", "?"]]}]]]}
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "What do we call a shape with 6 sides?"},
   "boxes": ["6", "hexagon"],
   "goal": "We decide: is Khadija right that it is a square?",
   "steps": [
@@ -62,6 +64,7 @@
   "answer": "No, it is not a square: it has 6 sides, so it is a hexagon."
  },
  "ido-0": {
+  "asks": {"n": 6, "4": "How many sides does the hexagon have?"},
   "goal": "We find: the number of sides of each shape.",
   "steps": [
    "Start at the dot. Trace and count each side.",
@@ -112,6 +115,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "We go around the shape. When do we stop counting?"},
   "goal": "We find: how many sides this shape has.",
   "steps": [
    "Put a dot at one corner.",
@@ -129,6 +133,7 @@
   "answer": "This shape has 6 sides."
  },
  "wedo-0": {
+  "asks": {"n": 6, "4": "How many marks are on the shape?"},
   "goal": "We find: how many sides this shape has.",
   "steps": [
    "Put a dot at one corner.",
@@ -147,6 +152,7 @@
   "answer": "This shape has 6 sides."
  },
  "wedo-1": {
+  "asks": {"n": 6, "4": "We are back at the dot. How many marks are there?"},
   "goal": "We find: how many sides this shape has.",
   "steps": [
    "Put a dot at one corner.",
@@ -165,6 +171,7 @@
   "answer": "This shape has 12 sides."
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "How many sides does a pentagon have? Is it 6?"},
   "goal": "We decide: is Majid right that it is a pentagon?",
   "steps": [
    "Look at Majid's orange marks.",
@@ -183,6 +190,7 @@
   "answer": "No, Majid is not right: it has 6 sides."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "How many sides does a square have? Is it 5?"},
   "goal": "We decide: is Khadija right that it is a square?",
   "steps": [
    "Put a dot at one corner.",
@@ -201,6 +209,7 @@
   "answer": "No, it is not a square: it has 5 sides, so it is a pentagon."
  },
  "youdo-0": {
+  "asks": {"n": 12, "11": "Which has more sides: the pentagon or the triangle?"},
   "goal": "We find: the number of sides of each shape.",
   "steps": [
    "Put a dot on one corner of the pentagon.",
@@ -293,6 +302,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How many sides does a triangle have? Is it 4?"},
   "goal": "We decide: is Amal right that it is a triangle?",
   "steps": [
    "Put a dot at one corner.",
@@ -309,6 +319,7 @@
   "answer": "No, Amal is not right: it has 4 sides, and a triangle has 3."
  },
  "youdo-4": {
+  "asks": {"n": 6, "2": "How many sides does the arrow have?"},
   "goal": "We find: the shapes with 4 sides.",
   "steps": [
    "Mark and count the sides of each shape.",
@@ -327,6 +338,7 @@
   "answer": "B, C and F have 4 sides."
  },
  "youdo-5": {
+  "asks": {"n": 6, "4": "Do any of the other shapes have 6 sides?"},
   "goal": "We find: the shapes with 6 sides.",
   "steps": [
    "Mark and count the sides of each shape.",
@@ -345,6 +357,7 @@
   "answer": "A, C and D have 6 sides."
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "A triangle has 3 sides. What is 2 more?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a triangle: 3 sides.",
@@ -359,7 +372,7 @@
    "3 sides and 5 sides"
   ],
   "answer": "3 sides and 5 sides. 4 and 6, or 5 and 7, also work. Use straight sides.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 sides and ? sides"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["3 sides and ? sides"]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28], ["paint", "M483 21L553.38 72.13L526.5 154.87L439.5 154.87L412.62 72.13z", "b"], ["t", 483.0, 203, "5 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and 5 sides"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["3 sides and ? sides"]}]]], "write": [[{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and ? sides"]}], [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and ? sides"]}], [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28], ["paint", "M483 21L553.38 72.13L526.5 154.87L439.5 154.87L412.62 72.13z", "b"], ["t", 483.0, 203, "5 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and ? sides"]}], [{"k": "own", "marks": [["paint", "M157 35L221.09 146L92.91 146z", "y"], ["t", 157.0, 203, "3 sides", "k", 28], ["paint", "M483 21L553.38 72.13L526.5 154.87L439.5 154.87L412.62 72.13z", "b"], ["t", 483.0, 203, "5 sides", "k", 28]]}, {"k": "eq", "rows": ["3 sides and 5 sides"]}]]}
  },
  "youdo-7": {
   "boxes": ["5", "5", "5"],
@@ -453,6 +466,7 @@
   "fill": ["70"]
  },
  "pre-2": {
+  "asks": {"n": 4, "2": "We are at 6. How do we count the other sticks?"},
   "goal": "We find: how many sticks?",
   "steps": [
    "Touch each stick once.",
@@ -469,6 +483,7 @@
   "answer": "There are 9 sticks."
  },
  "warm-2": {
+  "asks": {"n": 3, "1": "Which is less: 3 tens or 5 tens?"},
   "goal": "We find: the greater number, 35 or 53.",
   "steps": [
    "Compare the tens: 3 and 5.",
@@ -484,6 +499,7 @@
   "answer": "53 is the greater number."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Does this shape have any straight sides?"},
   "goal": "We find: the name of the shape.",
   "steps": [
    "Trace the edge. It is curved all the way around.",
@@ -507,6 +523,7 @@
   }
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Which line bends away from the ruler?"},
   "goal": "We find: the curved line.",
   "steps": [
    "A straight line stays on the ruler.",
@@ -530,6 +547,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "How many sides does a rectangle have?"},
   "boxes": ["5", "pentagon"],
   "goal": "We decide: is Yousef right that it is a rectangle?",
   "steps": [

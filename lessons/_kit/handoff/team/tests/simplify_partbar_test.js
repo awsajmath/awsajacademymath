@@ -3,6 +3,7 @@
 // ringed, "slide k of n"), pill Assessment (Today only; Homework is a part) from lessons/papers/<slug>/parts.json
 // ("coming" without a deck); it replaces Contents; the slide keeps its size; nothing cut off at 1366 px.
 //   node lessons/_kit/handoff/team/tests/simplify_partbar_test.js PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 // a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
@@ -71,8 +72,12 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
       ring: [...document.querySelectorAll('#partbar .pb-part.here .pb-dot')].findIndex(d => d.classList.contains('c')), filled: document.querySelectorAll('#partbar .pb-dot.f').length }));
     ok(w.sec === 'We Do' && w.here === 'We Do' && /^slide 1 of \d+$/.test(w.badge) && w.ring === 0, `${tag}: tap We Do -> its first slide, ringed, badge ${w.badge}`);
     ok(w.filled === want['Warm-up'] + want['I Do'], `${tag}: the earlier dots are filled (${w.filled})`);
-    await p.click('#partbar .pb-part.here .pb-dot:nth-child(2)'); await p.waitForTimeout(400);
-    ok(await p.$eval('#partbar .pb-badge', e => e.textContent) === 'slide 2 of ' + want['We Do'], `${tag}: tap a dot -> that slide`);
+    await p.click('#partbar .pb-part.here .pb-name'); await p.waitForTimeout(300);       // audit #38: the part you are in opens its slides as big numbers
+    const pk = await p.evaluate(() => [...document.querySelectorAll('#pbPick button')].map(x => { const r = x.getBoundingClientRect(); return Math.min(r.width, r.height); }));
+    ok(pk.length === want['We Do'] && pk.every(x => x >= 44), `${tag}: a tap on We Do again -> ${pk.length} numbers, ${Math.min(...pk)} px`);
+    await p.keyboard.press('Escape'); ok(!(await p.$('#pbPick')), `${tag}: Escape closes the numbers`);
+    await p.click('#partbar .pb-part.here .pb-name'); await p.click('#pbPick button:nth-child(2)'); await p.waitForTimeout(400);
+    ok(await p.$eval('#partbar .pb-badge', e => e.textContent) === 'slide 2 of ' + want['We Do'], `${tag}: tap a number -> that slide, the numbers close`);
     await p.click('#sbar [data-sb=next]'); await p.waitForTimeout(300);
     ok(await p.evaluate(() => document.querySelectorAll('#partbar .pb-dot.c').length) === 1, `${tag}: Next moves the ring`);
     // the slide keeps its full size: same stage height as without the bar
@@ -84,8 +89,8 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     console.log(`${tag}: ${passes} pass, ${fails} fail so far`);
   }
   // the old layout (no simple bar): Contents stays, no part bar
-  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/pk-compare-mass/index.html?layout=classic`); await p.waitForTimeout(2000);
-  ok(!(await p.$('#partbar')) && await p.$eval('#navToc', e => !!e.offsetParent), 'webdriver without ?bar=simple: Contents stays, no part bar');
+  const p = await b.newPage(); await p.goto(`http://localhost:${PORT}/lessons/pk-compare-mass/index.html?layout=classic&bar=full`); await p.waitForTimeout(2000);
+  ok(!(await p.$('#partbar')) && await p.$eval('#navToc', e => !!e.offsetParent), '?bar=full: Contents stays, no part bar');
   await b.close();
   console.log(`simplify_partbar: ${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);

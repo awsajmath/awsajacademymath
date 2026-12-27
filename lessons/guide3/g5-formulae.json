@@ -29,5 +29,5 @@
   {"n": 26, "say": "A square has 4 equal sides.", "ask": "What is 4 × 9?", "look_for": {"right": "P = 36 cm", "mistake": "Writes 13: adds 4 and 9."}},
   {"n": 27, "say": "Each bicycle has 2 wheels.", "ask": "How many wheels on 3 bicycles?", "look_for": {"right": "w = 2b", "mistake": "Writes b + 2."}},
   {"n": 28, "say": "Multiply first. Then add 6.", "ask": "What is 4 × 5?", "look_for": {"right": "20; 26", "mistake": "Writes 44: adds 5 + 6 first, then × 4."}},
-  {"n": 29, "say": "Put 4 for s. The answer must be 20.", "ask": "What is 3 × 4? How many more to 20?", "look_for": {"right": "C = 3s + 8 · c = 4s + 4 · c = 2s + 12. Also s + 16, or 5s + 0.", "mistake": "Writes 4s + 20 and does not check."}}
+  {"n": 29, "say": "Put 4 in for s. Then find the missing number.", "ask": "What is 3 × 4? How many more make 20?", "look_for": {"right": "C = 3s + 8 · c = 2s + 12. 4s + 4 and 5s + 0 work too.", "mistake": "Writes 17, because 3 + 17 = 20. 3s means 3 × s."}}
  ]}

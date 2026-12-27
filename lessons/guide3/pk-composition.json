@@ -14,7 +14,7 @@
   {"n": 12, "say": "Shake and drop 5 beans.", "ask": "How many red, how many yellow?", "look_for": {"right": "4 red and 1 yellow. The whole is 5.", "mistake": "Thinks the whole changed."}},
   {"n": 13, "say": "Find 3 parts of 5.", "ask": "What are the 3 parts?", "look_for": {"right": "2, 2 and 1. The whole is 5.", "mistake": "Loops all 5 together as one part."}},
   {"n": 14, "say": "The whole is 4.", "ask": "Is 0 a part?", "look_for": {"right": "4 is a part and 0 is a part.", "mistake": "Says there is only 1 part."}},
-  {"n": 15, "say": "Count the whole.", "ask": "What are 3 and 2 in all?", "look_for": {"right": "3", "mistake": "Circles 3: one part only."}},
+  {"n": 15, "say": "Count the whole.", "ask": "What are 1 and 2 in all?", "look_for": {"right": "3", "mistake": "Circles 2: one part only."}},
   {"n": 16, "say": "Color 1 red and 4 yellow.", "ask": "What is the whole?", "look_for": {"right": "1 red and 4 yellow; the whole is 5.", "mistake": "Colors 4 red and 1 yellow: swaps the colors."}},
   {"n": 17, "say": "Draw 2 parts. Count the whole. Then change the parts.", "ask": "What is the whole?", "look_for": {"right": "4 and 1 make 5, and 3 and 2 make 5. 1 and 4, and 2 and 3, are right too.", "mistake": "Draws 5 dots in each box."}},
   {"n": 18, "say": "Let's check our answers.", "ask": "What do 1 and 4 make?", "look_for": {"right": "1: 3 · 2: 1 red and 4 yellow; the whole is 5 · 3: 4 and 1 make 5, and 3 and 2 make 5. 1 and 4, and 2 and 3, are right too.", "mistake": "Says 4: one part, not the whole."}},

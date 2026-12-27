@@ -371,6 +371,7 @@
   }
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "We take away the part. What is left?"},
   "goal": "We find: the whole number that goes with 1/3 to make 2 1/3.",
   "steps": [
    "2 1/3 has wholes and a part.",
@@ -395,6 +396,7 @@
   "box": ["2"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "The total must be less than 2. How many eighths can we add?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "1 half is 4 eighths.",

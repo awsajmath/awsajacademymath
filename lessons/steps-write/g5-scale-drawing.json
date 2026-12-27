@@ -44,6 +44,7 @@
   "answer": "30 ÷ 5 = 6."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How many 2s in 12?"},
   "goal": "We find: how many squares for each side of a 12 cm square. 1 square = 2 cm.",
   "steps": [
    "Read the key: 1 square represents 2 cm.",
@@ -75,6 +76,7 @@
   "answer": "30 ÷ 3 = 10. 6 ÷ 3 = 2. 10 squares by 2 squares."
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many 5s in 15?"},
   "goal": "We find: how many squares for each side of a 15 cm square. 1 square = 5 cm.",
   "steps": [
    "Read the key: 1 square represents 5 cm.",
@@ -90,6 +92,7 @@
   "answer": "15 ÷ 5 = 3. 3 squares on each side."
  },
  "youdo-3": {
+  "asks": {"n": 5, "2": "A is 2 by 1. D is 4 by 1. Did both sides change?"},
   "goal": "We decide: which shapes are scale drawings of A?",
   "steps": [
    "A is 2 by 1. B is 4 by 2: both sides × 2. Yes.",
@@ -172,7 +175,7 @@
    "4 squares by 2 squares"
   ],
   "answer": "4 squares by 2 squares · 5 squares by 1 square. 3 squares by 3 squares works too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? squares by ? squares"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? squares by ? squares"]}], [{"k": "own"}, {"k": "eq", "rows": ["? squares by ? squares"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 47.86666666666667, 86.73333333333333, 167.46666666666667, 83.73333333333333, "y"], ["path", "M47.87 86.73h167.47v83.73h-167.47z", "r"], ["t", 131.6, 65.8, "20 cm", "k", 24], ["t", 263.48, 128.6, "10 cm", "k", 24], ["fill", 340.93333333333334, 86.73333333333333, 209.33333333333334, 41.86666666666667, "y"], ["path", "M340.93 86.73h209.33v41.87h-209.33z", "b"], ["t", 445.6, 65.8, "25 cm", "k", 24], ["t", 592.1333333333333, 107.66666666666667, "5 cm", "k", 24]]}, {"k": "eq", "rows": ["4 squares by 2 squares", "5 squares by 1 square"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? squares by ? squares"]}]]], "write": [[{"k": "own", "marks": [["t", 320, 128, "perimeter = 12 squares", "k", 34]]}, {"k": "eq", "rows": ["? squares by ? squares"]}], [{"k": "own", "marks": [["t", 320, 128, "length + width = 6 squares", "k", 34]]}, {"k": "eq", "rows": ["? squares by ? squares"]}], [{"k": "own", "marks": [["t", 320, 128, "4 + 2 = 6", "k", 34]]}, {"k": "eq", "rows": ["? squares by ? squares"]}], [{"k": "own", "marks": [["fill", 47.86666666666667, 86.73333333333333, 167.46666666666667, 83.73333333333333, "y"], ["path", "M47.87 86.73h167.47v83.73h-167.47z", "r"], ["t", 131.6, 65.8, "20 cm", "k", 24], ["t", 263.48, 128.6, "10 cm", "k", 24], ["fill", 340.93333333333334, 86.73333333333333, 209.33333333333334, 41.86666666666667, "y"], ["path", "M340.93 86.73h209.33v41.87h-209.33z", "b"], ["t", 445.6, 65.8, "25 cm", "k", 24], ["t", 592.1333333333333, 107.66666666666667, "5 cm", "k", 24]]}, {"k": "eq", "rows": ["4 squares by 2 squares", "5 squares by 1 square"]}]]}
  },
  "pre-2": {
   "goal": "We find: 15 shared into 2 equal parts.",
@@ -249,6 +252,7 @@
   }
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "1 square is 2 m. How much of a square is 1 m?"},
   "goal": "We decide: is it true that a 3 m wall cannot be drawn?",
   "steps": [
    "1 square is 2 m.",
@@ -281,6 +285,7 @@
   "fill": ["1 1/2"]
  },
  "pre-1": {
+  "asks": {"n": 3, "2": "Count along the red line. How many squares?"},
   "goal": "We find: how many squares long the rectangle is.",
   "steps": [
    "Look at the red line. It is the long side.",
@@ -426,7 +431,7 @@
    "draw 6 squares"
   ],
   "answer": "1 square is 2 m: draw 6 squares · 1 square is 3 m: draw 4 squares · 1 square is 4 m: draw 3 squares. The 2 numbers multiply to 12.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 square is 2 m: draw ? squares"]}]], "write": [{"k": "eq", "rows": ["1 square is 2 m: draw ? squares"]}, {"k": "eq", "rows": ["1 square is 2 m: draw ? squares"]}, {"k": "eq", "rows": ["1 square is 2 m: draw 6 squares"]}, {"k": "eq", "rows": ["1 square is 2 m: draw 6 squares", "1 square is 3 m: draw 4 squares", "1 square is 4 m: draw 3 squares"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1 square is 2 m: draw ? squares"]}]], "write": [[{"k": "pad", "h": 96, "marks": [["paint", "M280 8h80v80h-80z", "y"], ["t", 320, 48, "2 m", "k", 30]]}, {"k": "eq", "rows": ["1 square is 2 m: draw ? squares"]}], [{"k": "pad", "h": 96, "marks": [["paint", "M280 8h80v80h-80z", "y"], ["t", 320, 48, "2 m", "k", 30]]}, {"k": "eq", "rows": ["12 ÷ 2 = ?"]}], [{"k": "pad", "h": 96, "marks": [["paint", "M280 8h80v80h-80z", "y"], ["t", 320, 48, "2 m", "k", 30]]}, {"k": "eq", "rows": ["12 ÷ 2 = 6"]}], [{"k": "pad", "h": 168, "marks": [["paint", "M20 6h50v50h-50z", "w"], ["paint", "M70 6h50v50h-50z", "w"], ["paint", "M120 6h50v50h-50z", "w"], ["paint", "M170 6h50v50h-50z", "w"], ["paint", "M220 6h50v50h-50z", "w"], ["paint", "M270 6h50v50h-50z", "w"], ["paint", "M320 6h50v50h-50z", "w"], ["paint", "M370 6h50v50h-50z", "w"], ["paint", "M420 6h50v50h-50z", "w"], ["paint", "M470 6h50v50h-50z", "w"], ["paint", "M520 6h50v50h-50z", "w"], ["paint", "M570 6h50v50h-50z", "w"], ["paint", "M20 56h50v50h-50z", "w"], ["paint", "M70 56h50v50h-50z", "w"], ["paint", "M120 56h50v50h-50z", "w"], ["paint", "M170 56h50v50h-50z", "w"], ["paint", "M220 56h50v50h-50z", "w"], ["paint", "M270 56h50v50h-50z", "w"], ["paint", "M320 56h50v50h-50z", "w"], ["paint", "M370 56h50v50h-50z", "w"], ["paint", "M420 56h50v50h-50z", "w"], ["paint", "M470 56h50v50h-50z", "w"], ["paint", "M520 56h50v50h-50z", "w"], ["paint", "M570 56h50v50h-50z", "w"], ["paint", "M20 106h50v50h-50z", "w"], ["paint", "M70 106h50v50h-50z", "w"], ["paint", "M120 106h50v50h-50z", "w"], ["paint", "M170 106h50v50h-50z", "w"], ["paint", "M220 106h50v50h-50z", "w"], ["paint", "M270 106h50v50h-50z", "w"], ["paint", "M320 106h50v50h-50z", "w"], ["paint", "M370 106h50v50h-50z", "w"], ["paint", "M420 106h50v50h-50z", "w"], ["paint", "M470 106h50v50h-50z", "w"], ["paint", "M520 106h50v50h-50z", "w"], ["paint", "M570 106h50v50h-50z", "w"], ["path", "M120 106h300", "r"], ["t", 145, 81, "1", "k", 30], ["t", 195, 81, "2", "k", 30], ["t", 245, 81, "3", "k", 30], ["t", 295, 81, "4", "k", 30], ["t", 345, 81, "5", "k", 30], ["t", 395, 81, "6", "k", 30]]}, {"k": "eq", "rows": ["1 square is 2 m: draw 6 squares", "1 square is 3 m: draw 4 squares", "1 square is 4 m: draw 3 squares"]}]]}
  },
  "wedo-1": {
   "goal": "We decide: is it true that B is not a scale drawing of A?",
@@ -510,6 +515,7 @@
   "answer": "20 ÷ 4 = 5. 8 ÷ 4 = 2. 5 squares by 2 squares."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "From A to B, did the width and the height both change?"},
   "goal": "We decide: is B a scale drawing of A?",
   "steps": [
    "Count the squares. A is 2 wide and 2 tall. B is 2 wide and 4 tall.",

@@ -16,6 +16,7 @@
   "answer": "3 × 5 = 15."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "How many jumps of 10 did we make to 30?"},
   "goal": "We find: 30 ÷ 10 = ?",
   "steps": [
    "Count up in 10s to 30: 10, 20, 30.",
@@ -31,6 +32,7 @@
   "answer": "30 ÷ 10 = 3."
  },
  "warm-2": {
+  "asks": {"n": 4, "1": "What kind of angle is each corner of the square?"},
   "goal": "We find: how many right angles a square has.",
   "steps": [
    "Touch each corner of the square.",
@@ -174,6 +176,7 @@
   "answer": "48 ÷ 8 = 6."
  },
  "wedo-2": {
+  "asks": {"n": 7, "3": "We count in 8s. Do we say 20?"},
   "goal": "We decide: which numbers are multiples of 8? We circle all of them.",
   "steps": [
    "Count in 8s: 8, 16, 24, 32, 40.",
@@ -245,6 +248,7 @@
   "answer": "10 × 4 = 40 and 10 × 8 = 80."
  },
  "youdo-3": {
+  "asks": {"n": 6, "2": "Keep the 6. What is double 4?"},
   "goal": "We decide: which fact is double 6 × 4? We circle it.",
   "steps": [
    "× 8 is double × 4. Keep the 6.",
@@ -280,6 +284,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["eq", "[5] × 8 = 40", 40], ["eq", "8 × [8] = 64", 40]]}]
  },
  "youdo-5": {
+  "asks": {"n": 4, "1": "7 × 2 = 14. How can we use it for 7 × 4?"},
   "goal": "We decide: true or false: 3 × 8 = 24, 7 × 4 = 24, 10 × 8 = 80.",
   "steps": [
    "Check 3 × 8. Count in 8s: 8, 16, 24. True.",

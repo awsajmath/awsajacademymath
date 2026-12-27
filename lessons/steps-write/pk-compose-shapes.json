@@ -174,6 +174,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How many pieces fill the triangle?"},
   "goal": "We find: a new way to make the triangle.",
   "steps": [
    "Look at the same big triangle.",
@@ -412,6 +413,7 @@
   "note": "The other green triangle is right too. Then make the triangle a different way with real blocks and count the pieces."
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "How can we make a different shape?"},
   "goal": "We find: one that works.",
   "steps": [
    "Color 2 triangles side by side.",
@@ -426,9 +428,10 @@
    "I made 2 different shapes."
   ],
   "answer": "I made 2 different shapes. 4, 5 or 6 triangles also make shapes.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M29.5 149.76L195.5 149.76L112.5 6z", "r"], ["paint", "M112.5 6L278.5 6L195.5 149.76z", "r"], ["paint", "M29.5 321.52L195.5 321.52L112.5 177.76z", "b"], ["paint", "M112.5 177.76L278.5 177.76L195.5 321.52z", "b"], ["paint", "M195.5 321.52L361.5 321.52L278.5 177.76z", "b"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M29.5 149.76L195.5 149.76L112.5 6z", "r"], ["paint", "M112.5 6L278.5 6L195.5 149.76z", "r"]]}, {"k": "own", "marks": [["paint", "M29.5 149.76L195.5 149.76L112.5 6z", "r"], ["paint", "M112.5 6L278.5 6L195.5 149.76z", "r"], ["ring", 23.5, 0, 261, 155.8]]}, {"k": "own", "marks": [["paint", "M29.5 149.76L195.5 149.76L112.5 6z", "r"], ["paint", "M112.5 6L278.5 6L195.5 149.76z", "r"], ["paint", "M29.5 321.52L195.5 321.52L112.5 177.76z", "b"], ["paint", "M112.5 177.76L278.5 177.76L195.5 321.52z", "b"], ["paint", "M195.5 321.52L361.5 321.52L278.5 177.76z", "b"]]}, {"k": "own", "marks": [["paint", "M29.5 149.76L195.5 149.76L112.5 6z", "r"], ["paint", "M112.5 6L278.5 6L195.5 149.76z", "r"], ["paint", "M29.5 321.52L195.5 321.52L112.5 177.76z", "b"], ["paint", "M112.5 177.76L278.5 177.76L195.5 321.52z", "b"], ["paint", "M195.5 321.52L361.5 321.52L278.5 177.76z", "b"]]}]}
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "What shapes did the line make?"},
   "goal": "We find: one that works.",
   "steps": [
    "Draw a line from the top corner to the bottom.",
@@ -444,6 +447,6 @@
    "and a 4-sided shape."
   ],
   "answer": "I see a triangle and a 4-sided shape. Check: each triangle has 2 pieces.",
-  "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["line", 160.0, 10, 160.0, 246, "r"], ["line", 410.0, 128.0, 550.0, 128.0, "r"]]}]}
+  "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["line", 160.0, 10, 160.0, 246, "r"]]}, {"k": "own", "marks": [["line", 160.0, 10, 160.0, 246, "r"], ["t", 111.8, 193.5, "1", "k", 30], ["t", 209.5, 193.5, "2", "k", 30]]}, {"k": "own", "marks": [["line", 160.0, 10, 160.0, 246, "r"], ["line", 410.0, 128.0, 550.0, 128.0, "r"]]}, {"k": "own", "marks": [["line", 160.0, 10, 160.0, 246, "r"], ["line", 410.0, 128.0, 550.0, 128.0, "r"]]}]}
  }
 }

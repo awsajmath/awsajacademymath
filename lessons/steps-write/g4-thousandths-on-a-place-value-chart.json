@@ -62,6 +62,7 @@
   "answer": "1 tenth = 10 hundredths."
  },
  "pre-2": {
+  "asks": {"n": 4, "1": "Which column is the 7 in?"},
   "goal": "We find: the value of the 7 in 3.07.",
   "steps": [
    "Find the 7 in 3.07.",
@@ -132,6 +133,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-3": {
+  "asks": {"n": 5, "2": "How many counters go in the hundredths?"},
   "goal": "We find: the counters that show 0.508.",
   "steps": [
    "Write 0.508 in a place value chart.",
@@ -185,6 +187,7 @@
   "answer": "The number is 0.507."
  },
  "youdo-3": {
+  "asks": {"n": 6, "4": "How many hundredths and thousandths are left?"},
   "goal": "We find: the missing parts of 0.235, in 2 ways.",
   "steps": [
    "Write 0.235 in a place value chart. Write 0.2 and 0.03 under it.",
@@ -203,6 +206,7 @@
   "answer": "0.005 and 0.02."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "What do we write when there are no hundredths?"},
   "goal": "We find: the number with 6 tenths and 3 thousandths.",
   "steps": [
    "6 tenths: write 6 in the tenths column.",
@@ -222,6 +226,7 @@
   "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["?.6??"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h th", "rows": ["?.60?"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["?.603"], "hl": ["th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["?.603"], "hl": ["O"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.603"], "hl": ["O"], "h": 210}, {"k": "eq", "rows": ["0.603"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 6, "3": "Does the 0 need a column too?"},
   "goal": "We find: 1.057 in the place value chart.",
   "steps": [
    "Say each digit of 1.057 and its place.",
@@ -240,6 +245,7 @@
   "answer": "Ones 1, tenths 0, hundredths 5, thousandths 7."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "In 2.165, which place is the 6 in?"},
   "goal": "We find: the value of the 6 in each number.",
   "steps": [
    "Write each number in a place value chart. Find the 6.",
@@ -271,6 +277,7 @@
   "answer": "7 × 8 = 56."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many tenths does 0.004 have?"},
   "goal": "We decide: is each one true or false, and why?",
   "steps": [
    "Write each number in a place value chart.",
@@ -355,6 +362,7 @@
   "fill": ["0.016", "0.006"]
  },
  "youdo-4": {
+  "asks": {"n": 5, "2": "Is the 4 in 0.040 in the thousandths?"},
   "goal": "We find: the numbers with 4 thousandths.",
   "steps": [
    "The thousandths are the third place after the point.",
@@ -420,6 +428,7 @@
   "fill": ["0", "0", "4"]
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "We used 2 counters. Where can the last one go?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "Less than 1 means no counters in the ones.",
@@ -433,9 +442,10 @@
    "0.111"
   ],
   "answer": "0.111 · 0.201 · 0.030. There are 10 ways. Check: the 3 digits add to 3.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M139 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 169.0, 121.0, "0.1", "k", 22], ["paint", "M207 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 237.0, 121.0, "0.1", "k", 22], ["paint", "M507 121a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "y"], ["t", 543.0, 121.0, "0.001", "k", 23]]}, {"k": "eq", "rows": ["0.111", "0.201", "0.030"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own", "marks": [["ring", 3.6, 49.8, 124.3, 142]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M139 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 169.0, 121.0, "0.1", "k", 22], ["paint", "M207 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 237.0, 121.0, "0.1", "k", 22]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M139 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 169.0, 121.0, "0.1", "k", 22], ["paint", "M207 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 237.0, 121.0, "0.1", "k", 22], ["paint", "M507 121a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "y"], ["t", 543.0, 121.0, "0.001", "k", 23], ["ring", 276.9, 49.8, 166.9, 142]]}, {"k": "eq", "rows": ["?"]}], [{"k": "own", "marks": [["paint", "M139 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 169.0, 121.0, "0.1", "k", 22], ["paint", "M207 121a30 30 0 1 0 60 0a30 30 0 1 0 -60 0z", "y"], ["t", 237.0, 121.0, "0.1", "k", 22], ["paint", "M507 121a36 36 0 1 0 72 0a36 36 0 1 0 -72 0z", "y"], ["t", 543.0, 121.0, "0.001", "k", 23]]}, {"k": "eq", "rows": ["0.111", "0.201", "0.030"]}]]}
  },
  "youdo-8": {
+  "asks": {"n": 5, "2": "Do we draw any counters in the hundredths?"},
   "goal": "We find: the counters that show 0.409.",
   "steps": [
    "Write 0.409 in a place value chart.",
@@ -454,6 +464,7 @@
  },
  "exit-1": {"goal": "We find: the missing parts of 0.348, in 2 ways.", "steps": ["0.348 is 3 tenths, 4 hundredths and 8 thousandths.", "Way 1: 4 hundredths is 0.04. 8 thousandths is 0.008.", "Way 2: 0.03 uses 3 of the 4 hundredths. 1 hundredth is left.", "1 hundredth is 10 thousandths. 10 + 8 = 18 thousandths: 0.018.", "So 0.348 = 0.3 + 0.04 + 0.008 and 0.348 = 0.3 + 0.03 + 0.018."], "why": "The parts change, but the total stays 0.348.", "say": ["4 hundredths and 8 thousandths.", "1 hundredth is 10 thousandths.", "The total stays 0.348."], "answer": "0.04 + 0.008 and 0.018.", "pic": {"fp": "11qsovn", "first": true, "see": [["Write 0.348 in the chart. Each digit has its own part.", {"k": "pv", "cols": "O . t h th", "rows": ["0.348"]}], ["Way 1: the 0.3 is given. Which parts are left?", {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.0?", "0.00?"]}], ["Way 2: 0.3 and 0.03 are given. Which part is left?", {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.0??"]}]], "write": [{"k": "pv", "cols": "O . t h th", "rows": ["0.348"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.04", "0.008"], "hl": ["h", "th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.0??"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.018"], "hl": ["h", "th"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.348", "0.3", "0.03", "0.018"]}]}},
  "youdo-9": {
+  "asks": {"n": 4, "1": "There are 0 tenths. What do we write after the point?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "The ones digit is 3.",

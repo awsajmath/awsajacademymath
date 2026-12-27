@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 3, "1": "Count in 5s from 12 to 6. Where do we stop?"},
   "goal": "We find: how many minutes are in half an hour.",
   "steps": [
    "Draw a clock. Shade half of it: 12 around to the 6.",
@@ -30,6 +31,7 @@
   "answer": "1 ten = 10 ones."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which number goes on the bottom? What does the top count?"},
   "goal": "We find: the fraction when 3 of 10 equal parts are shaded.",
   "steps": [
    "10 equal parts of 1 whole are tenths.",
@@ -77,6 +79,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "How much is each step worth?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 0 to 1 in 10 equal steps.",
@@ -144,6 +147,7 @@
   "answer": "Shade 6 parts: 6 tenths = 0.6."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many tenths are in 0.10?"},
   "goal": "We decide: is it true that 10 tenths = 0.10?",
   "steps": [
    "10 tenths fill all 10 parts of the whole.",
@@ -159,6 +163,7 @@
   "answer": "False. 10 tenths = 1 whole = 1."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "How many marks from 0.5 to 0.7? From 0.5 to 0.2?"},
   "goal": "We find: where to draw arrows to 0.7 and 0.2.",
   "steps": [
    "The line goes from 0 to 1 in tenths.",
@@ -263,6 +268,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-6": {
+  "asks": {"n": 4, "3": "How do we write 7 tenths as a decimal?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "Each bar has 10 equal parts.",
@@ -277,7 +283,7 @@
    "7/10 = 0.7"
   ],
   "answer": "7/10 = 0.7 · 8/10 = 0.8. Use 6, 7, 8 or 9 parts.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/10 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?/10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7/10 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7/10 = ?"]}], [{"k": "own", "marks": [["fill", 8.0, 4, 62.4, 74, "b"], ["fill", 70.4, 4, 62.4, 74, "b"], ["fill", 132.8, 4, 62.4, 74, "b"], ["fill", 195.2, 4, 62.4, 74, "b"], ["fill", 257.6, 4, 62.4, 74, "b"], ["fill", 320.0, 4, 62.4, 74, "b"], ["fill", 382.4, 4, 62.4, 74, "b"], ["fill", 8.0, 104, 62.4, 74, "b"], ["fill", 70.4, 104, 62.4, 74, "b"], ["fill", 132.8, 104, 62.4, 74, "b"], ["fill", 195.2, 104, 62.4, 74, "b"], ["fill", 257.6, 104, 62.4, 74, "b"], ["fill", 320.0, 104, 62.4, 74, "b"], ["fill", 382.4, 104, 62.4, 74, "b"], ["fill", 444.8, 104, 62.4, 74, "b"]]}, {"k": "eq", "rows": ["7/10 = 0.7", "8/10 = 0.8"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?/10 = ?"]}]]], "write": [[{"k": "own", "marks": [["t", 39.9, 40.8, "1", "k", 30], ["t", 102.4, 40.8, "2", "k", 30], ["t", 165.1, 40.8, "3", "k", 30], ["t", 227.8, 40.8, "4", "k", 30], ["t", 290.3, 40.8, "5", "k", 30], ["t", 352.8, 40.8, "6", "k", 30], ["t", 415.4, 40.8, "7", "k", 30], ["t", 478.1, 40.8, "8", "k", 30], ["t", 540.6, 40.8, "9", "k", 30], ["t", 603.1, 40.8, "10", "k", 30]]}, {"k": "eq", "rows": ["?/10 = ?"]}], [{"k": "own", "marks": [["fill", 8.0, 4, 62.4, 74, "b"], ["fill", 70.4, 4, 62.4, 74, "b"], ["fill", 132.8, 4, 62.4, 74, "b"], ["fill", 195.2, 4, 62.4, 74, "b"], ["fill", 257.6, 4, 62.4, 74, "b"], ["fill", 320.0, 4, 62.4, 74, "b"], ["fill", 382.4, 4, 62.4, 74, "b"]]}, {"k": "eq", "rows": ["7/10 = ?"]}], [{"k": "own", "marks": [["fill", 8.0, 4, 62.4, 74, "b"], ["fill", 70.4, 4, 62.4, 74, "b"], ["fill", 132.8, 4, 62.4, 74, "b"], ["fill", 195.2, 4, 62.4, 74, "b"], ["fill", 257.6, 4, 62.4, 74, "b"], ["fill", 320.0, 4, 62.4, 74, "b"], ["fill", 382.4, 4, 62.4, 74, "b"], ["t", 39.2, 41, "1", "k", 34], ["t", 101.6, 41, "2", "k", 34], ["t", 164, 41, "3", "k", 34], ["t", 226.4, 41, "4", "k", 34], ["t", 288.8, 41, "5", "k", 34], ["t", 351.2, 41, "6", "k", 34], ["t", 413.6, 41, "7", "k", 34]]}, {"k": "eq", "rows": ["7/10 = ?"]}], [{"k": "own", "marks": [["fill", 8.0, 4, 62.4, 74, "b"], ["fill", 70.4, 4, 62.4, 74, "b"], ["fill", 132.8, 4, 62.4, 74, "b"], ["fill", 195.2, 4, 62.4, 74, "b"], ["fill", 257.6, 4, 62.4, 74, "b"], ["fill", 320.0, 4, 62.4, 74, "b"], ["fill", 382.4, 4, 62.4, 74, "b"], ["fill", 8.0, 104, 62.4, 74, "b"], ["fill", 70.4, 104, 62.4, 74, "b"], ["fill", 132.8, 104, 62.4, 74, "b"], ["fill", 195.2, 104, 62.4, 74, "b"], ["fill", 257.6, 104, 62.4, 74, "b"], ["fill", 320.0, 104, 62.4, 74, "b"], ["fill", 382.4, 104, 62.4, 74, "b"], ["fill", 444.8, 104, 62.4, 74, "b"]]}, {"k": "eq", "rows": ["7/10 = 0.7", "8/10 = 0.8"]}]]}
  },
  "exit-0": {
   "goal": "We find: 7 tenths as a fraction and as a decimal.",
@@ -302,6 +308,7 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["7 tenths = 7/10"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "pv", "cols": "O . t", "rows": ["0.?"], "hl": [1]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["7 tenths = 7/10 = 0.7"]}]]
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "How much is each step worth?"},
   "goal": "We find: the number at the arrow.",
   "steps": [
    "The line goes from 0 to 1 in 10 equal steps.",
@@ -335,6 +342,7 @@
   "fill": ["0.6"]
  },
  "youdo-4": {
+  "asks": {"n": 6, "4": "In 0.03, which place is the 3 in?"},
   "goal": "We decide: which is 3 tenths?",
   "steps": [
    "3 tenths: write 0 in the ones and 3 in the tenths.",
@@ -354,6 +362,7 @@
   "note": "The card's choice list runs together in the lesson text (\"30.3300.03\"); read with the key as 3, 0.3, 30, 0.03."
  },
  "youdo-5": {
+  "asks": {"n": 4, "2": "Do 5 and 50 show tenths or whole numbers?"},
   "goal": "We decide: which ways show 5 tenths?",
   "steps": [
    "5/10: 5 of 10 parts. Yes.",
@@ -371,6 +380,7 @@
   "keep": [1, 2, 3, {"k": "gk", "p": [["fr", [[5, 10, "5/10"]]], ["pv", ["Tens", "Ones", "Tenths"], [["", "0", "5"], ["", "5", ""], ["5", "0", ""]], {"names": ["0.5", "5", "50"], "pt": 1, "hl": 2}], ["opt", [["5/10", "now"], ["0.5", "now"], "5", "50"], {}]]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Which tenths are between 3 tenths and 8 tenths?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "0.3 is 3 tenths. 0.8 is 8 tenths.",
@@ -388,6 +398,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}]], "write": [{"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}, {"k": "eq", "rows": ["0.3 < ? < ? < 0.8"]}, {"k": "eq", "rows": ["0.3 < 0.5 < 0.6 < 0.8", "0.3 < 0.4 < 0.7 < 0.8"]}]}
  },
  "exit-1": {
+  "asks": {"n": 5, "2": "In 0.10, how many tenths does the 1 show?"},
   "goal": "We decide: is 10 tenths 0.10 or 1?",
   "steps": [
    "Take 10 tenth counters. Ring the 10.",
@@ -419,6 +430,7 @@
   "answer": "7 × 4 = 28."
  },
  "warm-2": {
+  "asks": {"n": 6, "4": "Which are smaller parts: sevenths or ninths?"},
   "goal": "We decide: which is greater, 4 sevenths or 4 ninths.",
   "steps": [
    "Draw 2 bars the same length, in 7 and 9 equal parts.",
@@ -481,6 +493,7 @@
   "fill": ["1/10"]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "10 tenths make 1 one. How many ones do 20 tenths make?"},
   "goal": "We decide: is it true that 20 tenths = 0.20?",
   "steps": [
    "10 tenths make 1 one.",
@@ -498,6 +511,7 @@
   "pic": {"fp": "1lhxnvt", "first": true, "make": [["Take 1 tenths strip. Color all 10 tenths.", {"k": "bar", "rows": [{"lab": "", "parts": [[1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"]]}]}], ["Take 1 more strip. Color 10 more tenths. Now you have 20 tenths.", {"k": "bar", "rows": [{"lab": "", "parts": [[1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"]]}, {"lab": "", "parts": [[1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"]]}]}], ["How many strips are full? How many ones is that?", {"k": "bar", "rows": [{"parts": [[1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"]], "under": [[0, 9, "1 whole"]]}, {"parts": [[1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"], [1, "0.1", "o"]], "under": [[0, 9, "1 whole"]]}]}]], "see": [["Look at the chart. It has 20 tenths counters.", {"k": "own", "marks": []}], ["Ring 10 tenths. 10 tenths make 1 one.", {"k": "own", "marks": [["ring", 249, 53, 200, 79]]}], ["Ring 10 more tenths. How many groups of 10 tenths?", {"k": "own", "marks": [["ring", 249, 53, 200, 79], ["ring", 249, 134, 200, 79]]}], ["Now look at 0.20. How many tenths does it have?", [{"k": "own", "marks": [["ring", 249, 53, 200, 79], ["ring", 249, 134, 200, 79]], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.20"], "hl": ["t"]}]], ["So compare 20 tenths with 0.20. Circle True or False.", [{"k": "own", "marks": [["ring", 249, 53, 200, 79], ["ring", 249, 134, 200, 79]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["ring", 249, 53, 200, 79]]}, [{"k": "own", "marks": [["ring", 249, 53, 200, 79], ["ring", 249, 134, 200, 79]], "h": 200}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 2}]}], [{"k": "own", "marks": [["ring", 249, 53, 200, 79], ["ring", 249, 134, 200, 79]], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.20"], "hl": ["t"]}], {"k": "pv", "cols": "O . t h", "rows": [["20 tenths", "2.00"], ["Lulwa", "0.20"]]}]}
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many marks from 0.5 to 0.8? From 0.5 to 0.3?"},
   "goal": "We find: where to draw arrows to 0.8 and 0.3.",
   "steps": [
    "The line goes from 0 to 1 in tenths.",

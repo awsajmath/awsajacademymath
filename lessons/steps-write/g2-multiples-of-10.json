@@ -53,6 +53,7 @@
   "answer": "The missing numbers are 220, 240 and 250."
  },
  "warm-2": {
+  "asks": {"n": 10, "0": "What is a vertex?"},
   "goal": "We find: how many vertices an octagon has.",
   "steps": [
    "A vertex is where 2 sides meet.",
@@ -106,6 +107,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["200 < ? × 10 < 250"]}]], "write": [{"k": "eq", "rows": ["200 < ? × 10 < 250"]}, {"k": "eq", "rows": ["200 < ? × 10 < 250"]}, {"k": "eq", "rows": ["200 < ? × 10 < 250"]}, {"k": "eq", "rows": ["200 < ? × 10 < 250"]}]}
  },
  "wedo-1": {
+  "asks": {"n": 3, "1": "Count on in 10s. Which numbers come after 90?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -121,6 +123,7 @@
   "answer": "The missing numbers are 100, 110, 120 and 130."
  },
  "youdo-4": {
+  "asks": {"n": 3, "0": "How much do the marks go up each time?"},
   "goal": "We find: the missing numbers.",
   "steps": [
    "The marks go up in 10s.",
@@ -136,6 +139,7 @@
   "answer": "The missing numbers are 330, 350 and 370."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "Count on in 10s from 20. Where do 7 tens end?"},
   "goal": "We find: 7 tens = ?",
   "steps": [
    "Each ten is 10.",
@@ -151,6 +155,7 @@
   "answer": "7 tens is 70."
  },
  "pre-2": {
+  "asks": {"n": 2, "0": "What number is 1 ten?"},
   "goal": "We find: 1 ten = ? ones.",
   "steps": [
    "Look at 1 ten rod.",
@@ -243,6 +248,7 @@
   "answer": "42 × 10 = 420, 10 × 35 = 350 and 280 = 28 × 10."
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "Where must we put the 0 card?"},
   "goal": "We find: 3 ways that work.",
   "steps": [
    "A multiple of 10 ends in 0.",
@@ -392,6 +398,7 @@
   }
  },
  "ido-2": {
+  "asks": {"n": 4, "1": "Which of these numbers have 0 ones?"},
   "goal": "We decide: which numbers are multiples of 10?",
   "steps": [
    "A multiple of 10 has 0 in the ones place.",
@@ -467,6 +474,7 @@
   }
  },
  "youdo-2": {
+  "asks": {"n": 4, "1": "Which of these numbers have 0 in the ones place?"},
   "goal": "We decide: which numbers are multiples of 10?",
   "steps": [
    "A multiple of 10 has 0 in the ones place.",
@@ -501,12 +509,13 @@
     {"k": "own"},
     {"k": "own", "marks": [["line", 38, 42.6, 49.7, 42.6, "r"], ["line", 207.9, 42.6, 219.6, 42.6, "r"], ["line", 289.9, 42.6, 301.59999999999997, 42.6, "r"], ["line", 125.9, 102.6, 137.6, 102.6, "r"]]},
     {"k": "own", "marks": [["line", 120, 42.6, 131.7, 42.6, "r"], ["line", 43.9, 102.6, 55.599999999999994, 102.6, "r"], ["line", 202, 102.6, 213.7, 102.6, "r"], ["line", 289.9, 102.6, 301.59999999999997, 102.6, "r"]]},
-    [{"k": "own", "marks": [["path", "M175,2 H229 Q238,2 238,11 V43 Q238,52 229,52 H175 Q166,52 166,43 V11 Q166,2 175,2 Z", "b"], ["path", "M257,2 H311 Q320,2 320,11 V43 Q320,52 311,52 H257 Q248,52 248,43 V11 Q248,2 257,2 Z", "b"], ["path", "M93,62 H147 Q156,62 156,71 V103 Q156,112 147,112 H93 Q84,112 84,103 V71 Q84,62 93,62 Z", "b"]], "crop": [-4, -4, 330, 122], "h": 190}, {"k": "gk", "p": [["t", "I know 50 is a multiple of 10", "b", 26], ["t", "because it ends in 0.", "b", 26]]}]
+    [{"k": "own", "marks": [["path", "M11,2 H65 Q74,2 74,11 V43 Q74,52 65,52 H11 Q2,52 2,43 V11 Q2,2 11,2 Z", "b"], ["path", "M175,2 H229 Q238,2 238,11 V43 Q238,52 229,52 H175 Q166,52 166,43 V11 Q166,2 175,2 Z", "b"], ["path", "M257,2 H311 Q320,2 320,11 V43 Q320,52 311,52 H257 Q248,52 248,43 V11 Q248,2 257,2 Z", "b"], ["path", "M93,62 H147 Q156,62 156,71 V103 Q156,112 147,112 H93 Q84,112 84,103 V71 Q84,62 93,62 Z", "b"]], "crop": [-4, -4, 330, 122], "h": 190}, {"k": "gk", "p": [["t", "I know 50 is a multiple of 10", "b", 26], ["t", "because it ends in 0.", "b", 26]]}]
    ]
   },
   "note": "The sentence can use any one of the 4 circled numbers."
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "How many ones do 55 and 806 have?"},
   "goal": "We decide: which numbers are multiples of 10?",
   "steps": [
    "A multiple of 10 has 0 in the ones place.",

@@ -60,6 +60,7 @@
   "answer": "15 − 5 = 10."
  },
  "youdo-0": {
+  "asks": {"n": 9, "5": "We have 5 tens. What do we count on now?"},
   "goal": "We find: the number the tens and ones show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40, 50.",
@@ -92,6 +93,7 @@
   "answer": "10 ones = 1 ten."
  },
  "pre-2": {
+  "asks": {"n": 6, "1": "We have 1 ten. What do we count on now?"},
   "goal": "We find: 1 ten and 4 ones = ? cubes.",
   "steps": [
    "1 ten is 10 cubes.",
@@ -107,6 +109,7 @@
   "answer": "There are 14 cubes."
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How many lines and how many dots do we draw?"},
   "goal": "We decide: how to draw 45 with lines and dots.",
   "steps": [
    "45 is 40 and 5.",
@@ -1526,6 +1529,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 5, "2": "B has 2 tens and 3 ones. What number is it?"},
   "mid": {"4": ["3", "2"]},
   "goal": "We find: all the pictures that show 32.",
   "steps": [
@@ -2394,6 +2398,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How many lines and how many dots do we draw?"},
   "goal": "We decide: how to draw 43 with lines and dots.",
   "steps": [
    "43 is 40 and 3.",
@@ -3391,6 +3396,7 @@
   ]
  },
  "youdo-3": {
+  "asks": {"n": 4, "2": "What do we draw for 0 ones?"},
   "goal": "We decide: how to draw 50 with lines and dots.",
   "steps": [
    "The digit 5 is in the tens place. The digit 0 is in the ones place.",
@@ -3968,6 +3974,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: ?"]}], {"k": "own"}, {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["5 tens and 2 ones: 52", "8 tens and 2 ones: 82", "8 tens and 5 ones: 85"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "1 line is 1 ten. How many lines do we draw?"},
   "goal": "We find: how to draw 52 with lines and dots.",
   "steps": [
    "52 has 5 tens and 2 ones.",
@@ -5283,6 +5290,7 @@
   ]
  },
  "youdo-10": {
+  "asks": {"n": 7, "4": "We have 40. What number comes next when we count ones?"},
   "goal": "We find: ? tens and ? ones. The number is ?",
   "steps": [
    "Each rod is 1 ten. Count the rods.",
@@ -5315,6 +5323,6 @@
    "4 lines and 2 dots: 42"
   ],
   "answer": "4 lines and 2 dots: 42 · 1 lines and 5 dots: 15. 6, 15, 24, 33, 42, 51 or 60.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 lines and ? dots: ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["4 lines and ? dots: ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 lines and 2 dots: ?"]}], {"k": "own"}, [{"k": "own", "marks": [["line", 81.0, 33, 81.0, 143, "r"], ["line", 109.0, 33, 109.0, 143, "r"], ["line", 137.0, 33, 137.0, 143, "r"], ["line", 165.0, 33, 165.0, 143, "r"], ["paint", "M187 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M221 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["t", 157.0, 189, 42, "k", 38], ["line", 432.0, 33, 432.0, 143, "b"], ["paint", "M454 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M488 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M522 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M454 103a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M488 103a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["t", 483.0, 189, 15, "k", 38]]}, {"k": "eq", "rows": ["4 lines and 2 dots: 42", "1 lines and 5 dots: 15"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["4 lines and ? dots: ?"]}]]], "write": [[{"k": "own", "marks": [["line", 81.0, 33, 81.0, 143, "r"], ["line", 109.0, 33, 109.0, 143, "r"], ["line", 137.0, 33, 137.0, 143, "r"], ["line", 165.0, 33, 165.0, 143, "r"]]}, {"k": "eq", "rows": ["4 lines and ? dots: ?"]}], [{"k": "own", "marks": [["line", 81.0, 33, 81.0, 143, "r"], ["line", 109.0, 33, 109.0, 143, "r"], ["line", 137.0, 33, 137.0, 143, "r"], ["line", 165.0, 33, 165.0, 143, "r"], ["paint", "M187 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M221 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"]]}, {"k": "eq", "rows": ["4 lines and 2 dots: ?"]}], [{"k": "own", "marks": [["line", 81.0, 33, 81.0, 143, "r"], ["line", 109.0, 33, 109.0, 143, "r"], ["line", 137.0, 33, 137.0, 143, "r"], ["line", 165.0, 33, 165.0, 143, "r"], ["paint", "M187 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M221 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["t", 157.0, 189, 42, "k", 38]]}, {"k": "eq", "rows": ["4 lines and 2 dots: ?"]}], [{"k": "own", "marks": [["line", 81.0, 33, 81.0, 143, "r"], ["line", 109.0, 33, 109.0, 143, "r"], ["line", 137.0, 33, 137.0, 143, "r"], ["line", 165.0, 33, 165.0, 143, "r"], ["paint", "M187 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["paint", "M221 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "r"], ["t", 157.0, 189, 42, "k", 38], ["line", 432.0, 33, 432.0, 143, "b"], ["paint", "M454 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M488 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M522 63a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M454 103a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["paint", "M488 103a12 12 0 1 0 24 0a12 12 0 1 0 -24 0z", "b"], ["t", 483.0, 189, 15, "k", 38]]}, {"k": "eq", "rows": ["4 lines and 2 dots: 42", "1 lines and 5 dots: 15"]}]]}
  }
 }

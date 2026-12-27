@@ -35,9 +35,11 @@
   const slides = [...document.querySelectorAll('#stage section')];
 
   /* ---------- marks (the same CSS on the page and inside each sheet page's frame) ---------- */
+  // the answer is showing here: the digits show in their boxes, and a decimal box fills in its one point and puts the spare rings away (0.009 never reads 0 0 0 9)
+  const DOTS = ':is(.wcell.wshow,:is(section,.wcell,.acell,.ccell,.ecell,li,.ypi)[data-mg-rev="1"],.ylist.ans li:not(:has(.stephide)),.acell:not(:has(.stephide)),.ccell:has(.aval):not(:has(.stephide)),section:has(>.answer:not([hidden])))';
   const MARK_CSS = `.mg-host{position:relative!important}
 .mg-a{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};white-space:nowrap;pointer-events:none;line-height:1;z-index:3;overflow:visible}
-[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
+[data-mg-red] .mg-a{color:#c62828}:is(section,.wcell,.acell,.ccell,.ecell,li)[data-mg-rev="1"] .jbox .kd.ans{visibility:visible}#stage .ansoff .jbox .kd.ans{visibility:hidden}${DOTS} .jbox .kd.ans{visibility:visible}${DOTS} .jbox>.jp.ans::after{background:#c62828;border-color:#c62828}${DOTS} .jbox>.jp:not(.ans)::after{visibility:hidden}#stage .ansoff .jbox>.jp.ans::after{background:#fff;border-color:#333}#stage .ansoff .jbox>.jp::after{visibility:visible}#stage .ansoff aw-why{--why:hidden}.answer .lpoff{display:none}[data-mg-red] svg [data-mg="txt"]{fill:#c62828}
 .mg-a.inl{position:static;display:inline-block;margin-left:.25em;font-size:1em}
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
@@ -45,7 +47,14 @@
 #stage [data-mg-red] .spick.mg-pick,#stage [data-mg-red] .sch.mg-pick{border-color:#c62828!important;box-shadow:0 0 0 4px #c62828}
 #stage .mg-out{text-decoration:line-through;text-decoration-color:#c62828;text-decoration-thickness:.12em}
 #stage .mg-hid{visibility:hidden!important}
-#stage .mg-word{color:#c62828;font-weight:700;line-height:1;white-space:nowrap}
+/* Check and Warm-up boxes with the answer already in the page: a ring (ringa: drawn, ringb and mgr, mgq: round a choice) or words (mgb) that Show answer shows */
+:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.ccell:has(.aval:not(.stephide))) .ringa{visibility:visible}
+:is(.ccell:has(.mg-note),.ccell[data-mg-rev="1"],section[data-mg-rev="1"],.ccell:has(.aval:not(.stephide))) .ringb{box-shadow:0 0 0 5px #C62828}
+.mgr,.mgq{padding:0 .25em;border-radius:.4em;white-space:nowrap}
+[data-mg-rev="1"] .mgr,.ccell:not(:has(.stephide)) .mgq{box-shadow:0 0 0 4px #c62828}
+:is(.acell,.ccell):has(.stephide) .mgb{visibility:hidden}
+#stage .wline:has(.mg-word){line-height:1!important;height:auto!important;width:auto!important;min-width:5em;padding:0 .3em;text-align:center}
+#stage .mg-word{display:inline-block;color:#c62828;font-weight:700;line-height:1.15;white-space:nowrap}
 #stage svg rect.mg-pick{stroke:${ANS}!important;stroke-width:6!important}
 #stage [data-mg-red] svg rect.mg-pick{stroke:#c62828!important}
 .mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
@@ -1214,7 +1223,7 @@
     });
   }
   function solve(prob, ans, sheet) {
-    if (cache.has(prob)) return cache.get(prob);
+    const kept = cache.get(prob); if (kept && [...kept.boxes, ...kept.cells].every(s => s.isConnected)) return kept;      // new numbers in the slide bring new boxes (newnums.js)
     const S = slotsOf(prob, sheet), vals = new Map();
     S.cells = S.cells.filter(c => c.getAttribute('opacity') !== '0');      // an unseen box only says "no boxes on this drawing"
     const seen = nums(textOf(prob));
@@ -1596,6 +1605,7 @@
     S.line.querySelectorAll('.lps').forEach(x => x.classList.toggle('lpoff', !!cut));
     if (!on.length) return;
     fillLine(S);
+    if (S.all.some(c => c.classList.contains('nn-on'))) S.all.forEach((c, i) => { if (on.includes(i) && !c.querySelector('.mg-pick') && cellShow(c)) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); } });      // new numbers in one of its problems (newnums.js)
     if (cut) S.all.forEach((c, i) => { if (!on.includes(i)) { hideIn(c); c.classList.add('ansoff'); } });
   }
   const partsOn = S => (S.line.hidden ? [] : S.all.map((c, i) => i).filter(i => !S.all[i].classList.contains('ansoff')));
@@ -1621,7 +1631,7 @@
     return S.root.getAttribute('data-mg-rev') === '1';
   }
   // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
-  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?'];
+  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?']; PARTS[100] = 'hundredths?'; PARTS[1000] = 'thousandths?';
   function wholeFrac(all, main) {
     main = main.replace(/[\u00bc-\u00be\u2150-\u215e]/g, c => ' ' + c.normalize('NFKD').replace('\u2044', '/')).replace(/\s+/g, ' ').trim();      // 1⅞
     const m = main.match(/^((?:(\d+) )?(\d+)\s?\/\s?(\d+))(?: = .*)?$/), w = !m && main.match(/^(\d+) ([a-z]+)(?: = .*)?$/i), wd = w ? PARTS.findIndex(x => x && new RegExp('^' + x + '$', 'i').test(w[2])) : -1;
@@ -1646,18 +1656,31 @@
     put.forEach(([s, v]) => { showSlot(s, v, true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
-  function cellShow(p) {
-    const a = probAns({ kind: 'slide' }, p); if (!a) return false;
+  // the choices that the answer names, or none when it does not name them exactly
+  function rightPills(pills, a) {
+    const main = flat(noParen(a)), bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
+    // "a) 2 × 7" for the choice 2 × 7 or the choice a, and "(0, 0)": the answer names one choice exactly
+    const m = /^([a-e])\)\s*(.+)$/.exec(String(a).trim()), one = [m ? m[2] : String(a), m ? m[1] : ''].map(w => w && pills.filter((c, i) => txt[i] === norm(w))).find(r => r && r.length === 1);
+    if (one) return one;
+    // the same words said another way: "the egg, at the top" for egg, "5 quarters" for 5 fourths (quarters)
+    const plain = t => norm(String(t).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\(.*$|,(?!\d{3}).*$/, '')).replace(/^the /, '').replace(/quarter/g, 'fourth'), same = pills.filter(c => plain(textOf(c)) === plain(a));
+    if (same.length === 1) return same;
+    const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
+    const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i])))), got = right.map(c => norm(textOf(c)));
+    return !right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length ? [] : right;
+  }
+  // the answers slides (Warm-up answers, Check answers): the right choice has a red ring while its answer shows (player.css .mg-key)
+  function ringKeys() {
+    document.querySelectorAll('#stage :is(.acell, .ccell)').forEach(c => {
+      const v = c.querySelector('.aval'), pills = [...c.querySelectorAll('.sch, .spick')]; if (!v || !pills.length) return;
+      rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')).forEach(x => x.classList.add('mg-key'));
+    });
+  }
+  function cellShow(p, S) {
+    const a = probAns(S || { kind: 'slide' }, p); if (!a) return false;
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
-    if (pills.length) {
-      const bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
-      const want = main.split(/\s*(?:,(?!\d{3})|;|\band\b)\s*/i).map(norm).filter(Boolean), it = items(a);
-      const right = pills.filter((c, i) => txt[i] && (it.includes(txt[i]) || it.includes(bare(txt[i]))));
-      const got = right.map(c => norm(textOf(c)));
-      if (!right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length) return false;
-      right.forEach(c => c.classList.add('mg-pick')); return true;
-    }
+    if (pills.length) { const right = rightPills(pills, a); right.forEach(c => c.classList.add('mg-pick')); return right.length > 0; }
     if (wholeFrac(slotsIn(p), main)) return true;
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;
@@ -1682,12 +1705,13 @@
       const R = solve(p, a, S.kind === 'sheet');
       if (S.kind === 'slide' && !(R.choices.length && R.right.length) && wholeFrac([...slotsIn(p)], flat(noParen(a)))) { n++; return; }
       const slots = [...R.boxes, ...R.cells].filter(s => { const v = R.vals.get(s); return v != null && v !== ''; });
-      slots.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s)); s.setAttribute('data-mg-rev', '1'); });
+      slots.forEach(s => { const v = R.vals.get(s); if (!s.hasAttribute('data-mg-on')) showSlot(s, v, s instanceof SVGElement && /^\d+\/\d+$/.test(v)); s.setAttribute('data-mg-rev', '1'); });   // a fraction in a drawn box: the top number over the bottom number
       let ringed = false;
       if (R.choices.length && R.right.length) {
         if (S.kind === 'sheet') { R.right.forEach(c => c.classList.add('mg-circ')); ringed = true; }
         else ringed = ringWords(R.choices, R.right).length > 0;
       }
+      if (S.kind === 'slide' && !slots.length && !ringed && p.querySelector('.sch, .spick')) ringed = cellShow(p, S);      // Check slides: the right word or number in a box gets the ring, as on the Warm-up
       // boxes with one place for each digit hold their answer already (it shows now): no line too, when they hold all of it
       const kd = S.kind === 'slide' ? [...p.querySelectorAll('.jbox .kd.ans')].map(k => k.textContent).join('') : '';
       if (!slots.length && !ringed && !(kd && kd.replace(/\D/g, '') === noParen(a).replace(/\D/g, '') && (noParen(a).match(/[a-z]+/gi) || []).every(w => new RegExp('\\b' + w, 'i').test(textOf(p))))) {        // no box to write in: the answer under the problem
@@ -1721,13 +1745,13 @@
   }
   function fillBoxes(S) {
     const NN = window.AwsajNewNums, d = NN && NN.marks && NN.marks(S.root) || SHOWN[slideKey(S.root)];      // new numbers in the slide bring their own (newnums.js)
-    // boxes that hold their answer (data-an, written by the lesson)
-    const own = [...S.root.querySelectorAll('.sbox[data-an]')].filter(b => !b.closest('.answer'));
+    // boxes and table cells that hold their answer (data-an, written by the lesson)
+    const own = [...S.root.querySelectorAll('.sbox[data-an], svg [data-cell="1"][data-an]')].filter(b => !b.closest('.answer'));
     own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
     if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
     if (!d) return;
     const v = Array.isArray(d) ? d : d.v || [], all = slotsIn(S.root); if (all.length !== v.length && !(d.nn && !v.length)) return;
-    const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
+    const fill = (s, x) => { if (!s || x == null || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
     const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
     all.forEach((s, i) => fill(s, v[i]));
     // the choice to circle: pick = its place among the choice boxes; ring = the letter on the picture ("A")
@@ -1749,7 +1773,7 @@
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
     // an answers slide (Warm-up, Check, You Do answers): the answer in focus, or every answer at once, then hidden again
-    if (S.steps) { const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
+    if (S.steps) { ringKeys(); const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
     if (S.parts) {
       const was = partsOn(S), on = !ansShown();
       showParts(S, S.one < 0 ? (on ? S.all.map((c, i) => i) : []) : on ? [...was, S.one] : was.filter(i => i !== S.one)); return on;
@@ -1797,5 +1821,5 @@
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
     ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, one: oneAt, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
-  sync();
+  ringKeys(); sync();
 })();

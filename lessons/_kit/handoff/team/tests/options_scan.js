@@ -13,6 +13,7 @@
 // Counted: an item is MISSING OPTIONS when no shown corner button (.pm, on screen) belongs to it, MISSING FEEDBACK when
 // its corner button has no Feedback. Exit code 1 when anything is missing.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

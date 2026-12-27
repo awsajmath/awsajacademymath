@@ -3,6 +3,7 @@
    node paper_showme_test.js [port]            one paper of each kind: as many buttons as questions, each opens its own question on the board with its steps
    ALL=1 node paper_showme_test.js [port]      every paper: the questions found in its PDF (no clicks), about 3 minutes
    Needs a server at the root of the site (python3 -m http.server 8123) and Playwright. */
+require('./teacher_view.js');
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
 const PORT = process.argv[2] || 8123, ROOT = path.resolve(__dirname, '../../../../..'), TESTS = path.join(ROOT, 'lessons/tests');
 // paper -> how many questions it has, from the items files

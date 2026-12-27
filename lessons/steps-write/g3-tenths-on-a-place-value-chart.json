@@ -32,6 +32,7 @@
   "answer": "7 tenths = 0.7."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "What can we exchange 10 tenths for?"},
   "goal": "We find: the 3 missing numbers on the track.",
   "steps": [
    "The numbers go up by 0.1 each time.",
@@ -108,6 +109,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-3": {
+  "asks": {"n": 6, "3": "How many ones and tenths does 3.6 have?"},
   "goal": "We decide: which number has 6 ones and 3 tenths?",
   "steps": [
    "6 ones and 3 tenths: 6 in the ones, 3 in the tenths.",
@@ -126,6 +128,7 @@
   "answer": "b) 6.3"
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Where do we put the decimal point?"},
   "goal": "We find: the number shown.",
   "steps": [
    "Count the counters in each column. Write each count in its box.",
@@ -161,6 +164,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-2": {
+  "asks": {"n": 4, "3": "How many counters of 1 and of 0.1 do we draw?"},
   "goal": "We find: the counters that show 3.2.",
   "steps": [
    "Write 3.2 in a place value chart.",
@@ -226,6 +230,7 @@
   "answer": "462 + 375 = 837."
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "What can we exchange 10 ones for?"},
   "goal": "We find: what 10 ones make.",
   "steps": [
    "Count 10 ones.",
@@ -241,6 +246,7 @@
   "answer": "10 ones make 1 ten."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Count 4 tens. Where do we stop?"},
   "goal": "We find: what the 4 in 42 is worth.",
   "steps": [
    "The 4 is in the tens column.",
@@ -255,6 +261,7 @@
   "answer": "The 4 is worth 40."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "How many ones do 10 tenths make? Is it 0.10?"},
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "4 ones and 5 tenths is 4.5. True.",
@@ -272,6 +279,7 @@
   "keep": [[{"k": "pv", "cols": "O . t", "rows": ["4.5"]}, {"k": "eq", "rows": ["4 ones and 5 tenths = 4.5"]}], [{"k": "gk", "p": [["row", ["pvc", [1, 0.1], [0, 10], {}], ["pvc", [1, 0.1], [1, 0], {}], {"gap": 40}]]}, {"k": "eq", "rows": ["10 tenths = 1"]}], [{"k": "pv", "cols": "O . t", "rows": ["3.6"]}, {"k": "eq", "rows": ["3.6 = 3 ones and 6 tenths"]}], {"k": "tab", "rows": [["4 ones and 5 tenths = 4.5", "True"], ["10 tenths = 0.10", "False"], ["3.6 = 6 ones and 3 tenths", "False"]], "hc": [1]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "After the exchange, how many ones and tenths are there?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "3.2 is 3 ones and 2 tenths.",
@@ -363,6 +371,7 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "What number does chart A show?"},
   "goal": "We decide: which chart shows 1.2?",
   "steps": [
    "1.2 is 1 one and 2 tenths.",
@@ -395,6 +404,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "The digits are the same. What is different?"},
   "goal": "We decide: is Joud right?",
   "steps": [
    "5.3 is 5 ones and 3 tenths.",
@@ -429,6 +439,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 5, "3": "Add 1 tenth to 9 tenths. What does it make?"},
   "goal": "We decide: is 0.10 the next number after 0.9?",
   "steps": [
    "Count on in tenths: 0.7, 0.8, 0.9.",
@@ -446,6 +457,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ask": [1]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "top": "10 tenths = 1 whole"}]}], [{"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9, 1], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ring": [1]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
  },
  "youdo-8": {
+  "asks": {"n": 4, "1": "What number does chart A show?"},
   "goal": "We decide: which chart shows 4.1?",
   "steps": [
    "4.1 is 4 ones and 1 tenth.",

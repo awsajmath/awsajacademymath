@@ -54,6 +54,11 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 .ps-note.cpa-know .ps-w{display:flex;flex-direction:column;gap:.15em;min-width:0}
 .cpa-echo-h{font-size:.6em;color:#5F6B7A;font-weight:600;margin-top:.1em}
 .cpa-echo{display:block;font-size:1.2em;font-weight:700}
+.cpa-echo .st-n{color:#1565C0;font-weight:800}.cpa-echo b.st-key{font-weight:800}
+.cpa-echo .st-cut{display:inline-block;width:.32em;height:.32em;border-radius:50%;background:#90CAF9;margin:0 .6em;vertical-align:.2em}
+.cpa-ch{display:inline-block}
+/* the short Steps card: the key idea line, then the answer line, as in the Guide */
+.ps-short .ps-know .cpa-echo:has(.cpa-ch) + .cpa-echo{display:block;margin-top:.1em}
 .ps-note .ps-n.cpa-n2{font-size:.72em}
 .cpa-ans{display:block;margin-top:.35em;font-size:1.1em}
 .cpa-why{display:block;margin-top:.4em;padding-top:.4em;border-top:2px dashed #C9A227;font-size:.92em;line-height:1.3;font-weight:600}

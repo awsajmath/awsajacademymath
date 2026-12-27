@@ -1,5 +1,6 @@
 {
  "pre-0": {
+  "asks": {"n": 3, "1": "Which one goes further?"},
   "goal": "We decide: which is longer, the pencil or the crayon?",
   "steps": [
    "They start at the same line.",
@@ -14,6 +15,7 @@
   "answer": "The pencil is longer."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "Which is greater: 100 cm or 1 cm?"},
   "goal": "We decide: which is longer: 1 cm or 1 m?",
   "steps": [
    "1 m = 100 cm.",
@@ -45,6 +47,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? inches"]}]], "write": [{"k": "eq", "rows": ["? inches"]}, {"k": "eq", "rows": ["? inches"]}, {"k": "eq", "rows": ["15 inches"]}, {"k": "eq", "rows": ["15 inches", "18 inches", "20 inches"]}]}
  },
  "warm-0": {
+  "asks": {"n": 5, "1": "Which hour does the short hand show?"},
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
@@ -206,6 +209,7 @@
   "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [2]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [2, 5]}, {"k": "eq", "rows": ["5 − 2 = ?"]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [2, 5, "spoon"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[2, 3, "1"], [3, 4, "2"], [4, 5, "3"]]}, {"k": "eq", "rows": ["5 − 2 = 3"]}]]
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Is 7 odd or even? Is 12 odd or even?"},
   "goal": "We find: the even number.",
   "steps": [
    "Look at the ones digit of each number. The tens are always in pairs.",
@@ -235,6 +239,7 @@
   "answer": "70 + 30 = 100."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "Is 5 meters too short or too tall?"},
   "goal": "We find: about how tall a teacher is.",
   "steps": [
    "5 cm is about as long as a finger. Too short.",
@@ -253,6 +258,7 @@
   "pic": {"first": true, "make": [["Look at 5 cm and 5 inches. Hold them up to a teacher.", {"k": "bar", "rows": [{"parts": [[5, "", "r"]], "lab": "5 cm"}, {"parts": [[12.7, "", "g"]], "lab": "5 inches"}, {"parts": [[152, "", "w"]], "lab": "teacher"}]}], ["Hold 5 rulers end to end, from the floor up. Each ruler is 1 foot.", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"]]}]}]], "see": [["Draw a bar for the teacher. Draw 1 ruler. It is 1 foot.", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [4, "", "w"]]}]}], ["Draw more rulers. How many rulers so far?", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"], [2, "", "w"]]}]}], ["So go on to the top. Which unit fits: cm, inches, feet or meters?", {"k": "bar", "rows": [{"lab": "teacher", "parts": [[5, "?", "w"]]}, {"lab": "rulers", "parts": [[1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"], [1, "1 foot", "g"], [1, "1 foot", "o"]]}]}]]}
  },
  "pre-1": {
+  "asks": {"n": 3, "1": "Is any space counted at the first mark?"},
   "goal": "We find: the start number on a ruler.",
   "steps": [
    "Find the first mark on the ruler.",
@@ -268,6 +274,7 @@
   "keep": [0, 0, {"k": "gk", "p": [["ruler", 6, {"o": [0, 3, "3 inches"], "u": "in"}], ["eq", "Start at {b:0}.", 38]]}]
  },
  "wedo-2": {
+  "asks": {"n": 6, "3": "Is 7 meters too short or too long for a door?"},
   "goal": "We find: about how long is a classroom door?",
   "steps": [
    "7 cm is like a finger. Too short.",
@@ -285,6 +292,7 @@
   "answer": "A classroom door is about 7 feet long."
  },
  "youdo-2": {
+  "asks": {"n": 5, "2": "Which is shorter: a pencil or 1 foot?"},
   "goal": "We decide: inches or feet for a pencil?",
   "steps": [
    "1 inch is about 1 paper clip. 1 foot is a long ruler.",
@@ -300,6 +308,7 @@
   "answer": "Inches is the better unit for a pencil."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Can a teacher's desk be 4 inches long?"},
   "goal": "We find: about how long is a teacher’s desk?",
   "steps": [
    "4 inches is about 4 paper clips. Too short.",
@@ -314,6 +323,7 @@
   "answer": "A teacher’s desk is about 4 feet long."
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "Is a pencil longer or shorter than 1 ruler?"},
   "goal": "We find: about how long is a pencil?",
   "steps": [
    "6 feet is 6 long rulers. That is taller than most people.",
@@ -329,6 +339,7 @@
   "answer": "A pencil is about 6 inches long."
  },
  "youdo-6": {
+  "asks": {"n": 5, "2": "Can a guitar be 3 meters long?"},
   "goal": "We find: about how long is a guitar?",
   "steps": [
    "3 cm and 3 inches fit in your hand. Too short.",
@@ -398,6 +409,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 4, "1": "What mistake did Fatima make?"},
   "goal": "We decide: is the pencil 6 inches long?",
   "steps": [
    "The pencil starts at 1. It ends at 6.",
@@ -434,6 +446,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Is 6 meters too short or too long for a bed?"},
   "goal": "We find: about how long a bed is.",
   "steps": [
    "a) 6 cm is about as long as a finger. Too short.",
@@ -451,6 +464,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 6 cm", "b) 6 inches", "c) 6 feet", "d) 6 meters"], {"per": 2}]]}, [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], "c) 6 feet", "d) 6 meters"], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}, {"parts": [[91, "", "b"]], "lab": "6 feet"}, {"parts": [[300, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], "c) 6 feet", ["d) 6 meters", "dim"]], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}, {"parts": [[91, "", "b"]], "lab": "6 feet"}, {"parts": [[300, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], ["c) 6 feet", "now"], ["d) 6 meters", "dim"]], {"per": 2}]]}]]
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "How many rulers in a line make 6 feet?"},
   "goal": "We find: an answer that works.",
   "steps": [
    "6 inches is half of a 1 foot ruler.",

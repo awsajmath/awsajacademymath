@@ -151,6 +151,7 @@
   ]
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many parts are colored in the last bar?"},
   "goal": "We find: the whole number and the fraction in 3 2/5.",
   "steps": [
    "A mixed number has a whole number and a fraction.",
@@ -4221,6 +4222,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "Is the 3 in 3 + 1⁄6 wholes or sixths?"},
   "goal": "We decide: is each number sentence true or false?",
   "steps": [
    "1 2/5 + 2/5: keep the 1. 2 + 2 = 4 fifths. It is 1 4/5: True.",
@@ -7103,6 +7105,7 @@
   ]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "We have 3. How many more fifths make 3 2⁄5?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Try a mixed number: 2 and 4 fifths.",

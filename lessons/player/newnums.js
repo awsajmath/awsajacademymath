@@ -38,7 +38,7 @@
   function boxHTML(tpl, v) {
     if (!/\bjbox\b/.test(tpl.open)) return tpl.raw.replace(/ data-an="[^"]*"/, '').replace(/^<span/, '<span data-an="' + fmt(v) + '"');   // Show answer writes it in (magic.js)
     const kd = (/<span class="(kd[^"]*)"/.exec(tpl.raw) || [])[1] || 'kd ans';
-    return tpl.open.replace(/data-an="[^"]*"/, 'data-an="' + fmt(v) + '"') + String(v).split('').map(d => `<span class="jd"><span class="${kd}">${d}</span></span>`).join('') + '</span>';
+    return tpl.open.replace(/data-an="[^"]*"/, 'data-an="' + fmt(v) + '"') + String(v).split('').map((d, i, a) => `<span class="jd"><span class="${kd}">${d}</span></span>` + (/data-c=","/.test(tpl.raw) && a.length > 3 && i < a.length - 1 && (a.length - 1 - i) % 3 === 0 ? '<span class="js" data-c=","></span>' : '')).join('') + '</span>';
   }
   // tokens back to HTML with the new numbers: vals[i] = { v, box } for the i-th number
   function write(tok, vals) {
@@ -428,7 +428,7 @@
   const L = window.LESSON || {}, GP = L.guideProblems || {}, GS = L.guideSlides || [];
   const HERE = (document.currentScript && document.currentScript.src) || '', DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
   if (DIR) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = DIR + 'newnums.css'; document.head.appendChild(l); }
-  const SLUG = L.id || (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '';
+  const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || String(L.id || '').toLowerCase().replace(/_/g, '-');
   const ON = {};                                    // the problems with new numbers now: q -> { m, D, p, els, was, ... }
   const READ = new Map();                           // each problem, read once
   const P = () => window.AwsajPlayer, slidesOf = () => (P() || {}).slides || [];
@@ -446,7 +446,7 @@
   const SKIP = '.pm,.nnb,.answer,.talkf,.badge,.bar,.goal,.aval,.wansv,style,script,template,.ps-layer,.fbb,.rgw,.rgw-same,.rgw-p,.rgb,.psb';
   function blocksOf(el) {
     const o = [], go = e => { for (const c of e.children) { if (c.matches(SKIP)) continue; if (c.matches('.fillarea,.fillin')) go(c); else {
-      const k = c.cloneNode(true); k.querySelectorAll('.mglue,.eqkeep').forEach(x => x.replaceWith(...x.childNodes)); k.querySelectorAll('[data-mg]').forEach(x => x.remove()); o.push({ el: c, tag: c.tagName.toLowerCase(), cls: c.className || '', html: k.innerHTML }); } } };
+      const k = c.cloneNode(true); k.querySelectorAll('.mglue,.eqkeep,.fillglue').forEach(x => x.replaceWith(...x.childNodes)); k.querySelectorAll('[data-mg]').forEach(x => x.remove()); k.querySelectorAll('.mg-host').forEach(x => x.classList.remove('mg-host')); o.push({ el: c, tag: c.tagName.toLowerCase(), cls: c.className || '', html: k.innerHTML }); } } };
     go(el); return o;
   }
   function kitOf(m) {
@@ -554,8 +554,9 @@
     // 2. its answers: the slide's answer line, the answers slide
     const sec = m.slide.el.closest('section'), line = sec.querySelector(':scope .answer');
     if (line && m.slide.kind === 'slide') put(X, () => line.innerHTML, v => { line.innerHTML = v; }, 'Answer: ' + (p.answerHTML || ans.join('; ')));
-    else if (line) { const bits = line.innerHTML.split(/\s+[|·]\s+/), c = cellAt(m, i), n = sec.querySelectorAll('.ecell, .ccell, .wcell').length;
-      if (bits.length === n && c >= 0) { const sep = /\s\|\s/.test(line.innerHTML) ? ' | ' : ' · ', own = bits[c]; X.undo.push(() => { const b = line.innerHTML.split(/\s+[|·]\s+/); b[c] = own; line.innerHTML = b.join(sep); }); bits[c] = (/^\s*Answers?:\s*/i.exec(own) || [''])[0] + (p.answerHTML || ans.join('; ')); line.innerHTML = bits.join(sep); } }
+    else if (line && lineParts(line, sec.querySelectorAll('.ecell, .ccell, .wcell').length)[cellAt(m, i)]) { const LP = line.querySelectorAll(':scope > .lp')[cellAt(m, i)]; put(X, () => LP.innerHTML, v => { LP.innerHTML = v; }, p.answerHTML || ans.join('; ')); }
+    else if (line) { const c = cellAt(m, i), n = sec.querySelectorAll('.ecell, .ccell, .wcell').length, cut = h => { if (n === 1) return [h]; const b = h.split(/\s+\|\s+/); return b.length === n ? b : h.split(/\s+[|·]\s+/); }, bits = cut(line.innerHTML);
+      if (bits.length === n && c >= 0) { const sep = /\s\|\s/.test(line.innerHTML) ? ' | ' : ' · ', own = bits[c]; X.undo.push(() => { const b = cut(line.innerHTML); b[c] = own; line.innerHTML = b.join(sep); }); bits[c] = (/^\s*Answers?:\s*/i.exec(own) || [''])[0] + (p.answerHTML || ans.join('; ')); line.innerHTML = bits.join(sep); } }
     const ab = answerBox(m, i);
     if (ab) {
       ab.classList.add('nn-ans'); X.undo.push(() => ab.classList.remove('nn-ans'));     // a longer sentence keeps its size beside its answer (player.js fillCell)
@@ -574,12 +575,20 @@
     // 4. the lists of problems (Contents, Feedback), Show me's own answer
     const toc = [].concat(...(((window.AwsajNav || {}).toc) || []).map(x => x.items || [])).filter(x => x.key === m.q); toc.forEach(x => put(X, () => x.text, v => { x.text = v; }, plainText(p)));
     const it = window.AwsajSteps && AwsajSteps._item && AwsajSteps._item(m.q); if (it && it.ans) put(X, () => it.ans, v => { it.ans = v; }, ans.join('; '));
-    const w4 = m.slide.el.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[cellAt(m, i)]; if (w4) put(X, () => w4.a, v => { w4.a = v; }, p.answerHTML || ans.join('; '));     // Show answer reads it (magic.js)
+    const w4 = m.slide.el.matches('.wcell') && Array.isArray(L.warm4) && L.warm4[cellAt(m, i)]; if (w4) put(X, () => w4.a, v => { w4.a = v; }, ans.join('; '));     // Show answer reads it (magic.js)
     // Talk first asks about the lesson's own numbers
-    const tf = sec.querySelector(':scope > .talkf'); if (tf && m.slide.kind === 'slide') put(X, () => tf.style.display, v => { tf.style.display = v; }, 'none');
+    const tf = sec.querySelector(':scope > .talkf'); if (tf && m.slide.kind === 'slide') { put(X, () => sec.classList.contains('tfone'), v => { sec.classList.toggle('tfone', v); }, false); put(X, () => tf.style.display, v => { tf.style.display = v; }, 'none'); }
+    // the sentence start of an "explain" problem gives the lesson's own reason (whystart.js)
+    m.slide.el.querySelectorAll('aw-why').forEach(w => put(X, () => w.style.display, v => { w.style.display = v; }, 'none'));
     ink(m, X); forget(m, i); menu(m); strip(m);
     if (window.AwsajRegen && AwsajRegen.inSlide) AwsajRegen.inSlide(m, p);
     draw(m); return true;
+  }
+  // the parts of an exit ticket's answer line, one for each problem (as magic.js lineParts)
+  function lineParts(line, n) {
+    const p = [...line.querySelectorAll(':scope > .lp')]; if (p.length) return p.length === n ? p : [];
+    const m = line.innerHTML.match(/^(\s*Answer:\s*)?([\s\S]*)$/), t = m[2].split(/(\s\|\s)/); if (n < 2 || t.length !== 2 * n - 1) return [];
+    line.innerHTML = (m[1] || '') + t.map((x, i) => `<span class="${i % 2 ? 'lps' : 'lp'}">${x}</span>`).join(''); return [...line.querySelectorAll(':scope > .lp')];
   }
   // a kit's problem on the answers slide: the blocks that repeat the slide's get the slide's new ones; the rest as the kit says (p.ansBlocks)
   function kitAnswers(X, R0, p, ab, ans) {

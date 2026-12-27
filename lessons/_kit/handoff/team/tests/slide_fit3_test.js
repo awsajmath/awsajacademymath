@@ -7,6 +7,7 @@
 // - PK4 to G2 guide: the Concrete/visual section shows only its Concrete and Visual lines; the rest is in More help.
 //   node lessons/_kit/handoff/team/tests/slide_fit3_test.js PORT
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const { MEASURE } = require('./slide_fit3_audit.js');

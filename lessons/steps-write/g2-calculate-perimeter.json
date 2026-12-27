@@ -229,7 +229,7 @@
    "6 cm by 3 cm"
   ],
   "answer": "6 cm by 3 cm · 7 cm by 2 cm. Also 5 cm by 4 cm and 8 cm by 1 cm.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm by ? cm"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? cm by ? cm"]}], [{"k": "own"}, {"k": "eq", "rows": ["? cm by ? cm"]}], {"k": "own"}, [{"k": "own", "marks": [["fill", 45.25, 81.5, 235.5, 117.75, "y"], ["path", "M45.25 81.5h235.5v117.75h-235.5z", "r"], ["t", 163.0, 140.375, "6 cm by 3 cm", "k", 26], ["fill", 320.0, 81.5, 274.75, 78.5, "y"], ["path", "M320 81.5h274.75v78.5h-274.75z", "b"], ["t", 457.375, 120.75, "7 cm by 2 cm", "k", 26]]}, {"k": "eq", "rows": ["6 cm by 3 cm", "7 cm by 2 cm"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? cm by ? cm"]}]]], "write": [[{"k": "own", "marks": [["t", 320.4, 60.4, "length + width = half", "k", 30]]}, {"k": "eq", "rows": ["? cm by ? cm"]}], [{"k": "own", "marks": [["t", 320.4, 60.4, "9 + 9 = 18", "k", 30]]}, {"k": "eq", "rows": ["? cm by ? cm"]}], [{"k": "own", "marks": [["fill", 45.25, 81.5, 235.5, 117.75, "y"], ["path", "M45.25 81.5h235.5v117.75h-235.5z", "r"], ["t", 163.0, 140.375, "6 cm by 3 cm", "k", 26]]}, {"k": "eq", "rows": ["? cm by ? cm"]}], [{"k": "own", "marks": [["fill", 45.25, 81.5, 235.5, 117.75, "y"], ["path", "M45.25 81.5h235.5v117.75h-235.5z", "r"], ["t", 163.0, 140.375, "6 cm by 3 cm", "k", 26], ["fill", 320.0, 81.5, 274.75, 78.5, "y"], ["path", "M320 81.5h274.75v78.5h-274.75z", "b"], ["t", 457.375, 120.75, "7 cm by 2 cm", "k", 26]]}, {"k": "eq", "rows": ["6 cm by 3 cm", "7 cm by 2 cm"]}]]}
  },
  "exit-0": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -347,6 +347,7 @@
   "answer": "100 cm − 30 cm = 70 cm."
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "Look at the opposite sides. Are they the same length?"},
   "goal": "We decide: are opposite sides of a rectangle equal?",
   "steps": [
    "The top is 6 squares. The bottom is 6 squares.",
@@ -363,6 +364,7 @@
   "keep": [{"k": "gk", "p": [["rect", ["6 squares", null, "6 squares", null], {"g": [6, 4]}]]}, {"k": "gk", "p": [["rect", [null, "4 squares", null, "4 squares"], {"g": [6, 4]}]]}, {"k": "gk", "p": [["rect", ["6 squares", "4 squares", "6 squares", "4 squares"], {"g": [6, 4]}], ["opt", ["equal", "not equal"], {}]]}]
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many sides did Reem add?"},
   "goal": "We decide: who is right, Reem or Eman?",
   "steps": [
    "Perimeter is all the way around. The rectangle has 4 sides.",

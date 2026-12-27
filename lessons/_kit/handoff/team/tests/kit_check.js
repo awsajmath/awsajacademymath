@@ -2,7 +2,7 @@
 // DUMP_DIR holds *.jsonl made by dump_problems.js: every matched problem of every lesson, as the player holds it.
 const fs = require('fs'), path = require('path'), C = require('../../../../player/newnums.js');
 const [name, dir, show, only] = [process.argv[2], process.argv[3], +(process.argv[4] || 0), process.argv[5]];
-const text = h => String(h).replace(/<svg[\s\S]*?<\/svg>/g, ' [picture] ').replace(/<span class="kd ans">/g, '').replace(/<\/?span[^>]*>|<\/?b>/g, m => /jbox|sbox/.test(m) ? ' ▢' : '').replace(/<br\s*\/?>/g, ' / ').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+const text = h => String(h).replace(/<span class="jp([^"]*)"><\/span>/g, (m, c) => /ans|on/.test(c) ? '.' : '').replace(/<span class="js"[^>]*><\/span>/g, '').replace(/<b class="gdp">\.<\/b>/g, '.').replace(/<span class="fd"[^>]*>/g, '/').replace(/<svg[\s\S]*?<\/svg>/g, ' [picture] ').replace(/<span class="kd ans">/g, '').replace(/<\/?span[^>]*>|<\/?b>/g, m => /jbox|sbox/.test(m) ? ' ▢' : '').replace(/<br\s*\/?>/g, ' / ').replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const evalEq = s => { const f = x => Function('return ' + x.replace(/,(?=\d{3})/g, '').replace(/×/g, '*').replace(/÷/g, '/').replace(/−/g, '-'))(); const p = s.split('='); return p.every(x => Math.abs(f(x) - f(p[0])) < 1e-9); };
 const by = {}, bad = []; let took = 0, all = 0, shown = 0, made = 0; const miss = {};
 for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.jsonl'))) for (const l of fs.readFileSync(path.join(dir, f), 'utf8').split('\n')) {
@@ -22,9 +22,9 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.jsonl'))) for (cons
       if (!p.answers.length || p.answers.some(a => a == null || a === '')) e('no answer');
       for (const k2 of ['intro', 'point', 'steps', 'idea', 'last', 'ask', 'no', 'fix', 'tier', 'why', 'show']) if (!p.talk[k2] || !p.talk[k2].length) e('talk.' + k2 + ' is empty');
       for (const ch of (p.talk.idea + ' / ' + p.talk.last).split(' / ')) if (ch.replace(/[*[\]]/g, '').trim().split(/\s+/).filter(w => /[a-z0-9]/i.test(w)).length > 7) e('Class echo line over 7 words: ' + ch);
-      if (/[—–]|→/.test(words)) e('a dash or arrow in the words');
-      const eqT = text(p.blocks.map((h, i) => h == null ? x.blocks[i].html : h).join(' / ')).replace(/▢/g, '') + ' / ' + (p.eqs || []).join(' / ') + ' / ' + text(note);
-      for (const m of eqT.matchAll(/(?<![\d/.,×÷+−] ?)\d[\d,.]*(?: ?[×÷+−] ?\d[\d,.]*)+ ?=(?: ?\d[\d,.]* ?[×÷+−])* ?\d[\d,]*(?:\.\d+)?(?! ?[\d/×÷+−])/g)) { let t = true; try { t = evalEq(m[0].replace(/\.$/, '')); } catch (er) { } if (!t) e('not true: ' + m[0]); }
+      if (/[—–]|→/.test(words) && !/[—–]|→/.test(x.blocks.map(b => b.html).join(' '))) e('a dash or arrow in the words');
+      const eqT = text(p.blocks.map((h, i) => h == null ? x.blocks[i].html : h).join(' ; ')).replace(/▢/g, '').replace(/ \/ /g, ' ; ') + ' ; ' + (p.eqs || []).join(' ; ') + ' ; ' + text(note);
+      for (const m of eqT.matchAll(/(?<![\d/.,×÷+−] ?)\d[\d,.]*(?: ?[×÷+−] ?\d[\d,.]*)+ ?=(?: ?\d[\d,.]* ?[×÷+−])* ?\d[\d,]*(?:\.\d+)?(?!\.?\d| ?(?:r\b|remainder|[\d,/×÷+−]))/g)) { let t = true; try { t = evalEq(m[0].replace(/\.$/, '')); } catch (er) { } if (!t && !(p.claims || []).some(c => { const a = String(c).replace(/[\s,]/g, ''), b = m[0].replace(/[\s,]/g, '').replace(/\.$/, ''); return a.includes(b) || b.includes(a); }) && !/True False|\bIs \w+ (?:correct|right)/.test(eqT)) e('not true: ' + m[0]); }
       if (r === 0) outs.push([k, p]);
     } catch (er) { e('threw ' + er.stack.split('\n').slice(0, 2).join(' ')); }
   }

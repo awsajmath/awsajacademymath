@@ -443,24 +443,27 @@
   "e": {
    "mode": "swap",
    "slide": 21,
-   "p": "Put 3 in each number sentence. Then cover the 3.",
+   "p": "3 balls are out. Some are in the box. Find 2 ways.",
    "lines": [
-    "{3} + {5} = {8}",
-    "{7} − {3} = {4}"
+    "3 + {2} = {5}",
+    "3 + {4} = {7}"
    ],
-   "test": "3 in v and max(v)<=10 and (v[0]+v[1]==v[2] or v[0]-v[1]==v[2])",
-   "find": "[(3,b,3+b) for b in range(8)]+[(a,3,a-3) for a in range(3,11)]",
-   "also": "A friend finds the 3. Any true sentence with 3 works.",
-   "say": "Write it. Cover the 3. A friend finds it.",
-   "ask": "Is your number sentence true?",
-   "mistake": "Uses 3, but the number sentence is not true.",
+   "draw": {
+    "pic": "3 balls in a row, then a plus sign, then a big closed box with a question mark."
+   },
+   "test": "3+v[0]==v[1] and 0<v[0]<=7",
+   "find": "[(k,3+k) for k in range(1,8)]",
+   "also": "Any number in the box works. Count on from 3.",
+   "say": "Start at 3. Count on.",
+   "ask": "How many could be in the box?",
+   "mistake": "Writes only the balls in the box as the total.",
    "steps": [
-    "Use 3 and 5.",
-    "3 + 5 = 8. It has a 3.",
-    "Cover the 3. A friend counts from 5 to 8: 3 jumps.",
-    "So the missing number is 3."
+    "3 balls are out.",
+    "Say 2 balls are in the box.",
+    "Count on from 3: 4, 5.",
+    "So 3 + 2 = 5."
    ],
-   "why": "The other 2 numbers help us find the missing number."
+   "why": "The 2 parts make the whole."
   }
  },
  "k-months-of-the-year": {
@@ -936,36 +939,28 @@
  "k-recognise-a-quarter-of-a-quantity": {
   "y": {
    "mode": "add",
-   "p": "Use 2 cards each time. Find 3 ways.",
+   "p": "Use 2 cards each time. Use the plates to help. Find 2 ways.",
    "lines": [
-    "A fourth of {8} is {2}.",
-    "A fourth of {12} is {3}.",
-    "A fourth of {16} is {4}."
+    "A fourth of {4} is {1}.",
+    "A fourth of {8} is {2}."
    ],
    "draw": {
-    "cards": [
-     "2",
-     "3",
-     "4",
-     "8",
-     "12",
-     "16"
-    ]
+    "pic": "4 number cards 1, 2, 4, 8 in a row. Under them 4 empty plates in a row. Finished: 2 dots on each plate."
    },
-   "test": "v[0]==4*v[1] and set(v)<={2,3,4,8,12,16}",
-   "find": "[(8,2),(12,3),(16,4)]",
-   "count": 3,
-   "also": "These are all the ways.",
-   "say": "Make 4 equal groups. Look at 1 group.",
-   "ask": "How many are in each of the 4 groups?",
-   "mistake": "Makes 2 groups: a fourth of 8 is 4.",
+   "test": "v[0]==4*v[1] and v[0] in (1,2,4,8) and v[1] in (1,2,4,8)",
+   "find": "[(4,1),(8,2)]",
+   "count": 2,
+   "also": "These are the only 2 ways.",
+   "say": "A fourth is 1 of 4 equal groups.",
+   "ask": "Share 8 on the 4 plates. How many on 1 plate?",
+   "mistake": "Writes a fourth of 8 is 4. 4 is a half.",
    "steps": [
-    "Pick card 8. Draw 8 dots.",
-    "Make 4 equal groups.",
-    "Each group has 2.",
+    "Take the card 8. Share 8 dots on the 4 plates.",
+    "Each plate has 2 dots.",
+    "Take the card 2.",
     "So a fourth of 8 is 2."
    ],
-   "why": "A fourth is 1 of 4 equal groups."
+   "why": "4 equal plates make fourths."
   },
   "e": {
    "mode": "add",
@@ -2597,24 +2592,28 @@
   "e": {
    "mode": "swap",
    "slide": 23,
-   "p": "Show 20 with tens and ones. Find 2 ways.",
-   "lines": [
-    "20 is {2} tens and {0} ones.",
-    "20 is {1} ten and {10} ones."
-   ],
-   "test": "10*v[0]+v[1]==20",
-   "find": "[(2,0),(1,10),(0,20)]",
-   "also": "0 tens and 20 ones also works.",
-   "say": "1 ten is the same as 10 ones.",
-   "ask": "What is 1 ten the same as?",
-   "mistake": "Writes 1 ten and 20 ones.",
+   "p": "Circle all the cards that show 20.",
+   "draw": {
+    "cards": [
+     "2 tens",
+     "2 ones",
+     "20 ones",
+     "1 ten",
+     "10 + 10"
+    ]
+   },
+   "open": "2 tens, 20 ones and 10 + 10 are circled.",
+   "also": "There are 3: 2 tens, 20 ones and 10 + 10.",
+   "say": "2 tens is the same as 20 ones.",
+   "ask": "How many ones are in 1 ten?",
+   "mistake": "Circles 2 ones. That is only 2.",
    "steps": [
-    "20 is 2 tens and 0 ones.",
-    "Open 1 ten. It makes 10 ones.",
-    "Now there is 1 ten and 10 ones.",
-    "So 20 is 1 ten and 10 ones too."
+    "1 ten is 10.",
+    "2 tens is 10 and 10 more: 20.",
+    "Look for more cards that make 20.",
+    "So 2 tens, 20 ones and 10 + 10 show 20."
    ],
-   "why": "1 ten is equal to 10 ones."
+   "why": "10 and 10 more is 20."
   }
  },
  "k-unitising": {
@@ -2644,24 +2643,22 @@
   "e": {
    "mode": "swap",
    "slide": 23,
-   "p": "Make 20. Use only 2s, only 5s or only 10s. Find 2.",
-   "lines": [
-    "{4} counters. Each value is {5}.",
-    "{2} counters. Each value is {10}."
-   ],
-   "test": "v[0]*v[1]==20 and v[1] in (2,5,10)",
-   "find": "[(10,2),(4,5),(2,10)]",
-   "also": "10 counters with a value of 2 also works.",
-   "say": "Pick a value. Count in it until 20.",
-   "ask": "How many 5s make 20?",
-   "mistake": "Mixes values, like 5 and 10.",
+   "p": "Circle counters that make 10. Use the same kind. Find 2 ways.",
+   "draw": {
+    "pic": "Top row: 6 yellow counters with the number 2. Bottom row: 4 blue counters with the number 5. Finished: a red ring around 5 of the 2s and a red ring around 2 of the 5s."
+   },
+   "open": "5 counters of 2 are in one ring. 2 counters of 5 are in the other ring.",
+   "also": "5 counters of 2, and 2 counters of 5.",
+   "say": "Count in 2s, or count in 5s.",
+   "ask": "Count in 5s. When do you get to 10?",
+   "mistake": "Circles 10 counters. Each counter is more than 1.",
    "steps": [
-    "Pick 5s.",
-    "Count in 5s: 5, 10, 15, 20.",
-    "That is 4 counters.",
-    "So 4 counters with a value of 5 make 20."
+    "Look at the 5s.",
+    "Count in 5s: 5, 10.",
+    "That is 2 counters.",
+    "So 2 counters of 5 make 10."
    ],
-   "why": "Counters with a greater value need fewer counters."
+   "why": "1 counter can be worth more than 1."
   }
  },
  "k-use-a-number-line-to-20": {

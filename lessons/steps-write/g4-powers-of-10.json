@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "Does the paper corner fit at every vertex?"},
   "goal": "We find: how many right angles are in a square.",
   "steps": [
    "Find the 4 vertices of the square.",
@@ -405,6 +406,7 @@
   }
  },
  "youdo-7": {
+  "asks": {"n": 5, "3": "Is 18 ten times 8, or 10 more than 8?"},
   "goal": "We find: the numbers 10 times the size of 8, 15 and 120.",
   "steps": [
    "80 = 8 × 10: yes.",
@@ -491,6 +493,7 @@
   "answer": "48 ÷ 6 = 8."
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "How many ones are as long as 1 ten?"},
   "goal": "We find: how many ones make 1 ten.",
   "steps": [
    "Put ones next to 1 ten.",
@@ -545,6 +548,7 @@
   }
  },
  "pre-2": {
+  "asks": {"n": 3, "2": "10 tens make 100. Which place is that?"},
   "goal": "We find: the missing place.",
   "steps": [
    "From the right: O is ones and T is tens.",

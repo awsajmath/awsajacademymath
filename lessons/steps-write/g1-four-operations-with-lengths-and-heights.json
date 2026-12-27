@@ -47,6 +47,7 @@
   "answer": "Half of 18 cm is 9 cm."
  },
  "warm-1": {
+  "asks": {"n": 3, "1": "Which line stops first?"},
   "goal": "We decide: which line is the shortest?",
   "steps": [
    "They start at the same line.",
@@ -274,6 +275,7 @@
   "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [15, 0], [15, 2.142857142857143], [0, 2.142857142857143]], "t": "15 cm", "c": "r"}, {"p": [[0, 0], [9, 0], [9, 2.142857142857143], [0, 2.142857142857143]], "t": "9 cm", "c": "b"}]}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]]}, {"parts": [[9, "9 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[15, "15 cm", "r"]]}, {"parts": [[9, "9 cm", "b"], [6, "?", "y", "d"]]}]}]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many cubes of 5 cm make 20 cm?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Pick a cube of 5 cm.",
@@ -372,6 +374,7 @@
   "keep": [0, 2, {"k": "gk", "p": [["nl", 6, 22, 1, {"j": [[20, 10, "−10"], [10, 8, "−2"]], "m": {"20": "r", "8": "b"}, "l": [10, 15]}], ["eq", "20 − 12 = {b:8}", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "12 + 8 = 20", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "20 − 12 = {b:8} cm", 32], ["opt", ["add", "subtract", "double", "half"], {}]]}]
  },
  "youdo-5": {
+  "asks": {"n": 5, "2": "There are 4 cubes of 5 cm. How do we count them?"},
   "goal": "We decide: do 4 cubes of 5 cm make 20 cm?",
   "steps": [
    "There are 4 cubes. Each cube is 5 cm.",

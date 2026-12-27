@@ -14,6 +14,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-1": {
+  "asks": {"n": 6, "2": "Look at 6. Is it 4 or less, or 5 or more?"},
   "goal": "We find: 4,762 rounded to the nearest 100.",
   "steps": [
    "Circle the hundreds digit: 7.",
@@ -144,6 +145,7 @@
   "seePics": [[{"k": "line", "lo": -6, "hi": 6, "pts": [[-3, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−3 + 5 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-3, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−3 + 5 = ?", "jump right 5"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-3, "start", "r"]], "jumps": [[-3, 0, "3"]]}, {"k": "eq", "rows": ["−3 + 5 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-3, "start", "r"]], "jumps": [[-3, 0, "3"], [0, 2, "2"]], "ask": [2]}, {"k": "eq", "rows": ["−3 + 5 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-4, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−4 + 4 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-4, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−4 + 4 = ?", "jump right 4"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-4, "start", "r"]], "jumps": [[-4, -3, "1"], [-3, -2, "2"], [-2, -1, "3"], [-1, 0, "4"]], "ask": [0]}, {"k": "eq", "rows": ["−4 + 4 = ?"]}], {"k": "eq", "rows": ["−3 + 5 = ?", "−4 + 4 = ?"]}]
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "What do we do to go to the next number?"},
   "goal": "We find: the missing number in −4, −3, ?, −1, 0.",
   "steps": [
    "−4, −3, ?, −1, 0: the numbers go up 1 for each box.",
@@ -211,6 +213,7 @@
   "seePics": [-1, -1, -1, -1, [{"k": "line", "lo": -6, "hi": 12, "pts": [[-5, "", "r"], [11, "", "b"]], "jumps": [[-5, 0, "5"], [0, 11, "11"]], "vert": true, "lab": [-5, 0, 5, 11]}, {"k": "eq", "rows": ["5 + 11 = ?"]}], {"k": "eq", "rows": ["height: ? m"]}]
  },
  "youdo-0": {
+  "asks": {"n": 5, "3": "What sign do we write for numbers below zero?"},
   "goal": "We find: the missing numbers on the line.",
   "steps": [
    "Read the numbers you know: −6, −4, −2, 0, 1, 3, 4.",
@@ -266,6 +269,7 @@
   "seePics": [-1, -1, [{"k": "own", "marks": [["dot", 60, 379.68, "b"], ["dot", 60, 68.46000000000001, "r"], ["arrow", 2, 379.68, 2, 246.3, "b"], ["t", -22, 313.0, "6", "b", 30], ["line", -12, 246.3, 60, 246.3, "k"], ["arrow", 2, 246.3, 2, 68.46000000000001, "r"], ["t", -22, 157.4, "8", "r", 30]], "crop": [-60, 0, 264, 482], "h": 300}, {"k": "eq", "rows": ["6 + 8 = ?"]}], {"k": "eq", "rows": ["difference: ? degrees"]}]
  },
  "youdo-4": {
+  "asks": {"n": 6, "4": "How many more floors do we go down after 0?"},
   "goal": "We find: the floor the elevator is on now.",
   "steps": [
    "Read the story two times.",
@@ -305,6 +309,7 @@
   "seePics": [[{"k": "line", "lo": -6, "hi": 6, "pts": [[-1, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−1 − 3 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-1, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−1 − 3 = ?", "jump left 3"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-1, "start", "r"]], "jumps": [[-1, -2, "1"], [-2, -3, "2"], [-3, -4, "3"]], "ask": [-4]}, {"k": "eq", "rows": ["−1 − 3 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-4, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−4 + 7 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-4, "start", "r"]], "jumps": []}, {"k": "eq", "rows": ["−4 + 7 = ?", "jump right 7"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-4, "start", "r"]], "jumps": [[-4, 0, "4"]]}, {"k": "eq", "rows": ["−4 + 7 = ?"]}], [{"k": "line", "lo": -6, "hi": 6, "pts": [[-4, "start", "r"]], "jumps": [[-4, 0, "4"], [0, 3, "3"]], "ask": [3]}, {"k": "eq", "rows": ["−4 + 7 = ?"]}], {"k": "eq", "rows": ["−1 − 3 = ?", "−4 + 7 = ?"]}]
  },
  "pre-2": {
+  "asks": {"n": 4, "3": "Which is lower on the thermometer: 2 °C or −3 °C?"},
   "goal": "We decide: which is colder, 2 °C or −3 °C.",
   "steps": [
    "Find 2 and −3 on the thermometer.",
@@ -320,6 +325,7 @@
   "answer": "−3 °C"
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "Which negative number is furthest left on the number line?"},
   "goal": "We find: the order from smallest to greatest.",
   "steps": [
    "The negative numbers are less than 0. Put them first.",
@@ -352,6 +358,7 @@
   "box": ["−7", "−4", "−2", "0", "3"]
  },
  "youdo-2": {
+  "asks": {"n": 3, "2": "Which temperature is closest to 0?"},
   "goal": "We find: the warmest temperature.",
   "steps": [
    "All 3 numbers are below 0.",
@@ -381,6 +388,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "2": "Start at 0. Go 7 to the left. Where are you?"},
   "goal": "We decide: is each sentence true or false?",
   "steps": [
    "−5 is to the left of −3, and −5 is less than −3. False.",
@@ -426,7 +434,7 @@
    "= 1"
   ],
   "answer": "−2 + 5 − 2 = 1 · −2 + 8 − 5 = 1. The jump up is 3 more than the jump down.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["path", "M262.8 118Q334.3 -32 402.8 118M387.8 112L402.8 118L405.8 101", "r"], ["t", 334.3, 25.0, "+ 5", "r", 26], ["t", 405.8, 160, 3, "r", 24], ["path", "M405.8 118Q377.2 48 351.6 118M366.6 112L351.6 118L348.6 101", "b"], ["t", 441.8, 82, "− 2", "b", 26], ["t", 348.6, 160, 1, "b", 24], ["dot", 348.6, 124, "b"]]}, {"k": "eq", "rows": ["−2 + 5 − 2 = 1", "−2 + 8 − 5 = 1"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M262.8 118Q334.3 -32 402.8 118M387.8 112L402.8 118L405.8 101", "r"], ["t", 334.3, 25.0, "+ 5", "r", 26], ["t", 405.8, 160, 3, "r", 24], ["dot", 262.5, 126, "r"]]}, {"k": "own", "marks": [["path", "M262.8 118Q334.3 -32 402.8 118M387.8 112L402.8 118L405.8 101", "r"], ["t", 334.3, 25.0, "+ 5", "r", 26], ["t", 405.8, 160, 3, "r", 24], ["ring", 331, 144, 34, 32], ["t", 348.6, 160, 1, "b", 24]]}, {"k": "own", "marks": [["path", "M262.8 118Q334.3 -32 402.8 118M387.8 112L402.8 118L405.8 101", "r"], ["t", 334.3, 25.0, "+ 5", "r", 26], ["t", 405.8, 160, 3, "r", 24], ["path", "M405.8 118Q377.2 48 351.6 118M366.6 112L351.6 118L348.6 101", "b"], ["t", 441.8, 82, "− 2", "b", 26]]}, [{"k": "own", "marks": [["path", "M262.8 118Q334.3 -32 402.8 118M387.8 112L402.8 118L405.8 101", "r"], ["t", 334.3, 25.0, "+ 5", "r", 26], ["t", 405.8, 160, 3, "r", 24], ["path", "M405.8 118Q377.2 48 351.6 118M366.6 112L351.6 118L348.6 101", "b"], ["t", 441.8, 82, "− 2", "b", 26], ["t", 348.6, 160, 1, "b", 24], ["dot", 348.6, 124, "b"]]}, {"k": "eq", "rows": ["−2 + 5 − 2 = 1", "−2 + 8 − 5 = 1"]}]]}
  },
  "wedo-1": {
   "goal": "We find: the difference between the temperatures.",

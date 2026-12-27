@@ -14,6 +14,7 @@
 //   that did not change; Lesson puts it back; Print set opens the set and its key.
 //   node lessons/_kit/handoff/team/tests/regen_buttons_test.js PORT [screenshot dir]
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path');
