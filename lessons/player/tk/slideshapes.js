@@ -10,7 +10,7 @@
 (function () {
   'use strict';
   const S = window.AwsajSlide; if (!S || window.AwsajSlideShapes) return;
-  const SHAPE = /^(shapes2d|patternblocks|paperfold|geoboard|shapehunt|shapepicture|tangram|symmetry|angle|walkedge|grid|quadgrid|areamodel)$/, PART = /^(fractionbar|fractionstrips|fractioncircles|partition|fractionlines|mixedfrac|fracamount|decimalgrid|piegraph)$/, SOLID = /^(shapes3d|shapehunt|volume)$/;
+  const SHAPE = /^(shapes2d|patternblocks|paperfold|geoboard|shapehunt|shapepicture|tangram|symmetry|walkedge|grid|quadgrid|areamodel)$/, PART = /^(fractionbar|fractionstrips|fractioncircles|partition|fractionlines|mixedfrac|fracamount|decimalgrid|piegraph)$/, SOLID = /^(shapes3d|shapehunt|volume)$/;
   const INK = '#1d2733', Q = 'rect,circle,ellipse,polygon,path';
   /* ---------------- colors */
   const hex = c => { let m; if (!c || c === 'none') return ''; if ((m = /^#([0-9a-f]{3})$/i.exec(c))) return '#' + [...m[1]].map(x => x + x).join('').toLowerCase(); if (/^#[0-9a-f]{6}$/i.test(c)) return c.toLowerCase();
@@ -116,7 +116,7 @@
   const NOT = '(?! (?:dashed|line|dot|arrow|cubes))';
   function learn(ctx, each) {
     ctx.sl = null; vars(ctx); const key = ctx.def.key, R = read(); if (!R) return; const said = saidOf(ctx), has = n => new RegExp(`\\b${n}\\b${NOT}`).test(said), prob = ((R.r.el.textContent || '') + '').toLowerCase();
-    let ss = null; if (PART.test(key)) ss = learnPart(ctx, R, each, has); else { const f = SHAPE.test(key) && learnShape(ctx, R, each, has, prob), s = SOLID.test(key) && learnSolid(ctx, R, each, has); if (f || s) ss = Object.assign({ W: {} }, f, s); }
+    let ss = null; if (key === 'angle') ss = learnAngle(ctx, R, each); else if (PART.test(key)) ss = learnPart(ctx, R, each, has); else { const f = SHAPE.test(key) && learnShape(ctx, R, each, has, prob), s = SOLID.test(key) && learnSolid(ctx, R, each, has); if (f || s) ss = Object.assign({ W: {} }, f, s); }
     if (!ss) return; ctx.sl = Object.assign({ M: {}, W: {} }, ss, { ss: true }); vars(ctx);
     if (!ctx._slo && window.MutationObserver) { ctx._slo = new MutationObserver(() => { if (ctx.sl) S.paint(ctx); ctx._slo.takeRecords(); }); ctx._slo.observe(ctx.v.box, { childList: true, subtree: true }); }
   }
@@ -182,6 +182,17 @@
       if (b && !txt) e.style.stroke = strong(m[b], .42); });
     const D = big.filter(q => light(q[1]) < .5); if (D.length) v.querySelectorAll('text, line[stroke-linecap]').forEach(t => { const st = getComputedStyle(t), b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2, d = D.find(q => x > q[2].left && x < q[2].right && y > q[2].top && y < q[2].bottom); if (!d) return; if (t.tagName === 'text') t.style.fill = '#fff'; else if (light(hex(st.stroke) || '#ffffff') < .35 && b.width < d[2].width * .8 && b.height < d[2].height * .5) t.style.stroke = '#fff'; });
   }
+  /* ---------------- 2b. parts of one angle: a part takes the color of the slide's part with the same number, or the same place */
+  function learnAngle(ctx, R, each) {
+    let F = []; R.r.S.some(v => { const P = [...v.querySelectorAll('path')].map(e => { const n = /^M([-\d.]+)[ ,]+([-\d.]+) *L([-\d.]+)[ ,]+([-\d.]+) *A.*?([-\d.]+)[ ,]+([-\d.]+) *Z$/i.exec((e.getAttribute('d') || '').trim()), c = hex(getComputedStyle(e).fill); if (!n || !tinted(c)) return null; const [x, y, x1, y1, x2, y2] = n.slice(1).map(Number), b = e.getBoundingClientRect(), up = Math.atan2(y - (y1 + y2) / 2, (x1 + x2) / 2 - x), a = Math.min(...[[x1, y1], [x2, y2]].map(q => ((Math.atan2(y - q[1], q[0] - x) - up + 9 * Math.PI) % (2 * Math.PI)) - Math.PI)); return { c, id: x.toFixed(0) + ',' + y.toFixed(0), a: ((up + a) * 180 / Math.PI + 721) % 360, b }; }).filter(Boolean); const Q0 = P.filter(p => p.id === P[0].id);
+      if (Q0.length > 1 && Q0.length < 5 && new Set(Q0.map(p => p.c)).size === Q0.length) { F = Q0.sort((a, b) => a.a - b.a); F.v = v; return true; } return false; });
+    if (!F.length) return null; F.v.querySelectorAll('text').forEach(t => { const n = /^\d+°?$/.test(t.textContent.trim()) && parseInt(t.textContent, 10); if (!n) return; const b = t.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2, f = F.map(p => [Math.hypot(p.b.left + p.b.width / 2 - x, p.b.top + p.b.height / 2 - y), p]).sort((a, b) => a[0] - b[0]); if (f[0][0] < f[1][0] * .8) f[0][1].n = f[0][1].n || n; });
+    const T = []; each(() => { const v = picOf(ctx); if (v) v.querySelectorAll('path[data-s]').forEach(e => { const i = +e.dataset.s, l = v.querySelector(`[data-sl="${i}"]`), n = l ? parseInt(l.textContent, 10) : 0, k = SEC[hex(getComputedStyle(e).stroke)], t = T[i] = T[i] || {}; if (n) t.n = n; if (k && k !== 'b') t.k = t.k || k; }); });
+    if (T.filter(Boolean).length !== F.length) return null; const U = new Set(), C = T.map(t => { const f = t.n && F.filter(p => p.n === t.n); if (f && f.length === 1 && !U.has(f[0]) && T.filter(q => q.n === t.n).length === 1) { U.add(f[0]); return f[0].c; } return ''; });
+    C.forEach((c, i) => { if (c) return; const f = !U.has(F[i]) ? F[i] : F.find(p => !U.has(p)); U.add(f); C[i] = f.c; }); const box = {}; T.forEach((t, i) => { if (t.k && !box[t.k]) box[t.k] = C[i]; }); return { ang: C, box, W: {} };
+  }
+  const SEC = { '#ffd8b5': 'o', '#cdeedb': 'g', '#e6d9fb': 'p', '#dbe8fb': 'b' };
+  function paintAngle(ctx, v) { ctx.sl.ang.forEach((c, i) => { v.querySelectorAll(`path[data-s="${i}"]`).forEach(e => { e.style.stroke = c; }); v.querySelectorAll(`path[data-se="${i}"]`).forEach(e => { e.style.stroke = strong(c, .45); }); }); }
   /* ---------------- 3. solids */
   const K3 = k => String(k || '').toLowerCase().replace('rectangular prism', 'cuboid').replace(/(square|triangular)(-based)? pyramid|tetrahedron/, 'pyramid').trim();
   function learnSolid(ctx, R, each, has) {
@@ -201,10 +212,11 @@
   }
   /* ---------------- the hooks */
   // the number boxes in the steps' words take the parts' colors (tk.css, .wy-slo and .wy-slg)
-  function vars(ctx) { const m = (ctx.sl || {}).pt || (ctx.sl || {}).box || {}, r = ctx.root; ['o', 'g'].forEach(k => { const c = m[k]; r.classList.toggle('wy-sl' + k, !!c); if (c) { r.style.setProperty('--sl-' + k, light(c) > .75 ? c : tint(c, .62)); r.style.setProperty('--sl-' + k + 'b', strong(c, .5)); r.style.setProperty('--sl-' + k + 't', strong(c, .38)); } }); }
-  const mine = k => SHAPE.test(k) || PART.test(k) || SOLID.test(k), L0 = S.learn, P0 = S.paint, W0 = S.words;
+  function vars(ctx) { const m = (ctx.sl || {}).pt || (ctx.sl || {}).box || {}, r = ctx.root; ['o', 'g', 'p'].forEach(k => { const c = m[k]; r.classList.toggle('wy-sl' + k, !!c); if (c) { r.style.setProperty('--sl-' + k, light(c) > .75 ? c : tint(c, .62)); r.style.setProperty('--sl-' + k + 'b', strong(c, .5)); r.style.setProperty('--sl-' + k + 't', strong(c, .38)); } }); }
+  { const e = document.createElement('style'); e.textContent = '.wyt.wy-slp .dm-p { background: var(--sl-p); border-color: var(--sl-pb); }'; document.head.appendChild(e); }
+  const mine = k => k === 'angle' || SHAPE.test(k) || PART.test(k) || SOLID.test(k), L0 = S.learn, P0 = S.paint, W0 = S.words;
   S.learn = (ctx, each) => mine(ctx.def.key) ? learn(ctx, each) : L0(ctx, each);
-  S.paint = ctx => { if (!ctx.sl || !ctx.sl.ss) return P0(ctx); const v = picOf(ctx); if (!v) return; if (ctx.sl.pt) paintPart(ctx, v); if (ctx.sl.sh) paintShape(ctx, v); if (ctx.sl.sol || ctx.sl.vol) paintSolid(ctx, v); };
+  S.paint = ctx => { if (!ctx.sl || !ctx.sl.ss) return P0(ctx); const v = picOf(ctx); if (!v) return; if (ctx.sl.pt) paintPart(ctx, v); if (ctx.sl.ang) paintAngle(ctx, v); if (ctx.sl.sh) paintShape(ctx, v); if (ctx.sl.sol || ctx.sl.vol) paintSolid(ctx, v); };
   S.words = (ctx, h) => { if (!ctx.sl || !ctx.sl.ss) return W0(ctx, h); const W = ctx.sl.W || {}, k = Object.keys(W); return !k.length || typeof h !== 'string' ? h : h.replace(new RegExp(`\\b(${k.join('|')})\\b${NOT}(?![^<]*>)`, 'gi'), m => { const w = W[m.toLowerCase()]; return m[0] < 'a' ? w[0].toUpperCase() + w.slice(1) : w; }); };
   /* ---------------- 4. the slide's order and outlines */
   const N4 = { square: ['square'], rectangle: ['rectangle'], rhombus: ['rhombus', 'square'], parallelogram: ['parallelogram'], trapezium: ['trapezoid'], kite: ['kite'], quadrilateral: ['4c', 'trapezoid', 'kite', 'parallelogram'] }, NC = { pentagon: 5, house: 5, hexagon: 6, octagon: 8, star: 10 };
