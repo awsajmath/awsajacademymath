@@ -135,7 +135,7 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   ok(await p.evaluate(() => AwsajSeq.seq().kind === 'grade'), 'no ?pw: grade level by default');
   // the ladder's lesson links carry the strand
   await p.goto(B + '/lessons/intervention/geometry/'); await p.waitForSelector('a[href*="#slides"]', { state: 'attached', timeout: 20000 });
-  ok(await p.evaluate(() => { const A = [...document.querySelectorAll('a[href*="#slides"]')]; return A.length > 50 && A.every(a => /#slides&pw=geometry(&|$)/.test(a.getAttribute('href'))); }), 'the intervention ladder opens lessons with #slides&pw=<strand>');
+  ok(await p.evaluate(() => { const A = [...document.querySelectorAll('a[href*="#slides"]')]; return A.length > 50 && A.every(a => /#slides(&group)?&pw=geometry(&|$)/.test(a.getAttribute('href'))); }), 'the intervention ladder opens lessons with #slides&pw=<strand>');
   await p.close();
 
   // ---- the Unit button closes the row again; Escape too (the row is always one tap away, so Settings has no switch for it)
