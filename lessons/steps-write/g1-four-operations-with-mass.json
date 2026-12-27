@@ -381,7 +381,7 @@
    "Count in 5s: 5, 10, 15.",
    "15 kg is more than 12 kg.",
    "That is 3 bags.",
-   "So 3 bags are 15 kg."
+   "So 3 bags are 15 kg. Now find another way."
   ],
   "why": "Each bag adds 5 kg more.",
   "say": [
@@ -493,7 +493,7 @@
    "Pick a number for A. It must be more than 10: 12.",
    "Find how many more make 20: 8.",
    "12 kg is heavier than 8 kg.",
-   "So A is 12 kg and B is 8 kg."
+   "So A is 12 kg and B is 8 kg. Now find another way."
   ],
   "why": "Half of 20 is 10, so the heavier bag is more than 10 kg.",
   "say": [

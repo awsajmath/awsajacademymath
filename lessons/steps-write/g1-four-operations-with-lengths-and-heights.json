@@ -399,7 +399,7 @@
    "Pick rope B: 5 cm.",
    "Double 5 cm = 10 cm. That is rope A.",
    "10 + 5 = 15.",
-   "So the total length is 15 cm."
+   "So the total length is 15 cm. Now find another way."
   ],
   "why": "Double means 2 times the same length.",
   "say": [

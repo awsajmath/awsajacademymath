@@ -295,7 +295,7 @@
    "Find how many are sold: 500 − 150 = 350.",
    "Pick a number for Monday: 200.",
    "350 − 200 = 150 for Tuesday.",
-   "So it sells 200 on Monday and 150 on Tuesday."
+   "So it sells 200 on Monday and 150 on Tuesday. Now find another way."
   ],
   "why": "The 3 parts of the bar make 500.",
   "say": [
@@ -488,7 +488,7 @@
    "Start with Noor: 200.",
    "Huda has 125 more, so add.",
    "200 + 125 = 325.",
-   "So Noor has 200 and Huda has 325."
+   "So Noor has 200 and Huda has 325. Now find another way."
   ],
   "why": "The longer bar is the shorter bar and 125 more.",
   "say": [

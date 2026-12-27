@@ -257,7 +257,7 @@
    "A full turn is 12 numbers.",
    "A quarter turn is 12 ÷ 4 = 3 numbers.",
    "Start at 2. Count on 3: 3, 4, 5.",
-   "So it can turn from 2 to 5."
+   "So it can turn from 2 to 5. Now find another way."
   ],
   "why": "90° is 1 of 4 equal parts of 360°.",
   "say": [
@@ -476,7 +476,7 @@
    "A full turn is 360°.",
    "Start with a quarter turn: 90°.",
    "360 − 90 = 270. That is a three-quarter turn.",
-   "So 90° + 270° = 360°."
+   "So 90° + 270° = 360°. Now find another way."
   ],
   "why": "The turns add up to 4 quarter turns.",
   "say": [

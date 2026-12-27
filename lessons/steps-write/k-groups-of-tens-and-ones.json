@@ -276,7 +276,7 @@
    "4 tens are 40.",
    "Pick 2 ones.",
    "Write 4, then 2.",
-   "So 4 tens and 2 ones = 42."
+   "So 4 tens and 2 ones = 42. Now find another way."
   ],
   "why": "The first digit tells the tens.",
   "say": [
@@ -478,7 +478,7 @@
    "Use 3 rods and 2 cubes. That is 5 blocks.",
    "Count the tens: 10, 20, 30.",
    "Count the ones: 31, 32.",
-   "So 3 tens and 2 ones = 32."
+   "So 3 tens and 2 ones = 32. Now find another way."
   ],
   "why": "A ten is worth more than a one.",
   "say": [

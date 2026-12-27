@@ -213,7 +213,7 @@
    "Draw 6 red counters. That is 0.6.",
    "4 spaces are empty. Draw 4 blue counters.",
    "4 counters are 0.4.",
-   "So 0.6 + 0.4 = 1."
+   "So 0.6 + 0.4 = 1. Now find another way."
   ],
   "why": "10 tenths make 1 whole.",
   "say": [
@@ -315,7 +315,7 @@
    "1 whole is 10 tenths.",
    "Pick 1 tenth and 3 tenths. That is 4 tenths.",
    "10 − 4 = 6 tenths.",
-   "So 0.1 + 0.3 + 0.6 = 1."
+   "So 0.1 + 0.3 + 0.6 = 1. Now find another way."
   ],
   "why": "10 tenths make 1 whole.",
   "say": [

@@ -279,7 +279,7 @@
    "20 ÷ 5 = 4, so 1 part is 4 dates.",
    "Ali eats 2 parts. 3 parts are left.",
    "3 × 4 = 12.",
-   "So 12 dates are left."
+   "So 12 dates are left. Now find another way."
   ],
   "why": "The parts left and the parts eaten make the whole.",
   "say": [
@@ -619,7 +619,7 @@
    "Pick 12 riyals. It makes 3 equal parts.",
    "12 ÷ 3 = 4, so he spends QR 4.",
    "2 parts are left: 2 × 4 = 8.",
-   "So he had QR 12 and has QR 8 left."
+   "So he had QR 12 and has QR 8 left. Now find another way."
   ],
   "why": "1 third is gone, so 2 thirds are left.",
   "say": [

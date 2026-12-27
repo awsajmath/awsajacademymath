@@ -339,7 +339,7 @@
    "48 = 6 × 8.",
    "1,440 ÷ 6 = 240.",
    "240 ÷ 8 = 30.",
-   "So 1,440 ÷ 48 = 30."
+   "So 1,440 ÷ 48 = 30. Now find another way."
   ],
   "why": "Dividing by 6, then by 8, is dividing by 48.",
   "say": [
@@ -642,7 +642,7 @@
    "Pick 180. 180 ÷ 5 = 36.",
    "36 ÷ 3 = 12.",
    "5 × 3 = 15, so 1 step is ÷ 15.",
-   "So 180 ÷ 15 = 12."
+   "So 180 ÷ 15 = 12. Now find another way."
   ],
   "why": "2 factors make 1 divisor.",
   "say": [

@@ -693,7 +693,7 @@
    "Choose 10¹. The digits move 1 place left.",
    "Start 1 place to the right of 36.",
    "That number is 3.6.",
-   "So 3.6 × 10¹ = 36."
+   "So 3.6 × 10¹ = 36. Now find another way."
   ],
   "why": "The digits stay the same. Only their places change.",
   "say": [

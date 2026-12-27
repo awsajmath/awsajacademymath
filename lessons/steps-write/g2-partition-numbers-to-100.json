@@ -601,7 +601,7 @@
    "43 is 4 tens and 3 ones.",
    "Break 1 ten into 10 ones.",
    "Now there are 3 tens. 10 + 3 = 13 ones.",
-   "So 43 is 3 tens and 13 ones."
+   "So 43 is 3 tens and 13 ones. Now find another way."
   ],
   "why": "1 ten is the same as 10 ones.",
   "say": [

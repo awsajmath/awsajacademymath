@@ -246,7 +246,7 @@
    "Choose 50%.",
    "50% of the number is 36.",
    "100% is 2 × 36 = 72.",
-   "So 50% of 72 = 36."
+   "So 50% of 72 = 36. Now find another way."
   ],
   "why": "The parts make 100%, the whole number.",
   "say": [
@@ -528,7 +528,7 @@
    "Pick 10%: 21. It is between 20 and 30.",
    "100% is 10 times 10%.",
    "21 × 10 = 210.",
-   "So 10% of 210 = 21."
+   "So 10% of 210 = 21. Now find another way."
   ],
   "why": "10 groups of 10% make 100%.",
   "say": [

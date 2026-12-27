@@ -609,7 +609,7 @@
    "Put 40 last.",
    "Count back in 5s: 35, 30, 25.",
    "Write the numbers in order.",
-   "So the numbers are 25, 30, 35, 40."
+   "So the numbers are 25, 30, 35, 40. Now find another way."
   ],
   "why": "Each number is 5 more than the one before.",
   "say": [

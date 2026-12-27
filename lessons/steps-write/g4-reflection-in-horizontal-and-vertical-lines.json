@@ -405,7 +405,7 @@
    "Plot A. Draw the line x = 6.",
    "A is 2 squares left of the line.",
    "The image is 2 squares right of the line, at 8.",
-   "So A′ is (8, 3)."
+   "So A′ is (8, 3). Now find another way."
   ],
   "why": "A and its image are the same distance from the line.",
   "say": [

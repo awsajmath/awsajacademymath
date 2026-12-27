@@ -195,7 +195,7 @@
    "Pick 10 children who get on.",
    "Step 1: 28 + 10 = 38.",
    "Step 2: 38 to 30 is 8 less, so 8 get off.",
-   "So 28 + 10 − 8 = 30."
+   "So 28 + 10 − 8 = 30. Now find another way."
   ],
   "why": "Get on means add. Get off means subtract.",
   "say": [
@@ -446,7 +446,7 @@
    "Pick the prices 12 and 15.",
    "Step 1: 12 + 15 = 27.",
    "Step 2: 50 − 27 = 23.",
-   "So 23 dirhams are left. That is more than 10."
+   "So 23 dirhams are left. That is more than 10. Now find another way."
   ],
   "why": "We add what she spends. Then we subtract it.",
   "say": [

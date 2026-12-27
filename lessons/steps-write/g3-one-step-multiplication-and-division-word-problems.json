@@ -95,7 +95,7 @@
    "Pick the number of bags: 4.",
    "Draw a bar with 4 equal parts.",
    "24 ÷ 4 = 6.",
-   "So 4 bags have 6 dates each."
+   "So 4 bags have 6 dates each. Now find another way."
   ],
   "why": "Equal groups can be written with ×.",
   "say": [
@@ -112,7 +112,7 @@
    "Pick a number for Ali: 5.",
    "Draw 1 bar for Ali and 4 equal bars for Omar.",
    "4 × 5 = 20, and 20 is less than 30.",
-   "So Ali has 5 and Omar has 20."
+   "So Ali has 5 and Omar has 20. Now find another way."
   ],
   "why": "4 times as many means 4 equal groups.",
   "say": [

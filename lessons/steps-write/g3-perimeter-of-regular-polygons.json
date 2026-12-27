@@ -285,7 +285,7 @@
    "Pick a polygon: a square has 4 sides.",
    "The sides are equal, so divide.",
    "24 ÷ 4 = 6.",
-   "So a square with 6 cm sides works."
+   "So a square with 6 cm sides works. Now find another way."
   ],
   "why": "Sides × side length = perimeter.",
   "say": [

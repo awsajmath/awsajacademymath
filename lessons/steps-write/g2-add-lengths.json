@@ -377,7 +377,7 @@
    "10 mm = 1 cm.",
    "Pick 3 cm and 5 cm. They make 8 cm.",
    "3 cm = 30 mm.",
-   "So 30 mm + 5 cm = 8 cm."
+   "So 30 mm + 5 cm = 8 cm. Now find another way."
   ],
   "why": "We need the same unit to add.",
   "say": [
@@ -446,7 +446,7 @@
    "1 m = 100 cm.",
    "35 + 72 = 107.",
    "107 cm is more than 100 cm.",
-   "So the total is 1 m 7 cm."
+   "So the total is 1 m 7 cm. Now find another way."
   ],
   "why": "100 cm make 1 m.",
   "say": [

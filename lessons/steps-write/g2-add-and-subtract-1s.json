@@ -452,7 +452,7 @@
    "Look for a fact with the cards.",
    "2 + 3 = 5.",
    "The 4 hundreds and 5 tens stay the same.",
-   "So 452 + 3 = 455."
+   "So 452 + 3 = 455. Now find another way."
   ],
   "why": "If 2 + 3 = 5, then 452 + 3 = 455.",
   "say": [

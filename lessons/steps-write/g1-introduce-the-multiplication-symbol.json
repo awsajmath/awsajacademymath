@@ -349,7 +349,7 @@
    "Pick how many are in each group: 5.",
    "Write 5 three times: 5 + 5 + 5 = 15.",
    "There are 3 groups of 5: 3 × 5.",
-   "So 3 × 5 = 15."
+   "So 3 × 5 = 15. Now find another way."
   ],
   "why": "The first number counts the groups. The second counts how many in each group.",
   "say": [
@@ -368,7 +368,7 @@
    "Draw 3 groups.",
    "Put 1 dot in each group. Go on to 12 dots.",
    "There are 4 dots in each group.",
-   "So 3 × 4 = 12."
+   "So 3 × 4 = 12. Now find another way."
   ],
   "why": "× means equal groups.",
   "say": [

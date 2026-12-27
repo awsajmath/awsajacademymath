@@ -320,7 +320,7 @@
    "Make an hour less than 24: 13.",
    "Use 2 and 5 for the minutes: 13:25.",
    "13 is after 12, so it is p.m. 13 − 12 = 1.",
-   "So 13:25 is 1:25 p.m."
+   "So 13:25 is 1:25 p.m. Now find another way."
   ],
   "why": "After 12:59, we subtract 12 from the hour.",
   "say": [
@@ -510,7 +510,7 @@
    "Pick a time after 15:00: 15:30.",
    "15 is after 12, so it is p.m.",
    "15 − 12 = 3.",
-   "So 15:30 is 3:30 p.m."
+   "So 15:30 is 3:30 p.m. Now find another way."
   ],
   "why": "For p.m. hours after 12, we subtract 12.",
   "say": [

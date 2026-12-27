@@ -328,7 +328,7 @@
    "Make 2 thirds and 4 fifths.",
    "2 thirds is 10 fifteenths. 4 fifths is 12 fifteenths.",
    "10 + 12 = 22, so we have 22 fifteenths.",
-   "So the total is 1 and 7 fifteenths."
+   "So the total is 1 and 7 fifteenths. Now find another way."
   ],
   "why": "We can add parts only when they are the same size.",
   "say": [
@@ -444,7 +444,7 @@
    "Pick 4 and 3. Both go into 12.",
    "3 fourths is 9 twelfths. 1 third is 4 twelfths.",
    "9 − 4 = 5.",
-   "So 3 fourths − 1 third = 5 twelfths."
+   "So 3 fourths − 1 third = 5 twelfths. Now find another way."
   ],
   "why": "With the same denominator, we can subtract the numerators.",
   "say": [

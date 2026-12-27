@@ -452,7 +452,7 @@
    "Boys: 18 − 8 = 10 for dog.",
    "Cat: 14 − 8 = 6 girls.",
    "Girls: 12 − 6 = 6 for dog.",
-   "So the numbers are 8, 10, 6 and 6."
+   "So the numbers are 8, 10, 6 and 6. Now find another way."
   ],
   "why": "Every row and column must add to its total.",
   "say": [

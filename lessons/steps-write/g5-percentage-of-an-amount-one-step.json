@@ -525,7 +525,7 @@
    "Pick 40. 50% of 40 is 20.",
    "Now 25% of a number must be 20.",
    "4 × 20 = 80. 25% of 80 is 20.",
-   "So 50% of 40 = 25% of 80."
+   "So 50% of 40 = 25% of 80. Now find another way."
   ],
   "why": "25% is half of 50%, so the number must be double.",
   "say": [

@@ -608,7 +608,7 @@
    "Use 2 words for the millions: three million.",
    "Use 2 more words: two hundred.",
    "Write 3 in the millions and 2 in the hundreds. Put 0 in all the other columns.",
-   "So three million, two hundred is 3,000,200."
+   "So three million, two hundred is 3,000,200. Now find another way."
   ],
   "why": "We do not say the columns that have 0.",
   "say": [
@@ -626,7 +626,7 @@
    "Half a million is 500,000.",
    "Choose 600 thousands. It is more than 500 thousands.",
    "Twelve needs 3 digits after the comma: 012.",
-   "So six hundred thousand, twelve is 600,012."
+   "So six hundred thousand, twelve is 600,012. Now find another way."
   ],
   "why": "The ones part has 3 places, so we need a 0.",
   "say": [

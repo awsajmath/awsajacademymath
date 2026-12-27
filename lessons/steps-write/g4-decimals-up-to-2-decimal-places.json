@@ -150,7 +150,7 @@
    "Pick a tenths digit: 1.",
    "1 + 2 = 3, so the hundredths digit is 3.",
    "Write tenths first, then hundredths.",
-   "So one number is 3.13."
+   "So one number is 3.13. Now find another way."
   ],
   "why": "The first place after the point is tenths.",
   "say": [

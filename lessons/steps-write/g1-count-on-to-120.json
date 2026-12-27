@@ -452,7 +452,7 @@
    "Start at 98.",
    "Count on: 99, 100, 101, 102, 103.",
    "That is 5 jumps.",
-   "So start at 98 and count on 5."
+   "So start at 98 and count on 5. Now find another way."
   ],
   "why": "Each jump is 1 more.",
   "say": [

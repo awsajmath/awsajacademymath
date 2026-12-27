@@ -229,7 +229,7 @@
   "steps": [
    "Pick 3 apples for Sara.",
    "Ali has 2 more. Jump 2: 4, 5.",
-   "So Ali has 5 apples."
+   "So Ali has 5 apples. Now find another way."
   ],
   "why": "2 more means add 2.",
   "say": [

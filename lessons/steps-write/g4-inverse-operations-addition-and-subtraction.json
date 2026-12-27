@@ -562,7 +562,7 @@
    "8,000 − 2,500 = 5,500.",
    "Pick a part: 3,000.",
    "5,500 − 3,000 = 2,500.",
-   "So 2,500 + 3,000 + 2,500 = 8,000."
+   "So 2,500 + 3,000 + 2,500 = 8,000. Now find another way."
   ],
   "why": "Whole minus the parts we know gives the rest.",
   "say": [

@@ -321,7 +321,7 @@
    "Count in 3s: 3, 6, 9, 12, 15, 18, 21, 24.",
    "Count in 4s: 4, 8, 12, 16, 20, 24.",
    "24 is in both lists.",
-   "So 24 is a common multiple of 3 and 4."
+   "So 24 is a common multiple of 3 and 4. Now find another way."
   ],
   "why": "A common multiple is in both lists.",
   "say": [
@@ -512,7 +512,7 @@
    "Count in 4s: 4, 8, 12.",
    "Count in 3s: 3, 6, 9, 12.",
    "12 is in both lists. The cards 1 and 2 make 12.",
-   "So 12 is a common multiple of 3 and 4."
+   "So 12 is a common multiple of 3 and 4. Now find another way."
   ],
   "why": "The common multiples of 3 and 4 go up in 12s.",
   "say": [

@@ -269,7 +269,7 @@
    "Pick a number with 1 decimal place: 5.4.",
    "Write a placeholder 0: 5.40.",
    "5.40 − 3.25 = 2.15.",
-   "So 5.4 − 2.15 = 3.25."
+   "So 5.4 − 2.15 = 3.25. Now find another way."
   ],
   "why": "5.4 is the same as 5.40.",
   "say": [
@@ -503,7 +503,7 @@
    "Write a placeholder 0: 4.50.",
    "4.50 − 1.85 = 2.65.",
    "2.65 is between 2 and 3.",
-   "So the piece can be 1.85 m."
+   "So the piece can be 1.85 m. Now find another way."
   ],
   "why": "The piece and what is left make 4.5 m.",
   "say": [

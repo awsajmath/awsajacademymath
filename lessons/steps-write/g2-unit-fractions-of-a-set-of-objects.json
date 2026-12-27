@@ -296,7 +296,7 @@
    "Try 12. Share it into 3 equal groups: 4.",
    "Share it into 4 equal groups: 3.",
    "Both answers are whole numbers.",
-   "So 12 works."
+   "So 12 works. Now find another way."
   ],
   "why": "12 is in the 3s and in the 4s.",
   "say": [
@@ -446,7 +446,7 @@
    "1 part is 10.",
    "Pick 3 equal parts.",
    "3 × 10 = 30, so the set has 30.",
-   "So 1 third of 30 is 10."
+   "So 1 third of 30 is 10. Now find another way."
   ],
   "why": "All the equal parts together make the set.",
   "say": [

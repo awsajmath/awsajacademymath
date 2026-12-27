@@ -333,7 +333,7 @@
    "5 miles are about 8 km.",
    "40 is 8 × 5, so 40 km are about 5 × 5 = 25 miles.",
    "Break 25 into 2 parts: 10 and 15.",
-   "So he could cycle 10 miles, then 15 miles."
+   "So he could cycle 10 miles, then 15 miles. Now find another way."
   ],
   "why": "The 2 days together must be the same distance as 40 km.",
   "say": [
@@ -504,7 +504,7 @@
    "Start with 5 miles and 8 km.",
    "Multiply both by 7.",
    "5 × 7 = 35 and 8 × 7 = 56.",
-   "So 35 miles are about 56 km."
+   "So 35 miles are about 56 km. Now find another way."
   ],
   "why": "Both numbers grow by the same × number.",
   "say": [

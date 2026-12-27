@@ -556,7 +556,7 @@
    "Pick 3 decimals: 3.2, 3.25 and 3.125.",
    "Compare the tenths: 1 tenth is less than 2 tenths.",
    "3.2 is 3.20, so it is less than 3.25.",
-   "So 3.125 < 3.2 < 3.25."
+   "So 3.125 < 3.2 < 3.25. Now find another way."
   ],
   "why": "The tenths are worth more than the hundredths.",
   "say": [

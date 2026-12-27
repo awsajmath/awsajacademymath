@@ -499,7 +499,7 @@
    "2 × 7 = 14, so 2 weeks is 14 days.",
    "Pick some more days, less than 7: 3.",
    "14 + 3 = 17.",
-   "So 2 weeks and 3 days = 17 days."
+   "So 2 weeks and 3 days = 17 days. Now find another way."
   ],
   "why": "Each week is 7 days.",
   "say": [

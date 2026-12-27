@@ -433,7 +433,7 @@
    "Draw loops around 2 sheep. That makes 4 groups.",
    "Go to the next box.",
    "Draw loops around 4 sheep. That makes 2 groups.",
-   "So 2 in each group works, and 4 in each group works."
+   "So 2 in each group works, and 4 in each group works. Now find another way."
   ],
   "why": "8 can make equal groups in different ways.",
   "say": [

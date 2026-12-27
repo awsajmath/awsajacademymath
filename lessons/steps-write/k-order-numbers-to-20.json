@@ -698,7 +698,7 @@
    "Pick 7, 15 and 12.",
    "7 has no ten. It is the smallest.",
    "12 is less than 15.",
-   "So the order is 7, 12, 15."
+   "So the order is 7, 12, 15. Now find another way."
   ],
   "why": "Tens first, then ones, tell us the order.",
   "say": [

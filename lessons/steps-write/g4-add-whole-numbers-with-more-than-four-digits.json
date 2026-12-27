@@ -424,7 +424,7 @@
    "6 tens + 8 tens = 14 tens. Exchange 10 tens for 1 hundred.",
    "The hundreds must make 11, because the thousands also exchange.",
    "11 − 1 = 10, so the digits add to 10: 1 and 9.",
-   "So 34,162 + 25,981 = 60,143."
+   "So 34,162 + 25,981 = 60,143. Now find another way."
   ],
   "why": "10 in a column are 1 in the next column.",
   "say": [

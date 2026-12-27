@@ -212,7 +212,7 @@
    "Pick 5 for the ones. Make 5.37.",
    "The 3 is in the tenths: 0.3.",
    "The 7 is in the hundredths: 0.07.",
-   "So 5.37 = 5 + 0.3 + 0.07."
+   "So 5.37 = 5 + 0.3 + 0.07. Now find another way."
   ],
   "why": "The place of a digit tells its value.",
   "say": [
@@ -470,7 +470,7 @@
    "Put 3 counters in the ones.",
    "Put the other 2 counters in the hundredths.",
    "There are 0 tenths. Write 0 to keep the place.",
-   "So the number is 3.02 = 3 + 0.02."
+   "So the number is 3.02 = 3 + 0.02. Now find another way."
   ],
   "why": "The 0 keeps the hundredths in the right place.",
   "say": [

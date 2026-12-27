@@ -477,7 +477,7 @@
    "520 is 10 less than 530.",
    "240 + 10 = 250 makes both sides equal.",
    "The number must be greater than 250.",
-   "So 251 works."
+   "So 251 works. Now find another way."
   ],
   "why": "If one part goes down 10, the other goes up 10.",
   "say": [
@@ -665,7 +665,7 @@
    "Both sides start at 900.",
    "The left side must be smaller.",
    "Take away more on the left: 350 is more than 250.",
-   "So 900 − 350 < 900 − 250."
+   "So 900 − 350 < 900 − 250. Now find another way."
   ],
   "why": "Taking away more leaves less.",
   "say": [

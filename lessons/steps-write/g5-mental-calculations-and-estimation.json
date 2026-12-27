@@ -90,7 +90,7 @@
    "Both numbers are 1 less than a ten.",
    "118 + 2 = 120, so the 2 tens make 120.",
    "50 + 70 = 120.",
-   "So 49 + 69 = 118."
+   "So 49 + 69 = 118. Now find another way."
   ],
   "why": "We added 1 two times, so we take away 2.",
   "say": [
@@ -576,7 +576,7 @@
    "Pick a number near 800: 790.",
    "790 rounds to 800.",
    "310 rounds to 300.",
-   "So 790 − 310 is about 800 − 300."
+   "So 790 − 310 is about 800 − 300. Now find another way."
   ],
   "why": "Round numbers are easy to subtract in your head.",
   "say": [

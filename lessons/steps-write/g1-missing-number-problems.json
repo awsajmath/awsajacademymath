@@ -278,7 +278,7 @@
    "45 is 5 more than 40.",
    "So take away 5 more from 45.",
    "8 is 5 more than 3. 9 is 5 more than 4.",
-   "So 45 − 8 = 40 − 3 and 45 − 9 = 40 − 4."
+   "So 45 − 8 = 40 − 3 and 45 − 9 = 40 − 4. Now find another way."
   ],
   "why": "When we start with 5 more and take away 5 more, the answer is the same.",
   "say": [
@@ -407,7 +407,7 @@
    "20 + 8 = 28.",
    "Start with 25. It is 5 more than 20.",
    "The other number must be 5 less than 8: 3.",
-   "So 20 + 8 = 25 + 3."
+   "So 20 + 8 = 25 + 3. Now find another way."
   ],
   "why": "The equal sign means both sides have the same total.",
   "say": [

@@ -492,7 +492,7 @@
    "Read week 0: 2 cm.",
    "2 + 6 = 8. Look for 8 cm on the graph.",
    "The plant is 8 cm at week 2.",
-   "So it grew 6 cm from week 0 to week 2."
+   "So it grew 6 cm from week 0 to week 2. Now find another way."
   ],
   "why": "The growth is the difference of 2 heights.",
   "say": [

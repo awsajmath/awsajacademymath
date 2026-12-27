@@ -594,7 +594,7 @@
    "Put an arrow on 20.",
    "Count 3 intervals: 30, 40, 50.",
    "Put an arrow on 50.",
-   "So the arrows show 20 and 50."
+   "So the arrows show 20 and 50. Now find another way."
   ],
   "why": "Each interval is 10, so 3 intervals are 30.",
   "say": [

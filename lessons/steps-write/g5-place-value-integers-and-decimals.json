@@ -447,7 +447,7 @@
    "Put 4 in the tens. Put 0 in the tenths. Put 6 in the thousandths.",
    "The ones and the hundredths are empty.",
    "Choose 1 one and 2 hundredths.",
-   "So the number could be 41.026."
+   "So the number could be 41.026. Now find another way."
   ],
   "why": "Each digit has its own place.",
   "say": [
@@ -465,7 +465,7 @@
    "0.45 is 4 tenths and 5 hundredths.",
    "Exchange 1 tenth for 10 hundredths.",
    "Now we have 3 tenths and 15 hundredths.",
-   "So 4 and 5 works, and 3 and 15 works too."
+   "So 4 and 5 works, and 3 and 15 works too. Now find another way."
   ],
   "why": "An exchange does not change the value.",
   "say": [

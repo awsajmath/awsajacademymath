@@ -406,7 +406,7 @@
    "There are 3 rows of 4.",
    "Pick 2 hidden rows. 3 + 2 = 5 rows.",
    "Count the 5 rows of 4: 4, 8, 12, 16, 20.",
-   "So there could be 20 dots."
+   "So there could be 20 dots. Now find another way."
   ],
   "why": "All the rows in an array are equal.",
   "say": [

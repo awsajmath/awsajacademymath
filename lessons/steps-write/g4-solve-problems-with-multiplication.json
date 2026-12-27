@@ -699,7 +699,7 @@
    "Pick a factor pair: 24 = 4 × 6.",
    "125 × 4 = 500.",
    "500 × 6 = 3,000.",
-   "So 125 × 24 = 3,000."
+   "So 125 × 24 = 3,000. Now find another way."
   ],
   "why": "× 4 and then × 6 is the same as × 24.",
   "say": [

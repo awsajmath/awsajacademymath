@@ -449,7 +449,7 @@
    "4 weeks is 28 days. That is not enough.",
    "5 weeks is 28 + 7 = 35 days.",
    "35 is more than 30 and fewer than 60.",
-   "So 5 weeks works."
+   "So 5 weeks works. Now find another way."
   ],
   "why": "Each week adds 7 days.",
   "say": [

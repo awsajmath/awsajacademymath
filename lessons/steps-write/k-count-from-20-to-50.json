@@ -375,7 +375,7 @@
    "Start with 41.",
    "Before 41 is 40.",
    "Before 40 is 39.",
-   "So I count 41, 40, 39."
+   "So I count 41, 40, 39. Now find another way."
   ],
   "why": "Counting backward is 1 less each time.",
   "say": [
@@ -542,7 +542,7 @@
    "Write 30 in box 3.",
    "Just before 30 is 29. Before 29 is 28.",
    "After 30 is 31.",
-   "So the track is 28, 29, 30, 31."
+   "So the track is 28, 29, 30, 31. Now find another way."
   ],
   "why": "Counting forward is 1 more each time.",
   "say": [

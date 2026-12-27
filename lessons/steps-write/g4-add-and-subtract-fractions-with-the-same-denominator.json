@@ -546,7 +546,7 @@
    "1 whole is 7 sevenths.",
    "7 sevenths and 3 sevenths make 10 sevenths.",
    "The numerators add to 10: 4 and 6.",
-   "So 4 sevenths + 6 sevenths = 1 and 3 sevenths."
+   "So 4 sevenths + 6 sevenths = 1 and 3 sevenths. Now find another way."
   ],
   "why": "The denominator stays the same, so we add the numerators.",
   "say": [

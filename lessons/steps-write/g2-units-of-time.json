@@ -307,7 +307,7 @@
    "1 minute is 60 seconds.",
    "Pick 10 more seconds: 60 + 10 = 70.",
    "70 is less than 92, so it is faster.",
-   "So Sara can run in 1 minute and 10 seconds."
+   "So Sara can run in 1 minute and 10 seconds. Now find another way."
   ],
   "why": "1 minute is 60 seconds.",
   "say": [

@@ -519,7 +519,7 @@
    "Split each fourth into 2 equal parts.",
    "Now there are 8 parts in all.",
    "The 3 shaded fourths are now 6 shaded parts.",
-   "So 3 fourths = 6 eighths."
+   "So 3 fourths = 6 eighths. Now find another way."
   ],
   "why": "The shaded amount stays the same.",
   "say": [
@@ -537,7 +537,7 @@
    "6 must be a denominator. Put 1 on the other fraction.",
    "Try 1 half. The cards 3 and 6 are left.",
    "Split each half into 3 parts: 3 sixths.",
-   "So 1 half = 3 sixths."
+   "So 1 half = 3 sixths. Now find another way."
   ],
   "why": "Equal fractions show the same amount.",
   "say": [

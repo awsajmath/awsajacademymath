@@ -598,7 +598,7 @@
    "Start at 400.",
    "Jump on 50: 450.",
    "Jump on 50 again: 500.",
-   "So the last jump lands on 550."
+   "So the last jump lands on 550. Now find another way."
   ],
   "why": "Two 50s make 100.",
   "say": [

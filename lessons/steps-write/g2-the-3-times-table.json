@@ -510,7 +510,7 @@
    "Pick 15 groups of 3.",
    "15 is 3 more groups than 12.",
    "3 more groups of 3 is 9.",
-   "So 15 × 3 = 36 + 9 = 45."
+   "So 15 × 3 = 36 + 9 = 45. Now find another way."
   ],
   "why": "Each new group of 3 adds 3.",
   "say": [

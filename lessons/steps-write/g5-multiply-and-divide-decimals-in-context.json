@@ -505,7 +505,7 @@
    "Choose the number of cans: 2.",
    "Divide the total by 2.",
    "14.40 ÷ 2 = 7.20.",
-   "So 2 cans cost QR 7.20 each."
+   "So 2 cans cost QR 7.20 each. Now find another way."
   ],
   "why": "Division finds the price of 1 when all cans cost the same.",
   "say": [

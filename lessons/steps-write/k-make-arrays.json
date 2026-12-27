@@ -13861,7 +13861,7 @@
    "Draw a row of 4 dots.",
    "Draw 1 more row of 4: 8 dots.",
    "Draw 1 more row of 4: 12 dots.",
-   "So 12 is 3 rows of 4."
+   "So 12 is 3 rows of 4. Now find another way."
   ],
   "why": "The same number can make different arrays.",
   "say": [

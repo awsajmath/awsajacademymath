@@ -4643,7 +4643,7 @@
    "The whole is 14. Pick a part: 9.",
    "9 + 5 = 14, so the other part is 5.",
    "Take away 9. The part 5 is left.",
-   "So 14 − 9 = 5."
+   "So 14 − 9 = 5. Now find another way."
   ],
   "why": "The same 2 parts work for add and subtract.",
   "say": [

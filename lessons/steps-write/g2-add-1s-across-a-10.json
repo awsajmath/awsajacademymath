@@ -225,7 +225,7 @@
    "Pick a number just below 60: 58.",
    "58 + 2 = 60.",
    "60 + 2 = 62. 2 + 2 = 4.",
-   "So 58 + 4 = 62."
+   "So 58 + 4 = 62. Now find another way."
   ],
   "why": "We can jump to the ten, then add the rest.",
   "say": [
@@ -387,7 +387,7 @@
    "128 + 2 = 130.",
    "130 has a 3 in the tens.",
    "3 more is 133. 2 + 3 = 5.",
-   "So 128 + 2 = 130 and 128 + 5 = 133."
+   "So 128 + 2 = 130 and 128 + 5 = 133. Now find another way."
   ],
   "why": "10 ones make a new ten, so the tens digit changes.",
   "say": [

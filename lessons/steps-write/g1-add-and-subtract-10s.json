@@ -186,7 +186,7 @@
   "steps": [
    "Add first: 35 + 30 = 65.",
    "Go back to 55. That is 1 ten less.",
-   "So 35 + 30 − 10 = 55."
+   "So 35 + 30 − 10 = 55. Now find another way."
   ],
   "why": "Adding 3 tens and taking away 1 ten adds 2 tens.",
   "say": [

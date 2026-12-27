@@ -172,7 +172,7 @@
    "Try height 4 cm. The base is 4 + 2 = 6 cm.",
    "6 × 4 = 24.",
    "24 is between 20 and 50.",
-   "So base 6 cm and height 4 cm works."
+   "So base 6 cm and height 4 cm works. Now find another way."
   ],
   "why": "The area of a parallelogram is base × perpendicular height.",
   "say": [

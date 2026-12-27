@@ -467,7 +467,7 @@
    "Pick a number to divide by: 2.",
    "Multiply back: 1,212 × 2 = 2,424.",
    "Check: 2,424 ÷ 2 = 1,212.",
-   "So 2,424 ÷ 2 works."
+   "So 2,424 ÷ 2 works. Now find another way."
   ],
   "why": "Multiplying is the inverse of dividing.",
   "say": [

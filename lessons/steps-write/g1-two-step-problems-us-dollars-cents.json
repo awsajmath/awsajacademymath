@@ -344,7 +344,7 @@
    "Pick the book and the game.",
    "Add: 6 + 12 = 18.",
    "Subtract: 30 − 18 = 12.",
-   "So QR 12 is left."
+   "So QR 12 is left. Now find another way."
   ],
   "why": "First find the total cost. Then take it away from the money.",
   "say": [
@@ -467,7 +467,7 @@
    "20 − 5 = 15. Omar spends QR 15.",
    "Break apart 15: 8 and 7.",
    "20 − 8 = 12 and 12 − 7 = 5.",
-   "So the toys can cost QR 8 and QR 7."
+   "So the toys can cost QR 8 and QR 7. Now find another way."
   ],
   "why": "The money spent and the money left make QR 20.",
   "say": [

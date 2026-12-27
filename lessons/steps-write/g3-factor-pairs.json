@@ -240,7 +240,7 @@
    "Try 2 rows: 2 × 18 = 36.",
    "Try 3 rows: 3 × 12 = 36.",
    "Try 4 rows: 4 × 9 = 36.",
-   "So 2 rows of 18, 3 rows of 12 and 4 rows of 9 work."
+   "So 2 rows of 18, 3 rows of 12 and 4 rows of 9 work. Now find another way."
   ],
   "why": "Each way uses all 36 children with none left over. 1 × 36 and 6 × 6 work too.",
   "say": [

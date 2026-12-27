@@ -443,7 +443,7 @@
    "1 is left over, so 36 is shared equally.",
    "36 ÷ 4 = 9 with nothing left.",
    "37 is 1 more than 36.",
-   "So 37 ÷ 4 = 9 r 1."
+   "So 37 ÷ 4 = 9 r 1. Now find another way."
   ],
   "why": "The remainder is what is left after equal groups.",
   "say": [

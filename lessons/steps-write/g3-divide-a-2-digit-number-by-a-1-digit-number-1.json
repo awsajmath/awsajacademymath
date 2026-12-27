@@ -367,7 +367,7 @@
    "Break apart 72 into 40 and 32.",
    "40 ÷ 4 = 10.",
    "32 ÷ 4 = 8.",
-   "So 72 ÷ 4 = 10 + 8 = 18."
+   "So 72 ÷ 4 = 10 + 8 = 18. Now find another way."
   ],
   "why": "The parts can change, but the total answer stays the same.",
   "say": [

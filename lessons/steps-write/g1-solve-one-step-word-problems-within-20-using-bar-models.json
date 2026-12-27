@@ -326,7 +326,7 @@
    "8 birds are left. 8 is one part.",
    "Pick how many fly away: 7.",
    "Add the parts: 7 + 8 = 15.",
-   "So there were 15 birds: 15 − 7 = 8."
+   "So there were 15 birds: 15 − 7 = 8. Now find another way."
   ],
   "why": "The birds that fly away and the birds that are left make the whole.",
   "say": [
@@ -469,7 +469,7 @@
    "Pick a number for Mona: 7.",
    "Omar has 6 more: 7 + 6 = 13.",
    "Check: 13 − 7 = 6.",
-   "So Mona has 7 and Omar has 13."
+   "So Mona has 7 and Omar has 13. Now find another way."
   ],
   "why": "The difference stays 6 when both numbers go up by the same amount.",
   "say": [

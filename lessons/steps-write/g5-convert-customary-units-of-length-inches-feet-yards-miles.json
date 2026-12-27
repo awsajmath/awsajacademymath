@@ -272,7 +272,7 @@
    "Pick 2 yards.",
    "2 × 3 = 6 feet.",
    "6 × 12 = 72 inches.",
-   "So 2 yards = 6 feet = 72 inches."
+   "So 2 yards = 6 feet = 72 inches. Now find another way."
   ],
   "why": "A smaller unit needs a greater number.",
   "say": [
@@ -320,7 +320,7 @@
    "2 yards = 6 feet. 6 × 12 = 72 inches.",
    "7 × 12 = 84 inches.",
    "The rope is between 72 and 84 inches.",
-   "So 74 inches works."
+   "So 74 inches works. Now find another way."
   ],
   "why": "In the same unit, we can compare the numbers.",
   "say": [

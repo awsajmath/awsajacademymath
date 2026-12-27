@@ -374,7 +374,7 @@
    "Take away 2 sevenths first. That leaves 3.",
    "Take away 1 seventh more. Break a whole into 7 sevenths.",
    "3 − 1 seventh = 2 and 6 sevenths.",
-   "So 3 2/7 − 3/7 = 2 6/7."
+   "So 3 2/7 − 3/7 = 2 6/7. Now find another way."
   ],
   "why": "More than 2 sevenths must come from a whole.",
   "say": [
@@ -430,7 +430,7 @@
    "Break 1 whole into 9 ninths.",
    "2 1/9 is the same as 1 and 10 ninths.",
    "10 ninths take away 6 ninths is 4 ninths.",
-   "So 2 1/9 − 6/9 = 1 4/9."
+   "So 2 1/9 − 6/9 = 1 4/9. Now find another way."
   ],
   "why": "1 whole is 9 ninths.",
   "say": [

@@ -259,7 +259,7 @@
    "2 minutes = 60 + 60 = 120 seconds.",
    "Add some seconds: 10.",
    "120 + 10 = 130. 130 is less than 150.",
-   "So 2 minutes and 10 seconds works."
+   "So 2 minutes and 10 seconds works. Now find another way."
   ],
   "why": "Every minute is 60 seconds.",
   "say": [
@@ -518,7 +518,7 @@
    "Pick 2 minutes and 15 seconds.",
    "60 + 60 = 120.",
    "120 + 15 = 135.",
-   "So 2 minutes and 15 seconds is 135 seconds."
+   "So 2 minutes and 15 seconds is 135 seconds. Now find another way."
   ],
   "why": "1 minute is 60 seconds.",
   "say": [

@@ -660,7 +660,7 @@
    "Try 4 squares in each row.",
    "4 + 4 + 4 = 12.",
    "12 is more than 8 and less than 16.",
-   "So 3 rows of 4 works."
+   "So 3 rows of 4 works. Now find another way."
   ],
   "why": "All 3 rows have the same number of squares.",
   "say": [

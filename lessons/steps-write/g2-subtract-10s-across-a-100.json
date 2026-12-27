@@ -312,7 +312,7 @@
    "Jump 50 back: 250 − 50 = 200.",
    "80 − 50 = 30, so 30 more to go.",
    "200 − 30 = 170.",
-   "So 250 − 50 − 30 = 170."
+   "So 250 − 50 − 30 = 170. Now find another way."
   ],
   "why": "2 small jumps are the same as 1 big jump.",
   "say": [
@@ -479,7 +479,7 @@
    "430 − 30 = 400.",
    "Take away more than 3 tens. Pick 6 tens.",
    "3 more tens after 400 is 370.",
-   "So 430 − 60 = 370."
+   "So 430 − 60 = 370. Now find another way."
   ],
   "why": "Past the hundred, the hundreds digit changes.",
   "say": [

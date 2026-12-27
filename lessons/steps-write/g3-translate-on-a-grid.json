@@ -307,7 +307,7 @@
    "Go back from (7, 5).",
    "3 squares left: 7 − 3 = 4.",
    "2 squares down: 5 − 2 = 3.",
-   "So it could start at (4, 3)."
+   "So it could start at (4, 3). Now find another way."
   ],
   "why": "Going back undoes the translation.",
   "say": [

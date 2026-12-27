@@ -581,7 +581,7 @@
    "Numbers from 645 to 654 round to 650.",
    "To round to 700, the number must be 650 or more.",
    "Pick 652.",
-   "So 652 works."
+   "So 652 works. Now find another way."
   ],
   "why": "650 is halfway between 600 and 700.",
   "say": [

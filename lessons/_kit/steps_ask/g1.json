@@ -26,7 +26,7 @@
   "youdo-5": {"k": 2, "ask": "Which numbers come after 39?", "n": 4, "step": "Keep going: 40, 41, 42, 43.", "w": "28458094"},
   "youdo-6": {"k": 2, "ask": "How many intervals is it from 24 to 29?", "n": 5, "step": "Count on in 1s from 24 to 29: 5 intervals.", "w": "41253a0e"},
   "youdo-7": {"k": 2, "ask": "Start at 91. Where is the second arrow?", "n": 4, "step": "Second arrow: count on from 91: 92, 93, 94, 95, 96.", "w": "90452d82"},
-  "youdo-8": {"k": 1, "ask": "Start at 30. Where do 10 intervals of 1 stop?", "n": 4, "step": "Count on 10 intervals of 1. Stop at 40.", "w": "40df9ba7"},
+  "youdo-8": {"k": 1, "ask": "Start at 30. Where do 10 intervals of 1 stop?", "n": 4, "step": "Count on 10 intervals of 1. Stop at 40.", "w": "dd9f2f76"},
   "youdo-9": {"k": 2, "ask": "How many intervals is it from 78 to 83?", "n": 5, "step": "Count on in 1s from 78 to 83: 5 intervals.", "w": "0bdd66b2"},
   "exit-1": {"k": 2, "ask": "How many tens does 59 have?", "n": 4, "step": "59 has 5 tens. It is between the tens 50 and 60.", "w": "96ca02ee"},
   "youdo-1": {"k": 2, "ask": "How many intervals is it from 30 to 39?", "n": 4, "step": "Count on in 1s from 30 to 39: 9 intervals.", "w": "86a3978e"},
@@ -49,7 +49,7 @@
   "wedo-4": {"k": 2, "ask": "How many intervals of 10 is it from 0 to 70?", "n": 4, "step": "Count on in 10s from 0 to 70: 7 intervals.", "w": "9d1b9f5f"},
   "youdo-0": {"k": 2, "ask": "Which tens are between 50 and 100?", "n": 4, "step": "Keep going: 60, 70, 80, 90.", "w": "41b25bf0"},
   "youdo-1": {"k": 2, "ask": "How many jumps is the arrow after 0?", "n": 4, "step": "Stop at the arrow: 4 jumps.", "w": "8341af81"},
-  "youdo-14": {"k": 1, "ask": "Start at 20. Where do 3 intervals stop?", "n": 4, "step": "Count 3 intervals: 30, 40, 50.", "w": "9ad8bac1"},
+  "youdo-14": {"k": 1, "ask": "Start at 20. Where do 3 intervals stop?", "n": 4, "step": "Count 3 intervals: 30, 40, 50.", "w": "6d187833"},
   "exit-0": {"k": 2, "ask": "How many jumps of 10 take us to the arrow?", "n": 4, "step": "Stop at the arrow: 7 jumps.", "w": "c6bf46d1"},
   "youdo-2": {"k": 2, "ask": "Which tens come after 50 and before 100?", "n": 4, "step": "Keep going: 60, 70, 80, 90.", "w": "dc386ec9"},
   "youdo-3": {"k": 1, "ask": "Start at 10. Which tens come next?", "n": 4, "step": "Count on in 10s from 10: 20, 30, 40, 50.", "w": "387a7b70"},
@@ -101,7 +101,7 @@
   "pre-1": {"k": 1, "ask": "5 + 5 is 10. What is 5 more?", "n": 3, "step": "10 + 5 = 15.", "w": "e4d6131a"},
   "ido-1": {"k": 2, "ask": "How many dots go in each circle?", "n": 5, "step": "Draw 3 dots in each circle.", "w": "fc087818"},
   "youdo-3": {"k": 3, "ask": "How do we write 3 plates of 4 as an addition?", "n": 4, "step": "So 3 plates of 4 is 4 + 4 + 4. Circle 4 + 4 + 4.", "w": "db117956"},
-  "youdo-6": {"k": 1, "ask": "12 dots in 2 equal groups. How many in each?", "n": 4, "step": "Put 6 dots in each group.", "w": "6d9c2166"},
+  "youdo-6": {"k": 1, "ask": "12 dots in 2 equal groups. How many in each?", "n": 4, "step": "Put 6 dots in each group.", "w": "985a0497"},
   "youdo-4": {"k": 1, "ask": "How many 3s are in the addition?", "n": 4, "step": "Count the 3s: 1, 2, 3, 4.", "w": "2b9fe6a8"},
   "youdo-5": {"k": 1, "ask": "How do we count in 5s to 20?", "n": 4, "step": "2. Count in 5s to 20: 5 + 5 + 5 + 5 = 20.", "w": "68a18e32"},
   "youdo-7": {"k": 3, "ask": "Which group has a different number?", "n": 5, "step": "The last group has 3. 3 is not 2.", "w": "5baae9d1"}
@@ -163,7 +163,7 @@
   "pre-2": {"k": 2, "ask": "What is 1 more ten than 80?", "n": 3, "step": "So 80, 90, 100. The missing numbers are 90 and 100.", "w": "e378eaaa"},
   "wedo-3": {"k": 2, "ask": "How many tens are 2 tens and 9 tens?", "n": 4, "step": "Check 20 + 90. 2 tens + 9 tens = 11 tens.", "w": "76e5ee32"},
   "youdo-4": {"k": 1, "ask": "What is 2 + 7?", "n": 4, "step": "Check 20 + 70. 2 + 7 = 9, not 10. False.", "w": "f25249a6"},
-  "youdo-7": {"k": 1, "ask": "If 2 + 3 + 5 = 10, which tens make 100?", "n": 4, "step": "Make each number tens: 20, 30 and 50.", "w": "93cbe6fd"},
+  "youdo-7": {"k": 1, "ask": "If 2 + 3 + 5 = 10, which tens make 100?", "n": 4, "step": "Make each number tens: 20, 30 and 50.", "w": "e3e7ef4b"},
   "youdo-8": {"k": 1, "ask": "How many tens are 5 tens and 6 tens?", "n": 4, "step": "Check 50 + 60. 5 tens + 6 tens = 11 tens.", "w": "1e9510ea"}
  },
  "g1-calculate-with-money": {
@@ -418,7 +418,7 @@
   "pre-2": {"k": 1, "ask": "Does A have only flat faces?", "n": 3, "step": "A has only flat faces.", "w": "467601f6"},
   "wedo-0": {"k": 2, "ask": "Which parts are the edges: corners, flat parts or lines?", "n": 3, "step": "So B has red lines. The lines are the edges. Circle B.", "w": "4918316a"},
   "youdo-10": {"k": 1, "ask": "How many edges does shape B have?", "n": 4, "step": "B: 8 edges. E: 0 edges.", "w": "8e6ee228"},
-  "youdo-7": {"k": 2, "ask": "Which is more: 12 edges or 0 edges?", "n": 4, "step": "12 is more than 0.", "w": "2d5e0af2"}
+  "youdo-7": {"k": 2, "ask": "Which is more: 12 edges or 0 edges?", "n": 4, "step": "12 is more than 0.", "w": "67253426"}
  },
  "g1-count-faces-on-3d-shapes": {
   "warm-1": {"k": 6, "ask": "How many ones are there after the 4 tens?", "n": 8, "step": "Keep counting: 43, 44, 45, 46. 6 ones.", "w": "c8356778"},
@@ -452,7 +452,7 @@
   "youdo-8": {"k": 2, "ask": "We are at 20. What do we say for the next rods?", "n": 4, "step": "Jump +10: 30, 40, 50, 60.", "w": "eeeb7fa2"},
   "youdo-9": {"k": 3, "ask": "How do the numbers in the 5s end?", "n": 5, "step": "The 5s end in 5 or 0. 32 ends in 2.", "w": "73bb8c31"},
   "youdo-10": {"k": 2, "ask": "How do the colored numbers end?", "n": 4, "step": "Look at the colored numbers. They end in 2, 4, 6, 8 or 0.", "w": "ce9d8fda"},
-  "youdo-14": {"k": 1, "ask": "Count back in 5s from 40. What do we say?", "n": 4, "step": "Count back in 5s: 35, 30, 25.", "w": "922ac697"}
+  "youdo-14": {"k": 1, "ask": "Count back in 5s from 40. What do we say?", "n": 4, "step": "Count back in 5s: 35, 30, 25.", "w": "827c4d2e"}
  },
  "g1-count-in-3s": {
   "warm-2": {"k": 3, "ask": "Which shape has only 3 sides?", "n": 4, "step": "So circle the triangle.", "w": "7eb124e1"},
@@ -461,11 +461,11 @@
   "wedo-4": {"k": 2, "ask": "What is 28 + 3?", "n": 5, "step": "28 + 3 = 31, not 30. 30 is wrong.", "w": "d73877d9"},
   "youdo-0": {"k": 3, "ask": "We are at 9. What are the next two numbers?", "n": 5, "step": "Jump +3: 12, 15.", "w": "8895179e"},
   "youdo-1": {"k": 2, "ask": "We are at 3. What do we say for the next towers?", "n": 4, "step": "Jump +3: 6, 9, 12.", "w": "944fa531"},
-  "youdo-14": {"k": 1, "ask": "What is 3 more than 12?", "n": 4, "step": "3 more is 15.", "w": "4576392d"},
+  "youdo-14": {"k": 1, "ask": "What is 3 more than 12?", "n": 4, "step": "3 more is 15.", "w": "c865df5b"},
   "youdo-4": {"k": 2, "ask": "We are at 6. Where do the next 3 jumps land?", "n": 4, "step": "Keep jumping +3: circle 9, 12, 15.", "w": "1ed283d0"},
   "youdo-5": {"k": 3, "ask": "We are at 12. What are the next two numbers?", "n": 5, "step": "Jump +3: 15, 18.", "w": "4721f72c"},
   "youdo-7": {"k": 2, "ask": "Do we say 11 when we count in 3s?", "n": 4, "step": "11 is between 9 and 12. It is not said. No.", "w": "6b0904f6"},
-  "youdo-8": {"k": 1, "ask": "How many jumps are there from 30 back to 24?", "n": 3, "step": "That is 2 jumps, so 2 days.", "w": "7895f288"},
+  "youdo-8": {"k": 1, "ask": "How many jumps are there from 30 back to 24?", "n": 3, "step": "That is 2 jumps, so 2 days.", "w": "ba35e654"},
   "youdo-9": {"k": 2, "ask": "Which numbers do you see in both lists?", "n": 4, "step": "Find the numbers in both lists: 6, 12, 18.", "w": "65156b7e"}
  },
  "g1-count-in-fractions-up-to-a-whole": {
@@ -489,7 +489,7 @@
   "youdo-7": {"k": 2, "ask": "Is there a white part in the bar?", "n": 4, "step": "There is no white part.", "w": "7677b12b"},
   "exit-1": {"k": 2, "ask": "How many halves make 1 whole?", "n": 3, "step": "So count the halves: 1, 2. 2 halves make 1 whole.", "w": "dda2a40e"},
   "youdo-8": {"k": 2, "ask": "Is there a part that is not shaded?", "n": 4, "step": "There is no white part.", "w": "968c01fe"},
-  "youdo-9": {"k": 2, "ask": "How many thirds make 1 whole?", "n": 4, "step": "All 3 parts make 1 whole.", "w": "628f6eda"}
+  "youdo-9": {"k": 2, "ask": "How many thirds make 1 whole?", "n": 4, "step": "All 3 parts make 1 whole.", "w": "d973d0d1"}
  },
  "g1-count-money-notes-and-coins-us-dollars-cents": {
   "warm-1": {"k": 2, "ask": "1 of 2 equal parts is shaded. What is its name?", "n": 3, "step": "So 1 of 2 equal parts is shaded. It is 1 half.", "w": "687e3065"},
@@ -516,7 +516,7 @@
   "youdo-4": {"k": 1, "ask": "Start at 50 dh. What do we say for each next coin?", "n": 3, "step": "Count on: 75, 85, 90, 95, 96 dh.", "w": "29974946"},
   "youdo-6": {"k": 3, "ask": "Which is more: 40 dh or 41 dh?", "n": 4, "step": "So 41 is 1 more than 40. Omar has more money.", "w": "3a616c7b"},
   "exit-0": {"k": 2, "ask": "What is 1 more than 50?", "n": 3, "step": "So the total is 51 dh.", "w": "140992f1"},
-  "youdo-7": {"k": 2, "ask": "How many 25 dh coins make 50 dh?", "n": 4, "step": "That is 2 coins.", "w": "d40ab9e7"},
+  "youdo-7": {"k": 2, "ask": "How many 25 dh coins make 50 dh?", "n": 4, "step": "That is 2 coins.", "w": "a6137d31"},
   "exit-1": {"k": 1, "ask": "Does the size of a coin tell its value?", "n": 4, "step": "The size of a coin does not tell its value.", "w": "72a3ad7f"}
  },
  "g1-count-money-pounds-and-pence": {
@@ -556,7 +556,7 @@
   "youdo-4": {"k": 0, "ask": "Start with the biggest note. What do we say for each note?", "n": 2, "step": "Count on the notes: QR 50, QR 60, QR 70, QR 80, QR 85.", "w": "e984e733"},
   "youdo-6": {"k": 2, "ask": "Which is more: QR 16 or QR 15?", "n": 4, "step": "16 is more than 15.", "w": "9cafa79d"},
   "exit-0": {"k": 1, "ask": "We are at QR 30. How much is 1 more?", "n": 2, "step": "So the total is QR 31.", "w": "c5b01a62"},
-  "youdo-7": {"k": 2, "ask": "We go from 30 to 40 in 5s. How many QR 5 notes?", "n": 4, "step": "That is 2 notes of QR 5.", "w": "f43a114b"},
+  "youdo-7": {"k": 2, "ask": "We go from 30 to 40 in 5s. How many QR 5 notes?", "n": 4, "step": "That is 2 notes of QR 5.", "w": "3fc308c9"},
   "exit-1": {"k": 2, "ask": "Which is more: QR 12 or QR 11?", "n": 4, "step": "12 is more than 11.", "w": "0ede4f69"}
  },
  "g1-count-objects-to-100-by-making-10s": {
@@ -586,7 +586,7 @@
   "exit-1": {"k": 1, "ask": "What is 1 ten more than 100?", "n": 6, "step": "Count on the tens. 110. 1 ten.", "w": "50716c2c"},
   "youdo-3": {"k": 1, "ask": "How many tens and ones are in twenty?", "n": 4, "step": "One hundred twenty: 1 hundred. \"Twenty\" is 2 tens. No ones: write 0.", "w": "e900b1b9"},
   "youdo-6": {"k": 4, "ask": "Which numbers are missing in the bottom row?", "n": 5, "step": "So the missing numbers are 98, 100, 107, 109, 118 and 120.", "w": "0d78723f"},
-  "youdo-7": {"k": 2, "ask": "How many jumps are there from 98 to 103?", "n": 4, "step": "That is 5 jumps.", "w": "72102353"},
+  "youdo-7": {"k": 2, "ask": "How many jumps are there from 98 to 103?", "n": 4, "step": "That is 5 jumps.", "w": "8cdcaa1a"},
   "youdo-8": {"k": 4, "ask": "We are at 105. Where do the other jumps land?", "n": 6, "step": "Keep going: 106, 107, 108, 109, 110.", "w": "f235c6b5"},
   "youdo-9": {"k": 2, "ask": "Start at 109. Where does the first jump land?", "n": 4, "step": "The first jump lands on 110.", "w": "3bdfb2c2"},
   "youdo-10": {"k": 1, "ask": "Are there any tens in one hundred nine?", "n": 5, "step": "There are no tens. Write 0.", "w": "d8715052"},
@@ -641,7 +641,7 @@
   "wedo-3": {"k": 3, "ask": "How many vertices are 4 on top and 4 on the bottom?", "n": 4, "step": "So 4 + 4 = 8. Esraa is right. Circle Yes. A rectangular prism has 8 vertices.", "w": "c268ed7c"},
   "youdo-3": {"k": 2, "ask": "What is the order from fewest to most vertices?", "n": 4, "step": "Put the numbers in order: 4, 6, 8, 10.", "w": "8242e999"},
   "youdo-6": {"k": 1, "ask": "The top has 6 vertices. How many does the bottom have?", "n": 4, "step": "The bottom is the same shape. Count its vertices: 6.", "w": "d2c8375e"},
-  "youdo-10": {"k": 1, "ask": "Which other shape has 8 vertices, like a cube?", "n": 3, "step": "A rectangular prism has 8 vertices too.", "w": "c38cfa76"},
+  "youdo-10": {"k": 1, "ask": "Which other shape has 8 vertices, like a cube?", "n": 3, "step": "A rectangular prism has 8 vertices too.", "w": "afe320d6"},
   "youdo-2": {"k": 2, "ask": "Which shape has no corner points?", "n": 4, "step": "B, the sphere, is round all over. It has no corner points.", "w": "501b1f02"},
   "youdo-4": {"k": 2, "ask": "Which number is bigger: 8 or 0?", "n": 4, "step": "Compare 8 and 0. 8 is the bigger number.", "w": "9802b6eb"},
   "youdo-5": {"k": 1, "ask": "How many vertices does a cone have? Where?", "n": 4, "step": "A cone has 1 vertex. It is the point at the top.", "w": "7cfcdde6"},
@@ -716,7 +716,7 @@
   "youdo-2": {"k": 1, "ask": "How many quarter turns are in a full turn?", "n": 4, "step": "A full turn is 4 quarter turns: all the way around.", "w": "71829c9f"},
   "youdo-3": {"k": 3, "ask": "How far around is it from up to right?", "n": 5, "step": "Up to right is 1 quarter of the way around.", "w": "c10c6806"},
   "youdo-6": {"k": 1, "ask": "Start up. Where does a quarter turn clockwise stop?", "n": 5, "step": "A quarter turn clockwise stops at right.", "w": "787f9e2f"},
-  "youdo-9": {"k": 2, "ask": "The arrow points down. Where does 1 more half turn end?", "n": 4, "step": "Do 1 more half turn. It points up.", "w": "03e0c1dd"},
+  "youdo-9": {"k": 2, "ask": "The arrow points down. Where does 1 more half turn end?", "n": 4, "step": "Do 1 more half turn. It points up.", "w": "9611741a"},
   "youdo-4": {"k": 3, "ask": "Which way does the pencil point after 2 quarter turns?", "n": 4, "step": "So draw the pencil pointing down.", "w": "cdc451b9"},
   "youdo-5": {"k": 2, "ask": "Start right. Where does 1 quarter turn clockwise end?", "n": 4, "step": "Move 1 quarter clockwise. Right turns to down.", "w": "a949591f"},
   "youdo-7": {"k": 1, "ask": "Which way does the arrow point after this turn?", "n": 4, "step": "The arrow points right.", "w": "e19867d7"},
@@ -732,7 +732,7 @@
   "youdo-4": {"k": 1, "ask": "How many jumps of 10 are there to 100?", "n": 4, "step": "Count the jumps: 10.", "w": "b938fb14"},
   "youdo-7": {"k": 2, "ask": "Are the 2 sides the same or different?", "n": 4, "step": "Both sides are 10. They are the same.", "w": "0df47d3f"},
   "youdo-8": {"k": 2, "ask": "How many rows of 10 does 30 make?", "n": 4, "step": "30 in rows of 10 makes 3 rows.", "w": "62201be7"},
-  "youdo-10": {"k": 1, "ask": "How many groups of 10 are in 50?", "n": 3, "step": "50 is 5 groups of 10.", "w": "a7d10c72"},
+  "youdo-10": {"k": 1, "ask": "How many groups of 10 are in 50?", "n": 3, "step": "50 is 5 groups of 10.", "w": "ffbdc8d9"},
   "youdo-9": {"k": 1, "ask": "Count 6 tens. What number do we land on?", "n": 3, "step": "? ÷ 10 = 6: count in 10s, 6 times: 10, 20, 30, 40, 50, 60.", "w": "5a5a04f1"}
  },
  "g1-divide-by-2": {
@@ -759,7 +759,7 @@
   "youdo-0": {"k": 2, "ask": "How many groups of 5 did we ring?", "n": 4, "step": "Count the groups: 2.", "w": "c3f9369f"},
   "youdo-1": {"k": 2, "ask": "How many hands show 30 fingers?", "n": 4, "step": "Count the hands: 6.", "w": "4ccba8e9"},
   "youdo-3": {"k": 3, "ask": "We shared all 50. How many riyals does 1 child have?", "n": 5, "step": "Stop at 50. Count 1 child: 10.", "w": "3616ae86"},
-  "youdo-6": {"k": 2, "ask": "How many groups of 5 are in 15?", "n": 4, "step": "That is 3 groups of 5.", "w": "59c30237"},
+  "youdo-6": {"k": 2, "ask": "How many groups of 5 are in 15?", "n": 4, "step": "That is 3 groups of 5.", "w": "50e3a3ab"},
   "youdo-5": {"k": 0, "ask": "Which kind of fact undoes division?", "n": 5, "step": "Divide undoes multiply. Look for a × fact.", "w": "c36e73c6"}
  },
  "g1-doubling-and-halving": {
@@ -1004,7 +1004,7 @@
   "wedo-2": {"k": 2, "ask": "1 ten is the same as how many ones?", "n": 5, "step": "Exchange 1 ten for 10 ones.", "w": "1b6df906"},
   "youdo-0": {"k": 4, "ask": "The ones are 10 and 7. How many ones is that?", "n": 5, "step": "So 27 = 20 + 7 = 10 + 17.", "w": "adfaf4dd"},
   "youdo-1": {"k": 1, "ask": "20 is how many tens less than 30?", "n": 5, "step": "20 is 1 ten less than 30.", "w": "dd910095"},
-  "youdo-12": {"k": 2, "ask": "We broke 1 ten. How many tens and ones are there now?", "n": 4, "step": "Now there are 3 tens and 12 ones.", "w": "84ee678f"},
+  "youdo-12": {"k": 2, "ask": "We broke 1 ten. How many tens and ones are there now?", "n": 4, "step": "Now there are 3 tens and 12 ones.", "w": "d57e3693"},
   "exit-0": {"k": 4, "ask": "The ones are 10 and 3. What goes with 40?", "n": 5, "step": "So 53 = 50 + 3 and 53 = 40 + 13.", "w": "1e0c18e9"},
   "youdo-2": {"k": 3, "ask": "1 ten is now 10 ones. What are all the ones?", "n": 5, "step": "Now the ones are 10 and 8.", "w": "9783381b"},
   "youdo-3": {"k": 2, "ask": "We have 40 but need 30. What do we do?", "n": 5, "step": "For 30: exchange 1 ten for 10 ones.", "w": "35fa3581"},
@@ -1084,7 +1084,7 @@
   "youdo-3": {"k": 1, "ask": "How many 10s do we write for 3 groups?", "n": 3, "step": "Write one 10 for each group: 3 numbers.", "w": "0fedf140"},
   "youdo-2": {"k": 2, "ask": "How do we write 4 groups of 2 with ×?", "n": 3, "step": "So 2 + 2 + 2 + 2 is 4 × 2.", "w": "b16d86fd"},
   "youdo-4": {"k": 2, "ask": "Share 12 into 3 equal groups. How many are in each?", "n": 5, "step": "Share 12 into 3 equal groups: 4 in each.", "w": "ed2616b2"},
-  "youdo-7": {"k": 2, "ask": "How many dots are in each group?", "n": 4, "step": "There are 4 dots in each group.", "w": "d3528be5"},
+  "youdo-7": {"k": 2, "ask": "How many dots are in each group?", "n": 4, "step": "There are 4 dots in each group.", "w": "1e610fae"},
   "exit-1": {"k": 1, "ask": "How many groups of 2 are there?", "n": 3, "step": "Count the jumps: 5. That is 5 groups of 2.", "w": "dcf8106b"}
  },
  "g1-introduction-to-parts-and-whole": {
@@ -1096,7 +1096,7 @@
   "wedo-2": {"k": 1, "ask": "Is 4 in the top bar or in a bar under it?", "n": 3, "step": "4 is in a bar under it. It is a part.", "w": "f142484d"},
   "youdo-0": {"k": 4, "ask": "Is the house in the car?", "n": 6, "step": "House: it is not in the car. No.", "w": "7ad3be52"},
   "youdo-3": {"k": 2, "ask": "A part is one piece. What is the whole?", "n": 5, "step": "The whole is every piece together.", "w": "17520fea"},
-  "youdo-8": {"k": 2, "ask": "5 of the 8 cubes are red. How many are left?", "n": 4, "step": "Color the other 3 cubes blue.", "w": "b03cff2d"},
+  "youdo-8": {"k": 2, "ask": "5 of the 8 cubes are red. How many are left?", "n": 4, "step": "Color the other 3 cubes blue.", "w": "8f34ac04"},
   "youdo-4": {"k": 1, "ask": "The whole is 20. Which numbers are the parts?", "n": 3, "step": "The parts are 16 and 4.", "w": "49fdbf2d"},
   "youdo-5": {"k": 2, "ask": "Is a shoe a part of the hand?", "n": 4, "step": "Shoe: not on the hand. It goes on a foot.", "w": "552762b4"},
   "youdo-7": {"k": 2, "ask": "The tree is the whole. What are 2 of its parts?", "n": 4, "step": "A leaf and a branch belong to the tree.", "w": "98cbf526"},
@@ -1147,7 +1147,7 @@
   "wedo-0": {"k": 2, "ask": "How many jumps of 25 make 100?", "n": 4, "step": "That is 4 jumps of 25.", "w": "98174ed2"},
   "wedo-1": {"k": 2, "ask": "How many jumps of 10 dh are there from 70 dh to 100 dh?", "n": 3, "step": "So 3 jumps of 10 dh make 30 dh. 70 dh + 30 dh = 100 dh.", "w": "adb3ae57"},
   "youdo-0": {"k": 1, "ask": "What is 50 and 50 more?", "n": 4, "step": "Count in 50s to 100: 50, 100.", "w": "7a1fde39"},
-  "youdo-6": {"k": 2, "ask": "Which coins can make the other 50 dh?", "n": 4, "step": "Two 25 dh coins make 50 dh.", "w": "d0b35b71"},
+  "youdo-6": {"k": 2, "ask": "Which coins can make the other 50 dh?", "n": 4, "step": "Two 25 dh coins make 50 dh.", "w": "2a6a6b24"},
   "exit-0": {"k": 2, "ask": "How many jumps of 10 make 100?", "n": 4, "step": "That is 10 jumps of 10.", "w": "b9d3182b"}
  },
  "g1-make-equal-groups": {
@@ -1161,7 +1161,7 @@
   "wedo-3": {"k": 2, "ask": "Which number is the groups: 3 or 10?", "n": 4, "step": "The first number is the groups. The second is in each.", "w": "43861f06"},
   "youdo-1": {"k": 2, "ask": "Which comes first: the groups, or how many in each?", "n": 4, "step": "The first number is the groups. The second is in each.", "w": "53502762"},
   "youdo-4": {"k": 1, "ask": "Does B show 4 groups of 3?", "n": 4, "step": "B: 3 groups, 4 in each. No.", "w": "0db7a0d4"},
-  "youdo-6": {"k": 2, "ask": "We have 12 counters. How many rings of 3 can we make?", "n": 4, "step": "There are 4 rings and none are left.", "w": "7a3df839"},
+  "youdo-6": {"k": 2, "ask": "We have 12 counters. How many rings of 3 can we make?", "n": 4, "step": "There are 4 rings and none are left.", "w": "0bbe07aa"},
   "youdo-0": {"k": 2, "ask": "What does the first number tell us?", "n": 4, "step": "The first number is the groups. The second is in each.", "w": "eaf75e9c"},
   "youdo-2": {"k": 1, "ask": "We need groups of 4. How many counters go on each plate?", "n": 4, "step": "Of 4 means 4 counters on each plate.", "w": "d3e28ac6"},
   "youdo-7": {"k": 2, "ask": "Do A and B show the same groups?", "n": 3, "step": "So A has 3 groups of 5. B has 5 groups of 3. The groups are different. Mo is wrong.", "w": "e080d034"},
@@ -1257,7 +1257,7 @@
   "ido-2": {"k": 2, "ask": "Where do we stop counting?", "n": 4, "step": "Stop at the top cube.", "w": "cc56442a"},
   "wedo-2": {"k": 2, "ask": "Where does the line stop?", "n": 4, "step": "Find the end of cube 5.", "w": "4c2aad15"},
   "youdo-3": {"k": 2, "ask": "The line is 7 cubes long. Where does it stop?", "n": 4, "step": "Find the end of cube 7.", "w": "9c86c7de"},
-  "youdo-6": {"k": 1, "ask": "Start at cube 2. Which 5 cubes do we count?", "n": 4, "step": "Count 5 cubes: 2, 3, 4, 5, 6.", "w": "b87bf549"},
+  "youdo-6": {"k": 1, "ask": "Start at cube 2. Which 5 cubes do we count?", "n": 4, "step": "Count 5 cubes: 2, 3, 4, 5, 6.", "w": "b340b8a0"},
   "exit-0": {"k": 2, "ask": "How many cubes are under the marker?", "n": 3, "step": "So there are 9 cubes. The marker is 9 cubes long.", "w": "4aa5148e"},
   "exit-1": {"k": 2, "ask": "Which cubes do we count?", "n": 4, "step": "Count only the cubes under the line. Touch each one once.", "w": "fd2506f2"},
   "youdo-7": {"k": 3, "ask": "Which lengths are between 5 and 9 cubes?", "n": 4, "step": "So draw a line 6, 7 or 8 cubes long. Write its length.", "w": "16606025"},
@@ -1283,7 +1283,7 @@
   "youdo-2": {"k": 4, "ask": "Is a child light or heavy?", "n": 6, "step": "c) A child is heavy. We use kilograms.", "w": "ea3becc3"},
   "youdo-5": {"k": 2, "ask": "Which number is at the pointer?", "n": 3, "step": "So read the label. The mass is 40 kg. Circle b) 40 kg.", "w": "bacada4c"},
   "youdo-7": {"k": 2, "ask": "Do we need many or few gram weights for a dog?", "n": 4, "step": "We need too many gram weights to balance a dog.", "w": "e4bdf72a"},
-  "youdo-8": {"k": 2, "ask": "The cat is 4 kg. How heavy is the dog?", "n": 4, "step": "12 is 4 and 8, so the dog is 8 kg.", "w": "2089e8b2"}
+  "youdo-8": {"k": 2, "ask": "The cat is 4 kg. How heavy is the dog?", "n": 4, "step": "12 is 4 and 8, so the dog is 8 kg.", "w": "e1ad0451"}
  },
  "g1-measure-in-litres": {
   "pre-2": {"k": 2, "ask": "In which glass is the water at the top?", "n": 3, "step": "So the water is at the top in A. Circle A.", "w": "9f463cef"},
@@ -1307,7 +1307,7 @@
   "youdo-1": {"k": 2, "ask": "Is the top of the bag above or below the stick?", "n": 4, "step": "The top of the bag is below the top of the stick.", "w": "225cb138"},
   "youdo-2": {"k": 2, "ask": "Is a playground a small thing or a long thing?", "n": 4, "step": "A playground is very long.", "w": "21110b5c"},
   "youdo-5": {"k": 2, "ask": "Is the end closer to 2 m or 3 m?", "n": 4, "step": "It is close to 2 m and far from 3 m.", "w": "3562f38f"},
-  "youdo-6": {"k": 2, "ask": "The first part is 4 m. How long is the other part?", "n": 4, "step": "Count the meters from 4 to 6: 2 m.", "w": "4572a4fc"},
+  "youdo-6": {"k": 2, "ask": "The first part is 4 m. How long is the other part?", "n": 4, "step": "Count the meters from 4 to 6: 2 m.", "w": "a7b6b418"},
   "exit-0": {"k": 2, "ask": "How many meter sticks fit along the rope?", "n": 3, "step": "So there are 4 meter sticks. The rope is 4 m long.", "w": "1cdb00a7"},
   "exit-1": {"k": 2, "ask": "Which things do we measure in meters: small or big?", "n": 4, "step": "1 m is long, like a meter stick. It is for big things.", "w": "77b18387"},
   "youdo-4": {"k": 3, "ask": "Is a classroom longer or shorter than 1 m?", "n": 5, "step": "A classroom: many meter sticks fit along it.", "w": "d9c87f71"},
@@ -1351,7 +1351,7 @@
   "wedo-3": {"k": 2, "ask": "42 is 1 less. Is the missing number more or less than 5?", "n": 4, "step": "The missing number is 1 more than 5.", "w": "bdb9daaa"},
   "youdo-0": {"k": 3, "ask": "4 is 2 and what other part?", "n": 4, "step": "So 10 + 4 = 12 + 2. Check: both sides make 14.", "w": "702197c1"},
   "exit-0": {"k": 1, "ask": "How many more is 25 than 20?", "n": 4, "step": "25 is 5 more than 20.", "w": "bd07b18c"},
-  "youdo-4": {"k": 2, "ask": "Which card is 5 more than 3?", "n": 4, "step": "8 is 5 more than 3. 9 is 5 more than 4.", "w": "7ef1b74e"},
+  "youdo-4": {"k": 2, "ask": "Which card is 5 more than 3?", "n": 4, "step": "8 is 5 more than 3. 9 is 5 more than 4.", "w": "b3b2ea33"},
   "youdo-5": {"k": 3, "ask": "7 is 3 and what other part?", "n": 4, "step": "So 10 + 7 = 13 + 4. Check: both sides make 17.", "w": "8b439938"},
   "youdo-6": {"k": 2, "ask": "62 is 2 less. Is the missing number more or less than 3?", "n": 4, "step": "The missing number is 2 more than 3.", "w": "8693d900"}
  },
@@ -1578,7 +1578,7 @@
   "wedo-3": {"k": 2, "ask": "Which number tells how many parts to shade?", "n": 5, "step": "The top number 3 is how many to shade.", "w": "07863957"},
   "youdo-0": {"k": 3, "ask": "Where do we write the 3 shaded parts?", "n": 5, "step": "Write 3 on top.", "w": "56b1a5b1"},
   "youdo-6": {"k": 2, "ask": "All 3 equal parts are shaded. What do they make?", "n": 5, "step": "All 3 equal parts make the whole.", "w": "000f02b0"},
-  "youdo-10": {"k": 2, "ask": "3 is on top. Which card can go on the bottom?", "n": 4, "step": "Try 3 on top. The bottom is 4.", "w": "f41caae3"},
+  "youdo-10": {"k": 2, "ask": "3 is on top. Which card can go on the bottom?", "n": 4, "step": "Try 3 on top. The bottom is 4.", "w": "04f9989d"},
   "exit-0": {"k": 1, "ask": "Is 5 the top number or the bottom number?", "n": 5, "step": "5 is the bottom number.", "w": "c83b19f4"},
   "youdo-1": {"k": 4, "ask": "3 equal parts, 2 shaded. What is the fraction?", "n": 5, "step": "So 2/3 (two thirds) is shaded.", "w": "7d9a791d"},
   "youdo-2": {"k": 2, "ask": "How many of the 4 cubes are shaded?", "n": 5, "step": "Count the shaded cubes: 3.", "w": "51ecd231"},
@@ -1642,7 +1642,7 @@
   "exit-0": {"k": 2, "ask": "Does each dot have a partner?", "n": 4, "step": "Look at the end. No dot is left over.", "w": "dc52ce71"},
   "youdo-2": {"k": 2, "ask": "Can all 10 dots make pairs?", "n": 4, "step": "Look at the end. No dot is left over.", "w": "8a4db9f0"},
   "youdo-4": {"k": 3, "ask": "Make pairs with 5 dots. How many are left over?", "n": 5, "step": "1 dot is left over.", "w": "cce00594"},
-  "youdo-7": {"k": 1, "ask": "How many shoes are in 6 pairs?", "n": 4, "step": "Draw 6 pairs. Count in 2s: 12.", "w": "b5015004"},
+  "youdo-7": {"k": 1, "ask": "How many shoes are in 6 pairs?", "n": 4, "step": "Draw 6 pairs. Count in 2s: 12.", "w": "829a685e"},
   "exit-1": {"k": 5, "ask": "1 dot is left over. Is the number odd or even?", "n": 6, "step": "So the number is odd.", "w": "a53b4aec"}
  },
  "g1-order-lengths-and-heights": {
@@ -1704,7 +1704,7 @@
   "youdo-0": {"k": 2, "ask": "The parts are 30 and 4. What is the whole?", "n": 3, "step": "So 34 = 30 + 4.", "w": "9dae20e7"},
   "youdo-1": {"k": 1, "ask": "The rods make 40. How many ones are there?", "n": 3, "step": "Count the cubes: 1.", "w": "acae75cc"},
   "youdo-2": {"k": 2, "ask": "What do 7 tens and 2 ones make?", "n": 3, "step": "So 72 = 70 + 2.", "w": "5f4e5b0c"},
-  "youdo-12": {"k": 2, "ask": "One 4 is tens. One 4 is ones. What is each worth?", "n": 4, "step": "4 tens is 40. 4 ones is 4.", "w": "f5656c43"},
+  "youdo-12": {"k": 2, "ask": "One 4 is tens. One 4 is ones. What is each worth?", "n": 4, "step": "4 tens is 40. 4 ones is 4.", "w": "6f56ebd7"},
   "exit-0": {"k": 2, "ask": "What number is 7 tens?", "n": 4, "step": "7 tens is 70.", "w": "7bc66215"},
   "exit-1": {"k": 8, "ask": "What do 5 tens and 8 ones make?", "n": 9, "step": "So the number is 58.", "w": "a0d57061"},
   "youdo-4": {"k": 2, "ask": "80 is the tens. How many ones are in 86?", "n": 4, "step": "The other part is the ones. 86 has 6 ones.", "w": "31e76136"},
@@ -1732,7 +1732,7 @@
   "youdo-5": {"k": 2, "ask": "Where is the long hand on B? Is it quarter past?", "n": 6, "step": "B: the long hand is on 9. No.", "w": "f0e4f7df"},
   "youdo-7": {"k": 1, "ask": "How much is left to 12? Is it past or to?", "n": 4, "step": "1 quarter is left to 12. It is quarter to.", "w": "8855639e"},
   "exit-1": {"k": 3, "ask": "Which hour is the short hand going to?", "n": 5, "step": "The short hand is nearly at 2. That is the hour it is going to.", "w": "9e173615"},
-  "youdo-8": {"k": 1, "ask": "Keep the 2. What time can we make with to?", "n": 4, "step": "Pick to. Use 2: quarter to 2.", "w": "442eee87"},
+  "youdo-8": {"k": 1, "ask": "Keep the 2. What time can we make with to?", "n": 4, "step": "Pick to. Use 2: quarter to 2.", "w": "8d56b13c"},
   "exit-0": {"k": 3, "ask": "Is it 3 o’clock yet at quarter to 3?", "n": 4, "step": "It is not 3 yet. So draw the short hand between 2 and 3, nearly at 3.", "w": "27d54b4c"},
   "wedo-1": {"k": 1, "ask": "The short hand is between 7 and 8. Which hour is next?", "n": 3, "step": "The short hand is between 7 and 8. The next hour is 8.", "w": "96c25e2d"}
  },
@@ -1778,7 +1778,7 @@
   "youdo-2": {"k": 1, "ask": "There are 2 equal parts. Where do we write 2?", "n": 5, "step": "Write 2 on the bottom.", "w": "3596575d"},
   "youdo-4": {"k": 1, "ask": "How many equal parts do halves need?", "n": 4, "step": "Halves need 2 equal parts.", "w": "b4aff353"},
   "youdo-5": {"k": 1, "ask": "Where do we draw the line to make halves?", "n": 4, "step": "Use a ruler. Draw 1 line through the middle.", "w": "3a7226bb"},
-  "youdo-7": {"k": 2, "ask": "Share 6 cubes onto 2 plates. How many on each?", "n": 4, "step": "Each plate has 3 cubes.", "w": "defdde49"}
+  "youdo-7": {"k": 2, "ask": "Share 6 cubes onto 2 plates. How many on each?", "n": 4, "step": "Each plate has 3 cubes.", "w": "a0d6e1be"}
  },
  "g1-recognise-a-quarter": {
   "warm-1": {"k": 8, "ask": "What do 5 tens and 3 ones make?", "n": 9, "step": "So 5 tens is 50. 3 more ones: 53.", "w": "a48f9b8a"},
@@ -1824,7 +1824,7 @@
   "youdo-5": {"k": 2, "ask": "How many equal parts do 2 lines make?", "n": 5, "step": "Count the parts: 3 equal parts.", "w": "029ed1b1"},
   "youdo-7": {"k": 2, "ask": "Do more equal parts make bigger or smaller parts?", "n": 4, "step": "More equal parts means smaller parts.", "w": "c29655f3"},
   "youdo-8": {"k": 3, "ask": "1 of 3 equal parts is shaded. What is its name?", "n": 4, "step": "So circle C, one third.", "w": "6feeb981"},
-  "youdo-9": {"k": 2, "ask": "1 part is red and 1 is blue. How many are white?", "n": 4, "step": "Color 1 other part blue. 1 part is white.", "w": "7fc1d9c1"},
+  "youdo-9": {"k": 2, "ask": "1 part is red and 1 is blue. How many are white?", "n": 4, "step": "Color 1 other part blue. 1 part is white.", "w": "71de7d94"},
   "exit-1": {"k": 3, "ask": "Are part 1 and part 3 the same size?", "n": 5, "step": "Side by side: part 1 ≠ part 3.", "w": "b8c79f80"}
  },
  "g1-recognise-equal-groups": {
@@ -1989,7 +1989,7 @@
   "exit-1": {"k": 3, "ask": "Which shape has a curved surface?", "n": 4, "step": "So B, the cylinder, has a curved surface. Circle B.", "w": "5170ed2f"},
   "youdo-8": {"k": 3, "ask": "A and B are flat. Which shape has a curved surface?", "n": 4, "step": "So C, the cylinder, has a curved surface. Check C.", "w": "47a080ce"},
   "youdo-9": {"k": 3, "ask": "How many faces do 4 triangles and 1 square make?", "n": 5, "step": "E has 5 faces: 4 triangles and 1 square.", "w": "9d360e51"},
-  "youdo-10": {"k": 3, "ask": "Which shape goes with the cone?", "n": 4, "step": "So the sphere goes with it. It has a curved surface too.", "w": "01d67768"}
+  "youdo-10": {"k": 3, "ask": "Which shape goes with the cone?", "n": 4, "step": "So the sphere goes with it. It has a curved surface too.", "w": "4232e7a8"}
  },
  "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10": {
   "warm-1": {"k": 3, "ask": "Which shape is curved all the way around?", "n": 5, "step": "The circle is curved all the way around. No corners.", "w": "eeb96ac6"}
@@ -2096,7 +2096,7 @@
   "youdo-1": {"k": 1, "ask": "Which number is the short hand nearly at?", "n": 3, "step": "The short hand is nearly at 12. That is the hour it is going to.", "w": "15d15ca6"},
   "youdo-2": {"k": 2, "ask": "At 7 o'clock, where do both hands point?", "n": 3, "step": "So draw both hands: the long hand points to 12, and the short hand points to 7.", "w": "308491df"},
   "youdo-3": {"k": 2, "ask": "Is the short hand going to 9 or to 10?", "n": 4, "step": "The short hand has gone past 9. It is going to 10. That is the hour.", "w": "c3eca5d6"},
-  "youdo-6": {"k": 2, "ask": "The minute hand is on 8. How many minutes to 5?", "n": 4, "step": "Put the minute hand on 8. Count in 5s to 12: 20.", "w": "68332dd1"},
+  "youdo-6": {"k": 2, "ask": "The minute hand is on 8. How many minutes to 5?", "n": 4, "step": "Put the minute hand on 8. Count in 5s to 12: 20.", "w": "d22586d6"},
   "exit-0": {"k": 2, "ask": "Look at the short hand. Which hour comes next?", "n": 4, "step": "The short hand is nearly at 8. That is the hour it is going to.", "w": "8a3b106b"},
   "youdo-4": {"k": 2, "ask": "Is the short hand going to 2 or to 3?", "n": 4, "step": "The short hand has gone past 2. It is going to 3. That is the hour.", "w": "57ea6e14"},
   "youdo-5": {"k": 3, "ask": "Which number is the long hand on at 10 minutes to 6?", "n": 4, "step": "So draw both hands: the long hand points to 10, and the short hand is nearly at 6.", "w": "8d6ffb1c"},
@@ -2173,7 +2173,7 @@
   "wedo-3": {"k": 4, "ask": "What fraction is 1 of 2 equal parts?", "n": 5, "step": "So 1/2 (one half) of the square is shaded.", "w": "acc9c288"},
   "youdo-0": {"k": 4, "ask": "What do we call 1 of 2 equal parts?", "n": 5, "step": "So 1/2 (one half) of the kite is shaded.", "w": "98771541"},
   "youdo-1": {"k": 3, "ask": "What goes on top, and what goes on the bottom?", "n": 5, "step": "Write 1 on top and 4 on the bottom.", "w": "47aac023"},
-  "youdo-6": {"k": 1, "ask": "What do we call 1 of 3 equal parts?", "n": 4, "step": "That is 1 third.", "w": "ed77b92c"},
+  "youdo-6": {"k": 1, "ask": "What do we call 1 of 3 equal parts?", "n": 4, "step": "That is 1 third.", "w": "dc3d493e"},
   "youdo-2": {"k": 2, "ask": "There are 5 equal parts. Where do we write the 5?", "n": 4, "step": "Write 1 on top and 5 on the bottom.", "w": "9b171233"},
   "youdo-4": {"k": 1, "ask": "2⁄3 has 2 on top. Is it a unit fraction?", "n": 4, "step": "2/3 has 2 on top. Do not circle it.", "w": "e11d0785"},
   "youdo-5": {"k": 3, "ask": "1 of 3 equal groups is circled. What fraction is it?", "n": 4, "step": "So 1 of 3 equal groups is circled. Write 1/3.", "w": "6d6a8add"},
@@ -2195,7 +2195,7 @@
   "youdo-2": {"k": 4, "ask": "How many rods and how many cubes show 36?", "n": 5, "step": "So draw 3 rods in Tens and 6 cubes in Ones.", "w": "3565f6e7"},
   "exit-1": {"k": 2, "ask": "There are no ones. Which digit goes in Ones?", "n": 4, "step": "There are no ones, so the Ones digit is 0.", "w": "0e95098e"},
   "youdo-11": {"k": 4, "ask": "How many rods and how many cubes show 54?", "n": 5, "step": "So draw 5 rods in Tens and 4 cubes in Ones.", "w": "7c6dc72e"},
-  "youdo-14": {"k": 3, "ask": "Put 5 in Tens and 3 in Ones. What number is it?", "n": 4, "step": "So 53 works too: 5 tens and 3 ones.", "w": "80a8ba26"}
+  "youdo-14": {"k": 3, "ask": "Put 5 in Tens and 3 in Ones. What number is it?", "n": 4, "step": "So 53 works too: 5 tens and 3 ones.", "w": "5dfbf284"}
  },
  "g1-use-arrays": {
   "warm-1": {"k": 2, "ask": "We have 20. What is one more ten?", "n": 4, "step": "30. 3 tens.", "w": "895226b6"},
@@ -2240,7 +2240,7 @@
  "g1-word-problems-put-together-and-take-apart": {
   "ido-2": {"k": 3, "ask": "Pick 3 for the first part. What is the other part?", "n": 4, "step": "So one way is 3 + 7 = 10. There are more ways.", "w": "531f03ce"},
   "wedo-2": {"k": 2, "ask": "We picked the first part. How do we find the other part?", "n": 4, "step": "Count on from that number to 8. That is the other part.", "w": "34e9d23e"},
-  "youdo-3": {"k": 1, "ask": "How many more make 11?", "n": 4, "step": "Count on to 11: 5 more.", "w": "70c2d5ac"},
+  "youdo-3": {"k": 1, "ask": "How many more make 11?", "n": 4, "step": "Count on to 11: 5 more.", "w": "7d48f241"},
   "youdo-7": {"k": 1, "ask": "14 is the whole. Can the girls be more than 14?", "n": 4, "step": "Hamad added the 2 numbers. A part cannot be more than 14.", "w": "46b6e4ae"},
   "youdo-8": {"k": 3, "ask": "Put 4 shells in one jar. How many in the other jar?", "n": 4, "step": "So one way is 4 + 9 = 13. There are more ways.", "w": "13cfd4ab"}
  },
@@ -2278,11 +2278,11 @@
   "youdo-0": {"k": 2, "ask": "What is the word for 7 tens?", "n": 3, "step": "So 70 is seventy.", "w": "a7ee533b"},
   "youdo-1": {"k": 4, "ask": "What is the word for 2 tens and 1 one?", "n": 5, "step": "So 21 is twenty-one.", "w": "4294b789"},
   "youdo-2": {"k": 3, "ask": "What do we write between the 2 words?", "n": 5, "step": "Write them with a hyphen between.", "w": "86413d0b"},
-  "youdo-11": {"k": 3, "ask": "How do we write twenty-three in digits?", "n": 4, "step": "So twenty-three is 23.", "w": "8203f0fb"},
+  "youdo-11": {"k": 3, "ask": "How do we write twenty-three in digits?", "n": 4, "step": "So twenty-three is 23.", "w": "54d94ded"},
   "exit-0": {"k": 8, "ask": "How do we write 53 in words?", "n": 9, "step": "So there are 53 cubes: fifty-three.", "w": "265d781f"},
   "youdo-5": {"k": 4, "ask": "What is the word for 8 tens and 7 ones?", "n": 5, "step": "So 87 is eighty-seven.", "w": "7a8ad05e"},
   "youdo-6": {"k": 2, "ask": "How many tens does 24 have?", "n": 4, "step": "402 has 3 digits. 24 has 2 tens.", "w": "2eaf22c0"},
-  "youdo-7": {"k": 1, "ask": "What is the word for 4 tens?", "n": 4, "step": "4 tens is forty.", "w": "9d8c1c91"},
+  "youdo-7": {"k": 1, "ask": "What is the word for 4 tens?", "n": 4, "step": "4 tens is forty.", "w": "32c4707d"},
   "youdo-8": {"k": 1, "ask": "Is five the right word for 5 tens?", "n": 4, "step": "Find the word for 5 tens. It is not five.", "w": "64a7b238"},
   "ido-1": {"k": 2, "ask": "How do we say 4 tens and 5 ones?", "n": 4, "step": "Write 45. 4 tens is forty. 5 ones is five.", "w": "58e8ad31"}
  }

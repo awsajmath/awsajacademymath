@@ -668,7 +668,7 @@
    "The left side is the whole: 11 cm.",
    "a, b and c are the 3 parts.",
    "Pick 3 different numbers that add to 11: 2, 4 and 5.",
-   "So 2 cm + 4 cm + 5 cm = 11 cm."
+   "So 2 cm + 4 cm + 5 cm = 11 cm. Now find another way."
   ],
   "why": "The steps on the right are as tall as the left side.",
   "say": [

@@ -483,7 +483,7 @@
    "Start at 3.",
    "Count back: 2, 1, 0, −1, −2.",
    "That is 5 jumps.",
-   "So I start at 3 and land on −2."
+   "So I start at 3 and land on −2. Now find another way."
   ],
   "why": "After 0, we count −1, −2, −3.",
   "say": [

@@ -514,7 +514,7 @@
    "10 more has 8 tens.",
    "1 ten less than 8 tens is 7 tens.",
    "Pick 7 tens and 2 ones: 72.",
-   "So 10 more than 72 is 82."
+   "So 10 more than 72 is 82. Now find another way."
   ],
   "why": "10 more is 1 more ten. The ones stay the same.",
   "say": [

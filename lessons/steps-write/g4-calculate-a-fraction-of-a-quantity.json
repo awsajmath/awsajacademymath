@@ -182,7 +182,7 @@
    "Try fourths: 24 ÷ 4 = 6.",
    "I need 12, and 6 × 2 = 12.",
    "2 parts of 6 make 12.",
-   "So 2 fourths of 24 = 12."
+   "So 2 fourths of 24 = 12. Now find another way."
   ],
   "why": "The denominator tells how many equal parts there are.",
   "say": [
@@ -463,7 +463,7 @@
    "The number must divide by 4: try 16.",
    "16 ÷ 4 = 4.",
    "4 × 3 = 12, and 12 is less than 20.",
-   "So 3 fourths of 16 = 12."
+   "So 3 fourths of 16 = 12. Now find another way."
   ],
   "why": "Fourths need 4 equal parts.",
   "say": [

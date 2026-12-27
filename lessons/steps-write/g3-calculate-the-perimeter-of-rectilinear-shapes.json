@@ -264,7 +264,7 @@
    "A rectangle has 2 long sides and 2 short sides.",
    "1 long side and 1 short side make 12.",
    "10 + 2 = 12.",
-   "So 10 + 2 + 10 + 2 = 24."
+   "So 10 + 2 + 10 + 2 = 24. Now find another way."
   ],
   "why": "The 4 sides add to the perimeter.",
   "say": [

@@ -245,7 +245,7 @@
    "Pick a distance for Noor: 1 km 100 m.",
    "1 km 100 m = 1,100 m.",
    "Subtract 400 m: 1,100 − 400 = 700.",
-   "So Noor runs 1 km 100 m and Hamad runs 700 m."
+   "So Noor runs 1 km 100 m and Hamad runs 700 m. Now find another way."
   ],
   "why": "1 km = 1,000 m.",
   "say": [
@@ -434,7 +434,7 @@
    "Pick more than 50 m and less than 500 m: 200 m.",
    "The length is 3 km 200 m.",
    "3 km = 3,000 m.",
-   "So 3 km 200 m = 3,200 m."
+   "So 3 km 200 m = 3,200 m. Now find another way."
   ],
   "why": "Each kilometer is 1,000 meters.",
   "say": [

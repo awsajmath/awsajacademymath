@@ -219,7 +219,7 @@
    "Pick a denominator: 8.",
    "Half of 8 parts is 4 parts.",
    "Shade 4 of 8 parts.",
-   "So 4 eighths = 1 half."
+   "So 4 eighths = 1 half. Now find another way."
   ],
   "why": "Half of the parts is always 1 half of the bar.",
   "say": [
@@ -522,7 +522,7 @@
    "Draw a bar with 3 equal parts. Shade 1.",
    "Split each part into 2 equal parts.",
    "Now 2 of 6 parts are shaded.",
-   "So 1 third = 2 sixths."
+   "So 1 third = 2 sixths. Now find another way."
   ],
   "why": "The shaded amount does not change.",
   "say": [

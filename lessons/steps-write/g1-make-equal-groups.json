@@ -209,7 +209,7 @@
    "Count the counters: 12.",
    "Ring 3 counters. Ring 3 more each time.",
    "There are 4 rings and none are left.",
-   "So there are 4 equal groups of 3."
+   "So there are 4 equal groups of 3. Now find another way."
   ],
   "why": "Every group has the same number, and no counters are left.",
   "say": [

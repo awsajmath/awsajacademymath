@@ -279,7 +279,7 @@
    "Pick a start time: 5:45.",
    "1 hour later is 6:45.",
    "15 minutes later is 7:00. 5 more is 7:05.",
-   "So the movie is from 5:45 to 7:05."
+   "So the movie is from 5:45 to 7:05. Now find another way."
   ],
   "why": "The duration is the time from start to end.",
   "say": [

@@ -314,7 +314,7 @@
    "Make 834. It has 3 tens, so it rounds to 800.",
    "Make 843. It has 4 tens, so it rounds to 800.",
    "Both are closer to 800 than to 900.",
-   "So 834 and 843 round to 800."
+   "So 834 and 843 round to 800. Now find another way."
   ],
   "why": "Numbers less than halfway go down to the hundred.",
   "say": [
@@ -523,7 +523,7 @@
    "Write 5 in the ones.",
    "Try 575. It is between 500 and 600.",
    "Halfway is 550. 575 is past halfway.",
-   "So 575 rounds to 600."
+   "So 575 rounds to 600. Now find another way."
   ],
   "why": "Numbers from 550 to 649 round to 600.",
   "say": [

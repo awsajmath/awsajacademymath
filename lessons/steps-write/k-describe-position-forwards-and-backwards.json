@@ -334,7 +334,7 @@
    "Go forward 3 squares. Now I am past the dot.",
    "Go backward 1 square.",
    "I stop on the dot.",
-   "So forward 3, backward 1 is right."
+   "So forward 3, backward 1 is right. Now find another way."
   ],
   "why": "If we go past the dot, we must come back.",
   "say": [

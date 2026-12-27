@@ -636,7 +636,7 @@
    "16 is 1 ten and 6 ones.",
    "The tens are the same.",
    "3 ones is less than 6 ones.",
-   "So 1 ten and 3 ones is less than 16."
+   "So 1 ten and 3 ones is less than 16. Now find another way."
   ],
   "why": "When the tens are the same, compare the ones.",
   "say": [

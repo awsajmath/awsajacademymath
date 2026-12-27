@@ -2335,7 +2335,7 @@
    "Pick 15. Take away 5 to get to 10.",
    "Break apart 8 into 5 and 3.",
    "Take away 3 more: 10 − 3 = 7.",
-   "So 15 − 8 = 7."
+   "So 15 − 8 = 7. Now find another way."
   ],
   "why": "We break apart 8 to get to 10 first.",
   "say": [

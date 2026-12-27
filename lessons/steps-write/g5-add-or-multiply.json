@@ -616,7 +616,7 @@
    "Try × 3. Work backward from 36.",
    "36 ÷ 3 = 12.",
    "12 ÷ 3 = 4.",
-   "So the numbers are 4, 12, 36."
+   "So the numbers are 4, 12, 36. Now find another way."
   ],
   "why": "Dividing takes us back to the number before.",
   "say": [

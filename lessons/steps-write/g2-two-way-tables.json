@@ -318,7 +318,7 @@
    "Cats: 9 − 5 = 4 girls.",
    "Boys: 7 − 5 = 2 boys for Dogs.",
    "Dogs: 7 − 2 = 5 girls.",
-   "So the girls make 4 + 5 = 9. It is right."
+   "So the girls make 4 + 5 = 9. It is right. Now find another way."
   ],
   "why": "The parts in a row or a column add to its total.",
   "say": [
@@ -467,7 +467,7 @@
    "Pick 6 for the Banana total.",
    "6 + 3 = 9 for the Apple total.",
    "Break apart 9 into 5 and 4. Break apart 6 into 2 and 4.",
-   "So Apple is 5 + 4 = 9 and Banana is 2 + 4 = 6."
+   "So Apple is 5 + 4 = 9 and Banana is 2 + 4 = 6. Now find another way."
   ],
   "why": "A row total is all the children in that row.",
   "say": [

@@ -369,7 +369,7 @@
    "Find 400 and 500 on the line.",
    "400 is 100 less than 500.",
    "Go the same distance to the right: 600.",
-   "So 500 is halfway between 400 and 600."
+   "So 500 is halfway between 400 and 600. Now find another way."
   ],
   "why": "Halfway is the same distance from both numbers.",
   "say": [
@@ -550,7 +550,7 @@
    "Halfway between 600 and 700 is 650.",
    "Closer to 700 means more than 650.",
    "660 is past halfway.",
-   "So 660 works."
+   "So 660 works. Now find another way."
   ],
   "why": "Past halfway, a number is closer to the end.",
   "say": [

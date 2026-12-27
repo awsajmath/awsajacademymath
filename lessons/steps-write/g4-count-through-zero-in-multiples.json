@@ -567,7 +567,7 @@
    "Try steps of 4.",
    "12 − 4 = 8, 8 − 4 = 4, 4 − 4 = 0.",
    "One more step: −4.",
-   "So steps of 4 give 8, 4, 0, −4."
+   "So steps of 4 give 8, 4, 0, −4. Now find another way."
   ],
   "why": "12 is a multiple of 4, so the count lands on 0.",
   "say": [
@@ -584,7 +584,7 @@
    "Start at 8. 8 − 5 = 3.",
    "3 − 3 = 0. Take away 2 more: −2.",
    "−2 − 5 = −7.",
-   "So the count is 8, 3, −2, −7."
+   "So the count is 8, 3, −2, −7. Now find another way."
   ],
   "why": "8 is not a multiple of 5, so we do not land on 0.",
   "say": [

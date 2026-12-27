@@ -280,7 +280,7 @@
    "Start with 1 third.",
    "Split every third into 4 parts.",
    "3 × 4 = 12 parts in the whole.",
-   "So 1 third ÷ 4 = 1 twelfth."
+   "So 1 third ÷ 4 = 1 twelfth. Now find another way."
   ],
   "why": "Splitting every part makes more, smaller parts.",
   "say": [
@@ -390,7 +390,7 @@
    "Each group gets 2 elevenths.",
    "For 2 groups we need 2 × 2 = 4 elevenths.",
    "4 elevenths ÷ 2 = 2 elevenths.",
-   "So 4 and 2 work."
+   "So 4 and 2 work. Now find another way."
   ],
   "why": "We share the parts. The size of a part stays the same.",
   "say": [

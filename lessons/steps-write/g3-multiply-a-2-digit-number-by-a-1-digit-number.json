@@ -351,7 +351,7 @@
    "Try 23 × 4.",
    "3 × 4 = 12. 20 × 4 = 80.",
    "12 + 80 = 92, and 92 is less than 100.",
-   "So 23 × 4 = 92 works."
+   "So 23 × 4 = 92 works. Now find another way."
   ],
   "why": "Small tens make a small product.",
   "say": [
@@ -469,7 +469,7 @@
    "Find 2 digits that make 12: 4 and 3.",
    "Put 4 in the ones: 14.",
    "Multiply: 4 × 3 = 12 and 10 × 3 = 30.",
-   "So 14 × 3 = 42. It ends in 2."
+   "So 14 × 3 = 42. It ends in 2. Now find another way."
   ],
   "why": "The ones digits decide the last digit.",
   "say": [

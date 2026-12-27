@@ -186,7 +186,7 @@
    "Pick + and −.",
    "50 + 20 = 70.",
    "70 − 15 = 55.",
-   "So 50 + 20 − 15 = 55."
+   "So 50 + 20 − 15 = 55. Now find another way."
   ],
   "why": "Adding makes more. Subtracting makes less.",
   "say": [
@@ -203,7 +203,7 @@
    "Subtract the green: 60 − 25 = 35.",
    "Pick 20 blue marbles.",
    "35 − 20 = 15 red marbles.",
-   "So 25 + 20 + 15 = 60."
+   "So 25 + 20 + 15 = 60. Now find another way."
   ],
   "why": "The 3 parts make the whole.",
   "say": [

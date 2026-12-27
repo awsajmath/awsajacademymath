@@ -438,7 +438,7 @@
    "Pick a number greater than 405: 412.",
    "Pick a number greater than 412: 420.",
    "420 is less than 429.",
-   "So the order is 405, 412, 420, 429."
+   "So the order is 405, 412, 420, 429. Now find another way."
   ],
   "why": "In order, each number is greater than the last.",
   "say": [
