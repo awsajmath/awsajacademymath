@@ -71,6 +71,7 @@
   };
   const boxes = (it, own, pics) => { const b = raw(it, own); return b && plain(it, own, pics, b).map((x, i) => Object.assign(x, { image: picOf(it, pics, i) })); };
   function raw(it, own) {
+    if (/^answers vary/i.test(it.answer_full || it.answer || '')) return null;               // no key: the teacher marks it on paper
     const hand = own && (own['#' + it.id] || own[it.prompt + ' | ' + (it.answer_full || it.paper_answer)]), withPic = a => a.map(b => pick(Object.assign({}, b), it.form_prompt)).map(b => (b.type === 'text' ? Object.assign(b, { keys: [...new Set(/\bcommas\b/.test(it.prompt) ? b.keys.slice(0, 1) : b.keys.flatMap(ways))] }) : b));
     if (hand) return withPic(hand);
     const a = tidy(it.answer), many = a.split(/\s*;\s*/).filter(Boolean), opts = (it.choices || []).map(tidy);
