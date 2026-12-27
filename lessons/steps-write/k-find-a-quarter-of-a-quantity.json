@@ -328,7 +328,7 @@
    "8 counters share into 4 equal groups."
   ],
   "answer": "8 counters share into 4 equal groups. A and C. B has 2 left over.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 3, 156, 166, "b"], ["ring", 383, 3, 254, 166, "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 383, 3, 254, 166, "b"]]}, {"k": "own", "marks": [["ring", 383, 3, 254, 166, "b"], ["t", 426.1, 58.7, "1", "k", 30], ["t", 482.9, 58.7, "2", "k", 30], ["t", 541.5, 58.7, "3", "k", 30], ["t", 596.5, 58.7, "4", "k", 30], ["t", 426.1, 115.5, "1", "k", 30], ["t", 482.9, 115.5, "2", "k", 30], ["t", 541.5, 115.5, "3", "k", 30], ["t", 596.5, 115.5, "4", "k", 30]]}, {"k": "own", "marks": [["ring", 383, 3, 254, 166, "b"], ["ring", 395.9, 25, 58.6, 120.7], ["ring", 454.5, 25, 56.8, 120.7], ["ring", 513.1, 25, 56.8, 120.7], ["ring", 569.9, 25, 58.6, 120.7]]}, {"k": "own", "marks": [["ring", 3, 3, 156, 166, "b"], ["ring", 383, 3, 254, 166, "b"]]}]}
  },
  "youdo-7": {
   "goal": "We find: half of 12 and a fourth of 12.",

@@ -486,6 +486,6 @@
    "2 half turns make a full turn."
   ],
   "answer": "2 half turns make a full turn. Quarter turn and three-quarter turn work too.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 3, 2, 154, 200, "r"], ["ring", 323, 2, 154, 200, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 3, 2, 154, 200, "r"]]}, {"k": "own", "marks": [["ring", 3, 2, 154, 200, "r"]]}, {"k": "own", "marks": [["ring", 3, 2, 154, 200, "r"], ["ring", 323, 2, 154, 200, "r"]]}, {"k": "own", "marks": [["ring", 3, 2, 154, 200, "r"], ["ring", 323, 2, 154, 200, "r"]]}]}
  }
 }

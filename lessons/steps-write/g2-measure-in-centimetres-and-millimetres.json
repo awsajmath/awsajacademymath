@@ -426,7 +426,7 @@
    "and 4 mm long."
   ],
   "answer": "It is 5 cm and 4 mm long. The glue stick starts at 1, not at 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What is wrong?", [{"k": "own"}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}], [{"k": "own"}, {"k": "eq", "rows": ["It is 5 cm and ? mm long."]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["It is 5 cm and 4 mm long."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What is wrong?", [{"k": "own"}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}]]], "write": [[{"k": "own", "marks": [["ring", 108.3, 122.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}], [{"k": "own", "marks": [["t", 165.1, 33.7, "1", "k", 30], ["t", 232.6, 33.7, "2", "k", 30], ["t", 300, 33.7, "3", "k", 30], ["t", 367.5, 33.7, "4", "k", 30], ["t", 433.2, 33.7, "5", "k", 30]]}, {"k": "eq", "rows": ["It is 5 cm and ? mm long."]}], [{"k": "own", "marks": [["ring", 459.8, 65.7, 42.6, 46.2]]}, {"k": "eq", "rows": ["It is 5 cm and 4 mm long."]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["It is 5 cm and 4 mm long."]}]]}
  },
  "youdo-7": {
   "goal": "We find: one that works.",

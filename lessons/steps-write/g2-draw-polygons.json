@@ -466,7 +466,7 @@
    "and it is not a rectangle."
   ],
   "answer": "Check: 4 straight sides. The corners are not all square.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["path", "M70 214L320 214L220 64L120 64z", "r"], ["path", "M370 214L520 214L620 64L470 64z", "b"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["line", 70.1, 213.5, 320.4, 213.5, "o"]]}, {"k": "own", "marks": [["line", 70.1, 213.5, 320.4, 213.5, "o"], ["line", 119.8, 64.3, 221, 64.3, "o"]]}, {"k": "own", "marks": [["path", "M70 214L320 214L220 64L120 64z", "r"]]}, {"k": "own", "marks": [["path", "M70 214L320 214L220 64L120 64z", "r"], ["path", "M370 214L520 214L620 64L470 64z", "b"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Is every side of this shape straight?"},

@@ -497,6 +497,6 @@
    "Noor 200, Huda 325"
   ],
   "answer": "Noor 200, Huda 325 · Noor 350, Huda 475. Any number works for Noor. Add 125 for Huda.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], {"k": "own"}, [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34], ["t", 602, 140, "325", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda 325", "Noor 350, Huda 475"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}]]], "write": [[{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda ?"]}], [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34], ["t", 602, 140, "325", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda 325"]}], [{"k": "own", "marks": [["t", 255.0, 44, "200", "r", 34], ["t", 255.0, 140, "200", "r", 34], ["t", 602, 140, "325", "r", 34]]}, {"k": "eq", "rows": ["Noor 200, Huda 325", "Noor 350, Huda 475"]}]]}
  }
 }

@@ -449,7 +449,7 @@
    "7,586 − 314 = 7,272"
   ],
   "answer": "7,586 − 314 = 7,272. Aisha did not put ones under ones.",
-  "pic": {"first": true, "see": [["Look at the picture. What is wrong?", [{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = 7,272"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What is wrong?", [{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}]]], "write": [[{"k": "own", "marks": [["ring", 344.4, 127.4, 72.8, 67.5]]}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["7,586 − 314 = ?"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["7,586 − 314 = 7,272"]}]]}
  },
  "youdo-8": {
   "goal": "We find: how many people are children.",
