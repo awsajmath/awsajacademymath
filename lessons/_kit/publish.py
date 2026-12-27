@@ -60,6 +60,8 @@ EXCLUDE = [
     #  - lesson answer-card HTML: the player opens cards.pdf (L.cards)
     'lessons/tests/*/*-key.html', 'lessons/*/cards.html',
     *('pd/jan3/img/' + n for n in PD_UNUSED),
+    # screenshots of a feedback button test (Tim, 27 Dec, 4 MB): no page uses them; they stay in git
+    '8805',
     '*.bundle', '*.lock', 'README.md', '_config.yml', '.assetsignore', '.gitignore', '.nojekyll',
 ]
 RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/'   # public repo: cut-outs live here
