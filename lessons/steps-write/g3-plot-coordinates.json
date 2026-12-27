@@ -132,7 +132,7 @@
    "2 right, 2 down.",
    "Next is (7, 2)."
   ],
-  "answer": "The points make a straight line going down. Next: (7, 2)."
+  "answer": "The points make a straight line going down."
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "The y-coordinate of H is 0. Do we go up?"},

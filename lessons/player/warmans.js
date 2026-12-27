@@ -59,7 +59,8 @@
     const M = window.AwsajMagic && window.AwsajMagic.ans, v = c.querySelector('.wansv'), area = c.querySelector(':scope > .fillarea');
     if (!yes) { c.classList.remove('wshow'); if (area) area.style.transform = ''; if (M && M.cellHide) M.cellHide(c); if (v) v.style.display = ''; return; }
     if (c.classList.contains('wshow')) return;
-    c.classList.add('wshow'); if (!v) return;
+    c.classList.add('wshow');
+    if (!v) { try { if (M && M.cellTrack) M.cellTrack(c); } catch (e) { } return; }      // the answer stands in its own boxes: the drawn number track under them fills too
     let inBox = false; try { inBox = !!(M && M.cellShow && M.cellShow(c)); } catch (e) { }
     v.style.setProperty('display', inBox ? 'none' : '', inBox ? 'important' : '');
     if (!inBox) place(c, v);
@@ -77,6 +78,12 @@
   API.hide = () => { cellsOf(cur()).forEach(x => on(x, false)); label(); };
   // the boxes Show answer works on: the problem in focus, or every box of the whole slide (Tim, 26 Dec)
   const scope = () => { if (P.popOpen && P.popOpen()) return []; const c = cellsOf(cur()), M = window.AwsajMagic && window.AwsajMagic.ans, k = M && M.one ? M.one() : -1; return c[k] ? [c[k]] : c; };
+  // Show answer toggles (Tim, 6 Dec): the answers, then hidden again: every box's on the whole slide, or only the box in focus
+  // (Tim, 26 Dec). False when the slide is no Warm-up. The button and the A key both use it
+  API.toggle = () => {
+    if (!API.ready || P.nav.mode && P.nav.mode() !== 'slides') return false; const c = scope(); if (!c.length) return false;
+    const any = c.some(x => x.classList.contains('wshow')); c.forEach(x => on(x, !any)); label(); return true;
+  };
   API.state = () => scope().map(x => x.classList.contains('wshow'));
   (function wait() {
     P = window.AwsajPlayer;
@@ -86,13 +93,8 @@
     // the Answer button on a Warm-up slide: the next problem's answer, in its box (before the player's own handler)
     const b = document.getElementById('ansBtn');
     if (b) b.addEventListener('click', e => {
-      const c = scope(); if (!c.length) return;
+      if (!API.toggle()) return;
       e.stopImmediatePropagation(); e.preventDefault();
-      // Show answer toggles (Tim, 6 Dec): the answers, then hidden again: every box's on the
-      // whole slide, or only the box in focus (Tim, 26 Dec)
-      const any = c.some(x => x.classList.contains('wshow'));
-      c.forEach(x => on(x, !any));
-      label();
     }, true);
     // a new slide: the boxes start hidden again; the button reads "Answer 1 of 4"
     const mo = new MutationObserver(() => { P.slides.forEach(s => { if (!s.classList.contains('on')) s.querySelectorAll('.wshow').forEach(x => on(x, false)); }); label(); });
