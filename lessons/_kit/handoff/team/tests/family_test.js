@@ -4,6 +4,7 @@
 // 2 every step of every Intervention strand shows its own, on the strand page and in the home app (Geometry);
 // 3 every page in lessons/family/index.json is reached and its PDF is there; 4 every button beside it shows a black tip;
 // 5 on a phone nothing is cut.
+require('./teacher_view.js');
 const { chromium } = require('playwright'), PORT = process.argv[2] || 8123, U = `http://localhost:${PORT}/`;
 let bad = 0; const ok = (c, m) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + m); };
 (async () => {

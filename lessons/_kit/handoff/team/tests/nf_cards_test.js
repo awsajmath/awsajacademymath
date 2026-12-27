@@ -4,6 +4,7 @@
 //      fit their boxes, the example is not a problem of the round, and Start (or Enter) starts problem 1. No page errors.
 //   C: the switch in Settings turns the card off; the Class echo at the end says the card's words.
 //   node lessons/_kit/handoff/team/tests/nf_cards_test.js PORT [shots folder] [board|cb|ipad]     (about 80 s, one size about 40 s)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const fs = require('fs'), path = require('path');

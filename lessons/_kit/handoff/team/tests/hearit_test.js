@@ -1,5 +1,6 @@
 /* Hear it: every key word on every "Let's learn" slide has its Arabic and English letters and both sounds, every sound file is used, and the
    buttons play in the player. Run: node lessons/_kit/handoff/team/tests/hearit_test.js */
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), http = require('http');
 const ROOT = path.resolve(__dirname, '../../../../..'), W = path.join(ROOT, 'lessons/player/wordcards');
 let bad = 0; const ok = (c, m) => { if (!c) bad++; if (!c || !/^\s/.test(m)) console.log((c ? 'ok   ' : 'FAIL ') + m.trim()); };

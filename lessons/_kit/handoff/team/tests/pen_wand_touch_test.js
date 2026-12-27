@@ -12,6 +12,7 @@
      every frame)
      python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/pen_wand_touch_test.js PORT */
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8773);

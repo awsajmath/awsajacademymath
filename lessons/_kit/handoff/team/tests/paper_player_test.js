@@ -11,6 +11,7 @@
 //  - S9: on a lesson's PDF (Sheet view) a top-bar problem dot stays on the PDF and focuses its problem (Learn and Extra Practice
 //    open their slides); the Slides switch then opens that problem's own slide
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

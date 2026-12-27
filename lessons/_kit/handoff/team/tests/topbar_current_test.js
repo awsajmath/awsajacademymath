@@ -1,6 +1,7 @@
 // R06 + R09 (Tim, 20 Dec): every top bar marks only the current page (black fill / ink ring + gold underline); Home marks none.
 // The strand pages use the site top bar (strandbar.js) with a breadcrumb, and its links go where the site's bar goes.
 // node lessons/_kit/handoff/team/tests/topbar_current_test.js PORT
+require('./teacher_view.js');
 const { chromium } = require('playwright');
 const PORT = process.argv[2] || 8000, B = `http://localhost:${PORT}`;
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };

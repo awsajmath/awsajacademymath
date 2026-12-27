@@ -2,6 +2,7 @@
 // every landed paper's print view (student paper): a drawing past its card (over other content) or a drawing shown
 // smaller than 8 mm (missing); pages (warm-ups and homework: ONE page, Tim 4 Dec), blank space at the top of a page or
 // between its blocks (over 8 mm), and a page other than the last more than 15% empty (at minimum sizes) when a paper needs more than one
+require('./teacher_view.js');
 const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), dir = ROOT + '/lessons/papers';
 const files = fs.readdirSync(dir).filter(s => s !== 'fluency').flatMap(s => fs.readdirSync(path.join(dir, s)).filter(f => /\.json$/.test(f) && f !== 'parts.json').map(f => `lessons/papers/${s}/${f}`));

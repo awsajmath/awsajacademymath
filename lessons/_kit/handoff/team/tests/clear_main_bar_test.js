@@ -7,6 +7,7 @@
    - on a PDF view page: pen ink and a Magic color fill, then Clear: both gone
      node lessons/_kit/handoff/team/tests/clear_main_bar_test.js PORT */
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8773);
