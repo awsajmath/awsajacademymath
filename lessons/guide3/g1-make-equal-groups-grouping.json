@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Try other group sizes too.",
-   "ask": "Can 30 make groups of 3?",
-   "look_for": {
-    "right": "No. 30 also makes groups of 2, 3, 6 and 15.",
-    "mistake": "Circles Yes: does not try other group sizes like 2 or 3."
-   }
-  },
-  {
-   "n": 22,
    "say": "Circle 3 counters at a time until none are left.",
    "ask": "How many groups of 3 make 18?",
    "look_for": {
     "right": "6 groups; 18 ÷ 3 = 6",
     "mistake": "Writes 3, the group size."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Count in 4s and count how many 4s.",
+   "ask": "How many 4s make 20?",
+   "look_for": {
+    "right": "5 (20 ÷ 4 = 5)",
+    "mistake": "Writes 16, taking away 4."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
+   "say": "Try other group sizes too.",
+   "ask": "Can 30 make groups of 3?",
+   "look_for": {
+    "right": "No. 30 also makes groups of 2, 3, 6 and 15.",
+    "mistake": "Circles Yes: does not try other group sizes like 2 or 3."
+   }
+  },
+  {
+   "n": 26,
    "say": "Count in 5s: 5 cubes for each tower.",
    "ask": "How many cubes are in 2 towers?",
    "look_for": {
     "right": "15 ÷ 5 = 3 towers · 25 ÷ 5 = 5 towers · 10 ÷ 5 = 2 towers. Any number we say when we count in 5s works.",
     "mistake": "Picks 12 cubes. Then 2 cubes are left."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Count in 4s and count how many 4s.",
-   "ask": "How many 4s make 20?",
-   "look_for": {
-    "right": "5 (20 ÷ 4 = 5)",
-    "mistake": "Writes 16, taking away 4."
    }
   }
  ]

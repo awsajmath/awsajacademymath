@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Write 9.5 as 9.50 and exchange.",
+   "ask": "What is 9.5 − 3.82?",
+   "look_for": {
+    "right": "5.68",
+    "mistake": "Writes 6.32: takes the top digit from the bottom."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check all 4 calculations.",
    "ask": "Which calculations have the answer 2.5?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Write 2.6 as 2.60, then subtract.",
    "ask": "How long is the plank now?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Write 4.9 as 4.90 first.",
    "ask": "Is Reem right?",
    "look_for": {
     "right": "False. 4.9 = 4.90, so the answer is 1.06.",
     "mistake": "Says True: takes 0 from 4."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Write 9.5 as 9.50 and exchange.",
-   "ask": "What is 9.5 − 3.82?",
-   "look_for": {
-    "right": "5.68",
-    "mistake": "Writes 6.32: takes the top digit from the bottom."
    }
   },
   {

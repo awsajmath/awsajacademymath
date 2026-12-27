@@ -165,15 +165,6 @@
   },
   {
    "n": 19,
-   "say": "Count in 7s to check each number.",
-   "ask": "Is 47 in the 7s count?",
-   "look_for": {
-    "right": "a) 28, b) 42 and d) 56",
-    "mistake": "Circles 47: it ends in 7, but 7s go 42, 49."
-   }
-  },
-  {
-   "n": 20,
    "say": "Write the 4 facts from the 3 number cards.",
    "ask": "How many 7s make 35?",
    "look_for": {
@@ -182,12 +173,21 @@
    }
   },
   {
-   "n": 21,
+   "n": 20,
    "say": "Think of the 7s fact for each one.",
    "ask": "What times 7 makes 63?",
    "look_for": {
     "right": "2; 9",
     "mistake": "Writes 8 for 63 ÷ 7: mixes it up with 56."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Count in 7s to check each number.",
+   "ask": "Is 47 in the 7s count?",
+   "look_for": {
+    "right": "a) 28, b) 42 and d) 56",
+    "mistake": "Circles 47: it ends in 7, but 7s go 42, 49."
    }
   },
   {

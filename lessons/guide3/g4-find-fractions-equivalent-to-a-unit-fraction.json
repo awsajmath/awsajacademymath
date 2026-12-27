@@ -210,6 +210,15 @@
   },
   {
    "n": 24,
+   "say": "Each third matches the same number of twelfths.",
+   "ask": "What fraction is equal to 1/3?",
+   "look_for": {
+    "right": "1/3 = 4/12 (accept any equivalent, such as 2/6 or 3/9)",
+    "mistake": "Writes 1/12: changes only the bottom."
+   }
+  },
+  {
+   "n": 25,
    "say": "Pick a number and multiply the top and the bottom by it.",
    "ask": "What are three fractions equal to 1/3?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "The denominator is a multiple of the first denominator.",
    "ask": "1 half is how many sixths?",
    "look_for": {
     "right": "1/2 = 3/6 · 1/2 = 4/8 · 1/3 = 2/6. Also 1 fourth = 2 eighths.",
     "mistake": "Uses the same card 2 times."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Each third matches the same number of twelfths.",
-   "ask": "What fraction is equal to 1/3?",
-   "look_for": {
-    "right": "1/3 = 4/12 (accept any equivalent, such as 2/6 or 3/9)",
-    "mistake": "Writes 1/12: changes only the bottom."
    }
   }
  ]

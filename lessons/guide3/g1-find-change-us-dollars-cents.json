@@ -192,24 +192,6 @@
   },
   {
    "n": 22,
-   "say": "Start with the ones.",
-   "ask": "What is 100 − 64?",
-   "look_for": {
-    "right": "36 dh",
-    "mistake": "Writes 164: takes the smaller digit from the bigger in each column."
-   }
-  },
-  {
-   "n": 23,
-   "say": "First find how much you spend.",
-   "ask": "How much do the 2 things cost in all?",
-   "look_for": {
-    "right": "Prices: 35 dh and 25 dh · Prices: 50 dh and 10 dh. The 2 prices always make 60 dh.",
-    "mistake": "Makes the 2 prices add to 40 dh."
-   }
-  },
-  {
-   "n": 24,
    "say": "Count on from 65 to 100.",
    "ask": "What goes with 65 to make 100?",
    "look_for": {
@@ -218,7 +200,16 @@
    }
   },
   {
-   "n": 25,
+   "n": 23,
+   "say": "Start with the ones.",
+   "ask": "What is 100 − 64?",
+   "look_for": {
+    "right": "36 dh",
+    "mistake": "Writes 164: takes the smaller digit from the bigger in each column."
+   }
+  },
+  {
+   "n": 24,
    "say": "Check by adding the change to the cost.",
    "ask": "What is 15 + 85?",
    "look_for": {
@@ -227,12 +218,21 @@
    }
   },
   {
-   "n": 26,
+   "n": 25,
    "say": "Use 5 − 4 to help.",
    "ask": "What is QR 50 − QR 40?",
    "look_for": {
     "right": "QR 10",
     "mistake": "Writes QR 1, using ones not tens."
+   }
+  },
+  {
+   "n": 26,
+   "say": "First find how much you spend.",
+   "ask": "How much do the 2 things cost in all?",
+   "look_for": {
+    "right": "Prices: 35 dh and 25 dh · Prices: 50 dh and 10 dh. The 2 prices always make 60 dh.",
+    "mistake": "Makes the 2 prices add to 40 dh."
    }
   }
  ]

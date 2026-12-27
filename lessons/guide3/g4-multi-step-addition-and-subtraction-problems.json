@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Find the children first: 16,700 − 9,080.",
-   "ask": "How many more adults than children are there?",
-   "look_for": {
-    "right": "Children 7,620. 1,460 more adults.",
-    "mistake": "Writes 7,620 as the answer: stops after step 1."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Take off the 60 extra, then halve.",
-   "ask": "Is Sara right?",
-   "look_for": {
-    "right": "False. 800 + 860 = 1,660. 1,600 − 60 = 1,540. 770 girls, 830 boys.",
-    "mistake": "Agrees with Sara: does not check the total."
-   }
-  },
-  {
-   "n": 22,
    "say": "Find Bilal first.",
    "ask": "How many stickers are there altogether?",
    "look_for": {
@@ -200,12 +182,30 @@
    }
   },
   {
-   "n": 23,
+   "n": 21,
    "say": "Find the part first.",
    "ask": "What is the difference between the parts?",
    "look_for": {
     "right": "550. Difference 200.",
     "mistake": "Writes 550: stops at the missing part."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Find the children first: 16,700 − 9,080.",
+   "ask": "How many more adults than children are there?",
+   "look_for": {
+    "right": "Children 7,620. 1,460 more adults.",
+    "mistake": "Writes 7,620 as the answer: stops after step 1."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Take off the 60 extra, then halve.",
+   "ask": "Is Sara right?",
+   "look_for": {
+    "right": "False. 800 + 860 = 1,660. 1,600 − 60 = 1,540. 770 girls, 830 boys.",
+    "mistake": "Agrees with Sara: does not check the total."
    }
   },
   {

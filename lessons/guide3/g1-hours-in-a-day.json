@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Think about the hour hand going round 2 times.",
-   "ask": "How many hours are from midnight to midnight?",
-   "look_for": {
-    "right": "False. 24 hours.",
-    "mistake": "Agrees with Noor: stops at noon, after 12 hours."
-   }
-  },
-  {
-   "n": 21,
    "say": "Noon and midnight both happen at 12 o'clock.",
    "ask": "Is noon in the day or at night?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "A clap is very short.",
    "ask": "Is a clap seconds or hours?",
    "look_for": {
     "right": "seconds",
     "mistake": "Circles minutes: does not see that a clap is very short."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Think about the hour hand going round 2 times.",
+   "ask": "How many hours are from midnight to midnight?",
+   "look_for": {
+    "right": "False. 24 hours.",
+    "mistake": "Agrees with Noor: stops at noon, after 12 hours."
    }
   },
   {

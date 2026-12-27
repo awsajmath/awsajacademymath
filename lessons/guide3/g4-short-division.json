@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Divide one place at a time.",
-   "ask": "Does 5 divide 144 with no remainder?",
-   "look_for": {
-    "right": "144 ÷ 3 = 48 · 144 ÷ 4 = 36 · 144 ÷ 6 = 24. Also 2, 8 or 9 children.",
-    "mistake": "Uses 5 or 7, but some stickers are left over."
-   }
-  },
-  {
-   "n": 26,
    "say": "Start with the 5 hundreds and see if you can make a group of 6.",
    "ask": "What digit goes in the hundreds place?",
    "look_for": {
     "right": "0; 552 ÷ 6 = 92",
     "mistake": "Writes 1: divides 6 by 5."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Divide one place at a time.",
+   "ask": "Does 5 divide 144 with no remainder?",
+   "look_for": {
+    "right": "144 ÷ 3 = 48 · 144 ÷ 4 = 36 · 144 ÷ 6 = 24. Also 2, 8 or 9 children.",
+    "mistake": "Uses 5 or 7, but some stickers are left over."
    }
   }
  ]

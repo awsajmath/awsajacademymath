@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "In this problem we draw the time 49 minutes later.",
-   "ask": "What do you do first?",
-   "look_for": {
-    "right": "9:36: hour hand between 9 and 10, closer to 10. Minute hand just past 7 (36 minutes).",
-    "mistake": "Hour hand on 8."
-   }
-  },
-  {
-   "n": 21,
    "say": "In this problem we check Hamad's idea.",
    "ask": "What do you do first?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "In this problem we change days to hours.",
    "ask": "What do you do first?",
    "look_for": {
@@ -200,12 +191,21 @@
    }
   },
   {
-   "n": 23,
+   "n": 22,
    "say": "In this problem we choose a sensible time.",
    "ask": "What do you do first?",
    "look_for": {
     "right": "2 minutes",
     "mistake": "Circles 2 hours."
+   }
+  },
+  {
+   "n": 23,
+   "say": "In this problem we draw the time 49 minutes later.",
+   "ask": "What do you do first?",
+   "look_for": {
+    "right": "9:36: hour hand between 9 and 10, closer to 10. Minute hand just past 7 (36 minutes).",
+    "mistake": "Hour hand on 8."
    }
   },
   {

@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "In this problem each interval is 500.",
-   "ask": "What numbers are the arrows pointing to?",
-   "look_for": {
-    "right": "1,500 · 3,500 (5,000 ÷ 10 = 500 each)",
-    "mistake": "Reads 3 and 7, or 3,000 and 7,000."
-   }
-  },
-  {
-   "n": 23,
    "say": "The line starts at 1,000, and each jump is 100.",
    "ask": "Where does the line start?",
    "look_for": {
@@ -209,12 +200,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Divide 5,000 by the 5 gaps to find each jump.",
    "ask": "What is each jump worth?",
    "look_for": {
     "right": "6,000 · 7,000 · 8,000 · 9,000",
     "mistake": "Writes 5,100, 5,200: thinks each jump is 100."
+   }
+  },
+  {
+   "n": 24,
+   "say": "In this problem each interval is 500.",
+   "ask": "What numbers are the arrows pointing to?",
+   "look_for": {
+    "right": "1,500 · 3,500 (5,000 ÷ 10 = 500 each)",
+    "mistake": "Reads 3 and 7, or 3,000 and 7,000."
    }
   },
   {

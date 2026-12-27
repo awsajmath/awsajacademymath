@@ -201,15 +201,6 @@
   },
   {
    "n": 23,
-   "say": "9.99 is 0.01 less than 10, so take 0.01 off.",
-   "ask": "Is Amir right?",
-   "look_for": {
-    "right": "Yes. 9.99 is 0.01 less than 10, so take 0.01 off: 14.49.",
-    "mistake": "Says Amir is wrong: thinks you must use columns."
-   }
-  },
-  {
-   "n": 24,
    "say": "4.99 is close to 5.",
    "ask": "Which whole number is close to 4.99?",
    "look_for": {
@@ -218,12 +209,21 @@
    }
   },
   {
-   "n": 25,
+   "n": 24,
    "say": "2.99 is close to 3, so take off the extra 0.01.",
    "ask": "What is 2.99 + 1.4?",
    "look_for": {
     "right": "4.4, then 4.39",
     "mistake": "Writes 4.41: adds the 0.01."
+   }
+  },
+  {
+   "n": 25,
+   "say": "9.99 is 0.01 less than 10, so take 0.01 off.",
+   "ask": "Is Amir right?",
+   "look_for": {
+    "right": "Yes. 9.99 is 0.01 less than 10, so take 0.01 off: 14.49.",
+    "mistake": "Says Amir is wrong: thinks you must use columns."
    }
   }
  ]

@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Noor says 4 equal sides make a regular polygon.",
-   "ask": "Are the angles equal?",
-   "look_for": {
-    "right": "False: the sides are equal, but the angles are not.",
-    "mistake": "Says true: checks only the sides."
-   }
-  },
-  {
-   "n": 21,
    "say": "A square has 4 equal sides.",
    "ask": "What is 4 × 9?",
    "look_for": {
@@ -191,12 +182,21 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "A regular pentagon has 5 equal sides.",
    "ask": "What is 5 × 8?",
    "look_for": {
     "right": "40 cm",
     "mistake": "Writes 32 cm: uses 4 sides."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Noor says 4 equal sides make a regular polygon.",
+   "ask": "Are the angles equal?",
+   "look_for": {
+    "right": "False: the sides are equal, but the angles are not.",
+    "mistake": "Says true: checks only the sides."
    }
   },
   {

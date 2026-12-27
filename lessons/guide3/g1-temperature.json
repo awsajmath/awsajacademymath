@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "Warmer means add.",
-   "ask": "What is 13 + 6?",
-   "look_for": {
-    "right": "19 °C",
-    "mistake": "Writes 7 °C, taking away."
-   }
-  },
-  {
-   "n": 23,
    "say": "Read the end of the red line.",
    "ask": "What number is the red line on?",
    "look_for": {
     "right": "60 °C",
     "mistake": "Writes 6 °C: counts each mark as 1."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Warmer means add.",
+   "ask": "What is 13 + 6?",
+   "look_for": {
+    "right": "19 °C",
+    "mistake": "Writes 7 °C, taking away."
    }
   },
   {

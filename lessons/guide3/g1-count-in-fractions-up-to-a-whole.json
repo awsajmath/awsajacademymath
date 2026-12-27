@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Count the halves in 1 whole.",
+   "ask": "How many halves make 1 whole?",
+   "look_for": {
+    "right": "2 halves",
+    "mistake": "Says 1 half makes a whole."
+   }
+  },
+  {
+   "n": 23,
    "say": "Only the top number changes.",
    "ask": "What comes after 3 fourths?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Look at the top numbers.",
    "ask": "Are the top numbers going up or down?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Use the words all and whole.",
    "ask": "Are all 3 parts shaded?",
    "look_for": {
     "right": "There are 3 equal parts and all 3 are shaded, so the whole bar is shaded.",
     "mistake": "Says 3/3 is 3 wholes."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Count the halves in 1 whole.",
-   "ask": "How many halves make 1 whole?",
-   "look_for": {
-    "right": "2 halves",
-    "mistake": "Says 1 half makes a whole."
    }
   },
   {

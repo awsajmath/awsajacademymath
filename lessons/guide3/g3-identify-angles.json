@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Check this sentence about acute angles.",
+   "ask": "Is an acute angle less or more than a quarter turn?",
+   "look_for": {
+    "right": "False: an acute angle is less than a quarter turn.",
+    "mistake": "Circles True: mixes up acute and obtuse."
+   }
+  },
+  {
+   "n": 23,
    "say": "In this problem we draw right angles.",
    "ask": "What do you do first?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find each angle greater than a right angle.",
    "ask": "Is D less than a right angle?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Majid says B is obtuse because its lines are longer.",
    "ask": "Is the turn in B wide or small?",
    "look_for": {
     "right": "False: B is acute; the turn matters, not the line length.",
     "mistake": "Agrees: judges by the length of the lines."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Check this sentence about acute angles.",
-   "ask": "Is an acute angle less or more than a quarter turn?",
-   "look_for": {
-    "right": "False: an acute angle is less than a quarter turn.",
-    "mistake": "Circles True: mixes up acute and obtuse."
    }
   },
   {

@@ -165,20 +165,20 @@
   },
   {
    "n": 19,
-   "say": "Pick 2 cards. Look at the tens.",
-   "ask": "Which digit changes, the tens or the ones?",
-   "look_for": {
-    "right": "63 + 20 = 83 · 63 − 50 = 13. Any 2 cards work. In −, the greater number goes first.",
-    "mistake": "Changes the ones digit: 63 + 20 = 65."
-   }
-  },
-  {
-   "n": 20,
    "say": "Work out each side first.",
    "ask": "What is 77 − 20?",
    "look_for": {
     "right": "True: both are 57",
     "mistake": "Says False: thinks 77 − 20 must be bigger than 37 + 20."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Pick 2 cards. Look at the tens.",
+   "ask": "Which digit changes, the tens or the ones?",
+   "look_for": {
+    "right": "63 + 20 = 83 · 63 − 50 = 13. Any 2 cards work. In −, the greater number goes first.",
+    "mistake": "Changes the ones digit: 63 + 20 = 65."
    }
   }
  ]

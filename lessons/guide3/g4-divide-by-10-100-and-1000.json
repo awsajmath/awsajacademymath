@@ -200,22 +200,22 @@
    }
   },
   {
-   "n": 23,
-   "say": "The digit 3 must move 4 places right.",
-   "ask": "How many places must the 3 move?",
-   "look_for": {
-    "right": "30,000 ÷ 10 ÷ 1,000 = 3 · 30,000 ÷ 100 ÷ 100 = 3 · 30,000 ÷ 1,000 ÷ 10 = 3. These are the only 3 ways.",
-    "mistake": "Uses 100 and 1,000, which moves 5 places."
-   }
-  },
-  {
    "say": "Complete 4,500 ÷ 10, then explain the 0 in the ones.",
    "ask": "Why is there a 0 in the ones?",
    "look_for": {
     "right": "450: every digit moves 1 place right; the 0 holds the empty place.",
     "mistake": "Writes 45: drops the 0 that holds the ones place."
    },
-   "n": 24
+   "n": 23
+  },
+  {
+   "n": 24,
+   "say": "The digit 3 must move 4 places right.",
+   "ask": "How many places must the 3 move?",
+   "look_for": {
+    "right": "30,000 ÷ 10 ÷ 1,000 = 3 · 30,000 ÷ 100 ÷ 100 = 3 · 30,000 ÷ 1,000 ÷ 10 = 3. These are the only 3 ways.",
+    "mistake": "Uses 100 and 1,000, which moves 5 places."
+   }
   }
  ]
 }

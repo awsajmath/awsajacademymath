@@ -174,15 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Think about which unit is bigger, L or mL.",
-   "ask": "Is Yousef right?",
-   "look_for": {
-    "right": "No. L to mL is big to small, so there are more mL: multiply by 1,000 (4 L = 4,000 mL).",
-    "mistake": "Says yes: thinks a smaller unit means a smaller number, so we divide."
-   }
-  },
-  {
-   "n": 21,
    "say": "Big unit to small unit: multiply by 1,000.",
    "ask": "How many grams is 5 kg?",
    "look_for": {
@@ -191,7 +182,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 21,
    "say": "Small unit to big unit: divide.",
    "ask": "How many kilograms is 6,000 g?",
    "look_for": {
@@ -200,21 +191,30 @@
    }
   },
   {
-   "n": 23,
-   "say": "1 m is 100 cm. Multiply by 100.",
-   "ask": "How many cm are in 1 m?",
+   "n": 22,
+   "say": "Think about which unit is bigger, L or mL.",
+   "ask": "Is Yousef right?",
    "look_for": {
-    "right": "1.46 m = 146 cm · 4.16 m = 416 cm · 6.41 m = 641 cm. Also 1.64, 4.61 and 6.14. There are 6 ways.",
-    "mistake": "Multiplies by 10 and writes 14.6 cm."
+    "right": "No. L to mL is big to small, so there are more mL: multiply by 1,000 (4 L = 4,000 mL).",
+    "mistake": "Says yes: thinks a smaller unit means a smaller number, so we divide."
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "Change each to cm or mm.",
    "ask": "Which are equal to 1.5 m?",
    "look_for": {
     "right": "150 cm and 1,500 mm (0.15 km = 150 m).",
     "mistake": "Circles 0.15 km: sees the 1 and 5 and does not convert."
+   }
+  },
+  {
+   "n": 24,
+   "say": "1 m is 100 cm. Multiply by 100.",
+   "ask": "How many cm are in 1 m?",
+   "look_for": {
+    "right": "1.46 m = 146 cm · 4.16 m = 416 cm · 6.41 m = 641 cm. Also 1.64, 4.61 and 6.14. There are 6 ways.",
+    "mistake": "Multiplies by 10 and writes 14.6 cm."
    }
   },
   {

@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "Name the type first, then find the closest benchmark.",
+   "ask": "About how big is the angle?",
+   "look_for": {
+    "right": "30 (accept 20 to 40)",
+    "mistake": "Writes 150: reads the angle outside."
+   }
+  },
+  {
+   "n": 24,
    "say": "Check all 4 angles against a square corner.",
    "ask": "Which angles are about 90°?",
    "look_for": {
@@ -209,21 +218,12 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Compare the angle with a square corner first.",
    "ask": "Why is Mo wrong?",
    "look_for": {
     "right": "more (bigger); 120 (accept 110 to 130)",
     "mistake": "Writes less: thinks the angle is smaller than 90°."
-   }
-  },
-  {
-   "n": 25,
-   "say": "Name the type first, then find the closest benchmark.",
-   "ask": "About how big is the angle?",
-   "look_for": {
-    "right": "30 (accept 20 to 40)",
-    "mistake": "Writes 150: reads the angle outside."
    }
   },
   {

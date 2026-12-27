@@ -210,20 +210,20 @@
   },
   {
    "n": 24,
-   "say": "Pick the 2-digit number first.",
-   "ask": "What is 276 + 24?",
-   "look_for": {
-    "right": "300 − 24 = 276 · 352 − 76 = 276. Check: 276 + the second number = the first number.",
-    "mistake": "Subtracts from 276 and starts with a number that is too small."
-   }
-  },
-  {
-   "n": 25,
    "say": "No tens, so exchange a hundred, then a ten.",
    "ask": "What is 302 − 45?",
    "look_for": {
     "right": "257",
     "mistake": "Writing 343: doing 5 − 2 and 4 − 0."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Pick the 2-digit number first.",
+   "ask": "What is 276 + 24?",
+   "look_for": {
+    "right": "300 − 24 = 276 · 352 − 76 = 276. Check: 276 + the second number = the first number.",
+    "mistake": "Subtracts from 276 and starts with a number that is too small."
    }
   }
  ]

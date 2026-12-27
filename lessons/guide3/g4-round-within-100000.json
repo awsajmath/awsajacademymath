@@ -174,24 +174,6 @@
   },
   {
    "n": 20,
-   "say": "Look at the thousands digit, just right of the ten thousands digit.",
-   "ask": "Is it True or False?",
-   "look_for": {
-    "right": "False: 60,000",
-    "mistake": "Looks at the 7s: circles True."
-   }
-  },
-  {
-   "n": 21,
-   "say": "Halfway rounds to the next multiple.",
-   "ask": "Which numbers round to 60,000?",
-   "look_for": {
-    "right": "62,300 and 55,000",
-    "mistake": "Circles 65,000: it rounds to 70,000."
-   }
-  },
-  {
-   "n": 22,
    "say": "Round to a multiple of 10,000.",
    "ask": "What does 78,675 round to?",
    "look_for": {
@@ -200,7 +182,34 @@
    }
   },
   {
+   "n": 21,
+   "say": "Look at a different digit for each place.",
+   "ask": "What is 38,472 to the nearest 100 and 1,000?",
+   "look_for": {
+    "right": "38,500; 38,000",
+    "mistake": "Writes 38,000 for both: rounds to the nearest 1,000 each time."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Look at the thousands digit, just right of the ten thousands digit.",
+   "ask": "Is it True or False?",
+   "look_for": {
+    "right": "False: 60,000",
+    "mistake": "Looks at the 7s: circles True."
+   }
+  },
+  {
    "n": 23,
+   "say": "Halfway rounds to the next multiple.",
+   "ask": "Which numbers round to 60,000?",
+   "look_for": {
+    "right": "62,300 and 55,000",
+    "mistake": "Circles 65,000: it rounds to 70,000."
+   }
+  },
+  {
+   "n": 24,
    "say": "Look at a different digit for each row.",
    "ask": "What does each number round to?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "45,000 is halfway to 50,000.",
    "ask": "Which number rounds to 40,000?",
    "look_for": {
@@ -218,7 +227,7 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Look at the thousands digit.",
    "ask": "What does 24,555 round to?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "95,000 rounds to 100,000.",
    "ask": "What are the smallest and greatest numbers?",
    "look_for": {
     "right": "85,000; 94,999",
     "mistake": "Writes 95,000 as the greatest: forgets halfway rounds up to 100,000."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Look at a different digit for each place.",
-   "ask": "What is 38,472 to the nearest 100 and 1,000?",
-   "look_for": {
-    "right": "38,500; 38,000",
-    "mistake": "Writes 38,000 for both: rounds to the nearest 1,000 each time."
    }
   },
   {

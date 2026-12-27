@@ -228,20 +228,20 @@
   },
   {
    "n": 26,
-   "say": "95 minutes is 1 hour and some more minutes. How many more?",
-   "ask": "How many minutes are in 1 hour?",
-   "look_for": {
-    "right": "35",
-    "mistake": "Writes 95: does not take away the hour."
-   }
-  },
-  {
-   "n": 27,
    "say": "1 hour is 60 minutes.",
    "ask": "What is 60 + 15?",
    "look_for": {
     "right": "75",
     "mistake": "Writes 115, thinking 1 hour is 100."
+   }
+  },
+  {
+   "n": 27,
+   "say": "95 minutes is 1 hour and some more minutes. How many more?",
+   "ask": "How many minutes are in 1 hour?",
+   "look_for": {
+    "right": "35",
+    "mistake": "Writes 95: does not take away the hour."
    }
   },
   {

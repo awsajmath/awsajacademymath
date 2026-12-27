@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Divide the tens.",
+   "ask": "What is 80 ÷ 4?",
+   "look_for": {
+    "right": "2; 2 tens; 20",
+    "mistake": "Writes 2: forgets the tens."
+   }
+  },
+  {
+   "n": 23,
    "say": "2,800 is 28 hundreds.",
    "ask": "What is 2,800 ÷ 4?",
    "look_for": {
@@ -200,21 +209,12 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Find 8 × 5 first, then think about the place.",
    "ask": "Is Hamad right?",
    "look_for": {
     "right": "No. 40 hundreds = 4,000.",
     "mistake": "Agrees with Hamad: forgets the 0 in 40."
-   }
-  },
-  {
-   "n": 24,
-   "say": "Divide the tens.",
-   "ask": "What is 80 ÷ 4?",
-   "look_for": {
-    "right": "2; 2 tens; 20",
-    "mistake": "Writes 2: forgets the tens."
    }
   },
   {
@@ -246,15 +246,6 @@
   },
   {
    "n": 28,
-   "say": "240 is 24 tens.",
-   "ask": "Which numbers divide 24?",
-   "look_for": {
-    "right": "240 ÷ 30 = 8 boxes · 240 ÷ 40 = 6 boxes · 240 ÷ 60 = 4 boxes. Also 80 pens in 3 boxes, or 20 pens in 12.",
-    "mistake": "Writes 80 boxes, not 8 boxes."
-   }
-  },
-  {
-   "n": 29,
    "say": "Equal groups means multiply.",
    "ask": "How many pens are there in all?",
    "look_for": {
@@ -263,12 +254,21 @@
    }
   },
   {
-   "n": 30,
+   "n": 29,
    "say": "Make both numbers tens.",
    "ask": "What is 5,400 ÷ 90?",
    "look_for": {
     "right": "6; 60; 60",
     "mistake": "Writes 600: divides 5,400 by 9, not by 90."
+   }
+  },
+  {
+   "n": 30,
+   "say": "240 is 24 tens.",
+   "ask": "Which numbers divide 24?",
+   "look_for": {
+    "right": "240 ÷ 30 = 8 boxes · 240 ÷ 40 = 6 boxes · 240 ÷ 60 = 4 boxes. Also 80 pens in 3 boxes, or 20 pens in 12.",
+    "mistake": "Writes 80 boxes, not 8 boxes."
    }
   }
  ]

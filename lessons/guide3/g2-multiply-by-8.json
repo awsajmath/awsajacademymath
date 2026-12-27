@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Count in 8s. Stop before 40.",
-   "ask": "How many dates are in 2 bags?",
-   "look_for": {
-    "right": "2 bags have 16 dates · 3 bags have 24 dates · 4 bags have 32 dates. 1 bag of 8 dates is right too.",
-    "mistake": "Uses 5 bags. That is exactly 40."
-   }
-  },
-  {
-   "n": 26,
    "say": "9 × 8 is double 9 × 4.",
    "ask": "What is 9 × 8?",
    "look_for": {
     "right": "72",
     "mistake": "Writes 36: copies 9 × 4 and forgets to double."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count in 8s. Stop before 40.",
+   "ask": "How many dates are in 2 bags?",
+   "look_for": {
+    "right": "2 bags have 16 dates · 3 bags have 24 dates · 4 bags have 32 dates. 1 bag of 8 dates is right too.",
+    "mistake": "Uses 5 bags. That is exactly 40."
    }
   }
  ]

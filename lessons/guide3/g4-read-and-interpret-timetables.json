@@ -192,6 +192,15 @@
   },
   {
    "n": 22,
+   "say": "Count on 2 hours to 14:15, then the minutes.",
+   "ask": "How long does the trip take?",
+   "look_for": {
+    "right": "2 hours 16 minutes",
+    "mistake": "Subtracts like numbers and writes 216 minutes."
+   }
+  },
+  {
+   "n": 23,
    "say": "Find how long each trip takes.",
    "ask": "Is Noor right?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Count on from 10:22 to 10:53.",
    "ask": "How long is the trip from the Park?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "A dash means the train does not stop there.",
    "ask": "Which sentence is true?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "Look for the dashes in the 08:30 column.",
    "ask": "Why is the 08:30 train faster?",
    "look_for": {
     "right": "It skips 2 stations: 1 hour 19 minutes, not 1 hour 23 minutes.",
     "mistake": "Says it is faster because it leaves later."
-   }
-  },
-  {
-   "n": 26,
-   "say": "Count on 2 hours to 14:15, then the minutes.",
-   "ask": "How long does the trip take?",
-   "look_for": {
-    "right": "2 hours 16 minutes",
-    "mistake": "Subtracts like numbers and writes 216 minutes."
    }
   },
   {

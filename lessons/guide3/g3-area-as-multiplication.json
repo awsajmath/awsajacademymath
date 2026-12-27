@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "Khalid says the area is 11.",
-   "ask": "How many rows of 7 squares are there?",
-   "look_for": {
-    "right": "No. Khalid added 4 + 7. 4 × 7 = 28 square units.",
-    "mistake": "Agrees with Khalid: adds the sides, 4 + 7 = 11."
-   }
-  },
-  {
-   "n": 22,
    "say": "Count the rows of the square.",
    "ask": "How many squares are in each row?",
    "look_for": {
     "right": "4 rows of 4. 4 × 4 = 16 square units.",
     "mistake": "Writes 8: adds 4 + 4."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Khalid says the area is 11.",
+   "ask": "How many rows of 7 squares are there?",
+   "look_for": {
+    "right": "No. Khalid added 4 + 7. 4 × 7 = 28 square units.",
+    "mistake": "Agrees with Khalid: adds the sides, 4 + 7 = 11."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "The area is 4 times the length.",
-   "ask": "What is 4 × 6?",
-   "look_for": {
-    "right": "6 m, 7 m and 8 m. 5 m makes exactly 20.",
-    "mistake": "Writes the area, 24, as the length."
-   }
-  },
-  {
-   "n": 26,
    "say": "A mat is 4 m wide and 8 m long.",
    "ask": "What is the area of the mat?",
    "look_for": {
     "right": "4 × 8 = 32 square m",
     "mistake": "Writes 24: finds the distance around, not the area."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The area is 4 times the length.",
+   "ask": "What is 4 × 6?",
+   "look_for": {
+    "right": "6 m, 7 m and 8 m. 5 m makes exactly 20.",
+    "mistake": "Writes the area, 24, as the length."
    }
   }
  ]

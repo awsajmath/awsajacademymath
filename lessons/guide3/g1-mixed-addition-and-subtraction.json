@@ -192,15 +192,6 @@
   },
   {
    "n": 22,
-   "say": "More: add. Fewer: subtract.",
-   "ask": "Will the number go up or down?",
-   "look_for": {
-    "right": "More: 42 + 15 = 57 pens · fewer: 42 − 15 = 27 pens. There are only 2 answers: 57 and 27.",
-    "mistake": "Adds both times."
-   }
-  },
-  {
-   "n": 23,
    "say": "Fatima's number is the missing part of the bar.",
    "ask": "What is 68 − 11?",
    "look_for": {
@@ -209,12 +200,21 @@
    }
   },
   {
-   "n": 24,
+   "n": 23,
    "say": "The rest means the other part.",
    "ask": "What is 34 − 17?",
    "look_for": {
     "right": "34 − 17 = 17 green",
     "mistake": "Writes 51, adding."
+   }
+  },
+  {
+   "n": 24,
+   "say": "More: add. Fewer: subtract.",
+   "ask": "Will the number go up or down?",
+   "look_for": {
+    "right": "More: 42 + 15 = 57 pens · fewer: 42 − 15 = 27 pens. There are only 2 answers: 57 and 27.",
+    "mistake": "Adds both times."
    }
   }
  ]

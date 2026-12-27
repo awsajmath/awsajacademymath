@@ -219,6 +219,15 @@
   },
   {
    "n": 25,
+   "say": "Let's find how much heavier the book is.",
+   "ask": "How much heavier is the book?",
+   "look_for": {
+    "right": "4",
+    "mistake": "Writes 12: adds 8 + 4, not takes away."
+   }
+  },
+  {
+   "n": 26,
    "say": "Think of holding a book in your hand.",
    "ask": "Is it easy to lift, or hard to lift?",
    "look_for": {
@@ -227,21 +236,12 @@
    }
   },
   {
-   "n": 26,
+   "n": 27,
    "say": "Let's describe a crayon.",
    "ask": "Which words tell about the crayon?",
    "look_for": {
     "right": "light, small",
     "mistake": "Circles only small: misses that light fits too."
-   }
-  },
-  {
-   "n": 27,
-   "say": "Let's find how much heavier the book is.",
-   "ask": "How much heavier is the book?",
-   "look_for": {
-    "right": "4",
-    "mistake": "Writes 12: adds 8 + 4, not takes away."
    }
   }
  ]

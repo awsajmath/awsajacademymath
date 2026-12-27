@@ -201,6 +201,15 @@
   },
   {
    "n": 23,
+   "say": "8 and 9 are close, so a double can help.",
+   "ask": "What is double 8?",
+   "look_for": {
+    "right": "8 + 8 + 1 = 17",
+    "mistake": "Writes 16: forgets to add 1 more."
+   }
+  },
+  {
+   "n": 24,
    "say": "Look at both numbers, then pick a way.",
    "ask": "Which way is fast for you here?",
    "look_for": {
@@ -209,7 +218,7 @@
    }
   },
   {
-   "n": 24,
+   "n": 25,
    "say": "Look for a number that is close to 10.",
    "ask": "Which numbers are close to 10?",
    "look_for": {
@@ -218,21 +227,12 @@
    }
   },
   {
-   "n": 25,
+   "n": 26,
    "say": "There is more than one right answer here.",
    "ask": "What does 9 need to make 10?",
    "look_for": {
     "right": "Facts like 9 + 2 = 11 and 9 + 8 = 17",
     "mistake": "Writes 1 too many: adds the whole number to 10."
-   }
-  },
-  {
-   "n": 26,
-   "say": "8 and 9 are close, so a double can help.",
-   "ask": "What is double 8?",
-   "look_for": {
-    "right": "8 + 8 + 1 = 17",
-    "mistake": "Writes 16: forgets to add 1 more."
    }
   }
  ]

@@ -183,24 +183,6 @@
   },
   {
    "n": 21,
-   "say": "Add the eighths, then check if they make a whole.",
-   "ask": "What is 3 5/8 + 1 7/8?",
-   "look_for": {
-    "right": "3 + 1 = 4; 5/8 + 7/8 = 12/8 = 1 4/8; 5 4/8",
-    "mistake": "Writes 4 12/8: does not make the extra whole."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Look at the fraction in Dana's answer before you choose Yes or No.",
-   "ask": "Is Dana finished?",
-   "look_for": {
-    "right": "No. 11/8 = 1 3/8, so 3 11/8 = 4 3/8.",
-    "mistake": "Agrees with Dana: leaves 11/8 in the answer."
-   }
-  },
-  {
-   "n": 23,
    "say": "Add wholes with wholes and parts with parts.",
    "ask": "What is 2 2/5 + 1 1/5?",
    "look_for": {
@@ -209,12 +191,30 @@
    }
   },
   {
-   "n": 24,
+   "n": 22,
    "say": "Add wholes with wholes and parts with parts.",
    "ask": "What is 3 1/8 + 1 4/8?",
    "look_for": {
     "right": "3 + 1 = 4; 1/8 + 4/8 = 5/8; 4 5/8",
     "mistake": "Writes 4 5/16: adds the denominators."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Add the eighths, then check if they make a whole.",
+   "ask": "What is 3 5/8 + 1 7/8?",
+   "look_for": {
+    "right": "3 + 1 = 4; 5/8 + 7/8 = 12/8 = 1 4/8; 5 4/8",
+    "mistake": "Writes 4 12/8: does not make the extra whole."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Look at the fraction in Dana's answer before you choose Yes or No.",
+   "ask": "Is Dana finished?",
+   "look_for": {
+    "right": "No. 11/8 = 1 3/8, so 3 11/8 = 4 3/8.",
+    "mistake": "Agrees with Dana: leaves 11/8 in the answer."
    }
   },
   {
