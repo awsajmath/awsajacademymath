@@ -2280,6 +2280,80 @@
      "why": "the slide's own things and place"
     }
    ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "t;, &quot;red&quot;, &quot;yellow&quot;], &quot;groups&quot;: [&quot;red&quot;, &quot;yellow&quot;]}]\"></div><h5>Teacher words</h5><p>“Every cube in this hoop is red. Our rule is color.”</p></details>",
+   "post": "",
+   "items": [
+    {
+     "old": {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 4,
+        "color": "red"
+       },
+       {
+        "kind": "cube",
+        "n": 3,
+        "color": "yellow"
+       }
+      ]
+     },
+     "new": {
+      "k": "objects",
+      "items": [
+       {
+        "kind": "cube",
+        "n": 3,
+        "color": "yellow"
+       },
+       {
+        "kind": "cube",
+        "n": 3,
+        "color": "red"
+       }
+      ]
+     },
+     "why": "3 yellow and 3 red cubes on the slide"
+    },
+    {
+     "old": {
+      "k": "sorter",
+      "items": [
+       "red",
+       "red",
+       "yellow",
+       "red",
+       "yellow",
+       "red",
+       "yellow"
+      ],
+      "groups": [
+       "red",
+       "yellow"
+      ]
+     },
+     "new": {
+      "k": "sorter",
+      "items": [
+       "yellow",
+       "red",
+       "red",
+       "yellow",
+       "red",
+       "yellow"
+      ],
+      "groups": [
+       "yellow",
+       "red"
+      ]
+     },
+     "why": "3 yellow and 3 red cubes on the slide"
+    }
+   ]
   }
  ],
  "pk-1-less": [
