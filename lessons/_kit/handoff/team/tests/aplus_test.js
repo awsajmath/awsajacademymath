@@ -18,7 +18,9 @@
 // Readable drawings (tool_read; --no-readable skips): the Tools-menu tools on g2-multiples-of-10 at 1036x710 and 1366x768: the smallest
 // drawing text >= 14 / 18 px and bigger with A+, not cut off, a band without scrolling, the problem's own set-up.
 // Screenshots (deviceScaleFactor 1, jpg) -> lessons/_kit/handoff/team/qa/aplus/ with --shots.
+// Every address asks for ?bar=full: this suite is about the A+ layout with the OLD bar, not the one bar teachers have.
 'use strict';
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -58,7 +60,7 @@ async function open(browser, slug, W, H, theme, hash = '#slide=1') {
   p.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource|tracker|workers\.dev|ERR_/.test(m.text())) p.errs.push(m.text()); });
   p.on('pageerror', e => p.errs.push(String(e)));
   await p.route(/workers\.dev/, r => r.abort());
-  await p.goto(BASE + slug + '/index.html' + hash);
+  await p.goto(BASE + slug + '/index.html?layout=aplus&bar=full' + hash);
   await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && !document.documentElement.classList.contains('aplus-boot'), null, { timeout: 15000 });
   await p.waitForTimeout(700);
   return { ctx, p };
@@ -813,7 +815,7 @@ async function oneSheet(browser, slug, W, H, theme) {
     p = await ctx.newPage(); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } }); CUR = p; p.errs = [];
     p.on('pageerror', e => p.errs.push(String(e)));
     await p.route(/workers\.dev/, r => r.abort());
-    await p.goto(BASE + slug + '/index.html');
+    await p.goto(BASE + slug + '/index.html?layout=aplus&bar=full');
     await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && !document.documentElement.classList.contains('aplus-boot'), null, { timeout: 15000 });
     await p.waitForTimeout(1800);
     s = await st(p);
@@ -822,7 +824,7 @@ async function oneSheet(browser, slug, W, H, theme) {
     await V('saved pdf → sheet');
     // #view=pdf (an old deep link) lands on the Sheet too
     await p.evaluate(() => { try { Object.keys(localStorage).filter(k => /:mode$|aplus:deck:/.test(k)).forEach(k => localStorage.removeItem(k)); } catch (e) { } });
-    await p.goto(BASE + slug + '/index.html#view=pdf'); await p.reload();
+    await p.goto(BASE + slug + '/index.html?layout=aplus&bar=full#view=pdf'); await p.reload();
     await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && !document.documentElement.classList.contains('aplus-boot'), null, { timeout: 15000 });
     await p.waitForTimeout(1500);
     ok((await st(p)).view === 'sheet', `${label}: #view=pdf opens the Sheet`);
@@ -837,7 +839,7 @@ async function oneSheet(browser, slug, W, H, theme) {
       await pg.route(/workers\.dev/, r => r.abort());
       await pg.route(new RegExp(slug + '/index\\.html'), async r => { const res = await r.fetch(); const b = (await res.text()).replace(/"sheetHtml":\s*"sheet\.html",?\s*/, ''); r.fulfill({ response: res, body: b }); });
       await pg.route(new RegExp(slug + '/sheet\\.html'), r => r.fulfill({ status: 404, body: 'gone' }));
-      await pg.goto(BASE + slug + '/index.html#slide=1');
+      await pg.goto(BASE + slug + '/index.html?layout=aplus&bar=full#slide=1');
       await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && !document.documentElement.classList.contains('aplus-boot'), null, { timeout: 15000 });
       await pg.waitForTimeout(700);
       return { ctx: c, p: pg };

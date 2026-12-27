@@ -4,6 +4,7 @@
    rings only the right student.
      python3 -m http.server PORT (repo root)   then   node lessons/_kit/handoff/team/tests/talk_first_test.js PORT [every=N] */
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const A = process.argv.slice(2), PORT = +(A.find(a => /^\d+$/.test(a)) || 8773), every = +((A.find(a => a.startsWith('every=')) || '').split('=')[1] || 40);

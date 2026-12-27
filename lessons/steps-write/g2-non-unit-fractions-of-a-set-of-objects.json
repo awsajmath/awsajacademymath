@@ -34,7 +34,7 @@
  "ido-2": {
   "goal": "We find: 3/5 of 40.",
   "steps": [
-   "Each part holds tens and ones. 5 × 10 = 50 is too many.",
+   "Each part holds tens and ones. 5 × 10 = 50 is too many. No, 10 is not right.",
    "Draw a bar for 40 in 5 equal parts.",
    "Find 1 part: 40 ÷ 5 = 8.",
    "3/5 is 3 parts: 8 + 8 + 8 = 24.",
@@ -46,7 +46,7 @@
    "Take 3 parts.",
    "3/5 of 40 is 24."
   ],
-  "answer": "3/5 of 40 = 24."
+  "answer": "No, 10 in each part is not right. 3/5 of 40 = 24."
  },
  "wedo-0": {
   "goal": "We find: 2/3 of 9.",
@@ -459,6 +459,6 @@
    "2/3 of 9 = 6"
   ],
   "answer": "2/3 of 9 = 6 · 2/4 of 12 = 6 · 2/5 of 15 = 6. The whole is always 3 times the number of parts.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["paint", "M80 102h96v68h-96z", "r"], ["paint", "M176 102h96v68h-96z", "r"], ["path", "M272 102h96v68h-96z", "k"], ["path", "M368 102h96v68h-96z", "k"], ["t", 128.0, 136, "3", "k", 36], ["t", 224.0, 136, "3", "k", 36], ["t", 320.0, 136, "3", "k", 36], ["t", 416.0, 136, "3", "k", 36]]}, {"k": "eq", "rows": ["2/3 of 9 = 6", "2/4 of 12 = 6", "2/5 of 15 = 6"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [[{"k": "own", "marks": [["ring", 80.7, 5.3, 95.9, 69.2]]}], [{"k": "own", "marks": [["path", "M272 102h96v68h-96z", "k"], ["path", "M368 102h96v68h-96z", "k"], ["t", 128.0, 136, "3", "k", 36], ["t", 224.0, 136, "3", "k", 36], ["t", 320.0, 136, "3", "k", 36], ["t", 416.0, 136, "3", "k", 36], ["path", "M80 102h96v68h-96zM176 102h96v68h-96z", "k"]]}], [{"k": "own", "marks": [["path", "M272 102h96v68h-96z", "k"], ["path", "M368 102h96v68h-96z", "k"], ["t", 128.0, 136, "3", "k", 36], ["t", 224.0, 136, "3", "k", 36], ["t", 320.0, 136, "3", "k", 36], ["t", 416.0, 136, "3", "k", 36], ["path", "M80 102h96v68h-96zM176 102h96v68h-96z", "k"]]}, {"k": "eq", "rows": ["4 × 3 = 12"]}], [{"k": "own", "marks": [["paint", "M80 102h96v68h-96z", "r"], ["paint", "M176 102h96v68h-96z", "r"], ["path", "M272 102h96v68h-96z", "k"], ["path", "M368 102h96v68h-96z", "k"], ["t", 128.0, 136, "3", "k", 36], ["t", 224.0, 136, "3", "k", 36], ["t", 320.0, 136, "3", "k", 36], ["t", 416.0, 136, "3", "k", 36]]}, {"k": "eq", "rows": ["2/3 of 9 = 6", "2/4 of 12 = 6", "2/5 of 15 = 6"]}]]}
  }
 }

@@ -186,7 +186,7 @@
    "Dog 6 and Fish 1."
   ],
   "answer": "Draw Cat 4, Dog 6 and Fish 1. Dog is 2 more than Cat. Fish is the shortest.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M146.67 141h93.33v125h-93.33z", "b"], ["paint", "M313.33 78.5h93.33v187.5h-93.33z", "r"], ["paint", "M480 234.75h93.33v31.25h-93.33z", "g"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M146.67 141h93.33v125h-93.33z", "b"]]}, {"k": "own", "marks": [["paint", "M146.67 141h93.33v125h-93.33z", "b"], ["paint", "M313.33 78.5h93.33v187.5h-93.33z", "r"]]}, {"k": "own", "marks": [["paint", "M146.67 141h93.33v125h-93.33z", "b"], ["paint", "M313.33 78.5h93.33v187.5h-93.33z", "r"], ["paint", "M480 234.75h93.33v31.25h-93.33z", "g"]]}, {"k": "own", "marks": [["paint", "M146.67 141h93.33v125h-93.33z", "b"], ["paint", "M313.33 78.5h93.33v187.5h-93.33z", "r"], ["paint", "M480 234.75h93.33v31.25h-93.33z", "g"]]}]}
  },
  "ido-2": {
   "asks": {"n": 5, "3": "7 is not on the scale. Which 2 numbers is it between?"},
@@ -472,6 +472,6 @@
    "and Bike 5 make 15 votes."
   ],
   "answer": "Run 4, Swim 6 and Bike 5 make 15 votes. Check: the 3 bars add to 15.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["paint", "M146.67 166h93.33v100h-93.33z", "b"], ["paint", "M313.33 116h93.33v150h-93.33z", "r"], ["paint", "M480 141h93.33v125h-93.33z", "g"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M146.67 166h93.33v100h-93.33z", "b"], ["paint", "M313.33 116h93.33v150h-93.33z", "r"]]}, {"k": "own", "marks": [["paint", "M146.67 166h93.33v100h-93.33z", "b"], ["paint", "M313.33 116h93.33v150h-93.33z", "r"], ["t", 528.2, 234.5, "5 left", "k", 30]]}, {"k": "own", "marks": [["paint", "M146.67 166h93.33v100h-93.33z", "b"], ["paint", "M313.33 116h93.33v150h-93.33z", "r"], ["paint", "M480 141h93.33v125h-93.33z", "g"]]}, {"k": "own", "marks": [["paint", "M146.67 166h93.33v100h-93.33z", "b"], ["paint", "M313.33 116h93.33v150h-93.33z", "r"], ["paint", "M480 141h93.33v125h-93.33z", "g"]]}]}
  }
 }

@@ -370,7 +370,7 @@
    "= 5,070,406"
   ],
   "answer": "5,000,000 + 70,000 + 400 + 6 = 5,070,406 · 5,000,000 + 200,000 + 3,000 + 400 = 5,203,400. There are 10 ways. Every number has 3 zeros.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,000,000 + 70,000 + 400 + 6 = 5,070,406", "5,000,000 + 200,000 + 3,000 + 400 = 5,203,400"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}]]], "write": [[{"k": "own", "h": 210, "marks": [["ring", 107, 94, 211, 92], ["ring", 107, 190, 211, 92], ["ring", 322, 190, 211, 92]]}, {"k": "eq", "rows": ["? + 70,000 + 400 + 6 = ?"]}], [{"k": "own", "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5_7_4_6"]}], [{"k": "own", "h": 150}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["5070406"]}], [{"k": "own"}, {"k": "eq", "rows": ["5,000,000 + 70,000 + 400 + 6 = 5,070,406", "5,000,000 + 200,000 + 3,000 + 400 = 5,203,400"]}]]}
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What number do we read without the 2 zeros?"},
@@ -525,6 +525,6 @@
    "3,000,002"
   ],
   "answer": "3,000,002 · 4,010,000 · 3,100,100. The first digit is 3, 4 or 5. Many digits are 0.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["?"]}, {"k": "eq", "rows": ["3,000,002", "4,010,000", "3,100,100"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?"]}]], "write": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3______"]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3______"]}, {"k": "eq", "rows": ["3 + 2 = 5"]}], {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["3000002"]}, {"k": "eq", "rows": ["3,000,002", "4,010,000", "3,100,100"]}]}
  }
 }

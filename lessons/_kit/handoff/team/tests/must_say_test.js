@@ -7,6 +7,7 @@
 //   - the choice is remembered after a reload; the Support tab's count is the same in both views
 //   - with the steps open, the short view follows the step on screen
 //   node lessons/_kit/handoff/team/tests/must_say_test.js [PORT]   (a server on the repo root; 8841)
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), PORT = process.argv[2] || 8841;
 const CASES = [['pk-compare-mass', 9], ['k-part-whole-model', 8], ['g1-find-a-half', 8], ['g2-tell-the-time-to-the-minute', 8], ['g3-perimeter-of-a-rectangle', 8], ['g4-subtract-fractions', 9], ['g5-decimal-and-fraction-equivalents', 9]];

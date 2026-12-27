@@ -6,6 +6,7 @@
 // it), How this works (Esc closes), Both (slide | sheet | Guide, the problem ringed on the sheet), Open the full Guide, the fold.
 // Classic, ?ly=old and ?bar=full load without it.
 'use strict';
+require('./teacher_view.js');
 const { chromium } = require(['/opt/node22/lib/node_modules/playwright','/opt/node-tools/node_modules/playwright','playwright'].find(p=>{try{require.resolve(p);return true}catch(e){return false}}));
 (async()=>{
  const port=process.argv[2]||8841; const slug=process.argv[3]||'g3-round-to-the-nearest-100';

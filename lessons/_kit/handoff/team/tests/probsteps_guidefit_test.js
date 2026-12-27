@@ -17,6 +17,7 @@
 //   card's own picture (g4-area-of-compound-shapes I Do 1: no number line for an area); the last step shows the whole
 //   answer (g3-compare-areas Extra Practice 3: True. True. False.); no step lost (g5-form-expressions You Do 3: 3 steps)
 // Serve the repo root first: python3 -m http.server PORT
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require('./long_steps');
 const PORT = +(process.argv[2] || 8977);

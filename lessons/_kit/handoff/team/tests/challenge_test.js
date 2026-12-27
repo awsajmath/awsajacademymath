@@ -4,6 +4,7 @@
 // 2 the pop-up closes (x, Escape, a tap outside, the button again); 3 on a phone nothing is cut;
 // 5 the last unit of every domain with a domain assessment also has the domain's explain pages, Version A and B, and no test row has them;
 // 4 On the board: one slide that fills the board, its picture loads, and no answer is in the page.
+require('./teacher_view.js');
 const { chromium } = require('playwright'), PORT = process.argv[2] || 8123, U = `http://localhost:${PORT}/`;
 let bad = 0; const ok = (c, m) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + m); };
 (async () => {

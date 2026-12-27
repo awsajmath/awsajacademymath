@@ -507,7 +507,7 @@
    "2 counters of 5 make 10."
   ],
   "answer": "2 counters of 5 make 10. 5 counters of 2, and 2 counters of 5.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["ring", 23, 5, 494, 94, "r"], ["ring", 23, 107, 194, 94, "r"]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 24, 108.4, 388.8, 95.9]]}, {"k": "own", "marks": [["ring", 23, 107, 194, 94, "r"]]}, {"k": "own", "marks": [["ring", 23, 107, 194, 94, "r"]]}, {"k": "own", "marks": [["ring", 23, 5, 494, 94, "r"], ["ring", 23, 107, 194, 94, "r"]]}]}
  },
  "youdo-7": {
   "asks": {"n": 3, "1": "How much is set B worth?"},

@@ -8,6 +8,7 @@
 //  - the switch: with fill=0 no slide has a .fillarea (the slides as they were)
 // --shots=<dir>: before / after screenshots (1366 x 768, guide closed): every G2 Compare numbers to 1,000 slide, 2 per other lesson.
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

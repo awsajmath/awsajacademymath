@@ -506,7 +506,7 @@
    "and 3 inches has the most."
   ],
   "answer": "There are 6 X marks, and 3 inches has the most. Example: 1 X at 2, 3 at 3, 2 at 4.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["x", 36.0, 136, 28, 28], ["x", 306.0, 136, 28, 28], ["x", 306.0, 94, 28, 28], ["x", 306.0, 52, 28, 28], ["x", 576.0, 136, 28, 28], ["x", 576.0, 94, 28, 28]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 297.4, 204.2, 46.2, 35.5]]}, {"k": "own", "marks": [["x", 306.0, 136, 28, 28], ["x", 306.0, 94, 28, 28], ["x", 306.0, 52, 28, 28]]}, {"k": "own", "marks": [["x", 36.0, 136, 28, 28], ["x", 306.0, 136, 28, 28], ["x", 306.0, 94, 28, 28], ["x", 306.0, 52, 28, 28], ["x", 576.0, 136, 28, 28], ["x", 576.0, 94, 28, 28]]}, {"k": "own", "marks": [["x", 36.0, 136, 28, 28], ["x", 306.0, 136, 28, 28], ["x", 306.0, 94, 28, 28], ["x", 306.0, 52, 28, 28], ["x", 576.0, 136, 28, 28], ["x", 576.0, 94, 28, 28]]}]}
  },
  "wedo-3": {
   "asks": {"n": 4, "3": "How many X marks are really above 3?"},
@@ -556,7 +556,7 @@
    "and 5 inches both have 3."
   ],
   "answer": "4 and a half and 5 inches both have 3. Or draw both above 4, 5 and a half, or 6.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28], ["x", 576.0, 94, 28, 28]]}]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 152.7, 42.6, 63.9, 131.4]]}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28]]}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28], ["x", 576.0, 94, 28, 28]]}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28], ["x", 576.0, 94, 28, 28]]}]}
  },
  "exit-0": {
   "asks": {"n": 4, "2": "Which length comes again?"},

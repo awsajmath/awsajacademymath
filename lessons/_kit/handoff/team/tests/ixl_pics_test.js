@@ -5,6 +5,7 @@
 //    a sheet whose page will not load says PDF; a lesson with no IXL skill keeps its Search IXL button
 //  - More resources on a strand page (home/stdpop.js, home/wsprev.js): the same, 4 across (2 in a narrow panel), with the name under each picture
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '../../../../..'), PORT = +(process.argv[2] || 8841), B = `http://127.0.0.1:${PORT}/`;

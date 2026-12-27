@@ -293,7 +293,7 @@
    "Noor 4 + Hamad 8 = 12"
   ],
   "answer": "Noor 4 + Hamad 8 = 12 · Sara 7 + Ali 5 = 12. These are the only 2 pairs.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own"}, {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "eq", "rows": ["Noor 4 + Hamad 8 = 12", "Sara 7 + Ali 5 = 12"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28], ["ring", 157.7, 156, 29.7, 42], ["ring", 282.7, 56, 29.7, 42]]}, [{"k": "own", "marks": [["t", 172.5, 177.0, 4, "r", 28], ["t", 297.5, 77.0, 8, "r", 28], ["t", 422.5, 102.0, 7, "r", 28], ["t", 547.5, 152.0, 5, "r", 28]]}, {"k": "eq", "rows": ["Noor 4 + Hamad 8 = 12", "Sara 7 + Ali 5 = 12"]}]]}
  },
  "warm-1": {
   "asks": {"n": 5, "1": "The gate is 5. What number do we say next?"},
@@ -471,6 +471,6 @@
    "dog has 4 more than fish."
   ],
   "answer": "Dog has 4 more than fish · cat has 2 more than bird · fish has 1 more than bird. The heights are cat 4, dog 7, fish 3, bird 2.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}], {"k": "own"}, [{"k": "own", "marks": [["t", 172.5, 152.0, 4, "r", 28], ["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["t", 547.5, 214.5, 2, "r", 28]]}, {"k": "eq", "rows": ["dog has 4 more than fish.", "cat has 2 more than bird.", "fish has 1 more than bird."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["dog has ? more than fish."]}]]], "write": [[{"k": "own", "marks": [["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28]]}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own", "marks": [["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["ring", 254.8, 32, 87, 264.5]]}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own", "marks": [["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["arrow", 471.4, 198.8, 471.4, 76.3, "o"], ["t", 496.2, 133.2, "4", "k", 30]]}, {"k": "eq", "rows": ["dog has ? more than fish."]}], [{"k": "own", "marks": [["t", 172.5, 152.0, 4, "r", 28], ["t", 297.5, 58.25, 7, "r", 28], ["t", 422.5, 183.25, 3, "r", 28], ["t", 547.5, 214.5, 2, "r", 28]]}, {"k": "eq", "rows": ["dog has 4 more than fish.", "cat has 2 more than bird.", "fish has 1 more than bird."]}]]}
  }
 }

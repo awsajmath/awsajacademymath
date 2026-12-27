@@ -21,6 +21,7 @@
 //  - group.html opens the lesson's Short lesson
 //   node lessons/_kit/handoff/team/tests/short_view_test.js PORT [--quick]     (SHOT=<folder> saves screenshots)
 'use strict';
+require('./teacher_view.js');
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -86,7 +87,8 @@ function overlapCheck() {
   const partsOf = pop => pop.evaluate(() => { const o = {}; document.querySelectorAll('.pk-sheet [data-q]').forEach(x => { o[x.dataset.q] = x.dataset.part || ''; }); return o; });
 
   // the Lesson menu
-  await p.click('#apLesson'); await p.waitForTimeout(200);
+  await p.click('#sbMoreBtn'); await p.click('#sbMore [data-mi=lesson] .sb-mb');      // in the one bar: More, Lesson menu
+  await p.waitForTimeout(200);
   const menu = await p.evaluate(() => [...document.querySelectorAll('#apLessonMenu [data-cmd]')].map(b => b.dataset.cmd + ':' + b.textContent.trim()));
   ok(menu.some(x => /^short:Group lesson set-up/.test(x)), 'Lesson menu has Group lesson set-up');
   ok(!menu.some(x => /^group:/.test(x) || /Group view/.test(x)), 'Lesson menu has no Group view');

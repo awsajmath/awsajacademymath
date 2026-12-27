@@ -4,6 +4,7 @@
 // step must show it.
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/tenframe_round2_test.js PORT
 'use strict';
+require('./teacher_view.js');
 require('./tools_ready.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);

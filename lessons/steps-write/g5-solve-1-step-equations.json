@@ -399,7 +399,7 @@
    "x + 5 = 11"
   ],
   "answer": "X + 5 = 11 · x − 2 = 4 · 3x = 18. Check: put 6 in place of x.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["x + ? = ?"]}]], "write": [{"k": "eq", "rows": ["x + ? = ?"]}, {"k": "eq", "rows": ["x + 5 = 11"]}, {"k": "eq", "rows": ["x + 5 = 11"]}, {"k": "eq", "rows": ["x + 5 = 11", "x − 2 = 4", "3x = 18"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["x + ? = ?"]}]], "write": [{"k": "eq", "rows": ["x = 6", "6 + ? = ?"]}, {"k": "eq", "rows": ["6 + 5 = 11"]}, {"k": "eq", "rows": ["6 + 5 = 11", "6 − 2 = 4", "3 × 6 = 18"]}, {"k": "eq", "rows": ["x + 5 = 11", "x − 2 = 4", "3x = 18"]}]}
  },
  "youdo-12": {
   "goal": "We find: all the answers that work.",

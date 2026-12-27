@@ -4,6 +4,7 @@
    - the "what do I already know?" boxes hold the right numbers (12 lessons where they were wrong)
    - the Class echo shows < and >, never &lt; code
    - the Steps window's Class echo is the Guide's, and it finishes with the whole sum */
+require('./teacher_view.js');
 const { chromium } = require('playwright'), PORT = process.argv[2] || 8123;
 let pass = 0, fail = 0; const ok = (c, m) => { c ? pass++ : (fail++, console.log('FAIL', m)); };
 const CHECK = { 'g2-equivalent-fractions-on-a-number-line': '2/4 2/4 1 1', 'g3-add-fractions-and-mixed-numbers': '3 2 5 4 1 2', 'g3-add-two-or-more-fractions': '3 4 3 4', 'g3-count-beyond-1': '3 3/5 1 1',

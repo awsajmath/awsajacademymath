@@ -13,6 +13,7 @@
 //   - a hand-made lessons/guide3/<slug>.json (served by the test, nothing is written there) wins for its slide
 //   node lessons/_kit/handoff/team/tests/simplify_guide_test.js [PORT]
 // Serves the repo root itself when no PORT is given.
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 // a lesson's one data file (lessons/bundles/<slug>.z: "AWZ1", length, deflated JSON; databundles.js), changed by fn
@@ -42,7 +43,7 @@ async function serve() {
 }
 async function load(pg, base, slug, slide, ap) {
   pg.errs = pg.errs || [];
-  await pg.goto(`${base}/lessons/${slug}/index.html?layout=${ap ? 'aplus' : 'classic'}#slide=${slide}`); await pg.waitForTimeout(1200);
+  await pg.goto(`${base}/lessons/${slug}/index.html?layout=${ap ? 'aplus&bar=simple' : 'classic&bar=full'}#slide=${slide}`); await pg.waitForTimeout(1200);
   if (ap) await pg.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 8000 }).catch(() => { });
   await pg.waitForFunction(() => window.AwsajGuide3, null, { timeout: 8000 }).catch(() => { });
   await pg.evaluate(() => { if (!document.getElementById('guide').classList.contains('open')) window.AwsajPlayer.guide(true); });

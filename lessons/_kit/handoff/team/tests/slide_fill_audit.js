@@ -15,6 +15,7 @@
 //  - a room-to-work area: a large empty bordered or shaded box (no text, no picture), at least 8% of the usable area
 // Writes one JSON line per slide (default lessons/_kit/handoff/team/qa/slide_fill/audit.jsonl).
 'use strict';
+require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const path = require('path'), fs = require('fs');

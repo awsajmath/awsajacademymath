@@ -352,7 +352,7 @@
    "14 is 1 more than 13."
   ],
   "answer": "14 is 1 more than 13 · 18 is 1 more than 17. Any 2 numbers next to each other on the track.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? is 1 more than 13."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["? is 1 more than 13."]}], {"k": "own"}, {"k": "own"}, [{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"], ["ring", 200.0, 10, 54, 54, "r"], ["ring", 386.0, 10, 54, 54, "b"], ["ring", 448.0, 10, 54, 54, "b"]]}, {"k": "eq", "rows": ["14 is 1 more than 13.", "18 is 1 more than 17."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? is 1 more than 13."]}]]], "write": [[{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"]]}, {"k": "eq", "rows": ["? is 1 more than 13."]}], [{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"], ["ring", 200.0, 10, 54, 54, "r"]]}, {"k": "eq", "rows": ["? is 1 more than 13."]}], [{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"], ["ring", 200.0, 10, 54, 54, "r"]]}, {"k": "eq", "rows": ["? is 1 more than 13."]}], [{"k": "own", "marks": [["ring", 138.0, 10, 54, 54, "r"], ["ring", 200.0, 10, 54, 54, "r"], ["ring", 386.0, 10, 54, 54, "b"], ["ring", 448.0, 10, 54, 54, "b"]]}, {"k": "eq", "rows": ["14 is 1 more than 13.", "18 is 1 more than 17."]}]]}
  },
  "youdo-7": {
   "goal": "We find: 1 less and 1 more than 15.",
