@@ -1774,10 +1774,11 @@
       if (ringOne(c, textOf(v).trim())) { c.setAttribute('data-mg-red', '1'); return; }      // choices in the drawing
     }
     const held = [...c.querySelectorAll('.jbox')].some(b => b.getClientRects().length);
-    try { const t = textOf(v).trim().replace(/^=\s*/, ''), ring = !c.matches('li') && !c.querySelector('.sch, .spick') && ringOne(c, t); let did = seenFill(c, t) || (!held && cellFill(c, t));
-      const box = [...c.querySelectorAll('.sbox')]; if (!did && c.querySelector('.ringa') && box.length === 1 && /^[-−]?\d+(?:\/\d+)?$/.test(t)) { showSlot(box[0], t, true); box[0].setAttribute('data-mg-rev', '1'); did = true; }      // its picture holds the answer drawn: the space in the words
+    try { const t = textOf(v).trim().replace(/^=\s*/, ''), ring = !c.matches('li') && !c.querySelector('.sch, .spick') && ringOne(c, t); let did = ![...c.querySelectorAll('.ringa')].some(drawnText) && (seenFill(c, t) || (!held && cellFill(c, t)));      // (a number that the page holds drawn shows by itself)
+      const box = [...c.querySelectorAll('.sbox')]; if (!did && c.querySelector('.ringa') && box.length === 1 && /^[-−]?(?:\d+ )?\d+(?:\/\d+)?$/.test(t)) { showSlot(box[0], t, true); box[0].setAttribute('data-mg-rev', '1'); did = true; }      // its picture holds the answer drawn: the space in the words
       if (did || ring) c.setAttribute('data-mg-red', '1'); } catch (e) { }      // (the same ring as on the slide before it)
   }
+  const drawnText = e => /\S/.test(e.textContent) || (e.matches('use') && /\S/.test((e.ownerDocument.getElementById((e.getAttribute('href') || '').slice(1)) || {}).textContent || ''));
   // a Check or Warm-up problem without choice boxes: the red ring round its right choice (showpic.js), only when the answer names just one
   const ringOne = (p, a) => { try { return !!window.AwsajShowPic && window.AwsajShowPic.ringOne(p, a); } catch (e) { return false; } };
   function cellShow(p, S) {
@@ -1800,6 +1801,7 @@
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;
     const sign = all.length === 1 && (/^[<>=]$/.test(v[0]) || /<[^<>]*>|compare/i.test(prompt(p))) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
+    const twice = all.length === 2 && R.boxes.length === 1 && R.cells.length === 1 && v[0] === v[1] && (flat(v[0]) === main || main.startsWith(flat(v[0]) + '/'));      // the same space in the words and in the picture
     if (sign) { if (sign.length !== 1) return false; v = [sign[0]]; }
     else {
       if (v.some(x => !x) || /[<>]/.test(main)) return false;
@@ -1807,10 +1809,9 @@
       const rest = all.length === 1 && main.startsWith(w0) ? main.slice(w0.length).trim() : null;
       if (rest && /^\d[\d.,]*$/.test(v[0]) && /^(dh|QR|cm|mm|m|km|g|kg|ml|l|L|°C?|%)$/.test(rest) && !/[a-z\d]/i.test(sides(all[0])[1])) { v = [main]; unit = true; }   // "50 dh + 25 dh = [ ]": 75 dh, with its unit
       const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
-      if (!(unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
+      if (!(twice || unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
     if (all.some(partOf)) return false;      // a white part of a bar is no answer box
-    const twice = all.length === 2 && R.boxes.length === 1 && R.cells.length === 1 && v[0] === v[1] && v[0] === main;      // the same space in the words and in the picture
     if (!twice && all.length > 1 && all.some(s => s instanceof SVGElement)) { v = byPlace(all, main); if (!v) return false; }
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
