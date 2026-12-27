@@ -1774,7 +1774,7 @@
       if (ringOne(c, textOf(v).trim())) { c.setAttribute('data-mg-red', '1'); return; }      // choices in the drawing
     }
     const held = [...c.querySelectorAll('.jbox')].some(b => b.getClientRects().length);
-    try { const t = textOf(v).trim().replace(/^=\s*/, ''), ring = !c.matches('li') && !c.querySelector('.sch, .spick') && ringOne(c, t); let did = ![...c.querySelectorAll('.ringa')].some(drawnText) && (seenFill(c, t) || (!held && cellFill(c, t)));      // (a number that the page holds drawn shows by itself)
+    try { const t = textOf(v).trim().replace(/^=\s*/, '') || '=', ring = !c.matches('li') && !c.querySelector('.sch, .spick') && ringOne(c, t); let did = ![...c.querySelectorAll('.ringa')].some(drawnText) && (seenFill(c, t) || (!held && cellFill(c, t)));      // (a number that the page holds drawn shows by itself)
       const box = [...c.querySelectorAll('.sbox')]; if (!did && c.querySelector('.ringa') && box.length === 1 && /^[-−]?(?:\d+ )?\d+(?:\/\d+)?$/.test(t)) { showSlot(box[0], t, true); box[0].setAttribute('data-mg-rev', '1'); did = true; }      // its picture holds the answer drawn: the space in the words
       // a Check problem: the same values in the same spaces as on its question slide (revealIn)
       if (!did && !held && c.matches('.ccell') && !/\/|\bor\b/.test(t.replace(/\s*\(.*?\)/g, '')) && ![...c.querySelectorAll('.ringa')].some(drawnText)) { const R = solve(c, t, false), S = [...R.boxes, ...R.cells], got = S.filter(s => R.vals.get(s)); if (!R.choices.length && got.length === S.length) got.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s), s instanceof SVGElement && /^\d+\/\d+$/.test(R.vals.get(s))); s.setAttribute('data-mg-rev', '1'); did = true; }); }
