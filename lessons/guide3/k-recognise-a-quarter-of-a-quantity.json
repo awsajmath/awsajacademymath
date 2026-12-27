@@ -66,11 +66,11 @@
   },
   {
    "n": 8,
-   "say": "Let's share 12 apples on 4 plates.",
-   "ask": "What is a fourth of 12?",
+   "say": "I count the groups. I check that they are equal.",
+   "ask": "Are the 4 groups equal?",
    "look_for": {
-    "right": "A fourth of 12 is 3.",
-    "mistake": "Writes 4 (the plates)."
+    "right": "B. A fourth of 12 is 3.",
+    "mistake": "Circles A: sees 4 groups and does not check that they are equal."
    }
   },
   {
@@ -175,9 +175,9 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "What is a fourth of 20?",
+   "ask": "Which has 4 equal groups? What is a fourth of 20?",
    "look_for": {
-    "right": "A fourth of 20 is 5.",
+    "right": "A. A fourth of 20 is 5.",
     "mistake": "Writes 4: counts the groups, not 1 group."
    }
   },

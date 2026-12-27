@@ -1,0 +1,256 @@
+{
+ "id": "G5_Add_or_multiply",
+ "module": "g5_add_or_multiply",
+ "gap": "We Do 3 uses a double number line that no I Do shows. The arrows of You Do 1 and 2 have no We Do.",
+ "new": {
+  "wedo-2": {
+   "like": "youdo-1",
+   "item": "dict(wide=True, prompt=\"Link 4 and 20. Left: add. Right: multiply. Fill the boxes.\", svg=__import__('defs._yb24', fromlist=['hstack']).hstack(arrows2(4, 20, None, None), arrows2(4, 20, None, None), gap=90), work=\"\", a=\"add: + 16 and − 16. multiply: × 5 and ÷ 5.\")",
+   "g": {
+    "intro": "In this problem we link 4 and 20 in 2 ways.",
+    "teach": "Adding: 4 + 16 = 20. Multiplying: 4 × 5 = 20. The bottom arrow goes back.",
+    "how": [
+     "Add: 20 − 4 = 16. Top: + 16. Bottom: − 16.",
+     "Multiply: how many 4s in 20? 5. Top: × 5. Bottom: ÷ 5.",
+     "Say it: 20 is 16 more than 4. 20 is 5 times the size of 4."
+    ],
+    "say": "20 is [16] *more than* 4. / 20 is [5] *times the size* of 4. | Going back: / [− 16] or [÷ 5].",
+    "tier": "Pattern first: count in 4s to 20 on fingers. Ask, how many fours?",
+    "watch": "Writing × 16. Response: “How many 4s make 20?”",
+    "concrete": [
+     "Make towers of 4 and 20 cubes.",
+     "Count the extra cubes: 16.",
+     "Break 20 into towers of 4: 5 towers."
+    ],
+    "visual": [
+     "Draw a bar of 4 and a bar of 20.",
+     "Shade the extra 16.",
+     "Under it, draw 5 bars of 4."
+    ],
+    "words": "The top arrow goes from 4 to 20. The bottom arrow goes back.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 5,
+      "each": 4,
+      "total": 20
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "A",
+        "value": 4
+       },
+       {
+        "label": "B",
+        "value": 20
+       }
+      ],
+      "diff": "?",
+      "answer": 16
+     },
+     {
+      "k": "multchart",
+      "col": 4
+     }
+    ]
+   },
+   "g3": {
+    "say": "First link 4 and 20 by adding. Then link them by multiplying.",
+    "ask": "How many more is 20? How many times the size?",
+    "right": "+ 16 and − 16. × 5 and ÷ 5.",
+    "mistake": "Writes + 5: mixes up “more than” and “times”."
+   },
+   "steps": {
+    "goal": "We find: how to get from 4 to 20, and how to go back.",
+    "steps": [
+     "Adding link: how much more is 20? 20 − 4 = 16.",
+     "Top arrow: + 16. The bottom arrow goes back: − 16.",
+     "Multiplying link: how many 4s fit in 20? 20 ÷ 4 = 5.",
+     "So the top arrow is × 5. The bottom arrow goes back: ÷ 5."
+    ],
+    "why": "Taking away undoes adding. Dividing undoes multiplying.",
+    "say": [
+     "4 plus 16 is 20.",
+     "4 times 5 is 20.",
+     "The bottom arrow goes back."
+    ],
+    "answer": "Add: + 16 and − 16. Multiply: × 5 and ÷ 5.",
+    "keep": [
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "4",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "20",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           16,
+           "? more",
+           "o"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 − 4 = 16"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "4 + 16 = 20",
+       "20 − 16 = 4"
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "4",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "20",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 ÷ 4 = 5"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "4",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "20",
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ],
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 5 = 20",
+        "20 ÷ 5 = 4"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "+ 16",
+     "− 16",
+     "× 5",
+     "÷ 5"
+    ]
+   },
+   "show": [
+    "+ 16",
+    "× 5",
+    "− 16",
+    "÷ 5"
+   ],
+   "materials": "20 cubes"
+  }
+ }
+}

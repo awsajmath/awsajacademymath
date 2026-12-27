@@ -315,21 +315,23 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}]], "write": [{"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < ? mm < 7 cm"]}, {"k": "eq", "rows": ["6 cm < 61 mm < 7 cm", "6 cm < 65 mm < 7 cm", "6 cm < 68 mm < 7 cm"]}]}
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "How can we write both lengths in cm?"},
-  "goal": "We decide: <, > or = for 50 cm and 1 m.",
+  "asks": {"n": 4, "1": "Are 1 mm and 1 cm big enough to measure a bus?"},
+  "goal": "We decide: the best unit for a bus.",
   "steps": [
-   "1 m = 100 cm.",
-   "Compare 50 cm and 100 cm.",
-   "So 50 cm < 1 m. Write <."
+   "A real bus is very long.",
+   "1 mm and 1 cm are too small for a bus.",
+   "1 m is 1 big step. A bus is about 10 big steps.",
+   "So circle m."
   ],
-  "why": "50 is less than 100.",
+  "why": "A bus is very long, so meters fit.",
   "say": [
-   "1 m = 100 cm.",
-   "50 is less than 100.",
-   "Write <."
+   "A bus is very long.",
+   "Use meters.",
+   "Circle m."
   ],
-  "answer": "50 cm < 1 m. Write <.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "answer": "Circle m.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 140}, {"k": "rule", "hi": 10, "unit": "cm", "mm": true, "mark": [[1, "1 cm"]]}], [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "u": " m", "jumps": [[0, 1, "1 step"]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["mm", "cm", ["m", "now"]], {"per": 4}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 3, "2": "Which is longer: 94 mm or 80 mm?"},

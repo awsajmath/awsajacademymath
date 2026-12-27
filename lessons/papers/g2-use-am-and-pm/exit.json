@@ -21,23 +21,23 @@
   {
    "id": "G2_Use_am_and_pm-exit-1",
    "n": 1,
-   "prompt": "You eat breakfast at 8:00. Circle a.m. or p.m.",
+   "prompt": "Write a.m. or p.m.",
    "kind": "text",
-   "answer_line": "8:00\na.m. p.m.",
-   "read_aloud": "Say: \"You eat breakfast at 8:00. Circle a.m. or p.m.\"",
+   "answer_line": "Eat breakfast: 8:00 ___\nEat dinner: 7:00 ___",
+   "read_aloud": "Say: \"Write a.m. or p.m.\"",
    "ccss": "2.MD.C.7",
    "source_lesson": {
     "title": "Use am and pm",
     "url": "lessons/g2-use-am-and-pm/",
     "problem": "Exit 1"
    },
-   "answer": "a.m.",
-   "answer_full": "a.m.",
-   "work": "<p class=\"big\">8:00</p><p class=\"choices\"><span class=\"ch\">a.m.</span><span class=\"ch\">p.m.</span></p>",
+   "answer": "8:00 a.m.; 7:00 p.m.",
+   "answer_full": "8:00 a.m.; 7:00 p.m.",
+   "work": "<p class=\"frame\">Eat breakfast: 8:00 <span class=\"box\" data-an=\"a.m.\"></span></p><p class=\"frame\">Eat dinner: 7:00 <span class=\"box\" data-an=\"p.m.\"></span></p>",
    "teacher": {
-    "introduce": "In this problem the clue is breakfast.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we use a.m. and p.m.",
+    "ell": "Students say: “Breakfast is / in the morning: [a.m.] | Dinner is / in the evening. / *After noon* is [p.m.]”",
+    "tier2": "Ask: before lunch, or after lunch? Then write."
    }
   },
   {

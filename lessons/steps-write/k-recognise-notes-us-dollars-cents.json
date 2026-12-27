@@ -189,36 +189,26 @@
   "answer": "B is worth more. A is 4 riyals and B is 5 riyals."
  },
  "ido-2": {
-  "asks": {"n": 3, "1": "Do we look at number or size?"},
-  "goal": "We find: which note is worth more.",
+  "asks": {"n": 4, "1": "Which note is the greatest?"},
+  "goal": "We find: the notes in order, greatest first.",
   "steps": [
-   "Read the numbers: 5 and 50.",
-   "Look at the number, not the paper size.",
-   "So 50 is greater than 5. QR 50 is worth more. Circle B."
+   "Read the numbers: 5, 50, 1.",
+   "QR 50 is the greatest. Write 50 first.",
+   "Cross out QR 50. 5 and 1 are left.",
+   "So 5 is next and 1 is last. The order is 50, 5, 1."
   ],
-  "why": "The number tells what a note is worth.",
+  "why": "We order notes by the number, not the color.",
   "say": [
-   "The numbers are 5 and 50.",
-   "50 is greater than 5.",
-   "QR 50 is worth more."
+   "Greatest first.",
+   "Start with 50.",
+   "50, 5, 1."
   ],
-  "answer": "B. 50 is greater than 5. The QR 50 note is worth more.",
-  "pic": {
-   "fp": "2unf4c",
-   "make": [
-    ["Take these 2 play notes.", {"k": "own", "crop": [0, 0, 404, 164]}],
-    ["Put out 5 cubes for note A.", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M4,0 h208 v118 h-208 Z", "b"]]}, {"k": "gk", "p": [["b10", 0, 0, 5, {"lab": "QR 5"}]]}]],
-    ["Now note B. Count in tens: 10, 20 ...", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "QR 5"}], ["b10", 0, 2, 0, {"lab": "20"}], ["eq", "[?]", 32]]]}]],
-    ["Stop at 50. Which note has more?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "QR 5"}], ["b10", 0, 5, 0, {"lab": "QR 50"}]]]}]]
-   ],
-   "see": [
-    ["Look at the 2 notes. Which paper is bigger?", {"k": "own", "crop": [0, 0, 404, 164]}],
-    ["Paper size does not matter. Read the numbers.", {"k": "own", "crop": [0, 0, 404, 164], "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}],
-    ["Where are 5 and 50 on the line?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10}]],
-    ["Here they are. Which number is greater?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5", "o"], [50, "QR 50", "g"]]}]],
-    ["So circle the note worth more: A or B.", [{"k": "own", "crop": [0, 0, 404, 164]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]
-   ]
-  }
+  "answer": "The order is 50, 5, 1.",
+  "pic": {"fp": "szhfry", "make": [["Take these 3 play notes.", {"k": "own"}], ["Make a floor number line. Where does QR 5 go?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": []}]], ["Put QR 5 at 5.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5"]]}]], ["Put the other 2 notes on the line. Which is farthest?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5"]]}]]], "see": [["Point to each note. Read the number.", {"k": "own"}], ["Which number is the greatest?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"], {}]]}]], ["QR 50 is the greatest. Write 50 first.", [{"k": "own", "h": 170, "marks": [["path", "M142,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]], ["Cross it out. Which is the greatest now?", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]], ["So write the numbers that are left. The greatest goes next.", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]]], "w": [0, 2, 3, 4]},
+  "fill": [
+   "5",
+   "1"
+  ]
  },
  "wedo-0": {
   "asks": {"n": 4, "1": "Which note is the next smallest?"},
@@ -288,35 +278,22 @@
   }
  },
  "wedo-2": {
-  "goal": "We find: which 1 note is the same as 2 QR 5 notes.",
+  "goal": "We find: the 2 notes, and which is worth more.",
   "steps": [
-   "The first note is QR 5.",
-   "The next note is QR 5.",
-   "So 5 + 5 = 10. 2 QR 5 notes are the same as 1 QR 10 note."
+   "Read the number on A: 5. It is a QR 5 note.",
+   "Read the number on B: 10. It is a QR 10 note.",
+   "10 is greater than 5.",
+   "So B is worth more. Circle B."
   ],
-  "why": "We can exchange 2 QR 5 notes for 1 note worth the same.",
+  "why": "The greater number is worth more.",
   "say": [
-   "Count in 5s.",
-   "5 and 5 make 10.",
-   "The same as 1 QR 10 note."
+   "A is QR 5.",
+   "B is QR 10.",
+   "B is worth more."
   ],
-  "answer": "2 QR 5 notes are the same as 1 QR 10 note.",
-  "pic": {
-   "fp": "1wesy8n",
-   "make": [
-    ["Take 2 QR 5 notes.", {"k": "gk", "p": [["mon", ["n5", "n5"]]]}],
-    ["Put 5 counters for the first note.", {"k": "gk", "p": [["mon", ["n5", "n5"]], ["cu", [[5, "r"]], {"per": 11}]]}],
-    ["Put 5 more for the next note. How many now?", {"k": "gk", "p": [["mon", ["n5", "n5"]], ["row", ["cu", [[5, "r"]], {"per": 11}], ["eq", "+ [?]", 32]]]}],
-    ["Which 1 note is worth the same?", {"k": "gk", "p": [["mon", ["n5", "n5"]], ["mon", ["n1", "n10", "n50"]]]}]
-   ],
-   "see": [
-    ["Look at the 2 QR 5 notes. Find 1 note worth the same.", {"k": "own", "crop": [0, 0, 308, 154], "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30]]}],
-    ["Count in 5s. The first note is 5.", [{"k": "own", "crop": [0, 0, 308, 154], "h": 170, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30], ["path", "M4,4 h120 v64 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 15], "jumps": [[0, 5, "QR 5"]], "ask": [10]}]],
-    ["Jump 5 more. Where do you land?", [{"k": "own", "crop": [0, 0, 308, 154], "h": 170, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30], ["path", "M4,82 h120 v64 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": [0, 5, 15], "jumps": [[0, 5, "QR 5"], [5, 10, "QR 5"]], "ask": [10]}]],
-    ["So write the number of the 1 note.", [{"k": "own", "crop": [0, 0, 308, 154], "h": 200, "marks": [["fill", 180, 0, 128, 74, "w"], ["path", "M184,4 h120 v64 h-120 Z", "k"], ["t", 244, 36, "QR ?", "b", 30]]}, {"k": "gk", "p": [["t", "2 QR 5 notes are the same as 1 QR ? note.", "k", 26]]}]]
-   ]
-  },
-  "fill": ["10", "10"]
+  "answer": "A is QR 5. B is QR 10. B is worth more.",
+  "keep": [{"k": "own", "marks": [["ring", -3, -3, 134, 78, "r"]], "crop": [-12, -12, 334, 142]}, {"k": "own", "marks": [["ring", 177, -3, 134, 78, "r"]], "crop": [-12, -12, 334, 142]}, {"k": "gk", "p": [["cu", [[5, "y"]], {"lab": "A: 5"}], ["cu", [[10, "r"]], {"lab": "B: 10"}]]}, {"k": "own", "marks": [["ring", 174, -5, 140, 122, "r"]], "crop": [-12, -12, 334, 142]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-3": {
   "asks": {"n": 3, "1": "Which notes do we not count?"},
@@ -508,44 +485,21 @@
   }
  },
  "youdo-5": {
-  "asks": {"n": 4, "1": "Which note is the greatest?"},
-  "goal": "We find: the notes in order, greatest first.",
+  "asks": {"n": 3, "1": "Do we look at number or size?"},
+  "goal": "We find: which note is worth more.",
   "steps": [
-   "Read the numbers: 5, 50, 1.",
-   "QR 50 is the greatest. Write 50 first.",
-   "Cross out QR 50. 5 and 1 are left.",
-   "So 5 is next and 1 is last. The order is 50, 5, 1."
+   "Read the numbers: 5 and 50.",
+   "Look at the number, not the paper size.",
+   "So 50 is greater than 5. QR 50 is worth more. Circle B."
   ],
-  "why": "We order notes by the number, not the color.",
+  "why": "The number tells what a note is worth.",
   "say": [
-   "Greatest first.",
-   "Start with 50.",
-   "50, 5, 1."
+   "The numbers are 5 and 50.",
+   "50 is greater than 5.",
+   "QR 50 is worth more."
   ],
-  "answer": "The order is 50, 5, 1.",
-  "pic": {
-   "fp": "szhfry",
-   "make": [
-    ["Take these 3 play notes.", {"k": "own"}],
-    ["Make a floor number line. Where does QR 5 go?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": []}]],
-    ["Put QR 5 at 5.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5"]]}]],
-    ["Put the other 2 notes on the line. Which is farthest?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5"]]}]]
-   ],
-   "see": [
-    ["Point to each note. Read the number.", {"k": "own"}],
-    ["Which number is the greatest?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["trk", ["?", "?", "?"], {}]]}]],
-    ["QR 50 is the greatest. Write 50 first.", [{"k": "own", "h": 170, "marks": [["path", "M142,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]],
-    ["Cross it out. Which is the greatest now?", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]],
-    ["So write the numbers that are left. The greatest goes next.", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]]
-   ],
-   "w": [
-    0,
-    2,
-    3,
-    4
-   ]
-  },
-  "fill": ["5", "1"]
+  "answer": "B. 50 is greater than 5. The QR 50 note is worth more.",
+  "pic": {"fp": "2unf4c", "make": [["Take these 2 play notes.", {"k": "own", "crop": [0, 0, 404, 164]}], ["Put out 5 cubes for note A.", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M4,0 h208 v118 h-208 Z", "b"]]}, {"k": "gk", "p": [["b10", 0, 0, 5, {"lab": "QR 5"}]]}]], ["Now note B. Count in tens: 10, 20 ...", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "QR 5"}], ["b10", 0, 2, 0, {"lab": "20"}], ["eq", "[?]", 32]]]}]], ["Stop at 50. Which note has more?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["path", "M272,44 h128 v74 h-128 Z", "b"]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 5, {"lab": "QR 5"}], ["b10", 0, 5, 0, {"lab": "QR 50"}]]]}]]], "see": [["Look at the 2 notes. Which paper is bigger?", {"k": "own", "crop": [0, 0, 404, 164]}], ["Paper size does not matter. Read the numbers.", {"k": "own", "crop": [0, 0, 404, 164], "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}], ["Where are 5 and 50 on the line?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10}]], ["Here they are. Which number is greater?", [{"k": "own", "crop": [0, 0, 404, 164], "h": 160, "marks": [["ring", 128.0, 27.8, 37.0, 48.0], ["ring", 341.4, 62.3, 37.8, 28.8]]}, {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "pts": [[5, "QR 5", "o"], [50, "QR 50", "g"]]}]], ["So circle the note worth more: A or B.", [{"k": "own", "crop": [0, 0, 404, 164]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]]}
  },
  "youdo-6": {
   "asks": {"n": 3, "2": "Does any note say 30?"},
@@ -648,21 +602,22 @@
   "fill": ["10", "50"]
  },
  "exit-0": {
-  "goal": "We decide: which is worth more, A or B?",
+  "goal": "We find: the name of note A, and which is worth more.",
   "steps": [
-   "A is 1 note. It says 10. A is QR 10.",
-   "B is 3 notes of QR 1. Count: 1, 2, 3. B is QR 3.",
-   "Which is more, 10 or 3?",
-   "So A is worth more. 10 is more than 3. Circle A."
+   "Read the number on A: 50. It is a QR 50 note.",
+   "Count the riyals in B: 1, 2, 3. B is 3 riyals.",
+   "Which is more, 50 or 3? 50 is more.",
+   "So A is worth more. Circle A."
   ],
-  "why": "3 notes can be worth less than 1 note. Look at the numbers.",
+  "why": "The number tells the value, not how many notes.",
   "say": [
-   "A is QR 10.",
-   "B is QR 3.",
+   "A is a QR 50 note.",
+   "B is 3 riyals.",
    "A is worth more."
   ],
-  "answer": "A",
-  "keep": [{"k": "own", "marks": [["ring", -8, -8, 144, 88], ["t", 64, 100, "QR 10", "b", 26]], "crop": [-12, -12, 324, 288]}, {"k": "own", "marks": [["t", 64, 96, "QR 10", "b", 26], ["t", 168, 36, "1", "b", 26], ["t", 168, 114, "2", "b", 26], ["t", 168, 192, "3", "b", 26]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "QR 10", "g"]]}, {"lab": "B", "parts": [[3, "QR 3", "y"]]}]}, {"k": "own", "marks": [["ring", -14, -12, 156, 290], ["t", 64, 96, "QR 10", "b", 26]], "crop": [-18, -16, 336, 298]}]
+  "answer": "A is a QR 50 note. A is worth more.",
+  "keep": [{"k": "own", "marks": [["ring", -3, -3, 134, 78, "r"], ["t", 64, 92, "50 riyals", "b", 24]], "crop": [-12, -12, 334, 300]}, {"k": "own", "marks": [["t", 64, 92, "50 riyals", "b", 24], ["t", 168, 36, "1", "b", 26], ["t", 168, 114, "2", "b", 26], ["t", 168, 192, "3", "b", 26]], "crop": [-12, -12, 334, 300]}, {"k": "gk", "p": [["row", ["col", ["b10", 0, 5, 0], ["t", "A: 50", "k", 24]], ["col", ["b10", 0, 0, 3], ["t", "B: 3", "k", 24]], {"gap": 80}]]}, {"k": "own", "marks": [["t", 64, 92, "50 riyals", "b", 24], ["ring", -6, -6, 140, 280, "r"]], "crop": [-12, -12, 334, 300]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 3, "1": "Which notes do we not count?"},

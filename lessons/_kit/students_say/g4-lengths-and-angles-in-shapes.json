@@ -28,6 +28,8 @@
   "7a1dd42c81": "Looks can *trick* us. / The diagonal cuts / the corner in half. | The corner is [90]°. / [90] ÷ 2 = [45]. / a = [45]°, not 50°.",
   "8783b6d799": "A square has / *4 equal sides*. | 36 ÷ 4 = [9]. / 1 side is [9] cm.",
   "26bb257fb2": "30 ÷ 5 = 6, / so we need 6 outside sides. | The perimeter is 6 × 5 / = [30] cm.",
-  "ad9c52e645": "The corner of a rectangle is 90°. | a = [50]° b = [40]°"
+  "ad9c52e645": "The corner of a rectangle is 90°. | a = [50]° b = [40]°",
+  "39656f0fab": "The corner is *90°*. / 52° is one part. | 90 − 52 = [38]. / a = [38]°.",
+  "d00079cee2": "*Whole − part* / for each length. | a: 11 − 4 = [7] cm. / b: 8 − 2 = [6] cm."
  }
 }

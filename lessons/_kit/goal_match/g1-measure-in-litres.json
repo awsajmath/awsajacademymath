@@ -1,0 +1,232 @@
+{
+ "id": "G1_Measure_in_litres",
+ "module": "g1_measure_in_litres",
+ "gap": "The Exit told students what each line is worth. The goal is to find it, and no I Do had a line with no number.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-2"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"Read the volume.\", svg=B(25, maxv=30, n=6, labels=[2, 4, 6]), work=AN(LINE(), \"5\", \"25\"), a=\"5 L; 25 L\")",
+   "g": {
+    "intro": "In this problem we find what each line is worth. Then we read the volume.",
+    "teach": "From 0 to 10 is 2 lines. 5 and 5 make 10, so each line is 5 L. The water is 1 line above 20: 25 L.",
+    "how": [
+     "Count the lines from 0 to 10: 2 lines.",
+     "5 + 5 = 10. Each line is 5 L.",
+     "Start at 20. Count on 1 line: 25.",
+     "Write 5 L and 25 L."
+    ],
+    "say": "2 lines make 10. / Each line is [5] L. | I start at *20*. / The volume is [25] L.",
+    "tier": "Give the first step: each line is 5 L. The student reads the volume.",
+    "watch": "Writing 21 L (counts the line as 1). Response: “What is each line worth?”",
+    "concrete": [
+     "Make a tower of 10 cubes. It is 10 L.",
+     "Split it into 2 equal parts: 5 and 5.",
+     "1 line is 5 L. Count in 5s to the water."
+    ],
+    "visual": [
+     "Write the missing numbers by the lines: 5, 15, 25.",
+     "Point to the top of the water. Read 25."
+    ],
+    "words": "How many lines from 0 to 10? What is each line worth?",
+    "best": [
+     {
+      "k": "jug",
+      "value": 25,
+      "max": 30,
+      "step": 5,
+      "minor": 1,
+      "unit": "l"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 30,
+      "step": 5,
+      "labels": [
+       0,
+       10,
+       20,
+       30
+      ],
+      "marks": [
+       {
+        "at": 25,
+        "show": "?",
+        "answer": 25
+       }
+      ]
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "ask": [
+       5
+      ],
+      "answer": 25
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today on your own.",
+    "ask": "What is each line worth? Is a bath a lot of water?",
+    "right": "1: Line = 5 L, volume = 25 L · 2: liters",
+    "mistake": "Writes 21 L: counts the line above 20 as 1."
+   },
+   "steps": {
+    "goal": "We find: what each line is worth, then the volume.",
+    "steps": [
+     "Look from 0 to 10 L. There are 2 steps.",
+     "2 equal steps make 10. 5 + 5 = 10. Each line is 5 L.",
+     "Find the top of the water. It is 1 line above 20 L.",
+     "So 20 + 5 = 25. The volume is 25 L."
+    ],
+    "why": "The 2 equal steps share 10 L.",
+    "say": [
+     "5 and 5 make 10.",
+     "Each line is 5 L.",
+     "20 and 5 more is 25.",
+     "The volume is 25 L."
+    ],
+    "answer": "Line = 5 L. The volume is 25 L.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M190,322 Q225,301 190,282",
+        "r"
+       ],
+       [
+        "path",
+        "M190,276 Q225,255 190,236",
+        "r"
+       ],
+       [
+        "t",
+        232,
+        304,
+        "1",
+        "r",
+        28
+       ],
+       [
+        "t",
+        232,
+        258,
+        "2",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M190,322 Q225,301 190,282",
+        "r"
+       ],
+       [
+        "path",
+        "M190,276 Q225,255 190,236",
+        "r"
+       ],
+       [
+        "t",
+        236,
+        304,
+        "5",
+        "r",
+        28
+       ],
+       [
+        "t",
+        236,
+        258,
+        "5",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        146,
+        95.7,
+        300,
+        95.7,
+        "r"
+       ],
+       [
+        "ring",
+        40,
+        119,
+        100,
+        44,
+        "b"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         40,
+         119,
+         100,
+         44,
+         "b"
+        ],
+        [
+         "path",
+         "M190,139 Q225,118 190,99",
+         "r"
+        ],
+        [
+         "t",
+         240,
+         120,
+         "+5",
+         "r",
+         28
+        ]
+       ],
+       "h": 250
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "20 + 5 = {b:25} L",
+         40
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Line = 5 L, volume = 25 L: finds what each line is worth.",
+   "materials": "1 measuring pitcher, 10 cubes",
+   "pick": [
+    0
+   ]
+  }
+ }
+}

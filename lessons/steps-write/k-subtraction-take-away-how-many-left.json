@@ -138,22 +138,20 @@
  "wedo-3": {
   "goal": "We find: how many cookies are left.",
   "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 7, 3 and 2.",
-   "Draw a Take away bar. The whole is 7. 3 and 2 go away. The part that is left is the ? box.",
-   "Step 1: add the 2 parts that go away: 3 + 2 = 5.",
-   "Step 2: take 5 from 7.",
-   "So 7 − 5 = 2. 2 cookies are left."
+   "First there are 9 cookies.",
+   "Ebtisam eats 3. Cross out 3.",
+   "Count the cookies left: 1, 2, 3, 4, 5, 6.",
+   "So 9 − 3 = 6. 6 cookies are left."
   ],
-  "why": "The parts that go away make one part. We take it from the whole.",
+  "why": "The crossed out cookies are gone. We count only the ones that stay.",
   "say": [
-   "Step 1: 3 + 2 = 5.",
-   "Step 2: 7 − 5 = 2.",
-   "2 cookies are left."
+   "Start with 9.",
+   "Take away 3.",
+   "9 − 3 = 6."
   ],
-  "answer": "7 − 5 = 2. 2 cookies are left.",
-  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["3 + 2 = 5"]}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[5, "5", "y"], [2, "2", "g"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 5 = 2"]}]],
-  "seePics": [{"k": "gk", "p": ["t", "Find how many cookies are left.", "k", 26]}, {"k": "story", "nums": ["7", "3", "2"], "q": "Find how many cookies are left."}, {"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"], [2, "?", "o", "d"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["3 + 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[5, "Step 1", "y"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − _ = ?"]}], [{"k": "bar", "rows": [{"parts": [[3, "3", "r"], [2, "2", "b"], [2, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["3 + 2 = ?", "7 − _ = ?"]}]]
+  "answer": "9 − 3 = 6. 6 cookies are left.",
+  "keep": [{"k": "gk", "p": [["tf", 9, 0], ["eq", "9", 38]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3", 38]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 38]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = {b:6}", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: the subtraction for 9 counters with 4 taken away.",

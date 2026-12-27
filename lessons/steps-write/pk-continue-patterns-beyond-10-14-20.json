@@ -294,30 +294,24 @@
   }
  },
  "exit-0": {
-  "boxes": ["13", "12"],
   "goal": "We find: the missing tower.",
   "steps": [
-   "Point and say: 11, 12.",
-   "Step 1 more. What comes after 12?",
-   "So tower 13 is missing."
+   "Point and say: 15, 16.",
+   "Step 1 more. What comes after 16?",
+   "So tower 17 is missing."
   ],
   "why": "Each tower has 1 more cube.",
   "say": [
-   "12, 13, 14.",
-   "13 comes after 12.",
-   "13 comes before 14."
+   "16, 17, 18.",
+   "17 comes after 16."
   ],
-  "answer": "Tower 13 is missing. 13 comes after 12 and before 14.",
-  "pic": {
-   "fp": "13t804d",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 536, 404]},
-    {"k": "own", "crop": [-4, -4, 536, 404], "marks": [["path", "M148 366Q206.0 402 264 366M255.0 366.0L264 366L260.0 374.0", "o"], ["ring", 118, 310, 60, 54.4]]},
-    {"k": "own", "crop": [-4, -4, 536, 404], "marks": [["fill", 239, 47, 50, 254, "w"], ["paint", "M240 284h48v20h-48Z", "y", 1], ["paint", "M240 264h48v20h-48Z", "y", 1], ["paint", "M240 244h48v20h-48Z", "y", 1], ["paint", "M240 224h48v20h-48Z", "y", 1], ["paint", "M240 204h48v20h-48Z", "y", 1], ["paint", "M240 184h48v20h-48Z", "y", 1], ["paint", "M240 164h48v20h-48Z", "y", 1], ["paint", "M240 144h48v20h-48Z", "y", 1], ["paint", "M240 124h48v20h-48Z", "y", 1], ["paint", "M240 104h48v20h-48Z", "y", 1], ["paint", "M240 84h48v20h-48Z", "b", 1], ["paint", "M240 64h48v20h-48Z", "b", 1], ["paint", "M240 44h48v20h-48Z", "b", 1], ["fill", 239, 315, 50, 44.4, "w"], ["t", 264, 340, "13", "b", 30.1]]}
-   ]
-  }
+  "answer": "Tower 17 is missing. 17 comes after 16.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 310, 60, 60], ["ring", 118, 310, 60, 60]]}, {"k": "own", "marks": [["ring", 118, 310, 60, 60], ["path", "M150 296Q206 252 262 298M259 286L262 298L250 295", "o"]]}, {"k": "own", "marks": [["fill", 240, 318, 48, 44, "w"], ["fill", 242, 150, 44, 60, "w"], ["t", 264, 341, "17", "b", 34], ["t", 264, 180, "17", "b", 34]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "17",
+   "16"
+  ]
  },
  "wedo-1": {
   "boxes": ["15", "17"],

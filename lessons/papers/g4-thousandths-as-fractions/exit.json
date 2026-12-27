@@ -21,23 +21,24 @@
   {
    "id": "G4_Thousandths_as_fractions-exit-1",
    "n": 1,
-   "prompt": "Break apart 243/1000.",
+   "prompt": "Write the fraction. Then break it apart.",
    "kind": "text",
-   "answer_line": "243/1000 = ___ /10 + ___ /100 + ___ /1000",
-   "read_aloud": "Say: \"Break apart 243/1000.\"",
+   "answer_line": "⟦326⟧ / ⟦1000⟧ = ⟦3⟧ /10 + ⟦2⟧ /100 + ⟦6⟧ /1000",
+   "read_aloud": "Say: \"Write the fraction. Then break it apart.\" Point to the picture.",
    "ccss": "4.NF.C.6, 5.NBT.A.3",
    "source_lesson": {
     "title": "Thousandths as fractions",
     "url": "lessons/g4-thousandths-as-fractions/",
     "problem": "Exit 1"
    },
-   "answer": "2/10 + 4/100 + 3/1000",
-   "answer_full": "2/10 + 4/100 + 3/1000",
-   "work": "<p class=\"big\">243/1000 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">10</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">1000</span></span></p>",
+   "answer": "326/1000 = 3/10 + 2/100 + 6/1000",
+   "answer_full": "326/1000 = 3/10 + 2/100 + 6/1000",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 308 308\" width=\"308\" height=\"308\"><path d=\"M7.0,4V304M10.0,4V304M13.0,4V304M16.0,4V304M19.0,4V304M22.0,4V304M25.0,4V304M28.0,4V304M31.0,4V304M37.0,4V304M40.0,4V304M43.0,4V304M46.0,4V304M49.0,4V304M52.0,4V304M55.0,4V304M58.0,4V304M61.0,4V304M67.0,4V304M70.0,4V304M73.0,4V304M76.0,4V304M79.0,4V304M82.0,4V304M85.0,4V304M88.0,4V304M91.0,4V304M97.0,4V304M100.0,4V304M103.0,4V304M106.0,4V304M109.0,4V304M112.0,4V304M115.0,4V304M118.0,4V304M121.0,4V304M127.0,4V304M130.0,4V304M133.0,4V304M136.0,4V304M139.0,4V304M142.0,4V304M145.0,4V304M148.0,4V304M151.0,4V304M157.0,4V304M160.0,4V304M163.0,4V304M166.0,4V304M169.0,4V304M172.0,4V304M175.0,4V304M178.0,4V304M181.0,4V304M187.0,4V304M190.0,4V304M193.0,4V304M196.0,4V304M199.0,4V304M202.0,4V304M205.0,4V304M208.0,4V304M211.0,4V304M217.0,4V304M220.0,4V304M223.0,4V304M226.0,4V304M229.0,4V304M232.0,4V304M235.0,4V304M238.0,4V304M241.0,4V304M247.0,4V304M250.0,4V304M253.0,4V304M256.0,4V304M259.0,4V304M262.0,4V304M265.0,4V304M268.0,4V304M271.0,4V304M277.0,4V304M280.0,4V304M283.0,4V304M286.0,4V304M289.0,4V304M292.0,4V304M295.0,4V304M298.0,4V304M301.0,4V304\" stroke=\"#e1e5e8\" stroke-width=\"0.35\" fill=\"none\"/><rect x=\"4\" y=\"4\" width=\"90\" height=\"300\" fill=\"#2f7fc1\" fill-opacity=\"0.72\" data-cell=\"0\"/><rect x=\"94\" y=\"4\" width=\"30\" height=\"60\" fill=\"#2f7fc1\" fill-opacity=\"0.72\" data-cell=\"0\"/><rect x=\"94\" y=\"64\" width=\"18.0\" height=\"30\" fill=\"#2f7fc1\" fill-opacity=\"0.72\" data-cell=\"0\"/><path d=\"M4,34H304M4,64H304M4,94H304M4,124H304M4,154H304M4,184H304M4,214H304M4,244H304M4,274H304\" stroke=\"#222\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M34,4V304M64,4V304M94,4V304M124,4V304M154,4V304M184,4V304M214,4V304M244,4V304M274,4V304\" stroke=\"#222\" stroke-width=\"2.2\" fill=\"none\"/><rect x=\"4\" y=\"4\" width=\"300\" height=\"300\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "work": "<p class=\"big\"><span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"326\"></span></span><span class=\"fd\"><span class=\"box\" data-an=\"1000\"></span></span></span> = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"3\"></span></span><span class=\"fd\">10</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"2\"></span></span><span class=\"fd\">100</span></span> + <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"6\"></span></span><span class=\"fd\">1000</span></span></p>",
    "teacher": {
-    "introduce": "In this problem we break apart 243 thousandths.",
-    "ell": "Read the task aloud once.",
-    "tier2": "No prompting."
+    "introduce": "In this problem we read the grid. Then we break the fraction apart.",
+    "ell": "Students say: “300 + 20 + 6 = [326]. | 326 thousandths = / [3] *tenths* / + [2] hundredths / + [6] thousandths.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

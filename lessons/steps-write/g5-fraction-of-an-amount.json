@@ -129,37 +129,22 @@
   "answer": "7/10 of 490 g = 343 g."
  },
  "wedo-3": {
-  "goal": "We find: how much money Dana has now.",
+  "goal": "We find: how much Dana spends, then how much is left.",
   "steps": [
-   "1/2 of 120: 120 ÷ 2 = 60. QR 60 is left.",
-   "1/4 of the 60 that is left: 60 ÷ 4 = 15.",
-   "Take the 15 away from the 60.",
-   "So 60 − 15 = 45. Dana has QR 45 now."
+   "The whole is QR 120. It has 4 equal parts.",
+   "Find 1 part: 120 ÷ 4 = 30.",
+   "She spends 3 parts: 3 × 30 = 90.",
+   "So 120 − 90 = 30. QR 30 is left."
   ],
-  "why": "The second fraction is of what is left, not of QR 120.",
+  "why": "3 parts are spent, so 1 part of 30 is left.",
   "say": [
-   "Half of 120 is 60.",
-   "1/4 of 60 is 15.",
-   "60 − 15 = 45."
+   "1 part: 120 ÷ 4 = 30.",
+   "3 parts: QR 90.",
+   "1 part is left: QR 30."
   ],
-  "answer": "Dana has QR 45 now.",
-  "pic": {
-   "fp": "esi8fa",
-   "make": [
-    ["Take QR 120: 12 notes of QR 10.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
-    ["Dana spends 1/2. Share the notes into 2 equal groups. Move 1 group away.", {"k": "grp", "n": 2, "each": 6, "as": "txt", "t": "QR 60", "names": ["left", "spent"], "ring": [0]}],
-    ["Exchange 2 notes of QR 10 for 4 notes of QR 5. Now QR 60 makes 4 equal groups.", {"k": "grp", "n": 4, "each": 0, "as": "txt", "t": "10 + 5", "names": "1/4"}],
-    ["Dana spends 1 of the 4 groups. Count the money that is left.", {"+": 1, "names": ["left", "left", "left", "spent"], "ring": [0, 1, 2]}]
-   ],
-   "see": [
-    ["Read the story two times. Circle QR 120, 1/2 and 1/4 of what is left.", {"k": "story", "nums": ["QR 120", "1/2", "1/4"], "q": "How much does Dana have now?"}],
-    ["Draw a bar for QR 120. Cut it in 2 equal parts. Cross out the half Dana spends.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]], "under": [[0, 0, "left"], [1, 1, "spent"]]}]}],
-    ["Draw a new bar for the QR 60 left. Cut it into 4 equal parts: 60 ÷ 4 = 15.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"]}]}],
-    ["Dana spends 1/4 of the new bar. Cross out 1 part.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"], "gone": 1}]}],
-    ["So write how much money is in the 3 parts that are left.", {"k": "bar", "rows": [{"top": "QR 120", "parts": [[60, "60", "o"], [60, "60", "o", "x"]]}, {"n": [4, 15, "15", "g"], "gone": 1, "under": [[0, 2, "?"]]}]}]
-   ]
-  },
-  "fill": ["45"]
+  "answer": "She spends QR 90. QR 30 is left.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "QR 120"}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "30", "b"], [1, "30", "b"], [1, "30", "b"], [1, "30", "b"]], "top": "QR 120"}]}, {"k": "eq", "rows": ["120 ÷ 4 = 30"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "30", "o"], [1, "30", "o"], [1, "30", "o"], [1, "30", "w"]], "top": "QR 120", "under": [[0, 2, "spends 90"]]}]}, {"k": "eq", "rows": ["3 × 30 = 90"]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "30", "o"], [1, "30", "o"], [1, "30", "o"], [1, "30", "g"]], "top": "QR 120", "under": [[0, 2, "spends 90"], [3, 3, "left"]]}]}, {"k": "eq", "rows": ["120 − 90 = 30"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: 1/4 of 28.",

@@ -147,20 +147,20 @@
   },
   {
    "n": 17,
-   "say": "The 8 moves one place to the left.",
-   "ask": "How many times 800 is 8,000?",
+   "say": "One tenth: one place to the right.",
+   "ask": "Where does the 4 move?",
    "look_for": {
-    "right": "10",
-    "mistake": "Writes 100: counts 2 places."
+    "right": "400",
+    "mistake": "Writes 40: moves the 4 two places."
    }
   },
   {
    "n": 18,
-   "say": "The 7 moves one place to the left.",
-   "ask": "How many times 7 is 70?",
+   "say": "10 times moves the 8 one place to the left.",
+   "ask": "What is 10 times 80?",
    "look_for": {
-    "right": "10",
-    "mistake": "Writes 100: counts 2 places."
+    "right": "800",
+    "mistake": "Writes 8,000: moves 2 places."
    }
   },
   {
@@ -177,26 +177,26 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How many times 60 is 600?",
    "look_for": {
-    "right": "1: 10 (600 = 10 × 60) · 2: 10 (8,000 = 10 × 800) · 3: 10 (70 = 10 × 7) · 4: The 4 in 2,418 is worth 10 times the 4 in 3,142 · The 4 in 4,175 is worth 10 times the 4 in 1,436. Check: the first 4 is 1 place to the left.",
+    "right": "1: 10 (600 = 10 × 60) · 2: 400 · 3: 800 · 4: The 4 in 2,418 is worth 10 times the 4 in 3,142 · The 4 in 4,175 is worth 10 times the 4 in 1,436. Check: the first 4 is 1 place to the left.",
     "mistake": "Writes 100: counts 2 places."
    }
   },
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "900 is how many times 90?",
+   "ask": "900 is how many times 90? How do you know?",
    "look_for": {
-    "right": "10 times · 50",
+    "right": "1 place · 10 times · 50",
     "mistake": "Writes 5 for 500 ÷ 10: moves the digit 2 places."
    }
   },
   {
    "n": 22,
-   "say": "10 times moves the 8 one place to the left.",
-   "ask": "What is 10 times 80?",
+   "say": "The 7 moves one place to the left.",
+   "ask": "How many times 7 is 70?",
    "look_for": {
-    "right": "800",
-    "mistake": "Writes 8,000: moves 2 places."
+    "right": "10",
+    "mistake": "Writes 100: counts 2 places."
    }
   },
   {

@@ -110,22 +110,22 @@
   "answer": "640 km ≈ 400 miles."
  },
  "exit-0": {
-  "goal": "We find: 20 miles ≈ ? km.",
+  "goal": "We find: 35 miles ≈ ? km.",
   "steps": [
    "Use the fact: 5 miles ≈ 8 km.",
-   "20 miles is 4 times 5 miles.",
+   "35 miles is 7 times 5 miles.",
    "Do the same to 8 km.",
-   "So 20 miles ≈ 8 × 4 = 32 km."
+   "So 35 miles ≈ 8 × 7 = 56 km."
   ],
-  "why": "Both sides change by the same factor: × 4.",
+  "why": "Both sides change by the same factor: × 7.",
   "say": [
    "5 miles ≈ 8 km.",
    "Do the same to both.",
-   "20 miles ≈ 32 km."
+   "35 miles ≈ 56 km."
   ],
-  "answer": "20 miles ≈ 32 km.",
-  "note": "The Exit key is empty; the answer is worked out from the guide.",
-  "keep": [-1, -1, -1, -1]
+  "answer": "35 miles ≈ 56 km.",
+  "keep": [{"k": "bar", "rows": [{"lab": "miles", "parts": [[1, "5", "b"]]}, {"lab": "km", "parts": [[1, "8", "y"]]}]}, [{"k": "bar", "rows": [{"lab": "miles", "parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"]]}, {"lab": "km", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "eq", "rows": ["7 × 5 = 35 miles"], "size": 36}], [{"k": "bar", "rows": [{"lab": "miles", "parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"]]}, {"lab": "km", "parts": [[1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"]]}]}, {"k": "eq", "rows": ["7 groups of 8 km"], "size": 36}], [{"k": "bar", "rows": [{"lab": "miles", "parts": [[1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"], [1, "5", "b"]]}, {"lab": "km", "parts": [[1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"], [1, "8", "y"]]}]}, {"k": "gk", "p": [["eq", "8 × 7 = {b:56} km", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: 72 km ≈ ? miles.",

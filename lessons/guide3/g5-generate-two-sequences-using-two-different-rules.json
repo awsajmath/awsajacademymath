@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "How many times the Add 4 term is each Add 8 term?",
+   "ask": "How many times the Add 2 term is each Add 8 term?",
    "look_for": {
-    "right": "1: 0, 4, 8, 12 · 0, 8, 16, 24 · 2: 2 times",
-    "mistake": "Says 4 more for 2: checks only column 2 (4 and 8), not every column."
+    "right": "1: 0, 2, 4, 6 · 0, 8, 16, 24 · 2: 4 times",
+    "mistake": "Says 6 more for 2: checks only 2 and 8, not every column."
    }
   },
   {

@@ -48,23 +48,22 @@
   "answer": "52 − 18 = 34."
  },
  "exit-0": {
-  "asks": {"n": 5, "3": "How high does the Pear bar go?"},
-  "goal": "We find: how tall to draw the Pear bar.",
+  "asks": {"n": 4, "2": "How high does the Fish bar go?"},
+  "goal": "We find: how tall to draw each bar.",
   "steps": [
-   "Find Pear along the bottom.",
-   "The scale goes up in 1s.",
-   "Find 5 on the scale.",
-   "Go across from 5 to the Pear bar. The top of the bar goes there.",
-   "So draw the Pear bar from 0 up to 5."
+   "Read the table: Cat 7, Fish 3 and Bird 5.",
+   "Cat: find 7 on the scale. Draw the bar up to 7.",
+   "Fish: find 3 on the scale. Draw the bar up to 3.",
+   "So draw the last bar: Bird goes up to 5."
   ],
-  "why": "The top of the bar meets the number on the scale.",
+  "why": "Each row of the table gives the height of 1 bar.",
   "say": [
-   "I find 5 on the scale.",
-   "The Pear bar reaches 5."
+   "Each row is 1 bar.",
+   "Cat 7, Fish 3, Bird 5."
   ],
-  "answer": "The Pear bar goes from 0 up to 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 262.0, 248.0, 72, 34]]}, {"k": "own", "marks": [["ring", 38, 6, 30, 246]]}, {"k": "own", "marks": [["ring", 37.0, 39.0, 30, 32]]}, {"k": "own", "marks": [["arrow", 72, 54.7, 244, 54.7, "r"], ["line", 250, 54.7, 350, 54.7, "b"]]}, {"k": "own", "marks": [["fill", 246, 54.7, 104, 183.3, "b"], ["path", "M246,238 V54.7 H350 V238 Z", "b"]]}]
+  "answer": "Bars to 7, 3 and 5: Cat 7, Fish 3 and Bird 5.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 51, 260, 52, "r"], ["ring", 2, 101, 260, 52, "r"], ["ring", 2, 151, 260, 52, "r"]]}, {"k": "own", "marks": [["ring", 2, 51, 260, 52, "r"], ["fill", 390, 48, 80, 210, "b"], ["path", "M390,258 V48 H470 V258 Z", "b"]]}, {"k": "own", "marks": [["ring", 2, 101, 260, 52, "r"], ["fill", 390, 48, 80, 210, "b"], ["path", "M390,258 V48 H470 V258 Z", "b"], ["fill", 496, 168, 80, 90, "b"], ["path", "M496,258 V168 H576 V258 Z", "b"]]}, {"k": "own", "marks": [["ring", 2, 151, 260, 52, "r"], ["fill", 390, 48, 80, 210, "b"], ["path", "M390,258 V48 H470 V258 Z", "b"], ["fill", 496, 168, 80, 90, "b"], ["path", "M496,258 V168 H576 V258 Z", "b"], ["fill", 602, 108, 80, 150, "b"], ["path", "M602,258 V108 H682 V258 Z", "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "asks": {"n": 5, "3": "Where does the top of the Green bar go?"},
@@ -261,21 +260,20 @@
   "answer": "Red is 5."
  },
  "youdo-2": {
-  "asks": {"n": 4, "3": "What number is across from the top of the bar?"},
-  "goal": "We find: how many children chose Dog.",
+  "goal": "We find: how many children chose Rabbit.",
   "steps": [
-   "Find the Dog bar.",
+   "Find the Rabbit bar.",
    "The scale goes up in 1s.",
    "Look across from the top of the bar to the scale. Read the number.",
-   "So 7 children chose Dog."
+   "So 7 children chose Rabbit."
   ],
   "why": "The scale number across from the bar top tells how many.",
   "say": [
    "The scale goes up in 1s.",
    "I read across from the top.",
-   "7 children chose Dog."
+   "7 children chose Rabbit."
   ],
-  "answer": "7 children chose Dog."
+  "answer": "7 children chose Rabbit."
  },
  "pre-1": {
   "asks": {"n": 6, "1": "The gate is 5. What do we say for the next mark?"},

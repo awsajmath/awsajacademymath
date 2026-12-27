@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Work alone, then check how you feel.",
-   "ask": "Where does Aisha face now?",
+   "ask": "How big is the turn? Which way does it go?",
    "look_for": {
-    "right": "E",
-    "mistake": "Writes W: turns counterclockwise."
+    "right": "b) quarter turn counterclockwise",
+    "mistake": "Circles a) quarter turn clockwise: does not check the way clock hands go."
    }
   },
   {

@@ -61,19 +61,22 @@
   "answer": "3 feet = 36 inches."
  },
  "ido-1": {
-  "goal": "We find: 6 yards = ? feet.",
+  "goal": "We find: 6 yards and 3 miles in feet.",
   "steps": [
-   "1 yard = 3 feet.",
-   "Yards to feet is big to small, so multiply.",
-   "So 6 yards = 6 × 3 = 18 feet."
+   "1 yard = 3 feet. Yards to feet is big to small, so multiply.",
+   "6 × 3 = 18. So 6 yards = 18 feet.",
+   "1 mile = 5,280 feet. Miles to feet is big to small, so multiply again.",
+   "So 3 × 5,280 = 15,840. 3 miles = 15,840 feet."
   ],
-  "why": "Each yard is 3 feet. Check: 18 ÷ 3 = 6.",
+  "why": "Feet are the smaller unit, so we need more of them.",
   "say": [
-   "1 yard = 3 feet.",
    "Big to small: multiply.",
-   "6 yards = 18 feet."
+   "6 yards = 18 feet.",
+   "3 miles = 15,840 feet."
   ],
-  "answer": "6 yards = 18 feet."
+  "answer": "6 yards = 18 feet. 3 miles = 15,840 feet.",
+  "keep": [{"k": "bar", "rows": [{"lab": "", "n": [6, 3, "3", "b"], "top": "6 yards", "under": [[0, 5, "? feet"]]}]}, {"k": "bar", "rows": [{"lab": "", "n": [6, 3, "3", "b"], "top": "6 yards", "under": [[0, 5, "18 feet"]]}]}, {"k": "bar", "rows": [{"lab": "", "n": [3, 1, "5,280", "y"], "top": "3 miles", "under": [[0, 2, "? feet"]]}]}, [{"k": "bar", "rows": [{"lab": "", "n": [3, 1, "5,280", "y"], "top": "3 miles", "under": [[0, 2, "15,840 feet"]]}]}, {"k": "gk", "p": [["eq", "6 yards = {b:18} feet", 34], ["eq", "3 miles = {b:15,840} feet", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
   "goal": "We find: 48 inches = ? feet.",

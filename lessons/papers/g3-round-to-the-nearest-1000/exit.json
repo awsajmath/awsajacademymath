@@ -43,23 +43,23 @@
   {
    "id": "G3_Round_to_the_nearest_1000-exit-2",
    "n": 2,
-   "prompt": "Round 2,904 to the nearest 10, 100 and 1,000.",
+   "prompt": "Round each number to the nearest 1,000.",
    "kind": "text",
-   "answer_line": "10: ___\n100: ___\n1,000: ___",
-   "read_aloud": "Say: \"Round 2,904 to the nearest 10, 100 and 1,000.\"",
+   "answer_line": "8,500 → ⟦9,000⟧\n2,904 → ⟦3,000⟧",
+   "read_aloud": "Say: \"Round each number to the nearest 1,000.\"",
    "ccss": "3.NBT.A.1, 4.NBT.A.3",
    "source_lesson": {
     "title": "Round to the nearest 1,000",
     "url": "lessons/g3-round-to-the-nearest-1000/",
     "problem": "Exit 2"
    },
-   "answer": "2,900 · 2,900 · 3,000",
-   "answer_full": "2,900 · 2,900 · 3,000",
-   "work": "<p class=\"frame\">10: <span class=\"box\"></span></p><p class=\"frame\">100: <span class=\"box\"></span></p><p class=\"frame\">1,000: <span class=\"box\"></span></p>",
+   "answer": "9,000 · 3,000",
+   "answer_full": "9,000 · 3,000",
+   "work": "<p class=\"frame\">8,500 → <span class=\"box\" data-an=\"9,000\"></span></p><p class=\"frame\">2,904 → <span class=\"box\" data-an=\"3,000\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we round 2,904 three ways.",
-    "ell": "Point to 10, 100 and 1,000.",
-    "tier2": "Allow a place value chart."
+    "introduce": "In this problem we round 2 numbers to the nearest 1,000.",
+    "ell": "Students say: “I check the *hundreds digit*. / 5 or more goes up. | 8,500 rounds to [9,000]. / 2,904 rounds to [3,000].”",
+    "tier2": "Write the 2 thousands first: 8,000 and 9,000. Then find halfway."
    }
   }
  ]

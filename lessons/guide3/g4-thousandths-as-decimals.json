@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Add the parts to check they make 0.137.",
-   "ask": "What is the missing part?",
+   "say": "We write one digit in each column.",
+   "ask": "Which column is empty?",
    "look_for": {
-    "right": "0.017",
-    "mistake": "Writes 0.007: the parts make 0.127."
+    "right": "4.063",
+    "mistake": "Writes 4.63: leaves out the 0 tenths."
    }
   },
   {

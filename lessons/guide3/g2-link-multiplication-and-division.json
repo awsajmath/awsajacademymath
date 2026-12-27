@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Each counter is a ten, so 3 × 4 tens = 12 tens.",
-   "ask": "What is 3 × 40?",
+   "say": "I know 3 × 4 = 12. I use it to find the tens facts.",
+   "ask": "What is each counter worth?",
    "look_for": {
     "right": "120; 40",
-    "mistake": "Writing 12, not 120."
+    "mistake": "Writes 12: forgets each counter is 10."
    }
   },
   {
@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Use 24 ÷ 8 to check what Amal says.",
-   "ask": "Is Amal right?",
+   "say": "Talk to your partner. Is it 4 ones or 4 tens?",
+   "ask": "What is 160 in tens?",
    "look_for": {
-    "right": "False. 24 ÷ 8 = 3, so 240 ÷ 80 = 3.",
-    "mistake": "Circles True: adds a zero to 3 because both numbers end in 0."
+    "right": "False. 16 ÷ 4 = 4, so 160 ÷ 4 = 40.",
+    "mistake": "Circles True: forgets 160 is 16 tens."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is 80 ÷ 2?",
+   "ask": "How does 2 × 7 = 14 help you?",
    "look_for": {
-    "right": "1: 40; 20 · 2: False. 120 ÷ 4 = 30.",
-    "mistake": "1: writes 4 and 2: forgets 80 is 8 tens."
+    "right": "1: 140; 7 · 2: False. 120 ÷ 4 = 30.",
+    "mistake": "1: writes 14 for 2 × 70: forgets 70 is 7 tens."
    }
   },
   {

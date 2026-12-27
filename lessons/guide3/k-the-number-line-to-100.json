@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's count from 0 to 50 on this line.",
-   "ask": "What numbers are missing?",
+   "say": "I count in 10s. Then I look for 72.",
+   "ask": "Is 72 left or right of the middle?",
    "look_for": {
-    "right": "10, 20, 30, 40. It goes up in 10s.",
-    "mistake": "Writes 1, 2, 3, 4: counts in 1s, not 10s."
+    "right": "10, 30, 60. 72 is at C.",
+    "mistake": "Circles B: does not look at 50 first."
    }
   },
   {

@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 9 × 8?",
+   "ask": "How many rows? How many in each row?",
    "look_for": {
-    "right": "1: 30 square units · 2: 9 × 8 = 72 square feet",
-    "mistake": "Writes 17 for the rug: adds 9 + 8."
+    "right": "1: 30 square units · 2: 6 × 8 = 48 square m",
+    "mistake": "Writes 14 for the room: adds 6 + 8."
    }
   },
   {

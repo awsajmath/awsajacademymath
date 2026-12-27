@@ -1,0 +1,208 @@
+{
+ "id": "PK_Double_to_8_find_a_double",
+ "module": "pk_double_to_8_find_a_double",
+ "gap": "The Exit uses dominoes, but no I Do showed one. Now I Do 2 finds the double on 2 dominoes.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, a=\"the 3 and 3 domino (on the left)\")",
+   "g": {
+    "intro": "In this problem we point to the double.",
+    "teach": "A double has the same number on both sides.",
+    "how": [
+     "Count each side of each domino.",
+     "3 and 3: the same. That is a double.",
+     "2 and 4: not the same."
+    ],
+    "say": "A *double* has / the same on both sides. | [3 and 3] / is the double.",
+    "tier": "Show 1 and 1, then 1 and 2. Which is the same?",
+    "watch": "Pointing to 2 and 4 (also 6 dots). Response: “Look at both sides. Are they the same?”",
+    "concrete": [
+     "Put counters on each domino.",
+     "Match the 2 sides, 1 to 1.",
+     "None left over: a double."
+    ],
+    "visual": [
+     "Count each side.",
+     "Point to the domino with 3 and 3."
+    ],
+    "words": "Which one has the same on both sides?",
+    "best": [
+     {
+      "k": "dotcards",
+      "n": 6,
+      "layout": "domino",
+      "parts": [
+       3,
+       3
+      ]
+     },
+     {
+      "k": "dotcards",
+      "n": 6,
+      "layout": "domino",
+      "parts": [
+       2,
+       4
+      ]
+     },
+     {
+      "k": "matchline",
+      "a": 3,
+      "b": 3,
+      "kind_a": "finger",
+      "kind_b": "finger"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Point to the double.",
+    "ask": "Which one is the double?",
+    "right": "The 3 and 3 domino.",
+    "mistake": "Points to 2 and 4: also 6, but not a double."
+   },
+   "steps": {
+    "goal": "We find: the double.",
+    "steps": [
+     "Look at the 2 cards with dots.",
+     "How many on each side? Same or not?",
+     "So 3 and 3 is the double. Point to it."
+    ],
+    "why": "A double has the same number on both sides.",
+    "say": [
+     "3 and 3 are the same.",
+     "2 and 4 are not.",
+     "3 and 3 is a double."
+    ],
+    "answer": "3 and 3 is the double. It is the card on the left.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [],
+      "crop": [
+       -8,
+       -9,
+       532,
+       174
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        59,
+        138,
+        "3",
+        "k",
+        34
+       ],
+       [
+        "t",
+        169,
+        138,
+        "3",
+        "k",
+        34
+       ],
+       [
+        "t",
+        347,
+        138,
+        "2",
+        "k",
+        34
+       ],
+       [
+        "t",
+        457,
+        138,
+        "4",
+        "k",
+        34
+       ]
+      ],
+      "crop": [
+       -8,
+       -9,
+       532,
+       174
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        59,
+        138,
+        "3",
+        "b",
+        34
+       ],
+       [
+        "t",
+        169,
+        138,
+        "3",
+        "b",
+        34
+       ],
+       [
+        "ring",
+        -4,
+        -5,
+        236,
+        166,
+        "b"
+       ]
+      ],
+      "crop": [
+       -8,
+       -9,
+       532,
+       174
+      ]
+     }
+    ]
+   },
+   "materials": "12 counters",
+   "draw": [
+    [
+     "t",
+     59,
+     138,
+     "3",
+     "r",
+     34
+    ],
+    [
+     "t",
+     169,
+     138,
+     "3",
+     "r",
+     34
+    ],
+    [
+     "ring",
+     -4,
+     -5,
+     236,
+     166,
+     "r"
+    ]
+   ],
+   "line": "Points to 3 and 3: both sides are the same."
+  }
+ }
+}

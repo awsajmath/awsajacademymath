@@ -43,23 +43,24 @@
   {
    "id": "G5_Add_and_subtract_integers-exit-2",
    "n": 2,
-   "prompt": "Find 625,300 − 199,999. Circle the quick way.",
-   "kind": "text",
-   "answer_line": "a) − 200,000, then + 1 b) − 200,000, then − 1 c) − 100,000, then + 1\nThe answer is ___ .",
-   "read_aloud": "Say: \"Find 625,300 − 199,999. Circle the quick way.\"",
+   "prompt": "",
+   "kind": "number",
+   "answer_line": "81,342 − 36,518 = ⟦44,824⟧",
+   "read_aloud": "Say: \"\"",
    "ccss": "4.NBT.B.4",
    "source_lesson": {
     "title": "Add and subtract integers",
     "url": "lessons/g5-add-and-subtract-integers/",
     "problem": "Exit 2"
    },
-   "answer": "a) − 200,000, then + 1. 425,301.",
-   "answer_full": "a) − 200,000, then + 1. 425,301.",
-   "work": "<p class=\"choices\"><span class=\"ch\">a) − 200,000, then + 1</span><span class=\"ch\">b) − 200,000, then − 1</span><span class=\"ch\">c) − 100,000, then + 1</span></p><p class=\"frame\">The answer is <span class=\"box\" data-aw=\"7\"></span>.</p>",
+   "answer": "44,824",
+   "answer_full": "44,824",
+   "work": "<p class=\"frame\">81,342 − 36,518 = <span class=\"box\" data-an=\"44,824\"></span></p>",
+   "boxes": 5,
    "teacher": {
-    "introduce": "In this problem we choose a method.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we subtract in columns.",
+    "ell": "Students say: “Ones under ones. / Not enough? I *exchange*. | 81,342 − 36,518 / = [44,824].”",
+    "tier2": "Smaller: 42 − 18 first (1 exchange)."
    }
   }
  ]

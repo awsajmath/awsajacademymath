@@ -1,0 +1,214 @@
+{
+ "id": "G5_Compare_digit_values",
+ "module": "g5_compare_digit_values",
+ "gap": "The goal is 10 times as much. The Exit asks only 1/10, with 1 choice, and no You Do practices 1/10.",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-6"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Look at the 8 in 157.82. Write the letter of the number.\", work=AN(frame(\"A: 82.4 &nbsp; B: 3.08 &nbsp; C: 618.5 &nbsp; D: 0.8\") + frame(f\"8 worth 10 times as much: {BOX}\") + frame(f\"8 worth 1/10 as much: {BOX}\"), \"C\", \"B\"), a=\"10 times: C (8 is 10 times 0.8); 1/10: B (0.08 is 1/10 of 0.8)\")",
+   "g": {
+    "intro": "In this problem we find an 8 worth 10 times as much, and an 8 worth 1/10 as much.",
+    "teach": "The 8 in 157.82 is worth 0.8. 1 place left is 10 times: 8. 1 place right is 1/10: 0.08.",
+    "how": [
+     "The 8 in 157.82 is in the tenths: 0.8.",
+     "10 times 0.8 is 8: the ones. 618.5 has 8 ones: C.",
+     "1/10 of 0.8 is 0.08: the hundredths. 3.08: B."
+    ],
+    "say": "This 8 is worth [0.8]. / 1 place left is *10 times*: [8]. | 1 place right is *1 tenth*: [0.08]. / I write [C] and [B].",
+    "tier": "Write the value of the 8 in each number first.",
+    "watch": "Writing A for 10 times (its 8 is worth 80). Response: “How many places left did we move?”",
+    "concrete": [
+     "Put an 8 card in the tenths of a place value chart: 0.8.",
+     "Move it 1 place left: 8 ones. That is 10 times as much.",
+     "Move it 1 place right from the tenths: 0.08. That is 1/10 as much."
+    ],
+    "visual": [
+     "Write the 4 numbers in a place value chart.",
+     "Ring the 8 in each number.",
+     "Draw an arrow left for 10 times and right for 1/10."
+    ],
+    "words": "What is this 8 worth? 1 place left is 10 times. 1 place right is 1/10.",
+    "best": [
+     {
+      "k": "pvchart",
+      "digits": "157.82",
+      "cols": [
+       "H",
+       "T",
+       "O",
+       "t",
+       "h"
+      ]
+     },
+     {
+      "k": "arrowcards",
+      "n": 157.82,
+      "split": true
+     },
+     {
+      "k": "numberline",
+      "from": 157.8,
+      "to": 157.9,
+      "step": 0.01,
+      "decimals": 2,
+      "labels": "ends",
+      "marks": [
+       157.82
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own, then check how you feel.",
+    "ask": "What is the 8 in 157.82 worth?",
+    "right": "10 times: C · 1/10: B",
+    "mistake": "Writes B for 10 times and C for 1/10: moves the wrong way."
+   },
+   "steps": {
+    "goal": "We find: an 8 worth 10 times as much, and an 8 worth 1/10 as much.",
+    "steps": [
+     "The 8 in 157.82 is in the tenths. It is worth 0.8.",
+     "10 times 0.8 is 8. We need an 8 in the ones. That is C: 618.5.",
+     "1/10 of 0.8 is 0.08. We need an 8 in the hundredths. That is B: 3.08.",
+     "So 10 times is C and 1/10 is B."
+    ],
+    "why": "Each place is 10 times the place to its right, and 1/10 of the place to its left.",
+    "say": [
+     "This 8 is worth 0.8.",
+     "1 place left: 10 times.",
+     "1 place right: 1/10."
+    ],
+    "answer": "10 times: C. 1/10: B.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "157.82"
+      ],
+      "ring": [
+       [
+        0,
+        "t"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       [
+        "A",
+        "82.4"
+       ],
+       [
+        "B",
+        "3.08"
+       ],
+       [
+        "C",
+        "618.5"
+       ],
+       [
+        "D",
+        "0.8"
+       ]
+      ],
+      "hl": [
+       "O"
+      ],
+      "ring": [
+       [
+        2,
+        "O"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       [
+        "A",
+        "82.4"
+       ],
+       [
+        "B",
+        "3.08"
+       ],
+       [
+        "C",
+        "618.5"
+       ],
+       [
+        "D",
+        "0.8"
+       ]
+      ],
+      "hl": [
+       "h"
+      ],
+      "ring": [
+       [
+        1,
+        "h"
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       [
+        "A",
+        "82.4"
+       ],
+       [
+        "B",
+        "3.08"
+       ],
+       [
+        "C",
+        "618.5"
+       ],
+       [
+        "D",
+        "0.8"
+       ]
+      ],
+      "ring": [
+       [
+        2,
+        "O"
+       ],
+       [
+        1,
+        "h"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "C",
+     "B"
+    ]
+   },
+   "line": "C and B: finds 10 times and 1/10.",
+   "materials": "1 place value chart, digit cards",
+   "show": [
+    "C",
+    "B"
+   ],
+   "pick": []
+  }
+ }
+}

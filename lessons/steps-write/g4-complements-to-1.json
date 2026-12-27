@@ -184,37 +184,22 @@
   "answer": "0.7 + 0.3 = 1."
  },
  "youdo-3": {
-  "goal": "We decide: which pairs make 1?",
+  "goal": "We find: 0.236 + ? = 1 in the bar model.",
   "steps": [
-   "0.12 + 0.88: 12 + 88 = 100 hundredths. Yes.",
-   "0.3 + 0.8: 3 + 8 = 11 tenths. No.",
-   "0.21 + 0.79: 21 + 79 = 100 hundredths. Yes.",
-   "0.45 + 0.65: 45 + 65 = 110 hundredths. No.",
-   "So circle 0.12 + 0.88 and 0.21 + 0.79."
+   "The whole is 1. One part is 0.236.",
+   "Jump to the next hundredth: 0.236 + 0.004 = 0.24.",
+   "Jump to the next tenth: 0.24 + 0.06 = 0.3.",
+   "Jump to 1: 1 − 0.3 = 0.7.",
+   "So 0.004 + 0.06 + 0.7 = 0.764, and 0.236 + 0.764 = 1."
   ],
-  "why": "Only 0.12 + 0.88 and 0.21 + 0.79 make 100 hundredths.",
+  "why": "The 3 jumps from 0.236 to 1 make the missing part.",
   "say": [
-   "Make 100 hundredths.",
-   "That is 1 whole."
+   "I jump from 0.236 to 1.",
+   "I add the 3 jumps.",
+   "0.236 and 0.764 make 1."
   ],
-  "answer": "0.12 + 0.88 and 0.21 + 0.79 make 1.",
-  "note": "The card's choice list runs together in the lesson text (\"0.12 + 0.880.3 + 0.8...\"); read with the guide and key.",
-  "pic": {
-   "fp": "1igbtes",
-   "make": [
-    ["Shade 12 squares for 0.12. Then shade 88 squares for 0.88. Is the square full?", {"k": "sq100", "n": 12, "n2": 88, "names": ["0.12 and 0.88"]}],
-    ["Shade 30 squares for 0.3. Count the empty squares. Is there room for 80?", {"k": "sq100", "n": 30, "names": ["0.3"]}],
-    ["Shade 21 squares, then 79 squares. Is the square full?", {"k": "sq100", "n": 21, "n2": 79, "names": ["0.21 and 0.79"]}],
-    ["Shade 45 squares. Count the empty squares. Is there room for 65?", {"k": "sq100", "n": 45, "names": ["0.45"]}]
-   ],
-   "see": [
-    ["0.12 + 0.88: make 2 jumps from 0. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.12, "0.12"], [0.12, 1.0, "0.88"]], "ring": [1]}],
-    ["0.3 + 0.8: 3 tenths and 8 tenths. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.3, "0.3"], [0.3, 1.1, "0.8"]], "ring": [1]}],
-    ["0.21 + 0.79: 21 hundredths and 79 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.21, "0.21"], [0.21, 1.0, "0.79"]], "ring": [1]}],
-    ["0.45 + 0.65: 45 hundredths and 65 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.45, "0.45"], [0.45, 1.1, "0.65"]], "ring": [1]}],
-    ["So circle every pair that makes 1.", {"k": "cards", "items": ["0.12 + 0.88", "0.3 + 0.8", "0.21 + 0.79", "0.45 + 0.65"], "w": 2}]
-   ]
-  }
+  "answer": "0.236 + 0.764 = 1.",
+  "pic": {"fp": "1pix2qc", "make": [["Build 0.236 with counters: 2 tenths, 3 hundredths, 6 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 6}]}], ["Add 4 thousandths. How many thousandths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "add": {"th": 4}}], ["Now there are 10. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "gone": {"th": 10}}], ["Put the new hundredth in. Add 6 hundredths. How many hundredths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "add": {"h": 6}}], ["Now there are 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "gone": {"h": 10}}], ["Now there are 3 tenths. Add tenths until you have 10. Look at all you added.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 3}]}, {"k": "tab", "head": ["", "tenths", "hundredths", "thousandths"], "rows": [["we added", "?", "6", "4"]], "first": true}]]], "see": [["The top bar is 1. The bottom bar is 0.236 and a missing part.", {"k": "own", "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}], ["Start at 0.236. Jump to the next hundredth, 0.24. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "?"]]}]], ["The jump is 0.004.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"]]}]], ["Now jump to the next tenth, 0.3. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "?"]]}]], ["The jump is 0.06.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}]], ["So find the jump from 0.3 to 1. Add the 3 jumps. Write the missing part.", [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "?"]]}]]], "w": [0, 2, 4, 5, 5], "write": [{"k": "own", "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"]]}], [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}], [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "0.7"]]}], [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"], ["t", 376.8, 127, "0.764", "b", 30]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "0.7"]]}]]}
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "The hundredths make 1 more tenth. What must the tenths make?"},
@@ -331,54 +316,22 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: 0.236 + ? = 1 in the bar model.",
+  "goal": "We decide: which pairs make 1?",
   "steps": [
-   "The whole is 1. One part is 0.236.",
-   "Jump to the next hundredth: 0.236 + 0.004 = 0.24.",
-   "Jump to the next tenth: 0.24 + 0.06 = 0.3.",
-   "Jump to 1: 1 − 0.3 = 0.7.",
-   "So 0.004 + 0.06 + 0.7 = 0.764, and 0.236 + 0.764 = 1."
+   "0.12 + 0.88: 12 + 88 = 100 hundredths. Yes.",
+   "0.3 + 0.8: 3 + 8 = 11 tenths. No.",
+   "0.21 + 0.79: 21 + 79 = 100 hundredths. Yes.",
+   "0.45 + 0.65: 45 + 65 = 110 hundredths. No.",
+   "So circle 0.12 + 0.88 and 0.21 + 0.79."
   ],
-  "why": "The 3 jumps from 0.236 to 1 make the missing part.",
+  "why": "Only 0.12 + 0.88 and 0.21 + 0.79 make 100 hundredths.",
   "say": [
-   "I jump from 0.236 to 1.",
-   "I add the 3 jumps.",
-   "0.236 and 0.764 make 1."
+   "Make 100 hundredths.",
+   "That is 1 whole."
   ],
-  "answer": "0.236 + 0.764 = 1.",
-  "pic": {
-   "fp": "1pix2qc",
-   "make": [
-    ["Build 0.236 with counters: 2 tenths, 3 hundredths, 6 thousandths.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 6}]}],
-    ["Add 4 thousandths. How many thousandths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "add": {"th": 4}}],
-    ["Now there are 10. Exchange them for 1 hundredth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 3, "th": 10}], "gone": {"th": 10}}],
-    ["Put the new hundredth in. Add 6 hundredths. How many hundredths now?", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "add": {"h": 6}}],
-    ["Now there are 10. Exchange them for 1 tenth.", {"k": "pv", "cols": "O . t h th", "cnt": [{"t": 2, "h": 10}], "gone": {"h": 10}}],
-    ["Now there are 3 tenths. Add tenths until you have 10. Look at all you added.", [{"k": "pv", "cols": "O . t h th", "cnt": [{"t": 3}]}, {"k": "tab", "head": ["", "tenths", "hundredths", "thousandths"], "rows": [["we added", "?", "6", "4"]], "first": true}]]
-   ],
-   "see": [
-    ["The top bar is 1. The bottom bar is 0.236 and a missing part.", {"k": "own", "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}],
-    ["Start at 0.236. Jump to the next hundredth, 0.24. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "?"]]}]],
-    ["The jump is 0.004.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"]]}]],
-    ["Now jump to the next tenth, 0.3. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "?"]]}]],
-    ["The jump is 0.06.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}]],
-    ["So find the jump from 0.3 to 1. Add the 3 jumps. Write the missing part.", [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "?"]]}]]
-   ],
-   "w": [
-    0,
-    2,
-    4,
-    5,
-    5
-   ],
-   "write": [
-    {"k": "own", "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]},
-    [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"]]}],
-    [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}],
-    [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "0.7"]]}],
-    [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"], ["t", 376.8, 127, "0.764", "b", 30]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "0.7"]]}]
-   ]
-  }
+  "answer": "0.12 + 0.88 and 0.21 + 0.79 make 1.",
+  "note": "The card's choice list runs together in the lesson text (\"0.12 + 0.880.3 + 0.8...\"); read with the guide and key.",
+  "pic": {"fp": "1igbtes", "make": [["Shade 12 squares for 0.12. Then shade 88 squares for 0.88. Is the square full?", {"k": "sq100", "n": 12, "n2": 88, "names": ["0.12 and 0.88"]}], ["Shade 30 squares for 0.3. Count the empty squares. Is there room for 80?", {"k": "sq100", "n": 30, "names": ["0.3"]}], ["Shade 21 squares, then 79 squares. Is the square full?", {"k": "sq100", "n": 21, "n2": 79, "names": ["0.21 and 0.79"]}], ["Shade 45 squares. Count the empty squares. Is there room for 65?", {"k": "sq100", "n": 45, "names": ["0.45"]}]], "see": [["0.12 + 0.88: make 2 jumps from 0. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.12, "0.12"], [0.12, 1.0, "0.88"]], "ring": [1]}], ["0.3 + 0.8: 3 tenths and 8 tenths. Do you land on 1?", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.3, "0.3"], [0.3, 1.1, "0.8"]], "ring": [1]}], ["0.21 + 0.79: 21 hundredths and 79 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.21, "0.21"], [0.21, 1.0, "0.79"]], "ring": [1]}], ["0.45 + 0.65: 45 hundredths and 65 hundredths.", {"k": "line", "lo": 0, "hi": 1.2, "step": 0.1, "lab": [0, 1], "jumps": [[0, 0.45, "0.45"], [0.45, 1.1, "0.65"]], "ring": [1]}], ["So circle every pair that makes 1.", {"k": "cards", "items": ["0.12 + 0.88", "0.3 + 0.8", "0.21 + 0.79", "0.45 + 0.65"], "w": 2}]]}
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "We have 0.5. How much more makes 1?"},

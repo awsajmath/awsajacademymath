@@ -1,0 +1,240 @@
+{
+ "id": "G5_Use_scale_factors",
+ "module": "g5_use_scale_factors",
+ "gap": "The goal is to enlarge and to find a scale factor. The Exit never asked for a scale factor.",
+ "new": {
+  "exit-1": {
+   "like": "wedo-1",
+   "item": "dict(wide=True, prompt=\"Rectangle A is enlarged to make rectangle B. Find the scale factor.\", svg=two_rects((\"4 cm\",\"3 cm\",64,48,\"A\",SHAPE),(\"20 cm\",\"15 cm\",320,240,\"B\",SHAPE2),fs=38), work=AN(fr(\"The scale factor is {B}\"),\"5\"), a=\"5 (4 × 5 = 20, 3 × 5 = 15)\")",
+   "g": {
+    "intro": "In this problem we find the scale factor.",
+    "teach": "A's length is 4 cm. B's length is 20 cm. 4 × 5 = 20, so the scale factor is 5. Check the width: 3 × 5 = 15.",
+    "how": [
+     "Match the lengths: 4 cm and 20 cm.",
+     "4 × ? = 20. It is × 5.",
+     "Check the widths: 3 × 5 = 15.",
+     "The scale factor is 5."
+    ],
+    "say": "The *scale factor* is / how many times as long. | 4 × [5] = 20. / 3 × [5] = 15. / The scale factor is [5].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 16 (20 − 4). Response: “How many 4s make 20?”",
+    "concrete": [
+     "Cut paper strips 4 cm and 20 cm long.",
+     "How many short strips fit along the long one? 5.",
+     "Check the width: 3 cm fits 5 times along 15 cm."
+    ],
+    "visual": [
+     "Bar model: 20 split into parts of 4: 5 parts.",
+     "Write 4 × ? = 20."
+    ],
+    "words": "How many times as long? That is the scale factor.",
+    "best": [
+     {
+      "k": "ruletable",
+      "rule": "× 5",
+      "inputs": [
+       4,
+       3
+      ],
+      "outputs": [
+       20,
+       15
+      ],
+      "hideRule": true
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 4,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        4,
+        "1"
+       ],
+       [
+        4,
+        8,
+        "2"
+       ],
+       [
+        8,
+        12,
+        "3"
+       ],
+       [
+        12,
+        16,
+        "4"
+       ],
+       [
+        16,
+        20,
+        "5"
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "group",
+      "total": 20,
+      "each": 4,
+      "groups": "?",
+      "answer": 5
+     }
+    ]
+   },
+   "g3": {
+    "ask": "How many times as long is B?",
+    "right": "1: 20 cm by 12 cm · 2: 5",
+    "mistake": "Writes 16 for 2: does 20 − 4 to find how much longer."
+   },
+   "steps": {
+    "goal": "We find: the scale factor from A to B.",
+    "steps": [
+     "Match the sides. Length: 4 cm and 20 cm. Width: 3 cm and 15 cm.",
+     "Length: 4 × ? = 20. How many 4s make 20?",
+     "4 × 5 = 20. Check the width: 3 × 5 = 15. The same.",
+     "So the scale factor is 5."
+    ],
+    "why": "The scale factor tells how many times as long every side is.",
+    "say": [
+     "Match the sides.",
+     "4 times 5 is 20.",
+     "The scale factor is 5."
+    ],
+    "answer": "The scale factor is 5.",
+    "keep": [
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "length",
+         "4 cm",
+         "20 cm"
+        ],
+        [
+         "width",
+         "3 cm",
+         "15 cm"
+        ]
+       ],
+       "first": true,
+       "side": [],
+       "top": [
+        [
+         1,
+         2,
+         "? "
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           4,
+           "4",
+           "b"
+          ]
+         ],
+         "lab": "A"
+        },
+        {
+         "parts": [
+          [
+           4,
+           "4",
+           "y"
+          ],
+          [
+           4,
+           "4",
+           "y"
+          ],
+          [
+           4,
+           "4",
+           "y"
+          ],
+          [
+           4,
+           "4",
+           "y"
+          ],
+          [
+           4,
+           "4",
+           "y"
+          ]
+         ],
+         "lab": "B",
+         "top": "20 cm"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × ? = 20"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 × 5 = 20",
+        "3 × 5 = 15"
+       ],
+       "size": 34
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "The scale factor is {b:5}",
+         34
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Finds the scale factor: 4 × 5 = 20 and 3 × 5 = 15.",
+   "materials": "paper strips, 1 ruler"
+  }
+ }
+}

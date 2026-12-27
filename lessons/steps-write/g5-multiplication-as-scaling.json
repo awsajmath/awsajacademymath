@@ -119,23 +119,23 @@
   "answer": "3/8"
  },
  "wedo-3": {
-  "goal": "We find: the length of the blue rope.",
+  "asks": {"n": 4, "2": "How many of these parts is the blue rope?"},
+  "goal": "We decide: is the blue rope longer or shorter?",
   "steps": [
-   "Read the story two times.",
-   "Circle 8 and 3 times.",
-   "Draw a bar for the red rope: 8 m.",
-   "Draw 3 bars the same size for the blue rope.",
-   "3 bars of 8 is 3 × 8.",
-   "So 3 × 8 = 24. The blue rope is 24 m."
+   "Compare 4/3 with 1. 3/3 is 1 whole.",
+   "Draw the red rope: 3 equal parts are 3/3.",
+   "The blue rope is 4/3: 4 parts of the same size.",
+   "So 4/3 is greater than 1. The blue rope is longer."
   ],
-  "why": "3 times as long means 3 equal bars of 8 m.",
+  "why": "4/3 is all of the red rope and 1/3 more.",
   "say": [
-   "3 times as long is 3 bars.",
-   "3 × 8 = 24.",
-   "The blue rope is 24 m."
+   "3 thirds is 1 whole.",
+   "4 thirds is greater than 1.",
+   "The blue rope is longer."
   ],
-  "answer": "3 × 8 = 24. The blue rope is 24 m.",
-  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"lab": "red", "parts": [[8, "8 m", "r"]]}, {"lab": "blue", "n": [3, 8, "8", "b"], "under": [[0, 2, "24 m"]]}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}]]
+  "answer": "Longer: 4/3 is greater than 1.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "line", "lo": 0, "hi": 2, "step": 0.3333333333333333, "lab": [0, 1, 2], "pts": [[1.3333333333333333, "4/3", "o"]], "ring": [1]}, {"k": "bar", "rows": [{"lab": "red", "n": [3, 2, "1/3", "r"], "top": "6 m"}]}, {"k": "bar", "rows": [{"lab": "red", "n": [3, 2, "1/3", "r"], "top": "6 m"}, {"lab": "blue", "n": [4, 2, "1/3", "b"]}]}, [{"k": "bar", "rows": [{"lab": "red", "n": [3, 2, "1/3", "r"], "top": "6 m"}, {"lab": "blue", "n": [4, 2, "1/3", "b"]}]}, {"k": "gk", "p": [["eq", "4/3 {b:>} 1", 36]]}]]
  },
  "warm-1": {
   "goal": "We find: 3/8 + 2/8.",
@@ -182,33 +182,27 @@
   }
  },
  "ido-2": {
-  "asks": {"n": 3, "2": "Is 3⁄4 of 8 more or less than 8?"},
-  "goal": "We decide: how 3/4 × 8 and 8 compare.",
+  "asks": {"n": 4, "1": "Is 3/4 × 8 more or less than 8?"},
+  "goal": "We compare 3/4 × 8 and 3/2 × 8 with 8.",
   "steps": [
-   "Compare 3/4 with 1. 4/4 is 1 whole. 3/4 is less than 1.",
-   "1 × 8 is 8.",
-   "So 3/4 × 8 < 8."
+   "Compare each fraction with 1. 3/4 is less than 1. 3/2 is greater than 1.",
+   "3/4 × 8 is only a part of 8. It is less: 3/4 × 8 < 8.",
+   "3/2 × 8 is all of 8 and more. It is greater: 3/2 × 8 > 8.",
+   "So write < in the first box and > in the second box."
   ],
-  "why": "A part of 8 is less than 8.",
+  "why": "Less than 1 whole of 8 is less than 8. More than 1 whole of 8 is more than 8.",
   "say": [
-   "3/4 is less than 1.",
-   "The product is less."
+   "Compare the fraction with 1.",
+   "Less than 1: less.",
+   "Greater than 1: greater."
   ],
-  "answer": "3/4 × 8 < 8.",
-  "pic": {
-   "fp": "1o31bog",
-   "make": [
-    ["Make a train of 8 cubes.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "c1": "o"}],
-    ["Split it into 4 equal parts. Each part is 1/4 of the train.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "cuts": [2, 4, 6]}],
-    ["Keep only 3 of the 4 parts. That is 3/4 of 8. Is it longer or shorter than the whole train?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "cuts": [2, 4, 6], "on": 6}]
-   ],
-   "see": [
-    ["Mark 3/4 on a number line. Is it before 1 or after 1?", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2], "pts": [[0.75, "3/4", "o"]], "ring": [1]}],
-    ["Draw a bar for 8. This is 1 × 8. Cut it into 4 equal parts.", {"k": "bar", "rows": [{"lab": "8", "n": [4, 2, "1/4", "n"]}]}],
-    ["Draw it again. Shade only 3 parts. This is 3/4 of 8. 1 part is not used.", {"k": "bar", "rows": [{"lab": "8", "n": [4, 2, "1/4", "n"]}, {"lab": "3/4 of 8", "n": [4, 2, "1/4", "o"], "shade": 3}]}],
-    ["So circle >, < or =. Compare the shaded part with the whole 8.", [{"k": "bar", "rows": [{"lab": "8", "n": [4, 2, "", "n"]}, {"lab": "3/4 of 8", "n": [4, 2, "", "o"], "shade": 3}]}, {"k": "eq", "rows": ["3/4 × 8 ? 8"]}]]
-   ]
-  }
+  "answer": "3/4 × 8 < 8 and 3/2 × 8 > 8.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2], "pts": [[0.75, "3/4", "o"], [1.5, "3/2", "b"]], "ring": [1]}, [{"k": "bar", "rows": [{"lab": "8", "parts": [[8, "8", "y"]]}, {"lab": "3/4 × 8", "parts": [[6, "part of 8", "o"], [2, "", "w", "d"]]}]}, {"k": "gk", "p": [["eq", "3/4 × 8 {b:<} 8", 36]]}], [{"k": "bar", "rows": [{"lab": "8", "parts": [[8, "8", "y"]]}, {"lab": "3/2 × 8", "parts": [[8, "all of 8", "b"], [4, "more", "b"]]}]}, {"k": "gk", "p": [["eq", "3/2 × 8 {b:>} 8", 36]]}], {"k": "gk", "p": [["eq", "3/4 × 8 {b:<} 8", 40], ["eq", "3/2 × 8 {b:>} 8", 40]]}],
+  "boxes": [
+   "<",
+   ">"
+  ]
  },
  "pre-2": {
   "asks": {"n": 3, "1": "How many more fourths than 1 whole is 5⁄4?"},
@@ -597,22 +591,27 @@
   "fill": ["20", "20"]
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "What happens to a number when we multiply by less than 1?"},
-  "goal": "We decide: >, < or = for 3/5 × 40 ○ 40.",
+  "asks": {"n": 4, "1": "Is 7/5 × 40 more or less than 40?"},
+  "goal": "We compare 7/5 × 40 and 3/5 × 40 with 40.",
   "steps": [
-   "Look at the number 40 is multiplied by: 3/5.",
-   "Compare 3/5 with 1: 3/5 is less than 1.",
-   "Multiplying by a number less than 1 makes the number smaller.",
-   "So 3/5 × 40 < 40. Circle <."
+   "Compare each fraction with 1. 7/5 is greater than 1. 3/5 is less than 1.",
+   "7/5 × 40 is all of 40 and more. It is greater: 7/5 × 40 > 40.",
+   "3/5 × 40 is only a part of 40. It is less: 3/5 × 40 < 40.",
+   "So write > in the first box and < in the second box."
   ],
-  "why": "3/5 of 40 is only part of 40, so it is less than 40.",
+  "why": "More than 1 whole of 40 is more than 40. Less than 1 whole of 40 is less than 40.",
   "say": [
-   "3/5 is less than 1.",
-   "The answer is smaller.",
-   "Circle <."
+   "Compare the fraction with 1.",
+   "7/5 is greater than 1.",
+   "3/5 is less than 1."
   ],
-  "answer": "3/5 × 40 < 40",
-  "keep": [{"k": "eq", "rows": ["[3/5] × 40 ○ 40"]}, [{"k": "line", "lo": 0, "hi": 1, "step": 0.2, "fmt": "f5", "lab": [0, 0.2, 0.4, 0.6, 0.8, 1], "pts": [[0.6, "3/5", "r"]], "ring": [1]}, {"k": "eq", "rows": ["3/5 < 1"]}], {"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "b"]]}, {"lab": "3/5 × 40", "parts": [[24, "3/5 × 40", "o"], [16, "", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "b"]]}, {"lab": "3/5 × 40", "parts": [[24, "3/5 × 40", "o"], [16, "", "w", "d"]]}]}, {"k": "gk", "p": [["eq", "3/5 × 40 {b:<} 40", 36]]}]]
+  "answer": "7/5 × 40 > 40 and 3/5 × 40 < 40.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "line", "lo": 0, "hi": 2, "step": 0.2, "lab": [0, 1, 2], "pts": [[1.4, "7/5", "b"], [0.6, "3/5", "o"]], "ring": [1]}, [{"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "y"]]}, {"lab": "7/5 × 40", "parts": [[40, "all of 40", "b"], [16, "more", "b"]]}]}, {"k": "gk", "p": [["eq", "7/5 × 40 {b:>} 40", 36]]}], [{"k": "bar", "rows": [{"lab": "40", "parts": [[40, "40", "y"]]}, {"lab": "3/5 × 40", "parts": [[24, "part of 40", "o"], [16, "", "w", "d"]]}]}, {"k": "gk", "p": [["eq", "3/5 × 40 {b:<} 40", 36]]}], {"k": "gk", "p": [["eq", "7/5 × 40 {b:>} 40", 40], ["eq", "3/5 × 40 {b:<} 40", 40]]}],
+  "boxes": [
+   ">",
+   "<"
+  ]
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "Must the fraction be greater or less than 1?"},

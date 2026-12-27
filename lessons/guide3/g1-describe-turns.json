@@ -75,10 +75,10 @@
   },
   {
    "n": 9,
-   "say": "A half turn is 2 quarter turns. It points the opposite way.",
-   "ask": "Where does the arrow point after a half turn?",
+   "say": "I say 2 things for a turn: how far, and which way.",
+   "ask": "How far does it turn? Which way do clock hands go?",
    "look_for": {
-    "right": "1. A (up). 2. B (right).",
+    "right": "1. B (right). 2. quarter turn clockwise.",
     "mistake": "Circles A for the half turn: turns only 1 quarter."
    }
   },
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today on your own.",
-   "ask": "Which way does the arrow point after a half turn?",
+   "ask": "How far does it turn? Which way?",
    "look_for": {
-    "right": "1: C (down) · 2: True",
-    "mistake": "Circles the arrow pointing right, doing a quarter turn."
+    "right": "1: C (down) · 2: quarter turn counterclockwise",
+    "mistake": "Circles clockwise: does not look which way the arrow goes."
    }
   },
   {

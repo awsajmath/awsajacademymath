@@ -21,24 +21,23 @@
   {
    "id": "K_Recognise_and_name_2D_shapes-exit-1",
    "n": 1,
-   "prompt": "1. Count the sides. 2. Circle the name.",
+   "prompt": "Circle the rectangle and the square.",
    "kind": "text",
-   "answer_line": "___ sides\nsquare triangle",
-   "read_aloud": "Say: \"1. Count the sides. 2. Circle the name.\" Point to the picture.",
+   "answer_line": "",
+   "read_aloud": "Say: \"Circle the rectangle and the square.\" Point to the picture.",
    "ccss": "K.G.A.2, K.G.A.3",
    "source_lesson": {
     "title": "Recognize and name 2D shapes",
     "url": "lessons/k-recognise-and-name-2d-shapes/",
     "problem": "Exit 1"
    },
-   "answer": "4 sides · square",
-   "answer_full": "4 sides · square",
-   "svg": "<svg style=\"min-height:30mm\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 156 156\" width=\"156\" height=\"156\"><polygon points=\"138.0,78.0 78.0,138.0 18.0,78.0 78.0,18.0\" fill=\"#cdeac0\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
-   "work": "<p class=\"frame\"><span class=\"box sm\"></span> sides</p><p class=\"choices\"><span class=\"ch\">square</span><span class=\"ch\">triangle</span></p>",
+   "answer": "rectangle: B · square: C",
+   "answer_full": "rectangle: B · square: C",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 610 144\" width=\"610\" height=\"144\"><polygon points=\"18.0,50.8 104.0,50.8 61.0,115.2\" fill=\"#f9cfe0\" stroke=\"#222\" stroke-width=\"3.8\" stroke-linejoin=\"round\"/><text x=\"61.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">A</text><polygon points=\"204.5,40.0 204.5,126.0 161.5,126.0 161.5,40.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"3.8\" stroke-linejoin=\"round\"/><text x=\"183.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">B</text><polygon points=\"348.0,83.0 305.0,126.0 262.0,83.0 305.0,40.0\" fill=\"#fff0a8\" stroke=\"#222\" stroke-width=\"3.8\" stroke-linejoin=\"round\"/><text x=\"305.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">C</text><circle cx=\"427.0\" cy=\"83.0\" r=\"43.0\" fill=\"#cdeac0\" stroke=\"#222\" stroke-width=\"3.8\" stroke-linejoin=\"round\"/><text x=\"427.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">D</text><polygon points=\"549.0,40.0 586.4,73.7 586.4,126.0 511.6,126.0 511.6,73.7\" fill=\"#ffd9b0\" stroke=\"#222\" stroke-width=\"3.8\" stroke-linejoin=\"round\"/><text x=\"549.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\">E</text></svg>",
    "teacher": {
-    "introduce": "In this problem we name a turned shape.",
-    "ell": "Read the task aloud once.",
-    "tier2": "Read aloud; no other help."
+    "introduce": "In this problem we find 2 shapes by name.",
+    "ell": "Students say: “[B] has 2 long, 2 short sides: / a *rectangle*. | [C] has 4 sides, all the same: / a *square*.”",
+    "tier2": "Find the shapes with 4 sides first. Then name each one."
    }
   },
   {

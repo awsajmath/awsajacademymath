@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Let's split 5/6 into 2/6 and 3/6 on the number line.",
-   "ask": "What is 4 − 3/6?",
+   "say": "First ask: do I take wholes or fourths?",
+   "ask": "What stays when we take 2 fourths?",
    "look_for": {
-    "right": "4 2/6 − 2/6 = 4, 4 − 3/6 = 3 3/6",
-    "mistake": "Writes 4 3/6: counts forward from 4."
+    "right": "3 and 3 fourths · 5 and 1 fourth",
+    "mistake": "Takes 2 wholes both times: reads 2 fourths as 2."
    }
   },
   {

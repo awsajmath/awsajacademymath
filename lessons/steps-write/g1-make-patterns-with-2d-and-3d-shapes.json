@@ -32,23 +32,23 @@
   "answer": "2 tens and 6 ones is 26."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "We ringed each part. Is the last ring full?"},
-  "goal": "We find: the next shape in the pattern.",
+  "asks": {"n": 4, "2": "Which shapes repeat?"},
+  "goal": "We find: the repeating part and the next shape.",
   "steps": [
    "Touch each shape and say its name.",
-   "The part that repeats is circle, triangle, square. Ring each part.",
-   "The last ring is full. Start the part again.",
-   "So the next shape is a circle. Draw a circle."
+   "The pattern starts again at the 4th shape.",
+   "So the repeating part is circle, triangle, square. Circle it.",
+   "After the square it starts again. So draw a circle."
   ],
-  "why": "Circle, triangle, square repeats in the same order. After the end of the part, it starts again.",
+  "why": "Circle, triangle, square repeats in the same order.",
   "say": [
    "Circle, triangle, square repeats.",
    "Start the part again.",
    "Next is a circle."
   ],
-  "answer": "a circle",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [-1, -1, -1, [{"k": "own", "marks": [["fill", 450, 8, 66, 62, "w"], ["path", "M453.1,39 a27.9,27.9 0 1 0 55.8,0 a27.9,27.9 0 1 0 -55.8,0", "b"]], "crop": [0, 0, 518, 80]}, {"k": "gk", "p": [["t", "next: circle", "b", 30]]}]]
+  "answer": "Repeating part: circle, triangle, square. Next: a circle.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 223, 3, 72, 72, "b"]]}, {"k": "own", "marks": [["ring", 1, 3, 220, 72, "r"]]}, {"k": "own", "marks": [["ring", 1, 3, 220, 72, "r"], ["fill", 450, 8, 66, 62, "w"], ["path", "M453.1,39 a27.9,27.9 0 1 0 55.8,0 a27.9,27.9 0 1 0 -55.8,0", "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 5, "1": "Which solids come again and again?"},

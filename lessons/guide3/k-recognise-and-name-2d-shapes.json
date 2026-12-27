@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "What is the name of this shape?",
+   "ask": "Which one is the rectangle? Which one is the square?",
    "look_for": {
-    "right": "4 sides · square",
-    "mistake": "Circles triangle: the turned square points up like a triangle."
+    "right": "rectangle: B · square: C",
+    "mistake": "Leaves out C: thinks a turned square is not a square."
    }
   },
   {

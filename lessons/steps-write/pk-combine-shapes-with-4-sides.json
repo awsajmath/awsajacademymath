@@ -1,31 +1,20 @@
 {
  "exit-0": {
-  "goal": "We find: the shape we make when we fold the square.",
+  "goal": "We find: the shape we make when we fold, and when we join.",
   "steps": [
-   "Look at the square and the line.",
-   "Fold it on the line.",
-   "Now look. What shape is it?",
-   "So it is a rectangle. Circle the rectangle."
+   "Fold the square on the line.",
+   "2 long, 2 short sides. Match the rectangle.",
+   "Now join the 2 rectangles. Look at the sides.",
+   "So they make a square. Match the square."
   ],
-  "why": "The new shape has 2 long sides and 2 short sides.",
+  "why": "The fold makes 2 sides short. When we join, all 4 sides are the same.",
   "say": [
-   "Fold the square.",
-   "2 long sides. 2 short sides.",
-   "It is a rectangle."
+   "Fold: a rectangle.",
+   "Join: a square."
   ],
-  "answer": "The folded square makes a rectangle (A).",
-  "note": "The answer key is empty; the answer here is taken from the guide (a rectangle).",
-  "pic": {
-   "fp": "1tlluiy",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, -50, 804, 184]},
-    {"k": "own", "crop": [-6, -50, 804, 184], "marks": [["path", "M104 -2Q64.0 -70 24 -2M38.1 -9.5L24 -2L23.7 -18.0", "o"]]},
-    {"k": "own", "crop": [-6, -50, 804, 184], "marks": [["fill", 61, -2, 70, 132, "w"], ["path", "M4 4h60v120h-60Z", "r"]]},
-    {"k": "own", "crop": [-6, -50, 804, 184], "marks": [["fill", 61, -2, 70, 132, "w"], ["path", "M4 4h60v120h-60Z", "r"], ["path", "M319 1h60a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-60a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The square folds to make a rectangle. The 2 rectangles make a square.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["paint", "M17 22h100v50h-100Z", "o", 1], ["fill", 14, 74, 106, 52, "w"]], "crop": [-8, -8, 519, 320]}, {"k": "own", "marks": [["line", 154, 72, 334, 232, "b"]], "crop": [-8, -8, 519, 320]}, {"k": "own", "marks": [["line", 154, 72, 334, 232, "b"], ["arrow", 71, 212, 71, 236, "r"], ["arrow", 71, 298, 71, 276, "r"]], "crop": [-8, -8, 519, 320]}, {"k": "own", "marks": [["line", 154, 72, 334, 232, "b"], ["line", 154, 232, 334, 72, "b"]], "crop": [-8, -8, 519, 320]}]
  },
  "ido-0": {
   "goal": "We find: what shape 2 rectangles make.",

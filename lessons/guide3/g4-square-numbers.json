@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Is 81 a square number?",
+   "ask": "Which number is a number times itself?",
    "look_for": {
-    "right": "1: 9 × 9 = 9². Yes. · 2: 6 × 6 = 36. No, Nasser did 6 × 2.",
-    "mistake": "Agrees with Nasser: reads 6² as 6 × 2 = 12."
+    "right": "1: 81 = 9 × 9 = 9² · 2: 6 × 6 = 36. No, Nasser did 6 × 2.",
+    "mistake": "Circles 72 because 8 × 9 = 72."
    }
   },
   {

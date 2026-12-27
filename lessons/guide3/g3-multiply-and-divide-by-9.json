@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's write the fact family for the array.",
-   "ask": "Which number goes first in a division fact?",
+   "say": "3 rows of 10 is 30. Each row has 1 less, so I take away 3.",
+   "ask": "3 × 10 is 30. How many do we take away?",
    "look_for": {
     "right": "27; 27; 9; 3",
-    "mistake": "Writes 9 ÷ 27: starts division with the small number."
+    "mistake": "Writes 29: takes away 1, not 1 from each row."
    }
   },
   {

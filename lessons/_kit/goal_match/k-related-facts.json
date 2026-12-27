@@ -1,0 +1,363 @@
+{
+ "id": "K_Related_facts",
+ "module": "k_related_facts",
+ "gap": "The Exit was true or false. The goal is to write 4 facts, and the I Do only filled in answers.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "ido-0": {
+   "item": "dict(OLD, prompt=\"Write 4 facts for the ten frames.\", svg=nowrite(svg.stack(__import__('re').search(r'<svg.*</svg>', OLD['svg'], 16)[0], svg._svg(564, 122, '<text x=\"36.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">10</text><text x=\"83.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><text x=\"130.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">4</text><text x=\"177.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"194\" y=\"4\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"338.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">14</text><text x=\"385.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">−</text><text x=\"432.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">10</text><text x=\"479.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"496\" y=\"4\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"6\" y=\"66\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"83.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><rect x=\"100\" y=\"66\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"177.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"194\" y=\"66\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"308\" y=\"66\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"385.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">−</text><rect x=\"402\" y=\"66\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"479.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"496\" y=\"66\" width=\"60\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/>'), gap=16)), work=\"\", a=\"10 + 4 = 14, 4 + 10 = 14, 14 − 10 = 4, 14 − 4 = 10\")",
+   "g": {
+    "intro": "In this problem we write 4 facts for 10, 4 and 14.",
+    "teach": "2 parts and a whole make 4 facts. The parts turn around when we add. The whole comes first when we subtract.",
+    "how": [
+     "Add the parts: 10 + 4 = 14.",
+     "Turn them around: 4 + 10 = 14.",
+     "Whole first: 14 − 10 = 4.",
+     "Take the other part: 14 − 4 = 10."
+    ],
+    "say": "*Same 3 numbers*, / 4 facts. | 10 + 4 = [14]. / 4 + 10 = [14]. / 14 − 10 = [4]. / 14 − 4 = [10].",
+    "tier": "Fewer: write the 2 add facts only. Then say 1 subtract fact: 14 − 4 = 10.",
+    "watch": "Writing 4 − 14. Response: “Which is the whole? It comes first.”",
+    "concrete": [
+     "Put 10 red and 4 yellow counters on a part-whole mat.",
+     "Push them together: 14.",
+     "Cover the red: 4. Cover the yellow: 10."
+    ],
+    "visual": [
+     "Draw the part-whole model: 14, then 10 and 4.",
+     "Add: point part, part, whole.",
+     "Subtract: point whole, part, part."
+    ],
+    "words": "Same 3 numbers. Turn the parts around. The whole comes first when we subtract.",
+    "best": [
+     {
+      "k": "factfamily",
+      "whole": 14,
+      "parts": [
+       10,
+       4
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 10,
+      "count2": 4,
+      "frames": 2
+     },
+     {
+      "k": "partmat",
+      "whole": 14,
+      "parts": [
+       10,
+       4
+      ],
+      "start": "whole"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Same 3 numbers. Now turn the parts around.",
+    "ask": "Which number is the whole?",
+    "right": "10 + 4 = 14, 4 + 10 = 14, 14 − 10 = 4, 14 − 4 = 10",
+    "mistake": "Writes 4 − 14: the whole is not first."
+   },
+   "steps": {
+    "goal": "We find: the 4 facts for 10, 4 and 14.",
+    "steps": [
+     "Add the parts: 10 + 4 = 14.",
+     "Turn the parts around: 4 + 10 = 14.",
+     "Start with the whole: 14 − 10 = 4.",
+     "So the last fact is 14 − 4 = 10."
+    ],
+    "why": "The same 3 numbers make 2 add facts and 2 subtract facts.",
+    "say": [
+     "The whole is 14.",
+     "The parts are 10 and 4.",
+     "Subtract: the whole comes first."
+    ],
+    "answer": "10 + 4 = 14, 4 + 10 = 14, 14 − 10 = 4, 14 − 4 = 10.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "14",
+        [
+         "10",
+         "4"
+        ]
+       ],
+       [
+        "eq",
+        "10 + 4 = {b:14}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "14",
+        [
+         "10",
+         "4"
+        ]
+       ],
+       [
+        "eq",
+        "10 + 4 = 14",
+        38
+       ],
+       [
+        "eq",
+        "4 + 10 = {b:14}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "14",
+        [
+         "10",
+         "4"
+        ]
+       ],
+       [
+        "eq",
+        "14 − 10 = {b:4}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "10 + 4 = 14",
+        38
+       ],
+       [
+        "eq",
+        "4 + 10 = 14",
+        38
+       ],
+       [
+        "eq",
+        "14 − 10 = 4",
+        38
+       ],
+       [
+        "eq",
+        "14 − 4 = {b:10}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "10 red and 4 yellow counters, 1 part-whole mat",
+   "show": [
+    "14",
+    "4",
+    "4",
+    "10",
+    "14",
+    "14",
+    "4",
+    "10"
+   ]
+  },
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write 4 facts.\", svg=nowrite(__import__(\"defs._yb24\", fromlist=[\"hstack\"]).hstack(pwm(9, [7, 2]), svg._svg(468, 122, '<text x=\"28.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">7</text><text x=\"67.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><text x=\"106.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">2</text><text x=\"145.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"162\" y=\"4\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"282.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">9</text><text x=\"321.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">−</text><text x=\"360.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">7</text><text x=\"399.0\" y=\"41\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"416\" y=\"4\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"6\" y=\"66\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"67.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">+</text><rect x=\"84\" y=\"66\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"145.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"162\" y=\"66\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"260\" y=\"66\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"321.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">−</text><rect x=\"338\" y=\"66\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/><text x=\"399.0\" y=\"103\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">=</text><rect x=\"416\" y=\"66\" width=\"44\" height=\"50\" fill=\"white\" stroke=\"#1A1614\" stroke-width=\"2.4\" data-cell=\"1\"/>'), gap=30)), work=\"\", a=\"7 + 2 = 9, 2 + 7 = 9, 9 − 7 = 2, 9 − 2 = 7\")",
+   "g": {
+    "intro": "In this problem we write 4 facts for 7, 2 and 9.",
+    "teach": "2 parts and a whole make 4 facts. The parts turn around when we add. The whole comes first when we subtract.",
+    "how": [
+     "Add the parts: 7 + 2 = 9.",
+     "Turn them around: 2 + 7 = 9.",
+     "Whole first: 9 − 7 = 2.",
+     "Take the other part: 9 − 2 = 7."
+    ],
+    "say": "*Same 3 numbers*, / 4 facts. | 7 + 2 = [9]. / 2 + 7 = [9]. / 9 − 7 = [2]. / 9 − 2 = [7].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 2 − 9. Response: “Which is the whole? It comes first.”",
+    "concrete": [
+     "Put 7 red and 2 yellow counters on a part-whole mat.",
+     "Push them together: 9.",
+     "Cover the red: 2. Cover the yellow: 7."
+    ],
+    "visual": [
+     "Draw the part-whole model: 9, then 7 and 2.",
+     "Add: point part, part, whole.",
+     "Subtract: point whole, part, part."
+    ],
+    "words": "Same 3 numbers. Turn the parts around. The whole comes first when we subtract.",
+    "best": [
+     {
+      "k": "factfamily",
+      "whole": 9,
+      "parts": [
+       7,
+       2
+      ]
+     },
+     {
+      "k": "tenframe",
+      "count": 7,
+      "count2": 2
+     },
+     {
+      "k": "partmat",
+      "whole": 9,
+      "parts": [
+       7,
+       2
+      ],
+      "start": "whole"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Which number is the whole?",
+    "right": "7 + 2 = 9, 2 + 7 = 9, 9 − 7 = 2, 9 − 2 = 7",
+    "mistake": "Writes 2 − 9: the whole is not first."
+   },
+   "steps": {
+    "goal": "We find: the 4 facts for 7, 2 and 9.",
+    "steps": [
+     "Add the parts: 7 + 2 = 9.",
+     "Turn the parts around: 2 + 7 = 9.",
+     "Start with the whole: 9 − 7 = 2.",
+     "So the last fact is 9 − 2 = 7."
+    ],
+    "why": "The same 3 numbers make 2 add facts and 2 subtract facts.",
+    "say": [
+     "The whole is 9.",
+     "The parts are 7 and 2.",
+     "Subtract: the whole comes first."
+    ],
+    "answer": "7 + 2 = 9, 2 + 7 = 9, 9 − 7 = 2, 9 − 2 = 7.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "9",
+        [
+         "7",
+         "2"
+        ]
+       ],
+       [
+        "eq",
+        "7 + 2 = {b:9}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "9",
+        [
+         "7",
+         "2"
+        ]
+       ],
+       [
+        "eq",
+        "7 + 2 = 9",
+        38
+       ],
+       [
+        "eq",
+        "2 + 7 = {b:9}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "pw",
+        "9",
+        [
+         "7",
+         "2"
+        ]
+       ],
+       [
+        "eq",
+        "9 − 7 = {b:2}",
+        38
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "7 + 2 = 9",
+        38
+       ],
+       [
+        "eq",
+        "2 + 7 = 9",
+        38
+       ],
+       [
+        "eq",
+        "9 − 7 = 2",
+        38
+       ],
+       [
+        "eq",
+        "9 − 2 = {b:7}",
+        38
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "Writes 2 add facts and 2 subtract facts.",
+   "materials": "7 red and 2 yellow counters, 1 part-whole mat",
+   "show": [
+    "9",
+    "2",
+    "2",
+    "7",
+    "9",
+    "9",
+    "2",
+    "7"
+   ]
+  }
+ }
+}

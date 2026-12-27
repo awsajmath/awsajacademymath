@@ -65,24 +65,23 @@
   "keep": [[{"k": "box", "l": 6, "w": 4, "h": 1, "cubes": true}, {"k": "eq", "rows": ["6 × 4 = 24"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 2, "cubes": true}, {"k": "eq", "rows": ["24 × 2 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 2, "cubes": true}, {"k": "eq", "rows": ["24 × 2 = 48"], "size": 34}]]
  },
  "exit-0": {
-  "goal": "We find: how many children had school lunch on Thursday.",
+  "goal": "We find: school lunch on Thursday, and how many more than home lunch.",
   "steps": [
-   "Look at the key. Blue is School lunch.",
-   "Find the Thu blue bar. The scale goes up in 2s.",
-   "Look across from the top of the bar to the scale.",
-   "The top is halfway between 14 and 16.",
-   "Halfway is 1 more than 14.",
-   "So 14 + 1 = 15. 15 children had school lunch on Thursday."
+   "Look at the key. Blue is school lunch. Orange is home lunch. Find the 2 Thu bars.",
+   "The blue bar is halfway between 14 and 16. It is 15.",
+   "The orange bar is halfway between 4 and 6. It is 5.",
+   "The blue bar is taller. Find the extra part: 15 − 5.",
+   "So 15 children had school lunch. 15 − 5 = 10, so it is 10 more."
   ],
-  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "The scale goes up in 2s.",
-   "It is halfway between 14 and 16.",
-   "14 + 1 = 15."
+   "School lunch is 15.",
+   "Home lunch is 5.",
+   "15 − 5 = 10 more."
   ],
-  "answer": "15 children had school lunch on Thursday.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 194, 30, 166, 32]]}, {"k": "own", "marks": [["ring", 194, 30, 166, 32], ["ring", 532, 68, 46, 190]]}, {"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"]]}, {"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["ring", 32, 52, 34, 25], ["ring", 32, 76, 34, 25]]}, [{"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["ring", 32, 52, 34, 25], ["ring", 32, 76, 34, 25]]}, {"k": "gk", "p": [["eq", "14 + 1 = [?]", 38]]}], [{"k": "own", "marks": [["ring", 532, 68, 46, 190], ["line", 538, 75.9, 70, 75.9, "r"], ["t", 20, 76, "15", "b", 22]]}, {"k": "gk", "p": [["eq", "14 + 1 = {b:15} children", 38]]}]]
+  "answer": "15 children had school lunch. It is 10 more than home lunch.",
+  "keep": [{"k": "own", "marks": [["ring", 532, 68, 40, 190], ["ring", 571, 188, 40, 70]]}, {"k": "own", "marks": [["ring", 532, 68, 40, 190], ["line", 552, 75.9, 70, 75.9, "r"]]}, {"k": "own", "marks": [["ring", 571, 188, 40, 70], ["line", 590, 194.8, 70, 194.8, "b"]]}, [{"k": "own", "marks": [["line", 534, 194.8, 612, 194.8, "b"], ["ring", 534, 72, 36, 122]]}, {"k": "eq", "rows": ["15 − 5 = ?"]}], [{"k": "own", "marks": [["line", 534, 194.8, 612, 194.8, "b"], ["ring", 534, 72, 36, 122]]}, {"k": "eq", "rows": ["15 − 5 = 10"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: the difference between adults and children in April.",
@@ -206,23 +205,21 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 194.0, 28.1, 129.8, 34], ["ring", 364.0, 28.1, 157.1, 34]]}, {"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0]]}, {"k": "own", "h": 290, "marks": [["ring", 372.0, 135.0, 50.0, 183.0], ["ring", 418.0, 185.0, 50.0, 133.0], ["arrow", 374.0, 139.0, 71.4, 139.0], ["arrow", 420.0, 189.0, 71.4, 189.0], ["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19]]}, [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 397.0, 159.9, "700", "k", 19], ["t", 443.0, 209.9, "500", "k", 19], ["line", 376.0, 189.0, 464.0, 189.0, "b"], ["ring", 373.0, 136.0, 48.0, 56.0], ["t", 339.2, 164.0, "?", "r", 30]]}, {"k": "eq", "rows": ["700 − 500 = ?"]}]]
  },
  "wedo-3": {
-  "asks": {"n": 6, "2": "Between which 2 numbers on the scale is 9?"},
-  "goal": "We find: how tall to draw each Class B bar.",
+  "asks": {"n": 3, "2": "Which orange bar is the tallest?"},
+  "goal": "We find: the day when the most children had home lunch.",
   "steps": [
-   "Look at the key. Class B is orange.",
-   "The scale goes up in 2s. Blue 6 and Green 10 are on the scale.",
-   "Yellow 9 is halfway between 8 and 10.",
-   "Red 7 is halfway between 6 and 8.",
-   "Go across from each number to its bar. The top of the bar goes there.",
-   "So draw the Class B bars: Blue 6, Yellow 9, Green 10 and Red 7."
+   "Orange is home lunch. Look only at the orange bars.",
+   "Read 4 of the bars: Sun 8, Tue 7, Wed 10, Thu 5.",
+   "So Mon is 11. It is the most. Circle Mon."
   ],
-  "why": "A number between 2 marks on the scale sits halfway between them.",
+  "why": "The tallest bar shows the most. The key tells us which bars to read.",
   "say": [
-   "The scale goes up in 2s.",
-   "9 is halfway between 8 and 10.",
-   "7 is halfway between 6 and 8."
+   "Orange is home lunch.",
+   "I read only the orange bars.",
+   "The tallest one is the most."
   ],
-  "answer": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8)."
+  "answer": "Mon. 11 children had home lunch.",
+  "pic": {"fp": "y4sc7h", "make": [["Look at the orange bars. Build a cube train for Sun, Tue and Thu: 8, 7 and 5 cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Sun", "n": [8, 1, "", "o"]}, {"lab": "Tue", "n": [7, 1, "", "o"]}, {"lab": "Thu", "n": [5, 1, "", "o"]}]}]], ["Now start the trains for Mon and Wed. Read their orange bars. Finish both trains.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Sun", "n": [8, 1, "", "o"]}, {"lab": "Mon", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Tue", "n": [7, 1, "", "o"]}, {"lab": "Wed", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Thu", "n": [5, 1, "", "o"]}]}]]], "see": [["Look at the graph and its key. Orange is home lunch. Blue is school lunch.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["ring", 364, 28, 184, 36]]}], ["Cover the blue bars. We need only the orange bars.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["ring", 364, 28, 184, 36], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"]]}], ["Read the short orange bars. Sun is 8, Tue is 7, Thu is 5.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"], ["t", 145, 172, "8", "r", 26], ["t", 369, 188, "7", "r", 26], ["t", 593, 219, "5", "r", 26]]}], ["Mon and Wed are the tall ones. Put a ruler on the top of Wed: 10. Look at Mon.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"], ["line", 70, 157.8, 630, 157.8, "r"], ["t", 481, 140, "10", "r", 26], ["t", 257, 122, "?", "r", 26]]}], ["So find the tallest orange bar. Circle its day.", [{"k": "own", "marks": [["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"]], "h": 230}, {"k": "cards", "items": ["Sun", "Mon", "Tue", "Wed", "Thu"]}]]]}
  },
  "youdo-0": {
   "asks": {"n": 4, "3": "What number does the Football blue bar reach?"},
@@ -398,34 +395,23 @@
   "fill": ["100", "100"]
  },
  "ido-1": {
-  "asks": {"n": 3, "2": "Which orange bar is the tallest?"},
-  "goal": "We find: the day when the most children had home lunch.",
+  "asks": {"n": 6, "2": "Between which 2 numbers on the scale is 9?"},
+  "goal": "We find: how tall to draw each Class B bar.",
   "steps": [
-   "Orange is home lunch. Look only at the orange bars.",
-   "Read 4 of the bars: Sun 8, Tue 7, Wed 10, Thu 5.",
-   "So Mon is 11. It is the most. Circle Mon."
+   "Look at the key. Class B is orange.",
+   "The scale goes up in 2s. Blue 6 and Green 10 are on the scale.",
+   "Yellow 9 is halfway between 8 and 10.",
+   "Red 7 is halfway between 6 and 8.",
+   "Go across from each number to its bar. The top of the bar goes there.",
+   "So draw the Class B bars: Blue 6, Yellow 9, Green 10 and Red 7."
   ],
-  "why": "The tallest bar shows the most. The key tells us which bars to read.",
+  "why": "A number between 2 marks on the scale sits halfway between them.",
   "say": [
-   "Orange is home lunch.",
-   "I read only the orange bars.",
-   "The tallest one is the most."
+   "The scale goes up in 2s.",
+   "9 is halfway between 8 and 10.",
+   "7 is halfway between 6 and 8."
   ],
-  "answer": "Mon. 11 children had home lunch.",
-  "pic": {
-   "fp": "y4sc7h",
-   "make": [
-    ["Look at the orange bars. Build a cube train for Sun, Tue and Thu: 8, 7 and 5 cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Sun", "n": [8, 1, "", "o"]}, {"lab": "Tue", "n": [7, 1, "", "o"]}, {"lab": "Thu", "n": [5, 1, "", "o"]}]}]],
-    ["Now start the trains for Mon and Wed. Read their orange bars. Finish both trains.", [{"k": "own", "marks": [], "h": 170}, {"k": "bar", "rows": [{"lab": "Sun", "n": [8, 1, "", "o"]}, {"lab": "Mon", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Tue", "n": [7, 1, "", "o"]}, {"lab": "Wed", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1.4, "?", "w"]]}, {"lab": "Thu", "n": [5, 1, "", "o"]}]}]]
-   ],
-   "see": [
-    ["Look at the graph and its key. Orange is home lunch. Blue is school lunch.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["ring", 364, 28, 184, 36]]}],
-    ["Cover the blue bars. We need only the orange bars.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["ring", 364, 28, 184, 36], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"]]}],
-    ["Read the short orange bars. Sun is 8, Tue is 7, Thu is 5.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"], ["t", 145, 172, "8", "r", 26], ["t", 369, 188, "7", "r", 26], ["t", 593, 219, "5", "r", 26]]}],
-    ["Mon and Wed are the tall ones. Put a ruler on the top of Wed: 10. Look at Mon.", {"k": "own", "marks": [["fill", 228, 32, 140, 30, "w"], ["t", 294, 46, "School lunch", "n", 17], ["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"], ["line", 70, 157.8, 630, 157.8, "r"], ["t", 481, 140, "10", "r", 26], ["t", 257, 122, "?", "r", 26]]}],
-    ["So find the tallest orange bar. Circle its day.", [{"k": "own", "marks": [["fill", 88.4, 124.5, 37, 188.5, "w"], ["fill", 200.4, 171.4, 37, 141.6, "w"], ["fill", 312.4, 108.9, 37, 204.1, "w"], ["fill", 424.4, 155.8, 37, 157.2, "w"], ["fill", 536.4, 77.6, 37, 235.4, "w"]], "h": 230}, {"k": "cards", "items": ["Sun", "Mon", "Tue", "Wed", "Thu"]}]]
-   ]
-  }
+  "answer": "Bars to 6, 9 (halfway between 8 and 10), 10 and 7 (halfway between 6 and 8)."
  },
  "youdo-2": {
   "asks": {"n": 3, "2": "Which orange bar is the tallest?"},

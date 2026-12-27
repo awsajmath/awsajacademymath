@@ -177,23 +177,26 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "How many sides does the new shape have?"},
-  "goal": "We find: the shape the 2 triangles make.",
+  "asks": {"n": 4, "2": "What do the sides of the new shape look like?"},
+  "goal": "We find: the shape 2 triangles make, then the shape 2 of those make.",
   "steps": [
-   "Put the 2 triangles together. Match the 2 long sides.",
-   "Leave no gap between them.",
-   "Trace the outside: 4 sides, all the same length, 4 corners.",
-   "So they make a square. Circle square."
+   "Put the 2 long sides together. 4 equal sides: a square, B.",
+   "Now take 2 squares.",
+   "Put them side by side. 2 long sides and 2 short sides.",
+   "So 2 triangles make B. 2 squares make A, a rectangle."
   ],
-  "why": "Joined on the long sides, the 2 triangles make 4 equal sides and 4 corners.",
+  "why": "Shapes join to make a new shape. New shapes join to make another shape.",
   "say": [
-   "I join the long sides.",
-   "4 equal sides, 4 corners.",
-   "I made a square."
+   "2 triangles make a square.",
+   "2 squares make a rectangle."
   ],
-  "answer": "square",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [-1, -1, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "c": "r", "cut": [[1, 3]], "trace": [0, 1, 2, 3]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "c": "r", "cut": [[1, 3]]}]}, {"k": "gk", "p": [["opt", [["square", "now"], ["circle", "dim"]]]]}]]
+  "answer": "2 triangles make B. 2 squares make A.",
+  "keep": [{"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [4, 1], [1, 4]], "c": "r"}, {"p": [[4, 1], [4, 4], [1, 4]], "c": "r"}]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0.5, 1], [3, 1], [3, 3.5], [0.5, 3.5]], "c": "r"}, {"p": [[4.5, 1], [7, 1], [7, 3.5], [4.5, 3.5]], "c": "r"}]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[1.5, 1], [4, 1], [4, 3.5], [1.5, 3.5]], "c": "r"}, {"p": [[4, 1], [6.5, 1], [6.5, 3.5], [4, 3.5]], "c": "r"}]}, {"k": "gk", "p": [["t", "2 triangles make B.", "b", 30], ["t", "2 squares make A.", "b", 30]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "B",
+   "A"
+  ]
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "How many sides does the new shape have?"},
@@ -326,62 +329,45 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many cubes.",
+  "asks": {"n": 4, "3": "How many sides does the last part have?"},
+  "goal": "We find: lines that show 4 triangles and 1 rhombus.",
   "steps": [
-   "The bottom row has 3 cubes.",
-   "There is 1 more cube on top.",
-   "So 3 + 1 = 4. There are 4 cubes."
+   "Put a dot in the center.",
+   "Draw lines from the dot to 5 corners next to each other.",
+   "The lines make 4 triangles.",
+   "So the last part has 4 sides. It is the rhombus. You see 4 triangles and 1 rhombus."
   ],
-  "why": "Every cube counts once, on the bottom or on top.",
+  "why": "2 triangles make 1 rhombus, so one part is bigger.",
   "say": [
-   "3 in the bottom row.",
-   "1 more on top.",
-   "4 cubes."
+   "Start at the center.",
+   "5 lines to 5 corners.",
+   "4 triangles and 1 rhombus."
   ],
-  "answer": "There are 4 cubes.",
-  "pic": {
-   "fp": "2mpwbi",
-   "make": [
-    ["Build this shape with real cubes.", {"k": "own"}],
-    ["Take the top cube off. Put it on the table.", {"k": "gk", "p": [["row", ["sol", "cube"], ["sol", "cube"], ["sol", "cube"], {"gap": -55}], ["sol", "cube", "top cube"]]}],
-    ["Put all the cubes in 1 line. Touch and count.", {"k": "gk", "p": [["row", ["sol", "cube", "1"], ["sol", "cube", "2"], ["sol", "cube", "3"], ["sol", "cube", "?"], {"gap": 14}]]}]
-   ],
-   "see": [
-    ["Look at the bottom row. Count the cubes.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38]]}],
-    ["Look up. Count on for the top cube.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38], ["t", 29, 45, "?"]]}],
-    ["So write how many cubes.", [{"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38], ["t", 29, 45, "?"]]}, {"k": "eq", "rows": ["? cubes"]}]]
-   ]
-  },
-  "fill": ["4", "4"]
+  "answer": "5 lines from the center make 4 triangles and 1 rhombus.",
+  "pic": {"fp": "11kv3ub", "make": [["Take 4 triangle blocks and 1 rhombus block.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}, {"p": [[10.2, 3.1], [13.2, 3.1], [11.7, 5.7]], "c": "g"}, {"p": [[15.2, 0.4], [16.7, 3.0], [15.2, 5.6000000000000005], [13.7, 3.0]], "c": "b"}]}], ["Put the rhombus on the hexagon.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}, {"p": [[10.2, 3.1], [13.2, 3.1], [11.7, 5.7]], "c": "g"}]}], ["Fill the rest with triangles. Leave no gaps.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[3.5, 3], [2.0, 5.6], [0.5, 3.0]], "c": "g"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}]}]], "see": [["Put a dot in the center of the hexagon.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"]]}], ["Draw a line from the dot to 1 corner.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"]]}], ["Draw a line to the next corner. Find the triangle.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"], ["line", 160.0, 139.9, 310.0, 139.9, "r"]]}], ["So keep going. Stop at 5 lines. Count the shapes.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"], ["line", 160.0, 139.9, 310.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 269.8, "r"]]}]], "write": [{"k": "own", "marks": [["dot", 160.0, 139.9, "r"]]}, {"k": "own", "marks": [["dot", 160, 139.9, "r"], ["line", 160, 139.9, 235, 10, "r"], ["line", 160, 139.9, 310, 139.9, "r"], ["line", 160, 139.9, 235, 269.8, "r"], ["line", 160, 139.9, 85, 269.8, "r"], ["line", 160, 139.9, 10, 139.9, "r"]]}, {"k": "own", "marks": [["dot", 160, 139.9, "r"], ["line", 160, 139.9, 235, 10, "r"], ["line", 160, 139.9, 310, 139.9, "r"], ["line", 160, 139.9, 235, 269.8, "r"], ["line", 160, 139.9, 85, 269.8, "r"], ["line", 160, 139.9, 10, 139.9, "r"], ["t", 235, 97, "1", "g", 30], ["t", 235, 183, "2", "g", 30], ["t", 160, 226, "3", "g", 30], ["t", 85, 183, "4", "g", 30]]}, {"k": "own", "marks": [["dot", 160, 139.9, "r"], ["line", 160, 139.9, 235, 10, "r"], ["line", 160, 139.9, 310, 139.9, "r"], ["line", 160, 139.9, 235, 269.8, "r"], ["line", 160, 139.9, 85, 269.8, "r"], ["line", 160, 139.9, 10, 139.9, "r"], ["t", 235, 97, "1", "g", 30], ["t", 235, 183, "2", "g", 30], ["t", 160, 226, "3", "g", 30], ["t", 85, 183, "4", "g", 30], ["t", 122, 75, "rhombus", "b", 26]]}]},
+  "note": "The rhombus can be in any place."
  },
  "wedo-3": {
-  "goal": "We find: how many cubes.",
+  "asks": {"n": 4, "2": "What do the sides of the new shape look like?"},
+  "goal": "We find: the shape 2 triangles make, then the shape 2 of those make.",
   "steps": [
-   "The bottom row has 3 cubes.",
-   "The tower has 2 more cubes on top.",
-   "So 3 + 2 = 5. There are 5 cubes."
+   "Put the 2 longest sides together: a rectangle, B.",
+   "Now take 2 rectangles.",
+   "Put the long sides together. All 4 sides are equal: a square.",
+   "So 2 triangles make B. 2 rectangles make C."
   ],
-  "why": "Every cube counts once, on the bottom or on top.",
+  "why": "Shapes join to make a new shape. New shapes join to make another shape.",
   "say": [
-   "3 in the bottom row.",
-   "2 more on top.",
-   "5 cubes."
+   "2 triangles make a rectangle.",
+   "2 rectangles make a square."
   ],
-  "answer": "There are 5 cubes.",
-  "pic": {
-   "fp": "2mpwbi",
-   "make": [
-    ["Build this shape with real cubes.", {"k": "own"}],
-    ["Take the top cubes off. Put them on the table.", {"k": "gk", "p": [["row", ["sol", "cube"], ["sol", "cube"], ["sol", "cube"], {"gap": -55}], ["row", ["sol", "cube"], ["sol", "cube"], {"gap": 30}]]}],
-    ["Put all the cubes in 1 line. Touch and count.", {"k": "gk", "p": [["row", ["sol", "cube", "1"], ["sol", "cube", "2"], ["sol", "cube", "3"], ["sol", "cube", "?"], ["sol", "cube", "?"], {"gap": 14}]]}]
-   ],
-   "see": [
-    ["Look at the bottom row. Count the cubes.", {"k": "own", "marks": [["t", 27, 126, "1", "n", 38], ["t", 69, 126, "2", "n", 38], ["t", 111, 126, "3", "n", 38]]}],
-    ["Look up the tower. Count on for each cube.", {"k": "own", "marks": [["t", 27, 126, "1", "n", 38], ["t", 69, 126, "2", "n", 38], ["t", 111, 126, "3", "n", 38], ["t", 69, 84, "?"], ["t", 69, 42, "?"]]}],
-    ["So write how many cubes.", [{"k": "own", "marks": [["t", 27, 126, "1", "n", 38], ["t", 69, 126, "2", "n", 38], ["t", 111, 126, "3", "n", 38], ["t", 69, 84, "?"], ["t", 69, 42, "?"]]}, {"k": "eq", "rows": ["? cubes"]}]]
-   ]
-  },
-  "fill": ["4", "5", "5"]
+  "answer": "2 triangles make B. 2 rectangles make C.",
+  "keep": [{"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 1.5], [6, 1.5], [2, 3.5]], "c": "r"}, {"p": [[6, 1.5], [6, 3.5], [2, 3.5]], "c": "r"}]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[0.4, 1.5], [3.6, 1.5], [3.6, 3.1], [0.4, 3.1]], "c": "r"}, {"p": [[4.4, 1.5], [7.6, 1.5], [7.6, 3.1], [4.4, 3.1]], "c": "r"}]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[2, 0.5], [6, 0.5], [6, 2.5], [2, 2.5]], "c": "r"}, {"p": [[2, 2.5], [6, 2.5], [6, 4.5], [2, 4.5]], "c": "r"}]}, {"k": "gk", "p": [["t", "2 triangles make B.", "b", 30], ["t", "2 rectangles make C.", "b", 30]]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "B",
+   "C"
+  ]
  },
  "exit-1": {
   "goal": "We find: how many cubes.",
@@ -535,42 +521,24 @@
   "note": "Many answers are right: leave out any 2 lines that are not next to each other."
  },
  "wedo-2": {
-  "asks": {"n": 4, "3": "How many sides does the last part have?"},
-  "goal": "We find: lines that show 4 triangles and 1 rhombus.",
+  "goal": "We find: how many cubes.",
   "steps": [
-   "Put a dot in the center.",
-   "Draw lines from the dot to 5 corners next to each other.",
-   "The lines make 4 triangles.",
-   "So the last part has 4 sides. It is the rhombus. You see 4 triangles and 1 rhombus."
+   "The bottom row has 3 cubes.",
+   "There is 1 more cube on top.",
+   "So 3 + 1 = 4. There are 4 cubes."
   ],
-  "why": "2 triangles make 1 rhombus, so one part is bigger.",
+  "why": "Every cube counts once, on the bottom or on top.",
   "say": [
-   "Start at the center.",
-   "5 lines to 5 corners.",
-   "4 triangles and 1 rhombus."
+   "3 in the bottom row.",
+   "1 more on top.",
+   "4 cubes."
   ],
-  "answer": "5 lines from the center make 4 triangles and 1 rhombus.",
-  "pic": {
-   "fp": "11kv3ub",
-   "make": [
-    ["Take 4 triangle blocks and 1 rhombus block.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}, {"p": [[10.2, 3.1], [13.2, 3.1], [11.7, 5.7]], "c": "g"}, {"p": [[15.2, 0.4], [16.7, 3.0], [15.2, 5.6000000000000005], [13.7, 3.0]], "c": "b"}]}],
-    ["Put the rhombus on the hexagon.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}, {"p": [[10.2, 3.1], [13.2, 3.1], [11.7, 5.7]], "c": "g"}]}],
-    ["Fill the rest with triangles. Leave no gaps.", {"k": "grid", "x": [0, 17], "y": [0, 6], "noax": true, "polys": [{"p": [[6.5, 3.0], [5.0, 5.6], [2.0, 5.6], [0.5, 3.0], [2.0, 0.4], [5.0, 0.4]], "c": "n", "dash": true}, {"p": [[3.5, 3], [6.5, 3.0], [5.0, 5.6], [2.0, 5.6]], "c": "b"}, {"p": [[3.5, 3], [2.0, 5.6], [0.5, 3.0]], "c": "g"}, {"p": [[7, 0.2], [10, 0.2], [8.5, 2.8000000000000003]], "c": "g"}, {"p": [[10.2, 0.2], [13.2, 0.2], [11.7, 2.8000000000000003]], "c": "g"}, {"p": [[7, 3.1], [10, 3.1], [8.5, 5.7]], "c": "g"}]}]
-   ],
-   "see": [
-    ["Put a dot in the center of the hexagon.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"]]}],
-    ["Draw a line from the dot to 1 corner.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"]]}],
-    ["Draw a line to the next corner. Find the triangle.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"], ["line", 160.0, 139.9, 310.0, 139.9, "r"]]}],
-    ["So keep going. Stop at 5 lines. Count the shapes.", {"k": "own", "marks": [["dot", 160.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 10.0, "r"], ["line", 160.0, 139.9, 310.0, 139.9, "r"], ["line", 160.0, 139.9, 235.0, 269.8, "r"]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["dot", 160.0, 139.9, "r"]]},
-    {"k": "own", "marks": [["dot", 160, 139.9, "r"], ["line", 160, 139.9, 235, 10, "r"], ["line", 160, 139.9, 310, 139.9, "r"], ["line", 160, 139.9, 235, 269.8, "r"], ["line", 160, 139.9, 85, 269.8, "r"], ["line", 160, 139.9, 10, 139.9, "r"]]},
-    {"k": "own", "marks": [["dot", 160, 139.9, "r"], ["line", 160, 139.9, 235, 10, "r"], ["line", 160, 139.9, 310, 139.9, "r"], ["line", 160, 139.9, 235, 269.8, "r"], ["line", 160, 139.9, 85, 269.8, "r"], ["line", 160, 139.9, 10, 139.9, "r"], ["t", 235, 97, "1", "g", 30], ["t", 235, 183, "2", "g", 30], ["t", 160, 226, "3", "g", 30], ["t", 85, 183, "4", "g", 30]]},
-    {"k": "own", "marks": [["dot", 160, 139.9, "r"], ["line", 160, 139.9, 235, 10, "r"], ["line", 160, 139.9, 310, 139.9, "r"], ["line", 160, 139.9, 235, 269.8, "r"], ["line", 160, 139.9, 85, 269.8, "r"], ["line", 160, 139.9, 10, 139.9, "r"], ["t", 235, 97, "1", "g", 30], ["t", 235, 183, "2", "g", 30], ["t", 160, 226, "3", "g", 30], ["t", 85, 183, "4", "g", 30], ["t", 122, 75, "rhombus", "b", 26]]}
-   ]
-  },
-  "note": "The rhombus can be in any place."
+  "answer": "There are 4 cubes.",
+  "pic": {"fp": "2mpwbi", "make": [["Build this shape with real cubes.", {"k": "own"}], ["Take the top cube off. Put it on the table.", {"k": "gk", "p": [["row", ["sol", "cube"], ["sol", "cube"], ["sol", "cube"], {"gap": -55}], ["sol", "cube", "top cube"]]}], ["Put all the cubes in 1 line. Touch and count.", {"k": "gk", "p": [["row", ["sol", "cube", "1"], ["sol", "cube", "2"], ["sol", "cube", "3"], ["sol", "cube", "?"], {"gap": 14}]]}]], "see": [["Look at the bottom row. Count the cubes.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38]]}], ["Look up. Count on for the top cube.", {"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38], ["t", 29, 45, "?"]]}], ["So write how many cubes.", [{"k": "own", "marks": [["t", 29, 91, "1", "n", 38], ["t", 75, 91, "2", "n", 38], ["t", 121, 91, "3", "n", 38], ["t", 29, 45, "?"]]}, {"k": "eq", "rows": ["? cubes"]}]]]},
+  "fill": [
+   "4",
+   "4"
+  ]
  },
  "wedo-4": {
   "asks": {"n": 3, "1": "Start at 1 corner. Where must the line go?"},

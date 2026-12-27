@@ -147,22 +147,27 @@
   "answer": "a = 3 cm. b = 4 cm. The perimeter is 34 cm."
  },
  "exit-0": {
-  "goal": "We find: the perimeter of the shape.",
+  "goal": "We find: side a, then the perimeter.",
   "steps": [
-   "Label every side: 4, 5, 3, 3, 7 and 8 cm.",
-   "Start at the dot. Add each side once: 4 + 5 = 9. 9 + 3 = 12.",
-   "Keep going: 12 + 3 = 15. 15 + 7 = 22.",
-   "So 22 + 8 = 30. The perimeter is 30 cm."
+   "Look at the side across from a. It is 11 cm.",
+   "3 and a make 11. So a = 11 − 3 = 8 cm.",
+   "Add each side once: 3 + 3 + 8 = 14.",
+   "Keep going: 14 + 2 + 11 = 27.",
+   "So 27 + 5 = 32. a = 8 cm. The perimeter is 32 cm."
   ],
-  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "why": "The 2 short sides together are as long as the side across from them. Then we add every side once.",
   "say": [
-   "Start at the dot.",
-   "Add each side once.",
-   "The perimeter is 30 cm."
+   "3 and a make 11.",
+   "a is 8 cm.",
+   "The perimeter is 32 cm."
   ],
-  "answer": "The perimeter is 30 cm.",
-  "note": "The answer key is empty. The answer (30 cm) is worked out from the card's numbers.",
-  "keep": [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"]}]}, [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["4 + 5 + 3 = 12"]}], [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2, 3, 4]}]}, {"k": "eq", "rows": ["12 + 3 + 7 = 22"]}], [{"k": "shape", "shapes": [{"p": [[0, 8], [4, 8], [4, 3], [7, 3], [7, 0], [0, 0]], "sides": ["4 cm", "5 cm", "3 cm", "3 cm", "7 cm", "8 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "eq", "rows": ["22 + 8 = 30"]}]]
+  "answer": "a = 8 cm. The perimeter is 32 cm.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "a", "2 cm", "11 cm", "5 cm"], "trace": [4]}]}, [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "a", "2 cm", "11 cm", "5 cm"], "trace": [0, 2]}]}, {"k": "bar", "rows": [{"parts": [[11, "11 cm", "r"]]}, {"parts": [[3, "3 cm", "o"], [8, "a = ?", "g"]]}]}], [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "8 cm", "2 cm", "11 cm", "5 cm"], "trace": [0, 1, 2]}]}, {"k": "eq", "rows": ["3 + 3 + 8 = 14"]}], [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "8 cm", "2 cm", "11 cm", "5 cm"], "trace": [0, 1, 2, 3, 4]}]}, {"k": "eq", "rows": ["14 + 2 + 11 = 27"]}], [{"k": "shape", "shapes": [{"p": [[0, 5], [3, 5], [3, 2], [11, 2], [11, 0], [0, 0]], "sides": ["3 cm", "3 cm", "8 cm", "2 cm", "11 cm", "5 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "eq", "rows": ["27 + 5 = 32"]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "8",
+   "32"
+  ]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",

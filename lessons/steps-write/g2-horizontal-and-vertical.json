@@ -261,37 +261,27 @@
   }
  },
  "ido-1": {
-  "asks": {"n": 4, "3": "Which lines go straight up and down?"},
-  "boxes": ["A", "C"],
-  "goal": "We find: the 2 vertical lines.",
+  "asks": {"n": 4, "1": "Which lines go straight up and down?"},
+  "goal": "We find: the vertical lines. Then we draw one.",
   "steps": [
-   "Vertical means straight up and down.",
-   "B slopes.",
-   "D goes straight across.",
-   "So A and C are vertical. Circle A and C."
+   "Vertical means straight up and down. B slopes. No.",
+   "A and C go straight up and down. Yes.",
+   "Start on a corner of the grid.",
+   "So A and C are vertical, and the new line goes straight down."
   ],
   "why": "Vertical lines go straight up and down. They can be long or short.",
   "say": [
    "Vertical is up and down.",
-   "Long or short is fine.",
-   "A and C are vertical."
+   "A and C are vertical.",
+   "I draw straight down."
   ],
-  "answer": "A and C are the vertical lines.",
-  "pic": {
-   "fp": "12tq2s1",
-   "make": [
-    ["Tie a weight to a string. Let it hang. It hangs straight down. This is vertical.", [{"k": "shape", "shapes": [{"p": [[-0.03, 3.6], [0.03, 3.6], [0.03, 1], [0.25, 1], [0.55, 0.7], [0.55, 0.3], [0.25, 0], [-0.25, 0], [-0.55, 0.3], [-0.55, 0.7], [-0.25, 1], [-0.03, 1]], "c": "b", "t": ""}]}, {"k": "gk", "p": [["t", "a weight on a string", "k", 24]]}]],
-    ["Hold the string beside each line.", {"k": "own", "marks": [["line", 90, 22, 90, 80, "b"], ["line", 194, 22, 194, 80, "b"], ["line", 298, 22, 298, 80, "b"], ["line", 414, 22, 414, 80, "b"], ["dot", 90, 84, "b"], ["dot", 194, 84, "b"], ["dot", 298, 84, "b"], ["dot", 414, 84, "b"]], "crop": [-6, 0, 438, 142]}],
-    ["Look at B. Is the top right above the bottom?", {"k": "own", "marks": [["line", 90, 22, 90, 80, "b"], ["line", 194, 22, 194, 80, "b"], ["line", 298, 22, 298, 80, "b"], ["line", 414, 22, 414, 80, "b"], ["dot", 90, 84, "b"], ["dot", 194, 84, "b"], ["dot", 298, 84, "b"], ["dot", 414, 84, "b"], ["ring", 104, 2, 102, 138]], "crop": [-6, 0, 438, 142]}]
-   ],
-   "see": [
-    ["Look at the 4 lines: A, B, C and D. Which way does each line go?", {"k": "own"}],
-    ["Vertical means straight up and down, like the red sides of a door.", [{"k": "own", "h": 150}, {"k": "shape", "shapes": [{"p": [[0, 0], [2.4, 0], [2.4, 4.4], [0, 4.4]], "c": "y", "trace": [1, 3], "t": "a door"}]}]],
-    ["Draw an arrow straight down beside each line. Do A and B go the same way as their arrows?", {"k": "own", "marks": [["arrow", 90, 22, 90, 88, "b"], ["arrow", 194, 22, 194, 88, "b"], ["arrow", 298, 22, 298, 88, "b"], ["arrow", 414, 22, 414, 88, "b"], ["ring", 0, 2, 102, 138], ["ring", 104, 2, 102, 138]], "crop": [-6, 0, 438, 142]}],
-    ["Do C and D go the same way as their arrows? Short lines count too.", {"k": "own", "marks": [["arrow", 90, 22, 90, 88, "b"], ["arrow", 194, 22, 194, 88, "b"], ["arrow", 298, 22, 298, 88, "b"], ["arrow", 414, 22, 414, 88, "b"], ["ring", 208, 2, 102, 138], ["ring", 312, 2, 116, 138]], "crop": [-6, 0, 438, 142]}],
-    ["So circle the 2 lines that go the same way as the arrows.", {"k": "own", "marks": [["arrow", 90, 22, 90, 88, "b"], ["arrow", 194, 22, 194, 88, "b"], ["arrow", 298, 22, 298, 88, "b"], ["arrow", 414, 22, 414, 88, "b"]], "crop": [-6, 0, 438, 142]}]
-   ]
-  }
+  "answer": "A and C. A vertical line goes straight up and down.",
+  "boxes": [
+   "A",
+   "C"
+  ],
+  "keep": [{"k": "own", "marks": [["x", 128, 39, 50, 50]]}, {"k": "own", "marks": [["ring", 18, 20, 62, 128, "r"], ["ring", 226, 20, 62, 128, "r"]]}, {"k": "own", "marks": [["ring", 18, 20, 62, 128, "r"], ["ring", 226, 20, 62, 128, "r"], ["dot", 442, 46, "r"]]}, {"k": "own", "marks": [["ring", 18, 20, 62, 128, "r"], ["ring", 226, 20, 62, 128, "r"], ["line", 442, 46, 442, 166, "r"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "asks": {"n": 4, "3": "Which lines go straight up and down?"},
@@ -541,19 +531,25 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"], ["path", "M230.29 47.86L50.86 227.29", "r"]]}, {"k": "own", "marks": [["path", "M50.86 47.86h179.43", "r"], ["path", "M50.86 47.86v179.43", "r"], ["path", "M230.29 47.86L50.86 227.29", "r"], ["path", "M320 47.86L320 227.29L544.29 227.29L499.43 92.71z", "b"]]}]}
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "Which line is horizontal: the line across or the line down?"},
-  "goal": "We decide: horizontal or vertical for each line.",
+  "asks": {"n": 4, "1": "Which line goes straight up and down?"},
+  "goal": "We find: the vertical line. Then we draw a horizontal line.",
   "steps": [
-   "Draw a line across the page. It goes from side to side.",
-   "Draw a line down the page. It goes from top to bottom.",
-   "So the line across is horizontal. The line down is vertical."
+   "Vertical is straight up and down. A slopes. B goes across.",
+   "C goes up and down. C is vertical.",
+   "Horizontal is straight across. Start on a corner of the grid.",
+   "So line C is vertical, and the new line goes straight across."
   ],
-  "why": "Horizontal lines go across, like the horizon. Vertical lines go up and down.",
+  "why": "Vertical goes up and down. Horizontal goes across.",
   "say": [
-   "Across is horizontal.",
-   "Down is vertical."
+   "Vertical is up and down: C.",
+   "Horizontal is across.",
+   "I draw across."
   ],
-  "answer": "Across: horizontal. Down: vertical.",
-  "keep": [{"k": "gk", "p": [["grid", 8, 5, {"a": [[1, 2.5, 7, 2.5]]}], ["t", "across", "n", 28]]}, {"k": "gk", "p": [["grid", 8, 5, {"a": [[4, 0.5, 4, 4.5]]}], ["t", "down", "n", 28]]}, {"k": "gk", "p": [["row", ["col", ["grid", 6, 4, {"a": [[0.5, 2, 5.5, 2]]}], ["t", "across: horizontal", "b", 26]], ["col", ["grid", 6, 4, {"a": [[3, 0.5, 3, 3.5]]}], ["t", "down: vertical", "b", 26]]]]}]
+  "answer": "Line C. A horizontal line goes straight across.",
+  "boxes": [
+   "C"
+  ],
+  "keep": [{"k": "own", "marks": [["x", 24, 39, 50, 50]]}, {"k": "own", "marks": [["ring", 226, 20, 62, 128, "r"]]}, {"k": "own", "marks": [["ring", 226, 20, 62, 128, "r"], ["dot", 402, 86, "r"]]}, {"k": "own", "marks": [["ring", 226, 20, 62, 128, "r"], ["line", 402, 86, 522, 86, "r"]]}],
+  "pic": {"first": true, "see": []}
  }
 }

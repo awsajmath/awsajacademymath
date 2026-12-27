@@ -99,21 +99,20 @@
  "exit-0": {
   "goal": "We find: 0.6 × 0.3.",
   "steps": [
-   "0.6 is 6 tenths. 0.3 is 3 tenths.",
-   "Use the whole-number fact: 6 × 3 = 18.",
-   "Tenths × tenths make hundredths: 18 hundredths.",
-   "Write 18 hundredths as a decimal: move the digits 2 places right.",
+   "The grid is 1 whole. Blue is 6 columns: 0.6. Yellow is 3 rows: 0.3.",
+   "Count the green part: 6 × 3 = 18 small squares.",
+   "1 small square is 1 hundredth. 18 squares are 18 hundredths.",
    "So 0.6 × 0.3 = 0.18."
   ],
-  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "why": "Green has both colors: it is 0.3 of 0.6. 1 small square is 1 hundredth.",
   "say": [
    "Tenths × tenths = hundredths.",
    "6 × 3 = 18.",
    "0.6 × 0.3 = 0.18."
   ],
-  "answer": "6 × 3 = 18, so 0.6 × 0.3 = 0.18.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "eq", "rows": ["0.6 = 6 tenths", "0.3 = 3 tenths"]}, [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "eq", "rows": ["6 × 3 = 18"]}], {"k": "eq", "rows": ["tenths × tenths = hundredths", "6 tenths × 3 tenths = 18 hundredths"]}, [{"k": "pv", "cols": "T O . t h", "rows": [["", "18"], ["÷ 100", "?.??"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["2 places to the right"]}], [{"k": "pv", "cols": "T O . t h", "rows": [["", "18"], ["÷ 100", "0.18"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.6 × 0.3 = {b:0.18}", 36]]}]]
+  "answer": "18 hundredths. 0.6 × 0.3 = 0.18.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 65, 39, 114, 186, "b"], ["ring", 65, 39, 186, 60, "o"]]}, [{"k": "own", "marks": [["ring", 65, 39, 114, 60, "r"]]}, {"k": "gk", "p": [["eq", "6 × 3 = {b:18}", 36]]}], [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "eq", "rows": ["18 hundredths"]}], [{"k": "pv", "cols": "T O . t h", "rows": [["", "18"], ["÷ 100", "0.18"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.6 × 0.3 = {b:0.18}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: 1.4 × 0.2.",
@@ -152,21 +151,23 @@
   "answer": "3 tenths × 4 tenths = 12 hundredths. 0.3 × 0.4 = 0.12."
  },
  "ido-1": {
-  "goal": "We find: 1.2 × 0.3.",
+  "goal": "We find: 1.2 × 0.3. We estimate first.",
   "steps": [
-   "1.2 is 12 tenths. 0.3 is 3 tenths.",
-   "Use the whole-number fact: 12 × 3 = 36.",
+   "Estimate: 1.2 is close to 1. 1 × 0.3 = 0.3.",
+   "1.2 is 12 tenths. 0.3 is 3 tenths. Use the fact 12 × 3 = 36.",
    "Tenths × tenths make hundredths: 36 hundredths.",
    "Write 36 hundredths as a decimal: move the digits 2 places right.",
-   "So 1.2 × 0.3 = 0.36."
+   "So 1.2 × 0.3 = 0.36. It is close to the estimate, 0.3."
   ],
-  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller.",
+  "why": "Each number is 10 times smaller than the whole number, so the answer is 100 times smaller. The estimate shows that the answer makes sense.",
   "say": [
-   "Tenths × tenths = hundredths.",
+   "I estimate first: 0.3.",
    "12 × 3 = 36.",
    "1.2 × 0.3 = 0.36."
   ],
-  "answer": "12 × 3 = 36. 12 tenths × 3 tenths = 36 hundredths. 1.2 × 0.3 = 0.36."
+  "answer": "Estimate: 0.3. 12 × 3 = 36. 1.2 × 0.3 = 0.36.",
+  "pic": {"first": true, "see": []},
+  "keep": [[{"k": "line", "lo": 0, "hi": 2, "step": 0.2, "lab": [0, 1, 2], "pts": [[1.2, "1.2", "r"]], "ring": [1]}, {"k": "eq", "rows": ["1 × 0.3 = 0.3"]}], [{"k": "arr", "r": 3, "c": 12, "as": "sq", "top": "12", "side": "3"}, {"k": "eq", "rows": ["12 × 3 = 36"]}], {"k": "eq", "rows": ["tenths × tenths = hundredths", "12 tenths × 3 tenths = 36 hundredths"]}, [{"k": "pv", "cols": "T O . t h", "rows": [["", "36"], ["÷ 100", "?.??"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["2 places to the right"]}], [{"k": "pv", "cols": "T O . t h", "rows": [["", "36"], ["÷ 100", "0.36"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "1.2 × 0.3 = {b:0.36}", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: 0.2 × 0.3.",

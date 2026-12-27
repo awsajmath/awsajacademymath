@@ -328,35 +328,21 @@
   }
  },
  "wedo-4": {
-  "asks": {"n": 4, "2": "Which is more: 2 tens or 1 ten?"},
-  "goal": "We decide: is 19 greater than 20?",
+  "goal": "We find: how many more tens make 40.",
   "steps": [
-   "20 is 2 full tens.",
-   "19 is 1 ten and 9 ones.",
-   "2 tens is more than 1 ten.",
-   "So circle No and greater. 20 is greater than 19."
+   "Count the full frames: 2 tens. That is 20.",
+   "Fill 1 more frame: 30.",
+   "Fill 1 more frame: 40.",
+   "So 2 more tens make 40."
   ],
-  "why": "Compare the tens first. More tens is greater.",
+  "why": "40 is 4 tens. 2 tens and 2 tens make 4 tens.",
   "say": [
-   "20 is 2 tens.",
-   "19 is 1 ten, 9 ones.",
-   "20 is greater."
+   "40 is 4 tens.",
+   "2 more tens make 40."
   ],
-  "answer": "No. 20 is 2 full tens. 19 is 1 ten and 9 ones. 20 is greater.",
-  "pic": {
-   "fp": "yujp8l",
-   "make": [
-    ["Build 19. Fill the first frame, then the next.", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 9], {"gap": 24}], ["t", "19"]]}],
-    ["Build 20 under it.", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 9], {"gap": 24}], ["t", "19"], ["row", ["tf", 10], ["tf", 10], {"gap": 24}], ["t", "20"]]}],
-    ["Look for the empty box. Which has more full frames?", "="]
-   ],
-   "see": [
-    ["Look at 19. Ring the full tens.", {"k": "own", "marks": [["ring", 5, 49, 116, 50]]}],
-    ["Look at 20. Ring the full tens.", {"k": "own", "marks": [["ring", 5, 49, 116, 50], ["ring", 149, 49, 116, 50], ["ring", 149, 105, 116, 50]]}],
-    ["Compare the tens first. Which has more tens?", [{"k": "own", "h": 170, "marks": [["ring", 5, 49, 116, 50], ["ring", 149, 49, 116, 50], ["ring", 149, 105, 116, 50]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "9"], ["2", "0"]], {"hl": 0, "names": ["19", "20"]}]]}]],
-    ["So circle Yes or No. Then circle greater or less.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["t", "20 is ... than 19."], ["opt", ["greater", "less"]]]}]]
-   ]
-  }
+  "answer": "2 more tens. 40 is 4 tens.",
+  "keep": [{"k": "gk", "p": [["row", ["tf", 10], ["tf", 10], {"gap": 18}], ["row", ["tf", 0], ["tf", 0], {"gap": 18}], ["eq", "20", 38]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 10], {"gap": 18}], ["row", ["tf", 10], ["tf", 0], {"gap": 18}], ["eq", "30", 38]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 10], {"gap": 18}], ["row", ["tf", 10], ["tf", 10], {"gap": 18}], ["eq", "40", 38]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 10], {"gap": 18}], ["row", ["tf", 10], ["tf", 10], {"gap": 18}], ["eq", "{b:2} more tens make 40", 38]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "How many jumps of 10 do we make?"},

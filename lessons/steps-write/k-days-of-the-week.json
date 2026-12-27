@@ -548,21 +548,22 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "Is tomorrow 1 day before or after?"},
-  "goal": "We find: the day after Monday.",
+  "goal": "We find: the missing day.",
   "steps": [
-   "Find today on the track: Monday.",
-   "Tomorrow is 1 day after today. Step on 1 day.",
-   "So tomorrow is Tuesday. Circle Tuesday."
+   "Say the days from Sunday: Sunday, Monday, Tuesday ...",
+   "Look after the gap: Thursday.",
+   "Which day comes after Tuesday and before Thursday?",
+   "So the missing day is Wednesday. Circle Wednesday."
   ],
-  "why": "Tuesday comes just after Monday.",
+  "why": "The days always come in the same order.",
   "say": [
-   "Today is Monday.",
-   "Step on 1 day.",
-   "Tomorrow is Tuesday."
+   "Sunday, Monday, Tuesday.",
+   "Wednesday, Thursday.",
+   "Wednesday is missing."
   ],
-  "answer": "Tuesday",
-  "keep": [{"k": "own", "marks": [["ring", 106, 6, 96, 62]], "crop": [0, -56, 408, 166]}, {"k": "own", "marks": [["ring", 106, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, [{"k": "own", "marks": [["ring", 206, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, {"k": "gk", "p": [["opt", ["Sunday", ["Tuesday", "now"]], {"per": 2}]]}]]
+  "answer": "Wednesday",
+  "keep": [{"k": "own", "marks": [["ring", 4, 4, 104, 66, "r"], ["ring", 108, 4, 104, 66, "r"], ["ring", 212, 4, 104, 66, "r"]]}, {"k": "own", "marks": [["ring", 420, 4, 104, 66, "r"]]}, {"k": "own", "marks": [["ring", 212, 4, 104, 66, "r"], ["ring", 420, 4, 104, 66, "r"], ["arrow", 264, -10, 368, -10, "b"], ["t", 316, -34, "next day", "b", 26]], "crop": [0, -54, 528, 130]}, [{"k": "own", "marks": [["t", 368, 37, "Wed", "b", 28]]}, {"k": "gk", "p": [["opt", ["Friday", ["Wednesday", "now"], "Saturday"]]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 3, "1": "What number does Tuesday get?"},

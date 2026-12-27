@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The units are different, so I change seconds to minutes.",
-   "ask": "How many 60s are in 420?",
+   "say": "In this problem we find the longer time.",
+   "ask": "How many hours is 420 minutes?",
    "look_for": {
-    "right": "420 seconds: it is 7 minutes.",
-    "mistake": "Circles 6 minutes: thinks minutes are always longer than seconds."
+    "right": "420 minutes (7 hours)",
+    "mistake": "Circles 6 hours: thinks hours are always longer than minutes."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "How many minutes is 360 seconds?",
+   "ask": "How many minutes are in 1 hour? How many minutes is 360 seconds?",
    "look_for": {
-    "right": "1: 240 · 2: 360 seconds (6 minutes)",
-    "mistake": "Circles 5 minutes: thinks seconds are always shorter."
+    "right": "1: 480 · 2: 360 seconds (6 minutes)",
+    "mistake": "Writes 800 for 1: uses 100 minutes in 1 hour."
    }
   },
   {

@@ -97,21 +97,22 @@
   "answer": "four hundred eighty-one thousand, three hundred eighty-four"
  },
  "ido-1": {
-  "goal": "We find: the missing part, then the number from words.",
+  "goal": "We find: 508,061 in expanded form, then the number from words.",
   "steps": [
-   "508,061: the 8 is in the thousands. The missing part is 8,000.",
+   "508,061: 4 digits are not 0. Find the value of each one.",
+   "The parts are 500,000, 8,000, 60 and 1. The 0s get no part.",
    "Four hundred two thousand: write 402 before the comma.",
    "Eighteen is 1 ten and 8 ones. What goes in the hundreds?",
    "So write 0 in the hundreds. The number is 402,018."
   ],
-  "why": "After the comma there are always 3 digits. A 0 holds each empty place.",
+  "why": "Each digit is worth its place. A 0 has no part, but it holds the empty place.",
   "say": [
-   "The 8 is worth 8,000.",
+   "One part for each digit.",
    "402 before the comma.",
    "018 after it."
   ],
   "answer": "508,061 = 500,000 + 8,000 + 60 + 1. The number is 402,018.",
-  "pic": {"first": 1, "make": [["Put 4 counters in HTh and 2 in Th: four hundred two thousand.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2}]}], ["Put 1 in the tens and 8 in the ones: eighteen.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}]}], ["Which 2 places are empty? Write 0 there.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}], "hl": ["TTh", "H"]}]], "see": [["Part 1: write 508,061 in a chart. What is the 8 worth?", {"k": "pv", "rows": ["508,061"], "cols": "HTh TTh Th H T O", "ring": [[0, "Th"]]}], ["Part 2: read the words. “Thousand” is where the comma goes.", {"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["four hundred two thousand", "eighteen"]]}], ["Write 402 before the comma. We need 3 digits after it.", {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O"}]], "write": [[{"k": "pv", "rows": ["508,061"], "cols": "HTh TTh Th H T O", "hl": ["Th"], "ring": [[0, "Th"]]}, {"k": "eq", "rows": ["500,000 + 8,000 + 60 + 1"], "size": 30}], {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O", "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "rows": ["402,?18"], "cols": "HTh TTh Th H T O", "hl": ["H", "T", "O"]}, [{"k": "pv", "rows": ["402,018"], "cols": "HTh TTh Th H T O"}, {"k": "tab", "head": ["four hundred two thousand", "eighteen"], "rows": [["402", "018"]]}]]}
+  "pic": {"first": 1, "make": [["Part 1: put 5 counters in HTh, 8 in Th, 6 in T and 1 in O. Say each part.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "Th": 8, "T": 6, "O": 1}]}], ["Part 2: put 4 in HTh, 2 in Th, 1 in T and 8 in O: 402 thousand, eighteen.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}]}], ["Which 2 places are empty? Write 0 there.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 4, "Th": 2, "T": 1, "O": 8}], "hl": ["TTh", "H"]}]], "see": [["Part 1: write 508,061 in a chart. What is each digit worth?", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["508,061"], "ring": [[0, "HTh"], [0, "Th"], [0, "T"], [0, "O"]]}], ["Part 2: read the words. “Thousand” is where the comma goes.", {"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["four hundred two thousand", "eighteen"]]}], ["Write 402 before the comma. We need 3 digits after it.", {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O"}]], "write": [[{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["508,061"], "ring": [[0, "HTh"], [0, "Th"], [0, "T"], [0, "O"]]}, {"k": "eq", "rows": ["508,061 = ? + ? + ? + ?"], "size": 30}], [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["508,061"], "ring": [[0, "HTh"], [0, "Th"], [0, "T"], [0, "O"]]}, {"k": "eq", "rows": ["500,000 + 8,000 + 60 + 1"], "size": 30}], {"k": "pv", "rows": ["402,???"], "cols": "HTh TTh Th H T O", "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "rows": ["402,?18"], "cols": "HTh TTh Th H T O", "hl": ["H", "T", "O"]}, [{"k": "pv", "rows": ["402,018"], "cols": "HTh TTh Th H T O"}, {"k": "tab", "head": ["four hundred two thousand", "eighteen"], "rows": [["402", "018"]]}]]}
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "How do you say 619 in words?"},
@@ -234,21 +235,22 @@
   "answer": "four hundred twenty-six thousand, two hundred eighty-one"
  },
  "youdo-1": {
-  "asks": {"n": 4, "1": "Which part of 735,148 do we say with thousand?"},
-  "goal": "We find: 735,148 in words.",
+  "asks": {"n": 5, "2": "How much are 2 thousands and 5 hundreds worth?"},
+  "goal": "We find: 362,519 in parts by place.",
   "steps": [
-   "Split 735,148 at the comma: 735 and 148.",
-   "735 is seven hundred thirty-five: say thousand.",
-   "148 is one hundred forty-eight.",
-   "So 735,148 is seven hundred thirty-five thousand, one hundred forty-eight."
+   "Write 362,519 in a place value chart.",
+   "3 hundred thousands is 300,000. 6 ten thousands is 60,000.",
+   "2 thousands is 2,000. 5 hundreds is 500.",
+   "1 ten is 10. 9 ones is 9.",
+   "So 362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
   ],
-  "why": "Read each group of 3, then say its name.",
+  "why": "Each digit is worth its place, so the parts add up to 362,519.",
   "say": [
-   "Split at the comma.",
-   "Read each group.",
-   "Say thousand."
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
   ],
-  "answer": "seven hundred thirty-five thousand, one hundred forty-eight"
+  "answer": "362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
  },
  "youdo-2": {
   "asks": {"n": 3, "1": "Which 3 digits do we write for eleven?"},
@@ -287,22 +289,21 @@
   "seePics": [-1, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["25347?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
  },
  "youdo-4": {
-  "asks": {"n": 5, "2": "How much are 2 thousands and 5 hundreds worth?"},
-  "goal": "We find: 362,519 in parts by place.",
+  "asks": {"n": 4, "1": "Which part of 735,148 do we say with thousand?"},
+  "goal": "We find: 735,148 in words.",
   "steps": [
-   "Write 362,519 in a place value chart.",
-   "3 hundred thousands is 300,000. 6 ten thousands is 60,000.",
-   "2 thousands is 2,000. 5 hundreds is 500.",
-   "1 ten is 10. 9 ones is 9.",
-   "So 362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
+   "Split 735,148 at the comma: 735 and 148.",
+   "735 is seven hundred thirty-five: say thousand.",
+   "148 is one hundred forty-eight.",
+   "So 735,148 is seven hundred thirty-five thousand, one hundred forty-eight."
   ],
-  "why": "Each digit is worth its place, so the parts add up to 362,519.",
+  "why": "Read each group of 3, then say its name.",
   "say": [
-   "Find each digit.",
-   "Say what it is worth.",
-   "Add the parts to check."
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
   ],
-  "answer": "362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
+  "answer": "seven hundred thirty-five thousand, one hundred forty-eight"
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "How do we read the part before the comma?"},

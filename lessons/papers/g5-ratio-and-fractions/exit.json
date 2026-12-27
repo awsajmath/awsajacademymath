@@ -21,23 +21,23 @@
   {
    "id": "G5_Ratio_and_fractions-exit-1",
    "n": 1,
-   "prompt": "blue : green = 2 : 3. Find the number of parts and the fraction that is blue.",
+   "prompt": "Find the fraction. Then find the ratio.",
    "kind": "text",
-   "answer_line": "There are ___ parts altogether.\nThe fraction that is blue is ___ / ___",
-   "read_aloud": "Say: \"blue : green = 2 : 3. Find the number of parts and the fraction that is blue.\"",
+   "answer_line": "blue : green = 3 : 7\nBlue is ⟦3⟧ / ⟦10⟧ of the whole.\n5/8 of the cars are red. The rest are white.\nred : white = ⟦5⟧: ⟦3⟧",
+   "read_aloud": "Say: \"Find the fraction. Then find the ratio.\"",
    "ccss": "6.RP.A.1",
    "source_lesson": {
     "title": "Ratio and fractions",
     "url": "lessons/g5-ratio-and-fractions/",
     "problem": "Exit 1"
    },
-   "answer": "5; 2/5",
-   "answer_full": "5; 2/5",
-   "work": "<p class=\"frame\">There are <span class=\"box\"></span> parts altogether.</p><p class=\"frame\">The fraction that is blue is <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "answer": "blue is 3/10. red : white = 5 : 3",
+   "answer_full": "blue is 3/10. red : white = 5 : 3",
+   "work": "<p class=\"frame\">blue : green = 3 : 7</p><p class=\"frame\">Blue is <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\" data-an=\"3\"></span></span><span class=\"fd\"><span class=\"box\" data-an=\"10\"></span></span></span> of the whole.</p><p class=\"frame\"><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">8</span></span> of the cars are red. The rest are white.</p><p class=\"frame\">red : white = <span class=\"box\" data-an=\"5\"></span> : <span class=\"box\" data-an=\"3\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we go from ratio to fraction.",
-    "ell": "Read the problem aloud.",
-    "tier2": "Allow counters."
+    "introduce": "In this problem we go from a ratio to a fraction, and back.",
+    "ell": "Students say: “I add the parts / to find the *whole*. | 3 + 7 = [10]. Blue is [3 tenths]. / 8 − 5 = [3]. / red : white = [5 : 3].”",
+    "tier2": "Draw the bar first: 3 blue boxes and 7 green boxes. Then count all."
    }
   },
   {

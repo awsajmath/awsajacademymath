@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Multiply both numbers by 10.",
-   "ask": "What is 36 ÷ 4?",
+   "say": "0.4 is tenths, so × 10. 0.04 is hundredths, so × 100. I do it to both numbers.",
+   "ask": "What do I multiply 0.04 by to make 4?",
    "look_for": {
-    "right": "9",
-    "mistake": "Writes 0.9: multiplies only 0.4 by 10, so works 3.6 ÷ 4."
+    "right": "9 and 9",
+    "mistake": "Writes 0.9: makes only 0.4 bigger, so works 3.6 ÷ 4."
    }
   },
   {

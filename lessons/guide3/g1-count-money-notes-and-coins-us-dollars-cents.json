@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Check if the coins make QR 1.",
-   "ask": "How much do the notes and coins make?",
+   "say": "Notes first. Make QR 1 with the coins. Then look for coins that are left.",
+   "ask": "Which coin is left?",
    "look_for": {
-    "right": "QR 16",
-    "mistake": "Writes QR 19: counts each 25 dh coin as QR 1."
+    "right": "QR 56 and 10 dh",
+    "mistake": "Writes QR 57: counts the 10 dh coin as QR 1."
    }
   },
   {

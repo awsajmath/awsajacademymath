@@ -21,23 +21,23 @@
   {
    "id": "G2_Multiples_of_2-exit-1",
    "n": 1,
-   "prompt": "Write the next multiple of 2 after 30, and the one before 30.",
+   "prompt": "What is the next multiple of 2 after 138? Is 257 even?",
    "kind": "text",
-   "answer_line": "Next: ___\nBefore: ___",
-   "read_aloud": "Say: \"Write the next multiple of 2 after 30, and the one before 30.\"",
+   "answer_line": "Next: ⟦140⟧\n257: The ones digit is ⟦7⟧.\nYes No",
+   "read_aloud": "Say: \"What is the next multiple of 2 after 138? Is 257 even?\"",
    "ccss": "2.OA.C.3, 2.OA.C.4",
    "source_lesson": {
     "title": "Multiples of 2",
     "url": "lessons/g2-multiples-of-2/",
     "problem": "Exit 1"
    },
-   "answer": "32 · 28",
-   "answer_full": "32 · 28",
-   "work": "<p class=\"frame\">Next: <span class=\"box\"></span></p><p class=\"frame\">Before: <span class=\"box\"></span></p>",
+   "answer": "140 · The ones digit is 7. No, 257 is odd",
+   "answer_full": "140 · The ones digit is 7. No, 257 is odd",
+   "work": "<p class=\"frame\">Next: <span class=\"box\" data-an=\"140\"></span></p><p class=\"frame\">257: The ones digit is <span class=\"box\" data-an=\"7\"></span>.</p><p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
    "teacher": {
-    "introduce": "In this problem we find the multiples of 2 next to 30.",
-    "ell": "Point to “next” and “before” in the frames.",
-    "tier2": "Allow a number line in 2s."
+    "introduce": "In this problem we find the next multiple of 2. Then we tell if a number is even.",
+    "ell": "Students say: “I count on 2. / After 138 comes [140]. | The *ones digit* is [7]. / 257 is [not even].”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

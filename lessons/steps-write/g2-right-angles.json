@@ -122,23 +122,23 @@
   "answer": "The number is 604."
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "How many quarters are in a three-quarter turn?"},
-  "goal": "We find: how many right angles are in a half turn and a three-quarter turn.",
+  "asks": {"n": 4, "1": "Where does the paper corner fit?"},
+  "goal": "We find: the right angles, and how many are in a three-quarter turn.",
   "steps": [
-   "A right angle is a square corner. A quarter turn is 1 right angle.",
-   "A half turn is 2 quarters. Count the square corners: 1, 2.",
+   "Put a paper corner on each angle.",
+   "It fits B and D. A is too small. C is too big.",
    "A three-quarter turn is 3 quarters. Count: 1, 2, 3.",
-   "So a half turn is 2 right angles. A three-quarter turn is 3 right angles."
+   "So circle B and D, and write 3."
   ],
-  "why": "Each quarter of the circle is 1 square corner.",
+  "why": "A right angle is a square corner. Each quarter turn is 1 right angle.",
   "say": [
-   "A quarter turn is 1 right angle.",
-   "A half turn is 2.",
-   "A three-quarter turn is 3."
+   "The paper corner fits B and D.",
+   "A three-quarter turn",
+   "is 3 right angles."
   ],
-  "answer": "A half turn is 2 right angles. A three-quarter turn is 3 right angles.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["ang", 90, {"r": 1, "lab": "right angle"}]]}, {"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"]], "turn": 180}, {"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"], [90, "3", "y"]], "turn": 270}, {"k": "gk", "p": [["t", "half turn: 2 right angles", "b", 26], ["t", "three-quarter turn: 3 right angles", "b", 26]]}]
+  "answer": "B and D. A three-quarter turn is 3 right angles.",
+  "keep": [{"k": "own", "marks": [["path", "M24,130.7 L82,115.2 L66.4,57.2 L8.5,72.7 Z", "g"], ["path", "M244.8,128.9 L299.2,103.5 L273.8,49.1 L219.4,74.5 Z", "g"], ["path", "M467.4,126.7 H527.4 V66.7 H467.4 Z", "g"], ["path", "M755.4,24 H695.4 V84 H755.4 Z", "g"]]}, {"k": "own", "marks": [["path", "M244.8,128.9 L299.2,103.5 L273.8,49.1 L219.4,74.5 Z", "g"], ["path", "M755.4,24 H695.4 V84 H755.4 Z", "g"], ["ring", 186, 8, 184, 150, "r"], ["ring", 632, 4, 138, 154, "r"]]}, {"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"], [90, "3", "y"]], "turn": 270}, [{"k": "own", "marks": [["path", "M244.8,128.9 L299.2,103.5 L273.8,49.1 L219.4,74.5 Z", "g"], ["path", "M755.4,24 H695.4 V84 H755.4 Z", "g"], ["ring", 186, 8, 184, 150, "r"], ["ring", 632, 4, 138, 154, "r"]], "h": 200}, {"k": "gk", "p": [["eq", "three-quarter turn = {b:3}", 30]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-1": {
   "asks": {"n": 5, "2": "How many quarters are in a full turn?"},

@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Find what each interval is worth, then count up.",
+   "say": "Find 1 L, then count on in the intervals above it.",
    "ask": "What is the volume?",
    "look_for": {
-    "right": "500 mL",
-    "mistake": "Writes 5: counts the marks, not the mL."
+    "right": "1 L 800 mL",
+    "mistake": "Writes 1 L 400 mL: counts each interval as 100 mL."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Let's check your You Do answers.",
    "ask": "What is the volume in problem 3?",
    "look_for": {
-    "right": "1: 300 mL · 2: 500 mL · 3: 300 mL · 500 mL · 900 mL. Also 700 mL. 100 mL is halfway from 0 to 200.",
+    "right": "1: 300 mL · 2: 1 L 800 mL · 3: 300 mL · 500 mL · 900 mL. Also 700 mL. 100 mL is halfway from 0 to 200.",
     "mistake": "Writing 200 or 400 for halfway."
    }
   },
   {
    "n": 19,
-   "say": "Work alone, then check how you feel.",
+   "say": "Show me what you learned today on your own.",
    "ask": "What is each interval worth?",
    "look_for": {
-    "right": "100 mL; 700 mL",
-    "mistake": "Writes 520 mL: counts each interval as 10 mL."
+    "right": "250 mL; 1 L 250 mL",
+    "mistake": "Writes 1 L 100 mL: thinks every interval is 100 mL."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Find 1 L, then count on in the intervals above it.",
+   "say": "Find what each interval is worth, then count up.",
    "ask": "What is the volume?",
    "look_for": {
-    "right": "1 L 800 mL",
-    "mistake": "Writes 1 L 400 mL: counts each interval as 100 mL."
+    "right": "500 mL",
+    "mistake": "Writes 5: counts the marks, not the mL."
    }
   },
   {

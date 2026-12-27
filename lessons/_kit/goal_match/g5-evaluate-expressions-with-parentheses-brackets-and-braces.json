@@ -1,0 +1,274 @@
+{
+ "id": "G5_Evaluate_expressions_with_brackets",
+ "module": "g5_evaluate_expressions_brackets",
+ "gap": "The Exit asks for the value of each layer in a box. The I Dos only rewrite the line.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, prompt=\"Three layers. Write the value of each layer.\", svg=LAD(\"{20 − [2 × (3 + 1)]} ÷ 4\", fs=32), work=\"\", a=A(\"{20 − [2 × (3 + 1)]} ÷ 4\"), notes=\"SAY: This time we write the value of each layer in its box. Blue first: 3 + 1 = 4. Green next: 2 × 4 = 8. Purple next: 20 − 8 = 12. Then what is left: 12 ÷ 4 = 3.\")",
+   "g": {
+    "intro": "In this problem we work from the inside out with 3 layers. We write the value of each layer.",
+    "teach": "Same steps as before. Now each value goes in the box of its color, not on a new line.",
+    "how": [
+     "( ) first: 3 + 1 = 4. Write 4 in the blue box.",
+     "[ ] next: 2 × 4 = 8. Write 8 in the green box.",
+     "{ } next: 20 − 8 = 12. Write 12 in the purple box.",
+     "Then the ÷ outside: 12 ÷ 4 = 3."
+    ],
+    "say": "I work from the *inside out*. / Parentheses, then brackets, / then braces. | Parentheses [4], brackets [8], / braces [12]. / [12] ÷ [4] = [3].",
+    "tier": "Fewer: do only 2 × (3 + 1) first. Then 20 − 8, then ÷ 4.",
+    "watch": "Writing 12 for the answer (stops at the braces). Response: “What is left outside? ÷ 4.”",
+    "concrete": [
+     "Write each layer on a card in its color: blue ( ), green [ ], purple { }.",
+     "Work out the top card with counters, then the next: 4, 8, 12.",
+     "Share 12 counters into 4 groups: 3 in each."
+    ],
+    "visual": [
+     "Trace each layer in its color.",
+     "Write each value in the box of the same color."
+    ],
+    "words": "Which color is next? Which box is the same color?",
+    "best": [
+     {
+      "k": "expression",
+      "expr": "{20 − [2 × (3 + 1)]} ÷ 4",
+      "steps": true,
+      "model": true
+     },
+     {
+      "k": "equalgroups",
+      "groups": 2,
+      "each": 4,
+      "total": 8
+     },
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 12,
+      "groups": 4,
+      "each": 3
+     }
+    ]
+   },
+   "g3": {
+    "say": "Inside out again. Now each value goes in its color box.",
+    "ask": "Which layer is first?",
+    "right": "( ) = 4 · [ ] = 8 · { } = 12 · Answer 3",
+    "mistake": "Writes 12 for the answer: forgets the ÷ 4 outside."
+   },
+   "steps": {
+    "goal": "We find: {20 − [2 × (3 + 1)]} ÷ 4.",
+    "steps": [
+     "Work out 3 + 1 first. It is inside the ( ): 4.",
+     "Then the [ ]: 2 × 4 = 8.",
+     "Then the { }: 20 − 8 = 12.",
+     "Then divide 12 by 4.",
+     "So 12 ÷ 4 = 3. The answer is 3."
+    ],
+    "why": "We work from the inside out. Each layer becomes one number before the next.",
+    "say": [
+     "Parentheses, then brackets, then braces.",
+     "4, then 8, then 12.",
+     "12 ÷ 4 = 3."
+    ],
+    "answer": "( ) = 4; [ ] = 8; { } = 12; Answer 3.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        174,
+        12,
+        112,
+        36
+       ],
+       [
+        "t",
+        54.4,
+        108.8,
+        "4",
+        "b",
+        46
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        101,
+        10,
+        200,
+        40
+       ],
+       [
+        "t",
+        54.4,
+        108.8,
+        "4",
+        "b",
+        46
+       ],
+       [
+        "t",
+        145.6,
+        108.8,
+        "8",
+        "g",
+        46
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        9,
+        7,
+        306,
+        46
+       ],
+       [
+        "t",
+        54.4,
+        108.8,
+        "4",
+        "b",
+        46
+       ],
+       [
+        "t",
+        145.6,
+        108.8,
+        "8",
+        "g",
+        46
+       ],
+       [
+        "t",
+        236.8,
+        108.8,
+        "12",
+        "p",
+        46
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         54.4,
+         108.8,
+         "4",
+         "b",
+         46
+        ],
+        [
+         "t",
+         145.6,
+         108.8,
+         "8",
+         "g",
+         46
+        ],
+        [
+         "t",
+         236.8,
+         108.8,
+         "12",
+         "p",
+         46
+        ],
+        [
+         "t",
+         328,
+         108.8,
+         "?",
+         "r",
+         46
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "12 ÷ 4 = [?]",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         54.4,
+         108.8,
+         "4",
+         "b",
+         46
+        ],
+        [
+         "t",
+         145.6,
+         108.8,
+         "8",
+         "g",
+         46
+        ],
+        [
+         "t",
+         236.8,
+         108.8,
+         "12",
+         "p",
+         46
+        ],
+        [
+         "t",
+         328,
+         108.8,
+         "3",
+         "r",
+         46
+        ]
+       ],
+       "h": 230
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "12 ÷ 4 = {b:3}",
+         38
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "materials": "3 cards (blue, green, purple), 12 counters",
+   "show": [
+    "4",
+    "8",
+    "12",
+    "3"
+   ]
+  }
+ }
+}

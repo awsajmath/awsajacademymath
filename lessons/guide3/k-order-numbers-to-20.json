@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Let's order 14, 6 and 11.",
+   "say": "Let's order greatest first.",
    "ask": "What are the numbers in order?",
    "look_for": {
-    "right": "6, 11, 14",
-    "mistake": "Writes 14, 6, 11: copies the cards, does not sort."
+    "right": "16, 13, 7",
+    "mistake": "Writes 7, 13, 16: puts the smallest first, not the greatest."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 8, 12, 15 · 2: 9, 13, 20 · 3: 6, 11, 14 · 4: 7, 12, 15 · 12, 15, 20. 7, 12, 20 and 7, 15, 20 also work.",
+    "right": "1: 8, 12, 15 · 2: 9, 13, 20 · 3: 16, 13, 7 · 4: 7, 12, 15 · 12, 15, 20. 7, 12, 20 and 7, 15, 20 also work.",
     "mistake": "1: writes 12, 8, 15: copies the cards, does not sort."
    }
   },
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "What is the order, smallest first?",
+   "ask": "Which is the smallest? Which is the greatest?",
    "look_for": {
-    "right": "16, 17, 18",
-    "mistake": "Writes 16, 18, 17: copies the cards, does not sort."
+    "right": "14, 18, 20 and 20, 18, 14",
+    "mistake": "Writes 18, 14, 20: copies the cards, does not sort."
    }
   },
   {
@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
+   "say": "Let's order 14, 6 and 11.",
+   "ask": "What are the numbers in order?",
+   "look_for": {
+    "right": "6, 11, 14",
+    "mistake": "Writes 14, 6, 11: copies the cards, does not sort."
+   }
+  },
+  {
+   "n": 23,
    "say": "Let's count tiles and order the numbers.",
    "ask": "What are the numbers, greatest first?",
    "look_for": {
     "right": "17, 14, 9",
     "mistake": "Writes 9, 14, 17: puts the smallest first, not the greatest."
-   }
-  },
-  {
-   "n": 23,
-   "say": "Let's order greatest first.",
-   "ask": "What are the numbers in order?",
-   "look_for": {
-    "right": "16, 13, 7",
-    "mistake": "Writes 7, 13, 16: puts the smallest first, not the greatest."
    }
   },
   {

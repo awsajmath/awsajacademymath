@@ -1,0 +1,328 @@
+{
+ "id": "G5_Common_multiples",
+ "module": "g5_common_multiples",
+ "gap": "Exit 2 asks the first common multiple of 4 and 6. Students already saw it in I Do 2 and We Do 3.",
+ "new": {
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"Nia plays every 4 days. Khadija plays every 10 days. They both play today. In how many days will they next play on the same day?\", work=AN(S(\"□ days\"), \"20\"), a=\"20 days\")",
+   "g": {
+    "intro": "In this problem we find when Nia and Khadija next play on the same day.",
+    "teach": "Count in 4s and in 10s. The first number in both lists is 20.",
+    "how": [
+     "Nia: 4, 8, 12, 16, 20.",
+     "Khadija: 10, 20.",
+     "20 is the first number in both lists: 20 days."
+    ],
+    "say": "I find the *first common multiple* / of 4 and 10. | They play again / in [20] days.",
+    "tier": "Smaller: every 2 days and every 5 days first (10 days).",
+    "watch": "Writing 40 (4 × 10). Response: “Is there a smaller number in both lists?”",
+    "concrete": [
+     "Build a tower of 4-cube sticks and a tower of 10-cube sticks.",
+     "Add 1 stick at a time to the shorter tower.",
+     "Stop when both are the same height: 20 cubes."
+    ],
+    "visual": [
+     "Draw a number line from 0 to 20.",
+     "Jump in 4s above the line and in 10s below it.",
+     "The jumps land together at 20."
+    ],
+    "words": "Count in 4s. Count in 10s. What is the first number in both?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 20,
+      "step": 1,
+      "labels": "ends",
+      "jumps": [
+       [
+        0,
+        4,
+        ""
+       ],
+       [
+        4,
+        8,
+        ""
+       ],
+       [
+        8,
+        12,
+        ""
+       ],
+       [
+        12,
+        16,
+        ""
+       ],
+       [
+        16,
+        20,
+        ""
+       ]
+      ],
+      "marks": [
+       10,
+       20
+      ]
+     },
+     {
+      "k": "hundred",
+      "multiples": 4,
+      "window": [
+       1,
+       30
+      ]
+     },
+     {
+      "k": "multchart",
+      "col": 4
+     }
+    ]
+   },
+   "g3": {
+    "ask": "When will Nia and Khadija next play on the same day?",
+    "right": "1: 8, 16, 24 · 2: 20 days",
+    "mistake": "Writes 40 days for 2: multiplies 4 × 10."
+   },
+   "steps": {
+    "goal": "We find: in how many days Nia and Khadija next play on the same day.",
+    "steps": [
+     "They both play today. That is day 0.",
+     "Nia plays every 4 days. Count in 4s.",
+     "Khadija plays every 10 days. Count in 10s.",
+     "So the first number in both lists is 20. They next play on the same day in 20 days."
+    ],
+    "why": "20 = 4 × 5 and 20 = 10 × 2.",
+    "say": [
+     "I count in 4s and in 10s.",
+     "I find the first number in both.",
+     "They play again in 20 days."
+    ],
+    "answer": "They next play on the same day in 20 days.",
+    "keep": [
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 20,
+      "step": 1,
+      "jumps": [],
+      "lab": [
+       0
+      ],
+      "pts": [
+       [
+        0,
+        "today",
+        "g"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 20,
+       "step": 1,
+       "jumps": [
+        [
+         0,
+         4,
+         "4"
+        ],
+        [
+         4,
+         8,
+         "4"
+        ],
+        [
+         8,
+         12,
+         "4"
+        ],
+        [
+         12,
+         16,
+         "4"
+        ],
+        [
+         16,
+         20,
+         "4"
+        ]
+       ],
+       "lab": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "Nia: 4, 8, 12, 16, 20",
+         "b",
+         28
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 20,
+       "step": 1,
+       "jumps": [
+        [
+         0,
+         4,
+         "4"
+        ],
+        [
+         4,
+         8,
+         "4"
+        ],
+        [
+         8,
+         12,
+         "4"
+        ],
+        [
+         12,
+         16,
+         "4"
+        ],
+        [
+         16,
+         20,
+         "4"
+        ],
+        [
+         0,
+         10,
+         "10",
+         "b"
+        ],
+        [
+         10,
+         20,
+         "10",
+         "b"
+        ]
+       ],
+       "lab": [
+        0,
+        4,
+        8,
+        10,
+        12,
+        16,
+        20
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "Nia: 4, 8, 12, 16, 20",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "Khadija: 10, 20",
+         "b",
+         28
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 20,
+       "step": 1,
+       "jumps": [
+        [
+         0,
+         4,
+         "4"
+        ],
+        [
+         4,
+         8,
+         "4"
+        ],
+        [
+         8,
+         12,
+         "4"
+        ],
+        [
+         12,
+         16,
+         "4"
+        ],
+        [
+         16,
+         20,
+         "4"
+        ],
+        [
+         0,
+         10,
+         "10",
+         "b"
+        ],
+        [
+         10,
+         20,
+         "10",
+         "b"
+        ]
+       ],
+       "lab": [
+        0,
+        4,
+        8,
+        10,
+        12,
+        16,
+        20
+       ],
+       "ring": [
+        20
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "first day in both lists: {b:20}",
+         32
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "20 days: finds the first common multiple, not 4 × 10.",
+   "materials": "40 cubes, 1 number line to 20"
+  }
+ }
+}

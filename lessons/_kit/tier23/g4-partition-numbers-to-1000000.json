@@ -35,6 +35,8 @@
   "aefec89512": "Point: student points to the 5 and the 4 in the chart and says each value.",
   "200ae80fad": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
   "e71eec57e0": "Give the first number. The student finds the rest, then tries a different first number.",
-  "b5967173fd": "Say it first: read 26 thousand. Then 045 is forty-five."
+  "b5967173fd": "Say it first: read 26 thousand. Then 045 is forty-five.",
+  "14e3674de1": "Smaller: 2,350 = 1,000 + ___ + 50 first (1,300).",
+  "3f1a7a8bf7": "Smaller: 8,274 = 7,000 + ___ + 70 + 4. Exchange with counters."
  }
 }

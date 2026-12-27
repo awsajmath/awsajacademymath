@@ -335,30 +335,21 @@
   }
  },
  "youdo-0": {
-  "asks": {"n": 3, "2": "Which plate has 4 dots?"},
-  "goal": "We find: the plate with 4 dots.",
+  "asks": {"n": 3, "2": "Which plate has 5: left or right?"},
+  "goal": "We find: the plate with 5 dots.",
   "steps": [
-   "Look at the 3 plates of dots.",
+   "Look at the 2 plates of dots.",
    "See how many dots are on each plate.",
-   "So color the first plate. It has 4 dots."
+   "So color the plate on the right. It has 5 dots."
   ],
-  "why": "The first plate shows 2 and 2, so it has 4.",
+  "why": "The right plate shows 1, 2 and 2, so it has 5.",
   "say": [
    "See each plate.",
-   "The first plate has 4.",
+   "The right plate has 5.",
    "Color that plate."
   ],
-  "answer": "The first plate has 4 dots. Color it.",
-  "pic": {
-   "fp": "17i4s8x",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-5.3, -5.3, 584.6, 168.6]},
-    {"k": "own", "marks": [["ring", 0, 0, 158, 158], ["ring", 208, 0, 158, 158], ["ring", 416, 0, 158, 158]], "crop": [-5.3, -5.3, 584.6, 168.6]},
-    {"k": "own", "marks": [["paint", "M4 79a75 75 0 1 0 150 0a75 75 0 1 0 -150 0Z", "o", 1], ["paint", "M70 43.9a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M37 79a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M103 79a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M70 114.1a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["path", "M15 1h128a14 14 0 0 1 14 14v128a14 14 0 0 1 -14 14h-128a14 14 0 0 1 -14 -14v-128a14 14 0 0 1 14 -14Z", "b"]], "crop": [-5.3, -5.3, 584.6, 168.6]}
-   ]
-  }
+  "answer": "The plate on the right has 5 dots. Color it.",
+  "pic": {"fp": "17iu7b6", "first": true, "see": [], "write": [{"k": "own", "crop": [-4.2, -4.2, 304.4, 136.4]}, {"k": "own", "marks": [["ring", 0, 0, 128, 128], ["ring", 168, 0, 128, 128]], "crop": [-4.2, -4.2, 304.4, 136.4]}, {"k": "own", "marks": [["paint", "M172 64a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z", "o", 1], ["paint", "M224.8 39.2a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M210.0 64a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M239.60000000000002 64a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M195.10000000000002 88.8a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M254.5 88.8a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["path", "M180 2h104a10 10 0 0 1 10 10v104a10 10 0 0 1 -10 10h-104a10 10 0 0 1 -10 -10v-104a10 10 0 0 1 10 -10Z", "b"]], "crop": [-4.2, -4.2, 304.4, 136.4]}]}
  },
  "exit-0": {
   "asks": {"n": 4, "3": "How many dots are on each plate?"},
@@ -389,30 +380,21 @@
   }
  },
  "youdo-1": {
-  "asks": {"n": 3, "2": "Which plate has 5: left or right?"},
-  "goal": "We find: the plate with 5 dots.",
+  "asks": {"n": 3, "2": "Which plate has 4 dots?"},
+  "goal": "We find: the plate with 4 dots.",
   "steps": [
-   "Look at the 2 plates of dots.",
+   "Look at the 3 plates of dots.",
    "See how many dots are on each plate.",
-   "So color the plate on the right. It has 5 dots."
+   "So color the first plate. It has 4 dots."
   ],
-  "why": "The right plate shows 1, 2 and 2, so it has 5.",
+  "why": "The first plate shows 2 and 2, so it has 4.",
   "say": [
    "See each plate.",
-   "The right plate has 5.",
+   "The first plate has 4.",
    "Color that plate."
   ],
-  "answer": "The plate on the right has 5 dots. Color it.",
-  "pic": {
-   "fp": "17iu7b6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4.2, -4.2, 304.4, 136.4]},
-    {"k": "own", "marks": [["ring", 0, 0, 128, 128], ["ring", 168, 0, 128, 128]], "crop": [-4.2, -4.2, 304.4, 136.4]},
-    {"k": "own", "marks": [["paint", "M172 64a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z", "o", 1], ["paint", "M224.8 39.2a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M210.0 64a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M239.60000000000002 64a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M195.10000000000002 88.8a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["paint", "M254.5 88.8a7.2 7.2 0 1 0 14.4 0a7.2 7.2 0 1 0 -14.4 0Z", "r", 1], ["path", "M180 2h104a10 10 0 0 1 10 10v104a10 10 0 0 1 -10 10h-104a10 10 0 0 1 -10 -10v-104a10 10 0 0 1 10 -10Z", "b"]], "crop": [-4.2, -4.2, 304.4, 136.4]}
-   ]
-  }
+  "answer": "The first plate has 4 dots. Color it.",
+  "pic": {"fp": "17i4s8x", "first": true, "see": [], "write": [{"k": "own", "crop": [-5.3, -5.3, 584.6, 168.6]}, {"k": "own", "marks": [["ring", 0, 0, 158, 158], ["ring", 208, 0, 158, 158], ["ring", 416, 0, 158, 158]], "crop": [-5.3, -5.3, 584.6, 168.6]}, {"k": "own", "marks": [["paint", "M4 79a75 75 0 1 0 150 0a75 75 0 1 0 -150 0Z", "o", 1], ["paint", "M70 43.9a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M37 79a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M103 79a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["paint", "M70 114.1a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "r", 1], ["path", "M15 1h128a14 14 0 0 1 14 14v128a14 14 0 0 1 -14 14h-128a14 14 0 0 1 -14 -14v-128a14 14 0 0 1 14 -14Z", "b"]], "crop": [-5.3, -5.3, 584.6, 168.6]}]}
  },
  "youdo-2": {
   "asks": {"n": 3, "2": "Which plate has 4: left or right?"},

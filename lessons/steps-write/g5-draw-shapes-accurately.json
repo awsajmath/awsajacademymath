@@ -592,23 +592,23 @@
   }
  },
  "exit-1": {
-  "asks": {"n": 6, "1": "What must a tool show to draw 45°?"},
-  "goal": "We decide: which tool draws a 45° angle?",
+  "asks": {"n": 4, "2": "How many squares down is each short side?"},
+  "goal": "We draw: a rectangle 7 squares long and 3 squares wide.",
   "steps": [
-   "We want to draw a 45° angle. We need a tool that shows degrees.",
-   "A ruler shows cm. It draws straight lines.",
-   "Squared paper shows squares. It does not show degrees.",
-   "A protractor shows degrees, from 0 to 180.",
-   "So circle b) a protractor."
+   "Mark 1 corner where 2 lines cross.",
+   "Count 7 squares across. Draw the long side with a ruler.",
+   "Count 3 squares down from each end. Draw the 2 short sides.",
+   "So join the last 2 corners. The rectangle is 7 squares by 3 squares."
   ],
-  "why": "Angles are measured in degrees, and a protractor shows degrees.",
+  "why": "The lines on squared paper meet at right angles, so all 4 corners are right angles.",
   "say": [
-   "A ruler is for length.",
-   "A protractor is for angles.",
-   "I circle b."
+   "7 squares across.",
+   "3 squares down.",
+   "All corners are right angles."
   ],
-  "answer": "b) a protractor",
-  "keep": [{"k": "gk", "p": [["opt", ["a) a ruler", "b) a protractor", "c) squared paper"], {"per": 3, "z": 26}]]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]]}, {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 6, "6 cm"]}, {"k": "grid", "x": [0, 8], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [6, 1], [6, 4], [1, 4]], "c": "g"}]}, {"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"]], "prot": true}, {"k": "gk", "p": [["opt", ["a) a ruler", ["b) a protractor", "now"], "c) squared paper"], {"per": 3, "z": 26}]]}]]
+  "answer": "A rectangle 7 squares long and 3 squares wide.",
+  "keep": [{"k": "own", "marks": [["dot", 42, 42, "r"]]}, {"k": "own", "marks": [["line", 42, 42, 294, 42, "r"], ["t", 168, 34, "7", "r", 30]]}, {"k": "own", "marks": [["line", 42, 42, 294, 42, "r"], ["line", 42, 42, 42, 150, "b"], ["line", 294, 42, 294, 150, "b"], ["t", 168, 34, "7", "r", 30], ["t", 24, 106, "3", "b", 30]]}, {"k": "own", "marks": [["path", "M42,42 L294,42 L294,150 L42,150 Z", "r"], ["t", 168, 34, "7", "r", 30], ["t", 24, 106, "3", "b", 30]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We decide: can a triangle have angles of 110° and 85°?",

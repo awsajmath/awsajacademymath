@@ -1,0 +1,15 @@
+{
+ "id": "G1_Order_objects_and_numbers",
+ "module": "g1_order_objects_and_numbers",
+ "gap": "The Exit asks for greatest to smallest. No I Do or You Do wrote an order that way.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-5"
+  ],
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ]
+}

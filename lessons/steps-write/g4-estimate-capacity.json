@@ -311,21 +311,22 @@
   "fill": ["400"]
  },
  "ido-1": {
-  "goal": "We find: about how much the full tank holds, in mL and in L.",
+  "goal": "We find: how full the tank looks, and about how much it holds.",
   "steps": [
-   "A quarter of the tank holds 2,000 mL.",
-   "4 quarters make the full tank.",
-   "Multiply: 4 × 2,000.",
+   "Look at the water. It fills 1 of 4 equal parts.",
+   "So the tank is a quarter full. 1 quarter is 2,000 mL.",
+   "4 quarters make the full tank: 4 × 2,000.",
    "So 4 × 2,000 = 8,000. The capacity is about 8,000 mL = 8 L."
   ],
   "why": "A quarter is 1 of 4 equal parts. 1,000 mL is 1 L, so 8,000 mL is 8 L.",
   "say": [
-   "1 quarter is 2,000 milliliters.",
-   "4 quarters make a full tank.",
-   "Full is 8 liters."
+   "It looks a quarter full.",
+   "1 quarter is 2,000 mL.",
+   "Full is 4 × 2,000 = 8,000 mL."
   ],
   "answer": "The capacity is about 8,000 mL = 8 L.",
-  "pic": {"first": 1, "make": [["Pour 2,000 mL of water into a clear tank. It is a quarter full.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 1, "unit": "of 4"}]}], ["Pour 2,000 mL more. Now it is 2 quarters full.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 2, "unit": "of 4"}]}], ["Pour 2,000 mL again and again, until the tank is full. Count the parts.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 4, "unit": "of 4"}]}]], "see": [["Look at the tank. The water fills 1 of 4 equal parts.", {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 1, "unit": "of 4"}]}], ["Draw a bar for the full tank: 4 equal parts of 2,000 mL.", {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"]]}]}], ["So count 4 parts of 2,000 mL. Then write it in liters.", [{"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"]]}]}, {"k": "eq", "rows": ["4 × 2,000 = ? mL", "? mL = ? L"]}]]], "write": [{"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 1, "unit": "of 4"}]}, {"k": "jug", "jugs": [{"max": 4, "step": 1, "lev": 4, "unit": "of 4"}]}, {"k": "bar", "rows": [{"lab": "Full", "top": "? mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"], [1, "2,000 mL", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Full", "top": "8,000 mL", "parts": [[1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"], [1, "2,000 mL", "b"]]}]}, {"k": "eq", "rows": ["4 × 2,000 = 8,000 mL", "8,000 mL = 8 L"]}]]}
+  "keep": [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "2,000", "b"], [3, "", "w", "d"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "2,000", "b"], [1, "2,000", "b"], [1, "2,000", "b"], [1, "2,000", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["4 × 2,000 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "2,000", "b"], [1, "2,000", "b"], [1, "2,000", "b"], [1, "2,000", "b"]], "top": "8,000 mL"}]}, {"k": "eq", "rows": ["8,000 mL = 8 L"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: about how much the full pitcher holds.",
@@ -481,21 +482,21 @@
   "fill": ["600", "1,000"]
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "How many halves make the whole glass?"},
-  "goal": "We find: about how much the glass holds.",
+  "goal": "We find: about how much the pitcher holds.",
   "steps": [
-   "The carton fills half of the glass: half is 500 mL.",
-   "2 halves make the whole glass: 500 + 500.",
-   "So the glass holds about 1,000 mL."
+   "Look at the water. It is at the middle: half full.",
+   "Half of the pitcher is 350 mL.",
+   "So 350 + 350 = 700. The pitcher holds about 700 mL."
   ],
-  "why": "2 halves make a whole, so double 500.",
+  "why": "2 halves make a whole, so double 350.",
   "say": [
-   "Half is 500 mL.",
-   "Double it.",
-   "About 1,000 mL."
+   "It looks half full.",
+   "Half is 350 mL.",
+   "Double it: 700 mL."
   ],
-  "answer": "About 1,000 mL",
-  "keep": [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "", "w", "d"]], "top": "?"}]}, {"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "glass", "parts": [[500, "500 mL", "b"], [500, "500 mL", "b"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["eq", "500 + 500 = {b:1,000}", 34]]}]]
+  "answer": "About 700 mL",
+  "keep": [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "350 mL", "b"], [1, "", "w", "d"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1, "350 mL", "b"], [1, "350 mL", "b"]], "top": "700 mL"}]}, {"k": "eq", "rows": ["350 + 350 = 700"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "asks": {"n": 3, "1": "How many quarters make the whole bottle?"},

@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How many inches are in 5 feet?",
+   "ask": "How many inches are in 9 feet?",
    "look_for": {
-    "right": "60 inches · 48 ounces",
-    "mistake": "Writes 17 for 5 feet: adds 5 + 12, not 5 × 12."
+    "right": "108 inches · 80 ounces",
+    "mistake": "Writes 21 for 9 feet: adds 9 + 12, not 9 × 12."
    }
   },
   {

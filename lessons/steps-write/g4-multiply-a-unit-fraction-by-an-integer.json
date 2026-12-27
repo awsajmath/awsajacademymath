@@ -85,24 +85,21 @@
   "keep": [[{"k": "eq", "rows": ["5 × 1/3 = ?"]}, {"k": "frac", "items": [[1, 3, "1/3", "o"]]}, {"k": "gk", "p": [["t", "5 groups of 1/3", "k", 26]]}], [{"k": "bar", "rows": [{"lab": "whole 1", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"]]}, {"lab": "whole 2", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"]]}]}, {"k": "eq", "rows": ["5 × 1/3 = ?"]}], [{"k": "bar", "rows": [{"lab": "whole 1", "parts": [[1, "1/3", "o"], [1, "", "n"], [1, "", "n"]]}, {"lab": "whole 2", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"]]}]}, {"k": "eq", "rows": ["5 × 1/3 = ?"]}], [{"k": "bar", "rows": [{"lab": "whole 1", "parts": [[1, "1/3", "o"], [1, "1/3", "b"], [1, "1/3", "g"]]}, {"lab": "whole 2", "parts": [[1, "1/3", "r"], [1, "1/3", "y"], [1, "", "n"]]}]}, {"k": "eq", "rows": ["5 × 1/3 = ?/3"]}], [{"k": "frac", "items": [[3, 3, "1 whole", "g"], [2, 3, "left", "o"]], "ring": [0]}, {"k": "eq", "rows": ["5 × 1/3 = 5/3 = ?"]}], [{"k": "frac", "items": [[3, 3, "1 whole", "g"], [2, 3, "2/3", "o"]]}, {"k": "eq", "rows": ["5 × 1/3 = 5/3 = 1 2/3"]}]]
  },
  "exit-1": {
-  "goal": "We find: 3 × 3/4.",
+  "goal": "We find: the multiplication for the shaded parts.",
   "steps": [
-   "3 × 3/4 means 3 groups of 3/4.",
-   "Draw bars split into 4 equal parts. Each bar is 1 whole.",
-   "Shade 3 fourths for the first group. Do the same for each group, with a new color.",
-   "Now all 3 groups are shaded. The parts are all fourths. The denominator stays 4. Count the shaded fourths.",
-   "There are 9 fourths. 4 fourths make 1 whole. Ring each full bar.",
-   "So 3 × 3/4 = 9/4 = 2 1/4: 2 full bars and 1 fourth left."
+   "The bar has 9 equal parts. Each part is 1/9.",
+   "Count the shaded parts: 7. That is 7 × 1/9.",
+   "Multiply the top number: 7 × 1 = 7. The parts stay ninths.",
+   "So 7 × 1/9 = 7/9."
   ],
-  "why": "3 × 3/4 is 3 groups of 3 fourths. The parts stay fourths. We count them. 4 fourths make 1 whole.",
+  "why": "7 × 1/9 is 7 groups of 1 ninth. The size of the parts does not change.",
   "say": [
-   "3 groups of 3/4.",
-   "The parts stay fourths.",
-   "Count the shaded parts."
+   "7 groups of 1/9.",
+   "The parts stay ninths."
   ],
-  "answer": "9/4 = 2 1/4.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [[{"k": "eq", "rows": ["3 × 3/4 = ?"]}, {"k": "frac", "items": [[3, 4, "3/4", "o"]]}, {"k": "gk", "p": [["t", "3 groups of 3/4", "k", 26]]}], [{"k": "bar", "rows": [{"lab": "whole 1", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"], [1, "", "n"]]}, {"lab": "whole 2", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"], [1, "", "n"]]}, {"lab": "whole 3", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"], [1, "", "n"]]}]}, {"k": "eq", "rows": ["3 × 3/4 = ?"]}], [{"k": "bar", "rows": [{"lab": "whole 1", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "", "n"]]}, {"lab": "whole 2", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"], [1, "", "n"]]}, {"lab": "whole 3", "parts": [[1, "", "n"], [1, "", "n"], [1, "", "n"], [1, "", "n"]]}]}, {"k": "eq", "rows": ["3 × 3/4 = ?"]}], [{"k": "bar", "rows": [{"lab": "whole 1", "parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "b"]]}, {"lab": "whole 2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "g"], [1, "1/4", "g"]]}, {"lab": "whole 3", "parts": [[1, "1/4", "g"], [1, "", "n"], [1, "", "n"], [1, "", "n"]]}]}, {"k": "eq", "rows": ["3 × 3/4 = ?/4"]}], [{"k": "frac", "items": [[4, 4, "1 whole", "g"], [4, 4, "1 whole", "g"], [1, 4, "left", "o"]], "ring": [0, 1]}, {"k": "eq", "rows": ["3 × 3/4 = 9/4 = ?"]}], [{"k": "frac", "items": [[4, 4, "1 whole", "g"], [4, 4, "1 whole", "g"], [1, 4, "1/4", "o"]]}, {"k": "eq", "rows": ["3 × 3/4 = 9/4 = 2 1/4"]}]]
+  "answer": "7 × 1/9 = 7/9.",
+  "keep": [[{"k": "frac", "items": [[0, 9]]}, {"k": "eq", "rows": ["1 part = 1/9"]}], [{"k": "frac", "items": [[7, 9]]}, {"k": "eq", "rows": ["7 × 1/9"]}], [{"k": "frac", "items": [[7, 9, "7/9"]]}, {"k": "eq", "rows": ["7 × 1 = 7"]}], [{"k": "frac", "items": [[7, 9, "7/9", "g"]]}, {"k": "eq", "rows": ["7 × 1/9 = 7/9"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: 6 × 1/7.",
@@ -141,25 +138,6 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
-  "goal": "We find: 1/2 × 9.",
-  "steps": [
-   "1/2 × 9 means 9 groups of 1/2.",
-   "Draw bars split into 2 equal parts. Each bar is 1 whole.",
-   "Shade 1 half for each group, one group after the other. Change color for each new group.",
-   "The parts are all halves. The denominator stays 2. Count the shaded halves.",
-   "2 halves make 1 whole. Ring each full bar. Count the full bars and the halves left.",
-   "So 1 × 9 = 9 shaded halves: 4 full bars and 1 half left. 1/2 × 9 = 9/2 = 4 1/2."
-  ],
-  "why": "1/2 × 9 is 9 groups of 1 half. The parts stay halves. We count them. 2 halves make 1 whole.",
-  "say": [
-   "9 groups of 1/2.",
-   "The parts stay halves.",
-   "Count the shaded parts."
-  ],
-  "answer": "9/2 = 4 1/2.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-6": {
   "goal": "We find: 3 × 2/5.",
   "steps": [
    "3 × 2/5 means 3 groups of 2/5.",
@@ -176,6 +154,25 @@
    "Count the shaded parts."
   ],
   "answer": "6/5 = 1 1/5.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: 1/2 × 9.",
+  "steps": [
+   "1/2 × 9 means 9 groups of 1/2.",
+   "Draw bars split into 2 equal parts. Each bar is 1 whole.",
+   "Shade 1 half for each group, one group after the other. Change color for each new group.",
+   "The parts are all halves. The denominator stays 2. Count the shaded halves.",
+   "2 halves make 1 whole. Ring each full bar. Count the full bars and the halves left.",
+   "So 1 × 9 = 9 shaded halves: 4 full bars and 1 half left. 1/2 × 9 = 9/2 = 4 1/2."
+  ],
+  "why": "1/2 × 9 is 9 groups of 1 half. The parts stay halves. We count them. 2 halves make 1 whole.",
+  "say": [
+   "9 groups of 1/2.",
+   "The parts stay halves.",
+   "Count the shaded parts."
+  ],
+  "answer": "9/2 = 4 1/2.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
@@ -358,26 +355,22 @@
   "fill": ["4", "4/7"]
  },
  "ido-1": {
-  "goal": "We find: 3 × 5/8 as a fraction and as a mixed number.",
+  "goal": "We find: 11 × 1/8 as a fraction and as a mixed number.",
   "steps": [
-   "3 × 5/8 is 3 groups of 5 eighths.",
-   "Multiply the top number: 3 × 5 = 15. The parts stay eighths.",
-   "3 × 5/8 = 15/8.",
-   "8 eighths make 1 whole. Take 8 from 15.",
-   "So 15 − 8 = 7. 3 × 5/8 = 15/8 = 1 7/8."
+   "11 × 1/8 is 11 groups of 1 eighth.",
+   "Multiply the top number: 11 × 1 = 11. The parts stay eighths: 11/8.",
+   "8 eighths make 1 whole. Take 8 from 11: 3 are left.",
+   "So 11 × 1/8 = 11/8 = 1 3/8."
   ],
   "why": "Multiply only the number of parts. Then make 1 whole from 8 eighths.",
   "say": [
-   "3 groups of 5 eighths.",
-   "It is 15 eighths.",
+   "11 groups of 1 eighth.",
+   "It is 11 eighths.",
    "8 eighths make 1 whole."
   ],
-  "answer": "3 × 5/8 = 15/8 = 1 7/8.",
-  "pic": {"fp": "1stwcpj", "make": [["Take 5 paper pieces of 1/8. This is 5/8.", {"k": "frac", "items": [[5, 8, "", "o"]]}], ["Do it 3 times. How many eighths? 5 × 3 = ?", [{"k": "frac", "items": [[5, 8, "", "o"], [5, 8, "", "o"], [5, 8, "", "o"]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]], ["5 × 3 = 15 eighths. Fill 1 whole strip. How many eighths does it need?", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]]}]}], ["It needs 8 eighths. Put the rest on a new strip. How many are left?", [{"k": "bar", "rows": [{"lab": "1 whole", "parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"]]}, {"lab": "New", "parts": [[8, "?", "w"]]}]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]]], "see": [["Look at the 2 bars. Each bar is 1 whole, cut into 8 equal parts.", {"k": "own", "marks": []}], ["The blue parts show 3 groups of 5/8. Here is the first group of 5.", {"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20]]}], ["Here are the other 2 groups of 5. How many blue parts in all? 5 × 3 = ?", [{"k": "own", "marks": [["path", "M13.0,14 H269.0 V46 H13.0 Z", "r"], ["path", "M275.5,14 H426.5 V46 H275.5 Z", "g"], ["path", "M13.0,62 H111.5 V94 H13.0 Z", "g"], ["path", "M118.0,62 H374.0 V94 H118.0 Z", "p"], ["t", 36.0, 30, "1", "r", 20], ["t", 88.5, 30, "2", "r", 20], ["t", 141.0, 30, "3", "r", 20], ["t", 193.5, 30, "4", "r", 20], ["t", 246.0, 30, "5", "r", 20], ["t", 298.5, 30, "1", "g", 20], ["t", 351.0, 30, "2", "g", 20], ["t", 403.5, 30, "3", "g", 20], ["t", 36.0, 78, "4", "g", 20], ["t", 88.5, 78, "5", "g", 20], ["t", 141.0, 78, "1", "p", 20], ["t", 193.5, 78, "2", "p", 20], ["t", 246.0, 78, "3", "p", 20], ["t", 298.5, 78, "4", "p", 20], ["t", 351.0, 78, "5", "p", 20]]}, {"k": "eq", "rows": ["5 × 3 = ?"]}]], ["5 × 3 = 15. There are 15 eighths. How many eighths fill the first bar?", [{"k": "own", "marks": [["ring", 5, 6, 430, 48]]}, {"k": "eq", "rows": ["the first bar = ? eighths"]}]], ["8 eighths fill the first bar. That is 1 whole. Look at the second bar.", [{"k": "own", "marks": [["ring", 5, 54, 430, 48]]}, {"k": "eq", "rows": ["15 − 8 = ?"]}]], ["So write the answer 2 ways: all the eighths, and 1 whole and the eighths left.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["3 × 5/8 = ?/8 = 1 ?/8"]}]]]},
-  "fill": [
-   "15",
-   "7"
-  ]
+  "answer": "11 × 1/8 = 11/8 = 1 3/8.",
+  "keep": [[{"k": "frac", "items": [[11, 8]]}, {"k": "eq", "rows": ["11 × 1/8"]}], [{"k": "frac", "items": [[11, 8]]}, {"k": "eq", "rows": ["11 × 1/8 = 11/8"]}], [{"k": "frac", "items": [[8, 8, "1"], [3, 8, "3/8", "g"]]}, {"k": "eq", "rows": ["11/8 = 1 + 3/8"]}], [{"k": "frac", "items": [[11, 8, "1 3/8", "g"]]}, {"k": "eq", "rows": ["11 × 1/8 = 11/8 = 1 3/8"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "goal": "We find: 1/2 × 7 as a fraction and as a mixed number.",

@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Split 170 into 100 and 70, then halve each part.",
-   "ask": "How much does each child get?",
+   "say": "9 is not the whole. It is 3 parts. Find 1 part first.",
+   "ask": "Is 9 the whole, or 3 parts?",
    "look_for": {
-    "right": "100 ÷ 2 = 50. 70 ÷ 2 = 35. 50 + 35 = 85 riyals.",
-    "mistake": "Writing 80: halving only 160."
+    "right": "12 balloons",
+    "mistake": "Writes 36: thinks 9 is 1 part."
    }
   },
   {
@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Find 1 third of 18 first.",
-   "ask": "How many cakes are plain?",
+   "say": "Find how many parts the 30 riyals fill.",
+   "ask": "How much did Ali have?",
    "look_for": {
-    "right": "18 ÷ 3 = 6. The rest is 1 part: 6 plain cakes.",
-    "mistake": "Writes 12: gives the cakes with icing, not the plain ones."
+    "right": "a) 40 riyals (30 is 3 parts, 10 in each, 4 parts = 40)",
+    "mistake": "Circling 120: 30 × 4."
    }
   },
   {
@@ -159,17 +159,17 @@
    "say": "Let's check your You Do answers.",
    "ask": "How many candies does Eman have now?",
    "look_for": {
-    "right": "1: 9 dates (3 eaten, 3 parts of 3 left) · 2: 18 ÷ 3 = 6. The rest is 1 part: 6 plain cakes. · 3: Ali eats 1/5. 16 dates are left · Ali eats 2/5. 12 dates are left · Ali eats 4/5. 4 dates are left. 3 fifths leaves 8 dates.",
+    "right": "1: 9 dates (3 eaten, 3 parts of 3 left) · 2: a) 40 riyals (30 is 3 parts, 10 in each, 4 parts = 40) · 3: Ali eats 1/5. 16 dates are left · Ali eats 2/5. 12 dates are left · Ali eats 4/5. 4 dates are left. 3 fifths leaves 8 dates.",
     "mistake": "Taking 1/3 of 24, not of the rest."
    }
   },
   {
    "n": 19,
-   "say": "Work alone, then check how you feel.",
-   "ask": "How many cakes are plain?",
+   "say": "Show me what you learned today on your own.",
+   "ask": "How many are plain? How many in all?",
    "look_for": {
-    "right": "9 (15 ÷ 5 = 3, 3 parts × 3)",
-    "mistake": "Answering 6: the iced cakes."
+    "right": "15 plain cakes; 25 cakes in all",
+    "mistake": "Writes 2 in each part: thinks 10 is all the cakes."
    }
   },
   {
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "Find how many parts the 30 riyals fill.",
-   "ask": "How much did Ali have?",
+   "say": "Find 1 third of 18 first.",
+   "ask": "How many cakes are plain?",
    "look_for": {
-    "right": "a) 40 riyals (30 is 3 parts, 10 in each, 4 parts = 40)",
-    "mistake": "Circling 120: 30 × 4."
+    "right": "18 ÷ 3 = 6. The rest is 1 part: 6 plain cakes.",
+    "mistake": "Writes 12: gives the cakes with icing, not the plain ones."
    }
   },
   {

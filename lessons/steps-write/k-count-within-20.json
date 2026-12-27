@@ -53,20 +53,20 @@
   "answer": "10 and 6 more is 16."
  },
  "wedo-1": {
-  "goal": "We find: the missing numbers. Count back: 18, 17, ?, ?, 14",
+  "goal": "We find: the missing numbers. 14, 15, ?, ?, 18",
   "steps": [
-   "Each box is 1 less.",
-   "Start at 17. Jump −1: 16.",
-   "Jump −1 again: 15.",
-   "Check: 15, then 14.",
-   "So the missing numbers are 16 and 15."
+   "Each box is 1 more.",
+   "1 more than 15 is 16. Write 16.",
+   "1 more than 16 is 17. Write 17.",
+   "Check: 17, then 18.",
+   "So the missing numbers are 16 and 17."
   ],
-  "why": "18, 17, 16, 15, 14: each number is 1 less.",
+  "why": "14, 15, 16, 17, 18: each number is 1 more.",
   "say": [
-   "Count back: 1 less each time.",
-   "18, 17, 16, 15, 14."
+   "Each box is 1 more.",
+   "14, 15, 16, 17, 18."
   ],
-  "answer": "The missing numbers are 16 and 15."
+  "answer": "The missing numbers are 16 and 17."
  },
  "wedo-2": {
   "goal": "We find: the number Amir misses. 13, 14, 15, 16, 18, 19",
@@ -120,50 +120,38 @@
   "answer": "There are 13 counters."
  },
  "youdo-2": {
-  "asks": {"n": 5, "3": "Count back. What comes after 19?"},
-  "goal": "We find: the missing numbers. Count on: 10, 11, 12, ?, ? Count back: 20, 19, ?, ?, ?",
-  "steps": [
-   "Track 1 goes up. Each box is 1 more.",
-   "Count on from 12: 13, 14.",
-   "Track 2 goes down. Each box is 1 less.",
-   "Count back from 19: 18, 17, 16.",
-   "So track 1 is 13, 14. Track 2 is 18, 17, 16."
-  ],
-  "why": "On is 1 more each box. Back is 1 less each box.",
-  "say": [
-   "On is 1 more.",
-   "Back is 1 less.",
-   "10, 11, 12, 13, 14.",
-   "20, 19, 18, 17, 16."
-  ],
-  "answer": "The missing numbers are 13, 14 and 18, 17, 16."
- },
- "exit-0": {
-  "fill": ["18", "19"],
-  "goal": "We find: the missing numbers. 16, 17, ?, ?, 20",
+  "goal": "We find: the missing numbers. 12, 13, ?, ?, 16",
   "steps": [
    "Each box is 1 more.",
-   "Start at 17. Jump +1: 18.",
-   "Jump +1 again: 19.",
-   "Check: 19, then 20.",
-   "So the missing numbers are 18 and 19."
+   "1 more than 13 is 14. Write 14.",
+   "1 more than 14 is 15. Write 15.",
+   "Check: 15, then 16.",
+   "So the missing numbers are 14 and 15."
   ],
-  "why": "16, 17, 18, 19, 20: each number is 1 more.",
+  "why": "12, 13, 14, 15, 16: each number is 1 more.",
   "say": [
-   "I count on to 20.",
-   "16, 17, 18, 19, 20."
+   "Each box is 1 more.",
+   "12, 13, 14, 15, 16."
   ],
-  "answer": "The missing numbers are 18 and 19.",
-  "pic": {"fp": "ll93le", "make": [
-    ["Put number cards 16 to 20 in order. Turn over 2 cards.", {"k": "gk", "p": [["trk", ["16", "17", "?", "?", "20"], {"per": 5}]]}],
-    ["Make 17: 1 ten and 7 ones.", {"k": "gk", "p": [["b10", 0, 1, 7, {"lab": "17"}]]}],
-    ["Add 1 cube. What number is on the first hidden card?", {"k": "gk", "p": [["b10", 0, 1, 7, {"a": [0, 0, 1], "lab": "?"}]]}],
-    ["Add 1 more cube. What number is on the next card?", {"k": "gk", "p": [["b10", 0, 1, 7, {"a": [0, 0, 2], "lab": "?"}]]}]], "see": [
-    ["Read the track: 16, 17. Each box is 1 more.", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24]], "crop": [-4, -46, 336, 122]}],
-    ["What is 1 more than 17?", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}],
-    ["Count on 1 more. What comes next?", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["path", "M169,0 Q196.0,-34 223,0 M223,0 l-11,-4 M223,0 l-2,-12", "b"], ["t", 196.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}],
-    ["Check: 1 more must be 20.", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["path", "M169,0 Q196.0,-34 223,0 M223,0 l-11,-4 M223,0 l-2,-12", "b"], ["t", 196.0, -31, "+1", "b", 24], ["path", "M233,0 Q260.0,-34 287,0 M287,0 l-11,-4 M287,0 l-2,-12", "b"], ["t", 260.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34], ["ring", 264, 8, 56, 56]], "crop": [-4, -46, 336, 122]}],
-    ["So write the 2 missing numbers.", {"k": "own", "marks": [["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}]]}
+  "answer": "The missing numbers are 14 and 15."
+ },
+ "exit-0": {
+  "goal": "We find: how many counters, and the next 2 numbers.",
+  "steps": [
+   "The full frame is 10. Start at 10.",
+   "Count on: 11, 12, 13, 14, 15, 16, 17.",
+   "1 more than 17 is 18. 1 more is 19.",
+   "So there are 17 counters. Next: 18, 19."
+  ],
+  "why": "Each next number is 1 more.",
+  "say": [
+   "The full frame is 10.",
+   "I count on to 17.",
+   "Next: 18, 19."
+  ],
+  "answer": "There are 17 counters. The next 2 numbers are 18 and 19.",
+  "keep": [{"k": "gk", "p": [["tf", 10, 7], ["eq", "10", 38]]}, {"k": "gk", "p": [["tf", 10, 7], ["trk", ["10", "11", "12", "13", "14", "15", "16", "17"], {"per": 8, "now": 7}]]}, {"k": "gk", "p": [["tf", 10, 7], ["trk", ["16", "17", "?", "?"], {"per": 4, "now": 1}]]}, {"k": "gk", "p": [["tf", 10, 7], ["trk", ["16", "17", "18", "19"], {"per": 4, "now": 3}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-3": {
   "asks": {"n": 5, "3": "How many ones are there?"},

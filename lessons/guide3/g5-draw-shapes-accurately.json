@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "Which tool draws a 45° angle?",
+   "ask": "Which tool draws the 45° angle? How many squares long is the rectangle?",
    "look_for": {
-    "right": "1: 65 · 2: b) a protractor",
-    "mistake": "Picks a) a ruler: a ruler draws lines but cannot measure angles."
+    "right": "1: 65; the triangle has a 5 cm base, 45° and 70° · 2: a 7 by 3 rectangle",
+    "mistake": "Draws 6 squares long for 2: counts the lines, not the squares."
    }
   },
   {

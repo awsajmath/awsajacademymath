@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "What part did you take away first in 72 ÷ 3?",
+   "ask": "What part did you take away first in 87 ÷ 3?",
    "look_for": {
-    "right": "1: 24 (20 + 4) · 2: 69 (60 + 9)",
-    "mistake": "Starts with 3 × 30 = 90: more than 72."
+    "right": "1: 29 (20 + 9) · 2: 69 (60 + 9)",
+    "mistake": "Starts with 3 × 30 = 90: more than 87."
    }
   },
   {

@@ -1043,7 +1043,7 @@
     return t + (c && c[0] !== e[2] ? ', not ' + c[0] : '');
   }
   function partsOf(ctx, own) {
-    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
+    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || own && own.all) return null;
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     // the parts written by hand for this problem (ownparts.js)

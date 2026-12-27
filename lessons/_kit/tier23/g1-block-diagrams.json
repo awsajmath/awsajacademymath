@@ -28,6 +28,8 @@
   "39c34dd278": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "dedcf01a6c": "Choice of 2: show only lemon and one shaded column. Ask, which has no blocks?",
   "889f22e44e": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "a467be33ff": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "a467be33ff": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "746950dd6c": "Give the first step: draw the line at 9. Student shades up to it.",
+  "8fbdf337e2": "First task: point to 6 on the scale."
  }
 }

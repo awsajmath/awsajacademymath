@@ -30,6 +30,8 @@
   "73aaf80c5e": "Different parts / can make / the *same whole*. | 5 + 4 = [9]. / 6 + 3 = [9]. / 5 + 4 [=] 6 + 3.",
   "2d9e8f2949": "18 − 6 is [12]. / 7 + 5 is [12]. | Both sides are the *same*. / It is [True].",
   "b773041db4": "Find both totals. / The left total must be greater. | [8] + [3] > [6] + [4]",
-  "0e9744fc6e": "Both sides start with 20. | 0, 1, 2 and [3] work."
+  "0e9744fc6e": "Both sides start with 20. | 0, 1, 2 and [3] work.",
+  "c50bf2631a": "Take away *less*, / more is left. / 14 is [more] than 9. | 18 − 6 is [12]. / 7 + 5 is [12]. / It is [True].",
+  "404180fb8d": "*Equal* means / both sides / are the same amount. | 19 − 5 = [14]. / 8 + 6 = [14]. / It is [True]."
  }
 }

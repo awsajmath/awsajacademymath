@@ -30,6 +30,7 @@
   "c5486dcf2c": "I look in *1 ring*. | For every [2] red, / there are [3] blue.",
   "5d2eb8df81": "For every *1 blue*, / there are *6 orange*. | 18 ÷ 6 = [3] groups. / Each group has 1 blue. / There are [3] blue.",
   "a77b9e3c9b": "Draw 1 full group. / Then draw the same group again. | There are [4] red and [6] yellow.",
-  "0a415d1f1e": "Find how many groups / of 4 red there are. | For every 4 red, / there is [1] blue: [6] blue"
+  "0a415d1f1e": "Find how many groups / of 4 red there are. | For every 4 red, / there is [1] blue: [6] blue",
+  "84a4c28cba": "For every *1 blue*, / there are *4 yellow*. | 20 ÷ 4 = [5] groups. / There are [5] blue."
  }
 }

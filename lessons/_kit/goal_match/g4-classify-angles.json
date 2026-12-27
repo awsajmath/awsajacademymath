@@ -1,0 +1,171 @@
+{
+ "id": "G4_Classify_angles",
+ "module": "g4_classify_angles",
+ "gap": "The Exit asked only for obtuse angles. The goal is to name angles with 4 names, also reflex.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Name each angle: acute, right, obtuse or reflex.\", svg=lettered([angle(115, 20, r1=125), angle(220, 0, r1=125)], cell=300, fs=36), work=AN(fr(\"A {B}\") + fr(\"B {B}\"), \"obtuse\", \"reflex\"), a=\"A obtuse; B reflex\")",
+   "g": {
+    "intro": "In this problem we name 2 angles.",
+    "teach": "Compare with 90° and with 180°. A is bigger than 90° and less than 180°: obtuse. B is more than 180°: reflex.",
+    "how": [
+     "Put a paper corner on A. A is bigger: more than 90°.",
+     "Put a ruler on 1 line of A. A is less than a straight line: obtuse.",
+     "Put the ruler on B. B opens more than a straight line: reflex."
+    ],
+    "say": "A is more than 90°, / less than 180°: [obtuse]. | B is more than 180°: / [reflex].",
+    "tier": "Do A only. Say: bigger or smaller than the paper corner?",
+    "watch": "Writing obtuse for B (looks at the space with no red mark). Response: “Follow the red mark. Is it more than a straight line?”",
+    "concrete": [
+     "Fold a paper corner: 90°. Put it on A. A is bigger.",
+     "Put a pencil along 1 line of B to make a straight line.",
+     "The red mark goes past the pencil: reflex."
+    ],
+    "visual": [
+     "Draw a square corner on A.",
+     "Draw a dashed straight line on B. The mark goes past it."
+    ],
+    "words": "Follow the red mark. Is it more than 90°? Is it more than 180°?",
+    "best": [
+     {
+      "k": "angle",
+      "job": "angles",
+      "items": [
+       {
+        "l": "A",
+        "deg": 115,
+        "base": 20
+       },
+       {
+        "l": "B",
+        "deg": 220,
+        "base": 0
+       }
+      ],
+      "want": "label"
+     },
+     {
+      "k": "angle",
+      "deg": 115
+     },
+     {
+      "k": "angle",
+      "deg": 220
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is the name of angle A? Of angle B?",
+    "right": "A: obtuse · B: reflex",
+    "mistake": "B: writes obtuse: looks at the side with no red mark."
+   },
+   "steps": {
+    "goal": "We find: the name of angle A and of angle B.",
+    "steps": [
+     "Read the 4 names. Each name is for a size of angle.",
+     "Put a square corner on A. A is bigger than 90°.",
+     "A is less than a straight line. A is obtuse.",
+     "Draw a straight line on B. The red mark goes past it. B is more than 180°.",
+     "So A is obtuse and B is reflex."
+    ],
+    "why": "Obtuse is between 90° and 180°. Reflex is more than 180°.",
+    "say": [
+     "A is obtuse.",
+     "B is more than a straight line.",
+     "B is reflex."
+    ],
+    "answer": "A is obtuse. B is reflex.",
+    "keep": [
+     {
+      "k": "tab",
+      "head": [
+       "acute",
+       "right",
+       "obtuse",
+       "reflex"
+      ],
+      "rows": [
+       [
+        "less than 90°",
+        "90°",
+        "90° to 180°",
+        "more than 180°"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M135.4 119.4L182.4 102.3L165.3 55.3L118.3 72.4Z",
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        135.4,
+        119.4,
+        32,
+        157,
+        "g"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        469.3,
+        52,
+        359.3,
+        52,
+        "g"
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 260
+      },
+      {
+       "k": "tab",
+       "head": [
+        "A",
+        "B"
+       ],
+       "rows": [
+        [
+         "obtuse",
+         "reflex"
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "obtuse",
+     "reflex"
+    ]
+   },
+   "line": "Compares with 90° and 180°: obtuse, reflex.",
+   "materials": "a paper corner, a pencil or ruler",
+   "show": [
+    "obtuse",
+    "reflex"
+   ]
+  }
+ }
+}

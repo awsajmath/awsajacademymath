@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "How many crayons are 2 1/2 inches long?",
+   "ask": "Where does each crayon end? How many Xs do you need?",
    "look_for": {
-    "right": "2: 1 X · 2 and 1 half: 2 X · 3: 1 X",
-    "mistake": "Draws 3 X marks for 4 lengths: misses one."
+    "right": "A 2 1/2, B 1 1/2, C 1 1/2 inches. 1 1/2: 2 X · 2 1/2: 1 X",
+    "mistake": "Puts the Xs at 1 and 2: reads only the whole inches."
    }
   },
   {

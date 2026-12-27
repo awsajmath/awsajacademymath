@@ -21,25 +21,24 @@
   {
    "id": "G5_Circles-exit-1",
    "n": 1,
-   "prompt": "The radius is 9 cm. Find the diameter.",
-   "kind": "number",
-   "answer_line": "diameter = ___ cm",
-   "read_aloud": "Say: \"The radius is 9 cm. Find the diameter.\" Point to the picture.",
+   "prompt": "Line A is 9 cm. Circle its name. How long is line B?",
+   "kind": "text",
+   "answer_line": "radius diameter center\nB = ⟦18⟧ cm",
+   "read_aloud": "Say: \"Line A is 9 cm. Circle its name. How long is line B?\" Point to the picture.",
    "ccss": "7.G.B.4",
    "source_lesson": {
     "title": "Circles",
     "url": "lessons/g5-circles/",
     "problem": "Exit 1"
    },
-   "answer": "18",
-   "answer_full": "18",
-   "svg": "<svg style=\"width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 396 396\" width=\"396\" height=\"396\"><circle data-cell=\"0\" cx=\"198.0\" cy=\"198.0\" r=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"198.0\" y1=\"198.0\" x2=\"275.8\" y2=\"120.2\" stroke=\"#d62828\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"198.0\" cy=\"198.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"263.3\" y=\"200.0\" font-family=\"Andika, sans-serif\" font-size=\"40\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">9 cm</text></svg>",
-   "work": "<div style=\"width:44mm;margin:1mm auto\"></div><p class=\"frame\">diameter = <span class=\"box\"></span> cm</p>",
-   "boxes": 2,
+   "answer": "radius; line B is 18 cm",
+   "answer_full": "radius; line B is 18 cm",
+   "svg": "<svg style=\"width:100%;height:auto;display:block\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"340\" height=\"340\"><circle data-cell=\"0\" cx=\"170\" cy=\"170\" r=\"110\" fill=\"white\" stroke=\"#222\" stroke-width=\"4\"/><line x1=\"170.0\" y1=\"170.0\" x2=\"247.8\" y2=\"92.2\" stroke=\"#1c1c1c\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"61.7\" y1=\"150.9\" x2=\"278.3\" y2=\"189.1\" stroke=\"#1c1c1c\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"170\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"266.8\" y=\"91.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><text x=\"304.2\" y=\"212.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<div style=\"width:32mm;margin:1mm auto\"></div><p class=\"frame\"><span class=\"pick\">radius</span> <span class=\"pick\">diameter</span> <span class=\"pick\">center</span></p><p class=\"frame\">B = <span class=\"box\" data-an=\"18\"></span> cm</p>",
    "teacher": {
-    "introduce": "In this problem we find the diameter.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we name a line in a circle. Then we find the length of the other line.",
+    "ell": "Students say: “Line A is a [radius]. / Line B is a *diameter*. | 2 × 9 = [18]. / Line B is [18] cm.”",
+    "tier2": "Trace line A with a finger first. Where does it start?"
    }
   },
   {

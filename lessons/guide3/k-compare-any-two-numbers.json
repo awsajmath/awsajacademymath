@@ -195,8 +195,8 @@
    "say": "Show me what you learned today.",
    "ask": "Which sign: <, > or =?",
    "look_for": {
-    "right": "9 tens > 2 tens · 70 < 80",
-    "mistake": "Writes 70 > 80: turns the sign the wrong way."
+    "right": "38 < 71 · 90 > 84",
+    "mistake": "Writes 38 > 71: looks at the ones, 8 and 1."
    }
   },
   {

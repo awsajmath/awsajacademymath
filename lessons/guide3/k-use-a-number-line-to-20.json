@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Let's find hidden numbers.",
-   "ask": "What are the hidden numbers?",
+   "say": "Let's read an arrow.",
+   "ask": "What number is the arrow pointing to?",
    "look_for": {
-    "right": "15, 16, 17",
-    "mistake": "Writes 15, 17, 19: counts in 2s."
+    "right": "18",
+    "mistake": "Counts on from 10 and loses count."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Let's read an arrow.",
-   "ask": "What number is the arrow pointing to?",
+   "say": "Let's find hidden numbers.",
+   "ask": "What are the hidden numbers?",
    "look_for": {
-    "right": "18",
-    "mistake": "Counts on from 10 and loses count."
+    "right": "15, 16, 17",
+    "mistake": "Writes 15, 17, 19: counts in 2s."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "What number is at the start?",
+   "ask": "What number is at the start? Where is the arrow?",
    "look_for": {
-    "right": "7",
-    "mistake": "Writes 8: counts the start mark."
+    "right": "15 and 16",
+    "mistake": "Writes 5 and 6: starts at 0, not at 10."
    }
   },
   {

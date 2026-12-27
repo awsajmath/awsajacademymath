@@ -283,42 +283,48 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["?% + ? = 1"]}]], "write": [{"k": "eq", "rows": ["?% + ? = 1"]}, {"k": "eq", "rows": ["40% + ? = 1"]}, {"k": "eq", "rows": ["40% + ? = 1"]}, {"k": "eq", "rows": ["40% + 0.6 = 1"]}, {"k": "eq", "rows": ["40% + 0.6 = 1", "75% + 0.25 = 1", "32% + 0.68 = 1"]}]}
  },
  "exit-0": {
-  "boxes": ["0.3", "0.07"],
-  "goal": "We find: 30% and 7% as decimals.",
+  "goal": "We find: 38% and 2% as decimals.",
   "steps": [
    "Percent means out of 100. Each square is 1 out of 100.",
-   "30% is 30 hundredths. That is 3 full columns: 3 tenths.",
-   "7% is 7 hundredths. There is no full column: 0 tenths.",
-   "So 30% = 0.3 and 7% = 0.07."
+   "38% is 38 hundredths: 3 full columns and 8 squares.",
+   "2% is 2 hundredths. There is no full column: 0 tenths.",
+   "So 38% = 0.38 and 2% = 0.02."
   ],
   "why": "Each percent is that many hundredths.",
   "say": [
    "Percent means out of 100.",
-   "30% is 0.3.",
-   "7% is 0.07."
+   "38% is 0.38.",
+   "2% is 0.02."
   ],
-  "answer": "30% = 0.3 and 7% = 0.07.",
-  "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [{"k": "sq100", "n": [30, 7], "names": ["30%", "7%"]}, [{"k": "sq100", "n": 30, "names": ["30%"]}, {"k": "eq", "rows": ["30/100 = 3/10"]}], [{"k": "sq100", "n": 7, "names": ["7%"]}, {"k": "eq", "rows": ["7/100"]}], [{"k": "sq100", "n": [30, 7], "names": ["30% = 0.3", "7% = 0.07"]}]]
+  "answer": "38% = 0.38 and 2% = 0.02.",
+  "keep": [{"k": "sq100", "n": [38, 2], "names": ["38%", "2%"]}, [{"k": "sq100", "n": 38, "names": ["38%"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.38"]}], [{"k": "sq100", "n": 2, "names": ["2%"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.02"], "hl": ["t"]}], {"k": "sq100", "n": [38, 2], "names": ["38% = 0.38", "2% = 0.02"]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "0.38",
+   "0.02"
+  ]
  },
  "exit-1": {
-  "asks": {"n": 4, "1": "How many full columns do we shade for 0.6?"},
-  "boxes": ["=", "="],
-  "goal": "We find: <, > or = for 0.6 and 60%, and 0.05 and 5%.",
+  "asks": {"n": 4, "2": "How many squares out of 100 is 0.09?"},
+  "goal": "We find: 0.7 and 0.09 as percents.",
   "steps": [
-   "Shade each decimal on a hundred square.",
-   "0.6 is 6 full columns: 60 hundredths.",
-   "0.05 is 5 hundredths.",
-   "So 60 hundredths is 60% and 5 hundredths is 5%. 0.6 = 60% and 0.05 = 5%."
+   "Percent means out of 100. We need hundredths.",
+   "0.7 is 7 tenths: 7 full columns. That is 70 squares out of 100.",
+   "0.09 is 9 hundredths: 9 squares out of 100.",
+   "So 0.7 = 70% and 0.09 = 9%."
   ],
-  "why": "Each decimal is the same number of hundredths as the percent.",
+  "why": "Each decimal is that many hundredths.",
   "say": [
-   "Change to a percent.",
-   "Then compare."
+   "0.7 is 70 hundredths.",
+   "0.09 is 9 hundredths."
   ],
-  "answer": "0.6 = 60% and 0.05 = 5%.",
-  "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [{"k": "sq100", "n": [60, 5], "names": ["0.6", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05 = 5/100"]}, [{"k": "sq100", "n": [60, 5], "names": ["0.6 = 60%", "0.05 = 5%"]}, {"k": "eq", "rows": ["0.6 [=] 60%", "0.05 [=] 5%"], "size": 30}]]
+  "answer": "0.7 = 70% and 0.09 = 9%.",
+  "keep": [{"k": "sq100", "n": [70, 9], "names": ["0.7", "0.09"]}, [{"k": "sq100", "n": 70, "names": ["0.7"]}, {"k": "eq", "rows": ["7/10 = 70/100"]}], [{"k": "sq100", "n": 9, "names": ["0.09"]}, {"k": "eq", "rows": ["9/100"]}], {"k": "sq100", "n": [70, 9], "names": ["0.7 = 70%", "0.09 = 9%"]}],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "70",
+   "9"
+  ]
  },
  "youdo-4": {
   "asks": {"n": 5, "1": "Is 0.03 the same as 3% or 30%?"},

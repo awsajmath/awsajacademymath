@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Count the tens, then the ones.",
-   "ask": "How many ones are there?",
+   "say": "1 digit in each column.",
+   "ask": "What goes in the Tens column?",
    "look_for": {
-    "right": "7 tens and 1 ones. 71.",
-    "mistake": "Writes 17 for 71, swapping the digits."
+    "right": "9 in Tens, 4 in Ones. 94.",
+    "mistake": "Writes 49, swapping."
    }
   },
   {
    "n": 17,
-   "say": "Count the tens, then the ones.",
-   "ask": "What is 2 tens and 9 ones?",
+   "say": "Draw a rod as a long box.",
+   "ask": "How many rods show 36?",
    "look_for": {
-    "right": "2 tens and 9 ones. 29.",
-    "mistake": "Writes 92 for 29, swapping the digits."
+    "right": "3 rods in Tens. 6 cubes in Ones.",
+    "mistake": "Draws 6 rods and 3 cubes."
    }
   },
   {
@@ -168,17 +168,17 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 7 tens and 1 one?",
    "look_for": {
-    "right": "1: 6 tens and 2 ones. 62. · 2: 7 tens and 1 ones. 71. · 3: 2 tens and 9 ones. 29. · 4: 2 tens and 5 ones. The number is 25. Check: more cubes than rods, and 9 cubes or fewer.",
+    "right": "1: 6 tens and 2 ones. 62. · 2: 9 in Tens, 4 in Ones. 94. · 3: 3 rods in Tens. 6 cubes in Ones. · 4: 2 tens and 5 ones. The number is 25. Check: more cubes than rods, and 9 cubes or fewer.",
     "mistake": "Writes 92 for 29, swapping."
    }
   },
   {
    "n": 20,
    "say": "Show me what you learned today on your own.",
-   "ask": "How many tens are there?",
+   "ask": "How many digits go in 1 column?",
    "look_for": {
-    "right": "4 tens and 7 ones. 47.",
-    "mistake": "Writes 74, swapping."
+    "right": "4 in Tens, 6 in Ones. The number is 46.",
+    "mistake": "Writes 40 under Tens: writes the value, not 1 digit."
    }
   },
   {
@@ -219,20 +219,20 @@
   },
   {
    "n": 25,
-   "say": "Draw a rod as a long box.",
-   "ask": "How many rods show 36?",
+   "say": "Count the tens, then the ones.",
+   "ask": "What is 2 tens and 9 ones?",
    "look_for": {
-    "right": "3 rods in Tens. 6 cubes in Ones.",
-    "mistake": "Draws 6 rods and 3 cubes."
+    "right": "2 tens and 9 ones. 29.",
+    "mistake": "Writes 92 for 29, swapping the digits."
    }
   },
   {
    "n": 26,
-   "say": "1 digit in each column.",
-   "ask": "What goes in the Tens column?",
+   "say": "Count the tens, then the ones.",
+   "ask": "How many ones are there?",
    "look_for": {
-    "right": "9 in Tens, 4 in Ones. 94.",
-    "mistake": "Writes 49, swapping."
+    "right": "7 tens and 1 ones. 71.",
+    "mistake": "Writes 17 for 71, swapping the digits."
    }
   },
   {

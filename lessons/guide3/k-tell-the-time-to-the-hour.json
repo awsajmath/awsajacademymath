@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "What time is it?",
+   "ask": "What time is it? Where do the hands go?",
    "look_for": {
-    "right": "7",
-    "mistake": "Says 12 o’clock: reads the long hand."
+    "right": "7 o’clock · long hand to 12, short hand to 11",
+    "mistake": "Draws the long hand to 11 and the short hand to 12."
    }
   },
   {

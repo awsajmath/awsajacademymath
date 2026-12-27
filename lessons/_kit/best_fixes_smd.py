@@ -47,7 +47,12 @@ COL = 'best_fixes_colors.json'
 SHOW = 'best_fixes_showme.json'
 
 
-def slugs(): return sorted(set(fixes()) | set(fixes(BACK)) | set(fixes(NEW)) | set(fixes(COL)) | set(fixes(SHOW)))
+# sixth list: the other tools of the first three that had no Show me, and rows with only 2 tools (27 Dec, before the third audit).
+# A record has "items" (as in the first list), "add" (as in the second) or both
+GAPS = 'best_fixes_gaps.json'
+
+
+def slugs(): return sorted(set(fixes()) | set(fixes(BACK)) | set(fixes(NEW)) | set(fixes(COL)) | set(fixes(SHOW)) | set(fixes(GAPS)))
 
 
 def _forms(s, esc):
@@ -79,7 +84,8 @@ def _sub(text, slug, esc):
     text, c, miss3 = _new(text, fixes(NEW).get(slug) or [], esc)
     text, d, miss4 = _pass(text, fixes(COL).get(slug) or [], esc)
     text, e, miss5 = _pass(text, fixes(SHOW).get(slug) or [], esc)
-    return text, a + b + c + d + e, miss + miss2 + miss3 + miss4 + miss5
+    text, g, miss6 = _pass(text, fixes(GAPS).get(slug) or [], esc)
+    return text, a + b + c + d + e + g, miss + miss2 + miss3 + miss4 + miss5 + miss6
 
 
 def _pass(text, F, esc):
@@ -130,12 +136,12 @@ def apply_lesson(L, slug):
         return o
     def full(o):
         t, k, miss = _sub(o, slug, False); n[0] += k; m = set(miss)
-        seen.update(f['q'] for F in (fixes(), fixes(BACK), fixes(NEW), fixes(COL), fixes(SHOW)) for f in F.get(slug) or [] if f['q'] not in m)
+        seen.update(f['q'] for F in (fixes(), fixes(BACK), fixes(NEW), fixes(COL), fixes(SHOW), fixes(GAPS)) for f in F.get(slug) or [] if f['q'] not in m)
         return t
     walk(L, full)
     # the guide text of a built page is sometimes edited after the render, so its longer context is not in the lesson
     # source: such a row is found by the 60 characters on each side, when only 1 row of the lesson has them
-    for name in ('best_fixes_smd.json', BACK, COL, SHOW):
+    for name in ('best_fixes_smd.json', BACK, COL, SHOW, GAPS):
         for f in fixes(name).get(slug) or []:
             if f['q'] in seen: continue
             near = dict(f, pre=f['pre'][-60:], post=f['post'][:60]); hits = [0]

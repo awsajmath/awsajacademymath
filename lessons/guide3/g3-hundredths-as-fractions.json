@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own.",
-   "ask": "How many squares make the whole?",
+   "ask": "How many squares make the whole? How many squares are in 1 column?",
    "look_for": {
-    "right": "7 hundredths",
-    "mistake": "Writes 7 tenths: thinks each small square is a tenth."
+    "right": "38/100. 50/100 = 5/10",
+    "mistake": "Writes 38/10: thinks each small square is a tenth."
    }
   },
   {

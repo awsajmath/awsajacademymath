@@ -138,22 +138,22 @@
   "answer": "square"
  },
  "ido-1": {
-  "asks": {"n": 4, "3": "How many triangles did we color?"},
-  "goal": "We find: how many triangles are in the hexagon.",
+  "goal": "We find: where to draw the line, and how many pieces.",
   "steps": [
-   "Look at the dashed lines inside the hexagon.",
-   "Start at the top. Color one triangle. Say 1.",
-   "Go around once. Color each triangle once. Count as you go.",
-   "So 1, 2, 3, 4, 5, 6. There are 6 triangles. Write 6."
+   "Find the middle of the top side and the bottom side.",
+   "Draw 1 straight line down.",
+   "Touch each piece. Count: 1, 2.",
+   "So there are 2 pieces. They join and make the large rectangle. Write 2."
   ],
-  "why": "The dashed lines show where the pieces join. We count each piece once.",
+  "why": "1 line cuts the rectangle into 2 smaller rectangles.",
   "say": [
-   "The dashed lines show the pieces.",
-   "I go around once.",
-   "I color each piece once."
+   "I draw 1 line.",
+   "I see 2 pieces.",
+   "They join and make 1 rectangle."
   ],
-  "answer": "6",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "answer": "1 line down the middle. 2 pieces.",
+  "keep": [{"k": "own", "marks": [["dot", 190, 10, "r"], ["dot", 190, 100, "r"]]}, {"k": "own", "marks": [["line", 190, 10, 190, 100, "r"]]}, {"k": "own", "marks": [["line", 190, 10, 190, 100, "r"], ["t", 100, 55, "1", "b", 40], ["t", 280, 55, "2", "b", 40]]}, {"k": "gk", "p": [["row", ["rect", ["", "", "", ""], {"r": 1.6, "t": "1"}], ["rect", ["", "", "", ""], {"r": 1.6, "t": "2"}], {"gap": 4}], ["eq", "{b:2} pieces", 40]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "How many sides are long? How many short?"},

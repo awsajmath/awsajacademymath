@@ -171,28 +171,21 @@
   }
  },
  "ido-1": {
-  "goal": "We find: how many marbles were added.",
+  "goal": "We find: how many we add to make 6.",
   "steps": [
-   "First there were 4 marbles. Count the red.",
-   "Now there are 6. How many are yellow?",
-   "So 2 marbles were added."
+   "Count the red. How many?",
+   "There are 2. Add yellow. Stop at 6.",
+   "So 4 yellow counters were added."
   ],
   "why": "The yellow counters are the ones we added.",
   "say": [
-   "First 4. Now 6.",
-   "2 were added."
+   "2 red counters.",
+   "3, 4, 5, 6.",
+   "4 were added."
   ],
-  "answer": "2 marbles were added.",
-  "pic": {
-   "fp": "veg129",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0, 0, 658, 206], "marks": [["t", 222, 68, "1", "k", 28], ["t", 286, 68, "2", "k", 28], ["t", 350, 68, "3", "k", 28], ["t", 414, 68, "4", "k", 28]]},
-    {"k": "own", "crop": [0, 0, 658, 206], "marks": [["path", "M561 18h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"], ["t", 478, 68, "1", "k", 28], ["t", 222, 132, "?", "k", 28]]},
-    {"k": "own", "crop": [0, 0, 658, 206], "marks": [["t", 478, 68, "1", "k", 28], ["t", 222, 132, "2", "b", 32], ["oval", 449, 39, 58, 58, "b"], ["oval", 193, 103, 58, 58, "b"], ["t", 350, 188, "2 added", "b", 32]]}
-   ]
-  }
+  "answer": "4 marbles were added.",
+  "keep": [{"k": "own", "marks": [["t", 46, 46, "1", "w", 32], ["t", 130, 46, "2", "w", 32]]}, {"k": "own", "marks": [["paint", "M185,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["paint", "M269,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["paint", "M353,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["paint", "M17,130 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["t", 214, 46, "3", "k", 32], ["t", 298, 46, "4", "k", 32], ["t", 382, 46, "5", "k", 32], ["t", 46, 130, "6", "k", 32]]}, {"k": "own", "marks": [["paint", "M185,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["paint", "M269,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["paint", "M353,46 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["paint", "M17,130 a29,29 0 1 0 58,0 a29,29 0 1 0 -58,0 Z", "y"], ["t", 214, 46, "1", "b", 32], ["t", 298, 46, "2", "b", 32], ["t", 382, 46, "3", "b", 32], ["t", 46, 130, "4", "b", 32]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "goal": "We find: how many counters were added.",

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Let's find the heavier one.",
-   "ask": "Which one is the heavier one?",
+   "say": "Watch me count the cubes on each scale.",
+   "ask": "How many cubes? Which is heavier?",
    "look_for": {
-    "right": "the pear",
-    "mistake": "Circles the crayon: picks the side with fewer cubes."
+    "right": "A: 4 cubes. B: 1 cube. The pear is heavier.",
+    "mistake": "Circles the crayon: thinks fewer cubes is heavier."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Show me what you learned today.",
-   "ask": "Is the ball heavier or lighter?",
+   "ask": "How many cubes? Which is lighter?",
    "look_for": {
-    "right": "lighter",
-    "mistake": "Circles heavier: thinks 4 cubes is more than 8."
+    "right": "A: 5 cubes. B: 3 cubes. The pear is lighter.",
+    "mistake": "Circles the can: thinks more cubes is lighter."
    }
   },
   {

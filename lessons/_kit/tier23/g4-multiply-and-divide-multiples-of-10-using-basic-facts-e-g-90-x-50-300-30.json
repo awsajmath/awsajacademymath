@@ -32,6 +32,9 @@
   "6c2602388e": "Pair it: 8 × 50 = 400 and 80 × 50 = 4,000. Ask, which one is 80 × 50?",
   "b2416eae35": "Prerequisite first: count in 10s: 10 tens = 100, 15 tens = 150. Then 3 × 50.",
   "3b1a3c35d3": "Give the first number. The student finds the rest, then tries a different first number.",
-  "24eacddd91": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "24eacddd91": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "3d6aab1489": "Smaller: 140 ÷ 70 first. How many 70s make 140? 2.",
+  "8512c0add5": "Smaller: 100 ÷ 50 first. How many 50s make 100? 2.",
+  "41689c5bdc": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

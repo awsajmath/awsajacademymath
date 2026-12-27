@@ -21,23 +21,23 @@
   {
    "id": "G2_Roman_numerals_to_12-exit-1",
    "n": 1,
-   "prompt": "Write the numbers.",
+   "prompt": "Write the number. Then write the Roman numeral.",
    "kind": "text",
-   "answer_line": "IX = ___\nXI = ___",
-   "read_aloud": "Say: \"Write the numbers.\"",
+   "answer_line": "XI = ⟦11⟧\n9 = ___",
+   "read_aloud": "Say: \"Write the number. Then write the Roman numeral.\"",
    "ccss": "",
    "source_lesson": {
     "title": "Roman numerals to 12",
     "url": "lessons/g2-roman-numerals-to-12/",
     "problem": "Exit 1"
    },
-   "answer": "9 · 11",
-   "answer_full": "9 · 11",
-   "work": "<p class=\"frame\">IX = <span class=\"box\"></span></p><p class=\"frame\">XI = <span class=\"box\"></span></p>",
+   "answer": "XI = 11 · 9 = IX",
+   "answer_full": "XI = 11 · 9 = IX",
+   "work": "<p class=\"frame\">XI = <span class=\"box\" data-an=\"11\"></span></p><p class=\"frame\">9 = <span class=\"box\" data-an=\"IX\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we read IX and XI.",
-    "ell": "Read the prompt aloud.",
-    "tier2": "Allow the clock face."
+    "introduce": "In this problem we read XI. Then we write 9.",
+    "ell": "Students say: “*After* adds. / XI is 10 + 1 = [11]. | *Before* takes away. / 9 is 10 − 1: / I write [IX].”",
+    "tier2": "Read XI first. Then ask: is 9 more or less than 10?"
    }
   },
   {

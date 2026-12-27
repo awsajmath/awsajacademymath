@@ -97,21 +97,19 @@
   "fill": ["96", "97", "98", "99", "100", "100"]
  },
  "ido-2": {
-  "goal": "We find: the missing numbers on the track, and the number before 70.",
+  "goal": "We find: the missing numbers when we count back from 75.",
   "steps": [
-   "Read the track: 70, 71.",
-   "Before is 1 less. Count back from 70: 69, 68.",
-   "After is 1 more. Count on from 71: 72, 73, 74.",
-   "Read it all: 68, 69, 70, 71, 72, 73, 74.",
-   "So the gaps are 68, 69, 72, 73, 74. 69 is before 70."
+   "Read the track: 75, 74, 73.",
+   "Each box is 1 less. Jump −1.",
+   "Count back: 72, 71, 70.",
+   "So the boxes are 72, 71, 70."
   ],
-  "why": "69 is 1 less than 70, so it comes just before 70.",
+  "why": "Each box is 1 less: 73, then 72, 71, 70.",
   "say": [
-   "Before is 1 less.",
-   "After is 1 more.",
-   "The number before 70 is 69."
+   "Backward is 1 less each time.",
+   "75, 74, 73, 72, 71, 70."
   ],
-  "answer": "The track is 68, 69, 70, 71, 72, 73, 74, and before 70 is 69."
+  "answer": "The missing numbers are 72, 71 and 70."
  },
  "wedo-0": {
   "goal": "We find: the missing numbers on the track.",
@@ -198,19 +196,21 @@
   "fill": ["90"]
  },
  "wedo-4": {
-  "goal": "We find: the missing numbers when we count back from 75.",
+  "goal": "We find: the missing numbers on the track, and the number before 70.",
   "steps": [
-   "Read the track: 75, 74, 73.",
-   "Each box is 1 less. Jump −1.",
-   "Count back: 72, 71, 70.",
-   "So the boxes are 72, 71, 70."
+   "Read the track: 70, 71.",
+   "Before is 1 less. Count back from 70: 69, 68.",
+   "After is 1 more. Count on from 71: 72, 73, 74.",
+   "Read it all: 68, 69, 70, 71, 72, 73, 74.",
+   "So the gaps are 68, 69, 72, 73, 74. 69 is before 70."
   ],
-  "why": "Each box is 1 less: 73, then 72, 71, 70.",
+  "why": "69 is 1 less than 70, so it comes just before 70.",
   "say": [
-   "Backward is 1 less each time.",
-   "75, 74, 73, 72, 71, 70."
+   "Before is 1 less.",
+   "After is 1 more.",
+   "The number before 70 is 69."
   ],
-  "answer": "The missing numbers are 72, 71 and 70."
+  "answer": "The track is 68, 69, 70, 71, 72, 73, 74, and before 70 is 69."
  },
  "youdo-0": {
   "goal": "We find: the 3 empty boxes when Amir counts forward from 50.",
@@ -229,21 +229,21 @@
   "answer": "The empty boxes are 53, 54 and 55."
  },
  "exit-0": {
-  "goal": "We find: the missing numbers on the track.",
+  "goal": "We find: the missing numbers on the 2 tracks.",
   "steps": [
-   "Read the track: 57, 58.",
-   "Each box is 1 more. Jump +1.",
-   "Count on: 59, then a new ten: 60.",
-   "Keep going: 61, 62, 63.",
-   "So the boxes are 59, 60, 61, 62, 63."
+   "Read 57, 58. The numbers go up: 1 more.",
+   "Count forward: 59, then a new ten: 60. Then 61.",
+   "Read 88, 87. The numbers go down: 1 less.",
+   "Count backward: 86, 85, 84.",
+   "So write 59, 60, 61 and 86, 85, 84."
   ],
-  "why": "Each box is 1 more. 1 more than 59 is 60.",
+  "why": "Forward is 1 more. Backward is 1 less.",
   "say": [
-   "1 more each time.",
-   "A new ten starts.",
-   "57, 58, 59, 60, 61, 62, 63."
+   "Forward: 57, 58, 59, 60, 61.",
+   "Backward: 88, 87, 86, 85, 84."
   ],
-  "answer": "The missing numbers are 59, 60, 61, 62 and 63."
+  "answer": "59, 60, 61 and 86, 85, 84",
+  "keep": [{"k": "own", "marks": [["ring", 4, 4, 124, 56]]}, {"k": "own", "marks": [["t", 159, 32, "59", "b", 27], ["t", 221, 32, "60", "b", 27], ["t", 283, 32, "61", "b", 27]]}, {"k": "own", "marks": [["t", 159, 32, "59", "b", 27], ["t", 221, 32, "60", "b", 27], ["t", 283, 32, "61", "b", 27], ["ring", 4, 94, 124, 56]]}, {"k": "own", "marks": [["t", 159, 32, "59", "b", 27], ["t", 221, 32, "60", "b", 27], ["t", 283, 32, "61", "b", 27], ["t", 159, 122, "86", "b", 27], ["t", 221, 122, "85", "b", 27], ["t", 283, 122, "84", "b", 27]]}, {"k": "own", "marks": [["t", 159, 32, "59", "b", 27], ["t", 221, 32, "60", "b", 27], ["t", 283, 32, "61", "b", 27], ["t", 159, 122, "86", "b", 27], ["t", 221, 122, "85", "b", 27], ["t", 283, 122, "84", "b", 27]]}]
  },
  "youdo-1": {
   "goal": "We find: the 3 empty boxes when Aisha counts backward from 85.",

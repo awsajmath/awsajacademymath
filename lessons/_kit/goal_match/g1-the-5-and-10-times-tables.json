@@ -1,0 +1,749 @@
+{
+ "id": "G1_The_5_and_10_times_tables",
+ "module": "g1_the_5_and_10_times_tables",
+ "gap": "You Do had no problem like Exit 1 (5s and 10s facts) and no 1-star problem.",
+ "new": {
+  "youdo-0": {
+   "item": "dict(OLD, stars=1, wide=True, prompt=\"Find both.\", work=AN(eqs(\"8 × 5 = {B}\", \"8 × 10 = {B}\"), \"40\", \"80\"), a=\"40 · 80\")",
+   "g": {
+    "intro": "In this problem we find 8 × 5 and 8 × 10.",
+    "teach": "8 tens is double 8 fives.",
+    "how": [
+     "Count 8 fives: 40.",
+     "Count 8 tens: 80."
+    ],
+    "say": "8 *fives*, / then 8 *tens*. | 8 × 5 = [40]. / 8 × 10 = [80].",
+    "tier": "Smaller: 2 × 5 and 2 × 10.",
+    "watch": "Writing 13 (8 + 5). Response: “8 groups OF 5.”",
+    "concrete": [
+     "Make 8 towers of 5 cubes. Count in 5s.",
+     "Put out 8 ten rods. Count in 10s."
+    ],
+    "visual": [
+     "Draw 8 jumps of 5.",
+     "Draw 8 jumps of 10."
+    ],
+    "words": "Count in 5s. Then count in 10s. What do you notice?",
+    "best": [
+     {
+      "k": "multchart",
+      "col": 5,
+      "upTo": 12
+     },
+     {
+      "k": "multchart",
+      "col": 10,
+      "upTo": 12
+     },
+     {
+      "k": "countingstick",
+      "step": 5
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count 8 fives. Then count 8 tens.",
+    "ask": "What do you notice about 40 and 80?",
+    "right": "40 · 80",
+    "mistake": "Writes 13 and 18: adds."
+   },
+   "steps": {
+    "goal": "We find: 8 × 5 and 8 × 10.",
+    "steps": [
+     "8 × 5: count in 5s, 8 times.",
+     "So 8 × 5 = 40.",
+     "8 × 10: count in 10s, 8 times.",
+     "So 8 × 10 = 80. 80 is double 40."
+    ],
+    "why": "Each ten is 2 fives, so 8 tens is double 8 fives.",
+    "say": [
+     "8 × 5 = 40.",
+     "8 × 10 = 80."
+    ],
+    "answer": "8 × 5 = 40 and 8 × 10 = 80.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        40,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ],
+          [
+           35,
+           40,
+           "8",
+           0
+          ]
+         ],
+         "m": {
+          "40": "?"
+         },
+         "l": [
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         40,
+         5,
+         {
+          "j": [
+           [
+            0,
+            5,
+            "1",
+            0
+           ],
+           [
+            5,
+            10,
+            "2",
+            0
+           ],
+           [
+            10,
+            15,
+            "3",
+            0
+           ],
+           [
+            15,
+            20,
+            "4",
+            0
+           ],
+           [
+            20,
+            25,
+            "5",
+            0
+           ],
+           [
+            25,
+            30,
+            "6",
+            0
+           ],
+           [
+            30,
+            35,
+            "7",
+            0
+           ],
+           [
+            35,
+            40,
+            "8",
+            0
+           ]
+          ],
+          "m": {
+           "40": "b"
+          },
+          "l": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "8 × 5 = {b:40}",
+         36
+        ]
+       ]
+      }
+     ],
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        80,
+        10,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "1",
+           0
+          ],
+          [
+           10,
+           20,
+           "2",
+           0
+          ],
+          [
+           20,
+           30,
+           "3",
+           0
+          ],
+          [
+           30,
+           40,
+           "4",
+           0
+          ],
+          [
+           40,
+           50,
+           "5",
+           0
+          ],
+          [
+           50,
+           60,
+           "6",
+           0
+          ],
+          [
+           60,
+           70,
+           "7",
+           0
+          ],
+          [
+           70,
+           80,
+           "8",
+           0
+          ]
+         ],
+         "m": {
+          "80": "?"
+         },
+         "l": [
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         80,
+         10,
+         {
+          "j": [
+           [
+            0,
+            10,
+            "1",
+            0
+           ],
+           [
+            10,
+            20,
+            "2",
+            0
+           ],
+           [
+            20,
+            30,
+            "3",
+            0
+           ],
+           [
+            30,
+            40,
+            "4",
+            0
+           ],
+           [
+            40,
+            50,
+            "5",
+            0
+           ],
+           [
+            50,
+            60,
+            "6",
+            0
+           ],
+           [
+            60,
+            70,
+            "7",
+            0
+           ],
+           [
+            70,
+            80,
+            "8",
+            0
+           ]
+          ],
+          "m": {
+           "80": "b"
+          },
+          "l": 10
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "8 × 10 = {b:80}",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "8 towers of 5 cubes, 8 ten rods"
+  },
+  "youdo-3": {
+   "item": "dict(prompt=\"Find the missing numbers.\", stars=2, work=AN(eqs(\"{S} × 10 = 2 × 5\", \"5 × 10 = {S} × 5\"), \"1\", \"10\"), a=\"1 · 10\")",
+   "g": {
+    "intro": "In this problem both sides have the same total.",
+    "teach": "Each ten is 2 fives. 2 fives make 1 ten. 5 tens make 10 fives.",
+    "how": [
+     "2 × 5 = 10. That is 1 ten.",
+     "5 × 10 = 50. That is 10 fives."
+    ],
+    "say": "Each ten / is *2 fives*. | [1] × 10 = 2 × 5. / 5 × 10 = [10] × 5.",
+    "tier": "Use cubes: break each ten into 2 fives.",
+    "watch": "Writing 2 or 5 (copies). Response: “Find the total of one side first.”",
+    "concrete": [
+     "Put out 5 ten rods.",
+     "Break each rod into 2 fives.",
+     "Count the fives: 10."
+    ],
+    "visual": [
+     "Draw 5 bars of 10.",
+     "Split each bar into 2 fives. Count the fives."
+    ],
+    "words": "Find the total of the side you know. Then make the other side match.",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 50,
+      "step": 5,
+      "labels": "all",
+      "jumps": [
+       [
+        0,
+        5,
+        "+5"
+       ],
+       [
+        5,
+        10,
+        "+5"
+       ],
+       [
+        10,
+        15,
+        "+5"
+       ],
+       [
+        15,
+        20,
+        "+5"
+       ],
+       [
+        20,
+        25,
+        "+5"
+       ],
+       [
+        25,
+        30,
+        "+5"
+       ],
+       [
+        30,
+        35,
+        "+5"
+       ],
+       [
+        35,
+        40,
+        "+5"
+       ],
+       [
+        40,
+        45,
+        "+5"
+       ],
+       [
+        45,
+        50,
+        "+5"
+       ]
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 10,
+      "split": 5
+     },
+     {
+      "k": "equalgroups",
+      "groups": 10,
+      "each": 5,
+      "total": "?",
+      "answer": 50
+     }
+    ]
+   },
+   "g3": {
+    "say": "Each ten is 2 fives.",
+    "ask": "How many fives make 1 ten?",
+    "right": "1 · 10",
+    "mistake": "Writes 5 for the second: copies the 5."
+   },
+   "steps": {
+    "goal": "We find: ? × 10 = 2 × 5 and 5 × 10 = ? × 5.",
+    "steps": [
+     "2 × 5 = 10. That is 1 ten: 1 × 10 = 2 × 5.",
+     "5 × 10: jump 10 five times. It is 50.",
+     "Each ten is 2 fives. Count the fives to 50.",
+     "So 10 fives make 50: 5 × 10 = 10 × 5."
+    ],
+    "why": "Each ten is 2 fives.",
+    "say": [
+     "1 ten is 2 fives.",
+     "5 tens are 10 fives."
+    ],
+    "answer": "1 × 10 = 2 × 5 and 5 × 10 = 10 × 5.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        10,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "+5"
+          ],
+          [
+           5,
+           10,
+           "+5"
+          ]
+         ],
+         "m": {
+          "10": "b"
+         },
+         "l": 5
+        }
+       ],
+       [
+        "eq",
+        "{b:1} × 10 = 2 × 5",
+        34
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        50,
+        5,
+        {
+         "j": [
+          [
+           0,
+           10,
+           "+10",
+           0
+          ],
+          [
+           10,
+           20,
+           "+10",
+           0
+          ],
+          [
+           20,
+           30,
+           "+10",
+           0
+          ],
+          [
+           30,
+           40,
+           "+10",
+           0
+          ],
+          [
+           40,
+           50,
+           "+10",
+           0
+          ]
+         ],
+         "m": {
+          "50": "b"
+         },
+         "l": 10
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        0,
+        50,
+        5,
+        {
+         "j": [
+          [
+           0,
+           5,
+           "1",
+           0
+          ],
+          [
+           5,
+           10,
+           "2",
+           0
+          ],
+          [
+           10,
+           15,
+           "3",
+           0
+          ],
+          [
+           15,
+           20,
+           "4",
+           0
+          ],
+          [
+           20,
+           25,
+           "5",
+           0
+          ],
+          [
+           25,
+           30,
+           "6",
+           0
+          ],
+          [
+           30,
+           35,
+           "7",
+           0
+          ],
+          [
+           35,
+           40,
+           "8",
+           0
+          ],
+          [
+           40,
+           45,
+           "9",
+           0
+          ],
+          [
+           45,
+           50,
+           "10",
+           0
+          ]
+         ],
+         "m": {
+          "50": "b"
+         },
+         "l": 5
+        }
+       ]
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         50,
+         5,
+         {
+          "j": [
+           [
+            0,
+            5,
+            "1",
+            0
+           ],
+           [
+            5,
+            10,
+            "2",
+            0
+           ],
+           [
+            10,
+            15,
+            "3",
+            0
+           ],
+           [
+            15,
+            20,
+            "4",
+            0
+           ],
+           [
+            20,
+            25,
+            "5",
+            0
+           ],
+           [
+            25,
+            30,
+            "6",
+            0
+           ],
+           [
+            30,
+            35,
+            "7",
+            0
+           ],
+           [
+            35,
+            40,
+            "8",
+            0
+           ],
+           [
+            40,
+            45,
+            "9",
+            0
+           ],
+           [
+            45,
+            50,
+            "10",
+            0
+           ]
+          ],
+          "m": {
+           "50": "b"
+          },
+          "l": 5
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "5 × 10 = {b:10} × 5",
+         36
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "materials": "5 ten rods, 10 towers of 5 cubes"
+  }
+ }
+}

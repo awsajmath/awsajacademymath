@@ -31,15 +31,13 @@
     "url": "lessons/pk-double-to-8-find-a-double/",
     "problem": "Exit 1"
    },
-   "answer": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
-   "answer_full": "the 3 and 3 domino; double 4 is 8 (two hands of 4)",
+   "answer": "the 3 and 3 domino (on the left)",
+   "answer_full": "the 3 and 3 domino (on the left)",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 516.0 118.0\" width=\"516.0\" height=\"118.0\"><svg x=\"0\" y=\"0.0\" width=\"228.0\" height=\"118.0\" viewBox=\"0 0 228 118\"><rect x=\"4\" y=\"4\" width=\"220\" height=\"110\" rx=\"15.400000000000002\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"114\" y1=\"17.2\" x2=\"114\" y2=\"100.8\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"30.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"59.0\" cy=\"59.0\" r=\"9.9\" fill=\"#222\"/><circle cx=\"87.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/><circle cx=\"140.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"169.0\" cy=\"59.0\" r=\"9.9\" fill=\"#222\"/><circle cx=\"197.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/></svg><svg x=\"288.0\" y=\"0.0\" width=\"228.0\" height=\"118.0\" viewBox=\"0 0 228 118\"><rect x=\"4\" y=\"4\" width=\"220\" height=\"110\" rx=\"15.400000000000002\" fill=\"#fdfdfd\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"114\" y1=\"17.2\" x2=\"114\" y2=\"100.8\" stroke=\"#222\" stroke-width=\"3\"/><circle cx=\"30.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"87.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/><circle cx=\"140.4\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"197.6\" cy=\"30.4\" r=\"9.9\" fill=\"#222\"/><circle cx=\"140.4\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/><circle cx=\"197.6\" cy=\"87.6\" r=\"9.9\" fill=\"#222\"/></svg></svg>",
    "teacher": {
     "introduce": "In this problem we point to the double.",
-    "say": "“Point to the double. Then show double 4 on your hands.”",
-    "ell": "Frame: “Double ___ is ___.”",
-    "tier2": "Allow counting with a finger.",
-    "if_stuck": "Reteach the prerequisite: the same or not the same: put 2 groups of counters in 2 lines and match them one to one. None left over: the same."
+    "ell": "Students say: “A *double* has / the same on both sides. | [3 and 3] / is the double.”",
+    "tier2": "Show 1 and 1, then 1 and 2. Which is the same?"
    }
   }
  ]

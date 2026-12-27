@@ -1,0 +1,159 @@
+{
+ "id": "G4_Square_numbers",
+ "module": "g4_square_numbers",
+ "gap": "The Exit printed 81 = _ × _ = _², so it told students that 81 is a square number. The second question had no place to answer Yes or No.",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Which is a square number, 72 or 81? Circle.\", work=f'<p class=\"frame\">{pick(\"72\", \"81\")}</p>' + AN(fr(\"It is {B} × {B} = {B}².\"), \"9\", \"9\", \"9\"), a=\"81. 9 × 9 = 9².\")",
+   "g": {
+    "intro": "In this problem we find which number is a square number.",
+    "teach": "81 = 9 × 9: the same number twice. 72 = 8 × 9: 2 different numbers.",
+    "how": [
+     "8 × 8 = 64 and 9 × 9 = 81. 72 is between them.",
+     "81 is 9 × 9. Circle 81.",
+     "Write 9 × 9 = 9²."
+    ],
+    "say": "A *square number* / is a number times itself. | 81 = [9] × [9]. / 81 is [9] squared.",
+    "tier": "Do 16 or 20 first. 4 × 4 = 16, so 16 is a square number.",
+    "watch": "Circling 72. Response: “8 × 9: are the 2 numbers the same?”",
+    "concrete": [
+     "Take square tiles. Make 8 rows of 9: 72. It is not a square.",
+     "Add 1 more row: 9 rows of 9, 81. It is a square."
+    ],
+    "visual": [
+     "Draw 8 rows of 9 on grid paper: 72, a rectangle.",
+     "Draw 9 rows of 9: 81, a square."
+    ],
+    "words": "Which number is a number times itself?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 9,
+      "cols": 9,
+      "showTotal": true
+     },
+     {
+      "k": "multchart",
+      "col": 9,
+      "hit": [
+       9,
+       9
+      ]
+     },
+     {
+      "k": "array",
+      "rows": 8,
+      "cols": 9,
+      "showTotal": true
+     }
+    ]
+   },
+   "g3": {
+    "ask": "Which number is a number times itself?",
+    "right": "1: 81 = 9 × 9 = 9² · 2: 6 × 6 = 36. No, Nasser did 6 × 2.",
+    "mistake": "Circles 72 because 8 × 9 = 72."
+   },
+   "steps": {
+    "goal": "We decide: which is a square number, 72 or 81?",
+    "steps": [
+     "A square number is a number times itself.",
+     "8 rows of 9 make 72. The 2 numbers are not the same.",
+     "9 rows of 9 make 81. It is a square.",
+     "So circle 81. 81 = 9 × 9 = 9²."
+    ],
+    "why": "8 × 8 = 64 and 9 × 9 = 81. 72 is between them, so no number times itself makes 72.",
+    "say": [
+     "A square number is",
+     "a number times itself.",
+     "81 is 9 squared."
+    ],
+    "answer": "81 is a square number. 81 = 9 × 9 = 9².",
+    "keep": [
+     {
+      "k": "eq",
+      "rows": [
+       "? × ?",
+       "the same number 2 times"
+      ]
+     },
+     [
+      {
+       "k": "arr",
+       "r": 8,
+       "c": 9,
+       "as": "sq",
+       "top": "9",
+       "side": "8",
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 × 9 = 72"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 9,
+       "as": "sq",
+       "top": "9",
+       "side": "9",
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "9 × 9 = 81"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "arr",
+       "r": 9,
+       "c": 9,
+       "as": "sq",
+       "top": "9",
+       "side": "9",
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "81 = 9 × 9 = 9²"
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "9",
+     "9",
+     "9"
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "81 = 9 × 9 = 9². Shows: finds a square number and writes it with ².",
+   "materials": "81 square tiles",
+   "pick": [
+    1,
+    3
+   ]
+  },
+  "exit-1": {
+   "item": "dict(OLD, work=AN(fr(\"6² = {B} × {B} = {B}\"), \"6\", \"6\", \"36\") + YN)",
+   "num": {
+    "36": "36"
+   },
+   "pick": [
+    1,
+    3
+   ]
+  }
+ }
+}

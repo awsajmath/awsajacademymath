@@ -139,23 +139,23 @@
   "answer": "6,000 − 2,500 = 3,500."
  },
  "wedo-2": {
-  "goal": "We find: 703,450 − 268,125 = .",
+  "goal": "We find: 753,450 − 268,125.",
   "steps": [
-   "Write 703,450 over 268,125. Exchange 1 ten: ones 10 − 5 = 5.",
-   "Tens: 4 − 2 = 2. Hundreds: 4 − 1 = 3.",
-   "Thousands: 3 − 8? No ten thousands, so exchange 1 hundred thousand.",
-   "Then 1 ten thousand for 10 thousands. Thousands: 13 − 8 = 5.",
-   "Ten thousands: 9 − 6 = 3. Hundred thousands: 6 − 2 = 4.",
-   "So 703,450 − 268,125 = 435,325."
+   "Ones: 0 − 5, not enough. Exchange 1 ten: 10 − 5 = 5. Tens: 4 − 2 = 2.",
+   "Hundreds: 4 − 1 = 3. Thousands: 3 − 8, not enough. Exchange 1 ten thousand: 13 − 8 = 5.",
+   "Ten thousands: 4 − 6, not enough. Exchange 1 hundred thousand: 14 − 6 = 8.",
+   "Hundred thousands: 6 − 2 = 4.",
+   "So 753,450 − 268,125 = 485,325."
   ],
-  "why": "Exchanging keeps the number the same, so each column has enough to take away.",
+  "why": "1 in a column is 10 in the next column to the right.",
   "say": [
-   "0 − 5? Exchange 1 ten.",
-   "No ten thousands? Exchange first.",
-   "Top take away bottom.",
-   "703,450 − 268,125 = 435,325."
+   "Start with the ones.",
+   "Not enough? Exchange 1.",
+   "753,450 − 268,125 = 485,325."
   ],
-  "answer": "703,450 − 268,125 = 435,325."
+  "answer": "753,450 − 268,125 = 485,325.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "col", "op": "−", "rows": ["753,450", "268,125"], "ans": "25", "heads": true, "ex": {"0": "10", "1": "4"}}, {"k": "col", "op": "−", "rows": ["753,450", "268,125"], "ans": "5,325", "heads": true, "ex": {"0": "10", "1": "4", "3": "13", "4": "4"}}, {"k": "col", "op": "−", "rows": ["753,450", "268,125"], "ans": "85,325", "heads": true, "ex": {"0": "10", "1": "4", "3": "13", "4": "14", "5": "6"}}, {"k": "col", "op": "−", "rows": ["753,450", "268,125"], "ans": "485,325", "heads": true, "ex": {"0": "10", "1": "4", "3": "13", "4": "14", "5": "6"}}, {"k": "col", "op": "−", "rows": ["753,450", "268,125"], "ans": "485,325", "heads": true, "ex": {"0": "10", "1": "4", "3": "13", "4": "14", "5": "6"}}]
  },
  "youdo-1": {
   "goal": "We find: 4,214 − 2,539 = .",
@@ -528,21 +528,22 @@
   "fill": ["2", "4", "7"]
  },
  "exit-1": {
-  "goal": "We find: 625,300 − 199,999 in a quick way.",
+  "goal": "We find: 81,342 − 36,518.",
   "steps": [
-   "199,999 is 1 less than 200,000. Use 200,000, a round number.",
-   "Subtract 200,000 first: 625,300 − 200,000 = 425,300.",
-   "We took away 1 too many. Add 1 back.",
-   "So circle a) − 200,000, then + 1. The answer is 425,301."
+   "Ones: 2 − 8, not enough. Exchange 1 ten: 12 − 8 = 4. Tens: 3 − 1 = 2.",
+   "Hundreds: 3 − 5, not enough. Exchange 1 thousand: 13 − 5 = 8.",
+   "Thousands: 0 − 6, not enough. Exchange 1 ten thousand: 10 − 6 = 4.",
+   "Ten thousands: 7 − 3 = 4.",
+   "So 81,342 − 36,518 = 44,824."
   ],
-  "why": "200,000 is 1 more than 199,999, so we take away 1 too many and add 1 back.",
+  "why": "1 in a column is 10 in the next column to the right.",
   "say": [
-   "625,300 − 200,000 = 425,300.",
-   "I took away 1 too many.",
-   "425,300 + 1 = 425,301."
+   "Start with the ones.",
+   "Not enough? Exchange 1.",
+   "81,342 − 36,518 = 44,824."
   ],
-  "answer": "a) − 200,000, then + 1. The answer is 425,301.",
-  "keep": [{"k": "eq", "rows": ["199,999 + 1 = 200,000", "199,999 = 200,000 − 1"], "size": 34}, {"k": "open", "stops": ["425,300", "", "625,300"], "jumps": [[2, 0, "− 200,000"]], "at": [0, 22, 100]}, {"k": "open", "stops": ["425,300", "?", "625,300"], "jumps": [[2, 0, "− 200,000"], [0, 1, "+ 1", "b"]], "at": [0, 22, 100]}, [{"k": "open", "stops": ["425,300", "425,301", "625,300"], "jumps": [[2, 0, "− 200,000"], [0, 1, "+ 1", "b"]], "at": [0, 25, 100], "h": 210}, {"k": "cards", "items": ["a) − 200,000, then + 1", "b) − 200,000, then − 1", "c) − 100,000, then + 1"], "w": 1, "now": [0]}]]
+  "answer": "81,342 − 36,518 = 44,824.",
+  "keep": [{"k": "col", "op": "−", "rows": ["81,342", "36,518"], "heads": true, "ans": "24"}, {"k": "col", "op": "−", "rows": ["81,342", "36,518"], "heads": true, "ans": "824"}, {"k": "col", "op": "−", "rows": ["81,342", "36,518"], "heads": true, "ans": "4,824"}, {"k": "col", "op": "−", "rows": ["81,342", "36,518"], "heads": true, "ans": "44,824"}, [{"k": "col", "op": "−", "rows": ["81,342", "36,518"], "heads": true, "ans": "44,824"}, {"k": "gk", "p": [["eq", "81,342 − 36,518 = {b:44,824}", 34]]}]]
  },
  "youdo-8": {
   "goal": "We find: 2 ways that work.",

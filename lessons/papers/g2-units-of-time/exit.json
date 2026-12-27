@@ -21,23 +21,23 @@
   {
    "id": "G2_Units_of_time-exit-1",
    "n": 1,
-   "prompt": "It takes 10 ___ to do 5 star jumps. Circle the unit.",
+   "prompt": "Circle the time for 5 star jumps.",
    "kind": "text",
-   "answer_line": "seconds minutes hours",
-   "read_aloud": "Say: \"It takes 10 ___ to do 5 star jumps. Circle the unit.\"",
+   "answer_line": "10 seconds 10 minutes 10 hours\nWrite <, > or =.\n1 minute ___ 70 seconds",
+   "read_aloud": "Say: \"Circle the time for 5 star jumps.\"",
    "ccss": "2.MD.C.7",
    "source_lesson": {
     "title": "Units of time",
     "url": "lessons/g2-units-of-time/",
     "problem": "Exit 1"
    },
-   "answer": "seconds",
-   "answer_full": "seconds",
-   "work": "<p class=\"choices\"><span class=\"ch\">seconds</span><span class=\"ch\">minutes</span><span class=\"ch\">hours</span></p>",
+   "answer": "10 seconds; <",
+   "answer_full": "10 seconds; <",
+   "work": "<p class=\"choices\"><span class=\"ch\">10 seconds</span><span class=\"ch\">10 minutes</span><span class=\"ch\">10 hours</span></p><p class=\"frame\">Write &lt;, &gt; or =.</p><p class=\"frame\">1 minute <span class=\"box\" data-an=\"&lt;\"></span> 70 seconds</p>",
    "teacher": {
-    "introduce": "In this problem we choose a unit.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "introduce": "In this problem we choose a unit. Then we compare 2 times.",
+    "ell": "Students say: “5 star jumps / take 10 [seconds]. | 1 minute is *60 seconds*. / 1 minute [<] 70 seconds.”",
+    "tier2": "Give 1 minute = 60 seconds. The student compares 60 and 70."
    }
   },
   {

@@ -23,22 +23,23 @@
    "n": 1,
    "prompt": "1 inch ≈ 2.5 cm. Convert.",
    "kind": "number",
-   "answer_line": "8 inches is about ___ cm",
-   "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\"",
+   "answer_line": "35 cm is about ⟦14⟧ inches",
+   "read_aloud": "Say: \"1 inch ≈ 2.5 cm. Convert.\" Point to the picture.",
    "ccss": "4.MD.A.1, 4.MD.A.2",
    "source_lesson": {
     "title": "Convert between metric and customary units",
     "url": "lessons/g4-convert-between-metric-and-imperial-units/",
     "problem": "Exit 1"
    },
-   "answer": "20 cm",
-   "answer_full": "20 cm",
-   "work": "<p class=\"big\">8 inches is about <span class=\"box sm\"></span> cm</p>",
+   "answer": "14 inches",
+   "answer_full": "14 inches",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 178\" width=\"470\" height=\"178\"><line x1=\"110\" y1=\"40\" x2=\"430.0\" y2=\"40\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"110\" y1=\"118\" x2=\"430.0\" y2=\"118\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"90.0\" y=\"48.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">inches</text><text x=\"90.0\" y=\"126.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">cm</text><line x1=\"120.0\" y1=\"30\" x2=\"120.0\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"120.0\" y1=\"108\" x2=\"120.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"120.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><text x=\"120.0\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"161.4\" y1=\"30\" x2=\"161.4\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"161.4\" y1=\"108\" x2=\"161.4\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"161.4\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><text x=\"161.4\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><line x1=\"202.9\" y1=\"30\" x2=\"202.9\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"202.9\" y1=\"108\" x2=\"202.9\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"202.9\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"202.9\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">10</text><line x1=\"244.3\" y1=\"30\" x2=\"244.3\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"244.3\" y1=\"108\" x2=\"244.3\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"244.3\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"></text><text x=\"244.3\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">15</text><line x1=\"285.7\" y1=\"30\" x2=\"285.7\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"285.7\" y1=\"108\" x2=\"285.7\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"285.7\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"></text><text x=\"285.7\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">20</text><line x1=\"327.1\" y1=\"30\" x2=\"327.1\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"327.1\" y1=\"108\" x2=\"327.1\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"327.1\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"></text><text x=\"327.1\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">25</text><line x1=\"368.6\" y1=\"30\" x2=\"368.6\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"368.6\" y1=\"108\" x2=\"368.6\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"368.6\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"></text><text x=\"368.6\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30</text><line x1=\"410.0\" y1=\"30\" x2=\"410.0\" y2=\"50\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"410.0\" y1=\"108\" x2=\"410.0\" y2=\"128\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"410.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"></text><text x=\"410.0\" y=\"160.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">35</text></svg>",
+   "work": "<p class=\"big\">35 cm is about <span class=\"box sm\" data-an=\"14\"></span> inches</p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem we convert alone.",
-    "ell": "Read aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we go the other way: cm to inches.",
+    "ell": "Students say: “*2 inches* is about 5 cm. / 35 cm is 7 groups of 5. | 7 × 2 = [14]. / 35 cm is about [14] inches.”",
+    "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },
   {

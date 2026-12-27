@@ -1,0 +1,290 @@
+{
+ "id": "K_The_number_line",
+ "module": "k_the_number_line",
+ "gap": "The Exit asked only to find a number. The goal is also to count the jumps, and no We Do or You Do asked it.",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-6"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle the number 3. How many jumps from 4 to 9?\", svg=KL(jumps=(4, 9)), work=AN(fr(\"{B} jumps\"), \"5\"), a=\"3 is circled. 5 jumps\")",
+   "g": {
+    "intro": "In this problem we find 3. Then we count the jumps from 4 to 9.",
+    "teach": "Each number has its own mark. Count the jumps, not the numbers: 5 jumps.",
+    "how": [
+     "Start at 0. Count to 3. Circle 3.",
+     "Go to 4. Do not count 4.",
+     "Count each jump: 1, 2, 3, 4, 5."
+    ],
+    "say": "I circle [3]. | I count the *jumps*. / From 4 to 9 / is [5] jumps.",
+    "tier": "Jumps from 0 to 2 first: 2 jumps.",
+    "watch": "Writing 6 (counts the 4). Response: “4 is the start. Count the jumps.”",
+    "concrete": [
+     "Use a floor number line, 0 to 10.",
+     "Stand on 3. Then go to 4.",
+     "Jump to 9. Count each jump: 5."
+    ],
+    "visual": [
+     "Draw a line from 0 to 10. Circle 3.",
+     "Draw the jumps from 4 to 9.",
+     "Number the jumps: 1 to 5."
+    ],
+    "words": "Where is 3? How many jumps from 4 to 9?",
+    "best": [
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 10,
+      "step": 1,
+      "labels": "all",
+      "marks": [
+       4,
+       9
+      ],
+      "jumps": [
+       [
+        4,
+        5,
+        ""
+       ],
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "numbertrack",
+      "from": 0,
+      "to": 10,
+      "marker": 4
+     },
+     {
+      "k": "countmat",
+      "n": 5,
+      "kind": "counter",
+      "layout": "line"
+     }
+    ]
+   },
+   "g3": {
+    "say": "Show me what you learned today.",
+    "ask": "Where is 3? How many jumps from 4 to 9?",
+    "right": "3 is circled. 5 jumps.",
+    "mistake": "Writes 6: counts the numbers, not the jumps."
+   },
+   "steps": {
+    "goal": "We find: the number 3, and the jumps from 4 to 9.",
+    "steps": [
+     "Start at 0. Count 0, 1, 2, 3. Circle 3.",
+     "Go to 4. This is the start.",
+     "Count each jump: 1, 2, 3, 4, 5.",
+     "So from 4 to 9 is 5 jumps."
+    ],
+    "why": "We count each jump, not the start.",
+    "say": [
+     "I circle 3.",
+     "I count the jumps.",
+     "From 4 to 9 is 5 jumps."
+    ],
+    "answer": "3 is circled. From 4 to 9 is 5 jumps.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        184.60000000000002,
+        93,
+        54,
+        52,
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        184.60000000000002,
+        93,
+        54,
+        52,
+        "b"
+       ],
+       [
+        "dot",
+        270.8,
+        74,
+        "r"
+       ],
+       [
+        "ring",
+        243.8,
+        93,
+        54,
+        52
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        184.60000000000002,
+        93,
+        54,
+        52,
+        "b"
+       ],
+       [
+        "dot",
+        270.8,
+        74,
+        "r"
+       ],
+       [
+        "t",
+        300.40000000000003,
+        22,
+        "1",
+        "r",
+        28
+       ],
+       [
+        "t",
+        359.6,
+        22,
+        "2",
+        "r",
+        28
+       ],
+       [
+        "t",
+        418.8,
+        22,
+        "3",
+        "r",
+        28
+       ],
+       [
+        "t",
+        478.0,
+        22,
+        "4",
+        "r",
+        28
+       ],
+       [
+        "t",
+        537.2,
+        22,
+        "5",
+        "r",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         184.60000000000002,
+         93,
+         54,
+         52,
+         "b"
+        ],
+        [
+         "t",
+         300.40000000000003,
+         22,
+         "1",
+         "r",
+         28
+        ],
+        [
+         "t",
+         359.6,
+         22,
+         "2",
+         "r",
+         28
+        ],
+        [
+         "t",
+         418.8,
+         22,
+         "3",
+         "r",
+         28
+        ],
+        [
+         "t",
+         478.0,
+         22,
+         "4",
+         "r",
+         28
+        ],
+        [
+         "t",
+         537.2,
+         22,
+         "5",
+         "r",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "{b:5} jumps",
+         44
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Circles 3 and counts 5 jumps from 4 to 9.",
+   "materials": "1 number line, 0 to 10",
+   "draw": [
+    [
+     "ring",
+     184.60000000000002,
+     93,
+     54,
+     52,
+     "r"
+    ]
+   ]
+  }
+ }
+}

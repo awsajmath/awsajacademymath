@@ -82,22 +82,22 @@
   "answer": "There are 72 hours in 3 days."
  },
  "wedo-1": {
-  "asks": {"n": 5, "2": "What part of the day comes after midday?"},
-  "goal": "We find: the order of the times of day.",
+  "goal": "We decide: is 50 hours more than 2 days?",
   "steps": [
-   "A day starts in the morning: 1.",
-   "Midday is the middle of the day: 2.",
-   "Afternoon comes after midday: 3.",
-   "Evening comes last: 4.",
-   "So morning 1, midday 2, afternoon 3, evening 4."
+   "Change 2 days to hours. 1 day is 24 hours.",
+   "24 + 24 = 48. 2 days = 48 hours.",
+   "Compare 50 hours and 48 hours.",
+   "So 50 is more than 48. Circle Yes."
   ],
-  "why": "The sun goes up in the morning, is high at midday, and goes down in the evening.",
+  "why": "2 days is 48 hours, and 50 is more than 48.",
   "say": [
-   "Morning, midday,",
-   "afternoon, evening."
+   "2 days is 48 hours.",
+   "50 is more than 48.",
+   "Yes, it is more than 2 days."
   ],
-  "answer": "Morning 1, midday 2, afternoon 3, evening 4.",
-  "keep": [{"k": "gk", "p": [["row", ["em", "🛏️", "morning 1", 70], {"gap": 26}]]}, {"k": "gk", "p": [["row", ["em", "🛏️", "morning 1", 70], ["em", "☀️", "midday 2", 70], {"gap": 26}]]}, {"k": "gk", "p": [["row", ["em", "🛏️", "morning 1", 70], ["em", "☀️", "midday 2", 70], ["em", "🎒", "afternoon 3", 70], {"gap": 26}]]}, {"k": "gk", "p": [["row", ["em", "🛏️", "morning 1", 70], ["em", "☀️", "midday 2", 70], ["em", "🎒", "afternoon 3", 70], ["em", "🌙", "evening 4", 70], {"gap": 26}]]}, {"k": "gk", "p": [["row", ["em", "🛏️", null, 70], ["em", "☀️", null, 70], ["em", "🎒", null, 70], ["em", "🌙", null, 70], {"gap": 70}], ["tbl", [["morning", "midday", "afternoon", "evening"], ["1", "2", "3", "4"]], {"hl": [[1, 0], [1, 1], [1, 2], [1, 3]]}]]}]
+  "answer": "2 days = 48 hours. Yes, 50 hours is more.",
+  "keep": [{"k": "bar", "rows": [{"lab": "2 days", "parts": [[24, "24", "b"], [24, "24", "b"]]}]}, [{"k": "bar", "rows": [{"lab": "2 days", "parts": [[24, "24", "b"], [24, "24", "b"]], "top": "48 hours"}], "h": 170}, {"k": "eq", "rows": ["24 + 24 = 48"]}], {"k": "bar", "rows": [{"lab": "2 days", "parts": [[48, "48 hours", "b"]]}, {"lab": "Huda", "parts": [[50, "50 hours", "o"]]}]}, {"k": "gk", "p": [["eq", "50 > 48", 40], ["opt", [["Yes", "now"], "No"], {"per": 2}]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "goal": "We decide: is 1 day 12 hours?",
@@ -117,36 +117,22 @@
   "keep": [{"k": "gk", "p": [["bar", [["1 day", [[24, "24 hours", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["1 day", [[12, "12 hours", "r"], [12, "12 hours", "e"]]]], {"top": "24 hours"}]]}, {"k": "gk", "p": [["bar", [["1 day", [[12, "12 hours", "r"], [12, "12 hours", "e"]]]], {"top": "24 hours"}], ["eq", "12 + 12 = 24", 34]]}, {"k": "gk", "p": [["bar", [["1 day", [[12, "12 hours", "r"], [12, "12 hours", "e"]]]], {"top": "24 hours"}], ["opt", ["True", ["False", "now"]]]]}]
  },
  "wedo-3": {
-  "asks": {"n": 5, "3": "Do the words tell us a.m. or p.m.?"},
-  "goal": "We decide: is Omar right that it is night?",
+  "goal": "We find: how many days are 144 hours.",
   "steps": [
-   "11 o’clock comes 2 times a day.",
-   "It can be 11 a.m., in the morning.",
-   "It can be 11 p.m., at night.",
-   "The words do not say a.m. or p.m.",
-   "So circle We cannot tell."
+   "3 days is 72 hours.",
+   "72 + 72 = 144. That is 2 groups of 72 hours.",
+   "Each group is 3 days. Add: 3 + 3.",
+   "So 144 hours = 6 days."
   ],
-  "why": "11 o’clock is 11 a.m. or 11 p.m., and we do not know which.",
+  "why": "Each 72 hours is 3 days, and 2 groups make 6 days.",
   "say": [
-   "11 o’clock comes 2 times a day.",
-   "11 a.m. or 11 p.m.",
-   "We cannot tell."
+   "72 hours is 3 days.",
+   "72 + 72 = 144.",
+   "144 hours is 6 days."
   ],
-  "answer": "We cannot tell.",
-  "pic": {
-   "fp": "150tlrh",
-   "make": [
-    ["Set a clock to 11 o’clock. Say it is morning. This is 11 a.m.", {"k": "gk", "p": [["clk", 11, 0, {"lab": "11 a.m., morning"}]]}],
-    ["Turn the hour hand all the way around. 12 hours go by.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning", "a": [0, 59.9]}], ["t", "+ 12 hours", "o", 26]]]}],
-    ["The clock shows 11 o’clock again. Now it is night. Do the 2 clocks look the same?", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning"}], ["clk", 11, 0, {"lab": "11 p.m., night"}]]]}]
-   ],
-   "see": [
-    ["Look at the clock. Huda gets home at 11 o’clock.", {"k": "own"}],
-    ["Find 11 in the morning on the day line. This is 11 a.m.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [11, "11 a.m.", "o"]], "jumps": []}]],
-    ["Find 11 at night on the day line. This is 11 p.m. The clock looks the same.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [11, "11 a.m.", "o"], [23, "11 p.m.", "p"]], "jumps": [[11, 23, "12 hours"]]}]],
-    ["So ask: does the story say a.m. or p.m.? Circle one.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Omar is right", "Omar is wrong", "We cannot tell"]}]]
-   ]
-  }
+  "answer": "144 hours = 6 days.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[72, "72 hours", "b"]], "top": "3 days"}]}, {"k": "bar", "rows": [{"parts": [[72, "72", "b"], [72, "72", "y"]], "top": "144 hours"}]}, {"k": "bar", "rows": [{"parts": [[72, "72", "b"], [72, "72", "y"]], "top": "144 hours", "under": [[0, 0, "3 days"], [1, 1, "3 days"]]}]}, [{"k": "bar", "rows": [{"parts": [[72, "72", "b"], [72, "72", "y"]], "top": "144 hours", "under": [[0, 0, "3 days"], [1, 1, "3 days"]]}]}, {"k": "eq", "rows": ["3 + 3 = 6 days"]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: the hours in 1 day.",
@@ -199,20 +185,22 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? hours"]}]], "write": [{"k": "eq", "rows": ["? hours"]}, {"k": "eq", "rows": ["? hours"]}, {"k": "eq", "rows": ["50 hours"]}, {"k": "eq", "rows": ["50 hours", "60 hours", "70 hours"]}]}
  },
  "exit-0": {
-  "goal": "We find: the hours in 1 day and the days in 1 week.",
+  "goal": "We find: the hours in 1 day, and the days in 120 hours.",
   "steps": [
-   "The hour hand goes around 2 times a day: 12 + 12 = 24.",
-   "Say the days, Sunday to Saturday, and count: 7.",
-   "So 1 day = 24 hours. 1 week = 7 days."
+   "The hour hand goes around 2 times in a day: 12 + 12 = 24.",
+   "Count in 24s: 24, 48, 72, 96, 120.",
+   "Count the jumps: 1, 2, 3, 4, 5.",
+   "So 1 day = 24 hours, and 120 hours = 5 days."
   ],
-  "why": "A day is 2 turns of 12 hours, and a week is Sunday to Saturday.",
+  "why": "Each jump of 24 hours is 1 day.",
   "say": [
    "1 day is 24 hours.",
-   "1 week is 7 days."
+   "Count in 24s to 120.",
+   "120 hours is 5 days."
   ],
-  "answer": "1 day = 24 hours. 1 week = 7 days.",
-  "note": "Exit answer key is empty; 24 and 7 are from the guide.",
-  "keep": [[{"k": "clock", "times": ["12:00", "12:00"], "names": ["1 time: 12 hours", "2 times: 12 more"]}, {"k": "eq", "rows": ["12 + 12 = 24"]}], {"k": "tab", "head": ["1", "2", "3", "4", "5", "6", "7"], "rows": [["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]]}, [{"k": "bar", "rows": [{"lab": "1 day", "parts": [[12, "12 hours", "r"], [12, "12 hours", "b"]], "top": "24 hours"}]}, {"k": "tab", "head": ["1", "2", "3", "4", "5", "6", "7"], "rows": [["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]]}, {"k": "eq", "rows": ["1 day = 24 hours", "1 week = 7 days"]}]]
+  "answer": "1 day = 24 hours. 120 hours = 5 days.",
+  "keep": [[{"k": "clock", "times": ["12:00", "12:00"], "names": ["1 time: 12 hours", "2 times: 12 more"]}, {"k": "eq", "rows": ["12 + 12 = 24"]}], {"k": "line", "lo": 0, "hi": 120, "step": 24, "lab": [0, 24, 48, 72, 96, 120], "jumps": [[0, 24, "+24"], [24, 48, "+24"], [48, 72, "+24"], [72, 96, "+24"], [96, 120, "+24"]]}, {"k": "line", "lo": 0, "hi": 120, "step": 24, "lab": [0, 24, 48, 72, 96, 120], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"], [72, 96, "day 4"], [96, 120, "day 5"]]}, [{"k": "line", "lo": 0, "hi": 120, "step": 24, "lab": [0, 24, 48, 72, 96, 120], "jumps": [[0, 24, "day 1"], [24, 48, "day 2"], [48, 72, "day 3"], [72, 96, "day 4"], [96, 120, "day 5"]], "h": 170}, {"k": "eq", "rows": ["1 day = 24 hours", "120 hours = 5 days"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: the hours in 4 days.",

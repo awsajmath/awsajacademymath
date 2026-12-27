@@ -1,0 +1,163 @@
+{
+ "id": "G2_Spot_the_pattern",
+ "module": "g2_spot_the_pattern",
+ "gap": "We Do 4 used the column method. No I Do shows it, and it does not help to spot the pattern.",
+ "new": {
+  "wedo-3": {
+   "item": "dict(prompt=\"Subtract. Which digit changes? Circle it.\", svg=\"\", work=AN(fr(\"583 − 200 = {B}\"), \"383\") + choices([\"hundreds\", \"tens\", \"ones\"]), a=\"383 · hundreds\")",
+   "g": {
+    "intro": "In this problem we subtract 200. Then we say which digit changes.",
+    "teach": "200 is 2 hundreds. Only the hundreds digit changes: 5 becomes 3.",
+    "how": [
+     "200 is 2 hundreds.",
+     "5 hundreds − 2 hundreds = 3 hundreds.",
+     "Write 383. Circle hundreds."
+    ],
+    "say": "200 is *2 hundreds*. | 583 − 200 = [383]. / The [hundreds] digit changes.",
+    "tier": "Do 500 − 200 first. Then 583 − 200.",
+    "watch": "Writing 563 (takes 2 tens). Response: “Is 200 tens or hundreds?”",
+    "concrete": [
+     "Build 583 with place value counters.",
+     "Take away 2 hundreds.",
+     "Point to the column that changed."
+    ],
+    "visual": [
+     "Write 583 in an H T O chart.",
+     "Cross out the 5. Write 3.",
+     "The 8 and the 3 ones stay."
+    ],
+    "words": "Is 200 ones, tens or hundreds?",
+    "best": [
+     {
+      "k": "base10",
+      "a": 583,
+      "b": 200,
+      "op": "-"
+     },
+     {
+      "k": "pvchart",
+      "digits": 583,
+      "show": "hidden"
+     },
+     {
+      "k": "numberline",
+      "from": 0,
+      "to": 1000,
+      "step": 100,
+      "labels": "ends",
+      "marks": [
+       583,
+       383
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Say the amount first: 200 is 2 hundreds.",
+    "ask": "Which digits stay the same?",
+    "right": "383 · hundreds",
+    "mistake": "Writes 563: takes away 2 tens."
+   },
+   "steps": {
+    "goal": "We find: 583 − 200, and which digit changes.",
+    "steps": [
+     "200 is 2 hundreds.",
+     "5 hundreds − 2 hundreds = 3 hundreds.",
+     "The tens and ones stay: 383.",
+     "So 583 − 200 = 383. The hundreds digit changes. Circle hundreds."
+    ],
+    "why": "We take away hundreds only, so only the hundreds digit changes.",
+    "say": [
+     "200 is 2 hundreds.",
+     "Only the hundreds digit changes."
+    ],
+    "answer": "583 − 200 = 383. The hundreds digit changes.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        2,
+        0,
+        0,
+        {
+         "lab": "200"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        5,
+        8,
+        3,
+        {
+         "x": [
+          2,
+          0,
+          0
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "583",
+       "383"
+      ],
+      "hl": [
+       "H"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "583",
+        "383"
+       ],
+       "hl": [
+        "H"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "hundreds",
+           "now"
+          ],
+          "tens",
+          "ones"
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "pick": [
+    0
+   ],
+   "materials": "place value counters, 1 H T O chart"
+  }
+ }
+}

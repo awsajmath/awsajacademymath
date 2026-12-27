@@ -1,0 +1,11 @@
+{
+ "id": "G2_Record_measurement_data_in_a_table",
+ "module": "g2_record_measurement_table",
+ "gap": "The Length and How many table was not in an I Do.",
+ "swap": [
+  [
+   "ido-2",
+   "wedo-3"
+  ]
+ ]
+}

@@ -196,22 +196,22 @@
   "answer": "The time is 10 minutes to 5."
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "Look at the short hand. Is the hour 3 or 4?"},
-  "goal": "We find: what time the clock shows.",
+  "asks": {"n": 4, "2": "How many minutes is it from B’s long hand to 12?"},
+  "goal": "We find: the time on clock A and on clock B.",
   "steps": [
-   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
-   "So the time is 20 minutes past 3."
+   "A: count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand has gone past 11. It is 20 minutes past 11.",
+   "B: from the long hand to 12 is 5, 10 minutes.",
+   "The short hand is nearly at 2. So it is 10 minutes to 2."
   ],
-  "why": "The long hand shows 20 minutes, and the short hand has gone past 3.",
+  "why": "On the right side we say past. On the left side we say to and the next hour.",
   "say": [
-   "Count in 5s to the long hand.",
-   "The short hand is past 3.",
-   "It is 20 minutes past 3."
+   "A is 20 minutes past 11.",
+   "B is 10 minutes to 2."
   ],
-  "answer": "The time is 20 minutes past 3.",
-  "note": "Exit key is empty on the card; the time 3:20 is read from the card’s clock.",
-  "keep": [[{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["trk", ["5", "10", "15", "20"], {}]]}], {"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"], ["ring", 113, 83, 48, 48]]}, [{"k": "own", "marks": [["path", "M100.0 10.0A90 90 0 0 1 177.9 145.0", "y"]], "h": 300}, {"k": "gk", "p": [["eq", "{b:20} minutes past {b:3}", 38]]}]]
+  "answer": "A shows 20 minutes past 11. B shows 10 minutes to 2.",
+  "keep": [[{"k": "own", "marks": [["path", "M104 9A91 91 0 0 1 182.8 145.5", "y"]]}, {"k": "gk", "p": [["trk", ["5", "10", "15", "20"], {}]]}], [{"k": "own", "marks": [["path", "M104 9A91 91 0 0 1 182.8 145.5", "y"], ["ring", 49, 17, 38, 36, "r"]]}, {"k": "gk", "p": [["eq", "{b:20} minutes past {b:11}", 34]]}], [{"k": "own", "marks": [["path", "M344 9A91 91 0 0 0 265.2 54.5", "y"]]}, {"k": "gk", "p": [["trk", ["5", "10"], {}]]}], [{"k": "own", "marks": [["path", "M344 9A91 91 0 0 0 265.2 54.5", "y"], ["ring", 384, 48, 38, 38, "r"]]}, {"k": "gk", "p": [["eq", "{b:10} minutes to {b:2}", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-4": {
   "asks": {"n": 6, "3": "Where is the long hand at 4 minutes past?"},

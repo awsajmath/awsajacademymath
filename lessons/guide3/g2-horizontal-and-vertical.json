@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "I look for lines that go straight up and down.",
-   "ask": "Which lines are vertical?",
+   "say": "I look for lines that go straight up and down. Then I draw one.",
+   "ask": "Is the top right above the bottom?",
    "look_for": {
-    "right": "A and C",
-    "mistake": "Circles B: thinks a slanted line is vertical because it goes up."
+    "right": "A and C; a line straight up and down",
+    "mistake": "Writes B: a line that slopes is not vertical."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is a line down the page called?",
+   "ask": "Which line goes up and down? Which way is horizontal?",
    "look_for": {
-    "right": "horizontal; vertical",
-    "mistake": "Swapping the two words."
+    "right": "C; a line straight across",
+    "mistake": "Swaps the 2 words: writes B and draws a line down."
    }
   },
   {

@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Ebtisam and Rashid eat some cookies.",
-   "ask": "What goes in the boxes?",
+   "say": "9 cookies. Ebtisam eats 3.",
+   "ask": "How many cookies are left?",
    "look_for": {
-    "right": "7 − 5 = 2. 2 cookies are left.",
-    "mistake": "Writes 7 − 3 = 4: forgets Rashid eats 2 more."
+    "right": "9 − 3 = 6. 6 cookies are left.",
+    "mistake": "Writes 3 − 9: puts the part first."
    }
   },
   {

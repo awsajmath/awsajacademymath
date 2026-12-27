@@ -151,36 +151,44 @@
   "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["8", "5"], ["", "8"]], {}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["8", "5"], ["", "8"]], {"hl": 0}]]}, {"k": "cards", "items": ["8", "58", "85"]}]
  },
  "youdo-4": {
-  "goal": "We find: 50, 15 and 35 in order, greatest first.",
+  "asks": {"n": 3, "2": "Which group has the fewest tens? Which has the most?"},
+  "goal": "We find: the 3 groups in order from smallest to greatest.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "Compare the tens: 5, 1 and 3.",
-   "So the order is 50, 35, 15."
+   "Count each group: A is 36, B is 29, C is 43.",
+   "Tens: 3, 2 and 4.",
+   "So smallest first: 29, 36, 43."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "The greatest place decides first. Same digit? The next place decides.",
   "say": [
-   "Line up the digits.",
-   "Start at the left.",
-   "Same digits? Go to the next column."
+   "Count each group.",
+   "Fewer tens is smaller.",
+   "Same tens? Compare the ones."
   ],
-  "answer": "The order is 50, 35, 15.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "From smallest to greatest: 29, 36, 43.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {"fp": "8kqa1x", "make": [["Build each group. A bag of 10 is 1 rod.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A"}], ["b10", 0, 2, 9, {"lab": "B"}], ["b10", 0, 4, 3, {"lab": "C"}], {"gap": 44}]]}], ["Count the rods. How many in each?", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A: ?"}], ["b10", 0, 2, 9, {"lab": "B: ?"}], ["b10", 0, 4, 3, {"lab": "C: ?"}], {"gap": 44}]]}], ["A 3 rods, B 2 rods, C 4 rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A: 3 rods"}], ["b10", 0, 2, 9, {"lab": "B: 2 rods"}], ["b10", 0, 4, 3, {"lab": "C: 4 rods"}], {"gap": 44}]]}], ["Put the groups in order. Start with the fewest rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A: 3 rods"}], ["b10", 0, 2, 9, {"lab": "B: 2 rods"}], ["b10", 0, 4, 3, {"lab": "C: 4 rods"}], {"gap": 44}]]}]], "see": [["Look at the 3 groups of balloons.", {"k": "own", "crop": [-4, -4, 794, 112]}], ["Count the bags of 10 in each group.", [{"k": "own", "marks": [["ring", 0, 0, 148, 54], ["ring", 286, 0, 98, 54], ["ring", 522, 0, 198, 54]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", ""], ["?", ""], ["?", ""]], {"names": ["A", "B", "C"], "hl": 0}]]}]], ["A has 3 tens. B has 2 tens. C has 4 tens.", [{"k": "own", "marks": [["ring", 0, 0, 148, 54], ["ring", 286, 0, 98, 54], ["ring", 522, 0, 198, 54]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", ""], ["2", ""], ["4", ""]], {"names": ["A", "B", "C"], "hl": 0}]]}]], ["Now count the ones.", [{"k": "own", "marks": [["ring", 154, 7, 88, 46], ["ring", 390, 7, 88, 46], ["ring", 726, 18, 56, 24]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "?"], ["2", "?"], ["4", "?"]], {"names": ["A", "B", "C"], "hl": 1}]]}]], ["A has 6 ones. B has 9 ones. C has 3 ones.", [{"k": "own", "marks": [["ring", 154, 7, 88, 46], ["ring", 390, 7, 88, 46], ["ring", 726, 18, 56, 24]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["2", "9"], ["4", "3"]], {"names": ["A", "B", "C"], "hl": 1}]]}]], ["All the tens are different. Compare the tens.", [{"k": "own", "marks": [["ring", 0, 0, 148, 54], ["ring", 286, 0, 98, 54], ["ring", 522, 0, 198, 54]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["2", "9"], ["4", "3"]], {"names": ["A", "B", "C"], "hl": 0}]]}]], ["So write the numbers from smallest to greatest.", [{"k": "own", "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["2", "9"], ["4", "3"]], {"names": ["A", "B", "C"]}]]}]]]}
  },
  "youdo-5": {
-  "goal": "We find: 68, 61 and 64 in order, greatest first.",
+  "asks": {"n": 3, "2": "Read from left to right. Which number comes first?"},
+  "goal": "We find: 64, 58 and 68 in order from smallest to greatest.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The tens are the same. Compare the ones: 8, 1 and 4.",
-   "So the order is 68, 64, 61."
+   "Find 64, 58 and 68 on the number line.",
+   "Less is to the left. Read from left to right.",
+   "So smallest first: 58, 64, 68."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "On a number line, smaller numbers are further left.",
   "say": [
-   "Line up the digits.",
-   "Start at the left.",
-   "Same digits? Go to the next column."
+   "Less is to the left.",
+   "Read left to right.",
+   "58, 64, 68."
   ],
-  "answer": "The order is 68, 64, 61.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "From smallest to greatest: 58, 64, 68.",
+  "pic": {"fp": "trf0ra", "make": [["Build the 3 numbers with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["b10", 0, 5, 8, {"lab": "58"}], ["b10", 0, 6, 8, {"lab": "68"}], {"gap": 44}]]}], ["Count the rods. How many in each?", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64: ? rods"}], ["b10", 0, 5, 8, {"lab": "58: ? rods"}], ["b10", 0, 6, 8, {"lab": "68: ? rods"}], {"gap": 44}]]}], ["58 has 5 rods. 64 and 68 have 6 rods.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64: 6 rods"}], ["b10", 0, 5, 8, {"lab": "58: 5 rods"}], ["b10", 0, 6, 8, {"lab": "68: 6 rods"}], {"gap": 44}]]}], ["Which is the smallest? For 64 and 68, compare the cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64: 6 rods"}], ["b10", 0, 5, 8, {"lab": "58: 5 rods"}], ["b10", 0, 6, 8, {"lab": "68: 6 rods"}], {"gap": 44}]]}]], "see": [["Look at the number line. Find the 3 dots.", {"k": "own"}], ["Read the numbers under the dots. Find 64, 58 and 68.", {"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30]]}], ["Smaller numbers are on the left. Greater numbers are on the right.", {"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["t", 80, -14, "smaller", "b", 20], ["t", 560, -14, "greater", "b", 20], ["line", 130, -14, 500, -14, "b"]], "crop": [0, -34, 640, 110]}], ["Start at the left. Go right. Stop at each dot.", {"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 110]}], ["So write the numbers in this order.", [{"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 110]}, {"k": "eq", "rows": ["? , ? , ?"]}]]]},
+  "fill": [
+   "58",
+   "64",
+   "68"
+  ]
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "31 and 36 have the same tens. What do we compare next?"},
@@ -237,37 +245,20 @@
   }
  },
  "ido-1": {
-  "asks": {"n": 3, "2": "Read from left to right. Which number comes first?"},
-  "goal": "We find: 64, 58 and 68 in order from smallest to greatest.",
+  "goal": "We find: 68, 61 and 64 in order, greatest first.",
   "steps": [
-   "Find 64, 58 and 68 on the number line.",
-   "Less is to the left. Read from left to right.",
-   "So smallest first: 58, 64, 68."
+   "Line up the digits. Start at the left.",
+   "The tens are the same. Compare the ones: 8, 1 and 4.",
+   "So the order is 68, 64, 61."
   ],
-  "why": "On a number line, smaller numbers are further left.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
-   "Less is to the left.",
-   "Read left to right.",
-   "58, 64, 68."
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
   ],
-  "answer": "From smallest to greatest: 58, 64, 68.",
-  "pic": {
-   "fp": "trf0ra",
-   "make": [
-    ["Build the 3 numbers with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["b10", 0, 5, 8, {"lab": "58"}], ["b10", 0, 6, 8, {"lab": "68"}], {"gap": 44}]]}],
-    ["Count the rods. How many in each?", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64: ? rods"}], ["b10", 0, 5, 8, {"lab": "58: ? rods"}], ["b10", 0, 6, 8, {"lab": "68: ? rods"}], {"gap": 44}]]}],
-    ["58 has 5 rods. 64 and 68 have 6 rods.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64: 6 rods"}], ["b10", 0, 5, 8, {"lab": "58: 5 rods"}], ["b10", 0, 6, 8, {"lab": "68: 6 rods"}], {"gap": 44}]]}],
-    ["Which is the smallest? For 64 and 68, compare the cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64: 6 rods"}], ["b10", 0, 5, 8, {"lab": "58: 5 rods"}], ["b10", 0, 6, 8, {"lab": "68: 6 rods"}], {"gap": 44}]]}]
-   ],
-   "see": [
-    ["Look at the number line. Find the 3 dots.", {"k": "own"}],
-    ["Read the numbers under the dots. Find 64, 58 and 68.", {"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30]]}],
-    ["Smaller numbers are on the left. Greater numbers are on the right.", {"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["t", 80, -14, "smaller", "b", 20], ["t", 560, -14, "greater", "b", 20], ["line", 130, -14, 500, -14, "b"]], "crop": [0, -34, 640, 110]}],
-    ["Start at the left. Go right. Stop at each dot.", {"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 110]}],
-    ["So write the numbers in this order.", [{"k": "own", "marks": [["ring", 358.2, 41, 38, 30], ["ring", 129.4, 41, 38, 30], ["ring", 510.7, 41, 38, 30], ["arrow", 40, -14, 600, -14, "b"]], "crop": [0, -34, 640, 110]}, {"k": "eq", "rows": ["? , ? , ?"]}]]
-   ]
-  },
-  "fill": ["58", "64", "68"]
+  "answer": "The order is 68, 64, 61.",
+  "note": "Some numbers are only in the card picture or choice chips."
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "Who has fewer ones: Aisha or Hamad?"},
@@ -394,39 +385,20 @@
   }
  },
  "youdo-1": {
-  "asks": {"n": 3, "2": "Which group has the fewest tens? Which has the most?"},
-  "goal": "We find: the 3 groups in order from smallest to greatest.",
+  "goal": "We find: 50, 15 and 35 in order, greatest first.",
   "steps": [
-   "Count each group: A is 36, B is 29, C is 43.",
-   "Tens: 3, 2 and 4.",
-   "So smallest first: 29, 36, 43."
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5, 1 and 3.",
+   "So the order is 50, 35, 15."
   ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
-   "Count each group.",
-   "Fewer tens is smaller.",
-   "Same tens? Compare the ones."
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
   ],
-  "answer": "From smallest to greatest: 29, 36, 43.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide.",
-  "pic": {
-   "fp": "8kqa1x",
-   "make": [
-    ["Build each group. A bag of 10 is 1 rod.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A"}], ["b10", 0, 2, 9, {"lab": "B"}], ["b10", 0, 4, 3, {"lab": "C"}], {"gap": 44}]]}],
-    ["Count the rods. How many in each?", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A: ?"}], ["b10", 0, 2, 9, {"lab": "B: ?"}], ["b10", 0, 4, 3, {"lab": "C: ?"}], {"gap": 44}]]}],
-    ["A 3 rods, B 2 rods, C 4 rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A: 3 rods"}], ["b10", 0, 2, 9, {"lab": "B: 2 rods"}], ["b10", 0, 4, 3, {"lab": "C: 4 rods"}], {"gap": 44}]]}],
-    ["Put the groups in order. Start with the fewest rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 6, {"lab": "A: 3 rods"}], ["b10", 0, 2, 9, {"lab": "B: 2 rods"}], ["b10", 0, 4, 3, {"lab": "C: 4 rods"}], {"gap": 44}]]}]
-   ],
-   "see": [
-    ["Look at the 3 groups of balloons.", {"k": "own", "crop": [-4, -4, 794, 112]}],
-    ["Count the bags of 10 in each group.", [{"k": "own", "marks": [["ring", 0, 0, 148, 54], ["ring", 286, 0, 98, 54], ["ring", 522, 0, 198, 54]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", ""], ["?", ""], ["?", ""]], {"names": ["A", "B", "C"], "hl": 0}]]}]],
-    ["A has 3 tens. B has 2 tens. C has 4 tens.", [{"k": "own", "marks": [["ring", 0, 0, 148, 54], ["ring", 286, 0, 98, 54], ["ring", 522, 0, 198, 54]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", ""], ["2", ""], ["4", ""]], {"names": ["A", "B", "C"], "hl": 0}]]}]],
-    ["Now count the ones.", [{"k": "own", "marks": [["ring", 154, 7, 88, 46], ["ring", 390, 7, 88, 46], ["ring", 726, 18, 56, 24]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "?"], ["2", "?"], ["4", "?"]], {"names": ["A", "B", "C"], "hl": 1}]]}]],
-    ["A has 6 ones. B has 9 ones. C has 3 ones.", [{"k": "own", "marks": [["ring", 154, 7, 88, 46], ["ring", 390, 7, 88, 46], ["ring", 726, 18, 56, 24]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["2", "9"], ["4", "3"]], {"names": ["A", "B", "C"], "hl": 1}]]}]],
-    ["All the tens are different. Compare the tens.", [{"k": "own", "marks": [["ring", 0, 0, 148, 54], ["ring", 286, 0, 98, 54], ["ring", 522, 0, 198, 54]], "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["2", "9"], ["4", "3"]], {"names": ["A", "B", "C"], "hl": 0}]]}]],
-    ["So write the numbers from smallest to greatest.", [{"k": "own", "crop": [-4, -4, 794, 112]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "6"], ["2", "9"], ["4", "3"]], {"names": ["A", "B", "C"]}]]}]]
-   ]
-  }
+  "answer": "The order is 50, 35, 15.",
+  "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-2": {
   "asks": {"n": 4, "3": "Which number is the smallest? Which is the greatest?"},

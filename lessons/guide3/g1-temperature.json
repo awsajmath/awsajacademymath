@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Warmer means add.",
-   "ask": "What is 12 + 5?",
+   "say": "First I find what 1 mark is worth. Then I read.",
+   "ask": "How many jumps from 0 to 10?",
    "look_for": {
-    "right": "17 °C",
-    "mistake": "Writes 7 °C, taking away."
+    "right": "1 mark = 2; 22 °C",
+    "mistake": "Writes 21 °C: counts the mark after 20 as 1."
    }
   },
   {

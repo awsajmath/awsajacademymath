@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Show me what you learned today.",
-   "ask": "What goes in the boxes?",
+   "ask": "How many ones? How many beads?",
    "look_for": {
-    "right": "1; 9",
-    "mistake": "Writes 9 and 1: swaps the ten and the ones."
+    "right": "7 ones · 17",
+    "mistake": "Writes 71: writes the ones first."
    }
   },
   {

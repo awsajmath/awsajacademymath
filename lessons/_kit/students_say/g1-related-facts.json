@@ -30,6 +30,7 @@
   "53a736a065": "The ones fact / gives the *tens fact*. | 1 + 7 = [8], / so 10 + 70 = [80].",
   "369408f131": "2 ones and 5 ones. / Then 2 *tens* and 5 tens. | [2] + [5] / = [7] → [20] + [50] = [70]",
   "f7b1fd94cb": "The biggest number is the whole. | [5] + [6] / = [11] · [11] − [6] = [5]",
-  "8234a4010b": "I check the / *ones fact* first. | 20 + 70 = 90 is [true]. / 60 − 20 = [40], so [false]. / 80 − 30 = 50 is [true]."
+  "8234a4010b": "I check the / *ones fact* first. | 20 + 70 = 90 is [true]. / 60 − 20 = [40], so [false]. / 80 − 30 = 50 is [true].",
+  "c7b4aee40f": "8 tens *take away* 5 tens / is 3 tens. | 8 − 5 = [3], / so 80 − 50 = [30]."
  }
 }

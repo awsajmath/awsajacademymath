@@ -1,0 +1,11 @@
+{
+ "id": "G1_Shape_patterns_with_turns",
+ "module": "g1_shape_patterns_with_turns",
+ "gap": "The Exit asks for a quarter turn counterclockwise. I Do 2 taught 2 names for 1 turn, which the Exit does not need. Now I Do 2 is a plain quarter turn counterclockwise.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-9"
+  ]
+ ]
+}

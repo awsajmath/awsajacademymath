@@ -177,8 +177,8 @@
    "say": "Show me what you learned today.",
    "ask": "What is the number sentence?",
    "look_for": {
-    "right": "2 + 2 + 2 = 6",
-    "mistake": "Writes 3 + 2 = 5: adds the plates to one group."
+    "right": "4 + 4 = 8",
+    "mistake": "Writes 2 + 4 = 6: adds the plates to one group."
    }
   },
   {

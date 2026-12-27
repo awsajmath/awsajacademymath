@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Write <, > or =.",
    "kind": "number",
-   "answer_line": "900 g ___ 1 kg",
+   "answer_line": "1 kg ___ 600 g",
    "read_aloud": "Say: \"Write <, > or =.\"",
    "ccss": "K.MD.A.2, 2.NBT.A.4",
    "source_lesson": {
@@ -31,14 +31,14 @@
     "url": "lessons/g2-compare-mass/",
     "problem": "Exit 1"
    },
-   "answer": "900 g < 1 kg",
-   "answer_full": "900 g < 1 kg",
-   "work": "<p class=\"big\">900 g <span class=\"box sm\"></span> 1 kg</p>",
-   "boxes": 3,
+   "answer": "1 kg > 600 g",
+   "answer_full": "1 kg > 600 g",
+   "work": "<p class=\"big\">1 kg <span class=\"box sm\" data-an=\"&gt;\"></span> 600 g</p>",
+   "boxes": 1,
    "teacher": {
     "introduce": "In this problem the units are different.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "ell": "Students say: “Look at the *unit* first. / 1 kg is [1,000] g. | 1,000 g is heavier / than 600 g. / 1 kg [>] 600 g.”",
+    "tier2": "Say 1 kg = 1,000 g first. Then compare 1,000 and 600."
    }
   },
   {

@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own.",
-   "ask": "What is 2,317 + 1,195?",
+   "ask": "Is 1,017 close to the estimate?",
    "look_for": {
-    "right": "1: 4,647 − 1,432 = 3,215 · 2: 3,512, not 3,412. No.",
-    "mistake": "Writes 3,215 − 1,432 for box 1: part take away part."
+    "right": "1: 4,647 − 1,432 = 3,215 · 2: 2,000. No.",
+    "mistake": "Circles Yes for 2: finds 2,000 but does not compare."
    }
   },
   {

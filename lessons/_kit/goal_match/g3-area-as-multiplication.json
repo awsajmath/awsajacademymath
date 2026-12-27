@@ -1,0 +1,161 @@
+{
+ "id": "G3_Area_as_multiplication",
+ "module": "g3_area_as_multiplication",
+ "gap": "Exit question 2 is a story with no picture and in feet. No I Do, We Do or You Do shows that.",
+ "new": {
+  "exit-1": {
+   "item": "dict(prompt=\"A room is 6 m by 8 m. Find the area.\", svg=area(6, 8, s=30, grid=False, top=\"8 m\", left=\"6 m\"), work=AN(FR(f\"Area = {BOX} square m\"), \"48\"), a=\"6 × 8 = 48 square m\")",
+   "g": {
+    "intro": "In this problem we use the 2 side lengths to find the area of a room.",
+    "teach": "6 m wide means 6 rows. 8 m long means 8 squares in each row. 6 × 8 = 48.",
+    "how": [
+     "The sides are 6 m and 8 m.",
+     "6 rows of 8: 6 × 8.",
+     "6 × 8 = 48. Write 48 square m."
+    ],
+    "say": "The *side lengths* / tell the rows. / 6 rows of 8. | 6 × 8 = [48] / square m.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 14 (6 + 8). Response: “Do 14 squares fill the room?”",
+    "concrete": [
+     "Put square tiles in 1 row: 8.",
+     "Make 6 rows like that.",
+     "Count the tiles by rows: 48."
+    ],
+    "visual": [
+     "Draw 1 row of 8 squares along the top.",
+     "Mark 6 rows down the side.",
+     "Write 6 × 8 = 48."
+    ],
+    "words": "How many rows? How many squares in each row?",
+    "best": [
+     {
+      "k": "array",
+      "rows": 6,
+      "cols": 8,
+      "showTotal": true
+     },
+     {
+      "k": "areamodel",
+      "a": 6,
+      "b": 8,
+      "units": true
+     },
+     {
+      "k": "grid",
+      "rows": 6,
+      "cols": 8
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do the exit ticket on your own.",
+    "ask": "How many rows? How many in each row?",
+    "right": "1: 30 square units · 2: 6 × 8 = 48 square m",
+    "mistake": "Writes 14 for the room: adds 6 + 8."
+   },
+   "steps": {
+    "goal": "We find: the area of the room.",
+    "steps": [
+     "The sides are 6 m and 8 m. That makes 6 rows of 8 squares.",
+     "6 rows of 8: 6 × 8.",
+     "Count in 8s, 6 jumps: 8, 16, 24, 32, 40.",
+     "So 6 × 8 = 48. The area is 48 square m."
+    ],
+    "why": "6 rows of 8 squares is 6 × 8. Area counts every square inside.",
+    "say": [
+     "6 rows of 8.",
+     "Count in 8s, 6 jumps.",
+     "The area is 48 square m."
+    ],
+    "answer": "The area is 48 square m.",
+    "keep": [
+     {
+      "k": "arr",
+      "r": 6,
+      "c": 8,
+      "as": "sq",
+      "top": "8 m",
+      "side": "6 m"
+     },
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 8,
+       "as": "sq",
+       "top": "8 m",
+       "side": "6 m",
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 8 = ?"
+       ]
+      }
+     ],
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 48,
+      "step": 8,
+      "jumps": [
+       [
+        0,
+        8,
+        "+8"
+       ],
+       [
+        8,
+        16,
+        "+8"
+       ],
+       [
+        16,
+        24,
+        "+8"
+       ],
+       [
+        24,
+        32,
+        "+8"
+       ],
+       [
+        32,
+        40,
+        "+8"
+       ],
+       [
+        40,
+        48,
+        "+8"
+       ]
+      ],
+      "ask": [
+       48
+      ]
+     },
+     [
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 8,
+       "as": "sq",
+       "top": "8 m",
+       "side": "6 m",
+       "h": 210
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 8 = 48 square m"
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "Multiplies the side lengths: 48 square m.",
+   "materials": "square tiles or squared paper"
+  }
+ }
+}

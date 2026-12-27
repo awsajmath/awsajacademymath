@@ -148,9 +148,9 @@
   {
    "n": 17,
    "say": "Show me what you learned today.",
-   "ask": "What are the last 2 bonds to 5?",
+   "ask": "What are the last 2 bonds to 5? Did Badr find them all?",
    "look_for": {
-    "right": "1: 1 + 4 = 5 and 0 + 5 = 5 · 2: No. Missing 4 + 0 and 0 + 4",
+    "right": "1: 1 + 4 = 5 and 0 + 5 = 5 · 2: No. Missing 6 + 0 and 0 + 6",
     "mistake": "Stops at 1 + 4: leaves out 0 + 5."
    }
   },

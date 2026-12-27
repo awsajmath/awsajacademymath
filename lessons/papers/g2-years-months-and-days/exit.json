@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "A year has ___ days.\nA leap year has ___ days.",
+   "answer_line": "Year: ⟦365⟧ days\nLeap year: ⟦366⟧ days",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "2.MD.C.7",
    "source_lesson": {
@@ -33,7 +33,7 @@
    },
    "answer": "365; 366",
    "answer_full": "365; 366",
-   "work": "<p class=\"frame\">A year has <span class=\"box\"></span> days.</p><p class=\"frame\">A leap year has <span class=\"box\"></span> days.</p>",
+   "work": "<p class=\"frame\">Year: <span class=\"box\" data-an=\"365\"></span> days</p><p class=\"frame\">Leap year: <span class=\"box\" data-an=\"366\"></span> days</p>",
    "teacher": {
     "introduce": "In this problem we write the year facts.",
     "ell": "Read the question aloud.",
@@ -44,8 +44,8 @@
    "id": "G2_Years_months_and_days-exit-2",
    "n": 2,
    "prompt": "Write <, > or =.",
-   "kind": "text",
-   "answer_line": "5 weeks ___ 1 month",
+   "kind": "number",
+   "answer_line": "6 weeks ___ 1 month",
    "read_aloud": "Say: \"Write <, > or =.\"",
    "ccss": "2.MD.C.7",
    "source_lesson": {
@@ -53,13 +53,14 @@
     "url": "lessons/g2-years-months-and-days/",
     "problem": "Exit 2"
    },
-   "answer": "> (5 weeks = 35 days, more than any month)",
-   "answer_full": "> (5 weeks = 35 days, more than any month)",
-   "work": "<p class=\"frame\">5 weeks <span class=\"box\"></span> 1 month</p>",
+   "answer": "6 weeks > 1 month (42 days is more than any month)",
+   "answer_full": "6 weeks > 1 month (42 days is more than any month)",
+   "work": "<p class=\"frame\">6 weeks <span class=\"box\" data-an=\"&gt;\"></span> 1 month</p>",
+   "boxes": 1,
    "teacher": {
     "introduce": "In this problem we compare weeks and a month.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud."
+    "ell": "Students say: “6 weeks is [42] days. / A month is *31 or fewer*. | 6 weeks [>] 1 month.”",
+    "tier2": "Count in 7s first: 7, 14, 21, 28, 35, 42."
    }
   }
  ]

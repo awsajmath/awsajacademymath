@@ -28,6 +28,7 @@
   "505be11fd5": "Choice of 2: inches or centimeters. Ask first, which unit is smaller?",
   "fe1a03c3d3": "Fewer: count the big cubes only (5). Then the small cubes.",
   "819c230949": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "de5832bf6d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more."
+  "de5832bf6d": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
+  "74f5615aeb": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

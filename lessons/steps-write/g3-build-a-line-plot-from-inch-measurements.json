@@ -559,21 +559,22 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["ring", 152.7, 42.6, 63.9, 131.4]]}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28]]}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28], ["x", 576.0, 94, 28, 28]]}, {"k": "own", "marks": [["x", 306.0, 52, 28, 28], ["x", 576.0, 94, 28, 28]]}]}
  },
  "exit-0": {
-  "asks": {"n": 4, "2": "Which length comes again?"},
-  "goal": "We find: where the Xs go on the line plot.",
+  "asks": {"n": 4, "1": "Which 2 crayons have the same length?"},
+  "goal": "We find: the length of each crayon, and where its X goes.",
   "steps": [
-   "Read each crayon length in the table: 2, 2 1/2, 3, 2 1/2.",
-   "Draw one X above its length for each crayon. Start with 2, 2 1/2 and 3.",
-   "2 1/2 comes again. Put one more X on top.",
-   "So draw 1 X above 2, 2 Xs above 2 1/2, and 1 X above 3."
+   "Each crayon starts at 0. Crayon A ends at 2 1/2 inches.",
+   "Crayons B and C end at the same mark: 1 1/2 inches.",
+   "Draw 1 X above 2 1/2 for crayon A.",
+   "So draw 2 Xs above 1 1/2 for B and C. Put one on top."
   ],
-  "why": "Each X is 1 crayon. 4 crayons make 4 Xs.",
+  "why": "Each X is 1 crayon. 3 crayons make 3 Xs.",
   "say": [
+   "I read where it ends.",
    "One X for each crayon.",
-   "2 1/2 comes 2 times.",
-   "I stack the Xs."
+   "Same length: X on top."
   ],
-  "answer": "2: 1 X. 2 1/2: 2 Xs. 3: 1 X.",
-  "keep": [{"k": "own", "crop": [117, 0, 327, 216], "h": 300}, [{"k": "own", "crop": [117, 0, 327, 216], "h": 130}, {"k": "own", "crop": [590, 0, 560, 251], "h": 250, "marks": [["t", 630, 100, "X", "r", 44], ["t", 870, 100, "X", "r", 44], ["t", 1110, 100, "X", "r", 44]]}], [{"k": "own", "crop": [117, 0, 327, 216], "h": 130}, {"k": "own", "crop": [590, 0, 560, 251], "h": 250, "marks": [["t", 630, 100, "X", "r", 44], ["t", 870, 100, "X", "r", 44], ["t", 1110, 100, "X", "r", 44], ["t", 870, 56, "X", "r", 44]]}], {"k": "own", "crop": [590, 0, 560, 251], "marks": [["t", 630, 100, "X", "r", 44], ["t", 870, 100, "X", "r", 44], ["t", 1110, 100, "X", "r", 44], ["t", 870, 56, "X", "r", 44]]}]
+  "answer": "1 1/2: 2 Xs. 2 1/2: 1 X.",
+  "keep": [{"k": "own", "marks": [["line", 323, 20, 323, 134, "r"], ["ring", 304, 142, 38, 42]], "crop": [0, -4, 476, 190]}, {"k": "own", "marks": [["line", 213, 60, 213, 134, "r"], ["ring", 194, 142, 38, 42]], "crop": [0, -4, 476, 190]}, {"k": "own", "marks": [["t", 337, 296, "X", "r", 40]], "crop": [0, 196, 476, 251]}, {"k": "own", "marks": [["t", 337, 296, "X", "r", 40], ["t", 139, 296, "X", "r", 40], ["t", 139, 252, "X", "r", 40]], "crop": [0, 196, 476, 251]}],
+  "pic": {"first": true, "see": []}
  }
 }

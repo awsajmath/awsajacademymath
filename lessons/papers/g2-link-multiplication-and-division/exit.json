@@ -21,23 +21,23 @@
   {
    "id": "G2_Link_multiplication_and_division-exit-1",
    "n": 1,
-   "prompt": "Use 8 ÷ 2 = 4.",
+   "prompt": "Use 2 × 7 = 14.",
    "kind": "text",
-   "answer_line": "80 ÷ 2 = ___\n80 ÷ 4 = ___",
-   "read_aloud": "Say: \"Use 8 ÷ 2 = 4.\"",
+   "answer_line": "2 × 70 = ⟦140⟧\n14 ÷ 2 = ⟦7⟧",
+   "read_aloud": "Say: \"Use 2 × 7 = 14.\"",
    "ccss": "3.OA.B.6, 3.OA.C.7",
    "source_lesson": {
     "title": "Link multiplication and division",
     "url": "lessons/g2-link-multiplication-and-division/",
     "problem": "Exit 1"
    },
-   "answer": "40; 20",
-   "answer_full": "40; 20",
-   "work": "<p class=\"frame\">80 ÷ 2 = <span class=\"box\"></span></p><p class=\"frame\">80 ÷ 4 = <span class=\"box\"></span></p>",
+   "answer": "140; 7",
+   "answer_full": "140; 7",
+   "work": "<p class=\"frame\">2 × 70 = <span class=\"box\" data-an=\"140\"></span></p><p class=\"frame\">14 ÷ 2 = <span class=\"box\" data-an=\"7\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we use 8 ÷ 2 = 4.",
-    "ell": "Read the question aloud.",
-    "tier2": "Read aloud; no prompting."
+    "introduce": "In this problem we use 2 × 7 = 14.",
+    "ell": "Students say: “2 × 7 = 14, / so 2 × 7 *tens* / = 14 *tens*. | 2 × 70 = [140]. / 14 ÷ 2 = [7].”",
+    "tier2": "Build 2 rows of 7 counters first."
    }
   },
   {

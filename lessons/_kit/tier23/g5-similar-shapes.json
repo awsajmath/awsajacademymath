@@ -29,6 +29,7 @@
   "cba88df71c": "Prerequisite first: draw a 1 cm and a 3 cm square. Ask, is every side × 3?",
   "1477953d87": "Choice of 2: show only A and B. Ask, are both sides × 2?",
   "3be003c0f3": "Show 2 answers: 1 that works and 1 that does not. Ask, which one works? Then find 1 more.",
-  "bea24076f5": "Do 1 way together. Then the student makes a different one."
+  "bea24076f5": "Do 1 way together. Then the student makes a different one.",
+  "e391fc59be": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

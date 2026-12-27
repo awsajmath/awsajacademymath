@@ -570,22 +570,22 @@
   }
  },
  "exit-1": {
-  "asks": {"n": 4, "2": "The original side × 3 = 9. How do we go back?"},
-  "goal": "We find: the original side of shape J.",
+  "goal": "We find: the scale factor from A to B.",
   "steps": [
-   "Scale factor 3: the new side is 3 times as long as the original side.",
-   "The new side of J is 9 cm. The original side × 3 = 9.",
-   "Go back: the inverse of × 3 is ÷ 3. Work out 9 ÷ 3.",
-   "So the original side was 9 ÷ 3 = 3 cm long."
+   "Match the sides. Length: 4 cm and 20 cm. Width: 3 cm and 15 cm.",
+   "Length: 4 × ? = 20. How many 4s make 20?",
+   "4 × 5 = 20. Check the width: 3 × 5 = 15. The same.",
+   "So the scale factor is 5."
   ],
-  "why": "Enlarging does × 3. ÷ 3 undoes it.",
+  "why": "The scale factor tells how many times as long every side is.",
   "say": [
-   "New is 3 times the original.",
-   "The inverse is ÷ 3.",
-   "3 cm."
+   "Match the sides.",
+   "4 times 5 is 20.",
+   "The scale factor is 5."
   ],
-  "answer": "3 cm",
-  "keep": [{"k": "bar", "rows": [{"parts": [[3, "", "b"]], "lab": "original"}, {"parts": [[3, "", "g"], [3, "", "g"], [3, "", "g"]], "lab": "new J", "top": "9 cm"}]}, [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["? × 3 = 9"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "?", "b"]], "lab": "original"}, {"parts": [[3, "?", "g"], [3, "?", "g"], [3, "?", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "eq", "rows": ["9 ÷ 3 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"]], "lab": "original"}, {"parts": [[3, "3 cm", "g"], [3, "3 cm", "g"], [3, "3 cm", "g"]], "lab": "new J", "top": "9 cm"}]}, {"k": "gk", "p": [["eq", "9 ÷ 3 = {b:3} cm", 36]]}]]
+  "answer": "The scale factor is 5.",
+  "keep": [[{"k": "own", "h": 230}, {"k": "tab", "head": ["", "A", "B"], "rows": [["length", "4 cm", "20 cm"], ["width", "3 cm", "15 cm"]], "first": true, "side": [], "top": [[1, 2, "? "]]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "b"]], "lab": "A"}, {"parts": [[4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"], [4, "4", "y"]], "lab": "B", "top": "20 cm"}]}, {"k": "eq", "rows": ["4 × ? = 20"], "size": 34}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["4 × 5 = 20", "3 × 5 = 15"], "size": 34}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "The scale factor is {b:5}", 34]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "goal": "We find: 3 ways that work.",

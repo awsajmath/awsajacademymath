@@ -223,29 +223,21 @@
   }
  },
  "wedo-1": {
-  "goal": "We find: the taller tower.",
+  "goal": "We find: the short tower.",
   "steps": [
-   "Ali has blue. Mariam has red.",
-   "Go up. Which one reaches higher?",
-   "So Ali's tower is taller."
+   "Look at the 2 towers.",
+   "Go up. Which one stops first?",
+   "So the red tower is short."
   ],
-  "why": "The taller tower reaches higher.",
+  "why": "A short thing does not reach up high.",
   "say": [
-   "Ali's tower is blue.",
-   "Mariam's tower is red.",
-   "Ali's tower is taller."
+   "Blue reaches up high.",
+   "Red stops first.",
+   "The red tower is short."
   ],
-  "answer": "Ali's tower is taller than Mariam's tower.",
-  "pic": {
-   "fp": "1yyg7a6",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 22, 350, 268]},
-    {"k": "own", "crop": [-4, 22, 350, 268], "marks": [["arrow", 105, 278, 105, 36], ["arrow", 238, 278, 238, 156]]},
-    {"k": "own", "crop": [-4, 22, 350, 268], "marks": [["path", "M125 28h26a14 14 0 0 1 14 14v229a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-229a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The red tower is short.",
+  "keep": [{"k": "own", "marks": [["line", 68, 30, 130, 30, "o"], ["line", 68, 150, 130, 150, "o"]]}, {"k": "own", "marks": [["line", 68, 30, 130, 30, "o"], ["line", 68, 150, 130, 150, "o"], ["arrow", 99, 258, 99, 154, "o"]]}, {"k": "own", "marks": [["ring", 130, 138, 64, 142, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-2": {
   "goal": "We find: if one tower is taller.",
@@ -273,31 +265,21 @@
   }
  },
  "wedo-3": {
-  "asks": {"n": 3, "1": "How can we make a taller tower?"},
-  "goal": "We find: a tower that is taller than mine.",
+  "goal": "We find: the tall building and the short building.",
   "steps": [
-   "Look. My tower has 3 cubes.",
-   "Put cubes next to it. Go higher.",
-   "So here is 1 way. It is taller."
+   "Look at the 2 buildings.",
+   "Go up. Which one reaches high?",
+   "So the orange building is tall. The blue building is short."
   ],
-  "why": "A taller tower goes up past the top of mine.",
+  "why": "Tall reaches up high. Short does not.",
   "say": [
-   "Start on the table.",
-   "Go past my top.",
-   "This tower is taller."
+   "Orange reaches up high.",
+   "The orange building is tall.",
+   "The blue building is short."
   ],
-  "answer": "A tower of 5 cubes is taller than a tower of 3.",
-  "pic": {
-   "fp": "5n3zbe",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, 24, 236, 236], "marks": [["t", 32, 234, "1", "k", 26], ["t", 32, 194, "2", "k", 26], ["t", 32, 154, "3", "k", 26]]},
-    {"k": "own", "crop": [-10, 24, 236, 236], "marks": [["line", 8, 128, 206, 128, "o"], ["paint", "M151 128h16v6h-16Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["paint", "M139 134h40v40h-40Z", "b", 1], ["arrow", 192, 248, 192, 64]]},
-    {"k": "own", "crop": [-10, 24, 236, 236], "marks": [["paint", "M151 48h16v6h-16Z", "b", 1], ["paint", "M139 214h40v40h-40Z", "b", 1], ["paint", "M139 174h40v40h-40Z", "b", 1], ["paint", "M139 134h40v40h-40Z", "b", 1], ["paint", "M139 94h40v40h-40Z", "b", 1], ["paint", "M139 54h40v40h-40Z", "b", 1]]}
-   ]
-  },
-  "note": "Any tower of 4 or more cubes is right."
+  "answer": "The orange building is tall. The blue building is short.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["arrow", 128, 262, 128, 40, "o"]]}, {"k": "own", "marks": [["t", 135, 62, "tall", "b", 30], ["t", 211, 154, "short", "b", 30]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-0": {
   "goal": "We find: the tall tree.",
@@ -325,28 +307,20 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: the 2 towers that are the same height.",
+  "goal": "We find: the short bottle.",
   "steps": [
-   "Look at the 3 towers.",
-   "Look across the tops. Which 2 match?",
-   "So red and yellow match. Circle them."
+   "Look at the 2 bottles.",
+   "Go up. Which one stops first?",
+   "So the blue bottle is short. Circle it."
   ],
-  "why": "The same height means the tops are in line.",
+  "why": "A short thing does not reach up high.",
   "say": [
-   "Red and yellow are in line.",
-   "Blue is too short."
+   "Green reaches up high.",
+   "Blue stops first.",
+   "The blue bottle is short."
   ],
-  "answer": "The red tower and the yellow tower are the same height.",
-  "pic": {
-   "fp": "2lrlxi",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, 20, 306, 228]},
-    {"k": "own", "crop": [-8, 20, 306, 228], "marks": [["line", 0, 32, 288, 32, "o"]]},
-    {"k": "own", "crop": [-8, 20, 306, 228], "marks": [["path", "M19 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"], ["path", "M243 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The blue bottle on the left is short.",
+  "pic": {"fp": "3yyygb", "first": true, "see": [], "write": [{"k": "own", "crop": [-6, 18, 224, 256]}, {"k": "own", "crop": [-6, 18, 224, 256], "marks": [["arrow", 76, 260, 76, 146], ["arrow", 138, 260, 138, 28]]}, {"k": "own", "crop": [-6, 18, 224, 256], "marks": [["path", "M22 140h24a14 14 0 0 1 14 14v101a14 14 0 0 1 -14 14h-24a14 14 0 0 1 -14 -14v-101a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "exit-0": {
   "goal": "We find: the tall tower and the short tower.",
@@ -361,42 +335,22 @@
    "Yellow stops first.",
    "Green is tall. Yellow is short."
   ],
-  "answer": "The green tower is tall. The yellow tower is short.",
-  "pic": {
-   "fp": "jresfr",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, 20, 238, 254]},
-    {"k": "own", "crop": [-10, 20, 238, 254], "marks": [["arrow", 80, 238, 80, 36], ["arrow", 140, 238, 140, 196]]},
-    {"k": "own", "crop": [-10, 20, 238, 254], "marks": [["path", "M19 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"], ["path", "M171 188h26a14 14 0 0 1 14 14v29a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-29a14 14 0 0 1 14 -14Z", "b"], ["t", 32, 260, "tall", "b", 28], ["t", 184, 260, "short", "b", 28]]}
-   ]
-  }
+  "answer": "The green tower is tall. The yellow tower is short."
  },
  "youdo-1": {
-  "goal": "We find: the short bottle.",
+  "goal": "We find: the 2 towers that are the same height.",
   "steps": [
-   "Look at the 2 bottles.",
-   "Go up. Which one stops first?",
-   "So the blue bottle is short. Circle it."
+   "Look at the 3 towers.",
+   "Look across the tops. Which 2 match?",
+   "So red and yellow match. Circle them."
   ],
-  "why": "A short thing does not reach up high.",
+  "why": "The same height means the tops are in line.",
   "say": [
-   "Green reaches up high.",
-   "Blue stops first.",
-   "The blue bottle is short."
+   "Red and yellow are in line.",
+   "Blue is too short."
   ],
-  "answer": "The blue bottle on the left is short.",
-  "pic": {
-   "fp": "3yyygb",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-6, 18, 224, 256]},
-    {"k": "own", "crop": [-6, 18, 224, 256], "marks": [["arrow", 76, 260, 76, 146], ["arrow", 138, 260, 138, 28]]},
-    {"k": "own", "crop": [-6, 18, 224, 256], "marks": [["path", "M22 140h24a14 14 0 0 1 14 14v101a14 14 0 0 1 -14 14h-24a14 14 0 0 1 -14 -14v-101a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The red tower and the yellow tower are the same height.",
+  "pic": {"fp": "2lrlxi", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, 20, 306, 228]}, {"k": "own", "crop": [-8, 20, 306, 228], "marks": [["line", 0, 32, 288, 32, "o"]]}, {"k": "own", "crop": [-8, 20, 306, 228], "marks": [["path", "M19 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"], ["path", "M243 28h26a14 14 0 0 1 14 14v189a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-189a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "Must a taller tower go higher or lower?"},

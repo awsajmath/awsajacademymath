@@ -1,0 +1,411 @@
+{
+ "id": "G5_Endofyear_investigation_projects",
+ "module": "g5_endofyear_investigation_projects",
+ "gap": "The goal is to plan a project. The Exit asked for the volume of a box, which no I Do shows. No I Do shows how to check a budget.",
+ "swap": [
+  [
+   "ido-2",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Plan a picnic with QR 100. Buy 30 waters. 1 water costs QR 1.50. Find the cost and the money left.\", work=AN(fr(\"Cost: QR {B}\") + fr(\"Left: QR {B}\"), \"45\", \"55\"), a=\"Cost: QR 45. Left: QR 55.\")",
+   "g": {
+    "intro": "In this problem we plan a picnic. We find the cost and the money left.",
+    "teach": "First find the cost: 30 × QR 1.50 = QR 45. Then take it away from the budget: 100 − 45 = 55.",
+    "how": [
+     "30 × QR 1 = QR 30.",
+     "30 × QR 0.50 = QR 15.",
+     "Cost: 30 + 15 = QR 45.",
+     "Left: 100 − 45 = QR 55."
+    ],
+    "say": "30 × 1.50 = [45]. / The *cost* is QR [45]. | 100 − 45 = [55]. / QR [55] is left.",
+    "tier": "Smaller: buy 2 waters first. 2 × QR 1.50 = QR 3.",
+    "watch": "Writing 31.50 (30 + 1.50). Response: “Each water costs QR 1.50. How many waters?”",
+    "concrete": [
+     "Put out play money for 2 waters: QR 3.",
+     "30 waters is 15 of these pairs: 15 × 3 = QR 45.",
+     "Take QR 45 from QR 100. Count what is left: QR 55."
+    ],
+    "visual": [
+     "Draw a bar for QR 100.",
+     "Mark QR 45 for the water. The rest is QR 55."
+    ],
+    "words": "First the cost. Then the money left.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "partwhole",
+      "whole": 100,
+      "parts": [
+       45,
+       "?"
+      ],
+      "answer": 55,
+      "unit": "QR"
+     },
+     {
+      "k": "column",
+      "op": "x",
+      "a": "1.50",
+      "b": 30
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 30,
+      "each": 1.5,
+      "total": "?",
+      "unit": "QR"
+     }
+    ]
+   },
+   "g3": {
+    "ask": "What is the cost? What fraction is 4 out of 20?",
+    "right": "1: Cost QR 45 · Left QR 55 · 2: 1/5",
+    "mistake": "Writes 31.50 for the cost: adds 30 and 1.50."
+   },
+   "steps": {
+    "goal": "We find: the cost of the water, then the money left.",
+    "steps": [
+     "30 waters. Each one costs QR 1.50.",
+     "30 × QR 1 = QR 30. 30 × QR 0.50 = QR 15.",
+     "30 + 15 = 45. The cost is QR 45.",
+     "The budget is QR 100. Take away the cost.",
+     "So 100 − 45 = 55. The cost is QR 45. QR 55 is left."
+    ],
+    "why": "First we find what we pay. Then we take it away from the budget.",
+    "say": [
+     "30 × 1.50 = 45.",
+     "100 − 45 = 55.",
+     "QR 55 is left."
+    ],
+    "answer": "The cost is QR 45. QR 55 is left.",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "1 water",
+        "QR 1.50"
+       ],
+       [
+        "30 waters",
+        "?"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "1 water",
+        "1",
+        "0.50"
+       ],
+       [
+        "30 waters",
+        "30",
+        "15"
+       ]
+      ],
+      "first": true,
+      "head": [
+       "",
+       "QR 1",
+       "QR 0.50"
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          30,
+          "QR 30",
+          "b"
+         ],
+         [
+          15,
+          "QR 15",
+          "g"
+         ]
+        ],
+        "top": "QR 45"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          45,
+          "QR 45",
+          "o"
+         ],
+         [
+          55,
+          "?",
+          "w"
+         ]
+        ],
+        "top": "QR 100"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           45,
+           "QR 45",
+           "o"
+          ],
+          [
+           55,
+           "QR 55",
+           "g"
+          ]
+         ],
+         "top": "QR 100"
+        }
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "100 − 45 = {b:55}",
+         36
+        ]
+       ]
+      }
+     ]
+    ]
+   },
+   "line": "QR 45 and QR 55: finds the cost and checks the budget.",
+   "materials": "play money: QR 100",
+   "show": [
+    "1/5"
+   ]
+  },
+  "exit-1": {
+   "item": "dict(OLD, prompt=\"20 students chose a color. 4 chose red. What fraction chose red?\", work=AN('<p class=\"frame\">Red: ' + __import__('lessons').SBOX + '</p>', \"1/5\"), a=\"1/5\")",
+   "g": {
+    "intro": "In this problem we find a fraction of a total.",
+    "teach": "4 out of 20 is a fifth: 1/5.",
+    "how": [
+     "20 ÷ 4 = 5 equal groups.",
+     "4 is 1 of the 5 groups.",
+     "Write 1/5."
+    ],
+    "say": "[5] fours make 20. / 4 is [1 fifth] of 20. | 4 out of 20 / is [1 fifth].",
+    "tier": "Smaller: 1 out of 5 first. Then ask: how many 4s make 20?",
+    "watch": "Writing 1/4. Response: “How many 4s make 20?”",
+    "concrete": [
+     "Take 20 counters. Put 4 in a red group.",
+     "Share the 20 into equal groups of 4: 5 groups.",
+     "4 is 1 of 5 equal groups: 1/5."
+    ],
+    "visual": [
+     "Draw a bar of 20 in 5 equal parts. Shade 1 part (4).",
+     "1 of 5 parts is 1/5."
+    ],
+    "words": "4 out of 20 is 1 out of 5 equal parts: 1 fifth.",
+    "best": [
+     {
+      "k": "barmodel",
+      "mode": "share",
+      "total": 20,
+      "groups": 5,
+      "each": 4
+     },
+     {
+      "k": "fractionbar",
+      "den": 5,
+      "shaded": 1
+     },
+     {
+      "k": "array",
+      "rows": 5,
+      "cols": 4,
+      "showTotal": true
+     }
+    ]
+   },
+   "steps": {
+    "goal": "We find: the fraction that chose red.",
+    "steps": [
+     "4 of the 20 students chose red. That is 4/20.",
+     "Put the 20 students in groups of 4: 20 ÷ 4 = 5 equal groups.",
+     "1 of the 5 groups chose red. Write it as a fraction.",
+     "So 4/20 = 1/5. 1/5 of the students chose red."
+    ],
+    "why": "4 goes into 20 five times, so 4 is one fifth of 20.",
+    "say": [
+     "4 out of 20 is 4/20.",
+     "20 ÷ 4 = 5.",
+     "1/5 chose red."
+    ],
+    "answer": "1/5 (4/20 = 1/5)",
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "keep": [
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           4,
+           "r"
+          ],
+          [
+           16,
+           "b"
+          ]
+         ],
+         {
+          "per": 10
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "4 red out of 20 students",
+         "k",
+         28
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         5,
+         4,
+         {
+          "c": [
+           "r",
+           "b",
+           "b",
+           "b",
+           "b"
+          ],
+          "k": "ring"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "20 ÷ 4 = 5 groups",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         5,
+         4,
+         {
+          "c": [
+           "r",
+           "b",
+           "b",
+           "b",
+           "b"
+          ],
+          "k": "ring"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4/20 = 1/?",
+         38
+        ]
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         5,
+         4,
+         {
+          "c": [
+           "r",
+           "b",
+           "b",
+           "b",
+           "b"
+          ],
+          "k": "ring"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "4/20 = {b:1/5}",
+         38
+        ]
+       ]
+      }
+     ]
+    ],
+    "boxes": [
+     "1/5"
+    ]
+   },
+   "line": "1/5: finds a fraction of a total.",
+   "materials": "20 counters",
+   "show": [
+    "1/5"
+   ]
+  }
+ }
+}

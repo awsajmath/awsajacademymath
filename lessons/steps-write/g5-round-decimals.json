@@ -360,23 +360,22 @@
   "answer": "7 × 9 = 63."
  },
  "ido-1": {
-  "asks": {"n": 6, "2": "Look at 7. Is it 4 or less, or 5 or more?"},
-  "goal": "We find: 5.47 rounded to the nearest tenth.",
+  "goal": "We find: 5.45 rounded to the nearest tenth.",
   "steps": [
    "Circle the tenths digit: 4.",
-   "Underline its neighbor: 7. The neighbor decides.",
-   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
    "4 tenths and 1 more is how many? || 5 tenths.",
    "The digit to the right of the tenths becomes 0, so we leave it off.",
-   "So 5.47 rounds to 5.5."
+   "So 5.45 rounds to 5.5."
   ],
-  "why": "5.47 is after halfway, 5.45, so it is nearer 5.5.",
+  "why": "5.45 is exactly halfway between 5.4 and 5.5. Halfway rounds up.",
   "say": [
-   "7 is 5 or more.",
+   "5 is 5 or more.",
    "Up the score.",
-   "5.47 rounds to 5.5."
+   "5.45 rounds to 5.5."
   ],
-  "answer": "5.47 rounds to 5.5."
+  "answer": "5.45 rounds to 5.5."
  },
  "warm-3": {
   "goal": "We find: 56 × 47.",

@@ -333,239 +333,21 @@
   ]
  },
  "ido-1": {
-  "goal": "We find: how many grapes Adam ate.",
+  "goal": "We find: how many cupcakes are left.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
-   "Circle 13 and 7.",
-   "Draw a Take away bar. The whole is 13. One part is 7. The other part is the ? box.",
-   "7 and what make 13? Start at 7. Count on to 13.",
-   "So 13 − 6 = 7. Adam ate 6 grapes."
+   "Circle 16 and 7.",
+   "Draw a Take away bar. The whole is 16. One part is 7. The other part is the ? box.",
+   "Take the part from the whole: 16 − 7.",
+   "So 16 − 7 = 9. 9 cupcakes are left."
   ],
-  "why": "A part is missing. We count on from 7 to 13. Check: 7 + 6 = 13.",
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 9 = 16.",
   "say": [
    "A part is missing.",
-   "13 − 6 = 7.",
-   "Adam ate 6 grapes."
+   "16 − 7 = 9.",
+   "9 cupcakes are left."
   ],
-  "answer": "13 − 6 = 7. Adam ate 6 grapes.",
-  "pic": {
-   "fp": "19o450z",
-   "first": true,
-   "make": [
-    [
-     "Put out 13 counters. This is the whole.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "cu",
-        [
-         [
-          13,
-          "b"
-         ]
-        ],
-        {
-         "lab": "13"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Move 7 to one side. This is the part we know.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "cu",
-         [
-          [
-           7,
-           "b"
-          ]
-         ],
-         {
-          "lab": "7"
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           6,
-           "y"
-          ]
-         ],
-         {
-          "lab": "?"
-         }
-        ],
-        {
-         "gap": 50
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Count the other part. How many?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "cu",
-         [
-          [
-           7,
-           "b"
-          ]
-         ],
-         {
-          "lab": "7"
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           6,
-           "y"
-          ]
-         ],
-         {
-          "lab": "?"
-         }
-        ],
-        {
-         "gap": 50
-        }
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
-     {
-      "k": "story",
-      "nums": [
-       "13",
-       "7"
-      ],
-      "q": "Find how many grapes Adam ate."
-     }
-    ],
-    [
-     "Draw the bar. The whole is 13. One part is 7.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "?",
-          "b"
-         ],
-         [
-          7,
-          "7",
-          "y"
-         ]
-        ],
-        "top": "13"
-       }
-      ]
-     }
-    ],
-    [
-     "Start at 7. Jump to 13, 1 at a time. How many jumps?",
-     {
-      "k": "line",
-      "lo": 6,
-      "hi": 14,
-      "step": 1,
-      "lab": 1,
-      "jumps": [
-       [
-        7,
-        8,
-        ""
-       ],
-       [
-        8,
-        9,
-        ""
-       ],
-       [
-        9,
-        10,
-        ""
-       ],
-       [
-        10,
-        11,
-        ""
-       ],
-       [
-        11,
-        12,
-        ""
-       ],
-       [
-        12,
-        13,
-        ""
-       ]
-      ],
-      "ring": [
-       7,
-       13
-      ]
-     }
-    ]
-   ]
-  },
-  "keep": [
-   0,
-   0,
-   1,
-   2,
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         6,
-         "6",
-         "b"
-        ],
-        [
-         7,
-         "7",
-         "y"
-        ]
-       ],
-       "top": "13"
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "13 − 6 = 7"
-     ]
-    }
-   ]
-  ]
+  "answer": "16 − 7 = 9. 9 cupcakes are left."
  },
  "ido-2": {
   "goal": "We find: how many balloons Maryam had at first.",
@@ -870,23 +652,43 @@
   ]
  },
  "wedo-3": {
-  "goal": "We find: how many cupcakes are left.",
+  "asks": {"n": 5, "4": "7 and what make 13?"},
+  "goal": "We find: how many grapes Adam ate.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
-   "Circle 16 and 7.",
-   "Draw a Take away bar. The whole is 16. One part is 7. The other part is the ? box.",
-   "Take the part from the whole: 16 − 7.",
-   "So 16 − 7 = 9. 9 cupcakes are left."
+   "Circle 13 and 7.",
+   "Draw a Take away bar. The whole is 13. One part is 7. The other part is the ? box.",
+   "7 and what make 13? Start at 7. Count on to 13.",
+   "So 13 − 6 = 7. Adam ate 6 grapes."
   ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 9 = 16.",
+  "why": "A part is missing. We count on from 7 to 13. Check: 7 + 6 = 13.",
   "say": [
    "A part is missing.",
-   "16 − 7 = 9.",
-   "9 cupcakes are left."
+   "13 − 6 = 7.",
+   "Adam ate 6 grapes."
   ],
-  "answer": "16 − 7 = 9. 9 cupcakes are left."
+  "answer": "13 − 6 = 7. Adam ate 6 grapes.",
+  "pic": {"fp": "19o450z", "first": true, "make": [["Put out 13 counters. This is the whole.", {"k": "gk", "p": [["cu", [[13, "b"]], {"lab": "13"}]]}], ["Move 7 to one side. This is the part we know.", {"k": "gk", "p": [["row", ["cu", [[7, "b"]], {"lab": "7"}], ["cu", [[6, "y"]], {"lab": "?"}], {"gap": 50}]]}], ["Count the other part. How many?", {"k": "gk", "p": [["row", ["cu", [[7, "b"]], {"lab": "7"}], ["cu", [[6, "y"]], {"lab": "?"}], {"gap": 50}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?", {"k": "story", "nums": ["13", "7"], "q": "Find how many grapes Adam ate."}], ["Draw the bar. The whole is 13. One part is 7.", {"k": "bar", "rows": [{"parts": [[6, "?", "b"], [7, "7", "y"]], "top": "13"}]}], ["Start at 7. Jump to 13, 1 at a time. How many jumps?", {"k": "line", "lo": 6, "hi": 14, "step": 1, "lab": 1, "jumps": [[7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""], [11, 12, ""], [12, 13, ""]], "ring": [7, 13]}]]},
+  "keep": [0, 0, 1, 2, [{"k": "bar", "rows": [{"parts": [[6, "6", "b"], [7, "7", "y"]], "top": "13"}]}, {"k": "eq", "rows": ["13 − 6 = 7"]}]]
  },
  "youdo-0": {
+  "goal": "We find: how many pencils Dana has left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 14 and 6.",
+   "Draw a Take away bar. The whole is 14. One part is 6. The other part is the ? box.",
+   "Take the part from the whole: 14 − 6.",
+   "So 14 − 6 = 8. Dana has 8 pencils left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 8 = 14.",
+  "say": [
+   "A part is missing.",
+   "14 − 6 = 8.",
+   "Dana has 8 pencils left."
+  ],
+  "answer": "14 − 6 = 8. Dana has 8 pencils left."
+ },
+ "youdo-1": {
   "goal": "We find: how many ducks are on the pond now.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
@@ -903,23 +705,6 @@
    "There are 11 ducks on the pond now."
   ],
   "answer": "6 + 5 = 11. There are 11 ducks on the pond now."
- },
- "youdo-1": {
-  "goal": "We find: how many pencils Dana has left.",
-  "steps": [
-   "Read it two times. Teacher reads, class says it back.",
-   "Circle 14 and 6.",
-   "Draw a Take away bar. The whole is 14. One part is 6. The other part is the ? box.",
-   "Take the part from the whole: 14 − 6.",
-   "So 14 − 6 = 8. Dana has 8 pencils left."
-  ],
-  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 8 = 14.",
-  "say": [
-   "A part is missing.",
-   "14 − 6 = 8.",
-   "Dana has 8 pencils left."
-  ],
-  "answer": "14 − 6 = 8. Dana has 8 pencils left."
  },
  "youdo-2": {
   "goal": "We find: how many stickers Ali got.",
@@ -2616,244 +2401,23 @@
   ]
  },
  "exit-0": {
-  "goal": "We find: how many beads Lina got.",
+  "goal": "We find: how many beads Lina gets, and how many are left.",
   "steps": [
    "Read it two times. Teacher reads, class says it back.",
-   "Circle 6 and 13.",
-   "Draw a Put together bar. The whole is 13. One part is 6. The other part is the ? box.",
-   "6 and what make 13? Start at 6. Count on to 13.",
-   "So 6 + 7 = 13. Lina got 7 beads."
+   "First: 6 and what make 13? The whole is 13. One part is 6.",
+   "Start at 6. Count on to 13: 7 jumps. Lina gets 7 beads.",
+   "Then 3 beads go away. 13 is the whole. Take away 3.",
+   "So 6 + 7 = 13 and 13 − 3 = 10. 10 beads are left."
   ],
-  "why": "A part is missing. We count on from 6 to 13. Check: 6 + 7 = 13.",
+  "why": "Join: some more come. Take away: some go.",
   "say": [
-   "A part is missing.",
-   "6 + 7 = 13.",
-   "Lina got 7 beads."
+   "6 and 7 make 13.",
+   "Lina gets 7 beads.",
+   "13 − 3 = 10. 10 are left."
   ],
-  "answer": "6 + 7 = 13. Lina got 7 beads.",
-  "pic": {
-   "fp": "ujw2fm",
-   "first": true,
-   "make": [
-    [
-     "Put out 13 counters. This is the whole.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "cu",
-        [
-         [
-          13,
-          "b"
-         ]
-        ],
-        {
-         "lab": "13"
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Move 6 to one side. This is the part we know.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "cu",
-         [
-          [
-           6,
-           "b"
-          ]
-         ],
-         {
-          "lab": "6"
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           7,
-           "y"
-          ]
-         ],
-         {
-          "lab": "?"
-         }
-        ],
-        {
-         "gap": 50
-        }
-       ]
-      ]
-     }
-    ],
-    [
-     "Count the other part. How many?",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "row",
-        [
-         "cu",
-         [
-          [
-           6,
-           "b"
-          ]
-         ],
-         {
-          "lab": "6"
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           7,
-           "y"
-          ]
-         ],
-         {
-          "lab": "?"
-         }
-        ],
-        {
-         "gap": 50
-        }
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Read it two times. Teacher reads, class says it back. Which 2 numbers do we know?",
-     {
-      "k": "story",
-      "nums": [
-       "6",
-       "13"
-      ],
-      "q": "Find how many beads Lina got."
-     }
-    ],
-    [
-     "Draw the bar. The whole is 13. One part is 6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          6,
-          "6",
-          "b"
-         ],
-         [
-          7,
-          "?",
-          "y"
-         ]
-        ],
-        "top": "13"
-       }
-      ]
-     }
-    ],
-    [
-     "Start at 6. Jump to 13, 1 at a time. How many jumps?",
-     {
-      "k": "line",
-      "lo": 5,
-      "hi": 14,
-      "step": 1,
-      "lab": 1,
-      "jumps": [
-       [
-        6,
-        7,
-        ""
-       ],
-       [
-        7,
-        8,
-        ""
-       ],
-       [
-        8,
-        9,
-        ""
-       ],
-       [
-        9,
-        10,
-        ""
-       ],
-       [
-        10,
-        11,
-        ""
-       ],
-       [
-        11,
-        12,
-        ""
-       ],
-       [
-        12,
-        13,
-        ""
-       ]
-      ],
-      "ring": [
-       6,
-       13
-      ]
-     }
-    ]
-   ]
-  },
-  "keep": [
-   0,
-   0,
-   1,
-   2,
-   [
-    {
-     "k": "bar",
-     "rows": [
-      {
-       "parts": [
-        [
-         6,
-         "6",
-         "b"
-        ],
-        [
-         7,
-         "7",
-         "y"
-        ]
-       ],
-       "top": "13"
-      }
-     ]
-    },
-    {
-     "k": "eq",
-     "rows": [
-      "6 + 7 = 13"
-     ]
-    }
-   ]
-  ]
+  "answer": "Lina gets 7 beads. 10 beads are left.",
+  "keep": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[6, "6", "b"], [7, "?", "y"]], "top": "13"}]}, {"k": "line", "lo": 5, "hi": 14, "step": 1, "lab": 1, "jumps": [[6, 7, ""], [7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""], [11, 12, ""], [12, 13, ""]], "ring": [6, 13]}, {"k": "bar", "rows": [{"parts": [[3, "3", "b"], [10, "?", "y"]], "top": "13"}]}, [{"k": "bar", "rows": [{"parts": [[3, "3", "b"], [10, "10", "y"]], "top": "13"}]}, {"k": "eq", "rows": ["6 + 7 = 13", "13 − 3 = 10"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "goal": "We find: how many cups there were at first.",

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today on your own.",
-   "ask": "What is a fourth of 8?",
+   "ask": "How many groups do we count?",
    "look_for": {
-    "right": "6",
-    "mistake": "Writes 2, giving only 1 fourth."
+    "right": "21",
+    "mistake": "Writes 7, giving only 1 fourth."
    }
   },
   {

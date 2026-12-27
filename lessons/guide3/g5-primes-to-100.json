@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Cross out the multiples of 2, 3 and 5.",
-   "ask": "What are the primes to 30?",
+   "say": "I do not guess. I test 2, 3, 5 and 7.",
+   "ask": "Which numbers do we test?",
    "look_for": {
-    "right": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29",
-    "mistake": "Leaves 9, 15, 21 or 27: forgets to cross out the multiples of 3."
+    "right": "2, 3, 5 and 7. None is a factor, so 53 is prime.",
+    "mistake": "Says prime because 53 is odd, with no test."
    }
   },
   {

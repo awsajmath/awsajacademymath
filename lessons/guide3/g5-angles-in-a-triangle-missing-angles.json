@@ -84,11 +84,11 @@
   },
   {
    "n": 10,
-   "say": "Use the straight line first to find b.",
-   "ask": "What is b?",
+   "say": "Find b first. Then use b to find c.",
+   "ask": "Which straight line is b on? Which 3 angles add to 180°?",
    "look_for": {
-    "right": "b = 40° (straight line); c = 180 − 90 − 40 = 50° (triangle)",
-    "mistake": "Forgetting the right angle when finding c."
+    "right": "b = 40° · c = 50°, triangle",
+    "mistake": "Writes b = 140°: thinks b and 140° are equal."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "What is d?",
+   "say": "Find b first. Then use b to find c.",
+   "ask": "Which straight line is b on? Which 3 angles add to 180°?",
    "look_for": {
-    "right": "d = 62°; line",
-    "mistake": "Writing 118°, or 242° from 360."
+    "right": "b = 65° · c = 60°, triangle",
+    "mistake": "Writes c = 125°: takes only 55 from 180 and forgets b."
    }
   },
   {

@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How do we break apart 243/1000?",
+   "ask": "What fraction is shaded? What are its parts?",
    "look_for": {
-    "right": "2/10 + 4/100 + 3/1000",
-    "mistake": "Writes 243 tenths or puts digits in the wrong parts."
+    "right": "326/1000 = 3/10 + 2/100 + 6/1000",
+    "mistake": "Writes 326/100: counts the boxes, not the thin parts."
    }
   },
   {

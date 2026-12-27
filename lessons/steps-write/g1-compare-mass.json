@@ -47,20 +47,25 @@
   "answer": "The melon is heavier."
  },
  "ido-2": {
-  "asks": {"n": 5, "3": "Which is more: 2 cubes or 4 cubes?"},
-  "goal": "We decide: which is heavier?",
+  "asks": {"n": 4, "1": "The can side is down. What does that tell us?"},
+  "goal": "We decide: is the can heavier or lighter? How do we know?",
   "steps": [
-   "The cup balances 2 cubes.",
-   "The can balances 4 cubes.",
-   "4 is more than 2.",
-   "So circle the can. It is heavier."
+   "Look at the scale. The can side is down.",
+   "Down is heavier, so the can is heavier.",
+   "Check with cubes: 4 cubes is more than 2 cubes.",
+   "So circle heavier. I know because its side is down."
   ],
-  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "why": "The heavier side goes down. More cubes is more mass.",
   "say": [
-   "More cubes means heavier.",
-   "The can is heavier."
+   "The can is heavier than the cup.",
+   "I know because its side is down."
   ],
-  "answer": "The can is heavier."
+  "answer": "The can is heavier. I know because its side is down.",
+  "keep": [{"k": "own", "marks": [["arrow", 342, 112, 342, 170, "b"], ["t", 322, 80, "down", "b", 26]]}, {"k": "own", "marks": [["arrow", 342, 112, 342, 170, "b"], ["ring", 236, 92, 98, 100, "r"], ["t", 285, 76, "heavier", "r", 28]]}, {"k": "gk", "p": [["row", ["cu", [[2, "b"]], {"per": 2, "lab": "cup: 2 cubes"}], ["cu", [[4, "r"]], {"per": 4, "lab": "can: 4 cubes"}], {"gap": 50}], ["eq", "4 > 2", 40]]}, [{"k": "own", "marks": [["arrow", 342, 112, 342, 170, "b"], ["t", 285, 76, "heavier", "r", 28]], "h": 230}, {"k": "gk", "p": [["opt", [["heavier", "now"], "lighter"], {"per": 2}], ["t", "because its side is down", "b", 26]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "its side is down"
+  ]
  },
  "wedo-0": {
   "asks": {"n": 4, "1": "Which side is up: the pencil or the apple?"},
@@ -283,22 +288,25 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["The can could balance ? cubes."]}]], "write": [{"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}, {"k": "eq", "rows": ["The can could balance ? cubes."]}]}
  },
  "exit-0": {
-  "asks": {"n": 4, "1": "Which side is down: the ball or the apple?"},
-  "goal": "We decide: which is heavier, and why?",
+  "asks": {"n": 4, "1": "The cup side is up. What does that tell us?"},
+  "goal": "We decide: is the cup heavier or lighter? How do we know?",
   "steps": [
-   "Look at the scale. Down is heavier. Up is lighter.",
-   "The ball side is down.",
-   "The apple side is up.",
-   "So circle the ball. I know because its side is down."
+   "Look at the scale. The cup side is up.",
+   "Up is lighter, so the cup is lighter.",
+   "Now say why. Use the scale: its side is up.",
+   "So circle lighter. I know because its side is up."
   ],
-  "why": "The heavier side goes down.",
+  "why": "The lighter side goes up. The heavier side goes down.",
   "say": [
-   "The heavier side goes down.",
-   "The ball side is down."
+   "The cup is lighter than the book.",
+   "I know because its side is up."
   ],
-  "answer": "The ball is heavier, because its side is down.",
-  "note": "Empty Exit key; the answer is from the guide.",
-  "keep": [{"k": "own", "marks": [["arrow", 20, 105, 20, 165, "b"], ["arrow", 345, 120, 345, 60, "b"], ["t", 40, 92, "heavier", "b", 26], ["t", 280, 30, "lighter", "b", 26]]}, {"k": "own", "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "own", "marks": [["ring", 240, 60, 90, 84], ["arrow", 345, 120, 345, 60, "b"], ["t", 285, 30, "up", "b", 28]]}, [{"k": "own", "h": 270, "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "gk", "p": [["opt", [["ball", "now"], "apple"], {"per": 2}]]}]]
+  "answer": "The cup is lighter. I know because its side is up.",
+  "keep": [{"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["t", 30, 30, "up", "b", 26]]}, {"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["ring", 26, 48, 98, 100, "r"], ["t", 75, 30, "lighter", "r", 28]]}, [{"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["t", 30, 30, "up", "b", 26]], "h": 230}, {"k": "gk", "p": [["t", "because its side is ?", "b", 26]]}], [{"k": "own", "marks": [["arrow", 18, 125, 18, 67, "b"], ["t", 75, 30, "lighter", "r", 28]], "h": 230}, {"k": "gk", "p": [["opt", ["heavier", ["lighter", "now"]], {"per": 2}], ["t", "because its side is up", "b", 26]]}]],
+  "pic": {"first": true, "see": []},
+  "boxes": [
+   "its side is up"
+  ]
  },
  "youdo-2": {
   "asks": {"n": 4, "0": "Look at the scale. Is a side down?"},

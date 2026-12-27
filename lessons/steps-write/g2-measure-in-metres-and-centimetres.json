@@ -63,23 +63,24 @@
   "answer": "The time is half past 9. Circle half past 9."
  },
  "exit-0": {
-  "asks": {"n": 4, "3": "How many jumps of 1 cm did we make?"},
-  "goal": "We find: how long the purple line is in cm.",
+  "asks": {"n": 5, "3": "How many centimeters is B above 1 m?"},
+  "goal": "We find: how long A is, and how tall B is.",
   "steps": [
-   "One end of the purple line is lined up with 0.",
-   "Jump 1 cm at a time to the other end.",
-   "Count the jumps, not the marks.",
-   "So there are 9 jumps. The purple line is 9 cm long."
+   "A starts at 0.",
+   "A ends at 4. A is 4 cm long.",
+   "B is taller than 1 m. Find 1 m on the stick.",
+   "Count on in 10s to the red line: 10, 20, 30, 40, 50, 60, 70.",
+   "So A is 4 cm. B is 1 m and 70 cm."
   ],
-  "why": "Each jump is 1 cm. The number of jumps from 0 is the length.",
+  "why": "On the ruler each space is 1 cm. On the tall stick each space is 10 cm.",
   "say": [
-   "Start at 0.",
-   "Jump 1 cm at a time.",
-   "It is 9 cm long."
+   "A is 4 cm long.",
+   "Find 1 m. Count on in 10s.",
+   "B is 1 m and 70 cm tall."
   ],
-  "answer": "The purple line is 9 cm long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 12, 72, 28, 32], ["dot", 26, 22, "r"]], "crop": [0, -34, 584, 142]}, {"k": "own", "marks": [["path", "M26,18 Q48,-12 70,18", "o"], ["path", "M70,18 Q92,-12 114,18", "o"], ["path", "M114,18 Q136,-12 158,18", "o"], ["path", "M158,18 Q180,-12 202,18", "o"], ["path", "M202,18 Q224,-12 246,18", "o"], ["path", "M246,18 Q268,-12 290,18", "o"], ["path", "M290,18 Q312,-12 334,18", "o"], ["path", "M334,18 Q356,-12 378,18", "o"], ["path", "M378,18 Q400,-12 422,18", "o"]], "crop": [0, -34, 584, 142]}, {"k": "own", "marks": [["path", "M26,18 Q48,-12 70,18", "o"], ["path", "M70,18 Q92,-12 114,18", "o"], ["path", "M114,18 Q136,-12 158,18", "o"], ["path", "M158,18 Q180,-12 202,18", "o"], ["path", "M202,18 Q224,-12 246,18", "o"], ["path", "M246,18 Q268,-12 290,18", "o"], ["path", "M290,18 Q312,-12 334,18", "o"], ["path", "M334,18 Q356,-12 378,18", "o"], ["path", "M378,18 Q400,-12 422,18", "o"], ["t", 48.0, -12, "1", "k", 21], ["t", 92.0, -12, "2", "k", 21], ["t", 136.0, -12, "3", "k", 21], ["t", 180.0, -12, "4", "k", 21], ["t", 224.0, -12, "5", "k", 21], ["t", 268.0, -12, "6", "k", 21], ["t", 312.0, -12, "7", "k", 21], ["t", 356.0, -12, "8", "k", 21], ["t", 400.0, -12, "?", "k", 21]], "crop": [0, -34, 584, 142]}, [{"k": "own", "marks": [["path", "M26,18 Q48,-12 70,18", "o"], ["path", "M70,18 Q92,-12 114,18", "o"], ["path", "M114,18 Q136,-12 158,18", "o"], ["path", "M158,18 Q180,-12 202,18", "o"], ["path", "M202,18 Q224,-12 246,18", "o"], ["path", "M246,18 Q268,-12 290,18", "o"], ["path", "M290,18 Q312,-12 334,18", "o"], ["path", "M334,18 Q356,-12 378,18", "o"], ["path", "M378,18 Q400,-12 422,18", "o"], ["t", 48.0, -12, "1", "b", 21], ["t", 92.0, -12, "2", "b", 21], ["t", 136.0, -12, "3", "b", 21], ["t", 180.0, -12, "4", "b", 21], ["t", 224.0, -12, "5", "b", 21], ["t", 268.0, -12, "6", "b", 21], ["t", 312.0, -12, "7", "b", 21], ["t", 356.0, -12, "8", "b", 21], ["t", 400.0, -12, "9", "b", 21]], "crop": [0, -34, 584, 142]}, {"k": "gk", "p": [["t", "9 jumps of 1 cm = 9 cm", "b", 30]]}]]
+  "answer": "A is 4 cm long. B is 1 m and 70 cm tall.",
+  "keep": [{"k": "own", "marks": [["ring", 12, 150, 28, 30]], "crop": [-6, 60, 384, 140]}, {"k": "own", "marks": [["ring", 140, 150, 28, 30], ["arrow", 154, 106, 154, 124, "r"]], "crop": [-6, 60, 384, 140]}, {"k": "own", "marks": [["ring", 556, 120, 58, 30]], "crop": [384, 0, 300, 268]}, {"k": "own", "marks": [["t", 628, 123.5, "10", "r", 24], ["t", 628, 112.0, "20", "r", 24], ["t", 628, 100.5, "30", "r", 24], ["t", 628, 89.0, "40", "r", 24], ["t", 628, 77.5, "50", "r", 24], ["t", 628, 66.0, "60", "r", 24], ["t", 628, 54.5, "70", "r", 24]], "crop": [384, 0, 300, 150]}, [{"k": "own", "marks": [["ring", 140, 150, 28, 30]], "crop": [-6, 60, 384, 140], "h": 130}, {"k": "gk", "p": [["eq", "A = {b:4 cm}", 32], ["eq", "B = {b:1 m and 70 cm}", 32]]}]],
+  "pic": {"first": true, "see": []}
  },
  "ido-0": {
   "goal": "We find: how long the green line is in cm.",

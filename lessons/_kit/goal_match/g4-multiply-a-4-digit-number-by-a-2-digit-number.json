@@ -1,0 +1,157 @@
+{
+ "id": "G4_Multiply_4digit_by_2digit",
+ "module": "g4_multiply_4digit_by_2digit",
+ "gap": "The Exit used × 21 as I Do 1 does and had no exchange, so it was easier than the lesson.",
+ "new": {
+  "exit-0": {
+   "item": "dict(OLD, work=AN(fr(\"1,243 × 23 = {B}\"), \"28,589\"), calc=False, a=\"28,589 (3,729 + 24,860)\")",
+   "g": {
+    "intro": "In this problem we multiply 1,243 by 23.",
+    "teach": "× 3 = 3,729. 0, × 2 tens = 24,860. Add: 28,589.",
+    "how": [
+     "Ones row: 1,243 × 3 = 3,729. Exchange 10 tens for 1 hundred.",
+     "Write 0. Tens row: 1,243 × 20 = 24,860.",
+     "Add the 2 rows: 28,589."
+    ],
+    "say": "I multiply by the *ones*, / then by the *tens*. | [3,729] + [24,860] / = [28,589].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 6,215 (added 2,486). Response: “The 2 is 2 tens. Write the 0 first.”",
+    "concrete": [
+     "Build 1,243 with place value counters.",
+     "Make 3 copies: the ones row, 3,729.",
+     "Make 2 copies, then make every counter 10 times bigger: 24,860.",
+     "Put both together: 28,589."
+    ],
+    "visual": [
+     "Draw an area model: 1,243 on top, 20 and 3 at the side.",
+     "1,243 × 3 = 3,729. 1,243 × 20 = 24,860.",
+     "Add: 3,729 + 24,860 = 28,589."
+    ],
+    "words": "23 is 20 and 3. The second row is times 20, so it holds a 0 in the ones.",
+    "best": [
+     {
+      "k": "column",
+      "op": "×",
+      "a": 1243,
+      "b": 23,
+      "mode": "steps"
+     },
+     {
+      "k": "areamodel",
+      "a": 1243,
+      "b": 23,
+      "split": [
+       [
+        1243
+       ],
+       [
+        20,
+        3
+       ]
+      ]
+     },
+     {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 23,
+      "each": 1243,
+      "total": "?",
+      "answer": 28589
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone and show me what you learned today.",
+    "ask": "What is 1,243 × 23?",
+    "right": "28,589 (3,729 + 24,860)",
+    "mistake": "Writes 6,215: forgets the 0 placeholder."
+   },
+   "steps": {
+    "goal": "We find: 1,243 × 23.",
+    "steps": [
+     "Write 1,243 with 23 under it. Line up the ones.",
+     "Ones row: 1,243 × 3 = 3,729. 4 tens × 3 = 12 tens: exchange.",
+     "Tens row: write 0 first. 1,243 × 20 = 24,860.",
+     "Add the 2 rows: 3,729 + 24,860.",
+     "So 1,243 × 23 = 28,589."
+    ],
+    "why": "23 is 20 and 3. 1,243 × 23 is 1,243 × 3 plus 1,243 × 20.",
+    "say": [
+     "Ones row first.",
+     "Then a 0 and the tens.",
+     "Add the 2 rows."
+    ],
+    "answer": "3,729 + 24,860 = 28,589. 1,243 × 23 = 28,589.",
+    "keep": [
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "1,243",
+       "23"
+      ],
+      "heads": true,
+      "ans": ""
+     },
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "1,243",
+       "23"
+      ],
+      "heads": true,
+      "more": [
+       "3,729"
+      ],
+      "ans": ""
+     },
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "1,243",
+       "23"
+      ],
+      "heads": true,
+      "more": [
+       "3,729",
+       "24,860"
+      ],
+      "ans": ""
+     },
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "1,243",
+       "23"
+      ],
+      "heads": true,
+      "more": [
+       "3,729",
+       "24,860"
+      ],
+      "ans": "?????"
+     },
+     {
+      "k": "col",
+      "op": "×",
+      "rows": [
+       "1,243",
+       "23"
+      ],
+      "heads": true,
+      "more": [
+       "3,729",
+       "24,860"
+      ],
+      "ans": "28,589"
+     }
+    ]
+   },
+   "line": "Both rows, the 0 placeholder and the exchange: 28,589.",
+   "materials": "squared paper, place value counters"
+  }
+ }
+}

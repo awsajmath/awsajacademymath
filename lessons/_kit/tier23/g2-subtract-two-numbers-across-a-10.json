@@ -29,6 +29,7 @@
   "0e46043977": "Give the first step: the ones digit 3 is written. Student finds the tens digit.",
   "a85de4513f": "Prerequisite first: 12 − 7 = 5. Then 362 − 147, the ones first.",
   "7e5d850b0e": "Do 1 way together. Then the student makes a different one.",
-  "28e4d0ee05": "Give the first number. The student finds the rest, then tries a different first number."
+  "28e4d0ee05": "Give the first number. The student finds the rest, then tries a different first number.",
+  "cb93b68138": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

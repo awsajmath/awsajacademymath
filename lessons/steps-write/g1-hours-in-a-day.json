@@ -63,23 +63,23 @@
   }
  },
  "ido-1": {
-  "asks": {"n": 5, "3": "When does the old day end?"},
-  "goal": "We decide: when a new day starts.",
+  "asks": {"n": 4, "1": "When does 12 o’clock come again?"},
+  "goal": "We find: how many times 12 comes, and when a new day starts.",
   "steps": [
-   "The clock shows 12 o’clock. It comes 2 times in 1 day.",
-   "12 in the day is the middle of the day. We eat lunch. No.",
-   "8 in the morning is after the day starts. No.",
-   "The old day ends at 12 at night, when we sleep. Yes.",
-   "So a new day starts at 12 at night."
+   "12 o’clock comes at night. We sleep.",
+   "12 o’clock comes again in the day. We eat lunch.",
+   "Count the times: 2 times in 1 day.",
+   "The old day ends at 12 at night. So a new day starts at 12 at night."
   ],
-  "why": "The old day ends at 12 at night. Then the next day starts.",
+  "why": "The hour hand goes around 2 times in 1 day, so each time comes 2 times.",
   "say": [
-   "12 o’clock comes 2 times a day.",
-   "A new day starts",
-   "at 12 at night."
+   "12 at night. 12 in the day.",
+   "12 o’clock comes 2 times.",
+   "A new day starts at 12 at night."
   ],
-  "answer": "A new day starts at 12 at night.",
-  "pic": {"make": [["Set a toy clock to 12. Act out 12 at night. We sleep.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}], ["Turn the hour hand around 1 time. It is 12 again.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9]}]]}], ["Act out 12 in the day. We eat lunch.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "☀️", "day"], {"gap": 40}]]}], ["Turn the hour hand around 1 more time. It is 12 at night again.", {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}]], "see": [["Look at the clock. Read the time.", {"k": "gk", "p": [["clk", 12, 0, {}]]}], ["12 comes 2 times. Look at 1 day.", {"k": "gk", "p": [["row", ["em", "🌙", "12 at night"], ["em", "☀️", "12 in the day"], ["em", "🌙", "12 at night"], {"gap": 40}]]}], ["When does the old day end?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", ["12 at night", "12 in the day", "8 in the morning"], {}]]}]], "write": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", ["12 at night", "12 in the day", "8 in the morning"], {}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "☀️", "lunch"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌅", "8 in the morning"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {}], ["em", "🌙", "we sleep"], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"r": 70}], {"gap": 10}], ["opt", [["12 at night", "now"], "12 in the day", "8 in the morning"], {}]]}]}
+  "answer": "12 o’clock comes 2 times in 1 day. A new day starts at 12 at night.",
+  "keep": [{"k": "gk", "p": [["clk", 12, 0, {"lab": "at night", "r": 90}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "at night", "r": 80}], ["clk", 12, 0, {"lab": "in the day", "r": 80}], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "at night", "r": 80}], ["clk", 12, 0, {"lab": "in the day", "r": 80}], {"gap": 50}], ["eq", "{b:2} times in 1 day", 36]]}, {"k": "gk", "p": [["t", "A new day starts at:", "k", 28], ["opt", [["12 at night", "now"], "12 in the day", "8 in the morning"], {"per": 3}]]}],
+  "pic": {"first": true, "see": []}
  },
  "ido-2": {
   "asks": {"n": 4, "3": "Which 12 is noon? Which 12 is midnight?"},
@@ -219,21 +219,23 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "a.m.: 1 time"}], ["clk", 12, 0, {"a": [0, 60], "lab": "p.m.: 2 times"}]]]}, 0, {"k": "gk", "p": [["nl", 0, 24, 1, {"j": [[0, 12, "12 hours", 1], [12, 24, "12 hours", 1]], "m": {"0": "r", "12": "k", "24": "b"}, "l": [0]}], ["eq", "12 + 12 = [24]", 36]]}]
  },
  "youdo-3": {
-  "goal": "We find: 12 + 12.",
+  "asks": {"n": 4, "1": "The hour hand goes around. When is it 9 again?"},
+  "goal": "We find: the 2 times in 1 day when the clock shows 9.",
   "steps": [
-   "12 + 12 is double 12.",
-   "Add the tens: 10 + 10 = 20.",
-   "Add the ones: 2 + 2 = 4. 20 + 4 = 24.",
-   "So 12 + 12 = 24 hours."
+   "The clock shows 9. It can be 9 in the morning.",
+   "The hour hand goes around. Now it is 9 at night.",
+   "Noon is 12, not 9.",
+   "So circle 9 in the morning and 9 at night."
   ],
-  "why": "Double 12 is 24: 2 tens and 4 ones.",
+  "why": "The hour hand goes around 2 times in 1 day.",
   "say": [
-   "12 + 12 is double 12.",
-   "10 + 10 = 20.",
-   "2 + 2 = 4.",
-   "12 + 12 = 24."
+   "9 in the morning.",
+   "9 at night.",
+   "9 o’clock comes 2 times."
   ],
-  "answer": "12 + 12 = 24 hours."
+  "answer": "9 in the morning and 9 at night.",
+  "keep": [{"k": "gk", "p": [["clk", 9, 0, {"lab": "in the morning", "r": 90}]]}, {"k": "gk", "p": [["row", ["clk", 9, 0, {"lab": "in the morning", "r": 80}], ["clk", 9, 0, {"lab": "at night", "r": 80}], {"gap": 50}]]}, {"k": "gk", "p": [["clk", 12, 0, {"lab": "noon is 12", "r": 90}]]}, {"k": "gk", "p": [["opt", [["9 in the morning", "now"], ["9 at night", "now"], "noon"], {"per": 3}]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-6": {
   "goal": "We find: our own problem that works.",
@@ -270,20 +272,22 @@
   "keep": [{"k": "gk", "p": [["row", ["turn", 0, 360, "round 1"], ["turn", 0, 360, "round 2"], {"gap": 50}]]}, [{"k": "clock", "times": ["12:00", "12:00"], "names": ["round 1: 12 hours", "round 2: 12 hours"]}, {"k": "gk", "p": [["eq", "12 + 12 = [?]", 36]]}], [{"k": "clock", "times": ["12:00", "12:00"], "names": ["round 1: 12 hours", "round 2: 12 hours"]}, {"k": "gk", "p": [["eq", "12 + 12 = {b:24} hours", 36]]}]]
  },
  "exit-1": {
-  "asks": {"n": 4, "1": "Is noon the start or the middle of the day?"},
-  "goal": "We decide: when a new day starts.",
+  "asks": {"n": 3, "1": "The hour hand goes around. When is it 7 again?"},
+  "goal": "We find: how many times 7 o’clock comes in 1 day.",
   "steps": [
-   "a) Noon is the middle of the day. No.",
-   "b) Midnight is 12 at night. A new day starts. Yes.",
-   "So circle b) midnight."
+   "The clock shows 7. It is 7 in the morning.",
+   "The hour hand goes around. Now it is 7 at night.",
+   "So 7 o’clock comes 2 times in 1 day."
   ],
-  "why": "A new day starts at 12 at night: midnight.",
+  "why": "The hour hand goes around 2 times in 1 day.",
   "say": [
-   "A new day starts",
-   "at midnight."
+   "7 in the morning.",
+   "7 at night.",
+   "7 o’clock comes 2 times."
   ],
-  "answer": "A new day starts at b) midnight.",
-  "note": "Exit answer key is empty; b) midnight is from the guide."
+  "answer": "7 o’clock comes 2 times in 1 day.",
+  "keep": [{"k": "gk", "p": [["clk", 7, 0, {"lab": "in the morning", "r": 90}]]}, {"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "in the morning", "r": 80}], ["clk", 7, 0, {"lab": "at night", "r": 80}], {"gap": 50}]]}, [{"k": "gk", "p": [["row", ["clk", 7, 0, {"lab": "in the morning", "r": 80}], ["clk", 7, 0, {"lab": "at night", "r": 80}], {"gap": 50}]]}, {"k": "gk", "p": [["eq", "{b:2} times in 1 day", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "youdo-1": {
   "asks": {"n": 4, "1": "Is noon in the day or at night?"},

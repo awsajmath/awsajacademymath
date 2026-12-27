@@ -1,0 +1,566 @@
+{
+ "id": "PK_Compare_numbers_to_10",
+ "module": "pk_compare_numbers_to_10",
+ "gap": "The goal has more and fewer. The Exit asked for more and same, and no I Do showed fewer. We Do 5 was about 6 and 3 make 9.",
+ "swap": [
+  [
+   "ido-1",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "wedo-4": {
+   "item": "dict(prompt=\"Find the group with fewer.\", svg=rows_match(6, 10, \"star\", \"car\", s=56, gap=12), work=\"\", a=\"the stars: 6 stars is fewer than 10 cars\", notes=\"A child draws a line from each star to a car. ASK: 'Which row has some left over?' (the cars) 'So which has fewer?' All say: '6 is fewer than 10.'\")",
+   "g": {
+    "intro": "In this problem we find the group with fewer.",
+    "teach": "The group with some left over has more. The other group has fewer.",
+    "how": [
+     "Match 1 to 1.",
+     "4 cars are left over.",
+     "Say: “The stars have fewer.”"
+    ],
+    "say": "Left over has *more*. | 6 is [fewer] / than 10.",
+    "tier": "3 stars and 5 cars first. Match them.",
+    "watch": "Picking the cars. Response: “Fewer means not as many. Which row stops first?”",
+    "concrete": [
+     "Make a row of 6 counters and a row of 10 under it.",
+     "Match them 1 to 1.",
+     "Look for the ones left over."
+    ],
+    "visual": [
+     "Draw a line for each match.",
+     "Point to the row with fewer."
+    ],
+    "words": "Which group is not as many?",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 6,
+      "b": 10,
+      "kind_a": "star",
+      "kind_b": "car"
+     },
+     {
+      "k": "compare",
+      "a": 6,
+      "b": 10
+     },
+     {
+      "k": "cube",
+      "towers": [
+       6,
+       10
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Match the 2 rows.",
+    "ask": "Which group has fewer?",
+    "right": "the stars: 6 is fewer than 10",
+    "mistake": "Picks the cars: that is more."
+   },
+   "steps": {
+    "goal": "We find: the group with fewer.",
+    "steps": [
+     "Match 1 to 1.",
+     "Which has some left over? That is more.",
+     "So the stars have fewer."
+    ],
+    "why": "Fewer means not as many.",
+    "say": [
+     "10 is more than 6.",
+     "6 is fewer than 10."
+    ],
+    "answer": "The stars have fewer. 6 is fewer than 10.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        32.0,
+        64,
+        32.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        100.0,
+        64,
+        100.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        168.0,
+        64,
+        168.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        236.0,
+        64,
+        236.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        304.0,
+        64,
+        304.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        372.0,
+        64,
+        372.0,
+        88,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        32.0,
+        64,
+        32.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        100.0,
+        64,
+        100.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        168.0,
+        64,
+        168.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        236.0,
+        64,
+        236.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        304.0,
+        64,
+        304.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        372.0,
+        64,
+        372.0,
+        88,
+        "o"
+       ],
+       [
+        "ring",
+        408.0,
+        88,
+        268,
+        64
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        32.0,
+        64,
+        32.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        100.0,
+        64,
+        100.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        168.0,
+        64,
+        168.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        236.0,
+        64,
+        236.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        304.0,
+        64,
+        304.0,
+        88,
+        "o"
+       ],
+       [
+        "line",
+        372.0,
+        64,
+        372.0,
+        88,
+        "o"
+       ],
+       [
+        "ring",
+        0,
+        0,
+        404,
+        64,
+        "b"
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "ring",
+     0,
+     0,
+     404,
+     64,
+     "r"
+    ]
+   ],
+   "materials": "16 counters"
+  },
+  "exit-0": {
+   "item": "dict(OLD, prompt=\"1. Circle the group with more. 2. Draw an X on the group with fewer.\", svg=rows_match(8, 7, \"strawberry\", \"cookie\", s=60, gap=14), work=\"\", a=\"circle: the 8 strawberries (more); X: the 7 cookies (fewer)\")",
+   "g": {
+    "intro": "In this problem we find more and fewer.",
+    "teach": "The group with some left over has more. The other group has fewer.",
+    "how": [
+     "Match 1 to 1.",
+     "1 strawberry is left over. The strawberries have more: circle.",
+     "The cookies have fewer: X."
+    ],
+    "say": "Left over has *more*. | 7 is [fewer] / than 8.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Mixing up more and fewer. Note it; do not correct during the exit ticket.",
+    "concrete": [
+     "Make a row of 8 counters and a row of 7 under it.",
+     "Match them 1 to 1.",
+     "Look for the ones left over."
+    ],
+    "visual": [
+     "Draw a line for each match.",
+     "Point to the row with fewer."
+    ],
+    "words": "Which has some left over? Which does not?",
+    "best": [
+     {
+      "k": "matchline",
+      "a": 8,
+      "b": 7,
+      "kind_a": "strawberry",
+      "kind_b": "cookie"
+     },
+     {
+      "k": "compare",
+      "a": 8,
+      "b": 7
+     },
+     {
+      "k": "cube",
+      "towers": [
+       8,
+       7
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Match the 2 rows.",
+    "ask": "Which group has more? Which has fewer?",
+    "right": "More: the 8 strawberries. Fewer: the 7 cookies.",
+    "mistake": "Circles the cookies: mixes up more and fewer."
+   },
+   "steps": {
+    "goal": "We find: more and fewer.",
+    "steps": [
+     "Match 1 to 1.",
+     "Which has 1 left over? That is more.",
+     "So circle the strawberries. X the cookies: fewer."
+    ],
+    "why": "Fewer means not as many.",
+    "say": [
+     "8 is more than 7.",
+     "7 is fewer than 8."
+    ],
+    "answer": "The strawberries have more: 8. The cookies have fewer: 7.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        34.0,
+        68,
+        34.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        108.0,
+        68,
+        108.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        182.0,
+        68,
+        182.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        256.0,
+        68,
+        256.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        330.0,
+        68,
+        330.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        404.0,
+        68,
+        404.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        478.0,
+        68,
+        478.0,
+        92,
+        "o"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        34.0,
+        68,
+        34.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        108.0,
+        68,
+        108.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        182.0,
+        68,
+        182.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        256.0,
+        68,
+        256.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        330.0,
+        68,
+        330.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        404.0,
+        68,
+        404.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        478.0,
+        68,
+        478.0,
+        92,
+        "o"
+       ],
+       [
+        "ring",
+        518.0,
+        0,
+        68,
+        68
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "line",
+        34.0,
+        68,
+        34.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        108.0,
+        68,
+        108.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        182.0,
+        68,
+        182.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        256.0,
+        68,
+        256.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        330.0,
+        68,
+        330.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        404.0,
+        68,
+        404.0,
+        92,
+        "o"
+       ],
+       [
+        "line",
+        478.0,
+        68,
+        478.0,
+        92,
+        "o"
+       ],
+       [
+        "ring",
+        0,
+        0,
+        586,
+        68,
+        "b"
+       ],
+       [
+        "x",
+        201.0,
+        94,
+        110,
+        64
+       ]
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "draw": [
+    [
+     "ring",
+     0,
+     0,
+     586,
+     68,
+     "r"
+    ],
+    [
+     "x",
+     201.0,
+     94,
+     110,
+     64
+    ]
+   ],
+   "materials": "15 counters",
+   "line": "Matches the 2 groups and shows more and fewer. Note who mixes up the 2 words."
+  }
+ }
+}

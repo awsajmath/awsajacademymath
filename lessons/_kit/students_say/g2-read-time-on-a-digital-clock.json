@@ -31,6 +31,7 @@
   "870f781d7b": "Each number is / *5 more minutes*. / 20 minutes: long hand on [4]. | Long hand on [4]. / Short hand between [8 and 9].",
   "496041cc6e": "Half past is / *30 minutes past*. | Half past 11 / is [11:30].",
   "429c3426df": "The *minutes* must be less than 60. | [3]:[57] [5]:[37] / [7]:[35] [7]:[53]",
-  "8caa30e9f5": "Count in 5s to the 4. | [3]:[20]"
+  "8caa30e9f5": "Count in 5s to the 4. | [3]:[20]",
+  "2ed4d8533d": "Clock A: the hour is [9]. / The minutes are [45]. | Clock B is *6:20*. / Long hand on [4]. / Short hand past [6]."
  }
 }

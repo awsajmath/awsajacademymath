@@ -93,11 +93,11 @@
   },
   {
    "n": 11,
-   "say": "Multiply the ones, then the tens, then add.",
-   "ask": "What is 22 × 4?",
+   "say": "Break apart 22 with your partner. Then multiply each part.",
+   "ask": "What are the 2 parts of 22?",
    "look_for": {
     "right": "8; 80; 88",
-    "mistake": "Writes 16: adds 8 + 8 and forgets the second 8 is 8 tens."
+    "mistake": "Writes 8 for 4 × 20: forgets the 2 is 2 tens."
    }
   },
   {

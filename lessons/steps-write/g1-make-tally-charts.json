@@ -619,31 +619,24 @@
   "fill": ["6"]
  },
  "exit-0": {
-  "asks": {"n": 4, "1": "How many gates do we need for 14?"},
-  "goal": "We find: how to draw tally marks for 14.",
+  "asks": {"n": 5, "1": "What mark do we draw at 5?"},
+  "goal": "We find: how many squares and how many circles there are.",
   "steps": [
-   "1 gate is 5 marks: 4 marks and 1 across.",
-   "Count in 5s: 5, 10. Draw 2 gates.",
-   "Count on from 10 to 14. Draw 1 mark for each number.",
-   "So 2 gates and 4 single marks show 14."
+   "Cross out a square. Draw 1 mark in its row.",
+   "At 5, draw the mark across. That is 1 gate.",
+   "Go on to the last square: 1 gate and 4 marks. That is 9.",
+   "Do the circles: 1 gate and 1 mark. That is 6.",
+   "So the totals are: square 9, circle 6."
   ],
-  "why": "A gate is a group of 5. 5, 10, then 11, 12, 13, 14.",
+  "why": "1 mark is 1 shape. We cross out each shape, so we count it only 1 time.",
   "say": [
-   "A gate is 5.",
-   "5, 10.",
-   "11, 12, 13, 14."
+   "1 mark for each shape.",
+   "The 5th mark goes across.",
+   "Square 9, circle 6."
   ],
-  "answer": "2 gates and 4 single marks show 14.",
-  "keep": [[{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"]]}, {"k": "gk", "p": [["eq", "1 gate = 5", 38]]}], [{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "k"]]}, {"k": "gk", "p": [["eq", "5, 10", 38]]}], [{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "k"], ["path", "M250 28V92", "k"], ["path", "M263 28V92", "k"], ["path", "M276 28V92", "k"], ["path", "M289 28V92", "k"]]}, {"k": "gk", "p": [["eq", "5, 10, 11, 12, 13, ?", 38]]}], [{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "k"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "k"], ["path", "M250 28V92", "k"], ["path", "M263 28V92", "k"], ["path", "M276 28V92", "k"], ["path", "M289 28V92", "k"]]}, {"k": "gk", "p": [["eq", "5 + 5 + 4 = {b:14}", 38]]}]],
-  "pic": {"fp": "j3ah9o", "make": [
-    ["Take 14 cubes.", {"k": "arr", "r": 1, "c": 14, "as": "cube"}],
-    ["Make groups of 5. How many cubes are left over?", {"k": "grp", "n": 2, "each": 5, "as": "cube", "left": 4}],
-    ["1 group of 5 is 1 gate. 1 cube left is 1 mark.", [{"k": "grp", "n": 2, "each": 5, "as": "cube", "left": 4, "names": ["1 gate", "1 gate"]}, {"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "r"], ["path", "M160 28V92", "k"]], "h": 130}]]], "see": [
-    ["We need 14 marks. Draw 4 marks first.", {"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"]], "crop": [0, 0, 428, 156]}],
-    ["Draw mark 5 across. 1 gate is 5.", {"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "r"], ["t", 70, 136, "5", "r", 32]], "crop": [0, 0, 428, 156]}],
-    ["Draw 1 more gate. Count in 5s: 5, ?", {"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "r"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "r"], ["t", 70, 136, "5", "r", 32], ["t", 170, 136, "?", "b", 32]], "crop": [0, 0, 428, 156]}],
-    ["That is 10. Another gate is too many. Count on: 11, ?", {"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "r"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "r"], ["path", "M250 28V92", "k"], ["t", 70, 136, "5", "r", 32], ["t", 170, 136, "10", "r", 32], ["t", 250, 136, "11", "k", 32], ["t", 300, 136, "?", "b", 32]], "crop": [0, 0, 428, 156]}],
-    ["So draw 1 mark for each number. Stop at 14.", [{"k": "own", "marks": [["path", "M50 28V92", "k"], ["path", "M63 28V92", "k"], ["path", "M76 28V92", "k"], ["path", "M89 28V92", "k"], ["path", "M40 82L100 38", "r"], ["path", "M150 28V92", "k"], ["path", "M163 28V92", "k"], ["path", "M176 28V92", "k"], ["path", "M189 28V92", "k"], ["path", "M140 82L200 38", "r"], ["path", "M250 28V92", "k"]], "crop": [0, 0, 428, 118]}, {"k": "gk", "p": [["trk", ["5", "10", "11", "?", "?", "14"], {"now": [3, 4]}]]}]]]}
+  "answer": "Square 9, circle 6.",
+  "keep": [{"k": "own", "marks": [["x", 124, 8, 44, 44], ["line", 172, 207, 172, 237, "r"]]}, {"k": "own", "marks": [["x", 124, 8, 44, 44], ["x", 298, 8, 44, 44], ["x", 356, 8, 44, 44], ["x", 414, 8, 44, 44], ["x", 8, 66, 44, 44], ["line", 172, 207, 172, 237, "r"], ["line", 184, 207, 184, 237, "r"], ["line", 196, 207, 196, 237, "r"], ["line", 208, 207, 208, 237, "r"], ["line", 162, 231, 218, 213, "r"]]}, {"k": "own", "marks": [["x", 124, 8, 44, 44], ["x", 298, 8, 44, 44], ["x", 356, 8, 44, 44], ["x", 414, 8, 44, 44], ["x", 8, 66, 44, 44], ["x", 124, 66, 44, 44], ["x", 182, 66, 44, 44], ["x", 240, 66, 44, 44], ["x", 356, 66, 44, 44], ["line", 172, 207, 172, 237, "r"], ["line", 184, 207, 184, 237, "r"], ["line", 196, 207, 196, 237, "r"], ["line", 208, 207, 208, 237, "r"], ["line", 162, 231, 218, 213, "r"], ["line", 236, 207, 236, 237, "r"], ["line", 248, 207, 248, 237, "r"], ["line", 260, 207, 260, 237, "r"], ["line", 272, 207, 272, 237, "r"], ["t", 407, 222, "9", "r", 30]]}, {"k": "own", "marks": [["x", 124, 8, 44, 44], ["x", 298, 8, 44, 44], ["x", 356, 8, 44, 44], ["x", 414, 8, 44, 44], ["x", 8, 66, 44, 44], ["x", 124, 66, 44, 44], ["x", 182, 66, 44, 44], ["x", 240, 66, 44, 44], ["x", 356, 66, 44, 44], ["x", 8, 8, 44, 44], ["x", 66, 8, 44, 44], ["x", 182, 8, 44, 44], ["x", 240, 8, 44, 44], ["x", 66, 66, 44, 44], ["x", 298, 66, 44, 44], ["line", 172, 207, 172, 237, "r"], ["line", 184, 207, 184, 237, "r"], ["line", 196, 207, 196, 237, "r"], ["line", 208, 207, 208, 237, "r"], ["line", 162, 231, 218, 213, "r"], ["line", 236, 207, 236, 237, "r"], ["line", 248, 207, 248, 237, "r"], ["line", 260, 207, 260, 237, "r"], ["line", 272, 207, 272, 237, "r"], ["t", 407, 222, "9", "r", 30], ["line", 172, 259, 172, 289, "r"], ["line", 184, 259, 184, 289, "r"], ["line", 196, 259, 196, 289, "r"], ["line", 208, 259, 208, 289, "r"], ["line", 162, 283, 218, 265, "r"], ["line", 236, 259, 236, 289, "r"], ["t", 407, 274, "6", "r", 30]]}, {"k": "own", "marks": [["line", 172, 207, 172, 237, "r"], ["line", 184, 207, 184, 237, "r"], ["line", 196, 207, 196, 237, "r"], ["line", 208, 207, 208, 237, "r"], ["line", 162, 231, 218, 213, "r"], ["line", 236, 207, 236, 237, "r"], ["line", 248, 207, 248, 237, "r"], ["line", 260, 207, 260, 237, "r"], ["line", 272, 207, 272, 237, "r"], ["t", 407, 222, "9", "r", 30], ["line", 172, 259, 172, 289, "r"], ["line", 184, 259, 184, 289, "r"], ["line", 196, 259, 196, 289, "r"], ["line", 208, 259, 208, 289, "r"], ["line", 162, 283, 218, 265, "r"], ["line", 236, 259, 236, 289, "r"], ["t", 407, 274, "6", "r", 30], ["ring", 384, 203, 46, 40, "b"], ["ring", 384, 255, 46, 40, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "How do we show 7 with a gate and more marks?"},

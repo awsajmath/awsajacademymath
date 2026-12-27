@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "547 is close to 550 and 22 is close to 20.",
-   "ask": "Is 327 a sensible answer?",
+   "say": "First I estimate. Then I work it out and compare.",
+   "ask": "Which hundred is 192 closer to?",
    "look_for": {
-    "right": "No: 550 − 20 = 530, far from 327. Exact: 525",
-    "mistake": "Says yes: does not see Reem took away 220, not 22."
+    "right": "600 − 200 = 400 · Exact: 415",
+    "mistake": "Writes 600 − 100 = 500: looks only at the 1 in 192."
    }
   },
   {
@@ -166,9 +166,9 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "What is the estimate for 806 − 291?",
+   "ask": "What is your estimate? Is the exact answer close to it?",
    "look_for": {
-    "right": "800 − 300 = 500",
+    "right": "800 − 300 = 500 · Exact: 515",
     "mistake": "Writes 800 − 200 = 600: rounds 291 down to 200."
    }
   },

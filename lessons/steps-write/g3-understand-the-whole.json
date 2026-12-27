@@ -1,20 +1,27 @@
 {
  "exit-0": {
-  "asks": {"n": 4, "2": "Each part is how many of the 5 parts?"},
-  "goal": "We find: what fraction each part is.",
+  "asks": {"n": 4, "2": "How many parts are white?"},
+  "goal": "We find: how many equal parts make 1 whole, and how much more to shade.",
   "steps": [
-   "The whole is split into 5 equal parts.",
-   "The denominator is the number of equal parts: 5.",
-   "Each part is 1 of the 5 parts, so the numerator is 1.",
-   "So each part is 1/5 (one fifth)."
+   "Count all the equal parts: 9. 9 ninths make 1 whole.",
+   "Count the shaded parts: 2. This is 2/9.",
+   "Count the white parts: 7. This is 7/9.",
+   "So shade 7/9 more. 2/9 + 7/9 = 1."
   ],
-  "why": "The whole has 5 equal parts and each part is 1 of them, so it is 1/5.",
+  "why": "The shaded part and the white part make the whole bar.",
   "say": [
-   "5 equal parts make 1 whole.",
-   "Each part is 1/5."
+   "9 equal parts make 1 whole.",
+   "2 and 7 make 9.",
+   "Shade 7 ninths more."
   ],
-  "answer": "Each part is 1/5.",
-  "keep": [{"k": "bar", "rows": [{"n": [5, 1, "", "b"], "shade": 0, "top": "1 whole"}]}, [{"k": "bar", "rows": [{"n": [5, 1, ["1", "2", "3", "4", "5"], "b"], "shade": 0}]}, {"k": "tab", "rows": [["numerator", "?"], ["denominator", "5"]], "first": true}], [{"k": "bar", "rows": [{"n": [5, 1, ["1", "", "", "", ""], "b"], "shade": 1}]}, {"k": "tab", "rows": [["numerator", "1"], ["denominator", "5"]], "first": true}], {"k": "bar", "rows": [{"n": [5, 1, "1/5", "b"], "top": "1 whole"}]}]
+  "answer": "9 equal parts. Shade 7/9 more.",
+  "boxes": [
+   "9",
+   "7",
+   "9"
+  ],
+  "keep": [{"k": "bar", "rows": [{"n": [9, 1, ["1", "2", "3", "4", "5", "6", "7", "8", "9"], "b"], "shade": 0, "top": "1 whole"}]}, {"k": "bar", "rows": [{"n": [9, 1, "", "b"], "shade": 2, "under": [[0, 1, "2/9"]]}]}, {"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "1", "g"], [1, "2", "g"], [1, "3", "g"], [1, "4", "g"], [1, "5", "g"], [1, "6", "g"], [1, "7", "g"]], "under": [[0, 1, "2/9"], [2, 8, "7/9"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]], "top": "1 whole", "under": [[0, 1, "2/9"], [2, 8, "7/9"]]}]}, {"k": "eq", "rows": ["2/9 + 7/9 = 1"]}]],
+  "pic": {"first": true, "see": []}
  },
  "exit-1": {
   "boxes": ["4", "10"],

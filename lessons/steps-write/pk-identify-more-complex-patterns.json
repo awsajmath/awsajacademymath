@@ -149,7 +149,7 @@
   }
  },
  "ido-0": {
-  "asks": {"n": 3, "2": "Which actions come again and again?"},
+  "asks": {"n": 3, "1": "How do we find the repeat?"},
   "goal": "We find: the part that repeats.",
   "steps": [
    "Say each card. Do it.",
@@ -274,29 +274,20 @@
   }
  },
  "exit-0": {
-  "asks": {"n": 3, "1": "How do we find the repeat?"},
   "goal": "We find: the part that repeats.",
   "steps": [
    "Say each card. Do it.",
    "Find where it starts again.",
-   "So clap, clap, stamp repeats. Circle it."
+   "So jump, clap, clap repeats. Circle it."
   ],
-  "why": "The part clap, clap, stamp comes again and again.",
+  "why": "The part jump, clap, clap comes again and again.",
   "say": [
-   "Clap, clap, stamp.",
+   "Jump, clap, clap.",
    "Then it starts again."
   ],
-  "answer": "The part that repeats is clap, clap, stamp.",
-  "pic": {
-   "fp": "u6uwq",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 606, 116]},
-    {"k": "own", "crop": [-8, -8, 606, 116], "marks": [["ring", 294, 0, 302, 100]]},
-    {"k": "own", "crop": [-8, -8, 606, 116], "marks": [["path", "M12 -4h270a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-270a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "The part that repeats is jump, clap, clap.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 297, 1, 98, 98]]}, {"k": "own", "marks": [["ring", 0, 0, 294, 100, "b"]]}],
+  "pic": {"first": true, "see": []}
  },
  "wedo-3": {
   "goal": "We find: the part that repeats.",

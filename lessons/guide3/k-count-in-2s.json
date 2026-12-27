@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "What numbers do you say?",
+   "ask": "What numbers are missing on each track?",
    "look_for": {
-    "right": "1: 12, 14, 18 · 2: 16, 14",
-    "mistake": "Writes 12, 13: goes on in 1s, not 2s."
+    "right": "1: 12, 14, 18 · 2: 20, 18",
+    "mistake": "Writes 21 after 22: counts back 1, not 2."
    }
   },
   {

@@ -87,22 +87,24 @@
   "answer": "9,743 ÷ 6 = 1,623 r 5."
  },
  "wedo-3": {
-  "goal": "We find: how many vans are needed for 254 students.",
+  "goal": "We find: how many full boxes, and how many dates are left.",
   "steps": [
-   "Write 254 under the bar and 8 in front.",
-   "Hundreds: 2 is less than 8. Leave its box empty. Start with 25.",
-   "Tens: 25 ÷ 8 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
-   "Ones: 14 ÷ 8 = 1 r 6. Write 1 above. 6 is left: write r 6.",
-   "Do the students left over need a van? Yes. Add 1 more van.",
-   "So 254 ÷ 8 = 31 r 6. 32 vans are needed."
+   "Write 2,546 under the division bar and 8 in front.",
+   "Thousands: 2 is less than 8. Start with 25 hundreds.",
+   "Hundreds: 25 ÷ 8 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Tens: 14 ÷ 8 = 1 r 6. Write 1 above. Exchange: 6 small before the next digit.",
+   "Ones: 66 ÷ 8 = 8 r 2. Write 8 above. 2 is left: write r 2.",
+   "So 2,546 ÷ 8 = 318 r 2. 318 boxes are full. 2 dates are left."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "why": "The remainder is what is left after making groups of 8.",
   "say": [
    "Divide each place from the left.",
    "Write what is left small.",
-   "32 vans are needed."
+   "318 full boxes, 2 dates left."
   ],
-  "answer": "254 ÷ 8 = 31 r 6. 32 vans are needed."
+  "answer": "2,546 ÷ 8 = 318 r 2. 318 full boxes, 2 dates left.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "own", "marks": [["ring", 6, 86, 48, 48, "b"]]}, {"k": "own", "marks": [["ring", 58, 86, 100, 48, "b"]]}, {"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19]]}, {"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19], ["t", 186, 58, "1", "r", 32], ["t", 219, 102, "6", "b", 19]]}, {"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19], ["t", 186, 58, "1", "r", 32], ["t", 219, 102, "6", "b", 19], ["t", 238, 58, "8", "r", 32], ["t", 342, 58, "2", "r", 32]]}, [{"k": "own", "marks": [["t", 134, 58, "3", "r", 32], ["t", 167, 102, "1", "b", 19], ["t", 186, 58, "1", "r", 32], ["t", 219, 102, "6", "b", 19], ["t", 238, 58, "8", "r", 32], ["t", 342, 58, "2", "r", 32]]}, {"k": "eq", "rows": ["318 full boxes, 2 dates left"], "size": 30}]]
  },
  "youdo-0": {
   "goal": "We find: 27 ÷ 4 = ? r ?",

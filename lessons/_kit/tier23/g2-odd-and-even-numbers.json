@@ -27,6 +27,7 @@
   "ba794f8c86": "Prerequisite first: double 9 is 18. Say: 9 + 9 = 18.",
   "9667e395f1": "Choice of 2: show 2 rows of 9 and 2 rows with 1 sticking out. Ask, which end is flat?",
   "90d0cf1be9": "Give the first number. The student finds the rest, then tries a different first number.",
-  "0bef65c315": "Give the first number. The student finds the rest, then tries a different first number."
+  "0bef65c315": "Give the first number. The student finds the rest, then tries a different first number.",
+  "1456e4b301": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

@@ -1,0 +1,476 @@
+{
+ "id": "G2_Interpret_pictograms",
+ "module": "g2_interpret_pictograms",
+ "gap": "The goal says compare and find totals. The I Do and the Exit only read 1 row.",
+ "new": {
+  "ido-1": {
+   "item": "dict(OLD, multistep=False, prompt=\"1. How many more on Tuesday than on Thursday? 2. How many on the 2 days in all?\", work=fr(\"1. {B} more\") + fr(\"2. {B} in all\"), a=\"5 more · 35 in all\")",
+   "g": {
+    "intro": "In this problem we read 2 rows. Then we compare them and add them.",
+    "teach": "Half a star is half of 10: 5. How many more: subtract. How many in all: add.",
+    "how": [
+     "Tuesday: 2 stars is 20.",
+     "Thursday: 1 star and half a star is 10 + 5 = 15.",
+     "How many more? 20 − 15 = 5.",
+     "How many in all? 20 + 15 = 35."
+    ],
+    "say": "*Half* a star is 5. / Tuesday 20, Thursday 15. | 20 − 15 = [5] more. / 20 + 15 = [35] in all.",
+    "tier": "Prerequisite first: half of 10 is 5. Then read 1 row only: Thursday, 10 + 5.",
+    "watch": "Writing 11 for Thursday. Response: “What is half of 10?”",
+    "concrete": [
+     "Tuesday: put 2 ten rods.",
+     "Thursday: put 1 ten rod and 5 cubes.",
+     "Put them side by side: 5 more.",
+     "Put them together: 35."
+    ],
+    "visual": [
+     "Write 20 next to Tuesday and 15 next to Thursday.",
+     "Draw 2 bars: 20 and 15. Mark the gap."
+    ],
+    "words": "How many more: subtract. In all: add.",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday"
+      ],
+      "vals": [
+       30,
+       20,
+       40,
+       15,
+       25
+      ],
+      "key": 10,
+      "unit": "ice creams",
+      "icon": "star"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Tuesday",
+        "value": 20
+       },
+       {
+        "label": "Thursday",
+        "value": 15
+       }
+      ],
+      "diff": "?",
+      "unit": "ice creams"
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       20,
+       15
+      ],
+      "answer": 35
+     }
+    ]
+   },
+   "g3": {
+    "say": "First I read each row. Then I compare and add.",
+    "ask": "What is half a star worth?",
+    "right": "5 more; 35 in all",
+    "mistake": "Reads Thursday as 11: counts half a star as 1."
+   },
+   "steps": {
+    "goal": "We find: how many more, and how many in all.",
+    "steps": [
+     "Read the key: 1 star = 10. Tuesday has 2 stars: 20.",
+     "Half a star is half of 10: 5. Thursday is 10 + 5 = 15.",
+     "How many more? Subtract: 20 − 15 = 5.",
+     "How many in all? Add: 20 + 15 = 35.",
+     "So 5 more were sold on Tuesday, and 35 were sold in all."
+    ],
+    "why": "How many more is the difference. In all is both rows together.",
+    "say": [
+     "Tuesday 20, Thursday 15.",
+     "20 − 15 = 5 more.",
+     "20 + 15 = 35 in all."
+    ],
+    "answer": "5 more. 35 in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        62,
+        4,
+        335,
+        50,
+        "r"
+       ],
+       [
+        "ring",
+        4,
+        188,
+        391,
+        58,
+        "r"
+       ],
+       [
+        "t",
+        330,
+        226,
+        "20",
+        "r",
+        28
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        4,
+        188,
+        391,
+        58,
+        "r"
+       ],
+       [
+        "ring",
+        4,
+        308,
+        391,
+        58,
+        "r"
+       ],
+       [
+        "t",
+        330,
+        226,
+        "20",
+        "r",
+        28
+       ],
+       [
+        "t",
+        330,
+        346,
+        "15",
+        "r",
+        28
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Tuesday",
+         "parts": [
+          [
+           20,
+           "20",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "Thursday",
+         "parts": [
+          [
+           15,
+           "15",
+           "g"
+          ],
+          [
+           5,
+           "?",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 − 15 = 5"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           20,
+           "20",
+           "b"
+          ],
+          [
+           15,
+           "15",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 + 15 = 35"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "20 − 15 = 5 more",
+       "20 + 15 = 35 in all"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "5",
+     "35"
+    ]
+   }
+  },
+  "exit-0": {
+   "item": "dict(OLD, multistep=False, prompt=\"1. How many more shells has Omar than Mona? 2. How many shells have Ali and Mona in all?\", svg=pictogram([\"Ali\", \"Mona\", \"Omar\"], [3.5, 2, 4.5], sym=\"circle\", key=\"10 shells\", head=(\"Name\", \"Shells\"), slots=5), work=fr(\"1. {B} more\") + fr(\"2. {B} in all\"), a=\"25 more · 55 in all\")",
+   "g": {
+    "intro": "In this problem we compare 2 rows and find a total.",
+    "teach": "1 circle is 10. Half a circle is 5. How many more: subtract. In all: add.",
+    "how": [
+     "Read the rows: Ali 35, Mona 20, Omar 45.",
+     "45 − 20 = 25 more.",
+     "35 + 20 = 55 in all."
+    ],
+    "say": "1 circle is 10. / *Half* a circle is 5. | 45 − 20 = [25] more. / 35 + 20 = [55] in all.",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Writing 2 and a half (counts circles). Note it.",
+    "concrete": [
+     "Put a ten rod on each circle and 5 cubes on each half.",
+     "Put Omar and Mona side by side. Count the extra.",
+     "Put Ali and Mona together. Count all."
+    ],
+    "visual": [
+     "Write the number at the end of each row.",
+     "Ring the extra circles in the Omar row.",
+     "Add the Ali and Mona rows."
+    ],
+    "words": "Read the key first. How many more: subtract. In all: add.",
+    "best": [
+     {
+      "k": "pictogram",
+      "mode": "picture",
+      "cats": [
+       "Ali",
+       "Mona",
+       "Omar"
+      ],
+      "vals": [
+       35,
+       20,
+       45
+      ],
+      "key": 10,
+      "unit": "shells",
+      "icon": "circle"
+     },
+     {
+      "k": "barmodel",
+      "mode": "compare",
+      "bars": [
+       {
+        "label": "Omar",
+        "value": 45
+       },
+       {
+        "label": "Mona",
+        "value": 20
+       }
+      ],
+      "diff": "?",
+      "unit": "shells"
+     },
+     {
+      "k": "partwhole",
+      "whole": "?",
+      "parts": [
+       35,
+       20
+      ],
+      "answer": 55
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "What is half a circle worth?",
+    "right": "1: 25 more · 2: 55 in all",
+    "mistake": "Writes 2 and a half more: counts circles, not shells."
+   },
+   "steps": {
+    "goal": "We find: how many more shells, and how many in all.",
+    "steps": [
+     "Read the key: 1 circle = 10 shells. Half a circle is 5.",
+     "Read each row: Ali 35, Mona 20, Omar 45.",
+     "How many more? Subtract: 45 − 20 = 25.",
+     "How many in all? Add: 35 + 20 = 55.",
+     "So Omar has 25 more. Ali and Mona have 55 in all."
+    ],
+    "why": "Each circle is 10, so we count in 10s, then add 5 for a half.",
+    "say": [
+     "1 circle is 10.",
+     "45 − 20 = 25 more.",
+     "35 + 20 = 55 in all."
+    ],
+    "answer": "1. 25 more. 2. 55 in all.",
+    "keep": [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        125,
+        3,
+        276,
+        54,
+        "r"
+       ]
+      ]
+     },
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        381,
+        158,
+        "35",
+        "r",
+        24
+       ],
+       [
+        "t",
+        381,
+        218,
+        "20",
+        "r",
+        24
+       ],
+       [
+        "t",
+        381,
+        278,
+        "45",
+        "r",
+        24
+       ]
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Omar",
+         "parts": [
+          [
+           45,
+           "45",
+           "b"
+          ]
+         ]
+        },
+        {
+         "lab": "Mona",
+         "parts": [
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           25,
+           "?",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "45 − 20 = 25"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           35,
+           "35",
+           "b"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "35 + 20 = 55"
+       ]
+      }
+     ],
+     {
+      "k": "eq",
+      "rows": [
+       "45 − 20 = 25 more",
+       "35 + 20 = 55 in all"
+      ]
+     }
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    },
+    "boxes": [
+     "25",
+     "55"
+    ]
+   },
+   "line": "Reads the key, compares and adds: 25 more, 55 in all.",
+   "materials": "11 ten rods, 10 cubes"
+  }
+ }
+}

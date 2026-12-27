@@ -1,0 +1,157 @@
+{
+ "id": "G2_Divide_2digit_by_1digit_with_remainders",
+ "module": "g2_divide_2digit_by_1digit_with_remainders",
+ "gap": "Exit 2 asked 23 ÷ 5 again: students had worked it out in We Do 3 (4 r 3).",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"1. Can 19 ÷ 5 have a remainder of 5? Circle Yes or No. 2. Find 19 ÷ 5.\", work=f'<p class=\"frame\">{pick(\"Yes\", \"No\")}</p>' + AN(fr(\"19 ÷ 5 = {B} r {B}\"), \"3\", \"4\"), a=\"No. 5 makes 1 more group. 19 ÷ 5 = 3 r 4.\")",
+   "g": {
+    "intro": "In this problem we check a remainder. Then we divide.",
+    "teach": "A remainder of 5 makes 1 more group of 5. So the remainder is always less than 5.",
+    "how": [
+     "5 left makes 1 more group. Circle No.",
+     "Count in 5s: 5, 10, 15. That is 3 groups.",
+     "15 to 19 is 4 left: 3 r 4."
+    ],
+    "say": "5 left makes / *1 more group*. | The remainder is / less than 5. / 19 ÷ 5 = [3] r [4].",
+    "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "watch": "Circling Yes, or writing 2 r 9. Response: “Can you make 1 more group of 5?”",
+    "concrete": [
+     "Count out 19 counters.",
+     "Fill cups with 5 counters each. Count the full cups: 3.",
+     "Count the counters outside: 4. That is the remainder."
+    ],
+    "visual": [
+     "Draw 19 dots.",
+     "Circle groups of 5: 3 groups.",
+     "Count the dots outside: 4. 4 is less than 5."
+    ],
+    "words": "If 5 are left, I make 1 more group.",
+    "best": [
+     {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 5,
+      "total": 19,
+      "remainder": 4
+     },
+     {
+      "k": "sharemat",
+      "total": 19,
+      "each": 5,
+      "mode": "group",
+      "answer": 3
+     },
+     {
+      "k": "countingstick",
+      "step": 5,
+      "answer": 15
+     }
+    ]
+   },
+   "g3": {
+    "say": "Work alone, then check how you feel.",
+    "ask": "Can 5 be left when we make groups of 5?",
+    "right": "1: 6 r 2 · 2: No. 5 makes 1 more group. 19 ÷ 5 = 3 r 4.",
+    "mistake": "1: writes 6 with no remainder."
+   },
+   "steps": {
+    "goal": "We decide: can the remainder be 5? Then we find 19 ÷ 5.",
+    "steps": [
+     "Start with 19. Make groups of 5.",
+     "3 groups of 5 make 15. There are 4 left over.",
+     "5 left over would make 1 more group. So the remainder must be less than 5.",
+     "So circle No. 19 ÷ 5 = 3 r 4."
+    ],
+    "why": "When we divide by 5, we can have 0, 1, 2, 3 or 4 left over. 5 left over make a new group.",
+    "say": [
+     "Make groups of 5.",
+     "3 groups, 4 left over.",
+     "5 left over make 1 more group.",
+     "19 ÷ 5 = 3 r 4."
+    ],
+    "answer": "No. 19 ÷ 5 = 3 r 4.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          19,
+          "r"
+         ]
+        ],
+        {
+         "per": 10
+        }
+       ]
+      ]
+     },
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 5,
+      "left": 4
+     },
+     [
+      {
+       "k": "grp",
+       "n": 3,
+       "each": 5,
+       "left": 4
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 is less than 5"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "grp",
+       "n": 3,
+       "each": 5,
+       "left": 4
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "19 ÷ 5 = 3 r 4"
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "Yes",
+          [
+           "No",
+           "now"
+          ]
+         ],
+         {
+          "per": 4
+         }
+        ]
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "first": true,
+     "see": []
+    }
+   },
+   "line": "No. 19 ÷ 5 = 3 r 4. Shows: the remainder is less than the number we divide by.",
+   "materials": "26 counters, 6 cups",
+   "pick": [
+    1
+   ]
+  }
+ }
+}

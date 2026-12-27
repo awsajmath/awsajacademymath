@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "How many more means find the difference.",
-   "ask": "How many more chose apple than grapes?",
+   "say": "I check the scale first, every time.",
+   "ask": "What does the scale go up in?",
    "look_for": {
-    "right": "8 − 4 = 4 more",
-    "mistake": "Writes 12: adds 8 + 4, not finds the difference."
+    "right": "Goes up in 2s; 8 − 5 = 3 more",
+    "mistake": "Reads bus as 4: the bar stops halfway between 4 and 6."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many points did Ali get?",
+   "ask": "What does the scale go up in?",
    "look_for": {
-    "right": "6",
-    "mistake": "Writes 8 or 3: reads the bar for Saad or Talal."
+    "right": "2s; 11 points",
+    "mistake": "Writes 10: goes to a number on the scale, not halfway."
    }
   },
   {

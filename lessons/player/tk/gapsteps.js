@@ -1,0 +1,31 @@
+/* Show me steps for the first three tools that still had none (27 Dec, before the third audit). Asked last of all: only when every other plan gives
+   nothing, and only for a whole problem. The steps are data: AwsajGaps = { lesson: { mark: { tool: work } } }, one file for each grade
+   (tk/gaps/<grade>.js, made by lessons/_kit/gaps/build.js from the hand-written files beside it). mark = the problem's words and answer
+   (mark() below, the same as in extrawork.js), so a problem that changes loses its steps and never shows another problem's.
+   Problems of a lesson with the same words and answer (different pictures) are kept apart by their place: 'youdo-3@mark'.
+   work: a set-up of any kind of AwsajWork (cnt, bx, paper, bars, scene, face, jugs, strips, cards, lots, table ...). */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK, K = window.AwsajWork, SM = window.AwsajSM; if (!TK || !K || !SM || window.AwsajGapSteps) return;
+  const slug = (/\/lessons\/([^/]+)/.exec(location.pathname) || [])[1] || '', mark = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  const here = () => { const el = TK.slideEl(); if (!el) return null; const at = [...el.querySelectorAll('.answer, .ylist .a, .wansv')].map(x => TK.textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim();
+    const G = (window.AwsajGaps || {})[slug] || {}, m = mark((TK.textOf(el, false, true) + '|' + at).replace(/★/g, '').replace(/\s+/g, ' ').trim()); let q = ''; try { q = (window.AwsajPlayer.currentProblem() || {}).key || ''; } catch (e) { q = ''; }
+    return G[q + '@' + m] || G[m]; };
+  const inRow = k => { try { const el = document.querySelector('#guideBody > .gbest-top[data-best], #guide > .gbest-top[data-best]'); const L = JSON.parse(el.dataset.best), B = window.AwsajPlayer.bestParse; return L.some(b => b.k === k) || !!B && B(el, true).list.some(b => b.k === k); } catch (e) { return false; } };
+  const names = (def, k) => [...new Set([k, def.key, ...(def.aliases || [])])].filter(Boolean);      // one tool can go by several names (fraction bar, fraction circles)
+  // the name its steps are kept under: its own, or another name of the same tool that has no button of its own in the row (percent grid, decimal grid)
+  const pick = (G, def, k) => { const N = names(def, k), row = N.filter(inRow); return !row.length ? null : k && G[k] ? k : !k && row.find(n => G[n]) || N.find(n => G[n] && !row.includes(n)); };
+  function plan(ctx, P) {
+    if (ctx.part || !P || P.again) return null; let w = null; try { const G = here(); const k = G && pick(G, ctx.def, ctx.key); w = k && G[k]; } catch (e) { w = null; } const p = w && K.make(w); if (!p) return null;
+    // all: these steps work the whole problem, so tk.js does not cut it into parts
+    const d = SM.demo(ctx, { kind: 'x-' + w.do, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.work = w; S.dm = { wk: i }; }, mo: K.move(p, i) })) }); return d && Object.assign(d, { all: 1 });
+  }
+  // only the tools that have steps in this lesson are touched
+  const MINE = new Set(Object.values((window.AwsajGaps || {})[slug] || {}).flatMap(Object.keys));
+  [...new Set([...MINE].map(k => TK.defs[k]).filter(Boolean))].forEach(def => { if (!def._wk) { K.tool(def); def._wk = 1; } const d0 = def.demo; def.demo = function (ctx, P) { return (d0 ? d0.call(this, ctx, P) : null) || plan(ctx, P); };
+    // a button with no numbers of its own ({ k: 'partwhole' }) opens loaded all the same when its steps are here
+    const f0 = def.fromScreen; def.fromScreen = () => { const c = f0 ? f0.call(def) : null; if (c) return c; try { const G = here(); return G && pick(G, def) ? { gap: 1 } : null; } catch (e) { return null; } }; });
+  // a tool the teacher opened while this file was still on its way: it opens again on the problem, now with its steps
+  try { const G = here(); if (G) TK.live().forEach(c => { if (!c.dplan && !c.stp && c.opts.problem == null && !c.opts.store && pick(G, c.def, c.key)) c.load(); }); } catch (e) { /* it opens with its steps the next time */ }
+  window.AwsajGapSteps = { mark, here };
+})();

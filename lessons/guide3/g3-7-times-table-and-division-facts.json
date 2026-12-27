@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Find the missing number in each fact.",
-   "ask": "What times 9 makes 18?",
+   "say": "I do not know the missing number. I count in 7s and count my jumps.",
+   "ask": "How many 7s make 35?",
    "look_for": {
-    "right": "3; 2",
-    "mistake": "Writes 162 for 18 ÷ ___ = 9: multiplies 18 by 9."
+    "right": "5; 2",
+    "mistake": "Writes 28: takes 7 from 35."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Do the exit ticket on your own.",
-   "ask": "What times 7 makes 77?",
+   "ask": "How many 7s make 63?",
    "look_for": {
-    "right": "1: 42; 42; 6; 7 · 2: 11; 3",
-    "mistake": "Writes 192 for 24 ÷ ___ = 8: multiplies."
+    "right": "1: 42; 42; 6; 7 · 2: 11; 9",
+    "mistake": "Writes 56 for 63 ÷ ? = 7: takes 7 from 63."
    }
   },
   {

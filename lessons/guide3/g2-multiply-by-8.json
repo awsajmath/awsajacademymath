@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Find Rashid's packets first, then his seeds.",
-   "ask": "How many seeds does Rashid have?",
+   "say": "Read it two times. Find the groups.",
+   "ask": "How many packets? How many seeds in each?",
    "look_for": {
-    "right": "10 − 4 = 6 packets; 6 × 8 = 48 seeds",
-    "mistake": "Writes 80: finds Ali's seeds, not Rashid's 6 packets."
+    "right": "64 seeds; 8 × 8 = 64",
+    "mistake": "Writes 16: adds 8 + 8, not 8 groups of 8."
    }
   },
   {

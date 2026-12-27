@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Look at the hundredths digit.",
-   "ask": "Is 5.47 closer to 5.4 or 5.5?",
+   "say": "5.45 is exactly halfway. Halfway rounds up.",
+   "ask": "Which end does 5.45 go to?",
    "look_for": {
     "right": "5.5",
-    "mistake": "Writing 5.4: looks at the 4."
+    "mistake": "Writes 5.4: rounds the halfway 5 down, not up."
    }
   },
   {

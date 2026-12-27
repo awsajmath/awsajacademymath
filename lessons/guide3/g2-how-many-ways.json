@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Start at the first star and go as far as you can.",
-   "ask": "How many ways for 2 hats and 2 scarves?",
+   "say": "Keep 1 hat the same and change the scarf.",
+   "ask": "How many ways are there?",
    "look_for": {
-    "right": "2 × 2 = 4 ways",
-    "mistake": "Lists only 2 ways: matches each hat with just one scarf."
+    "right": "blue + green, blue + yellow, blue + purple. 6 ways (2 × 3 = 6).",
+    "mistake": "Writes 5 ways: does not match blue with all 3 scarves."
    }
   },
   {
@@ -177,26 +177,26 @@
    "say": "Let's check your You Do answers.",
    "ask": "Is Saad correct?",
    "look_for": {
-    "right": "1: 2 × 2 = 4 ways · 2: 3 × 2 = 6 ways · 3: 4 × 2 = 8 outfits · 4: No. 4 × 5 = 20 outfits. We multiply, we do not add. · 5: 3 shirts × 4 shorts = 12 outfits · 2 shirts × 6 shorts = 12 outfits · 4 shirts × 3 shorts = 12 outfits. Also 6 × 2, 1 × 12 and 12 × 1.",
+    "right": "1: blue + green, blue + yellow, blue + purple. 6 ways (2 × 3 = 6). · 2: 3 × 2 = 6 ways · 3: 4 × 2 = 8 outfits · 4: No. 4 × 5 = 20 outfits. We multiply, we do not add. · 5: 3 shirts × 4 shorts = 12 outfits · 2 shirts × 6 shorts = 12 outfits · 4 shirts × 3 shorts = 12 outfits. Also 6 × 2, 1 × 12 and 12 × 1.",
     "mistake": "Agreeing with Saad: adding, not multiplying."
    }
   },
   {
    "n": 21,
    "say": "Work alone, then check how you feel.",
-   "ask": "How many combinations for 6 hats and 2 scarves?",
+   "ask": "Which shorts go with the black shirt?",
    "look_for": {
-    "right": "1: 6 × 2 = 12 · 2: No. For every fruit there are 3 drinks: 5 × 3 = 15.",
-    "mistake": "Writes 6 + 2 = 8 for 1: adds instead of multiplying."
+    "right": "1: black with red, blue, green, gray; 8 ways · 2: No. For every fruit there are 3 drinks: 5 × 3 = 15.",
+    "mistake": "1: writes 6 ways: adds 2 + 4."
    }
   },
   {
    "n": 22,
-   "say": "Keep 1 hat the same and change the scarf.",
-   "ask": "How many ways are there?",
+   "say": "Start at the first star and go as far as you can.",
+   "ask": "How many ways for 2 hats and 2 scarves?",
    "look_for": {
-    "right": "blue + green, blue + yellow, blue + purple. 6 ways (2 × 3 = 6).",
-    "mistake": "Writes 5 ways: does not match blue with all 3 scarves."
+    "right": "2 × 2 = 4 ways",
+    "mistake": "Lists only 2 ways: matches each hat with just one scarf."
    }
   },
   {

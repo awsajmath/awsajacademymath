@@ -100,23 +100,22 @@
   "answer": "3,406 + 2,875 = 6,281."
  },
  "exit-0": {
-  "goal": "We find: 12.25 + 3.09.",
+  "goal": "We find: 12.25 + 3.09 and 8.47 − 2.9.",
   "steps": [
-   "Write 12.25 over 3.09. Line up the decimal points.",
-   "Hundredths: 5 + 9 = 14. Write 4. Exchange 10 hundredths for 1 tenth: write a small 1 under the tenths.",
-   "Tenths: 2 + 0 + the small 1 = 3.",
-   "Ones: 2 + 3 = 5.",
-   "Tens: only 12.25 has a digit. Write 1.",
-   "So 12.25 + 3.09 = 15.34."
+   "Add first. Line up the points. Hundredths: 5 + 9 = 14. Write 4. Exchange 10 hundredths for 1 tenth.",
+   "Tenths: 2 + 0 + 1 = 3. Ones: 2 + 3 = 5. Tens: 1. The sum is 15.34.",
+   "Now subtract. 2.9 is 2.90. Hundredths: 7 − 0 = 7.",
+   "Tenths: 4 is less than 9. Exchange 1 one for 10 tenths: 14 − 9 = 5.",
+   "So 7 − 2 = 5 ones. 12.25 + 3.09 = 15.34 and 8.47 − 2.9 = 5.57."
   ],
-  "why": "10 in one place make 1 of the next place. The total stays the same.",
+  "why": "10 of one place make 1 of the next place. The value stays the same. Check: 5.57 + 2.9 = 8.47.",
   "say": [
    "Points under points.",
-   "10 or more: I exchange.",
-   "12.25 + 3.09 = 15.34."
+   "10 hundredths make 1 tenth.",
+   "1 one makes 10 tenths."
   ],
-  "answer": "12.25 + 3.09 = 15.34.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "answer": "12.25 + 3.09 = 15.34 and 8.47 − 2.9 = 5.57.",
+  "keep": [{"k": "col", "op": "+", "rows": ["12.25", "3.09"], "ans": "??.?4", "heads": true, "hi": [-2], "carry": {"-1": "1"}}, {"k": "col", "op": "+", "rows": ["12.25", "3.09"], "ans": "15.34", "heads": true, "hi": [-1, 0, 1], "carry": {"-1": "1"}}, {"k": "col", "op": "−", "rows": ["8.47", "2.90"], "ans": "?.?7", "heads": true, "hi": [-2]}, {"k": "col", "op": "−", "rows": ["8.47", "2.90"], "ans": "?.57", "heads": true, "hi": [-1], "ex": {"0": "7", "-1": "14"}}, [{"k": "col", "op": "−", "rows": ["8.47", "2.90"], "ans": "5.57", "heads": true, "hi": [0], "ex": {"0": "7", "-1": "14"}}, {"k": "eq", "rows": ["12.25 + 3.09 = 15.34", "8.47 − 2.9 = 5.57"], "size": 30}]]
  },
  "ido-0": {
   "goal": "We find: 2.5 + 3.16.",
@@ -196,20 +195,21 @@
  "wedo-2": {
   "goal": "We find: how much water is left.",
   "steps": [
-   "Read the story two times.",
-   "Circle 1.5 and 0.65.",
-   "Draw a bar model. The whole is 1.5 L. Take away 0.65 L. The other part is what is left.",
-   "Write 1.5 − 0.65 in columns. Line up the decimal points. Write 0 in the empty place.",
-   "Take away in each column, from the hundredths. Exchange when you need to.",
-   "So 1.5 − 0.65 = 0.85. 0.85 L of water is left."
+   "Read the story two times. The whole is 1.55 L. Take away 0.9 L.",
+   "Write 1.55 over 0.90. Line up the decimal points. Hundredths: 5 − 0 = 5.",
+   "Tenths: 5 is less than 9. Exchange 1 one for 10 tenths: 15 − 9 = 6.",
+   "Ones: 0 − 0 = 0.",
+   "So 1.55 − 0.9 = 0.65. 0.65 L of water is left."
   ],
-  "why": "The bar shows the parts and the whole. The model tells us to take away.",
+  "why": "1 one makes 10 tenths. The value stays the same. Check: 0.65 + 0.9 = 1.55.",
   "say": [
    "There is less water now.",
    "Points under points.",
-   "1.5 − 0.65 = 0.85."
+   "1.55 − 0.9 = 0.65."
   ],
-  "answer": "1.5 − 0.65 = 0.85. 0.85 L of water is left."
+  "answer": "1.55 − 0.9 = 0.65. 0.65 L of water is left.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "bar", "rows": [{"parts": [[0.9, "0.9 L", "b"], [0.65, "?", "w"]], "top": "1.55 L"}]}, {"k": "col", "op": "−", "rows": ["1.55", "0.90"], "ans": "_._5", "heads": true, "hi": [-2]}, {"k": "col", "op": "−", "rows": ["1.55", "0.90"], "ans": "_.65", "heads": true, "hi": [-1], "ex": {"0": "0", "-1": "15"}}, {"k": "col", "op": "−", "rows": ["1.55", "0.90"], "ans": "0.65", "heads": true, "hi": [0], "ex": {"0": "0", "-1": "15"}}, [{"k": "col", "op": "−", "rows": ["1.55", "0.90"], "ans": "0.65", "heads": true, "ex": {"0": "0", "-1": "15"}}, {"k": "eq", "rows": ["0.65 L is left"]}]]
  },
  "youdo-0": {
   "goal": "We find: 12.35 + 4.12.",

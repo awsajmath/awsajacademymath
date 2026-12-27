@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "How many counters did you touch?",
+   "say": "Let's draw 1 counter for each star.",
+   "ask": "How many counters do you need?",
    "look_for": {
-    "right": "7",
-    "mistake": "Skips a counter, or counts one 2 times."
+    "right": "5 counters: the top row",
+    "mistake": "Draws 6: does not stop at 5 stars."
    }
   },
   {
@@ -159,26 +159,26 @@
    "say": "Mark your work with a colored pen.",
    "ask": "Which problems did you get right?",
    "look_for": {
-    "right": "1: 3 · 2: 7 · 3: 4 · 4: I need 6 counters. 4 for birds, 6 for cars, 9 for stars.",
+    "right": "1: 3 · 2: 5 counters: the top row · 3: 4 · 4: I need 6 counters. 4 for birds, 6 for cars, 9 for stars.",
     "mistake": "Writes 7 for 1: counts the empty spaces."
    }
   },
   {
    "n": 19,
    "say": "Show me what you learned today.",
-   "ask": "Where do the 7 counters go?",
+   "ask": "How many counters do you need?",
    "look_for": {
-    "right": "7 counters: 5 on top, 2 below",
-    "mistake": "Scatters the counters, not 5 on top first."
+    "right": "8 counters: 5 on top, 3 below",
+    "mistake": "Draws 10: fills every box."
    }
   },
   {
    "n": 20,
-   "say": "Let's draw 1 counter for each star.",
-   "ask": "How many counters do you need?",
+   "say": "Now try this one on your own.",
+   "ask": "How many counters did you touch?",
    "look_for": {
-    "right": "5 counters: the top row",
-    "mistake": "Draws 6: does not stop at 5 stars."
+    "right": "7",
+    "mistake": "Skips a counter, or counts one 2 times."
    }
   },
   {

@@ -201,22 +201,22 @@
   "answer": "The time is 4 o’clock."
  },
  "exit-0": {
-  "goal": "We find: 9 + 9 and double 9.",
+  "goal": "We find: double 9 and half of 20.",
   "steps": [
    "Double 9 means 9 and 9 more.",
-   "Draw 2 ten frames, one under the other. Draw 9 dots in each.",
-   "Count the top frame: 9. Count on in the bottom frame: 10, 11, 12, 13, 14, 15, 16, 17, 18.",
-   "So 9 + 9 = 18. Double 9 = 18."
+   "9 + 9 = 18. Double 9 is 18.",
+   "Half of 20 means share 20 into 2 equal parts.",
+   "So each part is 10. Half of 20 is 10."
   ],
-  "why": "Double 9 is 9 and the same 9 again.",
+  "why": "9 and 9 make 18. 10 and 10 make 20.",
   "say": [
-   "Double is the same again.",
-   "9 and 9 more.",
-   "Double 9 is 18."
+   "9 and 9 more: 18.",
+   "2 equal parts of 20.",
+   "Half of 20 is 10."
   ],
-  "answer": "9 + 9 = 18. Double 9 = 18.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["tf", 9, 0], ["t", "double 9: 9 and 9 more", "n", 26]]}, {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 9]]}, {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 9], ["eq", "9 + 9 = ?", 36]]}, {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 9], ["eq", "9 + 9 = {b:18}", 36]]}]
+  "answer": "Double 9 = 18. Half of 20 = 10.",
+  "keep": [{"k": "gk", "p": [["tf", 9, 0], ["t", "9 and 9 more", "n", 26]]}, {"k": "gk", "p": [["tf", 9, 0], ["tf", 0, 9], ["eq", "9 + 9 = {b:18}", 36]]}, {"k": "arr", "r": 2, "c": 10, "as": "dot"}, [{"k": "arr", "r": 2, "c": 10, "as": "dot", "rcuts": [1], "h": 160}, {"k": "gk", "p": [["eq", "Half of 20 = {b:10}", 36]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-3": {
   "goal": "We find: double 2 and double 20.",

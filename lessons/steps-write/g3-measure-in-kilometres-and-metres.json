@@ -80,22 +80,22 @@
   "answer": "3 km = 3,000 m."
  },
  "ido-1": {
-  "goal": "We decide: which distance is greater.",
+  "goal": "We find: 6 km 200 m in meters, and 6,020 m in km and m. Then we compare.",
   "steps": [
-   "1 km = 1,000 m, so 6 km = 6,000 m.",
-   "Add the 200 m: 6,000 + 200 = 6,200 m.",
-   "Compare 6,200 m and 6,020 m. The thousands are the same. Look at the hundreds.",
-   "So circle 6 km 200 m. 6,200 m is greater than 6,020 m."
+   "1 km = 1,000 m, so 6 km 200 m = 6,000 + 200 = 6,200 m.",
+   "6,020 m is 6,000 m and 20 m.",
+   "6,000 m = 6 km, so 6,020 m = 6 km 20 m.",
+   "So circle 6 km 200 m. 200 m is more than 20 m."
   ],
-  "why": "6,200 has 2 hundreds. 6,020 has 0 hundreds.",
+  "why": "Every 1,000 m makes 1 km. The meters that are left stay meters.",
   "say": [
-   "Change to meters.",
-   "6 km 200 m = 6,200 m.",
-   "6,200 is greater."
+   "The thousands are kilometers.",
+   "The rest is meters.",
+   "6 km 200 m is greater."
   ],
-  "answer": "6 km 200 m = 6,200 m. Circle 6 km 200 m.",
-  "keep": [[{"k": "bar", "rows": [{"parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [200, "", "g"]], "top": "6 km 200 m"}]}, {"k": "gk", "p": [["eq", "6 km = 6,000 m", 36]]}], {"k": "gk", "p": [["eq", "6,000 + 200 = 6,200", 36], ["eq", "6 km 200 m = {b:6,200} m", 36]]}, {"k": "pv", "cols": "Th H T O", "rows": [["Souq", "6,200"], ["Beach", "6,020"]], "same": true, "hl": ["H"]}, [{"k": "gk", "p": [["eq", "6,200 m > 6,020 m", 36]]}, {"k": "gk", "p": [["opt", [["6 km 200 m", "now"], "6,020 m"], {"per": 4}]]}]],
-  "pic": {"make": [["Build 6 km 200 m in meters: 6 thousands and 2 hundreds.", {"k": "pv", "cols": "Th H T O", "rows": [["6 km 200 m", "6,200"]], "same": true}], ["Build 6,020 m under it: 6 thousands and 2 tens.", {"k": "pv", "cols": "Th H T O", "rows": [["6 km 200 m", "6,200"], ["6,020 m", "6,020"]], "same": true}]], "see": [["Look at the 2 signs. The units are not the same.", {"k": "tab", "head": ["Souq", "Beach"], "rows": [["6 km 200 m", "6,020 m"]], "side": []}], ["Change 6 km 200 m to meters. 1 km is 1,000 m.", [{"k": "bar", "rows": [{"parts": [[1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [1000, "1,000", "b"], [200, "", "g"]], "top": "6 km 200 m = ? m"}]}]]]}
+  "answer": "6,200 m. 6,020 m = 6 km 20 m. Circle 6 km 200 m.",
+  "keep": [[{"k": "bar", "rows": [{"parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [200, "", "g"]], "top": "6 km 200 m"}]}, {"k": "eq", "rows": ["6,000 + 200 = 6,200 m"]}], [{"k": "bar", "rows": [{"parts": [[6000, "6,000 m", "b"], [600, "20 m", "g"]], "top": "6,020 m"}]}], [{"k": "bar", "rows": [{"parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [600, "20 m", "g"]], "top": "6,020 m"}]}, {"k": "eq", "rows": ["6,020 m = 6 km 20 m"]}], [{"k": "eq", "rows": ["6 km 200 m > 6 km 20 m"]}, {"k": "gk", "p": [["opt", [["6 km 200 m", "now"], "6,020 m"], {"per": 4}]]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-1": {
   "goal": "We find: 7 km 350 m = ? m and 2,500 m = ? km ? m.",
@@ -142,21 +142,23 @@
   "answer": "2 km 400 m = 2,400 m."
  },
  "exit-0": {
-  "asks": {"n": 3, "2": "10 parts of 100 m: how many meters is that?"},
-  "goal": "We find: 1 kilometer = ? meters.",
+  "asks": {"n": 4, "2": "How many kilometers are in 8,000 m?"},
+  "goal": "We find: 8,400 m = ? km ? m.",
   "steps": [
-   "Think of 1 km as 10 equal parts of 100 m.",
-   "Count the parts in 100s.",
-   "So 1 kilometer = 1,000 meters."
+   "1,000 m = 1 km. Look for the thousands.",
+   "8,400 is 8,000 and 400.",
+   "8,000 m = 8 km. 400 m are left.",
+   "So 8,400 m = 8 km 400 m."
   ],
-  "why": "Kilo means 1,000, so 1 km = 1,000 m.",
+  "why": "Every 1,000 m makes 1 km. The meters that are left stay meters.",
   "say": [
-   "1 kilometer = 1,000 meters.",
-   "Kilo means 1,000."
+   "The thousands are kilometers.",
+   "The rest is meters.",
+   "8 km 400 m."
   ],
-  "answer": "1 kilometer = 1,000 meters.",
-  "note": "The Exit key is empty; the answer is worked out from the guide.",
-  "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"], [100, "100", "b"]], "top": "1 km"}]}, {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": 1, "ask": [1000], "jumps": [[0, 100, ""], [100, 200, ""], [200, 300, ""], [300, 400, ""], [400, 500, ""], [500, 600, ""], [600, 700, ""], [700, 800, ""], [800, 900, ""], [900, 1000, ""]]}, [{"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": 1, "ring": [1000], "jumps": [[0, 100, ""], [100, 200, ""], [200, 300, ""], [300, 400, ""], [400, 500, ""], [500, 600, ""], [600, 700, ""], [700, 800, ""], [800, 900, ""], [900, 1000, ""]]}, {"k": "gk", "p": [["eq", "1 kilometer = {b:1,000} meters", 36]]}]]
+  "answer": "8,400 m = 8 km 400 m.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["8,400 m", "8,400"]], "hl": ["Th"]}, {"k": "bar", "rows": [{"parts": [[8000, "8,000 m", "b"], [1300, "400 m", "g"]], "top": "8,400 m"}]}, {"k": "bar", "rows": [{"parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1300, "400 m", "g"]], "top": "8,400 m"}]}, [{"k": "bar", "rows": [{"parts": [[1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1000, "1 km", "b"], [1300, "400 m", "g"]], "top": "8,400 m"}]}, {"k": "eq", "rows": ["8,400 m = 8 km 400 m"]}]],
+  "pic": {"first": true, "see": []}
  },
  "wedo-0": {
   "asks": {"n": 4, "2": "Which units are too small for a long road?"},

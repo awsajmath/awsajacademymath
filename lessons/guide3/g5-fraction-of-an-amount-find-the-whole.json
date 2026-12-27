@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then check how you feel.",
-   "ask": "If 1/3 is 20, what is the whole?",
+   "ask": "How many parts is 36? What is 1 part?",
    "look_for": {
-    "right": "60",
-    "mistake": "Writes about 7: divides 20 by 3, but 20 is one part."
+    "right": "One part is 12. The whole is 84.",
+    "mistake": "Writes 252: multiplies 36 by 7, but 36 is 3 parts, not 1."
    }
   },
   {

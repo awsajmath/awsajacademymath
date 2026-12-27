@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Do the exit ticket on your own.",
-   "ask": "Which way does the point move?",
+   "ask": "Where do you start? Which way first?",
    "look_for": {
-    "right": "2 squares right",
-    "mistake": "Writes 3: counts the lines, not the jumps."
+    "right": "2 squares left, 4 squares down",
+    "mistake": "Writes 3 left and 5 down: counts the lines, not the jumps."
    }
   },
   {

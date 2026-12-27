@@ -33,6 +33,7 @@
   "88db3789ff": "Rods go in *Tens*. / Cubes go in Ones. | [3] tens and [8] ones. / The number is [38].",
   "e71444f75b": "Rods go in Tens. / Cubes go in Ones. | [2] tens and [5] ones. / The number is [25].",
   "74f3234b22": "The tens *digit* / must be 5 or 8. | [8] tens and [3] ones = [83]",
-  "d6263f2baf": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false]."
+  "d6263f2baf": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false].",
+  "6442af4cf3": "A rod is *1 ten*. / A cube is 1 one. | I write [4] in Tens / and [6] in Ones. / The number is [46]."
  }
 }

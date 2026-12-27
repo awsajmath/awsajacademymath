@@ -172,21 +172,21 @@
   "keep": [{"k": "bar", "rows": [{"parts": [[12, "b", "o"], [12, "b", "o"]], "top": "2b"}]}, [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [12, "12", "o"]], "top": "2b"}]}, {"k": "eq", "rows": ["2b − a = 2 × 12 − 5"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [12, "12", "o"]], "top": "?"}]}, {"k": "eq", "rows": ["2 × 12 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[19, "?", "o"], [5, "5", "r", "x"]], "top": "24"}]}, {"k": "eq", "rows": ["24 − 5 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[19, "19", "o"], [5, "5", "r", "x"]], "top": "24"}]}, {"k": "gk", "p": [["eq", "2b = 2 × 12 = {b:24}", 36], ["eq", "2b − a = 24 − 5 = {b:19}", 36]]}]]
  },
  "ido-1": {
-  "goal": "We find: x + 4 and 2x + 1 when x = 10.",
+  "goal": "We find: x + 4 and 2x − 1 when x = 10.",
   "steps": [
    "x is 10. x + 4 becomes 10 + 4.",
-   "2x means 2 × x. 2x + 1 becomes 2 × 10 + 1.",
+   "2x means 2 × x. 2x − 1 becomes 2 × 10 − 1.",
    "× first: 2 × 10 = 20.",
-   "Then add: 10 and 4, and 20 and 1.",
-   "So 10 + 4 = 14 and 20 + 1 = 21. x + 4 = 14 and 2x + 1 = 21."
+   "Then add or subtract: 10 + 4 and 20 − 1.",
+   "So x + 4 = 14 and 2x − 1 = 19."
   ],
   "why": "We put 10 in place of x each time. 2x means 2 × x.",
   "say": [
    "Write 10 for x.",
    "2x means 2 × x.",
-   "× first, then +."
+   "× first, then −."
   ],
-  "answer": "x + 4 = 14; 2x + 1 = 21."
+  "answer": "x + 4 = 14; 2x − 1 = 19."
  },
  "youdo-0": {
   "goal": "We find: a + 9 when a = 6.",

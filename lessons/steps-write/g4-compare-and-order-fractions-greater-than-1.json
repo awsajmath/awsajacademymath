@@ -78,24 +78,21 @@
   "answer": "576 + 249 = 825."
  },
  "exit-0": {
-  "goal": "We decide: which is greater, 5/2 or 9/4, and the sign.",
+  "goal": "We find: the sign, then the order.",
   "steps": [
-   "Draw 2 bars the same length, 3 wholes long.",
-   "Shade 5 halves on the top bar and 9 fourths below.",
-   "Make the denominators the same: split each half into 2 fourths.",
-   "5/2 = 10/4.",
-   "Compare the shaded fourths: 10 is more than 9.",
-   "So 5/2 > 9/4. 5/2 is greater."
+   "Split each half into 2 parts: 5/2 = 10/4.",
+   "10 fourths is more than 9 fourths. 5/2 > 9/4.",
+   "Now order. Count the wholes: 3, 1 and 2.",
+   "So the smallest is 1 5/6, then 2 3/8, then 3 1/4."
   ],
-  "why": "When the parts are the same size, the fraction with more parts is greater.",
+  "why": "Same-size parts are easy to compare. A mixed number with more wholes is greater.",
   "say": [
-   "Make the denominators the same.",
    "5 halves is 10 fourths.",
-   "5/2 is greater than 9/4."
+   "Compare the wholes first.",
+   "1 whole, 2 wholes, 3 wholes."
   ],
-  "answer": "5/2 > 9/4 (5/2 = 10/4, and 10/4 > 9/4).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}, {"lab": "9/4", "parts": [[1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"lab": "5/2", "parts": [[2, "1/2", "b"], [2, "1/2", "b"], [2, "1/2", "b"], [2, "1/2", "b"], [2, "1/2", "b"], [2, "", "w"]]}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]]}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]]}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}, {"k": "gk", "p": [["eq", "5/2 = 10/4", 34]]}], [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]], "top": "10 fourths"}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "9 fourths"}]}, {"k": "gk", "p": [["eq", "10/4  ?  9/4", 34]]}], [{"k": "bar", "rows": [{"lab": "5/2", "parts": [[1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "1/4", "b"], [1, "", "w"], [1, "", "w"]], "top": "10 fourths"}, {"lab": "9/4", "parts": [[1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "9 fourths"}]}, {"k": "gk", "p": [["eq", "5/2 {b:>} 9/4", 34]]}]]
+  "answer": "5/2 > 9/4. Smallest first: 1 5/6, 2 3/8, 3 1/4.",
+  "keep": [{"k": "frac", "items": [[5, 2, "5/2", "o", 2], [10, 4, "10/4", "o"]]}, {"k": "frac", "items": [[10, 4, "5/2 = 10/4", "o"], [9, 4, "9/4", "g"]]}, {"k": "frac", "items": [[13, 4, "3 1/4", "o"], [11, 6, "1 5/6", "g"], [19, 8, "2 3/8", "b"]]}, {"k": "eq", "rows": ["5/2 > 9/4", "1 5/6 < 2 3/8 < 3 1/4"]}]
  },
  "exit-1": {
   "goal": "We decide: <, > or = to compare 2 3/7 and 2 9/14.",
@@ -312,35 +309,22 @@
   "keep": [{"k": "frac", "items": [[4, 4, "?"], [0, 4, "?"], [0, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"], [1, 4, "?"]]}, {"k": "frac", "items": [[4, 4, "?"], [4, 4, "?"], [1, 4, "?"]], "ring": [0, 1]}, {"k": "frac", "items": [[4, 4, "1"], [4, 4, "2"], [1, 4, "1/4"]], "ring": [0, 1]}]
  },
  "wedo-3": {
-  "asks": {"n": 4, "1": "Which part is bigger: 1⁄5 or 1⁄8?"},
-  "goal": "We decide: is Sara right that 12/8 = 12/5?",
+  "goal": "We decide: is 8/6 the same as 8/3?",
   "steps": [
-   "Both fractions have 12 parts.",
-   "Compare 1 part: 1/5 is bigger than 1/8.",
-   "12 bigger parts make more than 12 smaller parts.",
-   "So the answer is No. 12/5 > 12/8."
+   "Both have 8 parts. A third is bigger than a sixth.",
+   "Split each third into 2 parts: 8/3 = 16/6.",
+   "16 sixths is more than 8 sixths.",
+   "So the answer is No. 8/3 > 8/6."
   ],
   "why": "The numerators are the same. The fraction with the bigger parts is greater.",
   "say": [
-   "Both have 12 parts.",
-   "Fifths are bigger than eighths.",
-   "12 fifths is greater."
+   "Make the denominators the same.",
+   "8 thirds is 16 sixths.",
+   "8/3 is greater than 8/6."
   ],
-  "answer": "No. Fifths are bigger than eighths, so 12/5 > 12/8.",
-  "pic": {
-   "fp": "1u2q457",
-   "make": [
-    ["Take one 1/8 piece and one 1/5 piece. Line up the left ends. Which is longer?", {"k": "bar", "rows": [{"lab": "1/8", "parts": [[5, "1/8", "o"]]}, {"lab": "1/5", "parts": [[8, "1/5", "g"]]}, {"lab": "1", "parts": [[40, "1 whole", "y"]]}]}],
-    ["Put down 12 eighths in a row. 8 eighths make 1 whole.", {"k": "bar", "rows": [{"parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "12/8", "under": [[0, 7, "1 whole"], [8, 15, "1 whole"], [16, 23, "1 whole"]]}]}],
-    ["Put down 12 fifths under it. Start at the same edge. Do the rows end together?", {"k": "bar", "rows": [{"parts": [[5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "o"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"], [5, "", "w"]], "lab": "12/8", "under": []}, {"parts": [[8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "g"], [8, "", "w"], [8, "", "w"], [8, "", "w"]], "lab": "12/5", "under": [[0, 4, "1 whole"], [5, 9, "1 whole"], [10, 14, "1 whole"]]}]}]
-   ],
-   "see": [
-    ["Sara says 12/8 = 12/5. Both fractions have 12 parts.", {"k": "own", "marks": [["path", "M160,38 H352 V134 H160 Z", "g"]]}],
-    ["Look at 1 part in each row. Are the parts the same size?", {"k": "own", "marks": [["ring", 68, 216, 23, 42], ["ring", 68, 296, 34, 42]]}],
-    ["Put a finger at the end of the colored parts in each row.", {"k": "own", "marks": [["line", 293.7, 208, 293.7, 268, "r"], ["line", 431.7, 288, 431.7, 348, "r"]]}],
-    ["So do 12/8 and 12/5 end at the same place? Circle Yes or No for Sara.", [{"k": "own", "marks": [["line", 293.7, 208, 293.7, 268, "r"], ["line", 431.7, 288, 431.7, 348, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "No. 8/3 = 16/6, so 8/3 > 8/6.",
+  "pic": {"first": true, "see": []},
+  "keep": [{"k": "frac", "items": [[8, 6, "8/6", "b"], [8, 3, "8/3", "o"]]}, {"k": "frac", "items": [[8, 3, "8/3", "o", 2], [16, 6, "16/6", "o"]]}, {"k": "frac", "items": [[8, 6, "8/6", "b"], [16, 6, "16/6", "o"]]}, [{"k": "frac", "items": [[8, 6, "8/6", "b"], [8, 3, "8/3", "o"]]}, {"k": "eq", "rows": ["8/3 > 8/6"]}]]
  },
  "youdo-2": {
   "asks": {"n": 4, "2": "Does Ali have 3 full bottles?"},

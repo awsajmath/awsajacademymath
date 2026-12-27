@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "The question says full boxes.",
-   "ask": "How many full boxes are there?",
+   "say": "Find c first, then divide by 6.",
+   "ask": "How many pages can Saad fill?",
    "look_for": {
-    "right": "32 ÷ 6 = 5 r 2. Drop it: 5 full boxes.",
-    "mistake": "Writes 6: rounds up."
+    "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
+    "mistake": "Writes 8: rounds up."
    }
   },
   {
@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Find c first, then divide by 6.",
-   "ask": "How many pages can Saad fill?",
+   "say": "The question says full boxes.",
+   "ask": "How many full boxes are there?",
    "look_for": {
-    "right": "c = 45. 45 ÷ 6 = 7 r 3. Drop it: 7 full pages.",
-    "mistake": "Writes 8: rounds up."
+    "right": "32 ÷ 6 = 5 r 2. Drop it: 5 full boxes.",
+    "mistake": "Writes 6: rounds up."
    }
   },
   {
@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How many tables are needed?",
+   "ask": "What do we do with the 3 books left?",
    "look_for": {
-    "right": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
-    "mistake": "Writes 8 tables: drops the remainder."
+    "right": "8 r 3 · 8 full boxes · 9 boxes for all",
+    "mistake": "Writes 8 boxes for all: 3 books have no box."
    }
   },
   {
