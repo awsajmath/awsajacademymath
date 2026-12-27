@@ -567,6 +567,7 @@ html body section b.gdp{display:inline!important;transform:none!important;font-s
 .eqkeep{display:inline-block;max-width:100%}
 /* a You Do list that would shrink below two thirds (player.js fillList): rows with a drawing get their share, answers run wider */
 body.fill .filllist .fillin.filltight .ylist li.ypic,body.fill .filllist .fillin.filltight .ylist li.ypicw{flex-basis:3.4em}
+body.fill .filllist .fillin.filltight .ylist li.ypicw > .q > .yq + .ymini{flex:0 0 44%}   /* the drawing keeps its width beside long words */
 body.fill .filllist .fillin.filltight .ylist.ans .a{font-size:42px;width:600px;line-height:1.08}
 body.fill .filllist .fillin.filltight .ylist .jbox{--js:86px!important}
 /* Talk first (Tim, 25 Dec): We Do 1 asks which of two students is right (lessons/_kit/talk_first.py); its inside is a shadow root (player.js TALK_CSS) */

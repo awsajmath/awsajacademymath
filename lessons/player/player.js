@@ -487,6 +487,8 @@
     });
   }
   yqWrap(document);
+  // a drawing made of smaller drawings: the list's own size for a drawing is for the outer one only, the small ones keep theirs
+  document.querySelectorAll('.ylist .ymini svg svg').forEach(v => { ['width', 'height'].forEach(a => { const n = parseFloat(v.getAttribute(a)); if (n) v.style[a] = n + 'px'; }); v.style.maxWidth = v.style.maxHeight = 'none'; });
   const stage = $('stage'), ink = $('ink'), ctx = ink.getContext('2d');
   const manip = $('manip'), paper = $('paper');
   let cur = 0, tool = 'point', color = '#111111', scale = 1, mode = 'slides';
@@ -1042,8 +1044,9 @@
     inn.querySelectorAll('.ylist .yw[data-fillws]').forEach(e => { e.style.whiteSpace = ''; delete e.dataset.fillws; });
     inn.querySelectorAll('.ylist > li svg[data-fillmh]').forEach(e => { e.style.maxHeight = ''; delete e.dataset.fillmh; });
     const set = () => { inn.style.zoom = k; inn.style.width = (A.w / k) + 'px'; inn.style.height = (A.h / k) + 'px'; };
+    inn.querySelectorAll('.ylist .a[data-fillfs]').forEach(e => { e.style.fontSize = ''; delete e.dataset.fillfs; });
     const rows = [...inn.querySelectorAll('.ylist > li')];
-    const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? r.h / i.h : 0; };
+    const over = li => { const i = inkBox(li), r = slideRect(li); return i && i.h > r.h + 4 ? Math.max(.3, r.h / i.h) : 0; };   // a row with only a drawing can have no height at all: too tall as well
     set();
     inn.querySelectorAll('.ylist .yw').forEach(e => { const r = slideRect(e); if (r.w > A.w) { e.style.whiteSpace = 'normal'; e.dataset.fillws = '1'; } });
     // a row whose drawing grows with the row's width (a number line drawn at 100%) never fits by zoom alone: its drawings
@@ -1055,12 +1058,14 @@
     for (let n = 0; n < 24 && k > FILL_MIN; n++) {
       // too big: a row's ink taller than the row, or the list's ink past the area (ink, not scroll sizes: line boxes overhang)
       const all = inkBox(inn);
-      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2)) || rows.some(over);
+      const tall = (all && (all.y + all.h > A.y + A.h + 2 || all.w > A.w + 2 || all.x + all.w > A.x + A.w + 24)) || rows.some(over);
       if (!tall) break;
       // before the words get too small to read from the back of the room: wider answers, and a fair share of the height for
       // the rows with a drawing (their own height counts as 0), then again from full size (final audit, 23 Dec: one
       // drawing shrank the whole answers list to a third of its size)
-      if (!capped && k < 0.66) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      if (!capped && (k < 0.66 || rows.some(li => slideRect(li).h < 60))) { capped = true; inn.classList.add('filltight'); k = 1; set(); continue; }
+      // one long answer beside a drawing: only that answer gets smaller; the list never goes under half size
+      if (capped === 2 && k < 0.5) { rows.forEach(li => { const a = li.querySelector(':scope > .a'); for (let f = 0.92; a && f > 0.5 && inkBox(a) && inkBox(a).h > slideRect(li).h + 2; f *= 0.92) { a.style.fontSize = 42 * f + 'px'; a.dataset.fillfs = '1'; } }); break; }
       if (capped === true && k < 0.5) { capped = 2; k = 0.75; set(); cap(); continue; }   // still too tall: the drawings give way
       k *= 0.93; set();
     }

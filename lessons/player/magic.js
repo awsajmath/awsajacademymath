@@ -44,7 +44,7 @@
 .mg-a.blank{background:rgba(255,255,255,.85);border-radius:4px}
 .mg-circ{position:relative!important}
 #stage .spick.mg-pick,#stage .sch.mg-pick{border-color:${ANS}!important;box-shadow:0 0 0 3px ${ANS}}
-#stage [data-mg-red] .spick.mg-pick,#stage [data-mg-red] .sch.mg-pick{border-color:#c62828!important;box-shadow:0 0 0 4px #c62828}
+#stage :is([data-mg-red],.wcell) .spick.mg-pick,#stage :is([data-mg-red],.wcell) .sch.mg-pick{border-color:#c62828!important;box-shadow:0 0 0 4px #c62828}
 #stage .mg-out{text-decoration:line-through;text-decoration-color:#c62828;text-decoration-thickness:.12em}
 #stage .mg-hid{visibility:hidden!important}
 /* Check and Warm-up boxes with the answer already in the page: a ring (ringa: drawn, ringb and mgr, mgq: round a choice) or words (mgb) that Show answer shows */
@@ -58,6 +58,7 @@
 #stage svg rect.mg-pick{stroke:${ANS}!important;stroke-width:6!important}
 #stage [data-mg-red] svg rect.mg-pick{stroke:#c62828!important}
 .mg-circ::after{content:'';position:absolute;left:-12px;top:-10px;right:-12px;bottom:-10px;border:4px solid ${ANS};border-radius:50%;pointer-events:none;z-index:3}
+.mg-one{border-radius:.25em;outline:5px solid #c62828;outline-offset:.06em;white-space:nowrap}
 .mg-blank{display:inline-block;position:relative}
 .mg-note{font-family:Andika,'Comic Sans MS',sans-serif;font-weight:700;color:${ANS};margin-top:.3em;font-size:.95em}
 .mg-tx{border-radius:.18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -1655,8 +1656,10 @@
     put.forEach(([s, v]) => { showSlot(s, v, true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
-  function cellShow(p) {
-    const a = probAns({ kind: 'slide' }, p); if (!a) return false;
+  // a Check or Warm-up problem: the red ring round its right choice (showpic.js), only when the answer names just one
+  const ringOne = (p, a) => { try { return !!window.AwsajShowPic && window.AwsajShowPic.ringOne(p, a); } catch (e) { return false; } };
+  function cellShow(p) { const a = probAns({ kind: 'slide' }, p); if (!a) return false; const r = ringOne(p, a); return cellFill(p, a) || r; }
+  function cellFill(p, a) {
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
     const pills = [...p.querySelectorAll('.sch, .spick')].filter(x => !x.closest('.wansv'));
     if (pills.length) {
@@ -1689,11 +1692,12 @@
       const a = probAns(S, p); if (!a) return;
       if (S.kind === 'sheet' && /^hw-/.test(p.dataset.q || '') && window.AwsajHomework) { window.AwsajHomework.reveal(p, a); n++; return; }
       const R = solve(p, a, S.kind === 'sheet');
+      const one = S.kind === 'slide' && p.matches('.ccell') && ringOne(p, a);
       if (S.kind === 'slide' && !(R.choices.length && R.right.length) && wholeFrac([...slotsIn(p)], flat(noParen(a)))) { n++; return; }
       const slots = [...R.boxes, ...R.cells].filter(s => { const v = R.vals.get(s); return v != null && v !== ''; });
       slots.forEach(s => { const v = R.vals.get(s); if (!s.hasAttribute('data-mg-on')) showSlot(s, v, s instanceof SVGElement && /^\d+\/\d+$/.test(v)); s.setAttribute('data-mg-rev', '1'); });   // a fraction in a drawn box: the top number over the bottom number
-      let ringed = false;
-      if (R.choices.length && R.right.length) {
+      let ringed = one;
+      if (!one && R.choices.length && R.right.length) {
         if (S.kind === 'sheet') { R.right.forEach(c => c.classList.add('mg-circ')); ringed = true; }
         else ringed = ringWords(R.choices, R.right).length > 0;
       }
