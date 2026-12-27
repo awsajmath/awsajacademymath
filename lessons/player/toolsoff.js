@@ -120,7 +120,7 @@ window.AwsajToolsOff = {
 "pk-build-numbers-beyond-10-10-13": {"gjk4b2":[0,2],"zjtuku":[0]},
 "pk-build-numbers-beyond-10-14-20": {"1ykg4eo":[0,2]},
 "pk-composition": {"zbvcxp":[0]},
-"pk-composition-to-10": {"1flinqu":[0]},
+"pk-composition-to-10": {"1fliwor":[0]},
 "pk-continue-patterns-beyond-10-14-20": {"1x2gaov":[1]},
 "pk-find-4-and-5": {"df41rv":[0,1]},
 "pk-grouping": {"1298wpo":[2]},
