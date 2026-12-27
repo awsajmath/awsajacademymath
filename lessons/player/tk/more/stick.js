@@ -493,5 +493,15 @@
     [/^Find the percent that is shaded\. There are parts out of 100 shaded/i, (m, Q) => hit(Q, 81) && W0(V(10, 8), { ends: [5, 8], s0: 'Each full column is 10 parts. Count the full columns in 10s.', say: { 1: '3 more full columns: 60, 70, {o:80}. That is 8 full columns.' }, end: '1 more part: 80 + 1 = {a:81} parts out of 100. This is {a:81}%.', why: 'Percent means out of 100.', echo: '81 out of 100 is {b:81%}.' })],
   ];
   L.push(Q => { for (const [r, f] of WAYS) for (const t of Q.X === Q.W ? [Q.W] : [Q.X, Q.W]) { const m = t.replace(/\s+/g, ' ').trim().match(r); if (m) return f(m, Q) || null; } return null; });
+  // a number line of the problem, set up on the stick (a swap for tools that cannot show a line): step, from, ask = the marks of the arrows
+  L.push(Q => {
+    const c = Q.c, A = Array.isArray(c.ask) ? c.ask.map(Number) : [], s = +c.step, f = +c.from || 0, W = Q.W; if (!A.length || A.length > 3 || !(s > 0) || !c.line || !/arrow|missing numbers|number line/i.test(W)) return null;
+    const at = A.map(k => rnd(f + k * s)), n = Math.max(...A), dp = (String(s).split('.')[1] || '').length, w = v => dp ? v.toFixed(dp) : fn(v), all = at.map(v => `{a:${w(v)}}`), list = all.length < 2 ? all[0] : `${all.slice(0, -1).join(', ')} and ${all[all.length - 1]}`;
+    if (Q.K ? !at.every((v, i) => hit(Q, v) || W.includes(w(v)) || new RegExp(`\\b${A[i]}(?:st|nd|rd|th) mark`).test(Q.K)) : +c.answer !== at[0]) return null;
+    const draw = /draw an arrow|mark and label/i.test(W), says = W.match(/points to ([\d,]+)\.”/), pick = Q.K.match(/^([a-d])\) (?:No, )?([\d,]+)$/), T = {}; for (let k = 0; k <= n; k++) T[k] = w(rnd(f + k * s));
+    if (says && says[1] === w(at[0]) !== /^True/.test(Q.K)) return null;
+    const end = /mark and label/i.test(W) ? `Mark the points at ${list}.` : draw ? `Draw the arrow${at.length > 1 ? 's' : ''} at ${list}.` : says ? `The arrow points to ${list}, not ${says[1]}. The answer is {a:False}.` : pick ? `The number is ${list}. Circle {a:${pick[1]})}.` : at.length > 1 ? `The missing numbers are ${list}.` : `The arrow ${/about/.test(W) ? 'is about' : 'points to'} ${list}.`;
+    return W0(V(s, n, f, T), { ends: [...new Set(A.concat(n > 6 ? [5] : []))].filter((k, i, z) => k === n || A.includes(k) || !z.some(y => y !== k && Math.abs(y - k) < 2)).sort((a, b) => a - b), fin: A, q: A, s0: `Start at {y:${w(f)}}. Each jump is {y:${w(s)}}. ${draw ? `Count to ${list.replace(/\{a:/g, '{y:')}.` : at.length > 1 ? 'What are the missing numbers?' : 'What number is at the arrow?'}`, end: `${end}${/each interval is(?! worth)/i.test(W) ? ` Each interval is {a:${w(s)}}.` : ''}`, why: n < 2 ? `${w(at[0])} is halfway between ${w(f)} and ${w(rnd(f + 2 * s))}.` : `Every jump is ${w(s)}. ${w(at[at.length - 1])} is ${n} jumps after ${w(f)}.`, echo: n < 2 ? `Halfway to ${w(rnd(f + 2 * s))} is {b:${w(at[0])}}.` : `${n} jumps of ${w(s)} land on {b:${w(at[at.length - 1])}}.` });
+  });
   window.AwsajShowMore.add('countingstick', L.map(f => Q => { cur = Q; return f(Q); }));
 })();
