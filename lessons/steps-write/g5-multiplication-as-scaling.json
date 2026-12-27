@@ -70,7 +70,7 @@
   "fill": ["24"]
  },
  "warm-2": {
-  "goal": "We find: 5,204 − 1,368 = .",
+  "goal": "We find: 5,204 − 1,368 = ?",
   "steps": [
    "Write 5,204 over 1,368, ones under ones.",
    "Ones: 4 is less than 8. No tens: exchange 1 hundred for 10 tens.",

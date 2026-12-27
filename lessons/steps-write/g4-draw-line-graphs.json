@@ -34,7 +34,7 @@
   "answer": "734 rounds to 730."
  },
  "warm-0": {
-  "goal": "We find: 31 + 79 = .",
+  "goal": "We find: 31 + 79 = ?",
   "steps": [
    "Write 31 over 79, ones under ones.",
    "Ones: 1 + 9 = 10. Exchange 10 ones for 1 ten. 0 ones left.",

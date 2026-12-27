@@ -502,7 +502,7 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-0": {
-  "goal": "We find: 36 × 4 = .",
+  "goal": "We find: 36 × 4 = ?",
   "steps": [
    "Write 36 with 4 under the ones.",
    "Ones: 6 × 4 = 24. Write 4, exchange 2 tens.",

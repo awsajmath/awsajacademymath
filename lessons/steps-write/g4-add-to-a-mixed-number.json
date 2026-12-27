@@ -47,7 +47,7 @@
   "answer": "1/5 = 2/10"
  },
  "warm-3": {
-  "goal": "We find: 605 − 238 = .",
+  "goal": "We find: 605 − 238 = ?",
   "steps": [
    "Write 605 over 238, ones under ones.",
    "Ones: 5 − 8? There are no tens to exchange.",

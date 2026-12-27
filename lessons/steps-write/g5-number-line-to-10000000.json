@@ -476,7 +476,7 @@
   "answer": "1,000,000 ÷ 10 = 100,000."
  },
  "warm-2": {
-  "goal": "We find: 4,108 − 1,659 = .",
+  "goal": "We find: 4,108 − 1,659 = ?",
   "steps": [
    "Write 4,108 over 1,659. Ones: 8 − 9? There are no tens.",
    "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",

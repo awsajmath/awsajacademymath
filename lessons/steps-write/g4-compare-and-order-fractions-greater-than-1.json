@@ -59,7 +59,7 @@
   "answer": "7/5 = 14/10."
  },
  "warm-3": {
-  "goal": "We find: 576 + 249 = .",
+  "goal": "We find: 576 + 249 = ?",
   "steps": [
    "Write 576 over 249, ones under ones.",
    "Ones: 6 + 9 = 15. Exchange 10 ones for 1 ten. 5 ones left.",

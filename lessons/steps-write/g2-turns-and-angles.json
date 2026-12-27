@@ -63,7 +63,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? turn clockwise"]}]]], "write": [[{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["ring", 451.8, 152.8, 42.6, 39.1]]}, {"k": "eq", "rows": ["? turn clockwise"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["t", 320, 226, "quarter turn", "k", 24]]}, {"k": "eq", "rows": ["? turn clockwise"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M310.94 68.4A104 104 0 1 0 423.6 181.06M407.47 197.08L423.6 181.06L432.47 204.25", "b"]]}, {"k": "eq", "rows": ["? turn clockwise"]}], [{"k": "own", "marks": [["path", "M329.06 68.4A104 104 0 0 1 423.6 162.94M407.47 146.92L423.6 162.94L432.47 139.75", "r"], ["path", "M310.94 68.4A104 104 0 1 0 423.6 181.06M407.47 197.08L423.6 181.06L432.47 204.25", "b"]]}, {"k": "eq", "rows": ["quarter turn clockwise", "three-quarter turn counterclockwise"]}]]}
  },
  "warm-3": {
-  "goal": "We find: 28 + 46 = .",
+  "goal": "We find: 28 + 46 = ?",
   "steps": [
    "Write 28 over 46, ones under ones.",
    "Ones: 8 + 6 = 14. Exchange 10 ones for 1 ten: 4 ones left.",

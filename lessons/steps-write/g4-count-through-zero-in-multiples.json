@@ -83,7 +83,7 @@
   "answer": "347 rounds to 350."
  },
  "warm-1": {
-  "goal": "We find: 653 − 248 = .",
+  "goal": "We find: 653 − 248 = ?",
   "steps": [
    "Write 653 over 248, ones under ones.",
    "Ones: 3 is less than 8.",

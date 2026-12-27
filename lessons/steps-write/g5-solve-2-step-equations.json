@@ -31,7 +31,7 @@
   "answer": "False. 2x = 14, x = 7."
  },
  "warm-3": {
-  "goal": "We find: 2,406 × 3 = .",
+  "goal": "We find: 2,406 × 3 = ?",
   "steps": [
    "Write 2,406 with 3 under the ones.",
    "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",

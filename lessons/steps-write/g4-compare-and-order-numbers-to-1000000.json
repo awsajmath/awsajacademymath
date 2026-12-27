@@ -410,7 +410,7 @@
   "fill": ["40,000"]
  },
  "warm-3": {
-  "goal": "We find: 612 − 348 = .",
+  "goal": "We find: 612 − 348 = ?",
   "steps": [
    "Write 612 over 348, ones under ones.",
    "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",

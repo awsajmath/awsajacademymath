@@ -79,7 +79,7 @@
   "answer": "34,605 = 30,000 + 4,000 + 600 + 5."
  },
  "exit-0": {
-  "goal": "We find: 1,430 × 6 = .",
+  "goal": "We find: 1,430 × 6 = ?",
   "steps": [
    "Write 1,430 with 6 under the ones.",
    "Ones: 0 × 6 = 0. Write 0.",
@@ -100,7 +100,7 @@
   "keep": [{"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "????", "carry": {}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "???0", "hi": [0], "carry": {}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "??80", "hi": [1], "carry": {"2": "1"}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "?580", "hi": [2], "carry": {"2": "1", "3": "2"}}, [{"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "?580", "hi": [3], "carry": {"2": "1", "3": "2"}}, {"k": "eq", "rows": ["6 + 2 = ?"]}], {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "8580", "carry": {"2": "1", "3": "2"}}]
  },
  "pre-0": {
-  "goal": "We find: 243 × 3 = .",
+  "goal": "We find: 243 × 3 = ?",
   "steps": [
    "Write 243 with 3 under the ones.",
    "Ones: 3 × 3 = 9.",
@@ -118,7 +118,7 @@
   "answer": "243 × 3 = 729."
  },
  "warm-1": {
-  "goal": "We find: 56 × 3 = .",
+  "goal": "We find: 56 × 3 = ?",
   "steps": [
    "Write 56 with 3 under the ones.",
    "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
@@ -135,7 +135,7 @@
   "answer": "56 × 3 = 168."
  },
  "wedo-0": {
-  "goal": "We find: 2,420 × 4 = .",
+  "goal": "We find: 2,420 × 4 = ?",
   "steps": [
    "Write 2,420 with 4 under the ones.",
    "Ones: 0 × 4 = 0. Write 0.",
@@ -154,7 +154,7 @@
   "answer": "2,420 × 4 = 9,680."
  },
  "wedo-3": {
-  "goal": "We find: 5,193 × 4 = .",
+  "goal": "We find: 5,193 × 4 = ?",
   "steps": [
    "Write 5,193 with 4 under the ones.",
    "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",
@@ -173,7 +173,7 @@
   "answer": "5,193 × 4 = 20,772."
  },
  "youdo-0": {
-  "goal": "We find: 3,126 × 3 = .",
+  "goal": "We find: 3,126 × 3 = ?",
   "steps": [
    "Write 3,126 with 3 under the ones.",
    "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",
@@ -193,7 +193,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "goal": "We find: 1,502 × 5 = .",
+  "goal": "We find: 1,502 × 5 = ?",
   "steps": [
    "Write 1,502 with 5 under the ones.",
    "Ones: 2 × 5 = 10. Write 0, exchange 1 ten.",
@@ -213,7 +213,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
-  "goal": "We find: 872 × 6 = .",
+  "goal": "We find: 872 × 6 = ?",
   "steps": [
    "Write 872 with 6 under the ones.",
    "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",
@@ -231,7 +231,7 @@
   "answer": "872 × 6 = 5,232."
  },
  "youdo-4": {
-  "goal": "We find: 4,132 × 6 = .",
+  "goal": "We find: 4,132 × 6 = ?",
   "steps": [
    "Write 4,132 with 6 under the ones.",
    "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",

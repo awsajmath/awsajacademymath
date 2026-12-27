@@ -107,7 +107,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? cups of ? mL = 1 L"]}]], "write": [{"k": "eq", "rows": ["? cups of ? mL = 1 L"]}, {"k": "eq", "rows": ["? cups of 250 mL = 1 L"]}, {"k": "eq", "rows": ["? cups of 250 mL = 1 L"]}, {"k": "eq", "rows": ["4 cups of 250 mL = 1 L", "5 cups of 200 mL = 1 L", "2 cups of 500 mL = 1 L"]}]}
  },
  "pre-2": {
-  "goal": "We find: 250 × 4 = .",
+  "goal": "We find: 250 × 4 = ?",
   "steps": [
    "Write 250 with 4 under the ones.",
    "Ones: 0 × 4 = 0. Write 0.",

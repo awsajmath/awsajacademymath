@@ -506,7 +506,7 @@
   "answer": "12 × 5 = 60."
  },
  "pre-1": {
-  "goal": "We find: 16 × 3 = .",
+  "goal": "We find: 16 × 3 = ?",
   "steps": [
    "Write 16 with 3 under the ones.",
    "Ones: 6 × 3 = 18. Write 8, exchange 1 ten.",

@@ -34,7 +34,7 @@
   "answer": "2/5 = 8/20"
  },
  "warm-1": {
-  "goal": "We find: 800 − 250 = .",
+  "goal": "We find: 800 − 250 = ?",
   "steps": [
    "Write 800 over 250, ones under ones.",
    "Ones: 0 − 0 = 0.",

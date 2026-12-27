@@ -367,7 +367,7 @@
   "answer": "3,762 rounds to 3,800."
  },
  "pre-0": {
-  "goal": "We find: 28 × 3 = .",
+  "goal": "We find: 28 × 3 = ?",
   "steps": [
    "Write 28 with 3 under the ones.",
    "Ones: 8 × 3 = 24. Write 4, exchange 2 tens.",

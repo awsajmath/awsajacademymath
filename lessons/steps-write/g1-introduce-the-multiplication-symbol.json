@@ -196,7 +196,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-2": {
-  "goal": "We find: 2 + 2 + 2 = .",
+  "goal": "We find: 2 + 2 + 2 = ?",
   "steps": [
    "Draw a number line from 0.",
    "Make 1 jump of 2 for each 2: 2, 4, 6.",

@@ -72,16 +72,16 @@
       if (c) parts.push(c);
       let cap;
       if (parts.length === 0) cap = nm(p) + ': nothing to add. Write 0.';
-      else if (parts.length === 1) cap = ds.length ? nm(p) + ': only ' + parts[0] + '. Write ' + s % 10 + '.' : nm(p) + ': the regrouped ' + c + '. Write ' + c + '.';
+      else if (parts.length === 1) cap = ds.length ? nm(p) + ': only ' + parts[0] + '. Write ' + s % 10 + '.' : nm(p) + ': the exchanged ' + c + '. Write ' + c + '.';
       else cap = nm(p) + ': ' + parts.join(' + ') + ' = ' + s + '. Write ' + s % 10 + '.';
       const nc = Math.floor(s / 10);
-      if (nc) cap += ' Regroup ' + pl(nc, p + 1) + '.';
+      if (nc) cap += ' Exchange ' + pl(nc * 10, p) + ' for ' + pl(nc, p + 1) + '.';
       const k = m.step(cap, { hc: [col(p)] });
       m.it(rS, col(p), s % 10, 'ans', k);
       if (nc && !(plainTop && p === pmax)) m.it(rC, col(p + 1), nc, 'work', k);      // plainTop: the last place's tens go straight into the answer
       out[p] = s % 10; c = nc;
     }
-    if (c) { const p = pmax + 1, k = m.step(nm(p) + ': the regrouped ' + c + '. Write ' + c + '.', { hc: [col(p)], out: true }); m.it(rS, col(p), c, 'ans', k); out[p] = c; }
+    if (c) { const p = pmax + 1, k = m.step(nm(p) + ': the exchanged ' + c + '. Write ' + c + '.', { hc: [col(p)], out: true }); m.it(rS, col(p), c, 'ans', k); out[p] = c; }
     return out;
   }
 
@@ -202,7 +202,7 @@
         let cap = (j === 0 ? nm(i) + ': ' : '') + ad + ' ' + TIMES + ' ' + bj + ' = ' + pr + (c ? ', ' + pr + ' + ' + c + ' = ' + s : '') + '.';
         if (isLast && s >= 10) cap += ' Write ' + s % 10 + ' in the ' + PV[at][1] + ' and ' + Math.floor(s / 10) + ' in the ' + PV[at + 1][1] + '.';
         else if (isLast) cap += ' Write ' + s + (j > 0 ? ' in the ' + PV[at][1] + ' column' : '') + '.';
-        else { cap += ' Write ' + s % 10 + (j > 0 ? ' in the ' + PV[at][1] + ' column' : '') + '.'; if (s >= 10) cap += ' Regroup ' + pl(Math.floor(s / 10), at + 1) + '.'; }
+        else { cap += ' Write ' + s % 10 + (j > 0 ? ' in the ' + PV[at][1] + ' column' : '') + '.'; if (s >= 10) cap += ' Exchange ' + pl(Math.floor(s / 10) * 10, at) + ' for ' + pl(Math.floor(s / 10), at + 1) + '.'; }
         const hc = [col(at)]; if (isLast && s >= 10) hc.push(col(at + 1));
         const k = m.step(cap, { hc });
         m.it(rPj, col(at), s % 10, kind, k);
@@ -488,7 +488,7 @@
         if (m.legend) o += '<div class="tc-dmsb">' + [['D', 'Divide'], ['M', 'Multiply'], ['S', 'Subtract'], ['B', 'Bring down']].map(x => `<span class="${s.tag === x[0] ? 'on' : ''}"><b>${x[0]}</b> ${x[1]}</span>`).join('') + '</div>';
         o += `<div class="tc-cap">${s.tag ? `<span class="tc-tag">${s.tag}</span>` : ''}<span>${esc(s.cap)}</span></div><div class="tc-n">Step ${st.k + 1} of ${N}</div>`;
       } else {
-        o += `<div class="tc-cap tc-hint"><span>${esc(st.note || (m.cross ? 'Tap a square, then tap a digit. Tap a top digit and press Cross out to exchange.' : 'Tap a square, then tap a digit. Small squares are for regrouping.'))}</span></div>`;
+        o += `<div class="tc-cap tc-hint"><span>${esc(st.note || (m.cross ? 'Tap a square, then tap a digit. Tap a top digit and press Cross out to exchange.' : 'Tap a square, then tap a digit. Small squares are for exchanging.'))}</span></div>`;
       }
       out.innerHTML = o;
       const B = (act, label, cls) => `<button type="button" data-act="${act}"${cls ? ` class="${cls}"` : ''}>${esc(label)}</button>`;
@@ -577,7 +577,7 @@
         { l: 'Second number', t: 'text', get: () => st.b, set: v => { st.b = v; } },
         { l: 'Mode', t: 'sel', o: [['steps', 'Step by step'], ['manual', 'Write and solve']], get: () => st.mode, set: v => { st.mode = v; } },
         { l: 'Division', t: 'sel', o: [['long', 'Long (DMSB)'], ['short', 'Short']], get: () => st.layout, set: v => { st.layout = v; } },
-        { l: 'Addition regrouping', t: 'sel', o: [['below', 'Below the answer line'], ['above', 'Above the numbers']], get: () => st.carry, set: v => { st.carry = v; } },
+        { l: 'Addition exchange', t: 'sel', o: [['below', 'Below the answer line'], ['above', 'Above the numbers']], get: () => st.carry, set: v => { st.carry = v; } },
       ];
       const inputs = [];
       list.forEach(f => {

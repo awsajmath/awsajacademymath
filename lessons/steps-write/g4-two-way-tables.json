@@ -30,7 +30,7 @@
   "answer": "8 × 9 = 72."
  },
  "warm-3": {
-  "goal": "We find: 450 + 375 = .",
+  "goal": "We find: 450 + 375 = ?",
   "steps": [
    "Write 450 over 375, ones under ones.",
    "Ones: 0 + 5 = 5.",
@@ -48,7 +48,7 @@
   "answer": "450 + 375 = 825."
  },
  "pre-1": {
-  "goal": "We find: 100 − 66 = .",
+  "goal": "We find: 100 − 66 = ?",
   "steps": [
    "Write 100 over 66, ones under ones.",
    "Ones: 0 − 6? There are no tens to exchange.",

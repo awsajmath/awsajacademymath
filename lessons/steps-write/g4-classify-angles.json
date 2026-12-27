@@ -104,7 +104,7 @@
   "seePics": [-1, {"k": "angle", "angles": [{"parts": [[12, ""]], "t": "12°"}, {"parts": [[91, ""]], "t": "91°"}, {"parts": [[199, ""]], "t": "199°"}, {"parts": [[89, ""]], "t": "89°"}]}, {"k": "angle", "angles": [{"parts": [[12, ""]], "t": "12°: ?"}, {"parts": [[91, ""]], "t": "91°: ?"}, {"parts": [[199, ""]], "t": "199°: ?"}, {"parts": [[89, ""]], "t": "89°: ?"}]}]
  },
  "warm-3": {
-  "goal": "We find: 756 − 389 = .",
+  "goal": "We find: 756 − 389 = ?",
   "steps": [
    "Write 756 over 389, ones under ones.",
    "Ones: 6 is less than 9. Exchange 1 ten: 16 − 9 = 7.",
@@ -122,7 +122,7 @@
   "answer": "756 − 389 = 367."
  },
  "warm-0": {
-  "goal": "We find: 4 × 25 = .",
+  "goal": "We find: 4 × 25 = ?",
   "steps": [
    "Write 25 with 4 under the ones.",
    "Ones: 5 × 4 = 20. Write 0, exchange 2 tens.",

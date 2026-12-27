@@ -83,7 +83,7 @@
   "seePics": [-1, {"k": "angle", "angles": [{"parts": [[50, ""]], "t": "A: acute", "from": 0}, {"parts": [[130, ""]], "t": "B: obtuse", "from": 0}]}, [{"k": "angle", "angles": [{"parts": [[50, ""]], "t": "A", "from": 0}, {"parts": [[130, ""]], "t": "B", "from": 0}]}, {"k": "eq", "rows": ["A ? B"]}]]
  },
  "warm-2": {
-  "goal": "We find: 45 + 45 = .",
+  "goal": "We find: 45 + 45 = ?",
   "steps": [
    "Write 45 over 45, ones under ones.",
    "Ones: 5 + 5 = 10. Exchange 10 ones for 1 ten: 0 ones left.",

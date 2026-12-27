@@ -48,7 +48,7 @@
   "answer": "The time is 3 o’clock."
  },
  "pre-1": {
-  "goal": "We find: 31 + 26 = .",
+  "goal": "We find: 31 + 26 = ?",
   "steps": [
    "Write 31 and 26 in columns, ones under ones.",
    "Ones: 1 + 6 = 7.",

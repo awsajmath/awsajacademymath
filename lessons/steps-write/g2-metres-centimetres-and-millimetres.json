@@ -431,7 +431,7 @@
   "answer": "1 m is longer than 1 mm."
  },
  "warm-3": {
-  "goal": "We find: 65 − 21 = .",
+  "goal": "We find: 65 − 21 = ?",
   "steps": [
    "Write 65 and 21 in columns, ones under ones.",
    "Ones: 5 − 1 = 4.",

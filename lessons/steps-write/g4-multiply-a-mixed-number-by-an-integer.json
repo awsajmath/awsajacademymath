@@ -64,7 +64,7 @@
   "answer": "34,567 rounds to 35,000."
  },
  "warm-1": {
-  "goal": "We find: 702 − 348 = .",
+  "goal": "We find: 702 − 348 = ?",
   "steps": [
    "Write 702 over 348, ones under ones.",
    "Ones: 2 − 8? There are no tens to exchange.",

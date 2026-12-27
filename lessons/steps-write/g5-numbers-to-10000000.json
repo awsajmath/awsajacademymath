@@ -421,7 +421,7 @@
   "answer": "QR 7.25"
  },
  "warm-0": {
-  "goal": "We find: 245 × 3 = .",
+  "goal": "We find: 245 × 3 = ?",
   "steps": [
    "Write 245 with 3 under the ones.",
    "Ones: 5 × 3 = 15. Write 5, exchange 1 ten.",

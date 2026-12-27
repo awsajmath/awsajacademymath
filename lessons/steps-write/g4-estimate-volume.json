@@ -82,7 +82,7 @@
   "answer": "(4, 5)"
  },
  "warm-3": {
-  "goal": "We find: 605 − 248 = .",
+  "goal": "We find: 605 − 248 = ?",
   "steps": [
    "Write 605 over 248, ones under ones.",
    "Ones: 5 is less than 8, and there are no tens.",

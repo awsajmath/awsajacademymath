@@ -354,7 +354,7 @@
   "answer": "1,000 = 10 hundreds."
  },
  "warm-0": {
-  "goal": "We find: 47 + 38 = .",
+  "goal": "We find: 47 + 38 = ?",
   "steps": [
    "Write 47 over 38, ones under ones.",
    "Ones: 7 + 8 = 15. Exchange 10 ones for 1 ten: 5 ones left.",
@@ -370,7 +370,7 @@
   "answer": "47 + 38 = 85."
  },
  "warm-1": {
-  "goal": "We find: 5,000 − 1,250 = .",
+  "goal": "We find: 5,000 − 1,250 = ?",
   "steps": [
    "Write 5,000 over 1,250, ones under ones. Ones: 0 − 0 = 0.",
    "Tens: 0 is less than 5, and there are no hundreds.",

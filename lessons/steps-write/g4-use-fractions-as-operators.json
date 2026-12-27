@@ -96,7 +96,7 @@
   "answer": "3,482 rounds to 3,500."
  },
  "warm-3": {
-  "goal": "We find: 400 − 165 = .",
+  "goal": "We find: 400 − 165 = ?",
   "steps": [
    "Write 400 over 165, ones under ones.",
    "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",

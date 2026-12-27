@@ -128,7 +128,7 @@
   }
   // the words of a step; for adding, "exchange" as the lessons say it
   const PLACES = { ten: 'ones', hundred: 'tens', thousand: 'hundreds', 'ten thousand': 'thousands', 'hundred thousand': 'ten thousands' };
-  const say = (p, k) => { const c = model(p).steps[k].cap; return p.op === '+' ? c.replace(/Regroup 1 ([a-z ]+)\./, (_, w) => `Exchange 10 ${PLACES[w]} for 1 ${w}.`).replace('the regrouped', 'the exchanged') : c; };
+  const say = (p, k) => { const c = model(p).steps[k].cap; return c; };
   // the grid's size in squares (for fitting): wide, high
   const units = p => { const m = model(p); return [m.ncol + 1, m.rows.reduce((s, r) => s + (r.h === 'head' ? 0.6 : r.h === 'small' ? 0.56 : 1), 0) + 0.1]; };
   const WM = `

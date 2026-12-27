@@ -309,7 +309,7 @@
   "makePics": [{"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 3, 2, {"lab": "32"}]]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 2]}]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 2], "lab": "?"}]]}]
  },
  "pre-2": {
-  "goal": "We find: 24 + 12 = .",
+  "goal": "We find: 24 + 12 = ?",
   "steps": [
    "Write 24 and 12 in columns, ones under ones.",
    "Ones: 4 + 2 = 6.",

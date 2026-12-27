@@ -137,7 +137,7 @@
   "answer": "27 ÷ 3 = 9. 9 + 2 = 11 books."
  },
  "pre-1": {
-  "goal": "We find: 35 − 12 = .",
+  "goal": "We find: 35 − 12 = ?",
   "steps": [
    "Write 35 and 12 in columns, ones under ones.",
    "Ones: 5 − 2 = 3.",

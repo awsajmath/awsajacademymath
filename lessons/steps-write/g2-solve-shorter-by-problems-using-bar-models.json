@@ -47,7 +47,7 @@
   "answer": "14 cm is shorter than 19 cm."
  },
  "warm-1": {
-  "goal": "We find: 36 + 42 = .",
+  "goal": "We find: 36 + 42 = ?",
   "steps": [
    "Write 36 and 42 in columns, ones under ones.",
    "Ones: 6 + 2 = 8.",

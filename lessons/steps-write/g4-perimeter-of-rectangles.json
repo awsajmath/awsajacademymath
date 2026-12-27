@@ -307,7 +307,7 @@
   "answer": "A right angle is 90 degrees."
  },
  "warm-3": {
-  "goal": "We find: 530 − 147 = .",
+  "goal": "We find: 530 − 147 = ?",
   "steps": [
    "Write 530 over 147, ones under ones.",
    "Ones: 0 is less than 7. Exchange 1 ten for 10 ones.",

@@ -128,7 +128,7 @@
   "pic": {"first": true, "see": []}
  },
  "warm-3": {
-  "goal": "We find: 37 − 12 = .",
+  "goal": "We find: 37 − 12 = ?",
   "steps": [
    "Write 37 and 12 in columns, ones under ones.",
    "Ones: 7 − 2 = 5.",

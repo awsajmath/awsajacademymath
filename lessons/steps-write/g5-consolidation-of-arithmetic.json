@@ -267,7 +267,7 @@
   "answer": "3/4"
  },
  "pre-1": {
-  "goal": "We find: 400 − 125 = .",
+  "goal": "We find: 400 − 125 = ?",
   "steps": [
    "Write 400 over 125, ones under ones.",
    "Ones: 0 is less than 5. No tens: exchange 1 hundred for 10 tens.",
@@ -285,7 +285,7 @@
   "answer": "400 − 125 = 275."
  },
  "youdo-1": {
-  "goal": "We find: 4,503 − 2,178 = .",
+  "goal": "We find: 4,503 − 2,178 = ?",
   "steps": [
    "Write 4,503 over 2,178, ones under ones.",
    "Ones: 3 is less than 8. No tens: exchange 1 hundred for 10 tens.",
@@ -303,7 +303,7 @@
   "answer": "4,503 − 2,178 = 2,325."
  },
  "youdo-2": {
-  "goal": "We find: 342 × 6 = .",
+  "goal": "We find: 342 × 6 = ?",
   "steps": [
    "Write 342 with 6 under the ones.",
    "Ones: 2 × 6 = 12. Write 2, exchange 1 ten.",

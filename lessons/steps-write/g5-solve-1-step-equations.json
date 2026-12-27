@@ -31,7 +31,7 @@
   "answer": "56 ÷ 8 = 7."
  },
  "warm-3": {
-  "goal": "We find: 5,031 − 2,784 = .",
+  "goal": "We find: 5,031 − 2,784 = ?",
   "steps": [
    "Write 5,031 over 2,784. Ones: exchange 1 ten. 11 − 4 = 7.",
    "Tens: 2 is less than 8, and there are no hundreds.",

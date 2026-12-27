@@ -194,7 +194,7 @@
   "answer": "The time is 4:25."
  },
  "warm-1": {
-  "goal": "We find: 485 − 142 = .",
+  "goal": "We find: 485 − 142 = ?",
   "steps": [
    "Write 485 and 142 in columns, ones under ones.",
    "Ones: 5 − 2 = 3.",
@@ -211,7 +211,7 @@
   "answer": "485 − 142 = 343."
  },
  "youdo-4": {
-  "goal": "We find: 15 × 3 = .",
+  "goal": "We find: 15 × 3 = ?",
   "steps": [
    "Break apart 15: 10 + 5.",
    "10 × 3 = 30. 5 × 3 = 15.",
@@ -227,7 +227,7 @@
   "answer": "10 × 3 = 30. 5 × 3 = 15. 30 + 15 = 45. So 15 × 3 = 45."
  },
  "warm-0": {
-  "goal": "We find: 62 + 29 = .",
+  "goal": "We find: 62 + 29 = ?",
   "steps": [
    "Write 62 over 29, ones under ones.",
    "Ones: 2 + 9 = 11. Exchange 10 ones for 1 ten: 1 one left.",

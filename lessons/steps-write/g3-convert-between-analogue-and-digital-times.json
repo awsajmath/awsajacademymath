@@ -336,7 +336,7 @@
   "answer": "QR 375"
  },
  "warm-3": {
-  "goal": "We find: 706 − 348 = .",
+  "goal": "We find: 706 − 348 = ?",
   "steps": [
    "Write 706 over 348, ones under ones.",
    "Ones: 6 − 8? There are no tens to exchange.",

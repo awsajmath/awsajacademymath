@@ -454,7 +454,7 @@
   "answer": "7,451 rounds to 7,500."
  },
  "pre-1": {
-  "goal": "We find: 2 × 16 = .",
+  "goal": "We find: 2 × 16 = ?",
   "steps": [
    "Write 16 with 2 under the ones.",
    "Ones: 6 × 2 = 12. Write 2, exchange 1 ten.",

@@ -47,7 +47,7 @@
   "answer": "10 tens make 1 hundred."
  },
  "exit-1": {
-  "goal": "We find: 736 − 274 = .",
+  "goal": "We find: 736 − 274 = ?",
   "steps": [
    "Write 736 over 274, ones under ones.",
    "Ones: 6 − 4 = 2.",
@@ -98,7 +98,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["??5 − 146 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["??5 − 146 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["??5 − 146 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["3?5 − 146 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["385 − 146 = 239", "538 − 146 = 392"]}]]}
  },
  "exit-0": {
-  "goal": "We find: 361 − 255 = .",
+  "goal": "We find: 361 − 255 = ?",
   "steps": [
    "Write 361 over 255, ones under ones.",
    "Ones: 1 is less than 5.",
@@ -117,7 +117,7 @@
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 454 − 182 = .",
+  "goal": "We find: 454 − 182 = ?",
   "steps": [
    "Write 454 over 182, ones under ones.",
    "Ones: 4 − 2 = 2.",
@@ -135,7 +135,7 @@
   "answer": "454 − 182 = 272."
  },
  "ido-1": {
-  "goal": "We find: 829 − 145 = .",
+  "goal": "We find: 829 − 145 = ?",
   "steps": [
    "Write 829 over 145, ones under ones.",
    "Ones: 9 − 5 = 4.",
@@ -153,7 +153,7 @@
   "answer": "829 − 145 = 684."
  },
  "ido-2": {
-  "goal": "We find: 472 − 238 = .",
+  "goal": "We find: 472 − 238 = ?",
   "steps": [
    "Write 472 over 238, ones under ones.",
    "Ones: 2 is less than 8.",
@@ -171,7 +171,7 @@
   "answer": "472 − 238 = 234."
  },
  "wedo-1": {
-  "goal": "We find: 583 − 264 = .",
+  "goal": "We find: 583 − 264 = ?",
   "steps": [
    "Write 583 over 264, ones under ones.",
    "Ones: 3 is less than 4.",
@@ -189,7 +189,7 @@
   "answer": "583 − 264 = 319."
  },
  "youdo-0": {
-  "goal": "We find: 476 − 158 = .",
+  "goal": "We find: 476 − 158 = ?",
   "steps": [
    "Write 476 over 158, ones under ones.",
    "Ones: 6 is less than 8.",
@@ -208,7 +208,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "goal": "We find: 629 − 472 = .",
+  "goal": "We find: 629 − 472 = ?",
   "steps": [
    "Write 629 over 472, ones under ones.",
    "Ones: 9 − 2 = 7.",
@@ -227,7 +227,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
-  "goal": "We find: 835 − 416 = .",
+  "goal": "We find: 835 − 416 = ?",
   "steps": [
    "Write 835 over 416, ones under ones.",
    "Ones: 5 is less than 6.",
@@ -245,7 +245,7 @@
   "answer": "835 − 416 = 419."
  },
  "youdo-3": {
-  "goal": "We find: 527 − 62 = .",
+  "goal": "We find: 527 − 62 = ?",
   "steps": [
    "Write 527 over 62, ones under ones.",
    "Ones: 7 − 2 = 5.",

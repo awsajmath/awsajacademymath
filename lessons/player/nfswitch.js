@@ -119,7 +119,7 @@
       const s = c.skillOf(id) || { name: id, facts: [] }, f = (lv.facts || []).find(x => x.s === id) || (s.facts || [])[0];
       return `<div class="mixrow"><span class="n s44">${'ABCDEF'[i]}</span><b>${e(s.name)}</b>${f ? `<span class="ex fact">${c.factHTML(f, false)}</span>` : ''}</div>`;
     }).join('');
-    const drills = ['paper', 'four', 'chain'].map(k => `<button type="button" data-act="rddrill" data-v="${k}" class="${c.drill === k ? 'on' : ''}">${e(c.DRILLS[k])}</button>`).join('');
+    const drills = ['paper', 'four', 'chain'].filter(k => k !== 'chain' || c.chain !== false).map(k => `<button type="button" data-act="rddrill" data-v="${k}" class="${c.drill === k ? 'on' : ''}">${e(c.DRILLS[k])}</button>`).join('');
     const own = c.picks !== 1 || !c.cur;
     const bars = D.levels.map((x, i) => `<button type="button" data-act="lvl" data-d="${x.l - (c.cur || lessonLevel)}" class="${x.l === lessonLevel ? 'at' : x.l < lessonLevel ? 'done' : ''}${x.l === lvN && !own ? ' cur' : ''}" style="height:${Math.round(24 + 70 * (i + 1) / N)}%" title="Level ${x.l}${x.l === lessonLevel ? ': this lesson’s level' : ''}">${x.l}</button>`).join('');
     return `<style>${DCSS}</style><div class="fdw">

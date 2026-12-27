@@ -263,7 +263,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["? × 5 = ?"]}]], "write": [{"k": "eq", "rows": ["? × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = ?"]}, {"k": "eq", "rows": ["124 × 5 = 620", "160 × 5 = 800"]}]}
  },
  "warm-0": {
-  "goal": "We find: 305 − 128 = .",
+  "goal": "We find: 305 − 128 = ?",
   "steps": [
    "Write 305 over 128, ones under ones.",
    "Ones: 5 is less than 8, and there are no tens.",

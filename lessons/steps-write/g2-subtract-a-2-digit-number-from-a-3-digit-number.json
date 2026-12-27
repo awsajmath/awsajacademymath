@@ -89,7 +89,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many chairs are not in the hall.", "k", 26]}, {"k": "story", "nums": ["300", "47"], "q": "Find how many chairs are not in the hall."}, {"k": "bar", "rows": [{"parts": [[47, "47", "r"], [253, "?", "o", "d"]], "top": "300"}]}, [{"k": "bar", "rows": [{"parts": [[47, "47", "r"], [253, "?", "o", "d"]], "top": "300"}]}, {"k": "eq", "rows": ["300 − 47 = ?"]}], {"k": "col", "op": "−", "rows": ["300", "47"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[47, "47", "r"], [253, "?", "o", "d"]], "top": "300"}]}, {"k": "eq", "rows": ["300 − 47 = ?"]}]]
  },
  "warm-3": {
-  "goal": "We find: 45 + 32 = .",
+  "goal": "We find: 45 + 32 = ?",
   "steps": [
    "Write 45 and 32 in columns, ones under ones.",
    "Ones: 5 + 2 = 7.",

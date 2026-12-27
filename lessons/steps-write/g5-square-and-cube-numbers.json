@@ -446,7 +446,7 @@
   "answer": "3 × 4 × 2 = 24."
  },
  "warm-3": {
-  "goal": "We find: 1,250 × 4 = .",
+  "goal": "We find: 1,250 × 4 = ?",
   "steps": [
    "Write 1,250 with 4 under the ones.",
    "Ones: 0 × 4 = 0. Write 0.",

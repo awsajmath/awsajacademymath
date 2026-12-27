@@ -34,7 +34,7 @@
   "answer": "The time is 9 o’clock. Circle 9 o’clock."
  },
  "exit-0": {
-  "goal": "We find: 43 + 25 = .",
+  "goal": "We find: 43 + 25 = ?",
   "steps": [
    "Draw a number line. Start at 43.",
    "25 is 2 tens and 5 ones.",
@@ -54,7 +54,7 @@
   "keep": [{"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 50, 60, 70], "ring": [43]}, {"k": "gk", "p": [["b10", 0, 2, 5, {"lab": "25"}]]}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 53, 63, 70], "jumps": [[43, 53, "+10"], [53, 63, "+10"]]}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 53, 63, 70], "jumps": [[43, 53, "+10"], [53, 63, "+10"], [63, 64, ""], [64, 65, ""], [65, 66, ""], [66, 67, ""], [67, 68, ""]]}, {"k": "line", "lo": 40, "hi": 70, "step": 1, "lab": [40, 43, 53, 63, 68], "jumps": [[43, 53, "+10"], [53, 63, "+10"], [63, 64, ""], [64, 65, ""], [65, 66, ""], [66, 67, ""], [67, 68, ""]], "ring": [68]}]
  },
  "exit-1": {
-  "goal": "We find: 86 − 34 = .",
+  "goal": "We find: 86 − 34 = ?",
   "steps": [
    "Draw a number line. Start at 86.",
    "34 is 3 tens and 4 ones.",
@@ -75,7 +75,7 @@
  },
  "ido-0": {
   "boxes": ["2", "3", "57"],
-  "goal": "We find: 34 + 23 = .",
+  "goal": "We find: 34 + 23 = ?",
   "steps": [
    "Draw a number line. Start at 34.",
    "23 is 2 tens and 3 ones.",
@@ -94,7 +94,7 @@
  },
  "ido-1": {
   "boxes": ["2", "5", "43"],
-  "goal": "We find: 68 − 25 = .",
+  "goal": "We find: 68 − 25 = ?",
   "steps": [
    "Draw a number line. Start at 68.",
    "25 is 2 tens and 5 ones.",
@@ -112,7 +112,7 @@
   "answer": "68 − 25 = 43."
  },
  "wedo-0": {
-  "goal": "We find: 41 + 23 = .",
+  "goal": "We find: 41 + 23 = ?",
   "steps": [
    "Draw a number line. Start at 41.",
    "23 is 2 tens and 3 ones.",
@@ -130,7 +130,7 @@
   "answer": "41 + 23 = 64."
  },
  "wedo-1": {
-  "goal": "We find: 74 − 12 = .",
+  "goal": "We find: 74 − 12 = ?",
   "steps": [
    "Draw a number line. Start at 74.",
    "12 is 1 ten and 2 ones.",
@@ -149,7 +149,7 @@
  },
  "youdo-4": {
   "boxes": ["2", "2", "59"],
-  "goal": "We find: 37 + 22 = .",
+  "goal": "We find: 37 + 22 = ?",
   "steps": [
    "Draw a number line. Start at 37.",
    "22 is 2 tens and 2 ones.",
@@ -168,7 +168,7 @@
  },
  "youdo-5": {
   "boxes": ["2", "1", "28"],
-  "goal": "We find: 49 − 21 = .",
+  "goal": "We find: 49 − 21 = ?",
   "steps": [
    "Draw a number line. Start at 49.",
    "21 is 2 tens and 1 one.",

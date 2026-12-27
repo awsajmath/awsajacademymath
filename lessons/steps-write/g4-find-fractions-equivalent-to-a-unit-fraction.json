@@ -220,7 +220,7 @@
   "answer": "For example, 2/6, 3/9 and 4/12."
  },
  "warm-0": {
-  "goal": "We find: 732 − 458 = .",
+  "goal": "We find: 732 − 458 = ?",
   "steps": [
    "Write 732 over 458, ones under ones.",
    "Ones: 2 − 8? Exchange 1 ten for 10 ones. 12 − 8 = 4.",

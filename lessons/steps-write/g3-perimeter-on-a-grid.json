@@ -254,7 +254,7 @@
   "keep": [{"k": "open", "stops": ["150 dh", "500 dh"], "jumps": []}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"], [0, 2, "350 dh", "b"]]}]
  },
  "warm-3": {
-  "goal": "We find: 356 + 128 = .",
+  "goal": "We find: 356 + 128 = ?",
   "steps": [
    "Write 356 over 128, ones under ones.",
    "Ones: 6 + 8 = 14. Exchange 10 ones for 1 ten: 4 ones left.",

@@ -137,7 +137,7 @@
   "answer": "−4 °C"
  },
  "warm-2": {
-  "goal": "We find: 500 − 125 = .",
+  "goal": "We find: 500 − 125 = ?",
   "steps": [
    "Write 500 over 125, ones under ones.",
    "Ones: 0 is less than 5, and there are no tens.",

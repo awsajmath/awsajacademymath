@@ -444,7 +444,7 @@
   "answer": "7 × 8 = 56."
  },
  "warm-3": {
-  "goal": "We find: 532 − 164 = .",
+  "goal": "We find: 532 − 164 = ?",
   "steps": [
    "Write 532 over 164, ones under ones.",
    "Ones: 2 − 4? Exchange 1 ten for 10 ones. 12 − 4 = 8.",

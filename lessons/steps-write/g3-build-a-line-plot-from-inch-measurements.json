@@ -85,7 +85,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-2": {
-  "goal": "We find: 805 − 368 = .",
+  "goal": "We find: 805 − 368 = ?",
   "steps": [
    "Write 805 over 368, ones under ones.",
    "Ones: 5 is less than 8. No tens: exchange 1 hundred for 10 tens.",

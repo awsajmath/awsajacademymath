@@ -475,7 +475,7 @@
   "answer": "647 rounds to 650."
  },
  "warm-3": {
-  "goal": "We find: 702 − 358 = .",
+  "goal": "We find: 702 − 358 = ?",
   "steps": [
    "Write 702 over 358, ones under ones.",
    "Ones: 2 − 8? There are no tens to exchange.",

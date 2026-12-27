@@ -345,7 +345,7 @@
   "answer": "1/4 = 3/12. The missing numerator is 3."
  },
  "warm-3": {
-  "goal": "We find: 7,500 − 2,368 = .",
+  "goal": "We find: 7,500 − 2,368 = ?",
   "steps": [
    "Write 7,500 over 2,368. Ones: 0 is less than 8. No tens.",
    "Exchange 1 hundred for 10 tens, then 1 ten for 10 ones.",

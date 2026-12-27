@@ -325,7 +325,7 @@
   "answer": "60 ÷ 10 = 6."
  },
  "warm-2": {
-  "goal": "We find: 86 − 43 = .",
+  "goal": "We find: 86 − 43 = ?",
   "steps": [
    "Write 86 and 43 in columns, ones under ones.",
    "Ones: 6 − 3 = 3.",

@@ -17,7 +17,7 @@
  },
  "ido-0": {
   "boxes": ["7", "6", ">"],
-  "goal": "We find: each area, then <, > or =.",
+  "goal": "We find: each area, then <, > or = ?",
   "steps": [
    "Shape A: count each row: 3 + 3 + 1 = 7.",
    "Shape B: 2 rows of 3. Count in 3s: 3, 6. B is 6.",
@@ -50,7 +50,7 @@
  "wedo-0": {
   "asks": {"n": 3, "1": "Shape B has 2 rows of 4. What is its area?"},
   "boxes": ["9", "8", ">"],
-  "goal": "We find: each area, then <, > or =.",
+  "goal": "We find: each area, then <, > or = ?",
   "steps": [
    "Shape A: 3 rows of 3. Count in 3s: 3, 6, 9. A is 9.",
    "Shape B: 2 rows of 4. Count in 4s: 4, 8. B is 8.",
@@ -67,7 +67,7 @@
  "wedo-1": {
   "asks": {"n": 3, "2": "A and B look different. Are their areas equal?"},
   "boxes": ["12", "12", "="],
-  "goal": "We find: each area, then <, > or =.",
+  "goal": "We find: each area, then <, > or = ?",
   "steps": [
    "Shape A: 3 rows of 4. Count in 4s: 4, 8, 12. A is 12.",
    "Shape B: 2 rows of 6. Count in 6s: 6, 12. B is 12.",
@@ -146,7 +146,7 @@
  },
  "exit-0": {
   "boxes": ["9", "7", ">"],
-  "goal": "We find: each area, then <, > or =.",
+  "goal": "We find: each area, then <, > or = ?",
   "steps": [
    "Shape A: 3 rows of 3. Count in 3s: 3, 6, 9. A is 9.",
    "Shape B: count each row: 4 + 3 = 7.",
@@ -183,7 +183,7 @@
  "youdo-2": {
   "asks": {"n": 3, "2": "Which area is less: 10 or 12?"},
   "boxes": ["10", "12", "<"],
-  "goal": "We find: each area, then <, > or =.",
+  "goal": "We find: each area, then <, > or = ?",
   "steps": [
    "Shape A: 2 rows of 5. Count in 5s: 5, 10. A is 10.",
    "Shape B: 3 rows of 4. Count in 4s: 4, 8, 12. B is 12.",
@@ -258,7 +258,7 @@
   "answer": "4 × 6 = 24."
  },
  "warm-3": {
-  "goal": "We find: 325 + 487 = .",
+  "goal": "We find: 325 + 487 = ?",
   "steps": [
    "Write 325 over 487, ones under ones.",
    "Ones: 5 + 7 = 12. Exchange 10 ones for 1 ten. 2 ones left.",

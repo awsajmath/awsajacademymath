@@ -117,7 +117,7 @@
   ]
  },
  "pre-1": {
-  "goal": "We find: 1,035 − 920 = .",
+  "goal": "We find: 1,035 − 920 = ?",
   "steps": [
    "Write 1,035 over 920, ones under ones.",
    "Ones: 5 − 0 = 5.",
@@ -135,7 +135,7 @@
   "answer": "1,035 − 920 = 115."
  },
  "warm-2": {
-  "goal": "We find: 5,000 − 1,875 = .",
+  "goal": "We find: 5,000 − 1,875 = ?",
   "steps": [
    "Write 5,000 over 1,875, ones under ones.",
    "Ones: 0 is less than 5. No tens or hundreds, so exchange 1 thousand.",
@@ -153,7 +153,7 @@
   "answer": "5,000 − 1,875 = 3,125."
  },
  "warm-0": {
-  "goal": "We find: 23 × 4 = .",
+  "goal": "We find: 23 × 4 = ?",
   "steps": [
    "Write 23 with 4 under the ones.",
    "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",

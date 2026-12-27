@@ -204,7 +204,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "warm-0": {
-  "goal": "We find: 23 × 4 = .",
+  "goal": "We find: 23 × 4 = ?",
   "steps": [
    "Write 23 with 4 under the ones.",
    "Ones: 3 × 4 = 12. Write 2, exchange 1 ten.",

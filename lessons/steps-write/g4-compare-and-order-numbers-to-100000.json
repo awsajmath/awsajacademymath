@@ -476,7 +476,7 @@
   "fill": ["5,000"]
  },
  "warm-2": {
-  "goal": "We find: 700 − 250 = .",
+  "goal": "We find: 700 − 250 = ?",
   "steps": [
    "Write 700 over 250, ones under ones.",
    "Ones: 0 − 0 = 0.",

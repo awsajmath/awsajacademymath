@@ -64,7 +64,7 @@
   "answer": "7 × 4 = 28."
  },
  "warm-1": {
-  "goal": "We find: 703 − 256 = .",
+  "goal": "We find: 703 − 256 = ?",
   "steps": [
    "Write 703 over 256, ones under ones.",
    "Ones: 3 − 6? There are no tens to exchange.",

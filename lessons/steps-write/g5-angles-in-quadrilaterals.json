@@ -237,7 +237,7 @@
   "makePics": [{"k": "shape", "shapes": [{"p": [[0, 0], [140, 0], [147, 70], [14, 162]], "ang": ["85°", "95°", "120°", "x"], "right": []}]}, {"k": "angle", "from": 90, "parts": [[85, "85°", "b"], [95, "95°", "g"], [120, "120°", "p"], [60, "x", "y"]]}, [{"k": "angle", "from": 90, "parts": [[85, "85°", "b"], [95, "95°", "g"], [120, "120°", "p"], [60, "x", "y"]]}, {"k": "eq", "rows": ["a full turn = 360°"], "size": 32}]]
  },
  "pre-2": {
-  "goal": "We find: 360 − 285 = .",
+  "goal": "We find: 360 − 285 = ?",
   "steps": [
    "Write 360 over 285, ones under ones.",
    "Ones: 0 is less than 5. Exchange 1 ten: 10 − 5 = 5.",

@@ -43,7 +43,7 @@
   "answer": "a = 150°."
  },
  "pre-0": {
-  "goal": "We find: 180 − 132 = .",
+  "goal": "We find: 180 − 132 = ?",
   "steps": [
    "Write 180 over 132, ones under ones.",
    "Ones: 0 is less than 2. Exchange 1 ten: 10 − 2 = 8.",

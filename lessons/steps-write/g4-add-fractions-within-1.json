@@ -329,7 +329,7 @@
   "answer": "1/3 = 2/6"
  },
  "warm-3": {
-  "goal": "We find: 524 − 187 = .",
+  "goal": "We find: 524 − 187 = ?",
   "steps": [
    "Write 524 over 187, ones under ones.",
    "Ones: 4 is less than 7. Exchange 1 ten: 14 − 7 = 7.",

@@ -60,7 +60,7 @@
   "answer": "1/4 = 2/8. The missing numerator is 2."
  },
  "warm-3": {
-  "goal": "We find: 723 − 458 = .",
+  "goal": "We find: 723 − 458 = ?",
   "steps": [
    "Write 723 over 458, ones under ones.",
    "Ones: 3 is less than 8. Exchange 1 ten: 13 − 8 = 5.",

@@ -172,7 +172,7 @@
   "answer": "7 + 3 + 7 + 3 = 20."
  },
  "pre-1": {
-  "goal": "We find: 22 + 22 = .",
+  "goal": "We find: 22 + 22 = ?",
   "steps": [
    "Write 22 and 22 in columns, ones under ones.",
    "Ones: 2 + 2 = 4.",

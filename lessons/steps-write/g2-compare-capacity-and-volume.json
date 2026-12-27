@@ -377,7 +377,7 @@
   "answer": "300 mL"
  },
  "warm-1": {
-  "goal": "We find: 56 + 32 = .",
+  "goal": "We find: 56 + 32 = ?",
   "steps": [
    "Write 56 and 32 in columns, ones under ones.",
    "Ones: 6 + 2 = 8.",

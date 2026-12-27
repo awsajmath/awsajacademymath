@@ -490,7 +490,7 @@
   "answer": "8.3 rounds to 8."
  },
  "warm-2": {
-  "goal": "We find: 34 × 6 = .",
+  "goal": "We find: 34 × 6 = ?",
   "steps": [
    "Write 34 with 6 under the ones.",
    "Ones: 4 × 6 = 24. Write 4, exchange 2 tens.",

@@ -83,7 +83,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["1?? + 2?? = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["1?? + 2?? = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["1?7 + 2?8 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["157 + 268 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["157 + 268 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["157 + 268 = 425", "165 + 278 = 443"]}]]}
  },
  "warm-3": {
-  "goal": "We find: 151 + 426 = .",
+  "goal": "We find: 151 + 426 = ?",
   "steps": [
    "Write 151 and 426 in columns, ones under ones.",
    "Ones: 1 + 6 = 7.",

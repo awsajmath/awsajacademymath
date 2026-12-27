@@ -359,7 +359,7 @@
   "answer": "9 × 2 = 18."
  },
  "pre-2": {
-  "goal": "We find: 45 − 15 = .",
+  "goal": "We find: 45 − 15 = ?",
   "steps": [
    "Write 45 and 15 in columns, ones under ones.",
    "Ones: 5 − 5 = 0.",
@@ -376,7 +376,7 @@
   "answer": "45 − 15 = 30."
  },
  "warm-2": {
-  "goal": "We find: 56 + 37 = .",
+  "goal": "We find: 56 + 37 = ?",
   "steps": [
    "Write 56 over 37, ones under ones.",
    "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten: 3 ones left.",

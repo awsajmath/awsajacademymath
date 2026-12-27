@@ -451,7 +451,7 @@
   }
  },
  "warm-1": {
-  "goal": "We find: 245 + 368 = .",
+  "goal": "We find: 245 + 368 = ?",
   "steps": [
    "Write 245 over 368, ones under ones.",
    "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten. 3 ones left.",

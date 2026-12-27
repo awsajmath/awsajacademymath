@@ -59,7 +59,7 @@
   "answer": "4,850 rounds to 4,900."
  },
  "warm-3": {
-  "goal": "We find: 7,003 − 2,648 = .",
+  "goal": "We find: 7,003 − 2,648 = ?",
   "steps": [
    "Write 7,003 over 2,648. Ones: 3 − 8? No tens or hundreds.",
    "Exchange 1 thousand for 10 hundreds, then 1 hundred for 10 tens.",

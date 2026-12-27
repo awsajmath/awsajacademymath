@@ -320,7 +320,7 @@
  },
  "exit-0": {
   "asks": {"n": 4, "2": "Which is less: 60 seconds or 70 seconds?"},
-  "goal": "We find: the unit for 5 star jumps, and <, > or =.",
+  "goal": "We find: the unit for 5 star jumps, and <, > or = ?",
   "steps": [
    "5 star jumps are quick. Quick jobs take seconds.",
    "Compare. Change 1 minute to 60 seconds.",
