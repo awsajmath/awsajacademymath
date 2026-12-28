@@ -59,16 +59,16 @@
   24078,
   "8c90c08e81"
  ],
- "Rice for 6 people uses 4 cups. Find 3 other amounts. Use whole cups and whole people.": [
-  "نطبخ الأرز لـ 6 أشخاص. نحتاج إلى 4 أكواب من الأرز. أوجد 3 كميات أخرى. استخدم أكوابا كاملة وأعدادا كاملة من الأشخاص.",
-  285520,
-  33092,
-  "ca1a4ff514"
- ],
  "6 cookies use 60 g chocolate chips. Amir has 240 g. Find the greatest number of cookies.": [
   "تحتاج 6 قطع بسكويت إلى 60 غراما من حبيبات الشوكولاتة. لدى أمير 240 غراما. أوجد أكبر عدد من قطع البسكويت يمكن أن يصنعه.",
-  318612,
+  285520,
   39024,
   "f5dc969166"
+ ],
+ "Rice for 6 people uses 4 cups. Find 3 other amounts. Use whole cups and whole people.": [
+  "نطبخ الأرز لـ 6 أشخاص. نحتاج إلى 4 أكواب من الأرز. أوجد 3 كميات أخرى. استخدم أكوابا كاملة وأعدادا كاملة من الأشخاص.",
+  324544,
+  33092,
+  "ca1a4ff514"
  ]
 }

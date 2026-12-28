@@ -29,23 +29,23 @@
   27005,
   "bb095a26d5"
  ],
+ "A game starts at 2:15. It lasts 30 minutes. Find the end time.": [
+  "تبدأ المباراة الساعة 2:15. مدتها 30 دقيقة. أوجد وقت النهاية.",
+  156950,
+  17554,
+  "a1e7db6023"
+ ],
  "A TV show starts at 7:30 p.m. It lasts three-quarters of an hour. 1. Write the minutes. 2. Write the end time.": [
   "يبدأ برنامج التلفاز الساعة 7:30 مساء. مدته 3/4 ساعة. السؤال الأول: اكتب المدة بالدقائق. السؤال الثاني: اكتب وقت النهاية.",
-  156950,
+  174504,
   38597,
   "4ca6f161ef"
  ],
  "A show lasts 45 minutes. It starts before 4:00 and ends after 4:00. Find 3 ways.": [
   "مدة العرض 45 دقيقة. يبدأ قبل الساعة 4:00 وينتهي بعد الساعة 4:00. أوجد 3 طرق.",
-  195547,
+  213101,
   26127,
   "14198dc3dc"
- ],
- "A game starts at 2:15. It lasts 30 minutes. Find the end time.": [
-  "تبدأ المباراة الساعة 2:15. مدتها 30 دقيقة. أوجد وقت النهاية.",
-  221674,
-  17554,
-  "a1e7db6023"
  ],
  "Use 2 cards. The time between them is 75 minutes. Find 2 ways.": [
   "استخدم بطاقتين. الوقت بينهما 75 دقيقة. أوجد طريقتين.",

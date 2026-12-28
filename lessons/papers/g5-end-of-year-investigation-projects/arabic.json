@@ -5,46 +5,46 @@
   38755,
   "a9889f7961"
  ],
+ "The class has QR 350. The fence is QR 300. The seeds are QR 36. Is there enough money? How much is left?": [
+  "لدى الصف 350 ريالا. ثمن السياج 300 ريال. ثمن البذور 36 ريالا. هل يكفي المال؟ كم ريالا بقي؟",
+  38755,
+  27028,
+  "0b1d5e0235"
+ ],
  "QR 140 of the budget is left. A pizza costs QR 35. How many pizzas can we buy?": [
   "بقي من المال 140 ريالا. ثمن البيتزا الواحدة 35 ريالا. كم بيتزا يمكن أن نشتري؟",
-  38755,
+  65783,
   24880,
   "437f327d76"
  ],
  "A garden bed is 6 m long and 4 m wide. Find the area.": [
   "طول حوض الزرع 6 أمتار. عرضه 4 أمتار. أوجد المساحة.",
-  63635,
+  90663,
   14207,
   "e98c666fec"
  ],
  "1 packet of seeds covers 3 m². How many packets do we need for 24 m²?": [
   "يكفي كيس البذور الواحد لـ 3 أمتار مربعة. كم كيسا نحتاج لـ 24 مترا مربعا؟",
-  77842,
+  104870,
   23011,
   "6674df98c0"
  ],
  "A pizza costs QR 30. A cake costs QR 20. Buy some of each. Spend exactly QR 200. Find all 3 ways.": [
   "ثمن البيتزا 30 ريالا. ثمن الكعكة 20 ريالا. اشترِ من كل نوع. اصرف 200 ريال بالضبط. أوجد كل الطرق الـ 3.",
-  100853,
+  127881,
   23377,
   "e8b5c89304"
  ],
  "A fence goes around the bed (20 m). The fence costs QR 15 for each meter. Find the cost.": [
   "حول حوض الزرع سياج طوله 20 مترا. ثمن كل متر من السياج 15 ريالا. أوجد ثمن السياج كله.",
-  124230,
+  151258,
   23960,
   "a1612b2aa4"
  ],
  "A packet costs QR 4 . 50. Find the cost of 8 packets.": [
   "ثمن الكيس الواحد 4.50 ريال. أوجد ثمن 8 أكياس.",
-  148190,
+  175218,
   18976,
   "f0ccca3658"
- ],
- "The class has QR 350. The fence is QR 300. The seeds are QR 36. Is there enough money? How much is left?": [
-  "لدى الصف 350 ريالا. ثمن السياج 300 ريال. ثمن البذور 36 ريالا. هل يكفي المال؟ كم ريالا بقي؟",
-  167166,
-  27028,
-  "0b1d5e0235"
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "1 day is 24 hours. 12 hours are gone. How many hours are left?": [
+  "في اليوم الواحد 24 ساعة. مرت 12 ساعة. كم ساعة بقيت؟",
+  0,
+  16536,
+  "3f99179f80"
+ ],
+ "1 day is 24 hours. How many hours are in 2 days?": [
+  "في اليوم الواحد 24 ساعة. كم ساعة في يومين؟",
+  16536,
+  12486,
+  "7b11624a95"
+ ]
+}

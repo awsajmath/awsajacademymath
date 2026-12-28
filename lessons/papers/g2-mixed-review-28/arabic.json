@@ -1,0 +1,20 @@
+{
+ "There are 4 boxes. Each box has 3 toy cars. How many toy cars are there?": [
+  "هناك 4 علب. في كل علبة 3 سيارات ألعاب. كم عدد السيارات الألعاب؟",
+  0,
+  14650,
+  "0a98ee20ff"
+ ],
+ "There are 6 nests. Each nest has 2 eggs. How many eggs are there?": [
+  "هناك 6 أعشاش. في كل عش بيضتان. كم عدد البيض كله؟",
+  14650,
+  11702,
+  "857e01058a"
+ ],
+ "A farm has 426 sheep. It sells 181 sheep. How many sheep are left?": [
+  "في المزرعة 426 خروفا. تبيع المزرعة 181 خروفا. كم خروفا بقي؟",
+  26352,
+  22903,
+  "020d6fb884"
+ ]
+}

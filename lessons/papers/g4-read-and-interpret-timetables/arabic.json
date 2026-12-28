@@ -35,28 +35,28 @@
   26641,
   "3b802bc8f4"
  ],
+ "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.": [
+  "يغادر القطار الساعة 12:15. يصل القطار الساعة 14:31. كم مدة الرحلة؟",
+  140209,
+  28806,
+  "e2dcaf5268"
+ ],
  "The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes.": [
   "قطار الساعة 9:30 يكون عند الحديقة الساعة 10:22. كم مدة الرحلة من الحديقة إلى وسط المدينة؟",
-  140209,
+  169015,
   32263,
   "6e5da62f33"
  ],
  "The 08:30 train is faster than the 08:10 train. Explain why.": [
   "قطار الساعة 8:30 أسرع من قطار الساعة 8:10. اشرح السبب.",
-  172472,
+  201278,
   23170,
   "868e7f6c9d"
  ],
  "Every bus takes 35 minutes from School to the Library. Write the times for 3 buses.": [
   "تحتاج كل حافلة إلى 35 دقيقة من المدرسة إلى المكتبة. اكتب الأوقات لـ 3 حافلات.",
-  195642,
+  224448,
   25545,
   "cf8e2f7b10"
- ],
- "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.": [
-  "يغادر القطار الساعة 12:15. يصل القطار الساعة 14:31. كم مدة الرحلة؟",
-  221187,
-  28806,
-  "e2dcaf5268"
  ]
 }

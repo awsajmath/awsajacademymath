@@ -1,0 +1,26 @@
+{
+ "Huda walks 2 3 4 km. Then she walks 1 1 2 km. How far does she walk in all?": [
+  "تمشي هدى 2 3/4 كيلومتر. ثم تمشي 1 1/2 كيلومتر. كم كيلومترا تمشي هدى في المجموع؟",
+  0,
+  26444,
+  "90be8dd5e7"
+ ],
+ "A bag of rice has a mass of 4,500 grams. How many kilograms is that?": [
+  "كتلة كيس الأرز 4,500 غرام. كم كيلوغراما كتلة الكيس؟",
+  26444,
+  19137,
+  "6ebdedb80e"
+ ],
+ "Omar buys 1 bag for QR 25 and 3 books for QR 12 each. How much does he pay?": [
+  "يشتري عمر حقيبة واحدة ثمنها 25 ريالا. ويشتري 3 كتب ثمن كل كتاب 12 ريالا. كم ريالا يدفع عمر؟",
+  45581,
+  28716,
+  "0707f5e1d5"
+ ],
+ "A mat is 2 . 3 m long and 1 . 4 m wide. Find the area.": [
+  "طول البساط 2.3 متر وعرضه 1.4 متر. أوجد المساحة.",
+  74297,
+  21910,
+  "7cedff5364"
+ ]
+}

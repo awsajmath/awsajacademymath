@@ -1,0 +1,14 @@
+{
+ "Dana has 2 red balls and 5 blue balls. How many balls in all?": [
+  "لدى دانة كرتان لونهما أحمر و5 كرات لونها أزرق. كم عدد الكرات كلها؟",
+  0,
+  20400,
+  "ef512dcc64"
+ ],
+ "3 children play. 3 more come. How many children now?": [
+  "يلعب 3 أطفال. يأتي 3 أطفال آخرون. كم طفلا هناك الآن؟",
+  20400,
+  14132,
+  "351632abda"
+ ]
+}

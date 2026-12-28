@@ -1,0 +1,32 @@
+{
+ "7 children each hold up 5 fingers. How many fingers are there?": [
+  "يرفع 7 أطفال أصابعهم. يرفع كل طفل 5 أصابع. كم عدد الأصابع كلها؟",
+  0,
+  17355,
+  "f0278660fb"
+ ],
+ "There are 32 wheels. One car has 4 wheels. How many cars are there?": [
+  "هناك 32 عجلة. للسيارة الواحدة 4 عجلات. كم عدد السيارات؟",
+  17355,
+  15647,
+  "1fd0880aa6"
+ ],
+ "Reem buys 7 tickets. Each ticket costs 9 riyals. How much does she pay?": [
+  "تشتري ريم 7 تذاكر. ثمن كل تذكرة 9 ريالات. كم ريالا تدفع ريم؟",
+  33002,
+  15450,
+  "5e5af767d0"
+ ],
+ "There are 5 oranges. Each orange is cut into 2 equal halves. How many halves are there? Circle the fraction.": [
+  "هناك 5 برتقالات. نقطع كل برتقالة إلى نصفين متساويين. كم عدد الأنصاف؟ ضع دائرة حول الكسر الذي يبين عدد الأنصاف.",
+  48452,
+  29222,
+  "357fd203a7"
+ ],
+ "One box holds 10 crayons. How many crayons are in 9 boxes?": [
+  "في العلبة الواحدة 10 أقلام تلوين. كم قلما في 9 علب؟",
+  77674,
+  13796,
+  "220dd6e0d9"
+ ]
+}

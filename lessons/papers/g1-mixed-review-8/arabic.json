@@ -1,0 +1,26 @@
+{
+ "It is 9 o’clock in the morning. How many hours is it to 12 noon?": [
+  "الساعة الآن 9 في الصباح. كم ساعة بقيت حتى الساعة 12 ظهرا؟",
+  0,
+  19458,
+  "2eb92e6f50"
+ ],
+ "There are 18 pears. One half of the pears are for Noor. How many pears is that?": [
+  "هناك 18 حبة كمثرى. نصف الحبات لنور. كم حبة كمثرى لنور؟",
+  19458,
+  15502,
+  "4daa89d843"
+ ],
+ "The class is at the museum from 12 noon to 5 o’clock. How many hours is that?": [
+  "طلاب الصف في المتحف من الساعة 12 ظهرا إلى الساعة 5. كم ساعة يبقى الطلاب في المتحف؟",
+  34960,
+  27500,
+  "234fc079cf"
+ ],
+ "Dana has 35 stamps. Dana gets 8 more stamps. How many stamps are there now?": [
+  "لدى دانة 35 طابعا. تحصل دانة على 8 طوابع أخرى. كم طابعا لديها الآن؟",
+  62460,
+  19269,
+  "71cbf9a0e7"
+ ]
+}

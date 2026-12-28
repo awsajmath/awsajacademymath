@@ -41,16 +41,16 @@
   32875,
   "957b287b45"
  ],
- "There are 16,700 people at a book fair. 9,080 are adults. The rest are children. Find how many more adults than children.": [
-  "في معرض الكتاب 16,700 شخص. منهم 9,080 شخصا من الكبار. الباقي أطفال. بكم يزيد عدد الكبار على عدد الأطفال؟",
-  249061,
-  36603,
-  "908ca14b2e"
- ],
  "Ali has 250 stickers. Bilal has 75 more stickers than Ali. Find the stickers altogether.": [
   "لدى علي 250 ملصقا. لدى بلال أكثر من علي بـ 75 ملصقا. كم ملصقا لديهما في المجموع؟",
-  285664,
+  249061,
   27285,
   "c322a9ef83"
+ ],
+ "There are 16,700 people at a book fair. 9,080 are adults. The rest are children. Find how many more adults than children.": [
+  "في معرض الكتاب 16,700 شخص. منهم 9,080 شخصا من الكبار. الباقي أطفال. بكم يزيد عدد الكبار على عدد الأطفال؟",
+  276346,
+  36603,
+  "908ca14b2e"
  ]
 }

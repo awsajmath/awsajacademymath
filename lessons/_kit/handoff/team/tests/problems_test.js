@@ -40,7 +40,7 @@ async function lesson(p, slug) {
     const n = `${slug} slide ${i + 1}`;
     ok(!r.a.length, `${n}: before, ${r.a.slice(0, 3).join('; ')}`); ok(!r.b.length, `${n}: with Arabic, ${r.b.slice(0, 3).join('; ')}`);
     ok(r.ar === D[t][0] && r.played === 1 && r.on, `${n}: Arabic words and sound (${r.played})`); ok(r.px >= 20, `${n}: Arabic is ${Math.round(r.px)} px`);
-    ok(r.said.length >= 2 && r.said.every(x => x.startsWith('0.75 ') && !/★|QR|\d (cm|m|mL|L|g|dh)\b|\d \d|\d \. \d/.test(x.slice(5))), `${n}: English sentence by sentence: ${JSON.stringify(r.said)}`); ok(again, `${n}: the X and a second tap close the Arabic`);
+    ok(r.said.length >= Math.min(2, (t.match(/[.?!](?=\s|$)/g) || [1]).length) && r.said.every(x => x.startsWith('0.75 ') && !/★|QR|\d (cm|m|mL|L|g|dh)\b|\d \d|\d \. \d/.test(x.slice(5))), `${n}: English sentence by sentence: ${JSON.stringify(r.said)}`); ok(again, `${n}: the X and a second tap close the Arabic`);
   }
   // the PDF view: go to each problem on the sheet; its pair of buttons is there, and the Arabic is its own
   await p.evaluate(() => AwsajPlayer.setMode('sheet')); await p.waitForFunction(() => document.querySelector('.hpage iframe.hframe'), null, { timeout: 15000 }).catch(() => { }); await p.waitForTimeout(1200);

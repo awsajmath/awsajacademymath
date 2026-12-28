@@ -17,52 +17,40 @@
   31898,
   "181762a9fd"
  ],
- "5 friends share QR 15 and 50 dh equally. How much does each friend get?": [
-  "يتقاسم 5 أصدقاء 15 ريالا و50 درهما بالتساوي. كم يأخذ كل صديق؟",
-  69824,
-  22397,
-  "6431b310ed"
- ],
  "Huda has QR 10. She buys a bag for QR 6 and 75 dh. Which calculation finds her change? Circle it.": [
   "لدى هدى 10 ريالات. تشتري هدى حقيبة بـ 6 ريالات و75 درهما. أي عملية حسابية تعطي الباقي لها؟ ضع دائرة حولها.",
-  92221,
+  69824,
   30046,
   "ab43595aac"
  ],
  "A juice costs QR 2 and 25 dh. A bag costs QR 3 and 50 dh. Find the total.": [
   "ثمن العصير ريالان و25 درهما. ثمن الحقيبة 3 ريالات و50 درهما. أوجد المجموع.",
-  122267,
+  99870,
   25618,
   "1a838e1a5d"
  ],
  "You have QR 10. Buy 3 things. You can buy the same thing again. Find 2 ways.": [
   "لديك 10 ريالات. اشترِ 3 أشياء. يمكن أن تشتري الشيء نفسه مرة أخرى. أوجد طريقتين.",
-  147885,
+  125488,
   20475,
   "028fa55120"
  ],
- "Lulwa has QR 10. She buys a ball for QR 3 and 85 dh. Which calculation finds her change? Circle it.": [
-  "لدى لولوة 10 ريالات. تشتري لولوة كرة بـ 3 ريالات و85 درهما. أي عملية حسابية تعطي الباقي لها؟ ضع دائرة حولها.",
-  168360,
-  31479,
-  "8ae4550ade"
- ],
  "Omar has QR 10. He spends QR 6 and 40 dh. How much is left?": [
   "لدى عمر 10 ريالات. يصرف عمر 6 ريالات و40 درهما. كم بقي؟",
-  199839,
+  145963,
   17540,
   "c5a6de7d35"
  ],
  "Pencils cost QR 1 and 25 dh each. Find the cost of 4 pencils.": [
   "ثمن كل قلم رصاص ريال واحد و25 درهما. أوجد ثمن 4 أقلام.",
-  217379,
+  163503,
   20347,
   "c47290abfe"
  ],
- "A book costs QR 1 and 50 dh more than a pen. The total is less than QR 10. Find 2 ways.": [
-  "ثمن الكتاب أكثر من ثمن القلم بريال واحد و50 درهما. مجموع ثمن الاثنين أقل من 10 ريالات. أوجد طريقتين.",
-  237726,
-  29296,
-  "5ccbc2276d"
+ "Lulwa has QR 10. She buys a ball for QR 3 and 85 dh. Which calculation finds her change? Circle it.": [
+  "لدى لولوة 10 ريالات. تشتري لولوة كرة بـ 3 ريالات و85 درهما. أي عملية حسابية تعطي الباقي لها؟ ضع دائرة حولها.",
+  183850,
+  31479,
+  "8ae4550ade"
  ]
 }

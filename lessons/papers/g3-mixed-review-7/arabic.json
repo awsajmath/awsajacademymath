@@ -1,0 +1,14 @@
+{
+ "A toy costs 28 riyals. A book costs 15 riyals. How much do they cost together?": [
+  "ثمن اللعبة 28 ريالا. ثمن الكتاب 15 ريالا. كم ريالا ثمنهما في المجموع؟",
+  0,
+  21926,
+  "d163d3f35a"
+ ],
+ "Noor has 50 riyals. She spends 32 riyals. How much money does Noor have left?": [
+  "لدى نور 50 ريالا. تصرف نور 32 ريالا. كم ريالا بقي معها؟",
+  21926,
+  15924,
+  "70b1ae8bef"
+ ]
+}

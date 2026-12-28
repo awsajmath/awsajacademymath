@@ -47,40 +47,34 @@
   17352,
   "834405cb93"
  ],
- "Ali has 11 cars. Some are in a box and some are on the floor. How many could be in each place?": [
-  "لدى علي 11 سيارة. بعضها في الصندوق وبعضها على الأرض. كم سيارة يمكن أن تكون في الصندوق؟ وكم سيارة على الأرض؟",
-  148479,
-  29917,
-  "f2456636a2"
- ],
  "There are 9 hats and 9 scarves in a shop. Find how many hats and scarves there are in all.": [
   "في المتجر 9 قبعات و9 أوشحة. كم عدد القبعات والأوشحة في المجموع؟",
-  178396,
+  148479,
   19210,
   "e99069517c"
  ],
+ "There are 12 chairs. 5 chairs are red. The rest are black. Find how many chairs are black.": [
+  "هناك 12 كرسيا. 5 كراسي لونها أحمر. باقي الكراسي لونها أسود. كم كرسيا لونه أسود؟",
+  167689,
+  19688,
+  "a9e8e16bbb"
+ ],
  "There are some red fish and 8 blue fish in a tank. There are 14 fish in all. Find how many fish are red.": [
   "في الحوض بعض السمكات الحمراء و8 سمكات زرقاء. عدد السمكات كلها 14. كم سمكة لونها أحمر؟",
-  197606,
+  187377,
   26425,
   "97c33fea53"
  ],
  "There are 15 books. 6 books are on the table. The rest are on the shelf. Find how many books are on the shelf.": [
   "هناك 15 كتابا. 6 كتب على الطاولة. باقي الكتب على الرف. كم كتابا على الرف؟",
-  224031,
+  213802,
   16392,
   "5ef3148b7f"
  ],
  "There are 13 shells in 2 jars. How many shells could be in each jar?": [
   "هناك 13 صدفة في برطمانين. كم صدفة يمكن أن تكون في كل برطمان؟",
-  240423,
+  230194,
   18740,
   "f1ce54a37f"
- ],
- "There are 12 chairs. 5 chairs are red. The rest are black. Find how many chairs are black.": [
-  "هناك 12 كرسيا. 5 كراسي لونها أحمر. باقي الكراسي لونها أسود. كم كرسيا لونه أسود؟",
-  259163,
-  19688,
-  "a9e8e16bbb"
  ]
 }
