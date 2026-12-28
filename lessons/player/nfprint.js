@@ -38,6 +38,9 @@
   const NOTFOR = { PK: ['sprint', 'stacked', 'runs', 'ladder20', 'fourwork', 'chains', 'recchain'], K: ['sprint', 'stacked', 'runs', 'ladder20', 'fourwork', 'chains', 'recchain'], G1: ['fourwork'], G2: ['fourwork'] };
   const fitFor = (type, grade) => (NOTFOR[grade] || []).includes(type) ? { ok: false, why: /^(PK|K)$/.test(grade) ? 'Not for PK4/K' : 'Not for Grades 1 and 2' } : { ok: true };
   const smallGrade = g => g === 'PK' || g === 'K';
+  const BIG = {};   // the same page types with big answer boxes (opt.big, nfbig.js, 28 Dec)
+  // Grade 5 keeps the pages it has, but for the ones that have a new layout in every grade
+  const bigOf = (type, picks, opt) => opt.big && BIG[type] && !(BIG[type].not5 && picks.every(p => p.grade === 'G5')) ? BIG[type] : null;
   function add(def) { if (EXT[def.id]) return; EXT[def.id] = def; TYPES.push({ id: def.id, name: def.name, what: def.what, sketch: def.sketch || '' }); if (def.css) XCSS.push(def.css); }
 
   /* ---------------------------------------------------------------- reading a fact */
@@ -385,6 +388,7 @@ ${many ? '' : tags}</div>
   const withCommas = picks => (picks || []).map(p => p.facts && p.facts.some(f => RAW4.test(f.t) || RAW4.test(String(f.a))) ? Object.assign({}, p, { facts: p.facts.map(comma1) }) : p);
   function plan(type, picks, opt) {
     opt = opt || {}; picks = withCommas(picks);
+    { const B = bigOf(type, picks, opt); if (B) return B.plan(picks, opt); }
     if (EXT[type]) { if (!picks.some(p => (p.facts || []).length)) return { ok: false, why: 'Pick a skill first.' }; return EXT[type].plan(picks, opt, K); }
     if (type === 'each') { const ps = picks.map(p => plan('across', [p], opt)); return ps.some(x => x.ok) ? { ok: true } : ps[0] || { ok: false, why: 'Pick a skill first.' }; }
     const all = picks.flatMap(p => p.facts || []);
@@ -479,14 +483,18 @@ ${many ? '' : tags}</div>
     const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : opt.beat ? BEAT : '';
     const go = !opt.timer ? '' : type === 'sections' || type === 'div3' ? ' Start at 1.' : ' Start at 1. Go across each row.';   // a second line of words would take the room of the problems
     const used = [];
-    if (EXT[type]) {
+    const big = bigOf(type, picks, opt);
+    if (EXT[type] && !big) {
       const B = EXT[type].build({ picks, opt, pl, setNo, avoid, r, code, tags, time, space, sprint, go, names, one }, K);
       if (!B) return null;
       Object.assign(B.o, { total: B.o.total || B.used.length, tags: B.o.tags || tags, time: B.o.time != null ? B.o.time : time, code });
       return { o: B.o, mk: B.mk, sprint: B.sprint != null ? B.sprint : sprint, used: B.used, n: B.used.length, shape: B.shape || null, secs: B.secs || null, raw: !!B.raw };
     }
-    let o, mk, shape = null, secs = null;   // secs: [{L, name, from, to}] for marking on the board
-    if (type === 'across') {
+    let o, mk, shape = null, secs = null, raw = false, bar = sprint;   // secs: [{L, name, from, to}] for marking on the board
+    if (big) {
+      const B = big.build({ picks, opt, pl, setNo, avoid, r, code, tags, time, space, sprint, go, names, one });
+      o = B.o; mk = B.mk; shape = B.shape || null; secs = B.secs || null; raw = !!B.raw; if (B.sprint != null) bar = B.sprint; used.push(...B.used);
+    } else if (type === 'across') {
       const pools = picks.map(p => p.facts || []);
       const mixed = !one;
       let rowsA;
@@ -565,9 +573,9 @@ ${many ? '' : tags}</div>
       tags.push('Support');
       mk = key => parts.map((p, i) => sec('ABC'[i], p.k[1], p.k[2], p.list.length, p.rows, grid(4, p.list.map((f, j) => cell(p.st + j + 1, picFact(f, key))), h(p.rows), 'insec bigp', false))).join('');
     }
-    if (opt.secret && SECRET_T.includes(type)) { const sw = secretPick(used, rng((opt.code || 1000) * 31 + setNo * 977)), base = mk; if (sw) mk = key => base(key) + secretHTML(sw, key); }
-    o.total = used.length; o.tags = tags; o.time = time; o.code = code;
-    return { o, mk, sprint, used, n: used.length, shape, secs };
+    if (opt.secret && !raw && SECRET_T.includes(type)) { const sw = secretPick(used, rng((opt.code || 1000) * 31 + setNo * 977)), base = mk; if (sw) mk = key => base(key) + secretHTML(sw, key); }
+    o.total = used.length; o.tags = (big && o.tags) || tags; o.time = raw ? '' : time; o.code = code;
+    return { o, mk, sprint: bar, used, n: used.length, shape, secs, raw };
   }
 
   function doc(type, picks, opt) {
@@ -722,6 +730,6 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 
   // the kit the page files build with
   const K = { esc, rng, shuffle, draw, parted, once, keyOf, box, cmp, frac, across, inner, promptOf, isCmp, isVert, VERT, vf, divOf, ldiv, gPic, width, rowMin, colsFor, spanOf, pack, heights, rowH, units,
-    head, foot, sheet, cell, grid, sec, rowsH, levelTag, GNAME, want, BODY, TIMES, BOLT, WATCH, tf, dotsHTML, picKind, picFact, capOf, writeWhat, REP, SMALL_N };
-  window.AwsajNFPrint = { TYPES, plan, doc, open, add, K, fitFor, smallGrade, NOTFOR, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
+    head, foot, sheet, cell, grid, sec, rowsH, levelTag, GNAME, want, BODY, TIMES, BOLT, WATCH, tf, dotsHTML, picKind, picFact, picture, PICKINDS, capOf, writeWhat, REP, SMALL_N, uses, use, xH };
+  window.AwsajNFPrint = { TYPES, plan, doc, open, add, big: (id, def) => { BIG[id] = def; }, isBig: id => !!BIG[id], css: t => XCSS.push(t), K, fitFor, smallGrade, NOTFOR, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
 })();

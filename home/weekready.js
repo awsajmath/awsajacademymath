@@ -240,7 +240,7 @@
   }
   // what a lesson reads only when a teacher opens it: Sheet, Extra Practice, Number Fluency, the Group lesson, Print, the settings
   var LATER = ('vendor/pdf.worker.min.js vendor/qrcode.min.js aplus.js aplus.css aplus_places.js looks.js looks.css sheetkey.js seqbar.js seqbar.css coach.js coach.css flow.css endlesson.js tour.js catchup.js catchup.css catchstore.js ' +
-    'xpsheet.js xpsheet_skills.json regenview.js regenview.css manip.js ladders.json standards.json databundles.js hwcheck.js hwcheck.css shortprint.js shortprev.json fluencypage.js nfprint.js nfday.js nfcards.js nfpens.js nfswitch.js nfpages-a.js nfpages-b.js nfpages-c.js fluency/index.json').split(' ');
+    'xpsheet.js xpsheet_skills.json regenview.js regenview.css manip.js ladders.json standards.json databundles.js hwcheck.js hwcheck.css shortprint.js shortprev.json fluencypage.js nfprint.js nfbig.js nfday.js nfcards.js nfpens.js nfswitch.js nfpages-a.js nfpages-b.js nfpages-c.js fluency/index.json').split(' ');
   function sheets(L) {   // the lesson's sheet pages, with the styles and scripts they ask for
     var x = [abs(L.path + 'sheet.html'), abs(L.path + 'extra.html')];
     return Promise.all(x.map(function (u) { return fetch(u).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {

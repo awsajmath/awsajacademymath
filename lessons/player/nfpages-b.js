@@ -204,6 +204,7 @@
     const t = u.length > 1 ? u.slice(0, -1).join(', ') + ' and ' + u[u.length - 1] : u[0];
     return t.charAt(0).toUpperCase() + t.slice(1);
   }
+  NP.chainKit = { opText, stepT, opsLine, stepsOf, hasSteps, lvTag, fmt };   // for the big chains (nfbig.js)
   NP.add({
     id: 'chains', name: 'Number chains', what: 'Three chains. Each answer starts the next step. A box after every step.',
     sketch: '<i class="v" style="border-radius:50%;background:#1F4E8C;width:9px;height:9px"></i><i style="width:7px"></i><i style="width:7px"></i><i style="width:7px"></i><i class="v" style="border-radius:50%;background:#1F4E8C;width:9px;height:9px"></i><i style="width:7px"></i><i style="width:7px"></i><i style="width:7px"></i><i class="v" style="border-radius:50%;background:#1F4E8C;width:9px;height:9px"></i><i style="width:7px"></i><i style="width:7px"></i><i style="width:7px"></i>',
