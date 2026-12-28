@@ -87,7 +87,8 @@
           from: I.first.b !== c ? I.first : null, goes: I.last.b !== c ? I.last : null, ends: I.end.b !== c && I.last.b === c ? I.end : null }; });
       const others = rows.filter(r => r.other || !(P.main || []).includes(r.id));
       // a unit too small for a heading of its own (its lessons sit in More lessons): its challenge task shows there
-      const small = [...new Set(others.map(r => r.id))].filter(id => id && UN[id] && !plan.order.some(k => (plan.blocks[k].main || []).includes(id))).map(id => ({ id, name: UN[id].name || id }));
+      // (K.MD.4 and G1.OA.2 have only one or two lessons in a year and no challenge task or family page, so no buttons)
+      const small = [...new Set(others.map(r => r.id))].filter(id => id && UN[id] && !['K.MD.4', 'G1.OA.2'].includes(id) && !plan.order.some(k => (plan.blocks[k].main || []).includes(id))).map(id => ({ id, name: UN[id].name || id }));
       // the weekly quiz of a week goes with the unit that has the week's last lesson; weeks with no unit lesson, with More lessons
       const quiz = {}; if (u.kind !== 'enrich') rows.forEach(r => { const own = !r.other && (P.main || []).includes(r.id); if (own) quiz[r.wk] = r.id; else if (!quiz[r.wk]) quiz[r.wk] = 'other'; });
       return { c, P, u, key, col: MA_TILE_COL[key] || '#E9E2D3', code: u.kind === 'enrich' ? 'E' : 'D' + (P.bi + 1), name: u.n, rows, w, d0, d1: near ? exIso : rows.length ? rows[rows.length - 1].iso : last(w[1]), stat: stat([w[0], near ? exE.wk : w[1]]),
@@ -123,8 +124,9 @@
     // A week with no lesson (a slow pacing, or PK): the chip stays on the unit the week falls in
     const TODAY = AWn ? AWn.today() : '', hasNow = L => L.some(r => r.wk === wkNow), wkChip = on => (on ? h('em', { className: 'pc-nw', 'data-now-chip': 'unit' }, STX.now) : null);
     // a lesson added to this pacing after its week had passed (st.ad, lessons/_kit/pacing_priority.py): to catch up this year
-    const late = r => !!(r.st.ad && r.iso && r.iso < r.st.ad), LATE = 'New on this pacing. Its week has passed: teach it on a free day';
-    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, today: !!r.iso && r.iso === TODAY, big: tab === 'teach' && r.wk === wkNow, why: late(r) ? 'Catch-up' : r.other ? r.why : null, whyText: late(r) ? LATE : r.other ? r.whyText : '',
+    const late = r => !!(r.st.ad && r.iso && r.iso < r.st.ad), LATE = 'New on this pacing. Its week has passed: teach it on a free day',
+      D2 = 'The second day of this lesson';   // st.d2, lessons/_kit/pacing_january.py
+    const row = (r, o) => h(MaPcRow, Object.assign({ key: r.c + '-' + r.j, gid: grade.id, st: r.st, cl: r.cl, wk: r.wk, date: fmt(r.iso), now: r.wk === wkNow, today: !!r.iso && r.iso === TODAY, big: tab === 'teach' && r.wk === wkNow, why: late(r) ? 'Catch-up' : r.st.d2 ? 'Day 2' : r.other ? r.why : null, whyText: late(r) ? LATE : r.st.d2 ? D2 : r.other ? r.whyText : '',
       attrs: { className: r.other ? 'o' : '', 'data-lesson-row': r.j, 'data-lesson-unit': r.other ? '' : r.id, 'data-other': r.other ? r.why || '' : undefined, 'data-week': r.wk, 'data-date': r.iso, 'data-block': r.c } }, o || {}));
     const quizO = (P, wk) => (A && A.weeklyQuiz && x.asA ? A.weeklyQuiz(WQ, grade.id, P, maWn(wk)) : null);
     const quizF = (P, wk) => { const q = quizO(P, wk); return q && q.paper ? ['PDF', q.paper, q.key] : null; };

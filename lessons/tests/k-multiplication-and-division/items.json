@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "K_Count_in_10s",
@@ -42,7 +42,7 @@
     {
      "id": "K_Make_doubles",
      "title": "Make doubles",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -220,7 +220,7 @@
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W29",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": "arrow_pair"
        },
@@ -259,7 +259,7 @@
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W29",
+        "week": "W34",
         "problem": "Exit ticket 2",
         "helper": "TF2"
        },
@@ -385,7 +385,7 @@
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "arrow_pair"
        },
@@ -423,7 +423,7 @@
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "arrow_pair"
        },
@@ -437,7 +437,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W29",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "K_Count_in_10s",
@@ -752,7 +752,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W29",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "K_Count_in_10s",

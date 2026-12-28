@@ -4243,36 +4243,37 @@
      "html": "quiz-g5-essential/w15.html",
      "key_html": "quiz-g5-essential/w15-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "g5-equivalent-fractions-and-simplifying",
+       "id": "G5_Equivalent_fractions_and_simplifying",
+       "title": "Equivalent fractions and simplifying"
+      },
+      {
        "slug": "g5-divide-a-fraction-by-an-integer",
        "id": "G5_Divide_a_fraction_by_an_integer",
        "title": "Divide a fraction by an integer"
-      },
-      {
-       "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
-       "id": "G5_Divide_whole_by_unit_fraction",
-       "title": "Divide a whole number by a unit fraction"
-      },
-      {
-       "slug": "g5-mixed-questions-with-fractions",
-       "id": "G5_Mixed_questions_with_fractions",
-       "title": "Mixed questions with fractions"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g5-essential W15",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W15",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -4282,7 +4283,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g5-essential W15 1",
+        "where": "quiz-g5-essential W15 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W15 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
@@ -4297,16 +4304,10 @@
         "where": "quiz-g5-essential W15 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W15 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4315,39 +4316,44 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "5.NF.B.7"
+        "4.NF.A.1"
        ],
-       "prompt": "Find the answer.",
-       "form_prompt": "Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Simplify 9/12.",
+       "form_prompt": "Simplify 9/12. 9/12 = ___",
+       "form": "as on paper",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1/27",
+       "answer": "3/4",
        "accept": [
-        "1/27"
+        "3/4",
+        "9/12 = 3/4",
+        "÷ 3: 9/12 = 3/4"
        ],
-       "paper_answer": "1/27",
-       "answer_full": "1/27",
+       "paper_answer": "÷ 3: 9/12 = 3/4",
+       "answer_full": "÷ 3: 9/12 = 3/4",
        "points": 1,
-       "help": "Find the answer. What number is missing in 1/9 divided by 3 equals box /?",
-       "read_aloud": "Find the answer. What number is missing in 1/9 divided by 3 equals box /?",
+       "help": "Simplify 9/12.",
+       "read_aloud": "Simplify 9/12.",
        "model_boxes": false,
-       "answer_line": "1/9 ÷ 3 = ___ /",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w15.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
-        "id": "G5_Divide_a_fraction_by_an_integer",
-        "title": "Divide a fraction by an integer",
-        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
-        "slug": "g5-divide-a-fraction-by-an-integer",
+        "id": "G5_Equivalent_fractions_and_simplifying",
+        "title": "Equivalent fractions and simplifying",
+        "url": "/lessons/g5-equivalent-fractions-and-simplifying/",
+        "slug": "g5-equivalent-fractions-and-simplifying",
         "week": "W15",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "Exit ticket 1",
+        "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4360,45 +4366,45 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "5.NF.B.7",
-        "5.NF.B.7.B"
+        "5.NF.B.7"
        ],
-       "prompt": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces.",
-       "form_prompt": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces. ___ pieces",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Split every part. Find the answers.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ 1/9 ÷ 3 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "20",
+       "answer": "1/10; 1/27",
        "accept": [
-        "20"
+        "1/10; 1/27",
+        "1/10, 1/27",
+        "1/10 and 1/27"
        ],
-       "paper_answer": "20 pieces",
-       "answer_full": "20 pieces (5 ÷ 1/4 = 20)",
+       "paper_answer": "1/27",
+       "answer_full": "1/10. 1/27.",
        "points": 1,
-       "help": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces. How many pieces?",
-       "read_aloud": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces. How many pieces?",
+       "help": "Split every part. Find the answers. What number is missing in 1/5 divided by 2 equals box /? What number is missing in 1/9 divided by 3 equals box /?",
+       "read_aloud": "Split every part. Find the answers. What number is missing in 1/5 divided by 2 equals box /? What number is missing in 1/9 divided by 3 equals box /?",
        "model_boxes": false,
-       "answer_line": "___ pieces",
+       "answer_line": "1/5 ÷ 2 = ___ / 1/9 ÷ 3 = ___ /",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w15.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
-        "id": "G5_Divide_whole_by_unit_fraction",
-        "title": "Divide a whole number by a unit fraction",
-        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "slug": "g5-divide-a-fraction-by-an-integer",
         "week": "W15",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "split_bar"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "12": "20"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4407,52 +4413,6 @@
       {
        "id": "quiz-g5-essential-w15-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.NF.B.6"
-       ],
-       "prompt": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need?",
-       "form_prompt": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need? 1/2 × 2 1/4 = ___ cups",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "1 1/8",
-       "accept": [
-        "1 1/8",
-        "9/8"
-       ],
-       "paper_answer": "1 1/8 cups",
-       "answer_full": "1 1/8 cups (9/4 × 1/2 = 9/8)",
-       "points": 1,
-       "help": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need?",
-       "read_aloud": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need?",
-       "model_boxes": false,
-       "answer_line": "1/2 × 2 1/4 = ___ cups",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "slug": "g5-mixed-questions-with-fractions",
-        "week": "W15",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w15-4",
-       "n": 4,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -4500,49 +4460,55 @@
        }
       },
       {
-       "id": "quiz-g5-essential-w15-5",
-       "n": 5,
+       "id": "quiz-g5-essential-w15-4",
+       "n": 4,
        "section": "review",
        "review_of": {
-        "week": 10,
-        "gap": 5,
-        "lesson": "G5_Divide_by_a_decimal"
+        "week": 11,
+        "gap": 4,
+        "lesson": "G5_Add_mixed_numbers"
        },
        "ccss": [
-        "5.NBT.B.7"
+        "5.NF.A.1"
        ],
-       "prompt": "Work out 2.4 ÷ 0.3.",
-       "form_prompt": "Work out 2.4 ÷ 0.3. (a) ___ ÷ (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "24; 3; 8",
+       "prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
+       "form_prompt": "Find 1 1/2 + 2 1/4. Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "3 2/6",
+        "3 3/4",
+        "3 2/4"
+       ],
+       "answer": "3 3/4",
        "accept": [
-        "24; 3; 8",
-        "24, 3, 8"
+        "3 3/4"
        ],
-       "paper_answer": "24 ÷ 3 = 8",
-       "answer_full": "24 ÷ 3 = 8",
+       "paper_answer": "3 3/4",
+       "answer_full": "3 3/4",
        "points": 1,
-       "help": "Work out 2.4 ÷ 0.3. What numbers are missing in the number sentence?",
-       "read_aloud": "Work out 2.4 ÷ 0.3. What numbers are missing in the number sentence?",
+       "help": "Find 1 1/2 + 2 1/4. Circle the answer. Is it 3 2/6, 3 3/4 or 3 2/4?",
+       "read_aloud": "Find 1 1/2 + 2 1/4. Circle the answer. Is it 3 2/6, 3 3/4 or 3 2/4?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 2/6 3 3/4 3 2/4",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Divide_by_a_decimal",
-        "title": "Divide by a decimal",
-        "url": "/lessons/g5-divide-by-a-decimal/",
-        "slug": "g5-divide-by-a-decimal",
-        "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g5-essential/w15.html",
+        "cell": "youdo-3"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "source_lesson": {
+        "id": "G5_Add_mixed_numbers",
+        "title": "Add mixed numbers",
+        "url": "/lessons/g5-add-mixed-numbers/",
+        "slug": "g5-add-mixed-numbers",
+        "week": "W11",
+        "problem": "You Do 3",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4550,57 +4516,50 @@
        }
       }
      ],
-     "topic": "Divide with fractions; mixed fraction problems"
+     "topic": "Simplify fractions; divide a fraction by a whole number"
     },
     "w16": {
      "name": "Week 6 quiz",
      "week": 16,
      "unit_week": 6,
      "block": "Number & Operations: Fractions",
-     "subtitle": "Measurement",
+     "subtitle": "Fractions and decimals",
      "paper": "quiz-g5-essential/w16.pdf",
      "key": "quiz-g5-essential/w16-key.pdf",
      "html": "quiz-g5-essential/w16.html",
      "key_html": "quiz-g5-essential/w16-key.html",
      "pages": 1,
-     "minutes": 4,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g5-convert-metric-measures",
-       "id": "G5_Convert_metric_measures",
-       "title": "Convert metric measures"
+       "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+       "id": "G5_Divide_whole_by_unit_fraction",
+       "title": "Divide a whole number by a unit fraction"
+      },
+      {
+       "slug": "g5-mixed-questions-with-fractions",
+       "id": "G5_Mixed_questions_with_fractions",
+       "title": "Mixed questions with fractions"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g5-essential W16",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W16",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g5-essential W16",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W16 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -4613,6 +4572,12 @@
         "where": "quiz-g5-essential W16 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W16 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
@@ -4621,6 +4586,282 @@
      "items": [
       {
        "id": "quiz-g5-essential-w16-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NF.B.7",
+        "5.NF.B.7.B"
+       ],
+       "prompt": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces.",
+       "form_prompt": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces. ___ pieces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20 pieces",
+       "answer_full": "20 pieces (5 ÷ 1/4 = 20)",
+       "points": 1,
+       "help": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces. How many pieces?",
+       "read_aloud": "Omar has 5 m of rope. Each piece is 1/4 m long. Find the number of pieces. How many pieces?",
+       "model_boxes": false,
+       "answer_line": "___ pieces",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "4": "5",
+        "12": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w16-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NF.B.6"
+       ],
+       "prompt": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need?",
+       "form_prompt": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need? 1/2 × 2 1/4 = ___ cups",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "1 1/8",
+       "accept": [
+        "1 1/8",
+        "9/8"
+       ],
+       "paper_answer": "1 1/8 cups",
+       "answer_full": "1 1/8 cups (9/4 × 1/2 = 9/8)",
+       "points": 1,
+       "help": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need?",
+       "read_aloud": "A recipe needs 2 1/4 cups of flour. Mona makes 1/2 of the recipe. How much flour does she need?",
+       "model_boxes": false,
+       "answer_line": "1/2 × 2 1/4 = ___ cups",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Mixed_questions_with_fractions",
+        "title": "Mixed questions with fractions",
+        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "slug": "g5-mixed-questions-with-fractions",
+        "week": "W16",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w16-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 14,
+        "gap": 2,
+        "lesson": "G5_Area_rectangle_fractional_sides"
+       },
+       "ccss": [
+        "5.NF.B.4.B"
+       ],
+       "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
+       "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 1/3 = ___ square units",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2/9",
+       "accept": [
+        "2/9",
+        "2/9 square units"
+       ],
+       "paper_answer": "2/9 square units",
+       "answer_full": "2/9 square units",
+       "points": 1,
+       "help": "Square: 1 unit by 1 unit. Find the shaded area.",
+       "read_aloud": "Square: 1 unit by 1 unit. Find the shaded area.",
+       "model_boxes": false,
+       "answer_line": "2/3 × 1/3 = ___ square units",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w16.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Area_rectangle_fractional_sides",
+        "title": "Find the area of a rectangle with fractional side lengths",
+        "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
+        "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+        "week": "W14",
+        "problem": "You Do 2",
+        "helper": "area_rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w16-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": 4,
+        "lesson": "G5_Multi_step_problems"
+       },
+       "ccss": [
+        "5.NF.A.2"
+       ],
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "7/10",
+       "accept": [
+        "7/10"
+       ],
+       "paper_answer": "7/10",
+       "answer_full": "7/10",
+       "points": 1,
+       "help": "Find the missing number.",
+       "read_aloud": "Find the missing number.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w16.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Multi_step_problems",
+        "title": "Multi-step problems",
+        "url": "/lessons/g5-multi-step-problems/",
+        "slug": "g5-multi-step-problems",
+        "week": "W12",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Divide by a unit fraction; mixed fraction questions"
+    },
+    "w17": {
+     "name": "Week 1 quiz",
+     "week": 17,
+     "unit_week": 1,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g5-essential/w17.pdf",
+     "key": "quiz-g5-essential/w17-key.pdf",
+     "html": "quiz-g5-essential/w17.html",
+     "key_html": "quiz-g5-essential/w17-key.html",
+     "pages": 1,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-convert-metric-measures",
+       "id": "G5_Convert_metric_measures",
+       "title": "Convert metric measures"
+      },
+      {
+       "slug": "g5-calculate-with-metric-measures",
+       "id": "G5_Calculate_with_metric_measures",
+       "title": "Calculate with metric measures"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W17",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W17",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W17 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W17 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W17 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W17 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g5-essential-w17-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -4654,7 +4895,7 @@
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
         "slug": "g5-convert-metric-measures",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -4667,194 +4908,8 @@
        }
       },
       {
-       "id": "quiz-g5-essential-w16-2",
+       "id": "quiz-g5-essential-w17-2",
        "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 14,
-        "gap": 2,
-        "lesson": "G5_Area_rectangle_fractional_sides"
-       },
-       "ccss": [
-        "5.NF.B.4.B"
-       ],
-       "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
-       "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 2/3 × 1/3 = ___ square units",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/9",
-       "accept": [
-        "2/9",
-        "2/9 square units"
-       ],
-       "paper_answer": "2/9 square units",
-       "answer_full": "2/9 square units",
-       "points": 1,
-       "help": "Square: 1 unit by 1 unit. Find the shaded area.",
-       "read_aloud": "Square: 1 unit by 1 unit. Find the shaded area.",
-       "model_boxes": false,
-       "answer_line": "2/3 × 1/3 = ___ square units",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w16.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G5_Area_rectangle_fractional_sides",
-        "title": "Find the area of a rectangle with fractional side lengths",
-        "url": "/lessons/g5-find-the-area-of-a-rectangle-with-fractional-side-lengths/",
-        "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
-        "week": "W14",
-        "problem": "You Do 2",
-        "helper": "area_rect"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w16-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 12,
-        "gap": 4,
-        "lesson": "G5_Multi_step_problems"
-       },
-       "ccss": [
-        "5.NF.A.2"
-       ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number.",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "7/10",
-       "accept": [
-        "7/10"
-       ],
-       "paper_answer": "7/10",
-       "answer_full": "7/10",
-       "points": 1,
-       "help": "Find the missing number.",
-       "read_aloud": "Find the missing number.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w16.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G5_Multi_step_problems",
-        "title": "Multi-step problems",
-        "url": "/lessons/g5-multi-step-problems/",
-        "slug": "g5-multi-step-problems",
-        "week": "W12",
-        "problem": "You Do 5",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Convert metric measures"
-    },
-    "w17": {
-     "name": "Week 1 quiz",
-     "week": 17,
-     "unit_week": 1,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g5-essential/w17.pdf",
-     "key": "quiz-g5-essential/w17-key.pdf",
-     "html": "quiz-g5-essential/w17.html",
-     "key_html": "quiz-g5-essential/w17-key.html",
-     "pages": 1,
-     "minutes": 6,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g5-calculate-with-metric-measures",
-       "id": "G5_Calculate_with_metric_measures",
-       "title": "Calculate with metric measures"
-      },
-      {
-       "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
-       "id": "G5_Convert_customary_units_of_length",
-       "title": "Convert customary units of length (inches, feet, yards, miles)"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W17",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W17",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W17 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W17 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W17 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W17 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W17 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-g5-essential-w17-1",
-       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -4905,99 +4960,54 @@
        }
       },
       {
-       "id": "quiz-g5-essential-w17-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "prompt": "Convert feet to inches.",
-       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "24",
-       "accept": [
-        "24"
-       ],
-       "paper_answer": "24",
-       "answer_full": "24",
-       "points": 1,
-       "help": "Convert feet to inches.",
-       "read_aloud": "Convert feet to inches.",
-       "model_boxes": false,
-       "answer_line": "2 feet = ___ inches",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w17.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G5_Convert_customary_units_of_length",
-        "title": "Convert customary units of length (inches, feet, yards, miles)",
-        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
-        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
-        "week": "W17",
-        "problem": "You Do 1",
-        "helper": "conv_table"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g5-essential-w17-3",
        "n": 3,
        "section": "review",
        "review_of": {
         "week": 16,
         "gap": 1,
-        "lesson": "G5_Convert_metric_measures"
+        "lesson": "G5_Divide_whole_by_unit_fraction"
        },
        "ccss": [
-        "4.MD.A.1"
+        "5.NF.B.7",
+        "5.NF.B.7.B"
        ],
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Omar has 6 m of rope. Each piece is 1/5 m long. Find the number of pieces.",
+       "form_prompt": "Omar has 6 m of rope. Each piece is 1/5 m long. Find the number of pieces. ___ pieces",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5,000; 3,000",
+       "answer": "30",
        "accept": [
-        "5,000; 3,000",
-        "5000; 3000",
-        "5,000, 3,000"
+        "30"
        ],
-       "paper_answer": "3,000 mL",
-       "answer_full": "5,000 g. 3,000 mL.",
+       "paper_answer": "30 pieces",
+       "answer_full": "30 pieces (6 ÷ 1/5 = 30)",
        "points": 1,
-       "help": "Convert.",
-       "read_aloud": "Convert.",
+       "help": "Omar has 6 m of rope. Each piece is 1/5 m long. Find the number of pieces. How many pieces?",
+       "read_aloud": "Omar has 6 m of rope. Each piece is 1/5 m long. Find the number of pieces. How many pieces?",
        "model_boxes": false,
-       "answer_line": "5 kg = ___ g 3 L = ___ mL",
+       "answer_line": "___ pieces",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "slug": "g5-convert-metric-measures",
+        "id": "G5_Divide_whole_by_unit_fraction",
+        "title": "Divide a whole number by a unit fraction",
+        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
+        "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
         "week": "W16",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "12": "30"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5056,7 +5066,7 @@
        }
       }
      ],
-     "topic": "Metric measure problems; customary units of length"
+     "topic": "Convert and calculate metric measures"
     },
     "w18": {
      "name": "Week 2 quiz",
@@ -5069,25 +5079,20 @@
      "html": "quiz-g5-essential/w18.html",
      "key_html": "quiz-g5-essential/w18-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+       "id": "G5_Convert_customary_units_of_length",
+       "title": "Convert customary units of length (inches, feet, yards, miles)"
+      },
+      {
        "slug": "g5-convert-customary-units-of-weight-and-capacity",
        "id": "G5_Convert_customary_units_of_weight_and_capacity",
        "title": "Convert customary units of weight and capacity"
-      },
-      {
-       "slug": "g4-cubic-centimetres",
-       "id": "G4_Cubic_centimetres",
-       "title": "Cubic centimeters"
-      },
-      {
-       "slug": "g5-volume-counting-cubes",
-       "id": "G5_Volume_counting_cubes",
-       "title": "Volume - counting cubes"
       }
      ],
      "gate": {
@@ -5097,26 +5102,32 @@
        {
         "level": "WARN",
         "where": "quiz-g5-essential W18",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W18",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g5-essential W18 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W18 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-g5-essential W18 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W18 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5129,21 +5140,63 @@
         "where": "quiz-g5-essential W18 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W18 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
        "id": "quiz-g5-essential-w18-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert feet to inches.",
+       "form_prompt": "Convert feet to inches. 2 feet = ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Convert feet to inches.",
+       "read_aloud": "Convert feet to inches.",
+       "model_boxes": false,
+       "answer_line": "2 feet = ___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w18.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w18-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -5170,7 +5223,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-essential/w18.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G5_Convert_customary_units_of_weight_and_capacity",
@@ -5190,95 +5243,46 @@
        }
       },
       {
-       "id": "quiz-g5-essential-w18-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
-       ],
-       "prompt": "Each cube is 1 cm³. Find the volume.",
-       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12 cm³",
-       "answer_full": "12 cm³ (2 layers of 6)",
-       "points": 1,
-       "help": "Each cube is 1 cm³. Find the volume.",
-       "read_aloud": "Each cube is 1 cm³. Find the volume.",
-       "model_boxes": false,
-       "answer_line": "___ cm³",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w18.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G4_Cubic_centimetres",
-        "title": "Cubic centimeters",
-        "url": "/lessons/g4-cubic-centimetres/",
-        "slug": "g4-cubic-centimetres",
-        "week": "W18",
-        "problem": "You Do 4",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g5-essential-w18-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
-       ],
-       "prompt": "Find the volume. Some cubes are hidden.",
-       "form_prompt": "Find the volume. Some cubes are hidden. ___ cubic units",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13",
-        "8 + 4 + 1 = 13"
-       ],
-       "paper_answer": "8 + 4 + 1 = 13 cubic units",
-       "answer_full": "8 + 4 + 1 = 13 cubic units",
-       "points": 1,
-       "help": "Find the volume. Some cubes are hidden. How many cubic units?",
-       "read_aloud": "Find the volume. Some cubes are hidden. How many cubic units?",
-       "model_boxes": false,
-       "answer_line": "___ cubic units",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w18.html",
-        "cell": "youdo-2"
+       "section": "review",
+       "review_of": {
+        "week": 16,
+        "gap": 2,
+        "lesson": "G5_Mixed_questions_with_fractions"
        },
+       "ccss": [
+        "5.NF.B.6"
+       ],
+       "prompt": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic?",
+       "form_prompt": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? 3/4 × 5/6 = ___",
+       "form": "rephrased",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "5/8",
+       "accept": [
+        "5/8",
+        "15/24"
+       ],
+       "paper_answer": "15/24 = 5/8 of an hour",
+       "answer_full": "15/24 = 5/8 of an hour",
+       "points": 1,
+       "help": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? What number is missing in 3/4 times 5/6 equals box /?",
+       "read_aloud": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? What number is missing in 3/4 times 5/6 equals box /?",
+       "model_boxes": false,
+       "answer_line": "3/4 × 5/6 = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Volume_counting_cubes",
-        "title": "Volume - counting cubes",
-        "url": "/lessons/g5-volume-counting-cubes/",
-        "slug": "g5-volume-counting-cubes",
-        "week": "W18",
+        "id": "G5_Mixed_questions_with_fractions",
+        "title": "Mixed questions with fractions",
+        "url": "/lessons/g5-mixed-questions-with-fractions/",
+        "slug": "g5-mixed-questions-with-fractions",
+        "week": "W16",
         "problem": "You Do 5",
-        "helper": "Name"
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5291,57 +5295,6 @@
       {
        "id": "quiz-g5-essential-w18-4",
        "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 16,
-        "gap": 2,
-        "lesson": "G5_Convert_metric_measures"
-       },
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 2 km = (a) ___ m 600 cm = (b) ___ m Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2,000; 6",
-       "accept": [
-        "2,000; 6",
-        "2000; 6",
-        "2,000, 6"
-       ],
-       "paper_answer": "6 m",
-       "answer_full": "2,000 m. 6 m.",
-       "points": 1,
-       "help": "Convert.",
-       "read_aloud": "Convert.",
-       "model_boxes": false,
-       "answer_line": "2 km = ___ m 600 cm = ___ m",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "slug": "g5-convert-metric-measures",
-        "week": "W16",
-        "problem": "You Do 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w18-5",
-       "n": 5,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -5396,7 +5349,7 @@
        }
       }
      ],
-     "topic": "Customary weight and capacity; count cubes"
+     "topic": "Convert customary units"
     },
     "w19": {
      "name": "Week 3 quiz",
@@ -5408,21 +5361,21 @@
      "key": "quiz-g5-essential/w19-key.pdf",
      "html": "quiz-g5-essential/w19.html",
      "key_html": "quiz-g5-essential/w19-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g5-volume-of-a-cuboid",
-       "id": "G5_Volume_of_a_cuboid",
-       "title": "Volume of a cuboid"
+       "slug": "g4-cubic-centimetres",
+       "id": "G4_Cubic_centimetres",
+       "title": "Cubic centimeters"
       },
       {
-       "slug": "g5-volume-of-composite-solids",
-       "id": "G5_Volume_of_composite_solids",
-       "title": "Volume of composite solids"
+       "slug": "g5-volume-counting-cubes",
+       "id": "G5_Volume_counting_cubes",
+       "title": "Volume - counting cubes"
       }
      ],
      "gate": {
@@ -5467,11 +5420,298 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-g5-essential-w19-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 cm³",
+       "answer_full": "12 cm³ (2 layers of 6)",
+       "points": 1,
+       "help": "Each cube is 1 cm³. Find the volume.",
+       "read_aloud": "Each cube is 1 cm³. Find the volume.",
+       "model_boxes": false,
+       "answer_line": "___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w19.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Cubic_centimetres",
+        "title": "Cubic centimeters",
+        "url": "/lessons/g4-cubic-centimetres/",
+        "slug": "g4-cubic-centimetres",
+        "week": "W19",
+        "problem": "You Do 4",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w19-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "prompt": "Find the volume. Some cubes are hidden.",
+       "form_prompt": "Find the volume. Some cubes are hidden. ___ cubic units",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "13",
+       "accept": [
+        "13",
+        "8 + 4 + 1 = 13"
+       ],
+       "paper_answer": "8 + 4 + 1 = 13 cubic units",
+       "answer_full": "8 + 4 + 1 = 13 cubic units",
+       "points": 1,
+       "help": "Find the volume. Some cubes are hidden. How many cubic units?",
+       "read_aloud": "Find the volume. Some cubes are hidden. How many cubic units?",
+       "model_boxes": false,
+       "answer_line": "___ cubic units",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w19.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "slug": "g5-volume-counting-cubes",
+        "week": "W19",
+        "problem": "You Do 5",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w19-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 18,
+        "gap": 1,
+        "lesson": "G5_Convert_customary_units_of_length"
+       },
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert yards to feet.",
+       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
+       "points": 1,
+       "help": "Convert yards to feet.",
+       "read_aloud": "Convert yards to feet.",
+       "model_boxes": false,
+       "answer_line": "3 yards = ___ feet",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w19.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w19-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 15,
+        "gap": 4,
+        "lesson": "G5_Equivalent_fractions_and_simplifying"
+       },
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Can 7/10 be simplified? Circle Yes or No.",
+       "form_prompt": "Can 7/10 be simplified? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 7 and 10 have no common factor but 1.",
+       "points": 1,
+       "help": "Can 7/10 be simplified? Circle Yes or No. Is it No or Yes?",
+       "read_aloud": "Can 7/10 be simplified? Circle Yes or No. Is it No or Yes?",
+       "model_boxes": false,
+       "answer_line": "No Yes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w19.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Equivalent_fractions_and_simplifying",
+        "title": "Equivalent fractions and simplifying",
+        "url": "/lessons/g5-equivalent-fractions-and-simplifying/",
+        "slug": "g5-equivalent-fractions-and-simplifying",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Cubic centimeters; volume by counting cubes"
+    },
+    "w20": {
+     "name": "Week 4 quiz",
+     "week": 20,
+     "unit_week": 4,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g5-essential/w20.pdf",
+     "key": "quiz-g5-essential/w20-key.pdf",
+     "html": "quiz-g5-essential/w20.html",
+     "key_html": "quiz-g5-essential/w20-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-volume-of-a-cuboid",
+       "id": "G5_Volume_of_a_cuboid",
+       "title": "Volume of a rectangular prism"
+      },
+      {
+       "slug": "g5-volume-of-composite-solids",
+       "id": "G5_Volume_of_composite_solids",
+       "title": "Volume of composite solids"
+      },
+      {
+       "slug": "g5-fraction-line-plots",
+       "id": "G5_Fraction_line_plots",
+       "title": "Fraction line plots"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W20",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W20 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W20 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W20 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W20 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W20 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g5-essential-w20-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -5501,279 +5741,12 @@
        "picture_ref": null,
        "source_lesson": {
         "id": "G5_Volume_of_a_cuboid",
-        "title": "Volume of a cuboid",
+        "title": "Volume of a rectangular prism",
         "url": "/lessons/g5-volume-of-a-cuboid/",
         "slug": "g5-volume-of-a-cuboid",
-        "week": "W19",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w19-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.C"
-       ],
-       "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ m³",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³. Or A: 50 and B: 20. A and B can swap.",
-       "answer_full": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³. Or A: 50 and B: 20. A and B can swap.",
-       "points": 1,
-       "help": "Split the solid into 2 prisms. Find the volume.",
-       "read_aloud": "Split the solid into 2 prisms. Find the volume.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w19.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G5_Volume_of_composite_solids",
-        "title": "Volume of composite solids",
-        "url": "/lessons/g5-volume-of-composite-solids/",
-        "slug": "g5-volume-of-composite-solids",
-        "week": "W19",
-        "problem": "You Do 5",
-        "helper": "with_sum"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w19-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 18,
-        "gap": 1,
-        "lesson": "G5_Volume_counting_cubes"
-       },
-       "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
-       ],
-       "prompt": "Circle True or False for each one.",
-       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "True",
-       "answer_full": "True. False (hidden cubes fill space too). True.",
-       "points": 1,
-       "help": "Circle True or False for each one.",
-       "read_aloud": "Circle True or False for each one.",
-       "model_boxes": false,
-       "answer_line": "3 long, 2 wide, 2 tall is 12 cubes. True False Hidden cubes do not count. True False 4 layers of 5 cubes is 20 cm³. True False",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Volume_counting_cubes",
-        "title": "Volume - counting cubes",
-        "url": "/lessons/g5-volume-counting-cubes/",
-        "slug": "g5-volume-counting-cubes",
-        "week": "W18",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w19-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 15,
-        "gap": 4,
-        "lesson": "G5_Mixed_questions_with_fractions"
-       },
-       "ccss": [
-        "5.NF.B.6"
-       ],
-       "prompt": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic?",
-       "form_prompt": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? 3/4 × 5/6 = ___",
-       "form": "rephrased",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "5/8",
-       "accept": [
-        "5/8",
-        "15/24"
-       ],
-       "paper_answer": "15/24 = 5/8 of an hour",
-       "answer_full": "15/24 = 5/8 of an hour",
-       "points": 1,
-       "help": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? What number is missing in 3/4 times 5/6 equals box /?",
-       "read_aloud": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? What number is missing in 3/4 times 5/6 equals box /?",
-       "model_boxes": false,
-       "answer_line": "3/4 × 5/6 = ___ /",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Mixed_questions_with_fractions",
-        "title": "Mixed questions with fractions",
-        "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "slug": "g5-mixed-questions-with-fractions",
-        "week": "W15",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Volume of prisms and composite solids"
-    },
-    "w20": {
-     "name": "Week 4 quiz",
-     "week": 20,
-     "unit_week": 4,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g5-essential/w20.pdf",
-     "key": "quiz-g5-essential/w20-key.pdf",
-     "html": "quiz-g5-essential/w20.html",
-     "key_html": "quiz-g5-essential/w20-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g5-fraction-line-plots",
-       "id": "G5_Fraction_line_plots",
-       "title": "Fraction line plots"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W20",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W20",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W20",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W20 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W20 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W20 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-g5-essential-w20-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.B.4"
-       ],
-       "prompt": "Count the bead strings that are ¾ inch long.",
-       "form_prompt": "Count the bead strings that are ¾ inch long. ___ strings",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 strings",
-       "answer_full": "3 strings",
-       "points": 1,
-       "help": "Count the bead strings that are ¾ inch long. How many strings?",
-       "read_aloud": "Count the bead strings that are ¾ inch long. How many strings?",
-       "model_boxes": false,
-       "answer_line": "___ strings",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w20.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G5_Fraction_line_plots",
-        "title": "Fraction line plots",
-        "url": "/lessons/g5-fraction-line-plots/",
-        "slug": "g5-fraction-line-plots",
         "week": "W20",
-        "problem": "Exit ticket 1",
-        "helper": "fplot"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5786,47 +5759,41 @@
       {
        "id": "quiz-g5-essential-w20-2",
        "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 18,
-        "gap": 2,
-        "lesson": "G4_Cubic_centimetres"
-       },
+       "section": "week",
+       "review_of": null,
        "ccss": [
-        "5.MD.C.3",
-        "5.MD.C.4"
+        "5.MD.C.5",
+        "5.MD.C.5.C"
        ],
-       "prompt": "1 cube is hidden. Find the volume.",
-       "form_prompt": "1 cube is hidden. Find the volume. ___ cm³",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
+       "form_prompt": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume. A = (a) ___ cm³ B = (b) ___ cm³ Total = (c) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "24; 20; 44",
        "accept": [
-        "6"
+        "24; 20; 44",
+        "24, 20, 44"
        ],
-       "paper_answer": "6 cm³",
-       "answer_full": "6 cm³ (4 on the bottom, 2 on top)",
+       "paper_answer": "A: 4 × 3 × 2 = 24 cm³; B: 5 × 2 × 2 = 20 cm³; Total: 44 cm³",
+       "answer_full": "A: 4 × 3 × 2 = 24 cm³; B: 5 × 2 × 2 = 20 cm³; Total: 44 cm³",
        "points": 1,
-       "help": "1 cube is hidden. Find the volume.",
-       "read_aloud": "1 cube is hidden. Find the volume.",
+       "help": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
+       "read_aloud": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
        "model_boxes": false,
-       "answer_line": "___ cm³",
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "A = ___ cm³ B = ___ cm³ Total = ___ cm³",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w20.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Cubic_centimetres",
-        "title": "Cubic centimeters",
-        "url": "/lessons/g4-cubic-centimetres/",
-        "slug": "g4-cubic-centimetres",
-        "week": "W18",
-        "problem": "You Do 5",
-        "helper": "Name"
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "slug": "g5-volume-of-composite-solids",
+        "week": "W20",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5839,37 +5806,133 @@
       {
        "id": "quiz-g5-essential-w20-3",
        "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "prompt": "Count the paper strips that are 1 inch long.",
+       "form_prompt": "Count the paper strips that are 1 inch long. ___ strips",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 strips",
+       "answer_full": "3 strips",
+       "points": 1,
+       "help": "Count the paper strips that are 1 inch long. How many strips?",
+       "read_aloud": "Count the paper strips that are 1 inch long. How many strips?",
+       "model_boxes": false,
+       "answer_line": "___ strips",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w20.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "slug": "g5-fraction-line-plots",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "fplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w20-4",
+       "n": 4,
        "section": "review",
        "review_of": {
-        "week": 16,
-        "gap": 4,
+        "week": 18,
+        "gap": 2,
+        "lesson": "G5_Convert_customary_units_of_length"
+       },
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert yards to inches.",
+       "form_prompt": "Convert yards to inches. 1 yard = ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "36",
+       "accept": [
+        "36"
+       ],
+       "paper_answer": "36",
+       "answer_full": "36",
+       "points": 1,
+       "help": "Convert yards to inches.",
+       "read_aloud": "Convert yards to inches.",
+       "model_boxes": false,
+       "answer_line": "1 yard = ___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w20.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "yard_bar"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w20-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 17,
+        "gap": 3,
         "lesson": "G5_Convert_metric_measures"
        },
        "ccss": [
-        "5.MD.A.1"
+        "4.MD.A.1"
        ],
-       "prompt": "Circle all the measures that are equal to 1.5 m.",
-       "form_prompt": "Circle all the measures that are equal to 1.5 m.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "0.15 km",
-        "15 cm",
-        "150 cm",
-        "1,500 mm"
-       ],
-       "answer": "150 cm; 1,500 mm",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5,000; 3,000",
        "accept": [
-        "150 cm",
-        "1,500 mm"
+        "5,000; 3,000",
+        "5000; 3000",
+        "5,000, 3,000"
        ],
-       "paper_answer": "150 cm and 1,500 mm",
-       "answer_full": "150 cm and 1,500 mm (0.15 km = 150 m).",
+       "paper_answer": "3,000 mL",
+       "answer_full": "5,000 g. 3,000 mL.",
        "points": 1,
-       "help": "Circle all the measures that are equal to 1.5 m. Is it 0.15 km, 15 cm, 150 cm or 1,500 mm?",
-       "read_aloud": "Circle all the measures that are equal to 1.5 m. Is it 0.15 km, 15 cm, 150 cm or 1,500 mm?",
+       "help": "Convert.",
+       "read_aloud": "Convert.",
        "model_boxes": false,
-       "answer_line": "0.15 km 15 cm 150 cm 1,500 mm",
+       "answer_line": "5 kg = ___ g 3 L = ___ mL",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -5879,34 +5942,33 @@
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
         "slug": "g5-convert-metric-measures",
-        "week": "W16",
-        "problem": "You Do 6",
+        "week": "W17",
+        "problem": "You Do 2",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       }
      ],
-     "topic": "Fraction line plots"
+     "topic": "Volume of boxes and joined solids; fraction line plots"
     },
     "w22": {
      "name": "Week 1 quiz",
      "week": 22,
      "unit_week": 1,
-     "block": null,
+     "block": "Geometry",
      "subtitle": "Geometry",
      "paper": "quiz-g5-essential/w22.pdf",
      "key": "quiz-g5-essential/w22-key.pdf",
      "html": "quiz-g5-essential/w22.html",
      "key_html": "quiz-g5-essential/w22-key.html",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5915,29 +5977,28 @@
        "slug": "g4-read-and-plot-coordinates",
        "id": "G4_Read_and_plot_coordinates",
        "title": "Read and plot coordinates"
+      },
+      {
+       "slug": "g5-the-first-quadrant",
+       "id": "G5_The_first_quadrant",
+       "title": "The first quadrant"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 8,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g5-essential W22",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W22",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g5-essential W22",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -5953,13 +6014,31 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g5-essential W22 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g5-essential W22 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W22 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W22 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -6021,32 +6100,30 @@
       {
        "id": "quiz-g5-essential-w22-2",
        "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 20,
-        "gap": 2,
-        "lesson": "G5_Fraction_line_plots"
-       },
+       "section": "week",
+       "review_of": null,
        "ccss": [
-        "2.MD.D.9"
+        "5.G.A.1",
+        "5.G.A.2"
        ],
-       "prompt": "Count the paper strips that are 1 inch long.",
-       "form_prompt": "Count the paper strips that are 1 inch long. ___ strips",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the coordinates of A and B.",
+       "form_prompt": "Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "(4, 7); (8, 2)",
        "accept": [
-        "3"
+        "(4, 7); (8, 2)",
+        "(4, 7), (8, 2)"
        ],
-       "paper_answer": "3 strips",
-       "answer_full": "3 strips",
+       "paper_answer": "(4, 7); (8, 2)",
+       "answer_full": "A (4, 7); B (8, 2)",
        "points": 1,
-       "help": "Count the paper strips that are 1 inch long. How many strips?",
-       "read_aloud": "Count the paper strips that are 1 inch long. How many strips?",
+       "help": "Write the coordinates of A and B.",
+       "read_aloud": "Write the coordinates of A and B.",
        "model_boxes": false,
-       "answer_line": "___ strips",
-       "scoring": "auto",
+       "answer_line": "A ( ___ , ___ ) B ( ___ , ___ )",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -6054,16 +6131,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G5_Fraction_line_plots",
-        "title": "Fraction line plots",
-        "url": "/lessons/g5-fraction-line-plots/",
-        "slug": "g5-fraction-line-plots",
-        "week": "W20",
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "slug": "g5-the-first-quadrant",
+        "week": "W22",
         "problem": "You Do 1",
-        "helper": "fplot"
+        "helper": "RG"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6075,42 +6152,109 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 18,
-        "gap": 4,
+        "week": 20,
+        "gap": 2,
+        "lesson": "G5_Volume_of_a_cuboid"
+       },
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A"
+       ],
+       "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2; 5; 30",
+       "accept": [
+        "3; 2; 5; 30",
+        "3; 5; 2; 30",
+        "2; 3; 5; 30",
+        "2; 5; 3; 30",
+        "5; 3; 2; 30",
+        "5; 2; 3; 30",
+        "3, 2, 5, 30",
+        "3, 5, 2, 30",
+        "2, 3, 5, 30",
+        "2, 5, 3, 30",
+        "5, 3, 2, 30",
+        "5, 2, 3, 30"
+       ],
+       "paper_answer": "3 × 2 × 5 = 30 cm³",
+       "answer_full": "3 × 2 × 5 = 30 cm³",
+       "points": 1,
+       "help": "Find the volume.",
+       "read_aloud": "Find the volume.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w22.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Volume_of_a_cuboid",
+        "title": "Volume of a rectangular prism",
+        "url": "/lessons/g5-volume-of-a-cuboid/",
+        "slug": "g5-volume-of-a-cuboid",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "box"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w22-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 19,
+        "gap": 3,
         "lesson": "G4_Cubic_centimetres"
        },
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
        ],
-       "prompt": "Circle True or False for each one.",
-       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "1 cube is hidden. Find the volume.",
+       "form_prompt": "1 cube is hidden. Find the volume. ___ cm³",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. False (volume is cm³). True.",
+       "paper_answer": "6 cm³",
+       "answer_full": "6 cm³ (4 on the bottom, 2 on top)",
        "points": 1,
-       "help": "Circle True or False for each one.",
-       "read_aloud": "Circle True or False for each one.",
+       "help": "1 cube is hidden. Find the volume.",
+       "read_aloud": "1 cube is hidden. Find the volume.",
        "model_boxes": false,
-       "answer_line": "A cube 1 cm on each edge is 1 cm³. True False We measure volume in cm². True False 2 shapes made of 6 cubes have the same volume. True False",
+       "answer_line": "___ cm³",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w22.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
         "id": "G4_Cubic_centimetres",
         "title": "Cubic centimeters",
         "url": "/lessons/g4-cubic-centimetres/",
         "slug": "g4-cubic-centimetres",
-        "week": "W18",
-        "problem": "You Do 6",
-        "helper": ""
+        "week": "W19",
+        "problem": "You Do 5",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6124,26 +6268,21 @@
      "topic": "Read and plot coordinates"
     },
     "w23": {
-     "name": "Week 1 quiz",
+     "name": "Week 2 quiz",
      "week": 23,
-     "unit_week": 1,
+     "unit_week": 2,
      "block": "Geometry",
      "subtitle": "Geometry",
      "paper": "quiz-g5-essential/w23.pdf",
      "key": "quiz-g5-essential/w23-key.pdf",
      "html": "quiz-g5-essential/w23.html",
      "key_html": "quiz-g5-essential/w23-key.html",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
-      {
-       "slug": "g5-the-first-quadrant",
-       "id": "G5_The_first_quadrant",
-       "title": "The first quadrant"
-      },
       {
        "slug": "g4-problem-solving-with-coordinates",
        "id": "G4_Problem_solving_with_coordinates",
@@ -6157,14 +6296,20 @@
        {
         "level": "WARN",
         "where": "quiz-g5-essential W23",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W23",
         "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g5-essential W23",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -6183,126 +6328,15 @@
         "where": "quiz-g5-essential W23 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g5-essential W23 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-g5-essential-w23-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
-       ],
-       "prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
-       "form_prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line. Use whole numbers. New ( (a) ___ , (b) ___ ). Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 9",
-       "accept": [
-        "4; 9",
-        "4; 0",
-        "4; 1",
-        "4; 3",
-        "4; 4",
-        "4; 5",
-        "4; 6",
-        "4; 8",
-        "4; 10",
-        "4; 11",
-        "4; 12",
-        "4; 13",
-        "4; 14",
-        "4; 15",
-        "4; 16",
-        "4; 17",
-        "4; 18",
-        "4; 19",
-        "4; 20",
-        "(4, 0)",
-        "(4, 1)",
-        "(4, 3)",
-        "(4, 4)",
-        "(4, 5)",
-        "(4, 6)",
-        "(4, 8)",
-        "(4, 9)",
-        "(4, 10)",
-        "(4, 11)",
-        "(4, 12)",
-        "(4, 13)",
-        "(4, 14)",
-        "(4, 15)",
-        "(4, 16)",
-        "(4, 17)",
-        "(4, 18)",
-        "(4, 19)",
-        "(4, 20)",
-        "4, 9",
-        "4, 0",
-        "4, 1",
-        "4, 3",
-        "4, 4",
-        "4, 5",
-        "4, 6",
-        "4, 8",
-        "4, 10",
-        "4, 11",
-        "4, 12",
-        "4, 13",
-        "4, 14",
-        "4, 15",
-        "4, 16",
-        "4, 17",
-        "4, 18",
-        "4, 19",
-        "4, 20"
-       ],
-       "paper_answer": "Example: (4, 9). Any point (4, y) is right, but not J (4, 2) or K (4, 7).",
-       "answer_full": "Example: (4, 9). Any point (4, y) is right, but not J (4, 2) or K (4, 7).",
-       "points": 1,
-       "help": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
-       "read_aloud": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
-       "model_boxes": false,
-       "answer_line": "New ( ___ , ___ )",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w23.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G5_The_first_quadrant",
-        "title": "The first quadrant",
-        "url": "/lessons/g5-the-first-quadrant/",
-        "slug": "g5-the-first-quadrant",
-        "week": "W23",
-        "problem": "You Do 7",
-        "helper": "RG"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w23-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6365,7 +6399,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-essential/w23.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G4_Problem_solving_with_coordinates",
@@ -6385,8 +6419,8 @@
        }
       },
       {
-       "id": "quiz-g5-essential-w23-3",
-       "n": 3,
+       "id": "quiz-g5-essential-w23-2",
+       "n": 2,
        "section": "review",
        "review_of": {
         "week": 22,
@@ -6417,7 +6451,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-essential/w23.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G4_Read_and_plot_coordinates",
@@ -6437,44 +6471,43 @@
        }
       },
       {
-       "id": "quiz-g5-essential-w23-4",
-       "n": 4,
+       "id": "quiz-g5-essential-w23-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 19,
         "gap": 4,
-        "lesson": "G5_Volume_of_composite_solids"
+        "lesson": "G5_Volume_counting_cubes"
        },
        "ccss": [
-        "5.MD.C.5",
-        "5.MD.C.5.C"
+        "5.MD.C.3",
+        "5.MD.C.4"
        ],
-       "prompt": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
-       "form_prompt": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume. A = (a) ___ cm³ B = (b) ___ cm³ Total = (c) ___ cm³ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "24; 20; 44",
+       "answer": "1",
        "accept": [
-        "24; 20; 44",
-        "24, 20, 44"
+        "1"
        ],
-       "paper_answer": "A: 4 × 3 × 2 = 24 cm³; B: 5 × 2 × 2 = 20 cm³; Total: 44 cm³",
-       "answer_full": "A: 4 × 3 × 2 = 24 cm³; B: 5 × 2 × 2 = 20 cm³; Total: 44 cm³",
+       "paper_answer": "True",
+       "answer_full": "True. False (hidden cubes fill space too). True.",
        "points": 1,
-       "help": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
-       "read_aloud": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
        "model_boxes": false,
-       "answer_line": "A = ___ cm³ B = ___ cm³ Total = ___ cm³",
-       "scoring": "teacher",
+       "answer_line": "3 long, 2 wide, 2 tall is 12 cubes. True False Hidden cubes do not count. True False 4 layers of 5 cubes is 20 cm³. True False",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G5_Volume_of_composite_solids",
-        "title": "Volume of composite solids",
-        "url": "/lessons/g5-volume-of-composite-solids/",
-        "slug": "g5-volume-of-composite-solids",
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "slug": "g5-volume-counting-cubes",
         "week": "W19",
         "problem": "You Do 6",
         "helper": ""
@@ -6488,14 +6521,14 @@
        }
       }
      ],
-     "topic": "Coordinates in the first quadrant"
+     "topic": "Problems with coordinates"
     },
     "w24": {
-     "name": "Week 2 quiz",
+     "name": "Week 3 quiz",
      "week": 24,
-     "unit_week": 2,
+     "unit_week": 3,
      "block": "Geometry",
-     "subtitle": "Geometry",
+     "subtitle": "Statistics and data",
      "paper": "quiz-g5-essential/w24.pdf",
      "key": "quiz-g5-essential/w24-key.pdf",
      "html": "quiz-g5-essential/w24.html",
@@ -6507,9 +6540,9 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-       "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-       "title": "Classify two-dimensional figures in a hierarchy"
+       "slug": "g5-line-graphs",
+       "id": "G5_Line_graphs",
+       "title": "Line graphs"
       }
      ],
      "gate": {
@@ -6563,29 +6596,30 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "5.G.B.3",
-        "5.G.B.4"
+        "5.G.A.2"
        ],
-       "prompt": "Circle True or False. All squares are rhombuses.",
-       "form_prompt": "Circle True or False. All squares are rhombuses.",
+       "prompt": "Circle when the tank stops losing water.",
+       "form_prompt": "Circle when the tank stops losing water.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "True",
-        "False"
+        "a) from 0 to 1 minute",
+        "b) from 2 to 3 minutes",
+        "c) from 4 to 5 minutes"
        ],
-       "answer": "True",
+       "answer": "b) from 2 to 3 minutes",
        "accept": [
-        "True",
-        "true"
+        "b) from 2 to 3 minutes",
+        "b",
+        "from 2 to 3 minutes"
        ],
-       "paper_answer": "True: a square has 4 equal sides",
-       "answer_full": "True: a square has 4 equal sides.",
+       "paper_answer": "b) from 2 to 3 minutes",
+       "answer_full": "b) from 2 to 3 minutes",
        "points": 1,
-       "help": "Circle True or False. All squares are rhombuses. Is it True or False?",
-       "read_aloud": "Circle True or False. All squares are rhombuses. Is it True or False?",
+       "help": "Circle when the tank stops losing water.",
+       "read_aloud": "Circle when the tank stops losing water.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": "a) from 0 to 1 minute b) from 2 to 3 minutes c) from 4 to 5 minutes",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6594,16 +6628,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "slug": "g5-line-graphs",
         "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "quads_row"
+        "problem": "You Do 5",
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6786,7 +6820,294 @@
        }
       }
      ],
-     "topic": "Sort 2D shapes into groups and subgroups"
+     "topic": "Line graphs"
+    },
+    "w25": {
+     "name": "Week 4 quiz",
+     "week": 25,
+     "unit_week": 4,
+     "block": "Geometry",
+     "subtitle": "Geometry",
+     "paper": "quiz-g5-essential/w25.pdf",
+     "key": "quiz-g5-essential/w25-key.pdf",
+     "html": "quiz-g5-essential/w25.html",
+     "key_html": "quiz-g5-essential/w25-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-regular-and-irregular-polygons",
+       "id": "G4_Regular_and_irregular_polygons",
+       "title": "Regular and irregular polygons"
+      },
+      {
+       "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+       "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+       "title": "Classify two-dimensional figures in a hierarchy"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W25",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W25",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W25 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W25 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W25 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W25 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g5-essential-w25-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.B.3"
+       ],
+       "prompt": "Complete the 2 rules for a regular polygon.",
+       "form_prompt": "Complete the 2 rules for a regular polygon. All the sides are (a) ___ . All the angles are (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "equal; equal",
+       "accept": [
+        "equal; equal",
+        "equal, equal"
+       ],
+       "paper_answer": "equal; equal",
+       "answer_full": "equal; equal",
+       "points": 1,
+       "help": "Complete the 2 rules for a regular polygon. What are all the sides? What are all the angles?",
+       "read_aloud": "Complete the 2 rules for a regular polygon. What are all the sides? What are all the angles?",
+       "model_boxes": false,
+       "answer_line": "All the sides are ___ . All the angles are ___ .",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "slug": "g4-regular-and-irregular-polygons",
+        "week": "W25",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w25-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle True or False. All squares are rhombuses.",
+       "form_prompt": "Circle True or False. All squares are rhombuses.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True: a square has 4 equal sides",
+       "answer_full": "True: a square has 4 equal sides.",
+       "points": 1,
+       "help": "Circle True or False. All squares are rhombuses. Is it True or False?",
+       "read_aloud": "Circle True or False. All squares are rhombuses. Is it True or False?",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w25.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "quads_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w25-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 24,
+        "gap": 1,
+        "lesson": "G5_Line_graphs"
+       },
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Circle the month when London is 15°C.",
+       "form_prompt": "Circle the month when London is 15°C.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) February",
+        "b) April",
+        "c) June"
+       ],
+       "answer": "b) April",
+       "accept": [
+        "b) April",
+        "b",
+        "April",
+        "b) april"
+       ],
+       "paper_answer": "b) April",
+       "answer_full": "b) April",
+       "points": 1,
+       "help": "Circle the month when London is 15°C. Is it a) February, b) April or c) June?",
+       "read_aloud": "Circle the month when London is 15°C. Is it a) February, b) April or c) June?",
+       "model_boxes": false,
+       "answer_line": "a) February b) April c) June",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w25.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "slug": "g5-line-graphs",
+        "week": "W24",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w25-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 20,
+        "gap": 5,
+        "lesson": "G5_Fraction_line_plots"
+       },
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Find the difference between the longest shell and the shortest shell.",
+       "form_prompt": "Find the difference between the longest shell and the shortest shell. ___ inch",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1",
+        "1¾ − ¾ = 1",
+        "4/4"
+       ],
+       "paper_answer": "1¾ − ¾ = 1 inch",
+       "answer_full": "1¾ − ¾ = 1 inch",
+       "points": 1,
+       "help": "Find the difference between the longest shell and the shortest shell. How many inch?",
+       "read_aloud": "Find the difference between the longest shell and the shortest shell. How many inch?",
+       "model_boxes": false,
+       "answer_line": "___ inch",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w25.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "slug": "g5-fraction-line-plots",
+        "week": "W20",
+        "problem": "You Do 4",
+        "helper": "fplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Regular and irregular polygons; sort flat shapes"
     },
     "w27": {
      "name": "Week 1 quiz",
@@ -6909,34 +7230,40 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 3,
-        "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy"
+        "week": 25,
+        "gap": 2,
+        "lesson": "G4_Regular_and_irregular_polygons"
        },
        "ccss": [
-        "5.G.B.3",
-        "5.G.B.4"
+        "5.G.B.3"
        ],
-       "prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "True",
-        "False"
-       ],
-       "answer": "True",
+       "prompt": "Circle all the regular polygons.",
+       "form_prompt": "Circle all the regular polygons. Type the 2 letters. (a) ___ (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "A; C",
        "accept": [
-        "True",
-        "true"
+        "A; C",
+        "A, C",
+        "A and C",
+        "a; c",
+        "a, c",
+        "a and c",
+        "C; A",
+        "C, A",
+        "C and A",
+        "c; a",
+        "c, a",
+        "AC"
        ],
-       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
-       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
-       "read_aloud": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
+       "help": "Circle all the regular polygons. What numbers are missing in the number sentence?",
+       "read_aloud": "Circle all the regular polygons. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6945,16 +7272,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-        "title": "Classify two-dimensional figures in a hierarchy",
-        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
-        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-        "week": "W24",
-        "problem": "You Do 2",
-        "helper": "quads_row"
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "slug": "g4-regular-and-irregular-polygons",
+        "week": "W25",
+        "problem": "You Do 4",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7256,6 +7583,61 @@
        "n": 4,
        "section": "review",
        "review_of": {
+        "week": 25,
+        "gap": 3,
+        "lesson": "G4_Regular_and_irregular_polygons"
+       },
+       "ccss": [
+        "5.G.B.3"
+       ],
+       "prompt": "What makes a polygon regular? Circle the answer.",
+       "form_prompt": "What makes a polygon regular? Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) all sides equal",
+        "b) all sides equal and all angles equal",
+        "c) all angles equal"
+       ],
+       "answer": "b) all sides equal and all angles equal",
+       "accept": [
+        "b) all sides equal and all angles equal",
+        "b",
+        "all sides equal and all angles equal"
+       ],
+       "paper_answer": "b) all sides equal and all angles equal",
+       "answer_full": "b) all sides equal and all angles equal",
+       "points": 1,
+       "help": "What makes a polygon regular? Circle the answer.",
+       "read_aloud": "What makes a polygon regular? Circle the answer.",
+       "model_boxes": false,
+       "answer_line": "a) all sides equal b) all sides equal and all angles equal c) all angles equal",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "slug": "g4-regular-and-irregular-polygons",
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w28-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
         "week": 23,
         "gap": 5,
         "lesson": "G4_Problem_solving_with_coordinates"
@@ -7293,7 +7675,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g5-essential/w28.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Problem_solving_with_coordinates",
@@ -7302,58 +7684,6 @@
         "slug": "g4-problem-solving-with-coordinates",
         "week": "W23",
         "problem": "You Do 3",
-        "helper": "hstack"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g5-essential-w28-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 22,
-        "gap": 6,
-        "lesson": "G4_Read_and_plot_coordinates"
-       },
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "prompt": "Plot the 3 points. Join them. Write the next point.",
-       "form_prompt": "Plot the 3 points. Join them. Write the next point. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "A straight line",
-       "answer_full": "A straight line. Next: (7, 8).",
-       "points": 1,
-       "help": "Plot the 3 points. Join them. Write the next point.",
-       "read_aloud": "Plot the 3 points. Join them. Write the next point.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w28.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "slug": "g4-read-and-plot-coordinates",
-        "week": "W22",
-        "problem": "You Do 5",
         "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
@@ -7377,7 +7707,7 @@
      "key": "quiz-g5-essential/w29-key.pdf",
      "html": "quiz-g5-essential/w29.html",
      "key_html": "quiz-g5-essential/w29-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7436,7 +7766,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
@@ -7602,38 +7932,34 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 23,
-        "gap": 6,
-        "lesson": "G4_Problem_solving_with_coordinates"
+        "week": 25,
+        "gap": 4,
+        "lesson": "G5_Classify_two_dimensional_figures_in_a_hierarchy"
        },
        "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
+        "5.G.B.3",
+        "5.G.B.4"
        ],
-       "prompt": "Find the coordinates of A, B and C.",
-       "form_prompt": "Find the coordinates of A, B and C. A (a) ___ B (b) ___ C (c) ___ Type a point like this: (1, 8). Type the answers in order, with a ; between them.",
+       "prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(2, 14); (12, 2); (7, 5)",
-       "accept": [
-        "(2, 14); (12, 2); (7, 5)",
-        "(2, 14), (12, 2), (7, 5)",
-        "(2,14); (12,2); (7,5)",
-        "(2,14), (12,2), (7,5)",
-        "2, 14; 12, 2; 7, 5",
-        "2,14; 12,2; 7,5",
-        "A (2, 14); B (12, 2); C (7, 5)",
-        "A (2, 14), B (12, 2), C (7, 5)",
-        "A(2,14); B(12,2); C(7,5)"
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
        ],
-       "paper_answer": "(2, 14); (12, 2); (7, 5)",
-       "answer_full": "A (2, 14), B (12, 2), C (7, 5)",
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
        "points": 1,
-       "help": "Find the coordinates of A, B and C.",
-       "read_aloud": "Find the coordinates of A, B and C.",
+       "help": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
+       "read_aloud": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7642,16 +7968,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Problem_solving_with_coordinates",
-        "title": "Problem solving with coordinates",
-        "url": "/lessons/g4-problem-solving-with-coordinates/",
-        "slug": "g4-problem-solving-with-coordinates",
-        "week": "W23",
-        "problem": "You Do 4",
-        "helper": "hstack"
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "quads_row"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7674,8 +8000,8 @@
      "pages": 1,
      "minutes": 4,
      "merged_weeks": [
-      33,
-      36
+      31,
+      32
      ],
      "sampled_out": [],
      "left_out": [
@@ -7747,7 +8073,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -7866,46 +8192,42 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 23,
-        "gap": 7,
-        "lesson": "G4_Problem_solving_with_coordinates"
+        "week": 25,
+        "gap": 5,
+        "lesson": "G4_Regular_and_irregular_polygons"
        },
        "ccss": [
-        "5.G.A.1",
-        "5.G.A.2"
+        "5.G.B.3"
        ],
-       "prompt": "The triangle has 2 equal sides. Find M.",
-       "form_prompt": "The triangle has 2 equal sides. Find M.",
+       "prompt": "A shape has 5 equal sides. Its angles are not all equal. Circle regular or irregular. Explain.",
+       "form_prompt": "A shape has 5 equal sides. Its angles are not all equal. Circle regular or irregular. Explain.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "M",
+       "answer": "Irregular",
        "accept": [
-        "M",
-        "m"
+        "Irregular",
+        "irregular"
        ],
-       "paper_answer": "M",
-       "answer_full": "M (6, 4): the vertical side is 16 − 4 = 12, so M is 12 to the left of 18.",
+       "paper_answer": "Irregular",
+       "answer_full": "Irregular. The angles must be equal too.",
        "points": 1,
-       "help": "The triangle has 2 equal sides. Find M.",
-       "read_aloud": "The triangle has 2 equal sides. Find M.",
+       "help": "A shape has 5 equal sides. Its angles are not all equal. Circle regular or irregular. Explain.",
+       "read_aloud": "A shape has 5 equal sides. Its angles are not all equal. Circle regular or irregular. Explain.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "regular irregular because",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w30.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Problem_solving_with_coordinates",
-        "title": "Problem solving with coordinates",
-        "url": "/lessons/g4-problem-solving-with-coordinates/",
-        "slug": "g4-problem-solving-with-coordinates",
-        "week": "W23",
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "slug": "g4-regular-and-irregular-polygons",
+        "week": "W25",
         "problem": "You Do 5",
-        "helper": "hstack"
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7917,6 +8239,886 @@
       }
      ],
      "topic": "Compare and order integers"
+    },
+    "w33": {
+     "name": "Week 2 quiz",
+     "week": 33,
+     "unit_week": 2,
+     "block": "Enrichment lessons",
+     "subtitle": "Fractions and decimals",
+     "paper": "quiz-g5-essential/w33.pdf",
+     "key": "quiz-g5-essential/w33-key.pdf",
+     "html": "quiz-g5-essential/w33.html",
+     "key_html": "quiz-g5-essential/w33-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-thousandths-as-fractions",
+       "id": "G4_Thousandths_as_fractions",
+       "title": "Thousandths as fractions"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W33",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W33",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W33",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W33 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W33 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g5-essential-w33-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.3"
+       ],
+       "prompt": "What fraction is shaded?",
+       "form_prompt": "What fraction is shaded? (a) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "35/1000",
+       "accept": [
+        "35/1000"
+       ],
+       "paper_answer": "35/1000",
+       "answer_full": "35/1000",
+       "points": 1,
+       "help": "What fraction is shaded? What number is missing in box /?",
+       "read_aloud": "What fraction is shaded? What number is missing in box /?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w33.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Thousandths_as_fractions",
+        "title": "Thousandths as fractions",
+        "url": "/lessons/g4-thousandths-as-fractions/",
+        "slug": "g4-thousandths-as-fractions",
+        "week": "W33",
+        "problem": "You Do 1",
+        "helper": "K"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w33-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 30,
+        "gap": 3,
+        "lesson": "G5_Compare_and_order_any_integers"
+       },
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "prompt": "Circle all the numbers greater than 2,700,000.",
+       "form_prompt": "Circle all the numbers greater than 2,700,000.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "2,050,000",
+        "2,700,001",
+        "999,999",
+        "3,000,000"
+       ],
+       "answer": "2,700,001; 3,000,000",
+       "accept": [
+        "2,700,001",
+        "3,000,000"
+       ],
+       "paper_answer": "2,700,001 and 3,000,000",
+       "answer_full": "2,700,001 and 3,000,000",
+       "points": 1,
+       "help": "Circle all the numbers greater than 2,700,000. Is it 2,050,000, 2,700,001, 999,999 or 3,000,000?",
+       "read_aloud": "Circle all the numbers greater than 2,700,000. Is it 2,050,000, 2,700,001, 999,999 or 3,000,000?",
+       "model_boxes": false,
+       "answer_line": "2,050,000 2,700,001 999,999 3,000,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Compare_and_order_any_integers",
+        "title": "Compare and order any integers",
+        "url": "/lessons/g5-compare-and-order-any-integers/",
+        "slug": "g5-compare-and-order-any-integers",
+        "week": "W30",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2500000": "2700000",
+        "2500001": "2700001"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       },
+       "multi": true
+      },
+      {
+       "id": "quiz-g5-essential-w33-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 29,
+        "gap": 4,
+        "lesson": "G5_Generate_two_sequences"
+       },
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Start at 0. The rule is Add 5. Write the next terms.",
+       "form_prompt": "Start at 0. The rule is Add 5. Write the next terms. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "15; 20",
+       "accept": [
+        "15; 20",
+        "15, 20"
+       ],
+       "paper_answer": "15, 20",
+       "answer_full": "15, 20",
+       "points": 1,
+       "help": "Start at 0. The rule is Add 5. Write the next terms.",
+       "read_aloud": "Start at 0. The rule is Add 5. Write the next terms.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w33.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Generate_two_sequences",
+        "title": "Generate two sequences using two different rules",
+        "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
+        "slug": "g5-generate-two-sequences-using-two-different-rules",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "T"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Thousandths as fractions"
+    },
+    "w34": {
+     "name": "Week 3 quiz",
+     "week": 34,
+     "unit_week": 3,
+     "block": "Enrichment lessons",
+     "subtitle": "Fractions and decimals",
+     "paper": "quiz-g5-essential/w34.pdf",
+     "key": "quiz-g5-essential/w34-key.pdf",
+     "html": "quiz-g5-essential/w34.html",
+     "key_html": "quiz-g5-essential/w34-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-round-to-the-nearest-whole-number",
+       "id": "G4_Round_to_the_nearest_whole_number",
+       "title": "Round to the nearest whole number"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W34",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W34",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W34",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W34 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W34 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W34 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g5-essential-w34-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "prompt": "Round 15.8 to the nearest whole number.",
+       "form_prompt": "Round 15.8 to the nearest whole number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Round 15.8 to the nearest whole number. What number is missing in box?",
+       "read_aloud": "Round 15.8 to the nearest whole number. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w34.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Round_to_the_nearest_whole_number",
+        "title": "Round to the nearest whole number",
+        "url": "/lessons/g4-round-to-the-nearest-whole-number/",
+        "slug": "g4-round-to-the-nearest-whole-number",
+        "week": "W34",
+        "problem": "You Do 2",
+        "helper": "rl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w34-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 30,
+        "gap": 4,
+        "lesson": "G5_Compare_and_order_any_integers"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Order from smallest to greatest. Write the letters.",
+       "form_prompt": "Order from smallest to greatest. Write the letters.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B, D, A, C",
+       "accept": [
+        "B, D, A, C",
+        "b, d, a, c"
+       ],
+       "paper_answer": "B, D, A, C",
+       "answer_full": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
+       "points": 1,
+       "help": "Order from smallest to greatest. Write the letters.",
+       "read_aloud": "Order from smallest to greatest. Write the letters.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w34.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Compare_and_order_any_integers",
+        "title": "Compare and order any integers",
+        "url": "/lessons/g5-compare-and-order-any-integers/",
+        "slug": "g5-compare-and-order-any-integers",
+        "week": "W30",
+        "problem": "You Do 2",
+        "helper": "order_pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w34-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 29,
+        "gap": 5,
+        "lesson": "G5_Form_ordered_pairs"
+       },
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
+       "form_prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals) on paper. Each y is ___ times x.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+       "answer_full": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",
+       "points": 1,
+       "help": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
+       "read_aloud": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
+       "model_boxes": false,
+       "answer_line": "Each y is ___ times x.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w34.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+        "week": "W29",
+        "problem": "You Do 6",
+        "helper": "TP"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Round to the nearest whole number"
+    },
+    "w35": {
+     "name": "Week 4 quiz",
+     "week": 35,
+     "unit_week": 4,
+     "block": "Enrichment lessons",
+     "subtitle": "Fractions and decimals",
+     "paper": "quiz-g5-essential/w35.pdf",
+     "key": "quiz-g5-essential/w35-key.pdf",
+     "html": "quiz-g5-essential/w35.html",
+     "key_html": "quiz-g5-essential/w35-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+       "id": "G4_Use_known_facts_to_add_and_subtract_decimals_within_1",
+       "title": "Use known facts to add and subtract decimals within 1"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W35",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W35",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W35",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W35 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W35 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g5-essential-w35-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "I know 13 + 61 = 74. Use it to add.",
+       "form_prompt": "I know 13 + 61 = 74. Use it to add. 0.13 + 0.61 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.74",
+       "accept": [
+        "0.74"
+       ],
+       "paper_answer": "0.74",
+       "answer_full": "0.74",
+       "points": 1,
+       "help": "I know 13 + 61 = 74. Use it to add. What is 0.13 plus 0.61?",
+       "read_aloud": "I know 13 + 61 = 74. Use it to add. What is 0.13 plus 0.61?",
+       "model_boxes": false,
+       "answer_line": "0.13 + 0.61 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w35.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Use_known_facts_to_add_and_subtract_decimals_within_1",
+        "title": "Use known facts to add and subtract decimals within 1",
+        "url": "/lessons/g4-use-known-facts-to-add-and-subtract-decimals-within-1/",
+        "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+        "week": "W35",
+        "problem": "You Do 2",
+        "helper": "hsq"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "0.23": "0.13",
+        "0.41": "0.61",
+        "23": "13",
+        "41": "61",
+        "0.64": "0.74",
+        "64": "74"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w35-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 34,
+        "gap": 1,
+        "lesson": "G4_Round_to_the_nearest_whole_number"
+       },
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "prompt": "Round to the nearest whole number.",
+       "form_prompt": "Round to the nearest whole number. 6.4: (a) ___ 6.85: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 7",
+       "accept": [
+        "6; 7",
+        "6, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "6; 7",
+       "points": 1,
+       "help": "Round to the nearest whole number.",
+       "read_aloud": "Round to the nearest whole number.",
+       "model_boxes": false,
+       "answer_line": "6.4: ___ 6.85: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Round_to_the_nearest_whole_number",
+        "title": "Round to the nearest whole number",
+        "url": "/lessons/g4-round-to-the-nearest-whole-number/",
+        "slug": "g4-round-to-the-nearest-whole-number",
+        "week": "W34",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w35-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 30,
+        "gap": 5,
+        "lesson": "G5_Compare_and_order_any_integers"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 726,189 ___ 725,189",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": ">",
+       "points": 1,
+       "help": "Write <, > or =. Which sign goes between 726,189 and 725,189: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 726,189 and 725,189: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "726,189 ___ 725,189",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Compare_and_order_any_integers",
+        "title": "Compare and order any integers",
+        "url": "/lessons/g5-compare-and-order-any-integers/",
+        "slug": "g5-compare-and-order-any-integers",
+        "week": "W30",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Add and subtract decimals within 1"
+    },
+    "w36": {
+     "name": "Week 5 quiz",
+     "week": 36,
+     "unit_week": 5,
+     "block": "Enrichment lessons",
+     "subtitle": "Fractions and decimals",
+     "paper": "quiz-g5-essential/w36.pdf",
+     "key": "quiz-g5-essential/w36-key.pdf",
+     "html": "quiz-g5-essential/w36.html",
+     "key_html": "quiz-g5-essential/w36-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-complements-to-1",
+       "id": "G4_Complements_to_1",
+       "title": "Complements to 1"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W36",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W36",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W36",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W36 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W36 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g5-essential-w36-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.NBT.B.7"
+       ],
+       "prompt": "The square is 1 whole. Find the complement to 1.",
+       "form_prompt": "The square is 1 whole. Find the complement to 1. 0.9 + ___ = 1",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.1",
+       "accept": [
+        "0.1"
+       ],
+       "paper_answer": "0.1",
+       "answer_full": "0.1",
+       "points": 1,
+       "help": "The square is 1 whole. Find the complement to 1. What number is missing in 0.9 plus box equals 1?",
+       "read_aloud": "The square is 1 whole. Find the complement to 1. What number is missing in 0.9 plus box equals 1?",
+       "model_boxes": false,
+       "answer_line": "0.9 + ___ = 1",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g5-essential/w36.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Complements_to_1",
+        "title": "Complements to 1",
+        "url": "/lessons/g4-complements-to-1/",
+        "slug": "g4-complements-to-1",
+        "week": "W36",
+        "problem": "You Do 1",
+        "helper": "sq"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "0.7": "0.9",
+        "70": "90",
+        "0.3": "0.1"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w36-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 34,
+        "gap": 2,
+        "lesson": "G4_Round_to_the_nearest_whole_number"
+       },
+       "ccss": [
+        "5.NBT.A.4"
+       ],
+       "prompt": "Round 5.38 to the nearest whole number. Complete the sentence.",
+       "form_prompt": "Round 5.38 to the nearest whole number. Complete the sentence. 5.38: (a) ___ It is less than (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 5.5",
+       "accept": [
+        "5; 5.5",
+        "5, 5.5"
+       ],
+       "paper_answer": "5.5",
+       "answer_full": "5; 5.5",
+       "points": 1,
+       "help": "Round 5.38 to the nearest whole number. Complete the sentence.",
+       "read_aloud": "Round 5.38 to the nearest whole number. Complete the sentence.",
+       "model_boxes": false,
+       "answer_line": "5.38: ___ It is less than ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Round_to_the_nearest_whole_number",
+        "title": "Round to the nearest whole number",
+        "url": "/lessons/g4-round-to-the-nearest-whole-number/",
+        "slug": "g4-round-to-the-nearest-whole-number",
+        "week": "W34",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g5-essential-w36-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 30,
+        "gap": 6,
+        "lesson": "G5_Compare_and_order_any_integers"
+       },
+       "ccss": [
+        "5.NBT.A.1"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 4,597,093 ___ 4,597,093",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "=",
+       "answer_full": "=",
+       "points": 1,
+       "help": "Write <, > or =. Which sign goes between 4,597,093 and 4,597,093: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 4,597,093 and 4,597,093: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "4,597,093 ___ 4,597,093",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Compare_and_order_any_integers",
+        "title": "Compare and order any integers",
+        "url": "/lessons/g5-compare-and-order-any-integers/",
+        "slug": "g5-compare-and-order-any-integers",
+        "week": "W30",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Decimals that make 1"
     }
    }
   }

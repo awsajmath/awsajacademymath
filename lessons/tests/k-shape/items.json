@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W20",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "K_Recognise_and_name_3D_shapes",
      "title": "Recognize and name 3D shapes",
-     "week": "W18",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -42,7 +42,7 @@
     {
      "id": "K_Sort_3D_shapes",
      "title": "Sort 3D shapes",
-     "week": "W18",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -52,7 +52,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -62,7 +62,7 @@
     {
      "id": "K_Sort_2D_shapes",
      "title": "Sort 2D shapes",
-     "week": "W19",
+     "week": "W22",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -72,7 +72,7 @@
     {
      "id": "K_Patterns_with_2D_and_3D_shapes",
      "title": "Patterns with 2D and 3D shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.A.2"
      ],
@@ -81,7 +81,7 @@
     {
      "id": "K_Build_and_draw_shapes",
      "title": "Build and draw shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.5"
      ],
@@ -90,7 +90,7 @@
     {
      "id": "K_Compose_shapes",
      "title": "Compose shapes from smaller shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.6"
      ],
@@ -239,7 +239,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -278,7 +278,7 @@
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -317,7 +317,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -359,7 +359,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -401,7 +401,7 @@
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
         "url": "/lessons/k-sort-2d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "sortpic"
        },
@@ -439,7 +439,7 @@
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
         "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "prow"
        },
@@ -477,7 +477,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -518,7 +518,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -562,7 +562,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "join"
        },
@@ -612,7 +612,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "row3"
        },
@@ -651,7 +651,7 @@
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "hstack"
        },
@@ -690,7 +690,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "row"
        },
@@ -732,7 +732,7 @@
         "id": "K_Sort_2D_shapes",
         "title": "Sort 2D shapes",
         "url": "/lessons/k-sort-2d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "Exit ticket 2",
         "helper": "hp"
        },
@@ -773,7 +773,7 @@
         "id": "K_Patterns_with_2D_and_3D_shapes",
         "title": "Patterns with 2D and 3D shapes",
         "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "prow"
        },
@@ -811,7 +811,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "dotgrid"
        },
@@ -849,7 +849,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "tiles"
        },
@@ -863,12 +863,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W20",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "K_Recognise_and_name_3D_shapes",
      "title": "Recognize and name 3D shapes",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -878,7 +878,7 @@
     {
      "id": "K_Sort_3D_shapes",
      "title": "Sort 3D shapes",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -888,7 +888,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W19",
+     "week": "W22",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -898,7 +898,7 @@
     {
      "id": "K_Build_and_draw_shapes",
      "title": "Build and draw shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.5"
      ],
@@ -907,7 +907,7 @@
     {
      "id": "K_Compose_shapes",
      "title": "Compose shapes from smaller shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.6"
      ],
@@ -1032,7 +1032,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -1071,7 +1071,7 @@
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -1110,7 +1110,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1152,7 +1152,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1193,7 +1193,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -1234,7 +1234,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -1278,7 +1278,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "join"
        },
@@ -1328,7 +1328,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "row3"
        },
@@ -1367,7 +1367,7 @@
         "id": "K_Sort_3D_shapes",
         "title": "Sort 3D shapes",
         "url": "/lessons/k-sort-3d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "hstack"
        },
@@ -1406,7 +1406,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "Exit ticket 2",
         "helper": "row"
        },
@@ -1444,7 +1444,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "dotgrid"
        },
@@ -1482,7 +1482,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "tiles"
        },
@@ -1496,12 +1496,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W20",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -1511,7 +1511,7 @@
     {
      "id": "K_Recognise_and_name_3D_shapes",
      "title": "Recognize and name 3D shapes",
-     "week": "W19",
+     "week": "W22",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -1521,7 +1521,7 @@
     {
      "id": "K_Build_and_draw_shapes",
      "title": "Build and draw shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.5"
      ],
@@ -1530,7 +1530,7 @@
     {
      "id": "K_Compose_shapes",
      "title": "Compose shapes from smaller shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.6"
      ],
@@ -1691,7 +1691,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1733,7 +1733,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "one"
        },
@@ -1775,7 +1775,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "row"
        },
@@ -1814,7 +1814,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "row3"
        },
@@ -1853,7 +1853,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "row3"
        },
@@ -1891,7 +1891,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -1932,7 +1932,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "sticks"
        },
@@ -1973,7 +1973,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "dotgrid"
        },
@@ -2014,7 +2014,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "join"
        },
@@ -2052,7 +2052,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "tiles"
        },
@@ -2105,7 +2105,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "one"
        },
@@ -2147,7 +2147,7 @@
         "id": "K_Recognise_and_name_2D_shapes",
         "title": "Recognize and name 2D shapes",
         "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "one"
        },
@@ -2186,7 +2186,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "row3"
        },
@@ -2225,7 +2225,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W19",
+        "week": "W22",
         "problem": "You Do 4",
         "helper": "mixrow"
        },
@@ -2263,7 +2263,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "sticks"
        },
@@ -2301,7 +2301,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "sticks"
        },
@@ -2342,7 +2342,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "stacked_q"
        },
@@ -2380,7 +2380,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "tiles"
        },

@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W16",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
@@ -63,7 +63,7 @@
     {
      "id": "K_Full_and_empty",
      "title": "Full and empty",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "K.MD.A.1"
      ],
@@ -81,7 +81,7 @@
     {
      "id": "K_Measure_capacity",
      "title": "Measure capacity",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "K.MD.A.1",
       "K.MD.A.2 (readiness)",
@@ -92,7 +92,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "K.MD.A.2"
      ],
@@ -304,7 +304,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "glasses_ab"
        },
@@ -381,7 +381,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -426,7 +426,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": "holds_row"
        },
@@ -600,7 +600,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "glasses_ab"
        },
@@ -680,7 +680,7 @@
         "id": "K_Measure_capacity",
         "title": "Measure capacity",
         "url": "/lessons/k-measure-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "cups_fill"
        },
@@ -724,7 +724,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "holds_row"
        },
@@ -738,7 +738,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W16",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
@@ -794,7 +794,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "K.MD.A.2"
      ],
@@ -1077,7 +1077,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "holds_row"
        },
@@ -1334,7 +1334,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "holds_row"
        },
@@ -1348,7 +1348,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W16",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "K_Heavier_and_lighter",
@@ -1404,7 +1404,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "K.MD.A.2"
      ],
@@ -1688,7 +1688,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": "holds_row"
        },
@@ -1945,7 +1945,7 @@
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "holds_row"
        },

@@ -260,7 +260,8 @@ def page_lines(h):
 
 
 def pages():
-    fs = subprocess.run(['git', 'ls-files', 'lessons'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.splitlines()
+    fs = subprocess.run(['git', 'ls-files', '--cached', '--others', '--exclude-standard', 'lessons'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.splitlines()
+    fs = [f for f in dict.fromkeys(fs) if os.path.isfile(os.path.join(ROOT, f))]      # a page just printed counts, a page just taken away does not
     return [f for f in fs if (f.endswith('.html') or f.endswith('/items.json')) and '/_' not in f]
 
 
