@@ -78,7 +78,7 @@ _e = g4_4.D['g4-efficient-strategies-for-adding-and-subtracting-decimals'][0]['w
 D['g4-efficient-strategies-for-adding-and-subtracting-decimals'] = [Q('15 − 4.25 is easier in jumps. It is 10.75', '15 − 4.25 = 10.75', [
     W('Circled 15.32 − 4.78', 'Did not look first', 'Both numbers have hundredths, so jumps are hard. That one is better in columns.', 'Look for a whole number.', [
         S('Look at 15.32 − 4.78', C('15.32', ' 4.78', M), '“2 − 8: not enough. I must exchange. **Columns** are better.”'),
-        S('Look at 15 − 4.25', L(11, (15, 11, '− 4')), '“15 is a **whole number**. 15 − 4 = 11. That jump is easy.”'),
-        S('Jump the 0.25 too', L(10.75, (15, 11, '− 4'), (11, 10.75, '− 0.25')), '“11 − 0.25 = 10.75. So **15 − 4.25 = 10.75**.”')],
+        S('Look at 15 − 4.25', L(14.75, (15, 14.75, '− 0.25')), '“15 is a **whole number**, so jumps are easy. 15 − 0.25 = 14.75.”'),
+        S('Jump the 4 too', L(10.75, (15, 14.75, '− 0.25'), (14.75, 10.75, '− 4')), '“14.75 − 4 = 10.75. So **15 − 4.25 = 10.75**.”')],
         ('Which is easier in jumps: 18 − 3.5 or 18.43 − 3.57?', '18 − 3.5', '18.43 − 3.57'), use=g4_4.NLT),
     _e[0], _e[1]])]

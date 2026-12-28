@@ -57,13 +57,13 @@
   "goal": "We find: 35 + 24.",
   "steps": [
    "24 is 2 tens and 4 ones. Start at 35.",
-   "Jump forward 2 tens: 45, 55.",
-   "Jump forward 4 ones: 56, 57, 58, 59. 35 + 24 = 59."
+   "Jump forward 4 ones: 36, 37, 38, 39.",
+   "Jump forward 2 tens: 49, 59. 35 + 24 = 59."
   ],
-  "why": "The tens and the ones can be separate jumps.",
+  "why": "The ones and the tens can be separate jumps.",
   "say": [
-   "Jump the tens first.",
-   "Then jump the ones.",
+   "Jump the ones first.",
+   "Then jump the tens.",
    "We land on 59."
   ],
   "answer": "We land on 59.",
@@ -91,13 +91,8 @@
     "jumps": [
      [
       35,
-      45,
-      "+10"
-     ],
-     [
-      45,
-      55,
-      "+10"
+      39,
+      "+4"
      ]
     ]
    },
@@ -111,18 +106,18 @@
      "jumps": [
       [
        35,
-       45,
-       "+10"
-      ],
-      [
-       45,
-       55,
-       "+10"
-      ],
-      [
-       55,
-       59,
+       39,
        "+4"
+      ],
+      [
+       39,
+       49,
+       "+10"
+      ],
+      [
+       49,
+       59,
+       "+10"
       ]
      ]
     },
@@ -221,13 +216,13 @@
   "goal": "We find: 87 − 32.",
   "steps": [
    "32 is 3 tens and 2 ones. Start at 87.",
-   "Jump back 3 tens: 77, 67, 57.",
-   "Jump back 2 ones: 56, 55. 87 − 32 = 55."
+   "Jump back 2 ones: 86, 85.",
+   "Jump back 3 tens: 75, 65, 55. 87 − 32 = 55."
   ],
-  "why": "The tens and the ones can be separate jumps.",
+  "why": "The ones and the tens can be separate jumps.",
   "say": [
-   "Jump the tens first.",
-   "Then jump the ones.",
+   "Jump the ones first.",
+   "Then jump the tens.",
    "We land on 55."
   ],
   "answer": "We land on 55.",
@@ -255,18 +250,8 @@
     "jumps": [
      [
       87,
-      77,
-      "−10"
-     ],
-     [
-      77,
-      67,
-      "−10"
-     ],
-     [
-      67,
-      57,
-      "−10"
+      85,
+      "−2"
      ]
     ]
    },
@@ -280,23 +265,23 @@
      "jumps": [
       [
        87,
-       77,
-       "−10"
-      ],
-      [
-       77,
-       67,
-       "−10"
-      ],
-      [
-       67,
-       57,
-       "−10"
-      ],
-      [
-       57,
-       55,
+       85,
        "−2"
+      ],
+      [
+       85,
+       75,
+       "−10"
+      ],
+      [
+       75,
+       65,
+       "−10"
+      ],
+      [
+       65,
+       55,
+       "−10"
       ]
      ]
     },

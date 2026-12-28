@@ -11,19 +11,19 @@
     "how": [
      "Look for a whole number.",
      "Circle 16 − 6.33.",
-     "Jump back 6, then jump back 0.33: 9.67."
+     "Jump back 0.33: 15.67. Then jump back 6: 9.67."
     ],
-    "say": "*Look* at the numbers first. | 16 is a whole number. / Jumps are easy. | 16 − 6 = [10]. / [10] − 0.33 = [9.67].",
-    "tier": "Give the first step: circle 16 − 6.33 together. Then jump back 6.",
+    "say": "*Look* at the numbers first. | 16 is a whole number. / Jumps are easy. | 16 − 0.33 = [15.67]. / [15.67] − 6 = [9.67].",
+    "tier": "Give the first step: circle 16 − 6.33 together. Then jump back 0.33.",
     "watch": "Writing 10.33. Response: “Did you take away the 0.33?”",
     "concrete": [
      "Play money: put down QR 16.",
-     "Take away QR 6. QR 10 is left.",
-     "Exchange QR 1 for coins. Take away 33 dirhams."
+     "Exchange QR 1 for coins. Take away 33 dirhams.",
+     "Then take away QR 6."
     ],
     "visual": [
      "Draw an empty number line. Start at 16.",
-     "Jump back 6 to 10. Then jump back 0.33 to 9.67."
+     "Jump back 0.33 to 15.67. Then jump back 6 to 9.67."
     ],
     "words": "Look first. Is one number a whole number? Then jumps are easy. Are there many digits? Then use columns.",
     "best": [
@@ -63,8 +63,8 @@
     "steps": [
      "Look at the numbers. 16.42 − 6.85 has 2 decimals and needs exchanges. Columns are better.",
      "16 is a whole number. Jumps are easy. Circle 16 − 6.33.",
-     "Jump back 6: 16 − 6 = 10.",
-     "Then jump back 0.33. 10 is 9 and 1, and 1 − 0.33 = 0.67.",
+     "Jump back 0.33. 16 is 15 and 1, and 1 − 0.33 = 0.67. You land on 15.67.",
+     "Then jump back 6 from 15.67.",
      "So 16 − 6.33 = 9.67."
     ],
     "why": "Look at the numbers first. Then choose the way that is easy and safe.",
@@ -206,19 +206,19 @@
     "how": [
      "Look for a whole number.",
      "Circle 15 − 4.25.",
-     "Jump back 4, then jump back 0.25: 10.75."
+     "Jump back 0.25: 14.75. Then jump back 4: 10.75."
     ],
-    "say": "*Look* at the numbers first. | 15 is a whole number. / Jumps are easy. | 15 − 4 = [11]. / [11] − 0.25 = [10.75].",
+    "say": "*Look* at the numbers first. | 15 is a whole number. / Jumps are easy. | 15 − 0.25 = [14.75]. / [14.75] − 4 = [10.75].",
     "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
     "watch": "Writing 11.25. Response: “Did you take away the 0.25?”",
     "concrete": [
      "Play money: put down QR 15.",
-     "Take away QR 4. QR 11 is left.",
-     "Exchange QR 1 for coins. Take away 25 dirhams."
+     "Exchange QR 1 for coins. Take away 25 dirhams.",
+     "Then take away QR 4."
     ],
     "visual": [
      "Draw an empty number line. Start at 15.",
-     "Jump back 4 to 11. Then jump back 0.25 to 10.75."
+     "Jump back 0.25 to 14.75. Then jump back 4 to 10.75."
     ],
     "words": "Look first. Is one number a whole number? Then jumps are easy. Are there many digits? Then use columns.",
     "best": [
@@ -258,8 +258,8 @@
     "steps": [
      "Look at the numbers. 15.32 − 4.78 has 2 decimals and needs exchanges. Columns are better.",
      "15 is a whole number. Jumps are easy. Circle 15 − 4.25.",
-     "Jump back 4: 15 − 4 = 11.",
-     "Then jump back 0.25. 11 is 10 and 1, and 1 − 0.25 = 0.75.",
+     "Jump back 0.25. 15 is 14 and 1, and 1 − 0.25 = 0.75. You land on 14.75.",
+     "Then jump back 4 from 14.75.",
      "So 15 − 4.25 = 10.75."
     ],
     "why": "Look at the numbers first. Then choose the way that is easy and safe.",

@@ -9,7 +9,7 @@ from defs._yb24 import nc, gd as _gd, upgrade, calc as wcalc, Wm, wq, finish, ch
 from defs._g2_w09 import plus, digit_chart, coins, frame, eqn, vis
 
 b10 = lambda n, s=11: svg.base10(n // 10, n % 10, s=s)
-TO = lambda: eqn("Tens: {B} &nbsp; Ones: {B}")
+TO = lambda: eqn("Ones: {B} &nbsp; Tens: {B}")
 TOT = lambda: eqn("{B} + {B} = {B}")
 
 L = dict(
@@ -40,24 +40,24 @@ L = dict(
         vocab=[("tens", "rods: groups of 10"), ("ones", "single cubes"), ("make 10", "two ones that add to 10")],
         svg=plus(b10(23), b10(14), b10(31)),
         rule="Add the ones (look for a 10). Add the tens. Then put them together.",
-        stem="Tens: ___. Ones: ___. ___ + ___ = ___.",
+        stem="Ones: ___. Tens: ___. ___ + ___ = ___.",
     ),
     ido=[
         dict(prompt="Find 23 + 14 + 31.", svg=plus(b10(23), b10(14), b10(31)),
              work=TO() + TOT(),
-             a="60 · 8 · 60 + 8 = 68",
+             a="8 · 60 · 60 + 8 = 68",
              notes="DO: Point to the rods only. SAY: '2 tens, 1 ten, 3 tens: 6 tens. 60.' Then the cubes: 3 + 4 + 1 = 8. SAY: '60 and 8 make 68.' ASK: 'Did we use every number?' Touch each one."),
         dict(prompt="Find 16 + 24 + 35 + 12. Find a 10 in the ones.", svg=plus(b10(16, 9), b10(24, 9), b10(35, 9), b10(12, 9)),
              work=TO() + TOT(),
-             a="70 · 17 · 70 + 17 = 87",
+             a="17 · 70 · 70 + 17 = 87",
              notes="SAY: 'Four numbers. Tens first: 1, 2, 3, 1 tens: 7 tens, 70.' Ones: 'I look for a 10: 6 and 4 make 10.' Circle them. '10, then 5 and 2 more: 17.' '70 + 17 = 87.' ASK: 'Why does the order not matter?'"),
     ],
     wedo=[
         dict(prompt="Find 32 + 15 + 21.", svg=plus(b10(32), b10(15), b10(21)),
-             work=TOT(), a="Tens 60, ones 8. 60 + 8 = 68",
+             work=TOT(), a="Ones 8, tens 60. 60 + 8 = 68",
              notes="Partners: A counts the rods in tens, B counts the cubes. Together: '60 and 8 make 68.'"),
         dict(prompt="Find 14 + 26 + 33. Find a 10 in the ones.", svg=plus(b10(14), b10(26), b10(33)),
-             work=TOT(), a="Tens 60. Ones 4 + 6 = 10, + 3 = 13. 60 + 13 = 73",
+             work=TOT(), a="Ones 4 + 6 = 10, + 3 = 13. Tens 60. 60 + 13 = 73",
              notes="ASK: 'Which ones make 10?' (4 and 6.) Circle them. 10 + 3 = 13 ones. 60 + 13 = 73."),
         dict(prompt="Add 25 + 13 + 32 + 18 in the chart.", svg=digit_chart([(2, 5), (1, 3), (3, 2), (1, 8), (None, None)], sign=["+", "+", "+", "="]),
              work="",
@@ -69,13 +69,13 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Find 12 + 23 + 31.", svg=plus(b10(12), b10(23), b10(31)),
-             work=TOT(), a="Tens 60, ones 6. 66"),
+             work=TOT(), a="Ones 6, tens 60. 66"),
         dict(wide=True, stars=1, prompt="Circle True or False. 20 + 30 + 10 + 20 = 80", svg=plus(b10(20, 9), b10(30, 9), b10(10, 9), b10(20, 9)),
              work=TF, a="True: 8 tens = 80"),
         dict(stars=1, prompt="Add in columns.", svg=nc(digit_chart([(4, 1), (1, 5), (2, 2), (None, None)], sign=["+", "+", "="])),
              work="", a="Ones 1 + 5 + 2 = 8. Tens 4 + 1 + 2 = 7. 78"),
         dict(stars=2, prompt="Find 17 + 13 + 25. Find a 10 in the ones.", svg=plus(b10(17), b10(13), b10(25)),
-             work=TOT(), a="Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55"),
+             work=TOT(), a="Ones 7 + 3 = 10, + 5 = 15. Tens 40. 40 + 15 = 55"),
         dict(stars=2, prompt="Circle the answer to 13 + 24 + 16 + 21.", svg=nc(digit_chart([(1, 3), (2, 4), (1, 6), (2, 1), (None, None)], sign=["+", "+", "+", "="])),
              work=mc(["64", "74", "614", "84"]), a="74 (ones 3 + 4 + 6 + 1 = 14: write 4, move 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7)"),
         dict(stars=2, prompt="Noor plants 25 roses, 32 tulips and 19 lilies. Find how many flowers Noor plants.", work=True, multistep=True,
@@ -84,20 +84,20 @@ L = dict(
              work=mc(["20 + 25 + 15", "30 + 14 + 16", "25 + 25 + 5", "11 + 19 + 30"]),
              a="20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)"),
         dict(stars=3, prompt="Hamad says 26 + 14 + 35 = 65. Is Hamad right? Explain why.", svg="",
-             work=eqn("26 + 14 + 35 = {B}") + frame("Hamad is not right because") + lines(2), a="No. Tens 60, ones 6 + 4 + 5 = 15. 75. Hamad forgot the ten made by the ones"),
+             work=eqn("26 + 14 + 35 = {B}") + frame("Hamad is not right because") + lines(2), a="No. Ones 6 + 4 + 5 = 15, tens 60. 75. Hamad forgot the ten made by the ones"),
     ],
     exit=[
         dict(wide=True, prompt="Find 34 + 12 + 21 + 23.",
              work=TO() + TOT(), a="Ones 4 + 2 + 1 + 3 = 10. Tens 30 + 10 + 20 + 20 = 80. 90"),
         dict(wide=True, prompt="Find 19 + 11 + 36. Circle the two ones that make 10.",
-             work=vis(plus(b10(19), b10(11), b10(36))) + TO() + TOT(), a="9 + 1 = 10. Tens 50, ones 16. 66"),
+             work=vis(plus(b10(19), b10(11), b10(36))) + TO() + TOT(), a="9 + 1 = 10. Ones 16, tens 50. 66"),
     ],
 )
 
 L["guide_src"] = "Our custom guide (Guide D format) · 2.NBT.B.6"
 L["guide_url"] = ""
 L["guide"] = {
-    "Title": """<h4>Lesson in one sentence</h4><p>Add up to four 2-digit numbers by adding the ones, then the tens (looking for a 10), then putting them together: “Tens: ___. Ones: ___. ___ + ___ = ___.”</p>
+    "Title": """<h4>Lesson in one sentence</h4><p>Add up to four 2-digit numbers by adding the ones, then the tens (looking for a 10), then putting them together: “Ones: ___. Tens: ___. ___ + ___ = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> when the ones make 10 or more, that 10 is a new ten. Add it to the tens.</div>
 <h4>Key model</h4><p>Base 10 (rods and cubes), then a tens and ones chart.</p>
 <h4>Avoid</h4><p>Adding digits without saying their value (2 + 1 + 3 instead of 20 + 10 + 30).</p>""",
@@ -116,12 +116,12 @@ L["guide"] = {
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>34 + 12 + 21 + 23 = 90. Shows: four numbers, ones make exactly 10.</li></ul>
 <h4>Show call</h4><p>Show a student's 72 for 27 + 13 + 42. “What happened to the ones?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stems</h4><p>“Tens: ___. Ones: ___. ___ + ___ = ___.” “___ and ___ make 10.”</p><h4>Support</h4><p>Base 10 rods and cubes, ten frames and coins.</p>""",
+<h4>Sentence stems</h4><p>“Ones: ___. Tens: ___. ___ + ___ = ___.” “___ and ___ make 10.”</p><h4>Support</h4><p>Base 10 rods and cubes, ten frames and coins.</p>""",
 }
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Have a clock, 16 counters to share into equal groups and a ruler on the table.")
 L["learn_guide"] = _gd(point="Ones first, then tens; look for a 10.",
                        ell="Pre-teach tens, ones, make 10. Hold up a rod (“ten”) and a cube (“one”).",
-                       student="“Tens: ___. Ones: ___. ___ + ___ = ___.” Choral, partner, alone.",
+                       student="“Ones: ___. Tens: ___. ___ + ___ = ___.” Choral, partner, alone.",
                        tier2="EE.2.NBT.6 access: make 10 with real cubes (7 and 3, 6 and 4) before using numbers.")
 for p, g in zip(L["prereq"], [
     _gd(point="Bond to 10.", say="“7 and how many make 10?”",
@@ -176,7 +176,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Three numbers: tens, ones, together.",
         steps="1. Count the rods. 2. Count the cubes. 3. Add them.",
         tell="“Rods are tens. Cubes are ones.”",
-        ell="Frame: “Tens: ___. Ones: ___.”",
+        ell="Frame: “Ones: ___. Tens: ___.”",
         tier2="Build with base 10.",
         watch="Writing 6 for the tens. Response: “6 tens is 60.”"),
     _gd(point="Only tens.",
@@ -188,7 +188,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="Three numbers, no picture.",
         steps="1. Ones: 1 + 5 + 2. 2. Tens: 40 + 10 + 20. 3. Together.",
         tell="“Say the tens digit as a ten: 40, not 4.”",
-        ell="Frame: “Tens: ___. Ones: ___.”",
+        ell="Frame: “Ones: ___. Tens: ___.”",
         tier2="Draw sticks and dots.",
         watch="Writing 7 + 8 = 15. Response: “7 tens: 70.”"),
     _gd(point="Make 10 in the ones.",
@@ -226,7 +226,7 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Four numbers: ones make exactly 10.",
-        ell="Frame: “Tens: ___. Ones: ___.”",
+        ell="Frame: “Ones: ___. Tens: ___.”",
         tier2="Allow base 10.",
         watch="Writing 810. Response: “10 ones is 1 ten.”",
         reveals="Adds four 2-digit numbers with a new ten."),
@@ -492,27 +492,27 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ tens ... ones.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '2 tens ___ ones.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 2 tens 3 ones (or holds up the number cards): 2 tens 3 ones', tool={'k': 'bundles', 'tens': 2, 'ones': 3}),
     ],
     "ido": [
-        dict(mode='hold_up', card='number', prompt='Show the answer to 23 + 14 + 31 with your number cards.', choices=[67, 68, 69], answer=68, correct_when='Shows 68 (the number cards): 60 · 8 · 60 + 8 = 68', tool={'k': 'bundles', 'tens': 2, 'ones': 3}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 16 + 24 + 35 + 12 with your number cards.', choices=[86, 87, 88], answer=87, correct_when='Shows 87 (the number cards): 70 · 17 · 70 + 17 = 87', tool={'k': 'bundles', 'tens': 1, 'ones': 6}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 23 + 14 + 31 with your number cards.', choices=[67, 68, 69], answer=68, correct_when='Shows 68 (the number cards): 8 · 60 · 60 + 8 = 68', tool={'k': 'bundles', 'tens': 2, 'ones': 3}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 16 + 24 + 35 + 12 with your number cards.', choices=[86, 87, 88], answer=87, correct_when='Shows 87 (the number cards): 17 · 70 · 70 + 17 = 87', tool={'k': 'bundles', 'tens': 1, 'ones': 6}),
     ],
     "wedo": [
-        dict(mode='hold_up', card='number', prompt='Show the answer to 32 + 15 + 21 with your number cards.', choices=[67, 68, 69], answer=68, correct_when='Shows 68 (the number cards): Tens 60, ones 8. 60 + 8 = 68', tool={'k': 'bundles', 'tens': 3, 'ones': 2}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 14 + 26 + 33 with your number cards.', choices=[72, 73, 74], answer=73, correct_when='Shows 73 (the number cards): Tens 60. Ones 4 + 6 = 10, + 3 = 13. 60 + 13 = 73', tool={'k': 'bundles', 'tens': 1, 'ones': 4}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 32 + 15 + 21 with your number cards.', choices=[67, 68, 69], answer=68, correct_when='Shows 68 (the number cards): Ones 8, tens 60. 60 + 8 = 68', tool={'k': 'bundles', 'tens': 3, 'ones': 2}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 14 + 26 + 33 with your number cards.', choices=[72, 73, 74], answer=73, correct_when='Shows 73 (the number cards): Ones 4 + 6 = 10, + 3 = 13. Tens 60. 60 + 13 = 73', tool={'k': 'bundles', 'tens': 1, 'ones': 4}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 25 + 13 + 32 + 18 with your number cards.', choices=[87, 88, 89], answer=88, correct_when='Shows 88 (the number cards): Ones 18 (8 + 2 = 10, + 5 + 3). Tens 7. 70 + 18 = 88', tool={'k': 'bundles', 'tens': 2, 'ones': 5}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[84, 85, 86], answer=85, correct_when='Shows 85 dirhams after the steps: Ones 5 + 5 + 5 = 15. Tens 20 + 10 + 20 + 20 = 70. 85 dirhams', tool={'k': 'coins', 'coins': [25, 10, 25, 25], 'price': '85 dh'}),
     ],
     "youdo": [
-        dict(mode='hold_up', card='number', prompt='Show the answer to 12 + 23 + 31 with your number cards.', choices=[65, 66, 67], answer=66, correct_when='Shows 66 (the number cards): Tens 60, ones 6. 66', tool={'k': 'bundles', 'tens': 1, 'ones': 2}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 12 + 23 + 31 with your number cards.', choices=[65, 66, 67], answer=66, correct_when='Shows 66 (the number cards): Ones 6, tens 60. 66', tool={'k': 'bundles', 'tens': 1, 'ones': 2}),
         dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='true', correct_when='Shows true: True: 8 tens = 80', tool={'k': 'bundles', 'tens': 8, 'ones': 0}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[77, 78, 79], answer=78, correct_when='Shows 78 after the steps: Ones 1 + 5 + 2 = 8. Tens 4 + 1 + 2 = 7. 78', tool={'k': 'bundles', 'tens': 7, 'ones': 8}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 17 + 13 + 25 with your number cards.', choices=[54, 55, 56], answer=55, correct_when='Shows 55 (the number cards): Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55', tool={'k': 'bundles', 'tens': 1, 'ones': 7}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 17 + 13 + 25 with your number cards.', choices=[54, 55, 56], answer=55, correct_when='Shows 55 (the number cards): Ones 7 + 3 = 10, + 5 = 15. Tens 40. 40 + 15 = 55', tool={'k': 'bundles', 'tens': 1, 'ones': 7}),
         dict(mode='tap', card='number', prompt='Point to the answer to 13 + 24 + 16 + 21.', choices=[64, 74, 614, 84], answer=74, correct_when='Points to or taps 74: 74 (ones 3 + 4 + 6 + 1 = 14: write 4, move 1 ten. Tens 1 + 2 + 1 + 2 + 1 = 7)', tool={'k': 'bundles', 'tens': 1, 'ones': 3}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[75, 76, 77], answer=76, correct_when='Shows 76 flowers after the steps: Ones 5 + 2 + 9 = 16. Tens 20 + 30 + 10 = 60. 60 + 16 = 76 flowers', tool={'k': 'bundles', 'tens': 7, 'ones': 6}),
         dict(mode='tap', card='word', prompt='Point to all the sums that are equal to 60.', choices=['20 + 25 + 15', '30 + 14 + 16', '25 + 25 + 5', '11 + 19 + 30'], answers=['20 + 25 + 15', '30 + 14 + 16', '11 + 19 + 30'], correct_when='Points to 20 + 25 + 15, 30 + 14 + 16 and 11 + 19 + 30 (25 + 25 + 5 = 55)', tool={'k': 'bundles', 'tens': 6, 'ones': 0}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tens 60, ones 6 + 4 + 5 = 15. 75. Hamad forgot the ten made by the ones', tool={'k': 'bundles', 'tens': 2, 'ones': 6}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Hamad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Ones 6 + 4 + 5 = 15, tens 60. 75. Hamad forgot the ten made by the ones', tool={'k': 'bundles', 'tens': 2, 'ones': 6}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 34 + 12 + 21 + 23 with your number cards.', choices=[80, 90, 100], answer=90, correct_when='Shows 90 (the number cards): Ones 4 + 2 + 1 + 3 = 10. Tens 30 + 10 + 20 + 20 = 80. 90', tool={'k': 'bundles', 'tens': 9, 'ones': 0}),
-        dict(mode='tap', card='number', prompt='Point to the answer.', choices=[65, 66, 67], answer=66, correct_when='Points to or taps 66: 9 + 1 = 10. Tens 50, ones 16. 66', tool={'k': 'bundles', 'tens': 1, 'ones': 9}),
+        dict(mode='tap', card='number', prompt='Point to the answer.', choices=[65, 66, 67], answer=66, correct_when='Points to or taps 66: 9 + 1 = 10. Ones 16, tens 50. 66', tool={'k': 'bundles', 'tens': 1, 'ones': 9}),
     ],
 })

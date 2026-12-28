@@ -4,22 +4,22 @@
  "gap": "The goal is to add and subtract in my head. You Do 1 asked for the column method, and no You Do used break apart.",
  "new": {
   "youdo-0": {
-   "item": "dict(OLD, prompt=\"Find 6,040 + 2,030. Break apart.\", svg=\"\", work=AN((fr(f\"6,000 + 2,000 = {BOX}\") + fr(f\"40 + 30 = {BOX}\") + fr(f\"6,040 + 2,030 = {BOX}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:13mm;font-size:14pt\\\"\"), \"8,000\", \"70\", \"8,070\"), calc=False, a=\"8,000. 70. 8,070.\", notes=\"Break apart both numbers. Add the thousands. Add the tens. Put the parts together.\")",
+   "item": "dict(OLD, prompt=\"Find 6,040 + 2,030. Break apart.\", svg=\"\", work=AN((fr(f\"6,000 + 2,000 = {BOX}\") + fr(f\"40 + 30 = {BOX}\") + fr(f\"6,040 + 2,030 = {BOX}\")).replace(\"<p class=\\\"frame\\\"\", \"<p class=\\\"frame\\\" style=\\\"line-height:13mm;font-size:14pt\\\"\"), \"8,000\", \"70\", \"8,070\"), calc=False, a=\"70. 8,000. 8,070.\", notes=\"Break apart both numbers. Add the tens. Add the thousands. Put the parts together.\")",
    "g": {
     "intro": "In this problem we break apart to add in our heads.",
-    "teach": "6,040 is 6,000 and 40. 2,030 is 2,000 and 30. Add the parts: 8,000 + 70 = 8,070.",
+    "teach": "6,040 is 6,000 and 40. 2,030 is 2,000 and 30. Add the parts: 70 + 8,000 = 8,070.",
     "how": [
      "Break apart both numbers.",
-     "Add the thousands: 6,000 + 2,000 = 8,000.",
      "Add the tens: 40 + 30 = 70.",
+     "Add the thousands: 6,000 + 2,000 = 8,000.",
      "Put the parts together: 8,070."
     ],
-    "say": "I *break apart* both numbers. | 6,000 + 2,000 = [8,000]. / 40 + 30 = [70]. / The sum is [8,070].",
+    "say": "I *break apart* both numbers. | 40 + 30 = [70]. / 6,000 + 2,000 = [8,000]. / The sum is [8,070].",
     "tier": "Do 40 + 30 with rods first. Then add the thousands.",
     "watch": "Writing 8,700. Response: “70 is 7 tens. Which place is that?”",
     "concrete": [
      "Build 6,040 and 2,030 with place value counters.",
-     "Put the thousands together. Put the tens together.",
+     "Put the tens together. Put the thousands together.",
      "Read it: 8 thousands and 7 tens, 8,070."
     ],
     "visual": [
@@ -76,21 +76,21 @@
    "g3": {
     "say": "Break apart both numbers. Add the parts in your head.",
     "ask": "What is 40 + 30?",
-    "right": "8,000. 70. 8,070.",
+    "right": "70. 8,000. 8,070.",
     "mistake": "Writes 8,700: puts the 7 tens in the hundreds."
    },
    "steps": {
     "goal": "We find: 6,040 + 2,030. We break apart.",
     "steps": [
      "6,040 is 6,000 and 40. 2,030 is 2,000 and 30.",
-     "Add the thousands: 6,000 + 2,000 = 8,000.",
      "Add the tens: 40 + 30 = 70.",
-     "So 8,000 + 70 = 8,070. 6,040 + 2,030 = 8,070."
+     "Add the thousands: 6,000 + 2,000 = 8,000.",
+     "So 70 + 8,000 = 8,070. 6,040 + 2,030 = 8,070."
     ],
-    "why": "Add the thousands and the tens by themselves. Then put the parts together.",
+    "why": "Add the tens and the thousands by themselves. Then put the parts together.",
     "say": [
-     "Add the thousands.",
      "Add the tens.",
+     "Add the thousands.",
      "Put the parts together."
     ],
     "answer": "6,040 + 2,030 = 8,070.",

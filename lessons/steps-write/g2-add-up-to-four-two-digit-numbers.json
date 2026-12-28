@@ -274,7 +274,7 @@
   ],
   "answer": "23 + 14 + 31 = 68. The tens are 60 and the ones are 8.",
   "pic": {
-   "fp": "vo1hpt",
+   "fp": "wdaidi",
    "make": [
     ["Build 23, 14 and 31 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "23"}], ["b10", 0, 1, 4, {"lab": "14"}], ["b10", 0, 3, 1, {"lab": "31"}]]]}],
     ["Push all the cubes together. How many ones?", {"k": "gk", "p": [["row", ["b10", 0, 2, 0], ["b10", 0, 1, 0], ["b10", 0, 3, 0], ["b10", 0, 0, 8, {"lab": "? ones"}]]]}],
@@ -467,7 +467,7 @@
   ],
   "answer": "9 and 1 make 10. 19 + 11 + 36 = 66.",
   "pic": {
-   "fp": "12aftjb",
+   "fp": "12zou70",
    "make": [
     ["Build 19, 11 and 36 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 1, 9, {"lab": "19"}], ["b10", 0, 1, 1, {"lab": "11"}], ["b10", 0, 3, 6, {"lab": "36"}]]]}],
     ["Put the 9 ones from 19 in a ten frame. Look at the empty square.", {"k": "gk", "p": [["row", ["tf", 9, 0], ["b10", 0, 0, 1, {"lab": "from 11"}], ["b10", 0, 0, 6, {"lab": "from 36"}]]]}],
@@ -487,7 +487,7 @@
   "fill": ["66"]
  },
  "exit-0": {
-  "boxes": ["80", "10", "80", "10", "90"],
+  "boxes": ["10", "80", "80", "10", "90"],
   "goal": "We find: the total of 34, 12, 21 and 23.",
   "steps": [
    "Split each number into tens and ones.",
@@ -504,7 +504,7 @@
   ],
   "answer": "Tens: 80. Ones: 10. 80 + 10 = 90.",
   "keep": [{"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "?", "?"]], "hc": []}, {"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "?", "10"]], "hc": [2]}, {"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "80", "10"]], "hc": [1]}, [{"k": "tab", "head": ["Number", "Tens", "Ones"], "rows": [["34", "30", "4"], ["12", "10", "2"], ["21", "20", "1"], ["23", "20", "3"], ["Total", "80", "10"]], "hc": []}, {"k": "eq", "rows": ["80 + 10 = 90"]}]],
-  "pic": {"fp": "1kf4501", "make": [
+  "pic": {"fp": "1l4d5nq", "make": [
     ["Build 34, 12, 21 and 23.", {"k": "gk", "p": [["row", ["b10", 0, 3, 4, {"lab": "34"}], ["b10", 0, 1, 2, {"lab": "12"}], ["b10", 0, 2, 1, {"lab": "21"}], ["b10", 0, 2, 3, {"lab": "23"}]]]}],
     ["Put all the cubes together. How many ones?", {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "tens"}], ["b10", 0, 0, 10, {"lab": "4 + 2 + 1 + 3 = ?"}]]]}],
     ["10 ones! Exchange 10 cubes for 1 rod.", {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "tens"}], ["b10", 0, 1, 0, {"lab": "10 ones = 1 ten"}]]]}],

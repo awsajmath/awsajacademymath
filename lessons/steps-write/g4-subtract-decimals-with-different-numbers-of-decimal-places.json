@@ -232,15 +232,15 @@
  "youdo-5": {
   "goal": "We find: 8 − 3.65. Then we circle it.",
   "steps": [
-   "Start at 8. Jump back 3: 8 − 3 = 5.",
-   "Then jump back 0.65 from 5.",
-   "5 is 4 and 1. 1 − 0.65 = 0.35.",
+   "Start at 8. Jump back 0.65.",
+   "8 is 7 and 1. 1 − 0.65 = 0.35. So 8 − 0.65 = 7.35.",
+   "Then jump back 3 from 7.35.",
    "So 8 − 3.65 = 4.35. Circle b)."
   ],
-  "why": "Whole numbers are easy jumps. The decimal part is one more jump.",
+  "why": "The decimal part is one small jump. Then the whole number is an easy jump.",
   "say": [
-   "Jump the ones first.",
-   "Then jump the decimal part.",
+   "Jump the decimal part first.",
+   "Then jump the ones.",
    "8 − 3.65 = 4.35."
   ],
   "answer": "b) 4.35"
