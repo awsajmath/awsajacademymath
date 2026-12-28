@@ -477,3 +477,8 @@ body.ps-inplace #ink{visibility:hidden!important;pointer-events:none!important}
 .ps-short .ps-cbn{font-size:1.3em;font-weight:700;white-space:nowrap}
 .ps-short .ps-cards .ps-cbn b:not(.ps-r-res){color:inherit!important}
 .ps-short .ps-ctight .ps-card:not(.ps-cnow) .ps-cw:has(.ps-cbn):not(:last-child)::after{content:". "}
+/* fraction bars (drawFrac): on the first step the pieces go on the bar one group at a time */
+.ps-frac .ps-pcin{animation:psPiece .4s ease-out var(--d,0s) both}
+@keyframes psPiece{from{opacity:0;transform:translateY(-34px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ps-frac .ps-pcin{animation:none}}
+@media print{.ps-frac .ps-pcin{animation:none}}
