@@ -63,6 +63,12 @@ def rod(units=10, s=14, color="#f2c300"):
 def cube(s=22, color="#d62828"):
     return _svg(s + 8, s + 8, f'<rect x="4" y="4" width="{s}" height="{s}" fill="{color}" stroke="#222" stroke-width="1.5"/>')
 
+def _ones(n):
+    """(columns, place of the i-th one as column and row from the bottom). Up to 10 ones stand in pairs; more than 10 stand
+    in columns of 5, so students count by 5s, then by 1s, and the ones are no taller than a ten."""
+    if n > 10: return -(-n // 5), lambda i: divmod(i, 5)
+    return 2, lambda i: (i % 2, i // 2)
+
 def base10(tens, ones, s=13):
     body, x = "", 4
     for t in range(tens):
@@ -70,9 +76,9 @@ def base10(tens, ones, s=13):
             body += f'<rect x="{x}" y="{4+i*s}" width="{s}" height="{s}" fill="#f2c300" stroke="#222" stroke-width="1.3"/>'
         x += s + 7
     x += 10
-    nc = max(2, -(-ones // ((10 * s + 6) // (s + 6))))   # ones in pairs; more columns when two would stand taller than a ten
+    nc, at = _ones(ones)
     for o in range(ones):
-        cx, cy = x + (o % nc) * (s + 6), 4 + 10 * s - (o // nc + 1) * (s + 6) + 6
+        c, r = at(o); cx, cy = x + c * (s + 6), 4 + 10 * s - (r + 1) * (s + 6) + 6
         body += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="#d62828" stroke="#222" stroke-width="1.3"/>'
     w = x + nc * (s + 6) + 4
     return _svg(w, 10 * s + 8, body)
@@ -264,9 +270,9 @@ def base10_hto(h, t, o, s=7):
     for _ in range(t):
         body += _rod(x, 4, s); x += s + 6
     if t: x += 8
-    nc = max(2, -(-o // ((10 * s + 5) // (s + 5))))      # ones in pairs; more columns when two would stand taller than a ten
+    nc, at = _ones(o)
     for i in range(o):
-        cx, cy = x + (i % nc) * (s + 5), 4 + 10 * s - (i // nc + 1) * (s + 5) + 5
+        c, r = at(i); cx, cy = x + c * (s + 5), 4 + 10 * s - (r + 1) * (s + 5) + 5
         body += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="#d62828" stroke="#222" stroke-width="1.3"/>'
     if o: x += nc * (s + 5)
     return _svg(x + 2, 10 * s + 8, body)
