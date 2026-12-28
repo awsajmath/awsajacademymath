@@ -113,3 +113,15 @@ html[data-tk-theme="dark"] .wyt .b10-arr { fill: #6fa3ec; stroke: #6fa3ec; }
 .wyt .cm-badge circle { fill: var(--accent); stroke: var(--win); stroke-width: 3; } .wyt .cm-badge text { fill: var(--accent-ink); }
 .wyt .cm-tk { fill: var(--win); stroke: var(--ink); stroke-width: 2; pointer-events: none; } .wyt .cm-tk.on { fill: var(--p1-lit); }
 .wyt .cm-cover { fill: #3d5a80; cursor: pointer; } .wyt .cm-cover-t { fill: #fff; font-weight: 700; pointer-events: none; }
+
+/* Move blocks (tk/base10_move.js): the open mat, its block box, the block in the hand and the one it will join */
+.wyt .wy-swap.wy-mv[aria-pressed="true"] { background: var(--dm-blue, #1857b8); border-color: var(--dm-blue, #1857b8); color: #fff; } .wyt .wy-swap.wy-mv[aria-pressed="true"] .ic { color: #fff; }
+.wyt .b10-tray { fill: var(--win2); stroke: var(--line); stroke-width: 2; } .wyt .b10-tray.out { fill: #fbe3e0; stroke: #c0392b; stroke-width: 3; stroke-dasharray: 8 6; }
+html[data-tk-theme="dark"] .wyt .b10-tray.out { fill: #4a2323; }
+.wyt .b10-add { cursor: grab; } .wyt .b10-add:hover .b10-hit { fill: var(--accent); fill-opacity: .1; }
+.wyt .b10-gn { pointer-events: none; } .wyt .b10-gn rect { fill: #1d2733; } .wyt .b10-gn text { fill: #fff; }
+.wyt .b10-five { fill: none; stroke: #1d2733; stroke-width: 3; pointer-events: none; }
+.wyt .b10-up { filter: drop-shadow(0 4px 5px rgba(0, 0, 0, .35)); pointer-events: none; }
+.wyt .b10-to { fill: none; stroke: var(--accent); stroke-width: 4; pointer-events: none; } .wyt .b10-to.ten { stroke: #1e8a4c; stroke-width: 5; }
+.wyt .b10-mv .b10-p.sel .b10-o { stroke-width: calc(var(--b10-ow, 2px) * 1.6 + 1px); }
+.wyt.wy-side .wy-mode:has(.wy-mv) .ic, .wyt.wy-side .wy-mode .mv-w { display: none; } .wyt.wy-side .wy-mrow .wy-mode:has(.wy-mv) button { padding: 6px 7px; }

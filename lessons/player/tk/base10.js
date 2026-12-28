@@ -1028,6 +1028,7 @@
       { at: ctx => { const s = ctx.s, G = geo(s), e = s.lo; return R2S(ctx, G.x[e], G.ry[0], G.cw[e], 120); }, say: 'Fast way: ring 10 ones to make a ten.', side: 'below' },
       HELPBTN],
     geo, N, exps, rowU, fmtU, nextStep, digitsOf,
+    look: { blockG, PL, exps, N, fmtU, plural },      // for tk/base10_move.js (Move blocks)
   };
   (TK.again || (d => { (TK.againQ = TK.againQ || []).push(d); }))(def);      // a problem no plan reads, read once more as the sum it asks for (pvchart.js)
   TK.define(def);

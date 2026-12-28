@@ -1217,7 +1217,7 @@
     // wave 2: the early-years, money and time tools (tk/w2.js: shared helpers and styles for these tools)
     'tk/w2.js', 'tk/counters.js', 'tk/numbertrack.js', 'tk/grid.js', 'tk/coins.js', 'tk/clock.js', 'tk/timeline.js', 'tk/thermometer_art.js', 'tk/thermometer.js', 'tk/symmetry_art.js', 'tk/symmetry.js', 'tk/tangram_art.js', 'tk/tangram.js', 'tk/picturegraph_art.js', 'tk/picturegraph.js', 'tk/cube.js', 'tk/objects.js', 'tk/dotcards.js', 'tk/hundred.js', 'tk/compare.js', 'tk/hands.js', 'tk/fingers.js', 'tk/calendar.js',
     // the first planned tools, built (tk/p1.js: shared helpers and styles for base10, fractionstrips, countmat)
-    'tk/p1.js', 'tk/base10.js', 'tk/fractionstrips.js', 'tk/countmat.js', 'tk/storymat.js',
+    'tk/p1.js', 'tk/base10.js', 'tk/base10_move.js', 'tk/fractionstrips.js', 'tk/countmat.js', 'tk/storymat.js',
     // wave 4: the data, rule and classroom tools (tk/w4.js: shared helpers and styles for these tools)
     'tk/w4.js', 'tk/dice.js', 'tk/position.js', 'tk/tally.js', 'tk/lineplot.js', 'tk/ruletable.js', 'tk/functionmachine.js', 'tk/factorpairs.js', 'tk/sorter.js', 'tk/barchart.js', 'tk/turns.js', 'tk/volume.js', 'tk/timer.js',
     // wave 3: the measures, shapes and fractions tools (tk/w3.js: shared helpers and styles for these tools)
