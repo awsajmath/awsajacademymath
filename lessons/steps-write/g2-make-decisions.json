@@ -307,8 +307,8 @@
   "goal": "We find: how many boxes the 3 factories pack altogether.",
   "steps": [
    "We know the 3 parts. Find the whole: add.",
-   "Tens: 30 + 20 + 10 = 60.",
    "Ones: 7 + 8 + 6 = 21.",
+   "Tens: 30 + 20 + 10 = 60.",
    "So 60 + 21 = 81. They pack 81 boxes altogether."
   ],
   "why": "We know all the parts. We add to find the whole.",
@@ -321,21 +321,153 @@
   "pic": {
    "fp": "1xlafcb",
    "make": [
-    ["Build 37, 28 and 16. Each cube is 1 box.", {"k": "gk", "p": [["row", ["b10", 0, 3, 7, {"lab": "A: 37"}], ["b10", 0, 2, 8, {"lab": "B: 28"}], ["b10", 0, 1, 6, {"lab": "C: 16"}]]]}],
-    ["Put all the rods together. 3 + 2 + 1 = ?", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "? rods"}]]}],
-    ["3 + 2 + 1 = 6 rods. 6 rods are 60.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 rods = 60"}]]}],
-    ["Put all the cubes together. 7 + 8 + 6 = ?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 21, {"lab": "? cubes"}]]]}],
-    ["7 + 8 + 6 = 21. There are 21 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 21, {"lab": "21 cubes"}]]]}],
-    ["Exchange 20 cubes for 2 rods. Count the rods and the cubes.", [{"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 21, {"lab": "21 cubes"}]]]}, {"k": "eq", "rows": ["20 cubes = 2 rods"]}]]
+    [
+     "Build 37, 28 and 16. Each cube is 1 box.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         3,
+         7,
+         {
+          "lab": "A: 37"
+         }
+        ],
+        [
+         "b10",
+         0,
+         2,
+         8,
+         {
+          "lab": "B: 28"
+         }
+        ],
+        [
+         "b10",
+         0,
+         1,
+         6,
+         {
+          "lab": "C: 16"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Put all the cubes together. 7 + 8 + 6 = ?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        0,
+        21,
+        {
+         "lab": "? cubes"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "7 + 8 + 6 = 21. There are 21 cubes. Exchange 20 cubes for 2 rods.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         0,
+         21,
+         {
+          "lab": "21 cubes"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 cubes = 2 rods"
+       ]
+      }
+     ]
+    ],
+    [
+     "Now put all the rods together. 3 + 2 + 1 = ?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         6,
+         0,
+         {
+          "lab": "? rods"
+         }
+        ],
+        [
+         "b10",
+         0,
+         2,
+         1,
+         {
+          "lab": "21"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "3 + 2 + 1 = 6 rods. 6 rods are 60. Count all the rods and the cubes.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "b10",
+         0,
+         6,
+         0,
+         {
+          "lab": "60"
+         }
+        ],
+        [
+         "b10",
+         0,
+         2,
+         1,
+         {
+          "lab": "21"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
     ["Read the story two times. Circle 37, 28 and 16. Find them in the bar.", {"k": "own"}],
     ["37, 28 and 16 are the parts. The top is the whole. Do we put together or take away?", [{"k": "own", "marks": [["path", "M4,4 H364 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"]}]],
-    ["Cut each part into tens and ones. Add the tens: 30 + 20 + 10 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[0, 2, "tens: ?"]]}]}]],
-    ["30 + 20 + 10 = 60. The tens make 60.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[0, 2, "tens: 60"]]}]}]],
-    ["Add the ones: 7 + 8 + 6 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[0, 2, "tens: 60"], [3, 5, "ones: ?"]]}]}]],
-    ["7 + 8 + 6 = 21. The ones make 21.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[0, 2, "tens: 60"], [3, 5, "ones: 21"]]}]}]],
-    ["So circle add or subtract. Add the tens and the ones. Write the total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
+    ["Cut each part into tens and ones. Add the ones: 7 + 8 + 6 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[3, 5, "ones: ?"]]}]}]],
+    ["7 + 8 + 6 = 21. The ones make 21.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[3, 5, "ones: 21"]]}]}]],
+    ["Add the tens: 30 + 20 + 10 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[0, 2, "tens: ?"], [3, 5, "ones: 21"]]}]}]],
+    ["30 + 20 + 10 = 60. The tens make 60.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[30, "30", "b"], [20, "20", "g"], [10, "10", "b"], [7, "7", "b"], [8, "8", "g"], [6, "6", "b"]], "under": [[0, 2, "tens: 60"], [3, 5, "ones: 21"]]}]}]],
+    ["So circle add or subtract. Add the ones and the tens. Write the total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
   },
   "fill": ["81"]
@@ -375,9 +507,9 @@
   "goal": "We find: Mo's total score.",
   "steps": [
    "The two parts are 45 and 32. Find the whole: add.",
-   "32 is 30 and 2. 45 + 30 = 75.",
-   "Add 2 more.",
-   "So 75 + 2 = 77. Mo's total is 77 points."
+   "32 is 30 and 2. 45 + 2 = 47.",
+   "Add 30 more.",
+   "So 47 + 30 = 77. Mo's total is 77 points."
   ],
   "why": "We know the two parts. We add to find the whole.",
   "say": [
@@ -390,13 +522,13 @@
    "fp": "yc50mf",
    "make": [
     ["Build 45 and 32. Each cube is 1 point.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "45"}], ["b10", 0, 3, 2, {"lab": "32"}]]]}],
-    ["Put the rods together. 4 rods and 3 rods make 7 rods.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 2, {"lab": "2"}]]]}],
-    ["Put the cubes together. Count the rods, then the cubes.", [{"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 5, {"lab": "5"}], ["b10", 0, 0, 2, {"lab": "2"}]]]}, {"k": "eq", "rows": ["70 + 5 + 2 = ?"]}]]
+    ["Put the cubes together. 5 cubes and 2 cubes make 7 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 0, 7, {"lab": "7"}]]]}],
+    ["Put the rods together. Count the cubes, then the rods.", [{"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 7, {"lab": "7"}]]]}, {"k": "eq", "rows": ["7 + 70 = ?"]}]]
    ],
    "see": [
     ["Read the story two times. Circle 45 and 32. Find them in the bar.", {"k": "own"}],
     ["45 and 32 are the parts. The top is the whole. Do we put together or take away?", [{"k": "own", "marks": [["path", "M4,4 H304 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"]}]],
-    ["Start at 45. 32 is 30 and 2. Jump 30, then jump 2.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["45", "75", "?"], "jumps": [[0, 1, "+30"], [1, 2, "+2"]], "at": [0, 30, 35]}]],
+    ["Start at 45. 32 is 30 and 2. Jump 2, then jump 30.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["45", "47", "?"], "jumps": [[0, 1, "+2"], [1, 2, "+30"]], "at": [0, 5, 35]}]],
     ["So circle add or subtract. Write Mo's total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
   },
@@ -407,9 +539,9 @@
   "goal": "We find: how many cookies are left.",
   "steps": [
    "The whole is 80. One part is 35. Find the other part: subtract.",
-   "35 is 30 and 5. 80 − 30 = 50.",
-   "Take away 5 more.",
-   "So 50 − 5 = 45. 45 cookies are left."
+   "35 is 30 and 5. 80 − 5 = 75.",
+   "Take away 30 more.",
+   "So 75 − 30 = 45. 45 cookies are left."
   ],
   "why": "We know the whole and one part. We subtract to find the other part.",
   "say": [
@@ -421,14 +553,94 @@
   "pic": {
    "fp": "1uzk9uu",
    "make": [
-    ["Build 80 with 8 rods. Each cube is 1 cookie.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80 cookies"}]]}],
-    ["35 are eaten. Take 3 rods away. That is 30 cookies.", {"k": "gk", "p": [["b10", 0, 8, 0, {"x": [0, 3, 0]}]]}],
-    ["Exchange 1 rod for 10 cubes. Take 5 cubes away. Count what is left.", {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 10], "lab": "take 5 cubes away"}]]}]
+    [
+     "Build 80 with 8 rods. Each cube is 1 cookie.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        8,
+        0,
+        {
+         "lab": "80"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "35 are eaten. Start with the 5 ones. There are no single cubes, so exchange 1 rod for 10 cubes.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        7,
+        0,
+        {
+         "a": [
+          0,
+          0,
+          10
+         ],
+         "lab": "80"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 5 cubes first. 80 − 5 = ?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        7,
+        10,
+        {
+         "x": [
+          0,
+          0,
+          5
+         ],
+         "lab": "80 − 5 = ?"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "80 − 5 = 75. Now take away 3 rods. How many cookies are left?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        7,
+        5,
+        {
+         "x": [
+          0,
+          3,
+          0
+         ],
+         "lab": "75 − 30 = ?"
+        }
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
     ["Read the story two times. Circle 80 and 35. Find them in the bar.", {"k": "own"}],
     ["80 is the whole. 35 is one part. Find the other part. Put together or take away?", [{"k": "own", "marks": [["path", "M135,50 H304 V96 H135 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"]}]],
-    ["Start at 80. 35 is 30 and 5. Jump back 30, then jump back 5.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["?", "50", "80"], "jumps": [[2, 1, "− 30"], [1, 0, "− 5"]], "at": [44, 50, 80]}]],
+    ["Start at 80. 35 is 30 and 5. Jump back 5, then jump back 30.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["?", "75", "80"], "jumps": [[2, 1, "− 5"], [1, 0, "− 30"]], "at": [44, 74, 80]}]],
     ["So circle add or subtract. Write how many cookies are left.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
   },
@@ -438,9 +650,9 @@
   "goal": "We find: how far Car B goes.",
   "steps": [
    "Car B goes 26 miles more than Car A. Add 26 to 45.",
-   "26 is 20 and 6. 45 + 20 = 65.",
-   "Add 6 more.",
-   "So 65 + 6 = 71. Car B goes 71 miles."
+   "26 is 20 and 6. 45 + 6 = 51.",
+   "Add 20 more.",
+   "So 51 + 20 = 71. Car B goes 71 miles."
   ],
   "why": "Car B's bar is as long as Car A's bar and 26 more, so we add.",
   "say": [
@@ -459,7 +671,7 @@
    "see": [
     ["Read the story two times. Circle 45 and 26. Find them in the bars.", {"k": "own"}],
     ["Car B goes further. Car B's bar is longer. The extra part is 26.", {"k": "own", "marks": [["path", "M333,4 H472 V54 H333 Z", "r"]]}],
-    ["Start at 45. 26 is 20 and 6. Jump 20, then jump 6.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["45", "65", "?"], "jumps": [[0, 1, "+20"], [1, 2, "+6"]], "at": [0, 20, 26]}]],
+    ["Start at 45. 26 is 20 and 6. Jump 6, then jump 20.", [{"k": "own", "h": 150}, {"k": "open", "stops": ["45", "51", "?"], "jumps": [[0, 1, "+6"], [1, 2, "+20"]], "at": [0, 6, 26]}]],
     ["So circle add or subtract. Write how far Car B goes.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]
    ]
   },
@@ -546,8 +758,8 @@
   "goal": "We find: how many boxes the 3 factories pack altogether.",
   "steps": [
    "We know the 3 parts. Find the whole: add.",
-   "Tens: 40 + 10 + 20 = 70.",
    "Ones: 5 + 7 + 9 = 21.",
+   "Tens: 40 + 10 + 20 = 70.",
    "So add 70 and 21. They pack 91 boxes altogether."
   ],
   "why": "We know all the parts. We add to find the whole.",
@@ -557,8 +769,8 @@
    "The total is 91."
   ],
   "answer": "Add. 45 + 17 + 29 = 91. They pack 91 boxes altogether.",
-  "pic": {"fp": "quq00l", "make": [["Build 45, 17 and 29. Each cube is 1 box.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "A: 45"}], ["b10", 0, 1, 7, {"lab": "B: 17"}], ["b10", 0, 2, 9, {"lab": "C: 29"}]]]}], ["Put all the rods together. 4 + 1 + 2 = ?", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "? rods"}]]}], ["4 + 1 + 2 = 7 rods. 7 rods are 70.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "7 rods = 70"}]]}], ["Put all the cubes together. 5 + 7 + 9 = ?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 21, {"lab": "? cubes"}]]]}], ["5 + 7 + 9 = 21. There are 21 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 21, {"lab": "21 cubes"}]]]}], ["Exchange 20 cubes for 2 rods. Count the rods and the cubes.", [{"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 21, {"lab": "21 cubes"}]]]}, {"k": "eq", "rows": ["20 cubes = 2 rods"]}]]], "see": [["Read the story two times. Circle 45, 17 and 29. Find them in the bar.", {"k": "own"}], ["45, 17 and 29 are the parts. The top is the whole. Do we put together or take away?", [{"k": "own", "marks": [["path", "M4,4 H364 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"]}]], ["Cut each part into tens and ones. Add the tens: 40 + 10 + 20 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: ?"]]}]}]], ["40 + 10 + 20 = 70. The tens make 70.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"]]}]}]], ["Add the ones: 5 + 7 + 9 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"], [3, 5, "ones: ?"]]}]}]], ["5 + 7 + 9 = 21. The ones make 21.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"], [3, 5, "ones: 21"]]}]}]], ["So circle add or subtract. Add the tens and the ones. Write the total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]], "first": true, "write": [[{"k": "own", "marks": [["path", "M4,4 H364 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"], "now": [0]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: ?"]]}]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"], [3, 5, "ones: ?"]]}]}], [{"k": "own", "marks": [["fill", 160, 8, 48, 38, "w"], ["t", 184, 27, "91", "b", 40]]}, {"k": "cards", "items": ["add", "subtract"], "now": [0]}]]},
-  "mid": {"2": [null, null, "70"], "3": [null, null, "21"]},
+  "pic": {"fp": "quq00l", "make": [["Build 45, 17 and 29. Each cube is 1 box.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "A: 45"}], ["b10", 0, 1, 7, {"lab": "B: 17"}], ["b10", 0, 2, 9, {"lab": "C: 29"}]]]}], ["Put all the cubes together. 5 + 7 + 9 = ?", {"k": "gk", "p": [["b10", 0, 0, 21, {"lab": "? cubes"}]]}], ["5 + 7 + 9 = 21. There are 21 cubes. Exchange 20 cubes for 2 rods.", [{"k": "gk", "p": [["b10", 0, 0, 21, {"lab": "21 cubes"}]]}, {"k": "eq", "rows": ["20 cubes = 2 rods"]}]], ["Now put all the rods together. 4 + 1 + 2 = ?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "? rods"}], ["b10", 0, 2, 1, {"lab": "21"}]]]}], ["4 + 1 + 2 = 7 rods. 7 rods are 70. Count all the rods and the cubes.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 2, 1, {"lab": "21"}]]]}]], "see": [["Read the story two times. Circle 45, 17 and 29. Find them in the bar.", {"k": "own"}], ["45, 17 and 29 are the parts. The top is the whole. Do we put together or take away?", [{"k": "own", "marks": [["path", "M4,4 H364 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"]}]], ["Cut each part into tens and ones. Add the ones: 5 + 7 + 9 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[3, 5, "ones: ?"]]}]}]], ["5 + 7 + 9 = 21. The ones make 21.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[3, 5, "ones: 21"]]}]}]], ["Add the tens: 40 + 10 + 20 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: ?"], [3, 5, "ones: 21"]]}]}]], ["40 + 10 + 20 = 70. The tens make 70.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"], [3, 5, "ones: 21"]]}]}]], ["So circle add or subtract. Add the ones and the tens. Write the total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]], "first": true, "write": [[{"k": "own", "marks": [["path", "M4,4 H364 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"], "now": [0]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[3, 5, "ones: ?"]]}]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: ?"], [3, 5, "ones: 21"]]}]}], [{"k": "own", "marks": [["fill", 160, 8, 48, 38, "w"], ["t", 184, 27, "91", "b", 40]]}, {"k": "cards", "items": ["add", "subtract"], "now": [0]}]]},
+  "mid": {"2": [null, null, "21"], "3": [null, null, "70"]},
   "ask": "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether. // I need to {*add|subtract}. 45 [+] 17 [+] 29 = [91]"
  }
 }

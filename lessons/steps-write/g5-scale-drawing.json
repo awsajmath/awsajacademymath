@@ -205,8 +205,8 @@
   "goal": "We find: 180 − 65.",
   "steps": [
    "65 is 60 and 5.",
-   "Take 60 away first: 180 − 60 = 120.",
-   "So 120 − 5 = 115. The other angle is 115°."
+   "Take 5 away first: 180 − 5 = 175.",
+   "So 175 − 60 = 115. The other angle is 115°."
   ],
   "why": "Two angles on a straight line make 180° together.",
   "say": [
@@ -219,7 +219,7 @@
    "see": [
     ["Angles on a straight line make 180°. One angle is 65°.", {"k": "angle", "parts": [[65, "65°", "o"], [115, "?", "b"]], "turn": 180}],
     ["Draw 180 as a bar. Mark the 65. The rest is the other angle.", {"k": "bar", "rows": [{"parts": [[65, "65"], [115, "?", "b"]], "top": "180"}]}],
-    ["So take 65 from 180. Jump back 60 to 120. Jump back 5 more. Write where you land.", {"k": "open", "stops": ["?", "120", "180"], "at": [0, 13, 65], "jumps": [[2, 1, "− 60"], [1, 0, "− 5"]]}]
+    ["So take 65 from 180. Jump back 5 to 175. Jump back 60 more. Write where you land.", {"k": "open", "stops": ["?", "175", "180"], "at": [0, 52, 65], "jumps": [[2, 1, "− 5"], [1, 0, "− 60"]]}]
    ]
   },
   "fill": ["115"]

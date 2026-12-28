@@ -125,18 +125,18 @@
  "warm-2": {
   "goal": "We find: QR 25 + QR 50 = ?",
   "steps": [
+   "Add the ones: QR 5 + QR 0 = QR 5.",
    "Add the tens: QR 20 + QR 50 = QR 70.",
-   "Add the ones: QR 5.",
    "So QR 70 + QR 5 = QR 75."
   ],
-  "why": "We add the tens, then the ones.",
+  "why": "We add the ones, then the tens.",
   "say": [
-   "2 tens and 5 tens.",
-   "Then 5 more.",
+   "Ones first: QR 5.",
+   "Then 2 tens and 5 tens.",
    "QR 75."
   ],
   "answer": "QR 75",
-  "keep": [{"k": "gk", "p": [["mon", ["n10", "n10", "n50"], {}], ["eq", "{r:20} + {b:50} = [70]", 38]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n50", "n5"], {}], ["eq", "70 + {b:5} = [?]", 38]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n50", "n5"], {}], ["eq", "70 + {b:5} = [75]", 38]]}]
+  "keep": [{"k": "gk", "p": [["mon", ["n5"], {}], ["eq", "{b:5} + 0 = [5]", 38]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n50", "n5"], {}], ["eq", "{r:20} + {b:50} = [70]", 38]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n50", "n5"], {}], ["eq", "70 + {b:5} = [75]", 38]]}]
  },
  "ido-0": {
   "asks": {"n": 3, "1": "How many squares up is A?"},

@@ -70,7 +70,7 @@
      The problem's money on one clean picture (rows of notes and coins, no bank). planOf reads the words, finds the kind of
      problem, and works it out; the result must be the problem's answer, else no plan:
        count    how much money: biggest first, notes then coins, a running total under each one (100 dh = QR 1 at the end)
-       add      two or three amounts: riyals with riyals, dirhams with dirhams, trade 100 dh for QR 1
+       add      two or three amounts: dirhams with dirhams, trade 100 dh for QR 1, then riyals with riyals
        up       change, how much is left, how much more: count on from the price to the money paid with real notes and coins
        compare  2 or 3 sets: count each set, then say which is more / the same / worth the amount asked
        many     how many of one coin make an amount        make     choose coins that make an amount (1 or 2 ways)
@@ -355,9 +355,12 @@
         const parts = V.map((v, i) => mk(split(v), 'v' + i + '_')); if (parts.some(x => x.length > 9)) return null; const LB = 'ABC', cs = ['o', 'g', 'n'], r = V.map(v => Math.floor(v / 100)), d = V.map(v => v % 100), Rs = sum(r), Ds = sum(d), allN = [].concat(...parts).filter(x => isNote(x.v)).sort((p, q) => q.v - p.v), allC = [].concat(...parts).filter(x => !isNote(x.v)).sort((p, q) => q.v - p.v);
         const two = Rs && Ds, st = [{ say: `Show ${V.length === 2 ? 'both' : 'all the'} amounts: ${o(M(V[0]))}, ${g(M(V[1]))}${V[2] ? ', ' + y(M(V[2])) : ''}.`, D: { rows: V.map((v, i) => ({ it: parts[i], tot: { t: M(v), c: cs[i] } })) } }];
         if (two) { const rowN = on => ({ lab: 'QR', it: on ? runs(allN, 'o') : allN, tot: on ? { t: 'QR ' + Rs, c: 'o' } : null }), rowC = on => ({ lab: 'dh', it: on ? runs(allC, 'g') : allC, tot: on ? { t: Ds + ' dh', c: 'g' } : null }), jr = r.filter(Boolean), jd = d.filter(Boolean);
-          st.push({ say: `Put the riyals together. ${jr.length > 1 ? jr.join(' + ') + ' = ' : ''}${o('QR ' + Rs)}.`, D: { rows: [rowN(1), rowC(0)] } }, { say: `Put the dirhams together. ${jd.length > 1 ? jd.join(' + ') + ' = ' : ''}${g(Ds + ' dh')}.`, D: { rows: [rowN(1), rowC(1)] } });
-          if (Ds >= 100) st.push({ say: `100 dh makes ${o('QR 1')}. So ${Ds} dh is ${M(Ds)}.`, D: { rows: [{ lab: 'QR', it: runs(allN, 'o').concat([{ id: 'x', v: 100, run: 'QR ' + (Rs + 1), rc: 'o' }]), tot: { t: 'QR ' + (Rs + 1), c: 'o' } }].concat(Ds % 100 ? [{ lab: 'dh', it: runs(mk(split(Ds % 100), 'z'), 'g'), tot: { t: Ds % 100 + ' dh', c: 'g' } }] : []) } });
-          st.push({ say: `The total is ${a(M(tot))}.${tail}` + SM.end('Riyals go with riyals. Dirhams go with dirhams.', `The total is <b>${M(tot)}</b>.`), D: Object.assign({}, st[st.length - 1].D, { foot: { t: M(tot), c: 'a' } }) });
+          // the smallest first (Ana, 28 Dec): the dirhams, then 100 dh becomes QR 1, then the riyals with the new one
+          const x1 = { id: 'x', v: 100 }, over = Ds >= 100, left = Ds % 100, dRow = over ? (left ? [{ lab: 'dh', it: mk(split(left), 'z'), tot: { t: left + ' dh', c: 'g' } }] : []) : [rowC(1)], qN = over ? allN.concat([x1]) : allN, Q = Rs + (over ? 1 : 0), jq = over ? jr.concat([1]) : jr;
+          st.push({ say: `Put the dirhams together. ${jd.length > 1 ? jd.join(' + ') + ' = ' : ''}${g(Ds + ' dh')}.`, D: { rows: [rowN(0), rowC(1)] } });
+          if (over) st.push({ say: `100 dh makes ${o('QR 1')}. ${left ? `${g(left + ' dh')} are left.` : 'No dirhams are left.'}`, D: { rows: [{ lab: 'QR', it: qN }].concat(dRow) } });
+          st.push({ say: `Put the riyals together. ${jq.length > 1 ? jq.join(' + ') + ' = ' : ''}${o('QR ' + Q)}.`, D: { rows: [{ lab: 'QR', it: runs(qN, 'o'), tot: { t: 'QR ' + Q, c: 'o' } }].concat(dRow) } });
+          st.push({ say: `The total is ${a(M(tot))}.${tail}` + SM.end('Dirhams go with dirhams. Riyals go with riyals.', `The total is <b>${M(tot)}</b>.`), D: Object.assign({}, st[st.length - 1].D, { foot: { t: M(tot), c: 'a' } }) });
         } else { const j = allN.concat(allC), R = runs(j, 'o'), show = M => M; void show; const bg = Ds >= 100 && !Rs;
           st.push({ say: `Put them together. Count on: ${o(lst(nums(R)))}.`, D: { rows: [{ it: R }] } }, { say: `${V.map(v => Rs ? v / 100 : v).join(' + ')} = ${Rs ? Rs : Ds}. ${bg && !inDh(tot) ? '100 dh makes QR 1. ' : ''}The total is ${a(M(tot))}.${tail}` + SM.end('Add means put together.', `The total is <b>${M(tot)}</b>.`), D: { rows: [{ it: R }], foot: { t: M(tot), c: 'a' } } }); }
         return plan('add', q => V.map(v => TK.EQ.g(M(v))).join(TK.EQ.op('+')) + EQ1('=') + TK.EQ.a(M(tot), q), st);

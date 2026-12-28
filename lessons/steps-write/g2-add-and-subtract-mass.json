@@ -253,8 +253,8 @@
   "asks": {"n": 5, "2": "How many kilograms is 1,000 g?"},
   "goal": "We decide: who is correct, Tamim or Reem?",
   "steps": [
-   "Kilograms: 1 + 4 = 5.",
    "Grams: 700 + 300 = 1,000. This is Tamim’s total: 5 kg 1,000 g.",
+   "Kilograms: 1 + 4 = 5.",
    "1,000 g has the same mass as 1 kg.",
    "Reem’s total: 5 kg + 1 kg = 6 kg.",
    "So both are correct: 5 kg 1,000 g = 6 kg."
@@ -266,7 +266,7 @@
    "Both are correct."
   ],
   "answer": "Both, because 1,000 g = 1 kg.",
-  "keep": [{"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "5", "?"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "5", "1,000"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, 2, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["eq", "5 kg + 1 kg = 6 kg", 34]]}, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["opt", ["Tamim", "Reem", ["both", "now"]]]]}]
+  "keep": [{"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "?", "1,000"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "5", "1,000"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}, 2, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["eq", "5 kg + 1 kg = 6 kg", 34]]}, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["opt", ["Tamim", "Reem", ["both", "now"]]]]}]
  },
  "youdo-5": {
   "asks": {"n": 3, "2": "We have 4 kg. What is 200 g + 600 g?"},
@@ -345,14 +345,14 @@
  "ido-0": {
   "goal": "We find: the total mass.",
   "steps": [
-   "Kilograms: 1 + 2 = 3.",
    "Grams: 100 + 700. Add the hundreds.",
+   "Kilograms: 1 + 2 = 3.",
    "So 1 kg 100 g + 2 kg 700 g = 3 kg 800 g."
   ],
   "why": "Kilograms and grams are different sizes. Add each one apart.",
   "say": [
-   "Add the kilograms.",
    "Add the grams.",
+   "Add the kilograms.",
    "The total is 3 kg 800 g."
   ],
   "answer": "The total mass is 3 kg 800 g.",
@@ -485,14 +485,14 @@
   "goal": "We find: all the answers that work.",
   "steps": [
    "Pick 2 bags: 1 kg 100 g and 1 kg 700 g.",
-   "1 kg + 1 kg = 2 kg.",
    "100 g + 700 g = 800 g.",
+   "1 kg + 1 kg = 2 kg.",
    "So the total is 2 kg 800 g. It is less than 4 kg. Now find another way."
   ],
   "why": "We add kilograms to kilograms and grams to grams.",
   "say": [
-   "Add the kilograms.",
-   "Then add the grams.",
+   "Add the grams.",
+   "Then add the kilograms.",
    "1 kg 100 g + 1 kg 700 g",
    "= 2 kg 800 g"
   ],

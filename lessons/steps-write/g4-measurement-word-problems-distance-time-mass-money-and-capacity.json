@@ -237,14 +237,14 @@
   "goal": "We find: QR 4.50 + QR 2.25 = ?",
   "steps": [
    "Draw a bar model. The parts are QR 4.50 and QR 2.25.",
-   "Add the riyals: QR 4 + QR 2 = QR 6.",
    "Add the dirhams: 50 dh + 25 dh = 75 dh.",
+   "Add the riyals: QR 4 + QR 2 = QR 6.",
    "So the total is QR 6 and 75 dh. With a point, that is QR 6.75."
   ],
   "why": "Riyals add to riyals. Dirhams add to dirhams. The point sits between them.",
   "say": [
-   "Add the riyals.",
    "Add the dirhams.",
+   "Add the riyals.",
    "QR 6.75."
   ],
   "answer": "QR 6.75",

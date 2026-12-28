@@ -335,14 +335,14 @@
  "pre-0": {
   "goal": "We find: the total of 4 parts.",
   "steps": [
-   "Hundreds: 200 + 100 = 300.",
    "Tens: 60 + 30 = 90.",
+   "Hundreds: 200 + 100 = 300.",
    "So 300 + 90 = 390."
   ],
   "why": "Add hundreds to hundreds and tens to tens.",
   "say": [
-   "3 hundreds.",
    "9 tens.",
+   "3 hundreds.",
    "The total is 390."
   ],
   "answer": "200 + 100 + 60 + 30 = 390.",

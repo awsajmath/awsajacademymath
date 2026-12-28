@@ -35,13 +35,13 @@
   "goal": "We find: 50 dh + 25 dh = ?",
   "steps": [
    "Start at 50 dh, the bigger amount.",
-   "Count on 20 dh: 60, 70.",
-   "So 70 dh + 5 dh = 75 dh."
+   "Count on 5 dh: 55.",
+   "So 55 dh + 20 dh = 75 dh."
   ],
-  "why": "We count on the tens, then the ones.",
+  "why": "We count on the ones, then the tens.",
   "say": [
    "Start at 50 dh.",
-   "60, 70, then 5 more.",
+   "55, then 20 more.",
    "75 dh."
   ],
   "answer": "75 dh"

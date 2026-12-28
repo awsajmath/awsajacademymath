@@ -331,8 +331,8 @@
  "warm-0": {
   "goal": "We find: 46 + 38 = ?",
   "steps": [
-   "Add the tens: 40 + 30 = 70.",
    "Add the ones: 6 + 8 = 14.",
+   "Add the tens: 40 + 30 = 70.",
    "Put them together: 70 + 14 = 84.",
    "So 46 + 38 = 84."
   ],

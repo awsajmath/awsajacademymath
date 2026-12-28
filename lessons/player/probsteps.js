@@ -2183,8 +2183,14 @@
     BRIDGE = /bridg|make (a )?(10|ten)\b|making (a )?(10|ten)\b|(across|through|crossing|cross) (a |the )?(10|ten)\b|(across|through) (tens|10s)\b|number bonds? to 10.*(add|subtract)|(?:partition|break (?:it |them )?apart)(ing)? to (10|ten)\b/.test(t);
     return BRIDGE;
   }
-  // hops for a ± b: the place-value chunks of b, biggest first (45 + 28: +20 then +8); a missing part: from a to the whole
+  // hops for a ± b: the place-value chunks of b, smallest place first (45 + 28: +8 then +20), or the hops the step words name; a missing part: from a to the whole
   let CUR_S = '';   // the steps being built (their own words can ask for a bridge through 10)
+  // the hops the steps' own words go through: "72 − 2 = 70. 70 − 6 = 64. 64 − 20 = 44." -> [2, 6, 20]; null when the words do not get there
+  function saidHops(start, sign, amount) {
+    const eqs = [...CUR_S.replace(/(\d),(?=\d{3})/g, '$1').matchAll(/(\d+) ([+−-]) (\d+)(?= = (\d+)|)/g)].filter(m => (m[2] === '+' ? 1 : -1) === sign), out = []; let x = start, left = amount;
+    eqs.forEach(m => { const n = +m[3]; if (+m[1] === x && n && n <= left && n !== amount) { out.push(n); x += sign * n; left -= n; } });
+    return left === 0 && out.length > 1 ? out : null;
+  }
   function hopsPart(e) {
     let { a, op, b, r, blank } = e;
     let start = a, sign = op === '+' ? 1 : -1, amount = b;
@@ -2194,7 +2200,8 @@
     if (op === '+' && !blank && b > a) { start = b; amount = a; }
     const chunks = []; let rest = Math.abs(amount), p = Math.pow(10, Math.max(0, String(Math.floor(rest)).length - 1));
     if (rest <= 10) chunks.push(rest);
-    else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.push(c); rest -= c; p /= 10; } }
+    else { while (rest > 0 && p >= 1) { const c = Math.floor(rest / p) * p; if (c) chunks.unshift(c); rest -= c; p /= 10; } }
+    const said = chunks.length > 1 && saidHops(start, sign, Math.abs(amount)); if (said) chunks.splice(0, chunks.length, ...said);
     // bridge through a ten (68 + 6: +2 then +4) when a one-digit jump crosses a ten
     if (chunks.length === 1 && chunks[0] < 10 && chunks[0] > 1 && (teachesBridge() || /\b(make|makes|made) (a )?(10|ten)\b|\bbridg/i.test(CUR_S))) { const t = sign > 0 ? Math.ceil((start + 0.5) / 10) * 10 : Math.floor((start - 0.5) / 10) * 10, d = Math.abs(t - start);
       if (d > 0 && d < chunks[0] && start % 10 !== 0) { chunks.splice(0, 1, d, chunks[0] - d); } }

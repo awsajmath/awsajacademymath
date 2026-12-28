@@ -146,13 +146,13 @@
    "Draw a bar model. The parts are 20 dh and 15 dh.",
    "The whole is the total cost.",
    "Start at 20 dh. 15 is 10 and 5.",
-   "Add the 10: 20 dh + 10 dh = 30 dh.",
-   "So 30 dh + 5 dh = 35 dh. The total cost is 35 dh."
+   "Add the 5: 20 dh + 5 dh = 25 dh.",
+   "So 25 dh + 10 dh = 35 dh. The total cost is 35 dh."
   ],
-  "why": "We add the tens, then the ones.",
+  "why": "We add the ones, then the tens.",
   "say": [
    "Start at 20 dh.",
-   "Add 10, then add 5.",
+   "Add 5, then add 10.",
    "The total is 35 dh."
   ],
   "answer": "35 dh"

@@ -508,22 +508,22 @@
   "goal": "We find: 600 + 350 = ?",
   "steps": [
    "Split 350 into 300 and 50.",
-   "600 + 300 = 900.",
-   "Add the 50 last.",
-   "So 900 + 50 = 950. 600 + 350 = 950."
+   "600 + 50 = 650.",
+   "Add the 300 last.",
+   "So 650 + 300 = 950. 600 + 350 = 950."
   ],
-  "why": "Add hundreds to hundreds first, then add the tens.",
+  "why": "Add the tens first, then add the hundreds.",
   "say": [
-   "6 hundreds and 3 hundreds: 9 hundreds.",
-   "Then add 50."
+   "6 hundreds and 5 tens: 650.",
+   "Then add 300: 950."
   ],
   "answer": "600 + 350 = 950.",
   "pic": {
    "fp": "cs41dw",
    "see": [
     ["Split 350 into 300 and 50. Start at 600 on a number line.", {"k": "line", "lo": 600, "hi": 1000, "step": 50, "lab": 100, "pts": [[600]]}],
-    ["Jump 300: 600 + 300 = 900.", {"+": 1, "jumps": [[600, 900, "+ 300"]]}],
-    ["So jump 50 more. Write where you land.", {"+": 1, "jumps": [[600, 900, "+ 300"], [900, 950, "+ 50"]], "ask": [950]}]
+    ["Jump 50: 600 + 50 = 650.", {"+": 1, "jumps": [[600, 650, "+ 50"]]}],
+    ["So jump 300 more. Write where you land.", {"+": 1, "jumps": [[600, 650, "+ 50"], [650, 950, "+ 300"]], "ask": [950]}]
    ]
   },
   "fill": ["950"]

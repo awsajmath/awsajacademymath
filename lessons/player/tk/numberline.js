@@ -293,7 +293,7 @@
   /* ---------------- Show me (M18, Tim 11 Dec; all kinds 22 Dec): the line works through the problem on screen. think() finds
      what the line has to do (its kind, the jumps) from the problem's own words and numbers, and gives a plan only when it
      lands on the problem's answer; no plan is better than a wrong one. Kinds:
-       add, sub (through the next ten, or hundreds, tens, then ones)   up (a difference: count up)   gap (a missing part)
+       add, sub (through the next ten, or ones, tens, then hundreds)   up (a difference: count up)   gap (a missing part)
        total (3 or more parts)   times, divide, share (equal jumps)    count (a number pattern)      more (N more or less than)
        read (the number at the arrow, missing numbers)   place (where a number goes)   half (halfway between 2 numbers)
        order (compare or order numbers)   space (what 1 space is worth)   parts (a mixed number and its parts)
@@ -314,7 +314,7 @@
     if (b < 10) { const f = d > 0 ? (10 - a % 10) % 10 : a % 10; return f > 0 && f < b ? [f, b - f] : [b]; }
     const p = [], S = String(b); for (let i = 0; i < S.length; i++) if (+S[i]) p.push(+S[i] * Math.pow(10, S.length - 1 - i));
     if (p.length === 1 && b % 10 === 0 && b < 100 && a >= 100) { const f = d > 0 ? (100 - a % 100) % 100 : a % 100; if (f > 0 && f < b && f % 10 === 0) return [f, b - f]; }
-    return p.length <= 3 ? p : [b];
+    return p.length <= 3 ? TK.util.onesFirst(p) : [b];
   }
   // count up: to the next ten, the next hundred, then by hundreds, tens and ones (252 to 500: 8, 40, 200)
   function upBy(a, b) { const out = []; let x = a; const go = t => { if (t > x + 1e-9 && t <= b + 1e-9) { out.push(rnd(t - x)); x = t; } };
@@ -322,6 +322,15 @@
     while (out.length > 4) { const i = out.indexOf(Math.min(...out)), k = i + 1 < out.length ? i : i - 1; out.splice(k, 2, rnd(out[k] + out[k + 1])); } return out; }
   // one jump of 17 says nothing: it is worked out in easy parts instead
   const lazy = J => J.length === 1 && (() => { const d = rnd(Math.abs(J[0].b - J[0].a)); return isI(J[0].a) && isI(d) && d > 10 && !/^\d0*$/.test(String(d)) || isI(J[0].a) && isI(d) && d >= 10 && J[0].a % 10 && true; })();
+  // a set-up's own jumps for one sum (234 + 57: + 50, then + 7) go smallest place first: + 7, then + 50. Counting coins stays
+  // biggest first, and so do the lessons that jump the tens first (TK.util.bigFirst)
+  const COINS = [1, 5, 10, 25, 50, 100, 500, 1000, 2000];
+  function smallFirst(J) {
+    const d = J.map(j => rnd(j.b - j.a)); if (J.length < 2 || !J[0].a || J.some((j, i) => (i && !near(j.a, J[i - 1].b)) || !/^([+−-] ?[\d,.]+)?$/.test(j.t) || j.ans != null || d[i] * d[0] <= 0)) return;
+    if (d[0] > 0 && COINS.includes(J[0].a) && d.every(x => COINS.includes(x))) return;
+    const l = TK.util.onesFirst(d); if (l === d) return; const t = d.map((x, i) => [x, J[i].t]); let x = J[0].a;
+    J.forEach((j, i) => { const k = t.findIndex(z => z[0] === l[i]); j.t = t.splice(k, 1)[0][1]; j.a = x; x = j.b = rnd(x + l[i]); });
+  }
   const chain = (a, l, d) => { let x = a; return l.map(z => { const j = { a: rnd(x), b: rnd(x + d * z) }; x = j.b; return j; }); };
   // the line for these numbers: the set-up's own when they are on it (and a jump is wide enough to see), else an open line
   function lineFor(C, S, pts, J) {
@@ -1039,6 +1048,7 @@
       const jumps = (Array.isArray(C.jumps) ? C.jumps : []).filter(j => Array.isArray(j))
         .map(j => ({ a: parseNum(j[0]), b: parseNum(j[1]), t: j[2] == null ? '' : String(j[2]), ans: j[3] == null ? null : j[3] }))
         .filter(j => Number.isFinite(j.a) && Number.isFinite(j.b));
+      smallFirst(jumps);
       const marks = (Array.isArray(C.marks) ? C.marks : C.marks == null ? [] : [C.marks])
         .map(m => m && typeof m === 'object' ? { v: parseNum(m.at), q: m.show === '?', t: m.label == null ? null : String(m.label), ans: m.answer == null ? null : m.answer } : { v: parseNum(m), q: false, t: null, ans: null })
         .filter(m => Number.isFinite(m.v));

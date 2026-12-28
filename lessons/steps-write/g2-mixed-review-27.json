@@ -2,14 +2,14 @@
  "wedo-0": {
   "goal": "We find: 24 + 36 + 15.",
   "steps": [
-   "Add the tens: 20 + 30 + 10 = 60.",
    "Add the ones: 4 + 6 + 5 = 15. 4 and 6 make 10.",
+   "Add the tens: 20 + 30 + 10 = 60.",
    "60 + 15 = 75."
   ],
   "why": "Look for ones that make 10. It is a fast way.",
   "say": [
-   "The tens make 60.",
    "The ones make 15.",
+   "The tens make 60.",
    "60 + 15 = 75."
   ],
   "answer": "60 + 15 = 75.",
@@ -22,7 +22,7 @@
     {
      "k": "eq",
      "rows": [
-      "tens: [60]"
+      "ones: [15]"
      ]
     }
    ],
@@ -34,7 +34,7 @@
     {
      "k": "eq",
      "rows": [
-      "ones: [15]"
+      "tens: [60]"
      ]
     }
    ],
@@ -239,14 +239,14 @@
  "youdo-1": {
   "goal": "We find: 12 + 28 + 31 + 14.",
   "steps": [
-   "Add the tens: 10 + 20 + 30 + 10 = 70.",
    "Add the ones: 2 + 8 + 1 + 4 = 15. 2 and 8 make 10.",
+   "Add the tens: 10 + 20 + 30 + 10 = 70.",
    "70 + 15 = 85."
   ],
   "why": "Look for ones that make 10. It is a fast way.",
   "say": [
-   "The tens make 70.",
    "The ones make 15.",
+   "The tens make 70.",
    "70 + 15 = 85."
   ],
   "answer": "70 + 15 = 85.",
@@ -259,7 +259,7 @@
     {
      "k": "eq",
      "rows": [
-      "tens: [70]"
+      "ones: [15]"
      ]
     }
    ],
@@ -271,7 +271,7 @@
     {
      "k": "eq",
      "rows": [
-      "ones: [15]"
+      "tens: [70]"
      ]
     }
    ],

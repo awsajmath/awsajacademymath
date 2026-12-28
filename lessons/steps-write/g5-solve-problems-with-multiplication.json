@@ -312,7 +312,7 @@
     ["Read the story two times. Circle 19 children and QR 24.", {"k": "story", "nums": ["19 children", "QR 24"], "q": "What is the total cost?"}],
     ["20 tickets are easy to find: 24 × 20 = 480.", {"k": "bar", "rows": [{"top": "QR 480", "n": [20, 24, "24", "o"]}]}],
     ["Only 19 children go. Cross out 1 ticket.", {"k": "bar", "rows": [{"top": "QR 480", "n": [20, 24, "24", "o"], "gone": 1}]}],
-    ["So start at 480, jump back 24 and write the total cost.", {"k": "line", "lo": 450, "hi": 480, "step": 1, "lab": [450, 460, 480], "ask": [456], "jumps": [[480, 460, "− 20"], [460, 456, "− 4"]]}]
+    ["So start at 480, jump back 24 and write the total cost.", {"k": "line", "lo": 450, "hi": 480, "step": 1, "lab": [450, 476, 480], "ask": [456], "jumps": [[480, 476, "− 4"], [476, 456, "− 20"]]}]
    ]
   },
   "fill": ["456"]

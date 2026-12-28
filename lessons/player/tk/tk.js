@@ -2475,6 +2475,17 @@
   const toastP = t => { try { window.AwsajPlayer.nav.toast(t); } catch (e) { /* no player */ } };
   (function waitMenu() { let n = 0; const iv = setInterval(() => { if (addSettings() || ++n > 120) clearInterval(iv); }, 250); })();
 
+  /* Adding and subtracting start with the smallest place (Ana, 28 Dec 2026): the ones, then the tens; the dirhams, then the
+     riyals. These lessons teach a different way (jump the tens first, add the wholes first), so their tools keep that way. */
+  const BIG_FIRST = /^(g2-add-and-subtract-within-100-on-a-number-line|g2-mixed-review-15$|g4-mental-strategies|g5-mental-calculations-and-estimation|g4-efficient-strategies-for-adding-and-subtracting-decimals)/;
+  const bigFirst = () => BIG_FIRST.test((location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '');
+  // the place of a number with one digit that is not 0: 300 -> 2, 40 -> 1, 7 -> 0, 0.2 -> -1; null for 25
+  function onePlace(v) { const [i, d] = String(Math.round(Math.abs(v) * 1e6) / 1e6).split('.'), s = i.replace(/^0+/, '') + (d || ''), t = s.replace(/^0+|0+$/g, ''); if (t.length !== 1) return null; return d ? -(d.length) : i.length - 1; }
+  // jump sizes, or the parts of a number, with the smallest place first: [30, 5, 3] -> [5, 3, 30]. Other lists stay as they are
+  function onesFirst(l) {
+    const p = l.map(onePlace); if (l.length < 2 || bigFirst() || p.includes(null) || p.some((x, i) => i && x > p[i - 1])) return l;
+    return l.map((v, i) => ({ v, i })).sort((a, b) => p[a.i] - p[b.i] || a.i - b.i).map(x => x.v);
+  }
   window.AwsajTK = {
     define: AwsajTool.define, defs: DEFS, open: openWin, mount, embed, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
     live: () => [...LIVE], closePops, fbTags: TOOL_FB_TAGS, fbAsk: TOOL_FB_ASK, fbFlush, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
@@ -2482,6 +2493,6 @@
     setupFor, loadProblem, setLoadProblem, problemChanged,
     // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
     resolve, prepare, models, touch, guideSteps, probEl, slideEl, partEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ, FS,
-    util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS, jumpHead },
+    util: { bigFirst, onesFirst, esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS, jumpHead },
   };
 })();

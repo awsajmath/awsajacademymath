@@ -185,14 +185,14 @@
  "wedo-3": {
   "goal": "We find: how much money is left.",
   "steps": [
-   "Take away the riyals: 6 − 2 = 4.",
    "Take away the dirhams: 75 − 30 = 45.",
+   "Take away the riyals: 6 − 2 = 4.",
    "There are 4 riyals and 45 dirhams left."
   ],
   "why": "Take riyals from riyals. Take dirhams from dirhams.",
   "say": [
-   "Take away the riyals first.",
-   "Then take away the dirhams.",
+   "Take away the dirhams first.",
+   "Then take away the riyals.",
    "4 riyals and 45 dirhams are left."
   ],
   "answer": "4 riyals and 45 dirhams are left.",
@@ -312,14 +312,14 @@
  "youdo-1": {
   "goal": "We find: how much money is left.",
   "steps": [
-   "Take away the riyals: 7 − 3 = 4.",
    "Take away the dirhams: 80 − 45 = 35.",
+   "Take away the riyals: 7 − 3 = 4.",
    "There are 4 riyals and 35 dirhams left."
   ],
   "why": "Take riyals from riyals. Take dirhams from dirhams.",
   "say": [
-   "Take away the riyals first.",
-   "Then take away the dirhams.",
+   "Take away the dirhams first.",
+   "Then take away the riyals.",
    "4 riyals and 35 dirhams are left."
   ],
   "answer": "4 riyals and 35 dirhams are left.",

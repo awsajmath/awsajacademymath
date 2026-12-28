@@ -220,16 +220,16 @@
  "youdo-7": {
   "goal": "We find: 26 + 14 + 35, and why Hamad is wrong.",
   "steps": [
-   "Tens: 20 + 10 + 30 = 60.",
    "Ones: 6 + 4 + 5 = 15. That is 1 new ten and 5 ones.",
+   "Tens: 20 + 10 + 30 = 60.",
    "60 + 15 = 75.",
    "65 has only 6 tens. The new ten is missing.",
    "So 26 + 14 + 35 = 75. Hamad forgot the new ten."
   ],
   "why": "The ones make 15, and 15 has a ten in it.",
   "say": [
-   "The tens make 60.",
    "The ones make 15.",
+   "The tens make 60.",
    "60 + 15 = 75."
   ],
   "answer": "No. 26 + 14 + 35 = 75. Hamad forgot the ten made by the ones."
@@ -261,15 +261,15 @@
  "ido-0": {
   "goal": "We find: 23 + 14 + 31.",
   "steps": [
-   "Add the tens: 20 + 10 + 30 = 60.",
    "Add the ones: 3 + 4 + 1 = 8.",
+   "Add the tens: 20 + 10 + 30 = 60.",
    "Put the tens and the ones together.",
    "So 60 + 8 = 68."
   ],
   "why": "Tens go with tens and ones go with ones. We can add in any order.",
   "say": [
-   "Tens: 60.",
    "Ones: 8.",
+   "Tens: 60.",
    "60 and 8 is 68."
   ],
   "answer": "23 + 14 + 31 = 68. The tens are 60 and the ones are 8.",
@@ -320,9 +320,9 @@
     ["2 + 5 + 1 = 8. There are 8 ones.", [{"k": "own", "marks": [["ring", 64, 99, 36, 19], ["ring", 182.4, 65, 36, 53], ["ring", 318.8, 99, 19, 19], ["t", 82, 134, "2", "r", 24], ["t", 200.4, 134, "5", "r", 24], ["t", 328.3, 134, "1", "r", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "32"], ["", "15"], ["", "21"], ["ones", "8"]], "hl": ["O"]}]],
     ["Now add the tens: 30 + 10 + 20 = ?", [{"k": "own", "marks": [["ring", 0, 0, 55, 118], ["ring", 154.4, 0, 19, 118], ["ring", 272.8, 0, 37, 118], ["t", 27, 134, "30", "o", 24], ["t", 164, 134, "10", "o", 24], ["t", 291, 134, "20", "o", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "32"], ["", "15"], ["", "21"], ["ones", "8"], ["tens", "?0"]], "hl": ["T"]}]],
     ["30 + 10 + 20 = 60. The tens make 60.", [{"k": "own", "marks": [["ring", 0, 0, 55, 118], ["ring", 154.4, 0, 19, 118], ["ring", 272.8, 0, 37, 118], ["t", 27, 134, "30", "o", 24], ["t", 164, 134, "10", "o", 24], ["t", 291, 134, "20", "o", 24]], "crop": [-8, -8, 376.8, 158], "h": 140}, {"k": "pv", "cols": "T O", "rows": [["", "32"], ["", "15"], ["", "21"], ["ones", "8"], ["tens", "60"]], "hl": ["T"]}]],
-    ["Check on a number line. Start at 32. Jump 10, then jump 5. Where do you land?", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 50, 60, 70], "jumps": [[32, 42, "+10"], [42, 47, "+5"]], "ask": [47]}]],
-    ["You land on 42, then on 47. 32 + 15 = 47.", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 42, 47, 50, 60, 70], "jumps": [[32, 42, "+10"], [42, 47, "+5"]], "ring": [47]}]],
-    ["So add 21 more: jump 20, then jump 1. Write the total. Is it 60 + 8?", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 42, 47, 50, 60], "jumps": [[32, 42, "+10"], [42, 47, "+5"], [47, 67, "+20"], [67, 68, "+1"]], "ask": [68]}]]
+    ["Check on a number line. Start at 32. Jump 5, then jump 10. Where do you land?", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 50, 60, 70], "jumps": [[32, 37, "+5"], [37, 47, "+10"]], "ask": [47]}]],
+    ["You land on 37, then on 47. 32 + 15 = 47.", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 37, 47, 50, 60, 70], "jumps": [[32, 37, "+5"], [37, 47, "+10"]], "ring": [47]}]],
+    ["So add 21 more: jump 1, then jump 20. Write the total. Is it 60 + 8?", [{"k": "own", "marks": [["t", 50, 134, "32", "n", 24], ["t", 186, 134, "15", "n", 24], ["t", 305, 134, "21", "n", 24]], "crop": [-8, -8, 376.8, 158], "h": 110}, {"k": "line", "lo": 30, "hi": 70, "step": 1, "lab": [30, 32, 40, 37, 47, 50, 60], "jumps": [[32, 37, "+5"], [37, 47, "+10"], [47, 48, "+1"], [48, 68, "+20"]], "ask": [68]}]]
    ]
   },
   "fill": ["68"]
@@ -330,15 +330,15 @@
  "youdo-0": {
   "goal": "We find: 12 + 23 + 31.",
   "steps": [
-   "Tens: 10 + 20 + 30 = 60.",
    "Ones: 2 + 3 + 1 = 6.",
+   "Tens: 10 + 20 + 30 = 60.",
    "Put the tens and the ones together.",
    "So 60 + 6 = 66."
   ],
   "why": "Tens go with tens and ones go with ones.",
   "say": [
-   "Tens: 60.",
    "Ones: 6.",
+   "Tens: 60.",
    "60 and 6 is 66."
   ],
   "answer": "12 + 23 + 31 = 66. The tens are 60 and the ones are 6.",

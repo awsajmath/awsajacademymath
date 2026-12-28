@@ -415,9 +415,9 @@
   "steps": [
    "573 is 5 hundreds, 7 tens and 3 ones.",
    "I see 3 hundreds, 5 tens and 1 one.",
-   "Hundreds: 5 − 3 = 2.",
+   "Ones: 3 − 1 = 2.",
    "Tens: 7 − 5 = 2.",
-   "So the ones are 3 − 1 = 2. 2 hundreds, 2 tens and 2 ones are hidden."
+   "So the hundreds are 5 − 3 = 2. 2 hundreds, 2 tens and 2 ones are hidden."
   ],
   "why": "Hidden pieces are the pieces we need take away the pieces we see.",
   "say": [
@@ -431,15 +431,15 @@
    "make": [
     ["Build 573: 5 hundreds, 7 tens, 3 ones.", {"k": "gk", "p": [["b10", 5, 7, 3, {"lab": "573"}]]}],
     ["Look at the card. These are the pieces you can see.", {"k": "own"}],
-    ["Take the same pieces away from your 573. First take away 3 hundreds.", {"k": "gk", "p": [["b10", 5, 7, 3, {"x": [3, 0, 0]}]]}],
-    ["Do the same with the tens and the ones. The pieces that stay are the hidden pieces.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 5, 7, 3, {"x": [3, 0, 0]}]]}]]
+    ["Take the same pieces away from your 573. First take away 1 one.", {"k": "gk", "p": [["b10", 5, 7, 3, {"x": [0, 0, 1]}]]}],
+    ["Do the same with the tens and the hundreds. The pieces that stay are the hidden pieces.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 5, 7, 3, {"x": [0, 0, 1]}]]}]]
    ],
    "see": [
     ["Look at the picture. These pieces are not hidden.", {"k": "own"}],
     ["The number is 573. Count the pieces you see: hundreds, tens, ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "?", "?", "?"], ["hidden", "", "", ""]]}]],
     ["We see 3 hundreds, 5 tens and 1 one.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "", "", ""]]}]],
-    ["Look at the hundreds. We need 5. We see 3. How many are hidden?", [{"k": "own", "marks": [["path", "M1,1 H263 V87 H1 Z", "o"]], "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "?", "", ""]], "hc": [1]}]],
-    ["So do the same with the tens and the ones. Write how many are hidden.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "?", "?", "?"]]}]]
+    ["Look at the ones. We need 3. We see 1. How many are hidden?", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "", "", "?"]], "hc": [3]}]],
+    ["So do the same with the tens and the hundreds. Write how many are hidden.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["573", "5", "7", "3"], ["I see", "3", "5", "1"], ["hidden", "?", "?", "?"]]}]]
    ]
   },
   "fill": ["2", "2", "2"]

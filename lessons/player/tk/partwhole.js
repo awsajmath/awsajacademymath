@@ -201,28 +201,28 @@
   const r6 = v => Math.round(v * 1e6) / 1e6;
   // the digits of v with a value: 4,563 -> [4000, 500, 60, 3]
   function digitsOf(v) { const d = decs(v), out = []; let n = Math.round(v * 10 ** d), u = 10 ** -d; while (n > 0) { const k = n % 10; if (k) out.unshift({ v: r6(k * u), u: r6(u), k }); n = Math.floor(n / 10); u *= 10; } return out; }
-  // a + b by place value: "40 + 30 = 70", "8 + 5 = 13", then "70 + 13 = 83"; one place only: "4 tens + 3 tens = 7 tens"
+  // a + b by place value, the ones first: "8 + 5 = 13", "40 + 30 = 70", then "70 + 13 = 83"; one place only: "4 tens + 3 tens = 7 tens"
   function addWork(ps, F) {
     if (ps.length > 2) {
       const L = []; let t = ps[0]; const nz = ps.slice(1).filter(x => x); if (nz.length < 2) return null;
       nz.forEach(p => { L.push({ l: `${F(t)} + ${F(p)} =`, r: F(r6(t + p)) }); t = r6(t + p); });
       return { L, how: 'Add two parts first. Then add the next part.' };
     }
-    const A = digitsOf(ps[0]), B = digitsOf(ps[1]), us = [...new Set(A.concat(B).map(x => x.u))].sort((x, y) => y - x);
+    const A = digitsOf(ps[0]), B = digitsOf(ps[1]), us = [...new Set(A.concat(B).map(x => x.u))].sort((x, y) => x - y);   // the smallest place first
     const both = us.filter(u => A.some(x => x.u === u) && B.some(x => x.u === u)); if (!both.length) return null;
     if (us.length === 1) { const u = us[0], n = PN[u], a = A[0].k, b = B[0].k; if (u === 1 || !n) return null; return { L: [{ l: `${a} ${n} + ${b} ${n} =`, r: `${a + b} ${n}` }, { l: `${F(ps[0])} + ${F(ps[1])} =`, r: F(r6(ps[0] + ps[1])) }], how: `Count in ${n}: ${a} ${n} and ${b} ${n}.`, one: 1 }; }
     const sub = us.map(u => { const a = A.find(x => x.u === u), b = B.find(x => x.u === u); return r6((a ? a.v : 0) + (b ? b.v : 0)); });
-    if (both.length > 4) {      // many digits: the second part goes on in steps, biggest place first
+    if (both.length > 4) {      // many digits: the second part goes on in steps, smallest place first
       if (B.length > 5) return null; let t = ps[0];
-      return { L: B.map(x => { const z = { l: `${F(t)} + ${F(x.v)} =`, r: F(r6(t + x.v)) }; t = r6(t + x.v); return z; }), how: `Add ${F(ps[1])} in steps, one place at a time.` };
+      return { L: B.reverse().map(x => { const z = { l: `${F(t)} + ${F(x.v)} =`, r: F(r6(t + x.v)) }; t = r6(t + x.v); return z; }), how: `Add ${F(ps[1])} in steps, one place at a time.` };
     }
     const L = both.map(u => ({ l: `${F(A.find(x => x.u === u).v)} + ${F(B.find(x => x.u === u).v)} =`, r: F(sub[us.indexOf(u)]) }));
-    L.push({ l: `${sub.map(F).join(' + ')} =`, r: F(r6(ps[0] + ps[1])) });
+    L.push({ l: `${sub.slice().reverse().map(F).join(' + ')} =`, r: F(r6(ps[0] + ps[1])) });
     return { L, how: both.length > 1 ? `Add the ${andL(both.map(u => PN[u]))}.` : `Add the ${PN[both[0]]} first.` };
   }
-  // W − k: the known part goes in steps, biggest place first (63 − 20 = 43, 43 − 8 = 35); one digit over a ten in two (63 − 3, 60 − 5)
+  // W − k: the known part goes in steps, smallest place first (63 − 8 = 55, 55 − 20 = 35); one digit over a ten in two (63 − 3, 60 − 5)
   function subWork(W, k, F) {
-    let D = digitsOf(k).map(x => x.v); if (!D.length || D.length > 5) return null;
+    let D = digitsOf(k).map(x => x.v).reverse(); if (!D.length || D.length > 5) return null;
     if (D.length === 1) {
       const u = digitsOf(k)[0].u, m = r6(W % (u * 10)), low = r6(Math.floor(r6(m / u)) * u), wd = digitsOf(W);
       if (low > 0 && low < D[0]) D = [low, r6(D[0] - low)];

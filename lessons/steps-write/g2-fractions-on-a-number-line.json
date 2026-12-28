@@ -213,8 +213,8 @@
  "warm-1": {
   "goal": "We find: 64 + 29 = ?",
   "steps": [
-   "Add the tens: 60 + 20 = 80.",
    "Add the ones: 4 + 9 = 13.",
+   "Add the tens: 60 + 20 = 80.",
    "Put them together: 80 + 13 = 93.",
    "So 64 + 29 = 93."
   ],
