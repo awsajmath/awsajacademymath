@@ -305,6 +305,7 @@
     const pr = $('#apHdrPrint'); if (!tools || !pr) return;
     ['#apNF', '#apRes', '#apNp'].forEach(s => { const b = $(s); if (b && b.parentElement !== tools) tools.insertBefore(b, pr); });
     const nf = $('#apNF'), rs = $('#apRes'); if (nf && rs && nf.nextElementSibling !== rs) tools.insertBefore(nf, rs);
+    const hl = $('#apHl'); if (hl && pr.nextElementSibling !== hl) pr.after(hl);   // the highlight button stays beside Print (nav.js)
     // the Stations timer chip: at the right end of the lesson-parts row, before the lesson clock
     const st = $('#stChip'), row = $('#coachRow'), ck = $('#coachChip'), ft = $('#coachTopT');
     if (st && row && st.parentElement !== row) row.insertBefore(st, ck && ck.parentElement === row ? ck : ft);

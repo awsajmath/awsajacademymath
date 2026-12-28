@@ -17,6 +17,10 @@ body.dock-zoom #navbar{display:none}body.dock-zoom.hasnav #guide{top:6px}
 /* the sheet view's Print (with my writing) is in the Print menu now */
 body.navprint #printBtn{display:none}
 
+/* the highlight button beside Print (nav.js): gold when it is on */
+#apHl.ap-btn{min-width:42px!important;width:42px;padding:0!important;justify-content:center}#apHl .lu{width:22px;height:22px}#navbar #apHl.nb{padding:0 10px;background:#fff;color:#1b1b1b;border:2px solid #fff;margin-left:-6px}
+#apHl[aria-pressed=true],#navbar #apHl[aria-pressed=true]{background:#F6C96A!important;color:#1A1614!important}#apHl[aria-pressed=false]{opacity:.8}
+
 /* pop-up panels (under the top bar) */
 .navpop{position:fixed;top:58px;z-index:70;display:none;flex-direction:column;background:#fff;color:#1b1b1b;border-radius:14px;
   box-shadow:0 14px 44px rgba(0,0,0,.45);border:2px solid #1d1d1d;max-height:calc(100vh - 140px);font:16px Lexend,'Segoe UI',sans-serif;overflow:hidden}
@@ -46,10 +50,6 @@ body.navprint #printBtn{display:none}
 /* print */
 .nps{font:700 12px Lexend,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#666;margin:10px 2px 4px}
 .npi-row{display:flex;gap:6px;align-items:stretch;margin:6px 0}
-.npi{flex:1;display:flex;align-items:center;gap:12px;text-align:left;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:10px 12px;cursor:pointer;color:#111}
-.npi:hover{background:#ffd23f;border-color:#b38600}
-.npi .ic{font-size:26px;line-height:1;flex:none;width:32px;text-align:center}
-.npi b{display:block;font:700 18px Lexend,sans-serif}.npi small{display:block;font:13.5px Lexend,sans-serif;color:#555;margin-top:2px}
 .npo{display:flex;align-items:center;padding:0 10px;border-radius:12px;border:2px solid #c9d6ea;color:#1F5FA8;font:700 13px Lexend,sans-serif;text-decoration:none;white-space:nowrap}
 .npo:hover{background:#e7f0fb}
 #navPrintFrame{position:fixed;right:0;bottom:0;width:2px;height:2px;border:0;opacity:0;pointer-events:none}
@@ -61,10 +61,6 @@ html.printpop #navPrintBox .nph{display:none}html.printpop #navPrintBox .npb{pad
 html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 #ppDoc{position:fixed;inset:0;width:100%;height:100%;border:0;background:#666;z-index:9200}
 /* print menu: teacher wording layout */
-.twlay{display:flex;gap:6px;margin:4px 0 2px}
-.twlay button{flex:1;text-align:left;background:#fff;border:2px solid #c9d6ea;border-radius:10px;padding:7px 10px;cursor:pointer;color:#111}
-.twlay button b{display:block;font:700 15px Lexend,sans-serif}.twlay button small{display:block;font:12.5px Lexend,sans-serif;color:#555}
-.twlay button.on{border-color:#1F4E8C;background:#e7f0fb;box-shadow:inset 0 0 0 1px #1F4E8C}
 
 /* guide panel: each problem note as a teacher script (Tim: Option B) */
 #guide .tws{font:15px/1.4 Lexend,'Segoe UI',sans-serif;color:#111}
@@ -92,39 +88,7 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 #guide .tws-all.on{background:#1F5FA8;color:#fff}
 #guide .tws-pan.c-watch .tws-pl{color:#c62828}#guide .tws-pan.c-ell .tws-pl,#guide .tws-pan.c-tier2 .tws-pl{color:#e65100}#guide .tws-pan.c-point .tws-pl{color:#6a1b9a}#guide .tws-pan.c-oth .tws-pl{color:#2e5e30}
 /* print checklist (pl1): tick the parts, then one document in a new tab */
-.pp-pre{display:flex;gap:6px;margin:2px 0 8px}
-.pp-pre button{flex:1;font:700 15px Lexend,sans-serif;background:#fff;border:2px solid #1F4E8C;color:#1F4E8C;border-radius:10px;padding:8px 6px;cursor:pointer}
-.pp-pre button:hover{background:#e7f0fb}
-.pp-list{display:flex;flex-direction:column;gap:6px}
-.pp-row{display:flex;align-items:center;gap:10px;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:8px 12px;cursor:pointer}
-.pp-row:has(input:checked){background:#fff8d6;border-color:#e0a800}
-.pp-row.off{opacity:.5;cursor:default}
-.pp-row input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
-.pp-row .ic{font-size:24px;width:30px;text-align:center;flex:none}
-.pp-row b{display:block;font:700 16px Lexend,sans-serif}.pp-row small{display:block;font:12.5px Lexend,sans-serif;color:#555}
-.st-opts{display:flex;flex-direction:column;gap:6px;margin:10px 0 4px;padding:8px;border:2px dashed #9fb3d1;border-radius:12px;background:#fbfcfe;color:#1b1b1b}
-.st-opts .st-h{font:700 14px Lexend,sans-serif;color:#1F4E8C;padding:0 2px}
-.st-opts .pp-row{min-height:56px;box-sizing:border-box;background:#fff;color:#1b1b1b}
-.st-opts .pp-row:has(input:checked){background:#e6f4ea;border-color:#2E7D32}
 /* teacher wording switches (what the teacher wording includes; data-tw / data-twpre) */
-.tw-opts{margin:8px 0 2px;padding:8px 10px 10px;background:#f7f9fc;border:2px solid #c9d6ea;border-radius:12px;color:#1b1b1b}
-.tw-h{font:700 15px Lexend,sans-serif;color:#1F4E8C;display:flex;align-items:center;gap:6px;margin-bottom:6px}
-.tw-h .lu,.tw-gh .lu,.tw-pre .lu{width:20px;height:20px;flex:none}
-.tw-pre{display:flex;gap:6px;margin-bottom:6px}
-.tw-pre button{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;gap:6px;font:700 15px Lexend,sans-serif;background:#fff;border:2px solid #1F4E8C;color:#1F4E8C;border-radius:10px;padding:6px;cursor:pointer}
-.tw-pre button:hover{background:#e7f0fb}
-.tw-g{margin-top:6px}.tw-gh{font:700 13px Lexend,sans-serif;color:#333;text-transform:uppercase;letter-spacing:.04em;display:flex;align-items:center;gap:6px;margin:4px 2px}
-.tw-sw{display:flex;align-items:center;gap:10px;min-height:56px;background:#fff;border:2px solid #d5deeb;border-radius:10px;padding:6px 10px;margin:4px 0;cursor:pointer;position:relative}
-.tw-sw input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
-.tw-tr{flex:none;width:46px;height:26px;border-radius:13px;background:#9aa7b8;position:relative;transition:background .15s}
-.tw-tr::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.35);transition:left .15s}
-.tw-sw input:checked + .tw-tr{background:#1F4E8C}.tw-sw input:checked + .tw-tr::after{left:23px}
-.tw-sw input:focus-visible + .tw-tr{outline:3px solid #ffc400;outline-offset:2px}
-.tw-sw b{display:block;font:700 15px Lexend,sans-serif;color:#1b1b1b}.tw-sw small{display:block;font:12px Lexend,sans-serif;color:#555}
-.pp-go{display:block;width:100%;margin:10px 0 6px;background:#1F4E8C;color:#fff;border:0;border-radius:12px;padding:12px;font:700 19px Lexend,sans-serif;cursor:pointer}
-.pp-go small{display:block;font:400 12.5px Lexend,sans-serif;color:#dbe7f7;margin-top:2px}
-.pp-go:disabled{background:#9aa7b8;cursor:default}
-.pp-more{font:13px Lexend,sans-serif;color:#555;margin:2px 2px 4px}.pp-more .npo{display:inline;border:0;padding:0}
 
 /* Teach | Additional supports (Tim, 28 Nov): Point first (one line), Say biggest, Do, Watch for, For the class; then the
    coloured "Additional supports:" strip (a chip per support) and the folded supports section (classic) */
@@ -169,49 +133,13 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 .navpop .npx{display:inline-flex;align-items:center;justify-content:center}
 .navpop .npx .lu{width:22px;height:22px}
 .navpop .seg button .lu{width:18px;height:18px}
-.npi .ic .lu,.pp-row .ic .lu{width:24px;height:24px;vertical-align:middle}
-.twlay button b .lu{width:18px;height:18px}
-.pp-go .lu{width:20px;height:20px}
 .npo .lu.lu-s{width:14px;height:14px}
 #guide .tws-chip .car .lu{width:14px;height:14px;vertical-align:-2px}
 #guide .tws-moreb .lu,#guide .tws-all .lu{width:16px;height:16px;vertical-align:-3px}
 #guide .gsp-t .lu{width:20px;height:20px;vertical-align:-4px}
 /* print menu (M19, Tim 11 Dec, mockup C2): two drop menus, a row per print-out, each with its own small drop menu */
-.pm-dd{display:flex;align-items:center;gap:10px;width:100%;margin:8px 0 6px;background:#fff;color:#1F4E8C;border:2px solid #1F4E8C;border-radius:12px;padding:9px 12px;cursor:pointer;text-align:left}
-.pm-dd:first-child{margin-top:2px}
-.pm-dd.on{background:#1F4E8C;color:#fff}
-.pm-dd .ic{width:28px;flex:none;display:grid;place-items:center}.pm-dd .ic .lu{width:24px;height:24px}
-.pm-dd b{display:block;font:700 17px Lexend,sans-serif}.pm-dd small{display:block;font:12.5px Lexend,sans-serif;opacity:.85}
-.pm-dd .cv{margin-left:auto}.pm-dd .cv .lu{width:22px;height:22px}
-.pm-row{display:flex;align-items:center;gap:8px;min-height:56px;box-sizing:border-box;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:7px 10px;margin-top:6px;color:#1b1b1b}
-.pm-row.on{background:#e6f4ea;border-color:#2E7D32}
-.pm-row.off{opacity:.5}
-.pm-row>label{display:flex;align-items:center;gap:10px;flex:1;min-width:0;cursor:pointer}
-.pm-row input{width:24px;height:24px;flex:none;margin:0;accent-color:#1F4E8C}
-.pm-row .ic{width:28px;flex:none;display:grid;place-items:center}.pm-row .ic .lu{width:22px;height:22px}
-.pm-row b{display:block;font:700 16px Lexend,sans-serif}.pm-row small{display:block;font:12.5px Lexend,sans-serif;color:#555}
-.pm-today{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:99px;background:#2E7D32;color:#fff;font:700 13px/1.5 Lexend,sans-serif;white-space:nowrap;font-style:normal}
-.pm-ro{flex:none;display:flex;align-items:center;gap:4px;background:#fff;color:#1F4E8C;border:2px solid #1F4E8C;border-radius:9px;padding:5px 9px;font:700 14px Lexend,sans-serif;cursor:pointer;white-space:nowrap}
-.pm-ro.on{background:#1F4E8C;color:#fff}.pm-ro .lu{width:16px;height:16px}
-.pm-sub{margin:6px 0 2px 34px}
-.pm-chips{display:flex;flex-wrap:wrap;gap:6px}
-.pm-chip{display:inline-flex;align-items:center;gap:6px;border:2px solid #c9d6ea;background:#fff;border-radius:28px;padding:5px 14px;font:700 15px Lexend,sans-serif;color:#555;cursor:pointer;min-height:56px;box-sizing:border-box}
-.pm-chip:has(input:checked){border-color:#2E7D32;background:#e6f4ea;color:#1b1b1b}
-.pm-chip input{width:18px;height:18px;margin:0;accent-color:#2E7D32}
-.pp-go{text-align:center}.pp-go>.lu{width:20px;height:20px;vertical-align:-3px;margin-right:6px}
 /* M19: one way in to printing, the Print button at the top. The bar's 2nd printer and the Cards link go (both are in Print) */
 #prtBtn,#npCardsBtn{display:none!important}
-.pm-build{display:flex;align-items:center;gap:10px;width:calc(100% - 34px);margin:6px 0 2px 34px;min-height:56px;box-sizing:border-box;background:#fff;border:2px dashed #1F4E8C;border-radius:12px;padding:7px 12px;color:#1F4E8C;cursor:pointer;text-align:left}
-.pm-build:hover{background:#e7f0fb}.pm-build>.lu{width:22px;height:22px;flex:none}.pm-build>span{flex:1}
-.pm-build b{display:block;font:700 15px Lexend,sans-serif}.pm-build small{display:block;font:12.5px Lexend,sans-serif;color:#555}
-.pm-mh{font:700 13px Lexend,sans-serif;color:#1F4E8C;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 4px}
-.pm-mps{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.pm-mp{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;border:2px solid #c9d6ea;background:#fff;border-radius:12px;padding:6px;cursor:pointer;color:#1b1b1b}
-.pm-mp:has(input:checked){border-color:#2E7D32;background:#e6f4ea}
-.pm-mp input{position:absolute;left:6px;top:6px;width:22px;height:22px;margin:0;accent-color:#2E7D32}
-.pm-mpic{width:100%;height:64px;overflow:hidden;background:#fff;border:1px solid #ddd;border-radius:6px;display:block}
-.pm-mpic svg{width:100%!important;height:auto!important;margin-top:-6%}
-.pm-mp b{font:700 13.5px Lexend,sans-serif;margin-top:4px}.pm-mp small{font:12px Lexend,sans-serif;color:#555}
 
 /* Print while Number Fluency is on the screen: its sheets first (Tim 24 Dec) */
 .pm-nf{background:#FFF6DF;border:2px solid #C98A00;border-radius:12px;padding:10px;margin:2px 0 4px;color:#1b1b1b}
@@ -230,17 +158,5 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 .pm-nfm{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:38px;margin:8px 0 0;background:none;border:0;color:#1F4E8C;font:700 14px Lexend,sans-serif;cursor:pointer}
 .pm-nfm+.pm-nfg{margin-top:4px}
 
-a.pm-chip.pm-key{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#1F4E8C}
 /* the Print button stays in sight while the rows scroll */
-#navPrintBox .pp-go{position:sticky;bottom:0;z-index:2}
 /* the part of the lesson on screen, in Print (bold look: ink edge, gold, hard shadow) */
-.pm-sub.pn{margin:6px 0 4px;border:3px solid #1A1614;border-radius:14px;background:#fff;color:#1A1614;padding:10px}
-.pn-h{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;margin-bottom:8px;font:700 15px Lexend,sans-serif}
-.pn-all{min-height:44px;border:2px solid #1A1614;border-radius:9px;background:#F6EEDC;color:#1A1614;padding:5px 12px;font:700 14px Lexend,sans-serif;cursor:pointer}
-.pn-now{display:flex;align-items:center;gap:12px;margin:0 4px 12px 0;padding:10px 12px;background:#F6C96A;color:#1A1614;border:3px solid #1A1614;border-radius:12px;box-shadow:4px 4px 0 #1A1614;cursor:pointer}
-.pn-now input{width:28px;height:28px;flex:none;margin:0;accent-color:#1A1614}.pn-now b{display:block;font:800 21px/1.2 Lexend,sans-serif}
-.navpop .pn-now small,.navpop .pm-build .pn-tag{display:inline-block;margin-bottom:3px;padding:2px 10px;border-radius:99px;background:#1A1614;color:#F6C96A;font:700 12px/1.4 Lexend,sans-serif}
-.pn-g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.pn-g label{display:flex;align-items:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 10px;border:2px solid #c9d6ea;border-radius:10px;background:#fff;color:#444;font:700 14.5px Lexend,sans-serif;cursor:pointer}
-.pn-g label:has(input:checked){background:#e6f4ea;border-color:#2E7D32;color:#1b1b1b}.pn-g input{width:22px;height:22px;flex:none;margin:0;accent-color:#2E7D32}
-.navpop .pm-build.pn-row,.navpop .pm-build.pn-row:hover{background:#F6C96A;color:#1A1614;border:3px solid #1A1614;box-shadow:4px 4px 0 #1A1614}.navpop .pm-build.pn-row small:not(.pn-tag){color:#1A1614}

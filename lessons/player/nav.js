@@ -3,9 +3,8 @@
    Contents (C): every part of the lesson (Warm-up, Check, Learn, I Do, We Do, You Do, Exit ticket, Extra Practice) with its
      problems. A click goes to that slide (and picks the problem) in the slides, or to that problem on the student sheet.
      Extra Practice on the sheet opens the Extra Practice PDF.
-   Print (Shift+P): Student sheet, Extra Practice (PDF, printed as they are), the sheet with my writing (sheet view), and
-     Teacher wording for the lesson, for Extra Practice, or both: an A4 document built here from window.LESSON
-     (student lines first, then the colored Guide D blocks, a small copy of each problem).
+   Print (Shift+P): the Print screen (printscreen.js), with the part on screen checked. The teacher words it can print are
+     built here from window.LESSON (student lines first, then the colored Guide D blocks, a small copy of each problem).
    Uses window.AwsajPlayer.nav (player.js) to move; without it, it reloads the page at #slide=N. */
 (function () {
   'use strict';
@@ -112,7 +111,7 @@
   <button id="navPrint" class="nb nb-print" title="Print the student sheet, Extra Practice or the teacher wording (Shift+P)" aria-haspopup="true"><span class="ni">${LU('printer')}</span> Print</button>
 </div>
 <div id="navTocBox" class="navpop" role="dialog" aria-label="Contents"></div>
-<div id="navPrintBox" class="navpop" role="menu" aria-label="Print"></div>`);
+<div id="navPrintBox" class="navpop" role="dialog" aria-label="Print"></div>`);
   const tocBox = $('navTocBox'), printBox = $('navPrintBox');
   // the sheet view's own Print (with my writing) lives in this menu now
   document.body.classList.add('navprint');
@@ -173,206 +172,52 @@
   const hasXpWords = TOC.some(p => p.xp && p.items.some(it => it.key));
   const lsGet = (k, d) => { try { const v = localStorage.getItem('awsajPlayer:' + k); return v === null ? d : v; } catch (e) { return d; } };
   const lsSet = (k, v) => { try { localStorage.setItem('awsajPlayer:' + k, v); } catch (e) { } };
-  let twLayout = lsGet('twLayout', 'cards') === 'table' ? 'table' : 'cards';
-  /* Print checklist (Tim, 25 Nov): tick the parts, then "Open in new tab": ONE document with them all, to print or save
-     as a PDF from that tab. Parts: Warm-up / prerequisites, Lesson (student sheet), Extra Practice, Teacher wording
-     (lesson / Extra Practice; Cards or Table). Presets: Lesson only (no warm-up, no Extra Practice), Everything.
-     Sources: sheet.html / extra.html (the PDFs' HTML twins); a lesson with only PDFs gets its pages as pictures. */
-  const PPARTS = [['warm', 'flame', 'Warm-up / prerequisites', 'The warm-up and the "what do I already know?" check'],
-    ['lesson', 'file-text', 'Lesson (student sheet)', 'I Do, We Do, You Do and the exit ticket'],
-    ['extra', 'plus', 'Extra Practice', 'More problems for early finishers or another day'],
-    ['twl', 'speech', 'Teacher wording: Lesson', 'Every problem, with the Concrete/visual access cards'],
-    ['twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems'],
-    ['cards', 'hand', 'Cards and manipulatives', 'Answer cards and the concrete/visual pages'],
-    ['mats', 'list', 'Materials list', 'What to get ready, and how many'],
-    ['keys', 'check', 'Answer keys', 'The answers of the student sheet and Extra Practice, in red']];
-  const hasStudent = !!(L.sheet || L.sheetHtml);
-  const canPart = k => k === 'warm' || k === 'lesson' ? hasStudent : k === 'extra' ? !!(extraUrl || L.extraHtml) : k === 'twx' ? hasXpWords : k === 'keys' ? keyPages().length > 0 : k === 'cards' ? !!(L.cards || L.visual || L.visualHtml || (L.tools || []).length) : true;
-  // the lesson pages with an answer key view (sheetkey.js, ?key)
-  const keyPages = () => [[L.sheetHtml, 'Student sheet'], [L.extraHtml, 'Extra Practice']].filter(k => k[0]);
-  let pick = (() => { try { const v = JSON.parse(lsGet('printPick', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return { warm: true, lesson: true, extra: false, twl: false, twx: false }; })();
-  if (pick.lesson || pick.warm) pick.warm = pick.lesson = true;   // M19: one Student sheet row (warm-up + lesson)
-  delete pick.keys;                                          // off each time: 1 key is enough, and never in the students' copies by accident
-  const savePick = () => now || lsSet('printPick', JSON.stringify(Object.assign({}, pick, { keys: undefined })));
-  /* ---------- student pages switches (printSt): which sections and support pages go in the document ---------- */
-  const ST_SEC = [['warm', 'flame', 'Warm-up', 'The warm-up and the check'], ['ido', 'eye', 'I Do', 'The teacher shows'],
-    ['wedo', 'group', 'We Do', 'We solve together'], ['youdo', 'pen-line', 'You Do', 'Students work alone'], ['exit', 'circle-check', 'Exit ticket', 'The last check']];
+  /* The Print screen (printscreen.js): choose the parts, see the pages, print. What it needs from here: which parts the sheet
+     has, the part on screen, the teacher words, the manipulatives and the ways to read a sheet or a PDF. */
   // the sections the student sheet really has (its sec-* bars; the slides can have more, e.g. a PK sheet with only You Do)
-  let stSheetSecs = null;
-  const stHas = (() => { const s = new Set(TOC.map(p => p.pfx === 'pre' ? 'warm' : p.pfx));
-    return k => k === 'warm' || (stSheetSecs ? stSheetSecs.has(k) : !TOC.length || s.has(k)); })();
-  (() => { const src = L.sheetHtml || (/\.html?$/i.test(L.sheet || '') ? L.sheet : ''); if (!src) return;
-    fetch(src).then(r => r.ok ? r.text() : '').then(t => { const m = [...t.matchAll(/class="bar sec-(\w+)/g)].map(x => x[1]); if (!m.length) return;
-      stSheetSecs = new Set(m); if (now && !stHas(now.k)) endNow(); if (printBox.classList.contains('open')) renderPrint(); }).catch(() => { }); })();
-  // support versions: No-pencil answer cards (L.cards, cards.pdf), Concrete / visual pages (L.visual / L.visualHtml, when a lesson has them)
-  const ST_SUP = [['nowrite', 'scissors', 'No writing access: answer cards', 'Cut-out cards to hold up instead of writing', () => !!L.cards],
-    ['visual', 'shapes', 'Concrete/visual access: pages', 'Picture and hands-on versions of the problems', () => !!(L.visual || L.visualHtml)]];
-  let st = (() => { try { const v = JSON.parse(lsGet('printSt', 'null')); if (v && typeof v === 'object') return v; } catch (e) { } return {}; })();
-  /* The part on screen (Dec 2026): Print opened in the lesson stands that part out ("On screen now") and checks only it, so one
-     tap prints it. now = { k: the part, on: { part: checked } } while the menu is about that part. It is for this one time: the
-     saved choices (printPick, printSt) stay as they were. No part of the sheet on screen (the title, Learn, a lesson row's Print
-     on the site): now is null and the menu is as it was left. */
-  let now = null, keptPick = null;
-  const SEC_K = { 'Warm-up': 'warm', Check: 'warm', 'I Do': 'ido', 'We Do': 'wedo', 'You Do': 'youdo', Exit: 'exit', XP: 'extra' };
-  const partKeys = () => ST_SEC.map(r => r[0]).filter(stHas).concat(canPart('extra') ? ['extra'] : []);
-  const herePart = () => (hereKey().part || {}).sec;
-  function endNow() { if (now) { pick = keptPick; now = null; } }
-  function startNow(atPart) {
-    endNow();
-    const k = atPart && canPart('lesson') ? SEC_K[herePart()] : null; if (!k || !partKeys().includes(k)) return;
-    keptPick = pick; pick = { warm: true, lesson: true }; now = { k, on: { [k]: true } }; ddOpen.stu = true; rowOpen.lesson = true;
-  }
-  const stOnIn = (n, k) => n && (k === 'extra' || ST_SEC.some(r => r[0] === k)) ? !!n.on[k] : k === 'visual' ? st[k] === true : st[k] !== false;
-  const stOn = k => stOnIn(now, k);
-  function stOptsHtml() {
-    const rows = [], row = (k, ic, tt, sub) => `<label class="pp-row st-row"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span class="ic">${LU(ic)}</span><span><b>${tt}</b><small>${sub}</small></span></label>`;
-    if (pick.warm && canPart('warm')) rows.push(row(...ST_SEC[0]));
-    if (pick.lesson && canPart('lesson')) ST_SEC.slice(1).filter(([k]) => stHas(k)).forEach(r => rows.push(row(...r)));
-    if (pick.extra && canPart('extra')) rows.push(row('extra', 'plus', 'Extra Practice', 'The Extra Practice pages'));
-    if (rows.length) ST_SUP.filter(r => r[4]()).forEach(r => rows.push(row(...r.slice(0, 4))));
-    return rows.length ? `<div class="st-opts" role="group" aria-label="Student pages"><div class="st-h">Student pages: switch parts on or off</div>${rows.join('')}</div>` : '';
-  }
-  /* ---------- print: teacher wording switches (what goes into the teacher wording; remembered as 'printTw') ---------- */
+  let sheetSecs = null;
+  const hasPart = (() => { const s = new Set(TOC.map(p => p.pfx === 'pre' ? 'warm' : p.pfx)); return k => sheetSecs ? sheetSecs.has(k) : s.has(k); })();
+  const secsReady = (() => { const src = L.sheetHtml || (/\.html?$/i.test(L.sheet || '') ? L.sheet : ''); if (!src) return Promise.resolve();
+    return fetch(src).then(r => r.ok ? r.text() : '').then(t => { const m = [...t.matchAll(/class="bar sec-(\w+)/g)].map(x => x[1]).map(k => /^(warm|check|pre)/.test(k) ? 'warm' : k); if (m.length) sheetSecs = new Set(m); }).catch(() => { }); })();
+  // the part on screen, as the Print screen names it ('' on the title)
+  const SEC_K = { 'Warm-up': 'warm', Check: 'warm', Learn: 'ido', 'I Do': 'ido', 'We Do': 'wedo', 'You Do': 'youdo', Exit: 'exit', XP: 'extra', MP: 'ms', HW: 'hw' };
+  const herePart = () => SEC_K[(hereKey().part || {}).sec] || '';
   const TW_SEC = { 'Warm-up': 'warm', Check: 'warm', Learn: 'ido', 'I Do': 'ido', 'We Do': 'wedo', 'You Do': 'youdo', Exit: 'exit', XP: 'xp' };
-  const TW_PARTS = [['warm', 'Warm-up'], ['ido', 'I Do'], ['wedo', 'We Do'], ['youdo', 'You Do'], ['exit', 'Exit ticket'], ['xp', 'Extra Practice']];
-  const TW_TOOLS = [['toolnotes', 'Tool notes', 'The "Best tools" and "Tools" lines'], ['toolpics', 'Tool pictures', 'Pictures of the tools, where the wording has them']];
-  const TW_SUPS = [['sup', 'Additional supports', 'The concrete/visual support card'], ['ell', 'ELL access', 'Language help for English learners'],
-    ['tier2', 'Tier 2-3 access', 'Small-step help for Tier 2-3 and SPED'], ['visual', 'Concrete/visual access', 'The Concrete and Visual parts of the support card'],
-    ['nowrite', 'No writing access', 'The no-pencil way to answer, where the wording has it']];
-  const TW_KEYS = TW_PARTS.concat(TW_TOOLS, TW_SUPS).map(x => x[0]);
-  let twOpt = (() => { const o = {}; TW_KEYS.forEach(k => { o[k] = true; });
-    try { const v = JSON.parse(lsGet('printTw', 'null')); if (v && typeof v === 'object') TW_KEYS.forEach(k => { if (typeof v[k] === 'boolean') o[k] = v[k]; }); } catch (e) { }
-    return o; })();
-  const saveTw = () => lsSet('printTw', JSON.stringify(twOpt));
-  function twPreset(P) { TW_KEYS.forEach(k => { twOpt[k] = P === 'all' || TW_PARTS.some(x => x[0] === k); }); saveTw(); }
-  function twOptsHtml() {
-    const lw = pick.twl && canPart('twl'), xw = pick.twx && canPart('twx'); if (!lw && !xw) return '';
-    const has = new Set(TOC.filter(p => p.xp ? xw : lw).map(p => TW_SEC[p.sec]).filter(Boolean));
-    const sw = ([k, t, sub]) => `<label class="tw-sw"><input type="checkbox" role="switch" data-tw="${k}" ${twOpt[k] ? 'checked' : ''}><span class="tw-tr" aria-hidden="true"></span><span><b>${t}</b>${sub ? `<small>${sub}</small>` : ''}</span></label>`;
-    const parts = TW_PARTS.filter(([k]) => has.has(k));
-    return `<div class="tw-opts" role="group" aria-label="What the teacher wording includes"><div class="tw-h">${LU('settings')} What the teacher wording includes</div>` +
-      `<div class="tw-pre" role="group" aria-label="Teacher wording presets"><button data-twpre="core">${LU('check')} Core only</button><button data-twpre="all">${LU('sparkles')} Everything</button></div>` +
-      (parts.length ? `<div class="tw-g"><div class="tw-gh">${LU('list')} Lesson parts</div>${parts.map(sw).join('')}</div>` : '') +
-      `<div class="tw-g"><div class="tw-gh">${LU('toolbox')} Tools</div>${TW_TOOLS.map(sw).join('')}</div>` +
-      `<div class="tw-g"><div class="tw-gh">${LU('puzzle')} Supports</div>${TW_SUPS.map(sw).join('')}</div></div>`;
+  // the teacher words to print: short = what to do and say, full = with the tools and the supports; only: some parts of the lesson
+  function printWordsOf(which, layout, size, only) {
+    const tw = {}; if (size !== 'full') ['toolnotes', 'toolpics', 'sup', 'ell', 'tier2', 'visual', 'nowrite'].forEach(k => { tw[k] = false; });
+    if (only) ['warm', 'ido', 'wedo', 'youdo', 'exit'].forEach(k => { tw[k] = only.includes(k); });
+    return teacherParts(which, layout, { tw });
   }
-  /* Print menu (M19, Tim 11 Dec, mockup C2): two drop menus, "For students" and "For the teacher"; each row is a tick
-     box with its own small drop menu (Parts, Build, Choose, Cards / Table). One "Print what is ticked" button makes ONE
-     document with every ticked row (openCombined). The Student sheet row is the warm-up, the lesson and the exit ticket
-     (pick.warm + pick.lesson); its Parts switch sections off. Cards and manipulatives (pick.cards): answer cards
-     (no writing access) and the concrete/visual pages, printed on their own or with the rest. */
-  const ddOpen = { stu: true, tea: false };
-  // printable manipulatives and the materials list (manip.js, loaded when the menu first opens)
+  // printable manipulatives and the materials list (manip.js, loaded when the screen first opens)
   let manipP = null; const MP = () => window.AwsajManip;
   const loadManip = () => manipP || (manipP = new Promise(res => { if (MP()) return res(MP()); const sc = document.createElement('script');
-    sc.src = PLAYER_DIR + 'manip.js'; sc.onload = () => { const r = (MP() && MP().ready) || Promise.resolve(); r.then(() => { res(MP()); if (printBox.classList.contains('open')) renderPrint(); }); }; sc.onerror = () => res(null); document.head.appendChild(sc); }));
-  const mpOn = id => st['mp_' + id] !== false;
-  const rowOpen = {};
-  // the parts of the sheet with the one on screen first and largest
-  const partName = k => k === 'extra' ? 'Extra Practice' : ST_SEC.find(r => r[0] === k)[2];
-  const onParts = () => partKeys().filter(k => now.on[k]);
-  const nowWords = () => { const o = onParts(); return !o.length ? 'No parts checked' : o.length === partKeys().length ? 'All parts' : o.length === 1 ? 'Only ' + partName(o[0]) : o.map(partName).join(', '); };
-  function nowParts() {
-    const box = k => `<input type="checkbox" data-st="${k}" ${now.on[k] ? 'checked' : ''}>`, rest = partKeys().filter(k => k !== now.k);
-    return `<div class="pn-h"><span>Parts of the sheet</span>${onParts().length < partKeys().length ? '<button class="pn-all" data-nowall="1">Check all parts</button>' : ''}</div>` +
-      `<label class="pn-now">${box(now.k)}<span><small>On screen now</small><b>${partName(now.k)}</b></span></label>` +
-      (rest.length ? `<div class="pn-g">${rest.map(k => `<label>${box(k)}<span>${partName(k)}</span></label>`).join('')}</div>` : '');
+    sc.src = PLAYER_DIR + 'manip.js'; sc.onload = () => { const r = (MP() && MP().ready) || Promise.resolve(); r.then(() => { res(MP()); renderPrint(); }); }; sc.onerror = () => res(null); document.head.appendChild(sc); }));
+  const loaded = {}, script = (f, has) => loaded[f] || (loaded[f] = new Promise((ok, no) => { if (has()) return ok(has()); const sc = document.createElement('script'); sc.src = PLAYER_DIR + f;
+    sc.onload = () => ok(has()); sc.onerror = () => { delete loaded[f]; no(new Error('a file did not load')); }; document.head.appendChild(sc); }));
+  let PS = null;
+  const screenJs = () => script('printscreen.js', () => window.AwsajPrintScreen);
+  // the Homework, Mastery Practice and Group files come a moment after this one: a screen opened from the site waits for the one it asks for
+  const come = async t => { for (let i = 0; i < 80 && !t(); i++) await new Promise(r => setTimeout(r, 100)); };
+  async function openScreen(want) {
+    await Promise.all([screenJs(), secsReady]);
+    if (want.only) await come(() => ({ hw: () => (window.AwsajHomework || {}).print, ms: () => L.masteryHtml, g2: () => window.AwsajShort, g3: () => window.AwsajShort, slides: () => window.AwsajShort }[want.only] || (() => true))());
+    if (!printBox.classList.contains('open')) return;
+    PS = PS || window.AwsajPrintScreen({ L, box: printBox, esc, LU, POP, toast, hasPart, hasXpWords, extraUrl, pdfPages, fitPages, scope: scopeCss, words: printWordsOf, loadManip, script, base: lessonBase, close: closeAll,
+      get: lsGet, put: lsSet, marked: () => (mode() === 'sheet' && $('printBtn')) || null, key: e => { if (POP) POP.key(e); else if (e.key === 'Escape') { e.preventDefault(); closeAll(); } } });
+    PS.open(want);
   }
-  function renderPrint() {
-    loadManip();
-    const sheetMode = mode() === 'sheet';
-    const open = (url, t) => url ? `<a class="npo" href="${esc(url)}" target="_blank" rel="noopener">${t} ${LU('external-link', 'lu-s')}</a>` : '';
-    const chev = on => LU(on ? 'chevron-down' : 'chevron-right');
-    const dd = (k, ic, t, sub) => `<button class="pm-dd${ddOpen[k] ? ' on' : ''}" data-dd="${k}" aria-expanded="${!!ddOpen[k]}"><span class="ic">${LU(ic)}</span><span><b>${t}</b><small>${sub}</small></span><span class="cv">${chev(ddOpen[k])}</span></button>`;
-    // a row: tick box (data-k), icon, words, and its own drop menu button (data-ro) with what it opens below
-    const row = (k, ic, t, sub, menu, body) => { const ok = canPart(k), on = ok && (k === 'lesson' ? pick.lesson : pick[k]);
-      return `<div class="pm-row${on ? ' on' : ''}${ok ? '' : ' off'}"><label><input type="checkbox" data-k="${k}" ${on ? 'checked' : ''} ${ok ? '' : 'disabled'}><span class="ic">${LU(ic)}</span><span><b>${t}</b><small>${ok ? sub : 'Not in this lesson'}</small></span></label>` +
-        (menu && ok ? `<button class="pm-ro${rowOpen[k] ? ' on' : ''}" data-ro="${k}" aria-expanded="${!!rowOpen[k]}">${menu} ${LU(rowOpen[k] ? 'chevron-up' : 'chevron-down', 'lu-s')}</button>` : '') + '</div>' +
-        (menu && ok && rowOpen[k] ? `<div class="pm-sub${now && k === 'lesson' ? ' pn' : ''}">${body()}</div>` : ''); };
-    const sw = (k, t) => `<label class="pm-chip"><input type="checkbox" data-st="${k}" ${stOn(k) ? 'checked' : ''}><span>${t}</span></label>`;
-    const hs = POP ? '' : herePart(), onS = sec => hs === sec ? ' pn-row' : '', tag = sec => hs === sec ? '<small class="pn-tag">On screen now</small>' : '';
-    let h = `<div class="nph"><b>${LU('printer')} Print</b><button class="npx" data-x="1" title="Close (Esc)" aria-label="Close">${LU('x')}</button></div><div class="npb">`;
-    // Number Fluency is on the screen: its own sheets come first, the lesson's papers under them (Tim 24 Dec)
-    const NF = window.AwsajNF, np = NF && NF.prints && NF.prints();
-    if (np) {
-      const nb = ([k, t, s]) => `<button class="pm-nfb" data-nfp="${k}">${LU('printer')}<span><b>${esc(t)}</b><small>${esc(np.days > 1 && k !== 'ans' ? 'A new page each day' : s)}</small></span></button>`;
-      h += `<div class="pm-nf" role="group" aria-label="Number Fluency sheets"><div class="pm-nfh">${LU('zap')}<span><b>Number Fluency</b><small>${esc(np.title)} · new problems of the same kind</small></span></div>` +
-        (np.main.length ? `<div class="pm-nfg">${np.main.map(nb).join('')}</div>` : '<div class="npnote">Loading the sheets…</div>') +
-        `<div class="pm-nfo"><span>Days</span><span class="pm-nfd" role="group" aria-label="How many days">${[1, 2, 3, 4, 5, 10].map(v => `<button data-nfd="${v}" class="${v === np.days ? 'on' : ''}" aria-pressed="${v === np.days}">${v}</button>`).join('')}</span><button class="pm-nfk${np.key ? ' on' : ''}" data-nfk="1" aria-pressed="${np.key}">${LU(np.key ? 'check' : 'x', 'lu-s')} Answer key</button></div>` +
-        (np.more.length ? `<button class="pm-nfm" data-dd="nf" aria-expanded="${!!ddOpen.nf}">More kinds of sheet ${LU(ddOpen.nf ? 'chevron-up' : 'chevron-down', 'lu-s')}</button>${ddOpen.nf ? `<div class="pm-nfg">${np.more.map(nb).join('')}</div>` : ''}` : '') +
-        `</div><div class="pm-mh">This lesson’s papers</div>`;
-    }
-    // the Short lesson (short.js): when it is on, its set comes first (teaching slides, assistant pages, student sheets)
-    const SH = window.AwsajShort; if (SH && (SH.on() || (SH.menu && SH.menu())) && SH.printRows) h += SH.printRows();
-    h += dd('stu', 'users', 'For students', 'Sheets, practice, cards');
-    if (ddOpen.stu) {
-      // Extra Practice is part of the student pages (Tim, 15 Dec): on by default, a Parts switch like the sections
-      const xpIn = canPart('extra');
-      h += row('lesson', 'file-text', 'Student sheet <em class="pm-today">For today</em>', (window.LESSON || {}).review ? 'The 8 problems' : now ? nowWords() : xpIn ? 'Warm-up, lesson, exit ticket and Extra Practice' : 'Warm-up, lesson and exit ticket', 'Parts',
-        () => now ? nowParts() : `<div class="pm-chips">${ST_SEC.filter(([k]) => stHas(k)).map(([k, , t]) => sw(k, t)).join('')}${xpIn ? sw('extra', 'Extra Practice') : ''}</div>`);
-      // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
-      const RG = window.AwsajRegen;
-      if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>When students need easier or harder</small></span>${LU('chevron-right', 'lu-s')}</button>`;
-      // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
-      if (L.masteryHtml) h += `<a class="pm-build${onS('MP')}" style="text-decoration:none" href="${esc(L.masteryHtml)}&amp;print" target="_blank" rel="noopener">${LU('file-text')}<span>${tag('MP')}<b>Mastery Practice</b><small>For early finishers, or another day</small></span>${LU('external-link', 'lu-s')}</a>`;
-      // Homework (homework.js): the paper opens in a new tab, to print there
-      const HW = window.AwsajHomework, hw = HW && HW.print;
-      if (hw) h += `<a class="pm-build${onS('HW')}" style="text-decoration:none" href="${esc(hw)}" target="_blank" rel="noopener">${LU('house')}<span>${tag('HW')}<b>Homework</b><small>To send home after the lesson</small></span>${LU('external-link', 'lu-s')}</a>`;
-      const mps = MP() ? MP().forLesson(L) : [];
-      h += row('cards', 'hand', 'Cards and manipulatives', 'Hands-on: ' + [L.cards ? 'Answer cards' : '', mps.length ? mps.slice(0, 2).map(m => m.name.toLowerCase()).join(', ') : '', 'materials list'].filter(Boolean).join(', '), 'Choose',
-        () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}` +
-          `<label class="pm-chip"><input type="checkbox" data-st="mp___list" ${mpOn('__list') ? 'checked' : ''}><span>Materials list</span></label></div>` +
-          (mps.length ? `<div class="pm-mh">Manipulatives for this lesson</div><div class="pm-mps">${mps.map(m => `<label class="pm-mp"><input type="checkbox" data-st="mp_${m.id}" ${mpOn(m.id) ? 'checked' : ''}><span class="pm-mpic">${MP().page(m.id, L)}</span><b>${esc(m.name)}</b><small>${esc(m.per)}</small></label>`).join('')}</div>` : ''));
-    }
-    // every answer key in one place (audit #27, 26 Dec): checked = printed after the pages above; Open one = its page in a new tab
-    { const HW = window.AwsajHomework, link = (u, t) => u ? `<a class="pm-chip pm-key" href="${esc(u)}" target="_blank" rel="noopener"><span>${t}</span>${LU('external-link', 'lu-s')}</a>` : '';
-      h += row('keys', 'check', 'Answer keys', 'Student sheet and Extra Practice, answers in red. Print 1 copy', 'Open one',
-        () => `<div class="pm-chips">${keyPages().map(([u, t]) => link(u + '?key', t)).join('')}${link(L.masteryHtml ? L.masteryHtml + '&key' : '', 'Mastery Practice')}${link(HW && HW.printKey, 'Homework')}</div>`); }
-    h += dd('tea', 'user', 'For the teacher', 'Teacher wording, materials list');
-    if (ddOpen.tea) {
-      const lay = () => `<div class="twlay" role="group" aria-label="Teacher wording layout"><button data-l="cards" class="${twLayout === 'cards' ? 'on' : ''}"><b>${LU('layout-grid')} Cards</b><small>2 per row · portrait</small></button>` +
-        `<button data-l="table" class="${twLayout === 'table' ? 'on' : ''}"><b>${LU('table-2')} Table</b><small>a row per problem · landscape</small></button></div>` + twOptsHtml(true);
-      h += row('twl', 'speech', 'Teacher wording: lesson', 'Every problem, with the access cards', 'Cards / Table', lay);
-      h += row('twx', 'speech', 'Teacher wording: Extra Practice', 'The Extra Practice problems', '', null);
-      h += row('mats', 'list', 'Materials list', 'What to get ready: manipulatives and how many', '', null);
-    }
-    const n = PPARTS.filter(([k]) => pick[k] && canPart(k) && !(now && /^(warm|lesson)$/.test(k) && !onParts().length)).length;
-    // only one part of the sheet and nothing else: the button says its name
-    const only = now && pick.lesson && onParts().length === 1 && !PPARTS.some(([k]) => pick[k] && canPart(k) && !/^(warm|lesson)$/.test(k)) ? partName(onParts()[0]) : '';
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print ${only || 'what is checked'}<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Check at least one row'}</small></button>`;
-    h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
-    // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
-    if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
-    { const HW = window.AwsajHomework; if (HW && HW.print && HW.support) h += `<div class="pp-more">Homework: ${open(HW.support, 'Support level')}</div>`; }
-    if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
-    printBox.innerHTML = h + '</div>';
+  // the small button beside Print: on, Print checks the part on screen; off, the whole lesson (the same as in the Print settings)
+  const hlOn = () => { let v = {}; [localStorage, sessionStorage].forEach(s => { try { Object.assign(v, JSON.parse(s.getItem('awsajPrintSet') || 'null') || {}); } catch (e) { } }); return v.hl !== false; };
+  function hlButton() {
+    const pr = $('apHdrPrint') || $('navPrint'); if (!pr || $('apHl') || L.paper || L.mwSheet) return !!pr;
+    const b = document.createElement('button'); b.type = 'button'; b.id = 'apHl'; b.className = pr.id === 'navPrint' ? 'nb' : 'ap-btn'; b.innerHTML = LU('highlighter');
+    const paint = () => { const on = hlOn(); b.setAttribute('aria-pressed', on); b.title = on ? 'Highlight is on: Print checks the part on screen' : 'Highlight is off: Print checks the whole lesson'; b.setAttribute('aria-label', 'Highlight the part on screen when you print'); };
+    b.onclick = e => { e.stopPropagation(); screenJs().then(() => { window.AwsajPrintSet.put({ hl: !hlOn() }); toast(hlOn() ? 'Highlight on: Print checks the part on screen.' : 'Highlight off: Print checks the whole lesson.'); }); };
+    addEventListener('awsaj-print-set', paint); addEventListener('storage', paint); paint(); pr.after(b); return true;
   }
-  printBox.addEventListener('change', e => {
-    /* student pages switches (printSt) */
-    const shc = e.target.closest('input[data-shortk]'); if (shc) { window.AwsajShort.setPrint(shc.dataset.shortk, shc.checked); return renderPrint(); }
-    const sc = e.target.closest('input[data-st]'); if (sc && now && partKeys().includes(sc.dataset.st)) { now.on[sc.dataset.st] = sc.checked; if (sc.checked) pick.warm = pick.lesson = true; return renderPrint(); }
-    if (sc) { st[sc.dataset.st] = sc.checked; lsSet('printSt', JSON.stringify(st)); return; }
-    /* teacher wording switches */ const tc = e.target.closest('input[data-tw]'); if (tc) { twOpt[tc.dataset.tw] = tc.checked; saveTw(); return; }
-    const c = e.target.closest('input[data-k]'); if (!c) return;
-    const k = c.dataset.k; pick[k] = c.checked; if (k === 'lesson') pick.warm = c.checked;   // the Student sheet row is the warm-up and the lesson
-    savePick(); renderPrint(); });
-  printBox.addEventListener('click', e => {
-    const b = e.target.closest('button'); if (!b) return;
-    /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
-    if (b.dataset.x) return POP ? POP.close() : closeAll();
-    if (b.dataset.nfp) { closeAll(); return window.AwsajNF.print(b.dataset.nfp); }
-    if (b.dataset.nfd || b.dataset.nfk) { window.AwsajNF.printSet(b.dataset.nfd ? 'days' : 'key', b.dataset.nfd); return renderPrint(); }
-    if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(b.dataset.shortgo); }
-    if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
-    if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
-    if (b.dataset.dd) { ddOpen[b.dataset.dd] = !ddOpen[b.dataset.dd]; return renderPrint(); }
-    if (b.dataset.ro) { rowOpen[b.dataset.ro] = !rowOpen[b.dataset.ro]; return renderPrint(); }
-    if (b.dataset.l) { twLayout = b.dataset.l; lsSet('twLayout', twLayout); return renderPrint(); }
-    if (b.dataset.nowall) { partKeys().forEach(k => { now.on[k] = true; }); pick.warm = pick.lesson = true; return renderPrint(); }
-    if (b.dataset.go) { const sel = Object.assign({}, pick, { now }); closeAll(); return openCombined(sel, twLayout); }
-    const a = b.dataset.a; closeAll();
-    if (a === 'marked') $('printBtn').click();
-  });
+  if (!/[?&]printpop=1/.test(location.search)) { let n = 0; const t = setInterval(() => { if (($('apHdrPrint') && hlButton()) || ++n > 40) { clearInterval(t); hlButton(); } }, 250); }
+  function renderPrint() { if (PS && printBox.classList.contains('open')) PS.draw(); }
 
   /* ---------- the Print menu on its own, on the site's own page (?printpop=1, home/printpop.js; Tim 24 Dec) ----------
      A lesson row's Print opens this lesson in a frame over the lessons page: only the Print menu shows, and the document
@@ -395,7 +240,7 @@
     };
   }
 
-  /* ---------- one document from the ticked parts ---------- */
+  /* ---------- reading a sheet or a PDF ---------- */
   const lessonBase = () => new URL('.', location.href).href;
   // a sheet's A4 pages from its HTML twin: { css, bodyClass, level, pages: [element] } (laid out in a hidden frame)
   function loadSheetPages(src) {
@@ -419,25 +264,6 @@
       };
       fr.src = src; document.body.appendChild(fr);
     });
-  }
-  // the parts of a sheet page: what sits under the Warm-up / Check bars is "warm", everything else "lesson"
-  function splitPage(pg, want, stOn) {
-    let any = false;
-    // a block that carries a part on has no bar of its own: its problems say which part it is (data-q); the Learn box goes with I Do
-    const secOf = el => { const q = el.closest('[data-q]') || el.querySelector('[data-q]'), k = q ? q.dataset.q.split('-')[0] : ''; return k === 'learn' ? (stHas('ido') ? 'ido' : null) : ST_SEC.some(r => r[0] === k) ? k : null; };
-    pg.querySelectorAll('.blk').forEach(blk => {
-      let part = null, sk = null;
-      [...blk.children].forEach(el => {
-        if (el.matches('.bar')) { part = /sec-(warm|check|pre)/.test(el.className) ? 'warm' : 'lesson';
-          const m = el.className.match(/sec-([a-z]+)/); sk = part === 'warm' ? 'warm' : m ? m[1] : null; }
-        const p = el.matches('.ican') ? 'always' : el.matches('[data-q^="warm-"], [data-q^="pre-"]') || el.querySelector('[data-q^="warm-"], [data-q^="pre-"]') ? 'warm' : (part || 'lesson');
-        if (p === 'always') return;
-        const k = p === 'warm' ? 'warm' : sk || secOf(el);                     // student pages switches: a section switched off is dropped
-        if (!want[p] || (k && !stOn(k))) el.style.display = 'none'; else { any = true; if (k) el.dataset.st = k; }
-      });
-      if (![...blk.children].some(el => el.style.display !== 'none' && !el.matches('.ican'))) blk.style.display = 'none';
-    });
-    return any;
   }
   async function pdfPages(url, maxW) {          // a PDF with no HTML twin: its pages as pictures
     if (!window.pdfjsLib) throw new Error('no PDF viewer');
@@ -472,76 +298,6 @@
       const tall = () => pb.scrollHeight > pb.clientHeight + 2;
       const over = () => tall() || [...pb.querySelectorAll('.row')].some(r => { const e = r.getBoundingClientRect().bottom + 3; return [...r.children].some(c => c.getBoundingClientRect().bottom > e || (!c.matches('.calcA') && Math.max(...[...c.children].map(x => x.getBoundingClientRect().bottom)) > c.getBoundingClientRect().bottom - 6)); });
       if (tall()) for (let z = .97; z > .6 && over(); z -= .03) bl.forEach((b, i) => { b.style.zoom = z; if (hs[i]) b.style.height = hs[i] / z + 'px'; }); });
-  }
-  async function openCombined(sel, layout) {
-    const w = window.open('', '_blank');
-    if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
-    w.document.write('<!doctype html><title>Preparing…</title><body style="font:20px Lexend,sans-serif;padding:40px;color:#333">Preparing the document to print…</body>');
-    try { w.document.title = 'Preparing…'; } catch (e) { }
-    const stOn = k => stOnIn(sel.now || null, k);              // the parts checked when Print was pressed (the menu can move on)
-    const want = { warm: !!sel.warm && stOn('warm'), lesson: !!sel.lesson };
-    let css = '', bodyClass = '', main = '', notes = [];
-    const sheetSrc = L.sheetHtml || (/\.html?$/i.test(L.sheet || '') ? L.sheet : '');
-    try {
-      if (want.warm || want.lesson) {
-        if (sheetSrc) {
-          const S = await loadSheetPages(sheetSrc); css += S.css; bodyClass = S.bodyClass;
-          const kept = S.pages.filter(pg => splitPage(pg, want, stOn));
-          main += `<div id="pages" data-level="${esc(S.level)}">${kept.map(x => x.outerHTML).join('')}</div>`;
-        } else if (L.sheet) {
-          // pictures of the PDF pages; with the map, a page holding only warm-up / check problems is a warm-up page
-          const imgs = await pdfPages(L.sheet);
-          imgs.forEach((src, i) => { const on = SMAP.filter(m => m.p === i), warmOnly = on.length && on.every(m => /^(warm|pre)/.test(m.q));
-            if ((warmOnly && want.warm) || (!warmOnly && want.lesson)) main += `<div class="imgpage"><img src="${src}" alt=""></div>`; });
-          if (want.warm !== want.lesson) notes.push('This sheet is a PDF: pages are kept whole.');
-        }
-      }
-      if ((sel.extra || sel.lesson) && stOn('extra') && (L.extraHtml || extraUrl)) {
-        if (L.extraHtml) { const X = await loadSheetPages(L.extraHtml); if (!css.includes(X.css)) css += '\n' + X.css; bodyClass = bodyClass || X.bodyClass;
-          main += `<div id="xpages" data-st="extra" data-level="${esc(X.level)}">${X.pages.map(x => x.outerHTML).join('')}</div>`; }
-        else (await pdfPages(extraUrl)).forEach(src => { main += `<div class="imgpage" data-st="extra"><img src="${src}" alt=""></div>`; });
-      }
-      // the answer keys: the same pages with their answers, drawn by sheetkey.js in the frame
-      if (sel.keys) for (const [u] of keyPages()) { const K = await loadSheetPages(u + '?key'); if (!css.includes(K.css)) css += '\n' + K.css;
-        main += `<div class="kpages awkey" data-level="${esc(K.level)}">${K.pages.map(x => x.outerHTML).join('')}</div>`; }
-      /* student pages switches: support versions appended at the end (only with student pages in the document) */
-      /* manipulatives and the materials list (manip.js) */
-      const M = (sel.cards || sel.mats) ? await loadManip() : null;
-      if (M && ((sel.cards && mpOn('__list')) || sel.mats)) { css += '\n' + M.CSS; main += '<div data-st="mp___list">' + M.listPage(L, [hasStudent ? ['Student sheet', '1 per student', 'Print > For students > Student sheet'] : null, L.cards ? ['Answer cards (no writing access)', '1 set per student who needs them', 'Print > Cards and manipulatives'] : null].filter(Boolean)) + '</div>'; }
-      if (M && sel.cards) { if (!css.includes('.mp-pg')) css += '\n' + M.CSS; M.forLesson(L).filter(m => mpOn(m.id)).forEach(m => { (M.pages ? M.pages(m.id, L) : [{ svg: M.page(m.id, L) }]).forEach(pg => { main += `<div class="mp-pg${pg.land ? ' mp-land' : ''}" data-st="mp_${m.id}">${pg.svg}</div>`; }); }); }
-      if (sel.cards && canPart('cards')) {
-        if (stOn('nowrite') && L.cards) (await pdfPages(L.cards)).forEach(src => { main += `<div class="imgpage st-nowrite"><img src="${src}" alt="No writing answer cards"></div>`; });
-        if (stOn('visual') && L.visualHtml) { const V = await loadSheetPages(L.visualHtml); if (!css.includes(V.css)) css += '\n' + V.css;
-          main += `<div id="vpages" class="st-visual">${V.pages.map(x => x.outerHTML).join('')}</div>`; }
-        else if (stOn('visual') && L.visual) (await pdfPages(L.visual)).forEach(src => { main += `<div class="imgpage st-visual"><img src="${src}" alt="Concrete and visual pages"></div>`; });
-      }
-    } catch (e) { notes.push('Some student pages could not be loaded (' + e.message + ').'); }
-    let tw = '';
-    const which = sel.twl && sel.twx ? 'both' : sel.twl ? 'lesson' : sel.twx ? 'xp' : '';
-    if (which) {
-      const T = teacherParts(which, layout, { warm: !!sel.warm || !(sel.lesson || sel.extra), tw: Object.assign({}, twOpt) });
-      tw = `<style>${scopeCss(T.css, '.twdoc')}\n.twdoc{page:${T.portrait ? 'twport' : 'twland'};font:${T.portrait ? '10.5pt/1.35' : '10pt/1.3'} Lexend,'Segoe UI',sans-serif;color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style><div class="twdoc">${T.body}</div>`;
-    }
-    const head = `${L.title || ''} · ${L.gradeName || L.grade || ''}`;
-    const parts = PPARTS.filter(([k]) => sel[k] && canPart(k)).map(p => p[2]).join(', ');
-    const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${esc(lessonBase())}"><title>${esc(head)} · Print</title>
-<style>${css}</style>
-<style>
-@page{size:A4;margin:0}@page twport{size:A4 portrait;margin:12mm 12mm 14mm}@page twland{size:A4 landscape;margin:10mm 10mm 12mm}
-@font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-400.woff) format('woff');font-weight:400}
-@font-face{font-family:Lexend;src:url(${PLAYER_DIR}fonts/lexend-700.woff) format('woff');font-weight:700}
-.imgpage{width:210mm;height:297mm;break-after:page;page-break-after:always;overflow:hidden}.imgpage img{width:100%;height:100%;object-fit:contain;display:block}
-#pages .page,#xpages .page,#vpages .page,.kpages .page{break-after:page;page-break-after:always}
-.twdoc{break-before:page;page-break-before:always}
-#ppbar{position:sticky;top:0;z-index:9;display:flex;gap:14px;align-items:center;background:#1d1d1d;color:#fff;padding:10px 16px;font:15px Lexend,sans-serif}
-#ppbar button{font:700 17px Lexend,sans-serif;background:#ffd23f;border:0;border-radius:10px;padding:9px 18px;cursor:pointer}
-#ppbar small{color:#ccc}
-@media screen{body{background:#666}#pages .page,#xpages .page,#vpages .page,.kpages .page,.imgpage{margin:14px auto;box-shadow:0 4px 18px rgba(0,0,0,.4);background:#fff}.twdoc{background:#fff;margin:14px auto;padding:12mm;max-width:${which && layout === 'table' ? '297mm' : '210mm'}}}
-@media print{#ppbar{display:none}body{background:#fff}}
-</style></head><body class="${esc(bodyClass)}"><div id="ppbar"><button onclick="print()">${LU('printer').replace('class="lu"', 'class="lu" width="20" height="20" style="vertical-align:-4px;margin-right:6px"')}Print / Save as PDF</button><span><b>${esc(head)}</b> · ${esc(parts)}</span>${notes.length ? '<small>' + esc(notes.join(' ')) + '</small>' : ''}</div>
-${main}${tw}</body></html>`;
-    try { w.document.open(); w.document.write(html); w.document.close(); window.AwsajDocFb && window.AwsajDocFb(w); fitPages(w.document).catch(() => {}); }
-    catch (e) { toast('The print document could not open: ' + e.message); }
   }
   // a PDF prints through a hidden frame (Chrome and Edge print the PDF itself); if that is blocked, it opens in a new tab
   function printFrame(setup, what) {
@@ -966,12 +722,12 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
 
   /* ---------- open / close, where am I ---------- */
   function closeAll() { if (POP) return; tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
-  function toggle(which, atPart = true) {
+  function toggle(which, want) {
     // the new layout (A+, aplus.js) has Contents as a tab of its side deck
     if (which === 'toc' && window.AwsajAplus && window.AwsajAplus.ready) { closeAll(); window.AwsajAplus.activate('contents'); return; }
     const box = which === 'toc' ? tocBox : printBox, open = !box.classList.contains('open');
     closeAll(); if (!open) return;
-    if (which === 'toc') { tocView = null; renderToc(); } else { startNow(atPart && !POP); renderPrint(); }
+    if (which === 'toc') { tocView = null; renderToc(); } else openScreen(want || (POP ? {} : { part: herePart() })).catch(() => toast('Print could not open. Check the connection and try again.'));
     box.classList.add('open'); $(which === 'toc' ? 'navToc' : 'navPrint').classList.add('on');
     const h = box.querySelector('.ntp.here'); if (h) h.scrollIntoView({ block: 'nearest' });
   }
@@ -1016,7 +772,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   const n = nav(); if (n && n.fit) n.fit(); else window.dispatchEvent(new Event('resize'));
 
   // lessons/<slug>/#print (the site's READY popup: 🖨 Print) opens the print checklist
-  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => { toggle('print', false); if (POP) POP.ready(); }, 400);
+  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => { toggle('print', { only: (location.search.match(/[?&]only=(\w+)/) || [])[1] || '' }); if (POP) screenJs().then(POP.ready, POP.ready); }, 400);
   // lessons/<slug>/#extra (the site's Extra Practice link) opens the lesson at its first Extra Practice slide, in the presentation
   if (/(^#|&)extra\b/.test(location.hash)) setTimeout(() => { const n = nav(); if (XP0 >= 0 && n) n.go(XP0, -1); else if (extraUrl) location.replace(extraUrl); }, 300);
   // the Extra Practice page's own problems (extra.html) for the builder's "also add" (regenbtns.js): scoped CSS + pages
@@ -1027,5 +783,5 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
       return { css: '<style>.xpold .imgpage{width:210mm;height:297mm;break-after:page}.xpold .imgpage img{width:100%;height:100%;object-fit:contain}</style>', html: `<div class="xpold">${imgs.map(src => `<div class="imgpage"><img src="${src}" alt=""></div>`).join('')}</div>` }; }
     return null;
   }
-  Object.assign(window.AwsajNav, { loadSheetPages, pdfPages, render: () => { if (printBox.classList.contains('open')) renderPrint(); }, extraPages, extraUrl, toc: TOC, teacherDoc, teacherParts, openCombined, openContents: () => toggle('toc'), openPrint: () => toggle('print'), printPdf, printWords });
+  Object.assign(window.AwsajNav, { loadSheetPages, pdfPages, render: renderPrint, extraPages, extraUrl, toc: TOC, teacherDoc, teacherParts, openContents: () => toggle('toc'), openPrint: want => toggle('print', want), herePart, printPdf, printWords });
 })();

@@ -27,7 +27,7 @@ async function lesson(b, s) {
     over: (t => t.scrollWidth - t.clientWidth)(document.querySelector('.pb-track')), all: AwsajPlayer.slides.length, sec: AwsajShort.keep().map(i => AwsajPlayer.slides[i].dataset.sec).join() }));
   // Next until the slide changes (Next first shows the rest of an answer)
   const next = () => p.evaluate(() => { const c = AwsajPlayer.nav.cur(); for (let i = 0; i < 80 && AwsajPlayer.nav.cur() === c; i++) document.getElementById('next').click(); return AwsajPlayer.nav.cur(); });
-  const tap = async sel => { await p.click(sel); await p.waitForTimeout(250); };
+  const tap = async sel => { await p.click(sel); await p.waitForTimeout(250); const s = await p.$('#gpPop .gp-s'); if (s) { await s.click(); await p.waitForTimeout(250); } };   // Show or Print: Show
   await open('#slides&group=2');
   let x = await st(); const names = x.parts.map(y => y[0]).join();
   ok(x.n === 2 && x.keep.length >= 7 && x.keep.length <= 9 && x.min === 20 && /20 MIN/i.test(x.chip), `${s}: 2 groups = up to 9 slides, 20 minutes (${x.keep.length}, ${x.min}, ${x.chip})`);

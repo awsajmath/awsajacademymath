@@ -1049,19 +1049,18 @@ function maCkBtn(key, items) {
 }
 const maStep = (num, kind, when, what, html) => '<div class="as-step as-' + kind + '"><div class="as-when"><span class="as-num">' + num + "</span>" + maEsc(when) + "</div>" +
   (what ? '<div class="as-what">' + maEsc(what) + "</div>" : "") + '<div class="as-btns">' + (html || '<span class="as-none">coming</span>') + "</div></div>";
-// a lesson row's buttons, in order (Tim, 4 Dec: Sheet, Slides, Print, Group as before, and HW; the warm-up stays inside
-// the lesson: Slides opens on it and Print includes it). [key, label, icon, href(lesson), title, primary]
+// a lesson row's buttons, in order. No Print button (Ana, 28 Dec): PDF, Slides, Group, HW, Extra Practice and Advanced Practice
+// each ask Show or Print (home/grouppop.js), and Print opens the lesson's Print screen over this page. [key, label, icon, href(lesson), title, primary]
 const MA_ROW_BTNS = [
-  ["sheet", "PDF", "play", cl => cl.path + "#sheet", "The student sheet PDF, in the lesson (Tim 16 Dec: green PDF button)"],
-  ["open", "Slides", "play", cl => cl.path + "#slides", "The lesson slides, with pens, tools and teacher notes", true],
-  ["group", "Group", "group", cl => cl.path + "#slides&group", "Group lesson: opens the short lesson for small groups (2 or 3 groups)"],
-  ["print", "Print", "print", cl => cl.path + "#print", "Print: tick the parts you want, then print or save as PDF"],
+  ["sheet", "PDF", "play", cl => cl.path + "#sheet", "The student sheet, to show in the lesson or to print"],
+  ["open", "Slides", "play", cl => cl.path + "#slides", "The lesson slides, to show with pens and tools or to print", true],
+  ["group", "Group", "group", cl => cl.path + "#slides&group", "Group lesson: the short lesson for 2 or 3 groups, to show or to print"],
   // the daily Number Fluency chip (approved mockup number-fluency/phase3-mockups/ideas/5-daily-chip): opens the lesson with the
   // Number Fluency panel on This lesson's mix (?nf=1, lessons/player/numfluency.js); lessons without a level: home/nf_index.json
   ["nf", "Fluency", "zap", cl => cl.path + "?nf=1#slides", "Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)"],
   ["hw", "HW", "sheet", null, "Homework: this lesson's homework paper, in the player"],
-  // Tim 23 Dec: Mastery Practice here; the answer keys are on the Key button in the lesson's PDF view (lessons/player/simplebar.js)
-  ["mastery", "Mastery Practice", "sheet", null, "Mastery Practice: charts, practice front and back, and an exit ticket"]];
+  // Advanced Practice (Mastery Practice until 28 Dec 2026; its files, addresses and data names keep "mastery"); the answer keys are on the Key button in the lesson's PDF view (lessons/player/simplebar.js)
+  ["mastery", "Advanced Practice", "sheet", null, "Advanced Practice: advanced independent practice. For students who are ready to work alone."]];
 // HW: the lesson's homework paper (home/hw_index.json, built from lessons/papers/*/parts.json), in the paper player;
 // "coming" for a lesson without one
 // support lessons (Tim 15 Dec): one lesson per lower grade, down to PK, for each lesson (the L8 curriculum map ladders,
@@ -1074,7 +1073,7 @@ let MA_SUP = null;
 function maSup() { if (!MA_SUP) MA_SUP = fetch("home/support_chains.json").then(r => (r.ok ? r.json() : {})).catch(() => ({})); return MA_SUP; }
 const MA_SUP_COL = { PK: ["#F2C8A0", "#1A1614"], K: ["#F6C96A", "#1A1614"], G1: ["#E86A5C", "#1A1614"], G2: ["#9AB88B", "#0F1C10"], G3: ["#7A9AC2", "#1A1614"], G4: ["#C291B8", "#1A1614"] };
 const MA_SUP_NM = { PK: "PK4", K: "Kindergarten", G1: "Grade 1", G2: "Grade 2", G3: "Grade 3", G4: "Grade 4" };
-// a mixed review day (lessons/_kit/review_days.py) has no homework, Extra Practice or Mastery Practice: no "coming" buttons on its row
+// a mixed review day (lessons/_kit/review_days.py) has no homework, Extra Practice or Advanced Practice: no "coming" buttons on its row
 const maMixed = path => /-mixed-review-\d+\/?$/.test(String(path));
 let MA_HW = null;
 function maHw() { if (!MA_HW) MA_HW = fetch("home/hw_index.json").then(r => (r.ok ? r.json() : {})).then(d => d.hw || {}).catch(() => ({})); return MA_HW; }
@@ -1084,7 +1083,7 @@ function MaHwBtn({ path }) {
   if (maMixed(path)) return null;
   if (!src) return React.createElement("span", { className: "ll-b ll-off", "data-hw-lesson": path, "aria-disabled": "true", title: src === undefined ? "Checking for homework" : "Homework: coming" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "HW", src === undefined ? null : React.createElement("small", { className: "ll-soon" }, " · coming"));
   // Tim 15 Dec: HW opens the printable paper (Print or Save as PDF), not the player
-  return React.createElement("a", { className: "ll-b", href: "lessons/paper/?src=" + encodeURIComponent(src) + "&print=sheet.html", target: "_blank", rel: "noreferrer", "data-hw-lesson": path, title: "Homework: this lesson's homework paper, ready to print or save as PDF" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "HW");
+  return React.createElement("a", { className: "ll-b", href: "lessons/paper/?src=" + encodeURIComponent(src) + "&print=sheet.html", target: "_blank", rel: "noreferrer", "data-hw-lesson": path, title: "Homework: this lesson's homework paper, to show or to print" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "HW");
 }
 // Extra Practice (S03 A, Tim 23 Dec): opens the lesson at its first Extra Practice slide (lessons/<slug>/#extra,
 // lessons/player/nav.js). home/xp_index.json lists the lessons that have it, made from the lesson folders by
@@ -1115,9 +1114,9 @@ function MaXpBtn({ path, short }) {
   React.useEffect(() => { let ok = true; maXpHas(path).then(x => { if (ok) setOn(!!x); }); return () => { ok = false; }; }, [path]);
   if (maMixed(path)) return null;
   if (!on) return React.createElement("span", { className: "ll-b ll-off", "data-xp-lesson": path, "aria-disabled": "true", title: on === undefined ? "Checking for Extra Practice" : "Extra Practice: coming" }, React.createElement(MaIc, { n: "sheet", s: 18 }), "Extra Practice", on === undefined ? null : React.createElement("small", { className: "ll-soon" }, " · coming"));
-  return React.createElement("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "#extra", target: "_blank", rel: "noreferrer", "data-xp-lesson": path, title: "Extra Practice: opens the lesson at its Extra Practice slides (for early finishers or another day)" }, React.createElement(MaIc, { n: "sheet", s: 18 }), short ? "Extra" : "Extra Practice");
+  return React.createElement("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "#extra", target: "_blank", rel: "noreferrer", "data-xp-lesson": path, title: "Extra Practice: more problems like today's. For students who need more practice." }, React.createElement(MaIc, { n: "sheet", s: 18 }), short ? "Extra" : "Extra Practice");
 }
-// Mastery Practice (Tim, 23 Dec): opens the lesson at its Mastery Practice part (lessons/<slug>/#mastery, lessons/player/nav.js).
+// Advanced Practice (Tim, 23 Dec, as Mastery Practice): opens the lesson at that part (lessons/<slug>/#mastery, lessons/player/nav.js).
 // lessons/mastery/list.json lists the lessons that have it (lessons/_kit/mastery/build.py); "coming" for the rest
 let MA_MS = null;
 function maMs() { if (!MA_MS) MA_MS = fetch("lessons/mastery/list.json").then(r => (r.ok ? r.json() : [])).then(d => new Set(d)).catch(() => new Set()); return MA_MS; }
@@ -1125,8 +1124,8 @@ function MaMsBtn({ path, short }) {
   const h = React.createElement, sl = String(path).replace(/\/$/, "").split("/").pop(), [on, setOn] = React.useState(false);
   React.useEffect(() => { let ok = true; maMs().then(x => { if (ok) setOn(x.has(sl)); }); return () => { ok = false; }; }, [sl]);
   if (maMixed(path)) return null;
-  if (!on) return h("span", { className: "ll-b ll-off", "data-mastery-lesson": path, "aria-disabled": "true", title: "Mastery Practice: coming" }, h(MaIc, { n: "sheet", s: 18 }), "Mastery", h("small", { className: "ll-soon keep" }, " · coming"));
-  return h("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "#mastery", target: "_blank", rel: "noreferrer", "data-mastery-lesson": path, title: "Mastery Practice: charts, practice front and back, and an exit ticket" }, h(MaIc, { n: "sheet", s: 18 }), short ? "Mastery" : "Mastery Practice");
+  if (!on) return h("span", { className: "ll-b ll-off", "data-mastery-lesson": path, "aria-disabled": "true", title: "Advanced Practice: coming" }, h(MaIc, { n: "sheet", s: 18 }), "Advanced", h("small", { className: "ll-soon keep" }, " · coming"));
+  return h("a", { className: "ll-b", href: String(path).replace(/\/?$/, "/") + "#mastery", target: "_blank", rel: "noreferrer", "data-mastery-lesson": path, title: "Advanced Practice: advanced independent practice. For students who are ready to work alone." }, h(MaIc, { n: "sheet", s: 18 }), short ? "Advanced" : "Advanced Practice");
 }
 // ---- the at-a-glance pop-up (Tim, 5 Dec, SPED_ELL_DECISIONS "Interactive at-a-glance strips"): what a square, unit bar,
 // other lesson box or assessment marker stands for. Opens on a tap or click only (no hover), one at a time (any other pop-up
@@ -1232,7 +1231,7 @@ function MaMoreRes({ gid, st, chain, sl, onClose }) {
         h("div", { "data-ws-lists": 1, ref: el => el && window.AwsajWs && window.AwsajWs.wire(el), dangerouslySetInnerHTML: { __html: window.AwsajWs ? window.AwsajWs.lists(ws, WSD.s, { grid: 1, slug: sl }) : "" } })) : null) : null);
 }
 // ---- THE lesson row (Tim 16 Dec: "these lesson rows should be standardized across the whole site"): every lesson row on
-// the site is this one. Title + meta, then PDF, Slides, Print, Group, HW, Extra Practice, More resources (the big panel
+// the site is this one. Title + meta, then PDF, Slides, Group, HW, Extra Practice, More resources (the big panel
 // under the row) and the support chips (each opens that support lesson's own row in a pop-up). The Intervention pathway
 // draws the same markup in plain JS (lessons/intervention/pathway.js row()); keep the two in step.
 //   gid: the grade the row is shown in; st: {n: title, g, b, s, f, c} (as the pacing steps); cl: the built lesson
@@ -1245,7 +1244,7 @@ function useMaSup() {
   return s;
 }
 // a lesson's buttons, in order (only: the keys to keep). A lesson with Assign (lessons/student/assign.js) has the lesson's own
-// short names, Extra and Mastery, so the new button fits on the line
+// short names, Extra and Advanced, so the new button fits on the line
 const maAsgOn = cl => !!(window.AwsajAssign && window.AwsajAssign.on(maSlugOf(cl)));
 function maRowBtns(cl, only) {
   const h = React.createElement, short = maAsgOn(cl);
@@ -1255,13 +1254,13 @@ function maRowBtns(cl, only) {
     : h("a", { key: k, className: "ll-b" + (pri ? " pri" : "") + (k === "sheet" ? " ll-pdf" : k === "group" ? " ll-grp" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
 }
 // the standard lesson row's buttons in three labeled groups (Tim, 19 Dec, mockup 07 B): TEACH (PDF, Slides, Group, Fluency) ·
-// PRACTICE (Print, HW, Extra Practice, Mastery Practice) · HELP (More resources, the support lessons). Every button stays.
+// PRACTICE (HW, Extra Practice, Advanced Practice) · HELP (More resources, the support lessons). Every button stays.
 // Tim, 25 Dec: Group (the short lesson for small groups) sits beside Slides; the row has no standard, so the title gets the room
 // (the standard is on the lesson's slides and papers: lessons/player/standard.js).
 function maRowGroups(cl, more, chips) {
   const h = React.createElement, G = (k, label, kids) => h("span", { key: k, className: "ll-g ll-g-" + k, role: "group", "aria-label": label },
     h("small", { className: "ll-gl", "aria-hidden": "true" }, label.toUpperCase()), h("span", { className: "ll-gb" }, ...kids.filter(Boolean)));
-  return [G("teach", "Teach", maRowBtns(cl, ["sheet", "open", "group", "nf"])), G("practice", "Practice", maRowBtns(cl, ["print", "hw", "mastery"]).concat(maAsgOn(cl) ? [h("button", { key: "asg", type: "button", className: "ll-b ll-asg", "data-assign-lesson": cl.path, title: "Assign: tick the parts, then send them to Seesaw or Google Classroom" }, "Assign")] : [])),
+  return [G("teach", "Teach", maRowBtns(cl, ["sheet", "open", "group", "nf"])), G("practice", "Practice", maRowBtns(cl, ["hw", "mastery"]).concat(maAsgOn(cl) ? [h("button", { key: "asg", type: "button", className: "ll-b ll-asg", "data-assign-lesson": cl.path, title: "Assign: tick the parts, then send them to Seesaw or Google Classroom" }, "Assign")] : [])),
     G("help", "Help", [more, chips])];
 }
 // one More resources panel open at a time, site wide

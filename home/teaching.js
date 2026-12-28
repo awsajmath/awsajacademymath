@@ -761,7 +761,7 @@
             return h("div", { key: q.key, className: "mt-dl" }, h("span", { className: "mono", "data-mt-lline": 1 }, lessonAt(q, big.d)),
               h("button", Object.assign({ type: "button", className: "mt-tt" }, P.at({ id: "l:" + q.key, q: q })), q.x.title),
               m ? h("span", { className: "mt-tag " + (m[0] === "t" ? "taught" : "skipped") }, m[0] === "t" ? "✓ Taught" : "Skipped") : null,
-              h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group", "print"]) : null),
+              h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open", "group"]) : null),
               h("div", { className: "mt-tsr" }, h(TS, { g: g, k: q.key }), h("small", null, "Press Taught after the lesson."))); })
             : big.test ? testTile(big) : h("div", { className: "mt-dl", "data-mt-free": 1 }, h("span", { className: "mono" }, "Catch-up day"), h("p", { className: "mt-fine" }, freeWords(v, big.d)), nextL(big.d)),
             testsOn(big.d).some(function (x) { return big.items.length || !big.test || x.key !== big.test.key; }) ? h("div", { className: "mt-dtests" }, testsOn(big.d).filter(function (x) { return big.items.length || !big.test || x.key !== big.test.key; }).map(aChip)) : null)),
