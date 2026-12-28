@@ -5,21 +5,51 @@
   15542,
   "5c2d60e6cb"
  ],
+ "Draw lines. Can each child have an apple?": [
+  "ارسم خطوطا. هل يمكن أن يأخذ كل طفل تفاحة؟",
+  15542,
+  10333,
+  "4d3e612497"
+ ],
  "4 children get in a car. The car has 5 seats. Draw lines. Can each child sit?": [
   "يركب 4 أطفال السيارة. في السيارة 5 مقاعد. ارسم خطوطا. هل يمكن أن يجلس كل طفل؟",
-  15542,
+  25875,
   19251,
   "34e84038e0"
  ],
+ "Draw lines. Can each bear have a cookie?": [
+  "ارسم خطوطا. هل يمكن أن يأخذ كل دب قطعة بسكويت؟",
+  45126,
+  12241,
+  "c7564af238"
+ ],
  "Draw cookies. Each bear gets 1. Some cookies are left over.": [
   "ارسم قطع بسكويت. يأخذ كل دب قطعة واحدة. تبقى بعض القطع.",
-  34793,
+  57367,
   13463,
   "22f3ba3757"
  ],
+ "Draw lines. Can each child have a ball?": [
+  "ارسم خطوطا. هل يمكن أن يأخذ كل طفل كرة؟",
+  70830,
+  9445,
+  "83daa521c9"
+ ],
+ "Draw lines. Can each frog have a cookie?": [
+  "ارسم خطوطا. هل يمكن أن يأخذ كل ضفدع قطعة بسكويت؟",
+  80275,
+  13300,
+  "71cc86659f"
+ ],
+ "Draw lines. Can each child have a cookie?": [
+  "ارسم خطوطا. هل يمكن أن يأخذ كل طفل قطعة بسكويت؟",
+  93575,
+  12681,
+  "2515519730"
+ ],
  "5 children get on a small bus. The bus has 6 seats. Draw lines. Can each child sit?": [
   "يركب 5 أطفال حافلة صغيرة. في الحافلة 6 مقاعد. ارسم خطوطا. هل يمكن أن يجلس كل طفل؟",
-  48256,
+  106256,
   21051,
   "d599456749"
  ]

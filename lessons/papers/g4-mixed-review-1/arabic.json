@@ -1,0 +1,20 @@
+{
+ "A garden is 14 m long and 6 m wide. How long is the fence all the way around it?": [
+  "طول الحديقة 14 مترا وعرضها 6 أمتار. كم مترا طول السياج حول الحديقة كلها؟",
+  0,
+  22609,
+  "f08b6aea8c"
+ ],
+ "A stadium has 4 stands. Each stand has 1,238 seats. How many seats are there?": [
+  "في الملعب 4 مدرجات. في كل مدرج 1,238 مقعدا. كم عدد المقاعد كلها؟",
+  22609,
+  23915,
+  "dbabb1af95"
+ ],
+ "A stadium has 46,052 seats. 28,736 seats are full. How many seats are empty?": [
+  "في الملعب 46,052 من المقاعد. منها 28,736 مقعدا ممتلئا. كم مقعدا فارغا؟",
+  46524,
+  39541,
+  "993d7616a3"
+ ]
+}

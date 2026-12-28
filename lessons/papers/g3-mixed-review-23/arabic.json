@@ -1,0 +1,14 @@
+{
+ "There are 72 tiles. We put 9 tiles in each row. How many rows are there?": [
+  "هناك 72 بلاطة. نضع 9 بلاطات في كل صف. كم عدد الصفوف؟",
+  0,
+  14091,
+  "001e478556"
+ ],
+ "A rectangle has an area of 18 square units. It has 3 equal rows. How many squares are in each row?": [
+  "مساحة المستطيل 18 وحدة مربعة. في المستطيل 3 صفوف متساوية. كم مربعا في كل صف؟",
+  14091,
+  22678,
+  "010f378a42"
+ ]
+}

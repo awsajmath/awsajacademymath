@@ -5,9 +5,15 @@
   38695,
   "4643e90e5b"
  ],
+ "Class 3A saves QR 24 and 17 dh. Class 3B saves QR 27 and 41 dh. Which class saves more?": [
+  "يوفر الصف 3A 24 ريالا و17 درهما. يوفر الصف 3B 27 ريالا و41 درهما. أي صف يوفر أكثر؟",
+  38695,
+  38330,
+  "ef52bee0fa"
+ ],
  "Noor has only 50 dh coins. Find all 3 amounts Noor could have.": [
   "لدى نور قطع نقود من فئة 50 درهما فقط. أي المبالغ يمكن أن تكون لدى نور؟ أوجد كل المبالغ الـ 3.",
-  38695,
+  77025,
   27880,
   "0b314d09e1"
  ]

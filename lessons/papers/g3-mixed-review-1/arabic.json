@@ -1,0 +1,26 @@
+{
+ "There are 6 bags. Each bag has 3 apples. How many apples are there?": [
+  "لدينا 6 أكياس. في كل كيس 3 تفاحات. كم عدد التفاحات كلها؟",
+  0,
+  13961,
+  "1b5cb7b45b"
+ ],
+ "A library has 613 books. Students take 245 books home. How many books are left?": [
+  "في المكتبة 613 كتابا. يأخذ الطلاب 245 كتابا إلى البيت. كم كتابا بقي؟",
+  13961,
+  27426,
+  "038fd12185"
+ ],
+ "There are 4 boxes. Each box has 8 pencils. How many pencils are there?": [
+  "هناك 4 علب. في كل علبة 8 أقلام رصاص. كم عدد أقلام الرصاص كلها؟",
+  41387,
+  19030,
+  "0436ec9538"
+ ],
+ "A rug is 9 m long and 4 m wide. How far is it all the way around the rug?": [
+  "طول السجادة 9 أمتار وعرضها 4 أمتار. كم مترا المسافة حول السجادة كلها؟",
+  60417,
+  20567,
+  "28386228ba"
+ ]
+}

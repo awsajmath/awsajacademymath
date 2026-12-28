@@ -1,0 +1,20 @@
+{
+ "There are 6 red cars and 7 blue cars. How many cars are there in all?": [
+  "هناك 6 سيارات حمراء و7 سيارات زرقاء. كم عدد السيارات كلها؟",
+  0,
+  16698,
+  "b629760aa9"
+ ],
+ "How many more children like cats than dogs?": [
+  "بكم يزيد عدد الأطفال الذين يحبون القطط على عدد الأطفال الذين يحبون الكلاب؟",
+  16698,
+  22543,
+  "0a27a82ab6"
+ ],
+ "There are 16 pets. 7 are cats. The rest are birds. How many are birds?": [
+  "هناك 16 حيوانا أليفا. 7 منها قطط. الباقي طيور. كم عدد الطيور؟",
+  39241,
+  15757,
+  "e306bcdd21"
+ ]
+}

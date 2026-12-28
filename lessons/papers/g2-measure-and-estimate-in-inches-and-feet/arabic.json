@@ -1,21 +1,21 @@
 {
- "A ruler is 1 foot long. How many inches is 1 foot?": [
-  "طول المسطرة قدم واحدة. كم بوصة في القدم الواحدة؟",
+ "The ribbon does not start at 0. Count the inches.": [
+  "لا يبدأ الشريط من 0. عدّ البوصات.",
   0,
-  11949,
-  "dc1155ee9c"
+  8454,
+  "8939387016"
  ],
  "About how long is a classroom door? Circle 1.": [
   "قدّر طول باب الصف. ضع دائرة حول إجابة واحدة.",
-  11949,
+  8454,
   10416,
   "d73c3986f2"
  ],
- "The ribbon does not start at 0. Count the inches.": [
-  "لا يبدأ الشريط من 0. عدّ البوصات.",
-  22365,
-  8454,
-  "8939387016"
+ "A ruler is 1 foot long. How many inches is 1 foot?": [
+  "طول المسطرة قدم واحدة. كم بوصة في القدم الواحدة؟",
+  18870,
+  11949,
+  "dc1155ee9c"
  ],
  "The spoon does not start at 0. Count the inches.": [
   "لا تبدأ الملعقة من 0. عدّ البوصات.",

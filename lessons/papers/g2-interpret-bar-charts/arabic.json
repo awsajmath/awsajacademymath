@@ -1,7 +1,49 @@
 {
+ "Check the scale. How many more children come by car than by bus?": [
+  "انظر إلى التدريج. بكم يزيد عدد الأطفال الذين يأتون بالسيارة على عدد الأطفال الذين يأتون بالحافلة؟",
+  0,
+  27779,
+  "14502d7314"
+ ],
+ "Find how many more children came on Wednesday than Tuesday.": [
+  "بكم يزيد عدد الأطفال الذين أتوا يوم الأربعاء على عدد الأطفال الذين أتوا يوم الثلاثاء؟",
+  27779,
+  24415,
+  "d577f353c3"
+ ],
+ "The scale goes up in 2s. Find how many children chose running.": [
+  "تزيد الأعداد على التدريج بمقدار 2 في كل مرة. كم طفلا اختار الجري؟",
+  52194,
+  18351,
+  "76773a19d6"
+ ],
+ "The scale goes up in 2s. Find how many books Omar read.": [
+  "تزيد الأعداد على التدريج بمقدار 2 في كل مرة. كم كتابا قرأ عمر؟",
+  70545,
+  18922,
+  "fb9e1f374b"
+ ],
+ "Find how many more children have a cat than a fish.": [
+  "بكم يزيد عدد الأطفال الذين لديهم قطة على عدد الأطفال الذين لديهم سمكة؟",
+  89467,
+  22102,
+  "90b9d0a9d8"
+ ],
+ "Find how many more points Saad got than Talal.": [
+  "بكم نقطة تزيد نقاط سعد على نقاط طلال؟",
+  111569,
+  11667,
+  "a2176eae9e"
+ ],
+ "Find how many more books Sara read than Mona.": [
+  "بكم كتابا يزيد ما قرأته سارة على ما قرأته منى؟",
+  123236,
+  14639,
+  "9dd05914b3"
+ ],
  "Which 2 children have 12 points in all? Find 2 pairs.": [
   "أي طفلين لديهما في المجموع 12 نقطة؟ أوجد زوجين.",
-  0,
+  137875,
   14927,
   "c702c4bf91"
  ]

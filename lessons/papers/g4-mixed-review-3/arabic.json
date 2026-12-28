@@ -1,0 +1,26 @@
+{
+ "Mona has 11 6 liters of juice. She drinks 4 6 of a liter. How much juice is left?": [
+  "لدى منى 11/6 لتر من العصير. تشرب منى 4/6 لتر. كم لترا من العصير بقي؟",
+  0,
+  22023,
+  "bdd2d82275"
+ ],
+ "A wall is 15 m long and 4 m high. Huda paints all of it. How many square meters does she paint?": [
+  "طول الجدار 15 مترا وارتفاعه 4 أمتار. تدهن هدى الجدار كله. كم مترا مربعا تدهن هدى؟",
+  22023,
+  23836,
+  "1493c80bff"
+ ],
+ "A farm packs 7,476 dates equally into 6 boxes. How many dates are in each box?": [
+  "تضع المزرعة 7,476 تمرة في 6 علب بالتساوي. كم تمرة في كل علبة؟",
+  45859,
+  26238,
+  "4345def921"
+ ],
+ "Ali jumps 3 . 4 m. Omar jumps 3 . 28 m. Who jumps farther?": [
+  "يقفز علي 3.4 متر. يقفز عمر 3.28 متر. من يقفز أبعد؟",
+  72097,
+  23748,
+  "e587961eee"
+ ]
+}

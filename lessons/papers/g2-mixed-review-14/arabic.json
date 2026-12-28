@@ -1,0 +1,20 @@
+{
+ "Each pack has 50 cards. How many cards are there?": [
+  "في كل علبة 50 بطاقة. كم عدد البطاقات؟",
+  0,
+  10129,
+  "2766b557db"
+ ],
+ "Today is May 5. What is the date in 1 week?": [
+  "اليوم هو 5 مايو. ما التاريخ بعد أسبوع واحد؟",
+  10129,
+  11526,
+  "a30767bef6"
+ ],
+ "There are 15 counters. Ring groups of 3. How many groups are there?": [
+  "هناك 15 قرصا. ضع دائرة حول كل 3 أقراص. كم عدد المجموعات؟",
+  21655,
+  16049,
+  "8282f36ca9"
+ ]
+}

@@ -1,13 +1,61 @@
 {
+ "How many children had school lunch on Tuesday?": [
+  "كم طفلا أكل غداء المدرسة يوم الثلاثاء؟",
+  0,
+  11357,
+  "0d0223fd22"
+ ],
+ "How many more children had school lunch than home lunch on Tuesday?": [
+  "بكم يزيد عدد الأطفال الذين أكلوا غداء المدرسة على عدد الأطفال الذين أكلوا غداء من البيت يوم الثلاثاء؟",
+  11357,
+  29956,
+  "bc87c7d878"
+ ],
+ "How many children visited the museum in February?": [
+  "كم طفلا زار المتحف في شهر فبراير؟",
+  41313,
+  9851,
+  "c8920e4335"
+ ],
+ "Find the difference between adults and children in March.": [
+  "أوجد الفرق بين عدد الكبار وعدد الأطفال في شهر مارس.",
+  51164,
+  14963,
+  "19535d15ab"
+ ],
+ "On which day did the most children have home lunch?": [
+  "في أي يوم كان عدد الأطفال الذين أكلوا غداء من البيت هو الأكبر؟",
+  66127,
+  18915,
+  "f8e6f55ef9"
+ ],
+ "How many more Grade 4 than Grade 5 students chose swimming?": [
+  "بكم يزيد عدد طلاب الصف الرابع الذين اختاروا السباحة على عدد طلاب الصف الخامس الذين اختاروا السباحة؟",
+  85042,
+  28932,
+  "ed399a5122"
+ ],
+ "Which sport did the most Grade 5 students choose? Circle one.": [
+  "ما الرياضة التي اختارها أكبر عدد من طلاب الصف الخامس؟ ضع دائرة حول إجابة واحدة.",
+  113974,
+  21474,
+  "4d14568939"
+ ],
  "Which sport has a difference of 3 between the grades? Circle one.": [
   "في أي رياضة يساوي الفرق بين الصفين 3؟ ضع دائرة حول إجابة واحدة.",
-  0,
+  135448,
   17263,
   "4057e8f6a0"
  ],
+ "Find the difference between adults and children in April.": [
+  "أوجد الفرق بين عدد الكبار وعدد الأطفال في شهر أبريل.",
+  152711,
+  14929,
+  "c77f1fbd30"
+ ],
  "In which months is the difference between adults and children 200? Find all 3.": [
   "في أي أشهر يكون الفرق بين عدد الكبار وعدد الأطفال 200؟ أوجد كل الأشهر الـ 3.",
-  17263,
+  167640,
   22621,
   "e5c0d01650"
  ]

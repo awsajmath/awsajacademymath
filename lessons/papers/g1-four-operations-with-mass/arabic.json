@@ -5,34 +5,52 @@
   17795,
   "fa852f8d3e"
  ],
+ "The rice is 80 kg. The dates are 20 kg. How much heavier is the rice?": [
+  "كتلة الأرز 80 كيلوغراما. كتلة التمر 20 كيلوغراما. بكم كيلوغراما تزيد كتلة الأرز على كتلة التمر؟",
+  17795,
+  27282,
+  "e3eb2f77a8"
+ ],
  "Noor has 64 g of dates. She eats 23 g. How many grams are left? Use the column method.": [
   "لدى نور 64 غراما من التمر. تأكل 23 غراما. كم غراما بقي؟ استخدم طريقة الأعمدة.",
-  17795,
+  45077,
   24148,
   "97b2d6642c"
  ],
+ "Rice: 45 kg. Dates: 32 kg. Find the total mass.": [
+  "كتلة الأرز 45 كيلوغراما. كتلة التمر 32 كيلوغراما. أوجد الكتلة كلها.",
+  69225,
+  24715,
+  "8c107dcb01"
+ ],
  "There are 5 bags. Each bag is 2 kg. Find the total mass.": [
   "هناك 5 أكياس. كتلة كل كيس كيلوغرامان. أوجد الكتلة كلها.",
-  41943,
+  93940,
   13789,
   "4f12505d80"
  ],
+ "A 35 g cube is cut into 5 equal parts. Find the mass of 1 part.": [
+  "كتلة المكعب 35 غراما. نقطع المكعب إلى 5 أجزاء متساوية. أوجد كتلة الجزء الواحد.",
+  107729,
+  24298,
+  "8c16baf53d"
+ ],
  "A bag is 12 kg. A second bag is 5 kg heavier. What is the mass of the second bag? Circle it.": [
   "كتلة الكيس الأول 12 كيلوغراما. الكيس الثاني أثقل من الأول بـ 5 كيلوغرامات. ما كتلة الكيس الثاني؟ ضع دائرة حولها.",
-  55732,
+  132027,
   30146,
   "e4bfdca113"
  ],
+ "A 40 g bar is cut into 4 equal parts. Find the mass of 1 part.": [
+  "كتلة اللوح 40 غراما. نقطع اللوح إلى 4 أجزاء متساوية. أوجد كتلة الجزء الواحد.",
+  162173,
+  20922,
+  "b307c6aaab"
+ ],
  "Noor has 46 g of dates. She eats 14 g. How many grams are left? Use the column method.": [
   "لدى نور 46 غراما من التمر. تأكل 14 غراما. كم غراما بقي؟ استخدم طريقة الأعمدة.",
-  85878,
+  183095,
   24004,
   "5d781168d8"
- ],
- "Bag A is 6 kg heavier than B. The total is less than 20 kg. Find 2 ways.": [
-  "الكيس A أثقل من الكيس B بـ 6 كيلوغرامات. مجموع كتلة الكيسين أقل من 20 كيلوغراما. أوجد طريقتين.",
-  109882,
-  28311,
-  "b9fe1c8e24"
  ]
 }

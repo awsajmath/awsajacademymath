@@ -5,15 +5,27 @@
   25218,
   "57de24c2a4"
  ],
+ "4 children share 22 dates equally. 1. How many dates does each child get? 2. Between which 2 whole numbers is the answer?": [
+  "يتقاسم 4 أطفال 22 تمرة بالتساوي. السؤال الأول: كم تمرة يأخذ كل طفل؟ السؤال الثاني: بين أي عددين كاملين تقع الإجابة؟",
+  25218,
+  38548,
+  "5ab32bc74c"
+ ],
+ "5 children share 12 cakes equally. 1. How many cakes does each child get? 2. Between which 2 whole numbers is the answer?": [
+  "يتقاسم 5 أطفال 12 كعكة بالتساوي. السؤال الأول: كم كعكة يأخذ كل طفل؟ السؤال الثاني: بين أي عددين كاملين تقع الإجابة؟",
+  63766,
+  36120,
+  "b98fd3e040"
+ ],
  "Children share cakes equally. Each child gets more than 2 cakes and less than 3 cakes. Find 3 ways.": [
   "يتقاسم الأطفال كعكات بالتساوي. يأخذ كل طفل أكثر من كعكتين وأقل من 3 كعكات. أوجد 3 طرق.",
-  25218,
+  99886,
   26004,
   "42b84cbb94"
  ],
  "4 friends share 3 pizzas. 5 friends share 4 pizzas. Who gets more pizza each? Explain.": [
   "يتقاسم 4 أصدقاء 3 فطائر بيتزا كاملة بالتساوي. يتقاسم 5 أصدقاء آخرون 4 فطائر بيتزا كاملة بالتساوي. في أي مجموعة يأخذ كل صديق بيتزا أكثر؟ اشرح.",
-  51222,
+  125890,
   48178,
   "892ded7a0a"
  ]

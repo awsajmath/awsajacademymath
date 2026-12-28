@@ -1,67 +1,67 @@
 {
- "Sara has QR 20. She buys 3 bags of 5 dates. Each bag costs QR 4. 1. She eats 2 dates. Find how many dates are left. 2. Find how much money is left.": [
-  "لدى سارة 20 ريالا. تشتري 3 أكياس. في كل كيس 5 تمرات. ثمن كل كيس 4 ريالات. السؤال الأول: تأكل سارة تمرتين. كم تمرة بقيت؟ السؤال الثاني: كم ريالا بقي؟",
+ "Sara has 3 bags of 5 dates. She eats 2 dates. How many are left? Does it make sense?": [
+  "لدى سارة 3 أكياس. في كل كيس 5 تمرات. تأكل سارة تمرتين. كم تمرة بقيت؟ هل الجواب معقول؟",
   0,
-  38558,
-  "99b367f7b4"
+  21572,
+  "62948fc576"
  ],
  "There are 4 rows of 6 chairs. 5 chairs are empty. Find how many chairs have a student.": [
   "هناك 4 صفوف. في كل صف 6 كراسي. 5 كراسي فارغة. كم كرسيا يجلس عليه طالب؟",
-  38558,
+  21572,
   17905,
   "345b124933"
  ],
  "18 students go on a trip. 3 more come. 3 sit in each car. Find how many cars.": [
   "يذهب 18 طالبا في رحلة. يأتي 3 طلاب آخرون. يجلس 3 طلاب في كل سيارة. كم سيارة نحتاج؟",
-  56463,
+  39477,
   23723,
   "9ef52dd51c"
  ],
  "Omar has QR 50. He buys 2 books at QR 15 each. Find the money left.": [
   "لدى عمر 50 ريالا. يشتري عمر كتابين. ثمن كل كتاب 15 ريالا. كم ريالا بقي؟",
-  80186,
+  63200,
   17795,
   "621e427b71"
  ],
  "5 bags of 4 oranges. 6 are eaten. Find how many are left.": [
   "هناك 5 أكياس. في كل كيس 4 برتقالات. أكلنا 6 برتقالات. كم برتقالة بقيت؟",
-  97981,
+  80995,
   18621,
   "360ffdf93d"
  ],
  "Noor has QR 40. She buys 3 toys at QR 8 each. Find the money left.": [
   "لدى نور 40 ريالا. تشتري 3 ألعاب. ثمن كل لعبة 8 ريالات. كم ريالا بقي؟",
-  116602,
+  99616,
   18258,
   "a4d94dedb4"
  ],
  "Noor has QR 40. Toys are QR 6 each. She must keep more than QR 10. How many can she buy? Find all.": [
   "لدى نور 40 ريالا. ثمن كل لعبة 6 ريالات. يجب أن يبقى لديها أكثر من 10 ريالات. كم لعبة يمكن أن تشتري؟ أوجد كل الإجابات.",
-  134860,
+  117874,
   30367,
   "7d294ee48e"
  ],
  "Maryam has QR 80. She buys 2 caps at QR 25 each. Find the money left.": [
   "لدى مريم 80 ريالا. تشتري مريم قبعتين. ثمن كل قبعة 25 ريالا. كم ريالا بقي؟",
-  165227,
+  148241,
   20288,
   "7bf07a5008"
  ],
  "16 boys and 12 girls make teams of 4. Find how many teams there are.": [
   "يكوّن 16 ولدا و12 بنتا فرقا. في كل فريق 4 أطفال. كم فريقا هناك؟",
-  185515,
+  168529,
   19971,
   "869821ef44"
  ],
  "Mona puts 27 books equally on 3 shelves. Then Mona adds 2 books to each shelf. Find the books on each shelf.": [
   "تضع منى 27 كتابا بالتساوي على 3 رفوف. ثم تضيف منى كتابين إلى كل رف. كم كتابا على كل رف؟",
-  205486,
+  188500,
   24598,
   "3bf3aeb05e"
  ],
  "All the bags have the same number of dates. Ali eats some dates. 17 dates are left. Find 2 ways.": [
   "في كل الأكياس العدد نفسه من التمرات. يأكل علي بعض التمرات. تبقى 17 تمرة. أوجد طريقتين.",
-  230084,
+  213098,
   21790,
   "34e3adf9a0"
  ]

@@ -53,17 +53,17 @@
   12311,
   "d5c5dfc959"
  ],
- "For every 4 cups of oats, there are 3 cups of milk. How many cups of oats for 15 cups of milk?": [
-  "لكل 4 أكواب من الشوفان هناك 3 أكواب من الحليب. كم كوبا من الشوفان لـ 15 كوبا من الحليب؟",
-  156192,
-  28143,
-  "f27f44def8"
- ],
  "For every 3 apples, there are 5 oranges. How many oranges for 9 apples?": [
   "لكل 3 تفاحات هناك 5 برتقالات. كم برتقالة لـ 9 تفاحات؟",
-  184335,
+  156192,
   16011,
   "6ca3fdb730"
+ ],
+ "For every 4 cups of oats, there are 3 cups of milk. How many cups of oats for 15 cups of milk?": [
+  "لكل 4 أكواب من الشوفان هناك 3 أكواب من الحليب. كم كوبا من الشوفان لـ 15 كوبا من الحليب؟",
+  172203,
+  28143,
+  "f27f44def8"
  ],
  "For every 3 cats, there are 8 dogs. How many dogs for 21 cats?": [
   "لكل 3 قطط هناك 8 كلاب. كم كلبا لـ 21 قطة؟",

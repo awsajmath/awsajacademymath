@@ -1,0 +1,14 @@
+{
+ "There are 7 cats and 8 dogs. How many animals are there in all?": [
+  "هناك 7 قطط و8 كلاب. كم عدد الحيوانات كلها؟",
+  0,
+  11737,
+  "e06576412a"
+ ],
+ "There are 13 cars. 4 cars are red. The rest are blue. How many cars are blue?": [
+  "هناك 13 سيارة. 4 سيارات لونها أحمر. باقي السيارات لونها أزرق. كم سيارة لونها أزرق؟",
+  11737,
+  23341,
+  "f56b880b69"
+ ]
+}

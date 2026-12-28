@@ -1,0 +1,20 @@
+{
+ "A shop has 52 pens. It sells 24 pens. Then it gets 30 more. How many pens does it have now?": [
+  "في المتجر 52 قلما. يبيع المتجر 24 قلما. ثم يصل إليه 30 قلما آخر. كم قلما في المتجر الآن؟",
+  0,
+  31165,
+  "0fe02e5587"
+ ],
+ "A shop has 860 eggs. It sells 325 eggs. How many eggs are left?": [
+  "في المتجر 860 بيضة. يبيع المتجر 325 بيضة. كم بيضة بقيت؟",
+  31165,
+  22696,
+  "9ae7d3a452"
+ ],
+ "There are 26 red cups and 34 blue cups. 15 cups break. How many cups are left?": [
+  "هناك 26 كوبا أحمر و34 كوبا أزرق. ينكسر 15 كوبا. كم كوبا بقي؟",
+  53861,
+  24701,
+  "97098b7587"
+ ]
+}

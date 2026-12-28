@@ -199,10 +199,16 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .tabs .tb.on{background:#36302B;color:#F6EEDC;box-shadow:inset 0 3px 0 #8FB8F0}
 :host([data-look=dark]) .nf .tabs .tb small{color:#D2C7B4}
 :host([data-look=dark]) .nf .tabpanel{background:#36302B}
-:host([data-look=dark]) .nf .fold{border-left:6px solid var(--fc,#8FB8F0);background:#242A35}
-:host([data-look=dark]) .nf .fold.sc{background:#242A35}
-:host([data-look=dark]) .nf .fold>.fh{color:#F6EEDC}
-:host([data-look=dark]) .nf .fold>.fh small{color:#D2C7B4}
+:host([data-look=dark]) .nf .fold{background:#27221F}
+:host([data-look=dark]) .nf .fold>.fh{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .fold>.fh:focus-visible{outline:3px solid #8FB8F0}
+:host([data-look=dark]) .nf .one .tabpanel .row{background:#36302B;border:2px solid #A39887;color:#F6EEDC}
+:host([data-look=dark]) .nf .one .tabpanel .row .cb{border:2.5px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .one .tabpanel .row.on{box-shadow:3px 3px 0 #000;color:#1A1614}
+:host([data-look=dark]) .nf .one .tabpanel .row.on small{color:#F6EEDC}
+:host([data-look=dark]) .nf .fold .lad .n.todo{color:#F6EEDC;box-shadow:inset 0 0 0 2.5px #000}
+:host([data-look=dark]) .nf .fold .xgrp{background:#27221F;border:2px dashed #A39887}
+:host([data-look=dark]) .nf .fold .xgrp .h2{color:#F6EEDC}
 :host([data-look=dark]) .nf .row{background:#242A35;border:2px solid #5A5048;color:#F6EEDC}
 :host([data-look=dark]) .nf .row.on{background:#18301E}
 :host([data-look=dark]) .nf .row small{color:#D2C7B4}
@@ -325,8 +331,7 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .el.on{background:#3A2F14}
 :host([data-look=dark]) .nf .onh small{color:#D2C7B4}
 :host([data-look=dark]) .nf .fndq{border:2px solid #5A5048;color:#F6EEDC;background:#36302B}
-:host([data-look=dark]) .nf .sgs button{border:2px solid #5A5048;background:#36302B;color:#F6EEDC}
-:host([data-look=dark]) .nf .sgs button.on{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .sgs button{border:2.5px solid #A39887;background:#36302B;color:#F6EEDC}
 :host([data-look=dark]) .nf .onk .pick{background:#242A35;color:#F6EEDC}
 :host([data-look=dark]) .nf .onv.none{color:#F6EEDC}
 :host([data-look=dark]) .nf .pgv{background:#36302B;color:#F6EEDC}
@@ -482,6 +487,29 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .printbox{background:#18301E;border-left-color:#5FB86B}
 :host([data-look=dark]) .nf .printbox .gh{color:#86D9A0}
 :host([data-look=dark]) .nf .rdgo,:host([data-look=dark]) .nf .rdgo small{color:#1A1614}
+:host([data-look=dark]) .nf .fold{--k:#A39887;background:#2E2925;box-shadow:4px 4px 0 #0E0C0B}
+:host([data-look=dark]) .nf .fold>.fh{background:#36302B;color:#F6EEDC}
+:host([data-look=dark]) .nf .fold>.fh:hover{background:#453D36}
+:host([data-look=dark]) .nf .fold .tl{color:#1A1614;background:var(--fc)}
+:host([data-look=dark]) .nf .fold>.fh .chk{background:#0E0C0B;color:#F6C96A}
+:host([data-look=dark]) .nf .fold.open>.fh{background:#0E0C0B;color:#fff}
+:host([data-look=dark]) .nf .fold.open>.fh small,:host([data-look=dark]) .nf .fold.open>.fh .ic{color:#F6C96A}
+:host([data-look=dark]) .nf .fold.open>.fh .chk{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .fold>.fh:focus-visible{outline-color:#F6C96A}
+:host([data-look=dark]) .nf .one .tabpanel .row{background:#36302B;border-color:#A39887;color:#F6EEDC}
+:host([data-look=dark]) .nf .one .tabpanel .row small{color:#D2C7B4}
+:host([data-look=dark]) .nf .one .tabpanel .row .cb{background:#27221F;border-color:#A39887}
+:host([data-look=dark]) .nf .one .tabpanel .row.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .one .tabpanel .row.on b,:host([data-look=dark]) .nf .one .tabpanel .row.on small{color:#1A1614}
+:host([data-look=dark]) .nf .one .tabpanel .row.on .cb{background:#1A1614;border-color:#1A1614;color:#fff}
+:host([data-look=dark]) .nf .fold .xgrp{background:#27221F;border-color:#A39887}
+:host([data-look=dark]) .nf .fold .lad .n.todo{background:#36302B;color:#F6EEDC;box-shadow:inset 0 0 0 2.5px #A39887}
+:host([data-look=dark]) .nf .sgs button{background:#36302B;border-color:#A39887;color:#F6EEDC}
+:host([data-look=dark]) .nf .sgs button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .pgv{background:#fff;color:#1C2733}
+:host([data-look=dark]) .nf .onk .pick small{color:#D2C7B4}
+:host([data-look=dark]) .nf .ondr .go{background:#F6C96A;color:#1A1614}
+:host([data-look=dark]) .nf .ondk button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
 :host([data-look=dark]) .nf .rdh .rdt,:host([data-look=dark]) .nf .rdh{color:#1A1614}
 :host([data-look=dark]) .nf .rd{box-shadow:6px 6px 0 #000;border-color:#A39887}
 :host([data-look=dark]) .nf .paused{background:rgba(33,29,26,.92)}

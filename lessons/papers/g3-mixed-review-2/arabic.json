@@ -1,0 +1,20 @@
+{
+ "4 friends share 24 dates equally. How many dates does each friend get?": [
+  "يتقاسم 4 أصدقاء 24 تمرة بالتساوي. كم تمرة يأخذ كل صديق؟",
+  0,
+  20628,
+  "080c13a5e7"
+ ],
+ "Put 35 cards into 5 equal piles. How many cards are in each pile?": [
+  "ضع 35 بطاقة في 5 مجموعات متساوية. كم بطاقة في كل مجموعة؟",
+  20628,
+  20463,
+  "106d9c9fcd"
+ ],
+ "A mat is 9 m long and 3 m wide. How many square meters does it cover?": [
+  "طول البساط 9 أمتار وعرضه 3 أمتار. كم مترا مربعا يغطي البساط؟",
+  41091,
+  17251,
+  "f20227d439"
+ ]
+}
