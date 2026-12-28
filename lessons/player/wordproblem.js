@@ -34,6 +34,7 @@
 .wp-short .wp-s{display:inline}
 .bar.wp-short>.wp-bs{margin-left:14px;gap:8px}.bar.wp-short .wp-b{padding:0 11px;gap:6px}
 .wp-ar{direction:rtl;font:700 .86em/1.5 "Noto Naskh Arabic","Segoe UI",Tahoma,Arial,sans-serif;color:#1E6F66;margin-top:.12em;text-wrap:balance}
+.gside:has(.wp-ar){min-height:max-content!important}   /* words beside a graph: the box counts its whole height, so the slide is fitted with the Arabic in it */
 .wp-dock{flex-direction:row;align-items:center;gap:10px}
 .wp-dock.open{background:#fff;border:4px solid #1E8C80;border-radius:16px;padding:8px 18px 8px 10px;box-sizing:border-box;box-shadow:0 4px 16px rgba(0,0,0,.2)}
 .wp-dock.open .wp-b{box-shadow:none}
