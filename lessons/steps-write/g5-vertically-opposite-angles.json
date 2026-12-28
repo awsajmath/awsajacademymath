@@ -498,7 +498,7 @@
   "fill": ["116°", "64°", "116°"]
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: the size of all 4 angles where our lines cross.",
   "steps": [
    "Choose 70° for 1 angle.",
    "The angle opposite is equal: 70°.",
@@ -587,7 +587,7 @@
    "The 2 angles marked a are equal.",
    "Half of 300 is 150, so a is more than 150°.",
    "Choose a = 160°.",
-   "So b = 180° − 160° = 20°."
+   "So b = 180° − 160° = 20°. Now find another way."
   ],
   "why": "Vertical angles are equal. a and b make a straight line.",
   "say": [
@@ -598,6 +598,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}]]], "write": [[{"k": "own", "marks": [["ring", 300, 49, 40, 36], ["ring", 300, 160, 40, 36]]}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}], [{"k": "own", "marks": [["t", 320, 30, "more than 150°", "k", 28], ["t", 320, 214, "more than 150°", "k", 28]]}, {"k": "eq", "rows": ["a = ?°, b = ?°"]}], [{"k": "own", "marks": [["t", 320, 30, "160°", "r", 28], ["t", 320, 214, "160°", "r", 28]]}, {"k": "eq", "rows": ["a = 160°, b = ?°"]}], [{"k": "own", "marks": [["t", 320, 30, "160°", "r", 28], ["t", 320, 214, "160°", "r", 28], ["t", 478, 122, "20°", "r", 28]]}, {"k": "eq", "rows": ["a = 160°, b = 20°", "a = 155°, b = 25°"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "What do we know about vertical angles?"},
   "goal": "We find: angle y and the reason.",
   "steps": [
    "2 straight lines cross. Find y.",

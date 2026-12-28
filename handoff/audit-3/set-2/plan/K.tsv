@@ -1,0 +1,125 @@
+D	CC	Counting and Cardinality
+T	Strand assessment: Counting and Place Value
+T	Unit pre-assessment: Place Value within 10
+L	SPE	Count objects
+L	SPE	Count objects from a larger group	2:PE
+L	S	Verbal counting patterns
+L	SPE	Represent objects
+L	SPE	Recognize numbers as words
+L	SPE	Count on from any number
+L	SPE	1 more
+L	SPE	Count backward within 10
+L	SPE	1 less
+L	SPE	Compare groups by matching
+L	SPE	Fewer, more, same
+L	SPE	Less than, greater than, equal to	2:PE
+L	SPE	Compare numbers	2:PE
+L	SP	Order objects and numbers
+L	SP	The number line
+T	Unit post-assessment: Place Value within 10
+T	Unit pre-assessment: Place Value within 20
+L	SPE	Count within 20
+L	SPE	1 more and 1 less
+L	SP	The number line to 20
+L	SP	Use a number line to 20
+L	S	Estimate on a number line to 20
+L	SPE	Compare numbers to 20	2:PE
+L	SPE	Order numbers to 20
+T	Unit pre-assessment: Place Value within 50
+L	SPE	Count from 20 to 50
+L	SPE	20, 30, 40 and 50
+L	S	The number line to 50
+L	S	Estimate on a number line to 50
+L	SPE	Count in 10s
+L	SPE	1 more, 1 less (within 50)
+T	Unit pre-assessment: Place Value within 100
+L	SPE	Count from 50 to 100	2:E
+L	SP	Tens to 100
+L	SP	1 more, 1 less (within 100)
+L	S	The number line to 100
+T	Unit post-assessment: Place Value within 100
+X	Domain assessment
+D	NBT	Number and Operations in Base Ten
+T	Strand assessment: Counting and Place Value (again)
+L	SPE	Understand 10
+L	SPE	Understand 11, 12 and 13	2:SPE
+L	SPE	Understand 14, 15 and 16	2:E
+L	SPE	Understand 17, 18 and 19	2:PE
+L	SPE	Understand 20
+T	Unit post-assessment: Place Value within 20
+L	SPE	Count by making groups of tens
+L	SPE	Groups of tens and ones
+L	SP	Break apart into tens and ones (within 50)
+L	S	Break apart into tens and ones (within 100)
+T	Unit post-assessment: Place Value within 50
+X	Domain assessment
+D	MD	Measurement and Data
+T	Strand assessment: Measurement
+L	SPE	Sort objects
+L	SPE	Sort into categories, count each group and find the total	2:E
+L	SPE	Compare lengths and heights
+T	Unit pre-assessment: Mass and Volume
+L	SPE	Heavier and lighter
+L	SPE	Measure mass
+L	SPE	Compare mass
+L	SPE	Full and empty
+L	S	Compare volume
+L	SPE	Measure capacity
+L	SPE	Compare capacity
+T	Unit post-assessment: Mass and Volume
+L	SPE	Before and after	move SPE:W37
+L	SPE	Days of the week	move SPE:W37
+L	SP	Months of the year	move SP:W38
+X	Domain assessment
+D	G	Geometry
+T	Strand assessment: Geometry
+T	Unit pre-assessment: Position and Direction
+L	SPE	Describe position - above and below
+L	SPE	Describe position - left and right
+L	SPE	Describe position - forward and backward
+L	SP	Describe turns
+L	S	Ordinal numbers	move S:W30
+T	Unit post-assessment: Position and Direction
+T	Unit pre-assessment: Shape
+L	SPE	Recognize and name 3D shapes
+L	SP	Sort 3D shapes
+L	SPE	Recognize and name 2D shapes
+L	SPE	Count sides on 2D shapes
+L	S	Count vertices on 2D shapes
+L	S	Sort 2D shapes
+L	SPE	Find 2-D shapes within 3-D shapes	new PK	2:SPE
+L	S	Patterns with 2D and 3D shapes
+L	SPE	Build and draw shapes	2:PE
+L	SPE	Compose shapes from smaller shapes	2:SPE
+X	Domain assessment
+D	OA	Operations and Algebraic Thinking
+T	Strand assessment: Addition and Subtraction
+T	Unit pre-assessment: Addition and Subtraction within 10
+L	SPE	Introduce parts and wholes
+L	SPE	Part-whole model
+L	SPE	Write number sentences	2:E
+L	SPE	Addition - add together
+L	SPE	Addition - add more
+L	SPE	Fact families - addition facts
+L	SPE	Number bonds within 10	2:E
+L	SP	Systematic number bonds within 10
+L	SPE	Number bonds to 10	2:PE
+L	SPE	Addition problems	2:SPE
+L	SPE	Find a part
+L	SPE	Subtraction - find a part
+L	SPE	Subtraction - take away cross out (How many left)	2:E
+L	SP	Subtraction - take away (How many left)
+L	SP	Subtraction on a number line
+L	SPE	Fact families - the eight facts	2:E
+L	SPE	Add or subtract 1 or 2
+L	SP	Add and subtract within 5 written vertically (column form)
+T	Unit post-assessment: Addition and Subtraction within 10
+T	Unit pre-assessment: Addition and Subtraction within 20
+L	SPE	Add by counting on within 10
+L	SP	Doubles
+L	S	Make doubles
+L	SPE	Subtraction - counting back
+L	SP	Subtraction - finding the difference
+L	SPE	Missing number problems	2:SPE
+T	Unit post-assessment: Addition and Subtraction within 20
+X	Domain assessment

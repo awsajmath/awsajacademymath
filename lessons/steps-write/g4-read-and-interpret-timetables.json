@@ -6172,7 +6172,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What time is 35 minutes after 14:00?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the times for 3 buses that take 35 minutes.",
   "steps": [
    "Pick a time at School: 14:00.",
    "Count on 35 minutes.",

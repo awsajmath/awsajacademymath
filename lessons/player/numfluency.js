@@ -262,7 +262,10 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .adj .ar .b.on{background:var(--acc);border-color:var(--acc);color:#fff}.nf .adj .ar .b[data-act=lvstep]{font-size:18px;padding:0 16px}
 .nf .adj .now{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:#E8F0FB;border-radius:12px;padding:4px 12px}.nf .adj .now b{font:700 19px Lexend;white-space:nowrap}.nf .adj .now small{font:400 14px/1.25 Lexend;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .nf .adj .go{width:auto;min-width:150px;font-size:24px;align-self:stretch}
-@media (max-width:1500px){.nf .adj{gap:14px;padding:10px 12px 12px}.nf .adj .ar{gap:5px}.nf .adj .ar .b{min-width:46px;padding:0 7px;font-size:19px}.nf .adj .ar .b[data-act=lvstep]{font-size:16px;padding:0 9px}.nf .adj .go{min-width:112px;padding:0 10px;font-size:20px}}
+@media (max-width:1500px){.nf .adj{gap:14px;padding:10px 12px 12px}.nf .adj .ar{gap:5px}.nf .adj .ar .b{min-width:46px;padding:0 7px;font-size:19px}.nf .adj .ar .b[data-act=lvstep]{font-size:16px;padding:0 9px}.nf .adj .go{min-width:112px;padding:0 10px;font-size:20px}.nf .adj .now b{font-size:16px;line-height:1.15;white-space:normal}.nf .adj .now{padding:4px 6px}}
+/* the last bar of a round in a lesson also has "Back to the lesson": on a laptop the level buttons and the hint make room, so Done stays in sight */
+@media (max-width:1100px){.nf .tstrip>span.meta{display:none}}
+@media (max-width:1500px){.nf .tstrip:has([data-nfback]){flex-wrap:wrap;gap:8px 10px}.nf .tstrip:has([data-nfback]) :is(.lvb,.meta){display:none}.nf .tstrip:has([data-nfback]) .left{flex:none}.nf .tstrip:has([data-nfback]) .tbar{min-width:80px}.nf .tstrip .nfback{flex:none!important;width:auto;min-height:56px;padding:4px 14px;font-size:18px;white-space:nowrap}.nf .tstrip .nfback svg{width:20px!important;height:20px!important}}
 .nf .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
 .nf .rec{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:96px}
 /* the paused bar never lies over itself (28 Dec): the skill's name wraps in its box on a wide screen; under 1800 px the name stands over
@@ -1723,7 +1726,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const r = root.querySelector('.srow'), w = () => r.scrollWidth > r.parentNode.clientWidth - 40; for (let fs = 64; w() && fs > 26; fs -= 4) r.style.fontSize = fs + 'px';
     keyFn = e => { if (e.key === 'Escape') return stopToPanel(); if (e.key === 'Enter' || e.key === ' ') cardGo(); };
   }
-  function cardGo() { G.ttl = ''; G.card = 0; if (SET.beeps3 && !tdPart()) countIn(); else showProblem(); }
+  function cardGo() { G.ttl = ''; G.card = 0; if (G.mode === 'four') return boardGo(); if (SET.beeps3 && !tdPart()) countIn(); else showProblem(); }
   function steps() {
     if (G.hd) return G.hd();
     return G.list.map((f, i) => { const m = G.marks[i]; // paper rounds have no marks: the problems shown are plain filled numbers (students mark their own paper)
@@ -1906,6 +1909,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       }
       G.hd = () => `<span class="chip pl" style="font-size:18px;padding:8px 14px">${G.mode === 'four' ? 'Set ' + (G.set + 1) + ' of 2' : 'Chain ' + (G.c + 1) + ' of 3 · ' + (G.rev ? 'review' : G.k ? 'step ' + G.k + ' of ' + len : 'start')}</span>`;
       root.classList.add('full'); root.style.top = fullTop();
+      if (G.mode === 'four') {   // Four boxes: the strategy card first, as before every other class round
+        G.list = G.sets[0]; G.cd = td ? tdCard(td) : cardOf(G.list); G.st = mainStrat(G.list);
+        if ((G.cd || G.st) && SET.scard) return stratCard();
+      }
       boardGo();
     };
     Promise.all(picks.map(p => loadV(p.g))).then(() => SET.round === 'chain' ? NPload(go) : go());

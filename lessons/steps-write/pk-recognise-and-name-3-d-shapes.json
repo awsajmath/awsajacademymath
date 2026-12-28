@@ -379,7 +379,7 @@
  },
  "youdo-3": {
   "asks": {"n": 3, "1": "What has flat faces and stacks?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a thing that rolls and a thing that stacks.",
   "steps": [
    "A ball has a curved surface. It rolls. Draw it.",
    "A box has flat faces. It stacks. Draw it.",
@@ -426,7 +426,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "What thing is round all over?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a thing to draw with the shape we circle.",
   "steps": [
    "Pick the sphere.",
    "A sphere is round all over.",

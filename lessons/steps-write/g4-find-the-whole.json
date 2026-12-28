@@ -373,7 +373,7 @@
    "Pick the numerator 2. So 2 parts are 12.",
    "12 ÷ 2 = 6, so 1 part is 6.",
    "6 × 5 = 30.",
-   "So 2 fifths of 30 is 12."
+   "So 2 fifths of 30 is 12. Now find another way."
   ],
   "why": "The whole has 5 equal parts.",
   "say": [
@@ -510,7 +510,7 @@
    "Pick the size of 1 part: 6.",
    "The whole is 4 parts: 6 × 4 = 24.",
    "3 parts are 6 × 3 = 18.",
-   "So 3 fourths of 24 is 18."
+   "So 3 fourths of 24 is 18. Now find another way."
   ],
   "why": "The whole has 4 equal parts.",
   "say": [

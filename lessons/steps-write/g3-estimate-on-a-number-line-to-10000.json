@@ -365,7 +365,7 @@
    "Pick a midpoint between 2,000 and 3,000: 2,500.",
    "From 0 to the midpoint is 2,500.",
    "From the midpoint to the end is 2,500 too.",
-   "So the end is 2,500 + 2,500 = 5,000."
+   "So the end is 2,500 + 2,500 = 5,000. Now find another way."
   ],
   "why": "The midpoint is halfway from the start to the end.",
   "say": [
@@ -519,7 +519,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "What number is halfway from 0 to 5,000?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that the arrow could show.",
   "steps": [
    "The midpoint is 5,000. The number is less than 5,000.",
    "Halfway from 0 to 5,000 is 2,500.",

@@ -560,7 +560,7 @@
    "Try 2 pizzas: 2 × 30 = 60.",
    "200 − 60 = 140.",
    "140 ÷ 20 = 7 cakes.",
-   "So 2 pizzas and 7 cakes cost QR 200."
+   "So 2 pizzas and 7 cakes cost QR 200. Now find another way."
   ],
   "why": "The cost of the parts makes the total cost.",
   "say": [
@@ -578,7 +578,7 @@
    "36 ÷ 3 = 12, so length × width = 12.",
    "4 × 3 = 12.",
    "3 × 4 × 3 = 36.",
-   "So the box can be 4 cm long and 3 cm wide."
+   "So the box can be 4 cm long and 3 cm wide. Now find another way."
   ],
   "why": "Each layer has the same number of cubes.",
   "say": [

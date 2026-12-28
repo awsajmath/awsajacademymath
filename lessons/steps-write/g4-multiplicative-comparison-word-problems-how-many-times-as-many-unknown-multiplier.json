@@ -235,12 +235,12 @@
   "steps": [
    "Read the story two times.",
    "Circle 28 and 4 times.",
-   "Draw a long bar for Lily: QR 28.",
+   "Draw a long bar for Huda: QR 28.",
    "Split it into 4 equal parts. Saad has 1 of those parts.",
    "1 part is 28 ÷ 4.",
    "So 28 = 4 × 7. s = 7. Saad has QR 7."
   ],
-  "why": "4 copies of Saad's bar make Lily's bar. Check: 4 × 7 = 28.",
+  "why": "4 copies of Saad's bar make Huda's bar. Check: 4 × 7 = 28.",
   "say": [
    "4 equal parts make QR 28.",
    "28 = 4 × 7.",
@@ -248,7 +248,7 @@
   ],
   "answer": "28 = 4 × 7. s = 7. Saad has QR 7.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "bar", "rows": [{"lab": "Lily", "parts": [[28, "QR 28", "o"]]}]}, {"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "s", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "?", "g"]]}]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Lily", "n": [4, 7, "7", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "QR 7", "g"]]}]}, {"k": "eq", "rows": ["28 = 4 × 7", "s = 7"]}]]
+  "keep": [{"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "story", "nums": ["QR 28", "4 times"], "q": "How much does Saad have?"}, {"k": "bar", "rows": [{"lab": "Huda", "parts": [[28, "QR 28", "o"]]}]}, {"k": "bar", "rows": [{"lab": "Huda", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "s", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "Huda", "n": [4, 7, "?", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "?", "g"]]}]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "Huda", "n": [4, 7, "7", "o"], "top": "QR 28"}, {"lab": "Saad", "parts": [[7, "QR 7", "g"]]}]}, {"k": "eq", "rows": ["28 = 4 × 7", "s = 7"]}]]
  },
  "pre-2": {
   "goal": "We find: how many times as many 15 is as 5.",
@@ -429,7 +429,7 @@
    "Try 6 cards for Ali.",
    "Mona has 6 + 12 = 18 cards.",
    "18 ÷ 6 = 3.",
-   "So Mona has 3 times as many cards."
+   "So Mona has 3 times as many cards. Now find another way."
   ],
   "why": "More means add. Times as many means multiply.",
   "say": [
@@ -467,7 +467,7 @@
    "Pick 2 prices: QR 8 and QR 24.",
    "24 = n × 8.",
    "24 ÷ 8 = 3, so n = 3.",
-   "So QR 24 is 3 times as much as QR 8."
+   "So QR 24 is 3 times as much as QR 8. Now find another way."
   ],
   "why": "Division finds how many equal groups there are.",
   "say": [

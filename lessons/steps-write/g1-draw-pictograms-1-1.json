@@ -113,7 +113,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Birds are fewer than 4. How many circles can we draw?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many dogs and birds to draw.",
   "steps": [
    "There are 4 cats.",
    "More than 4: draw 6 circles for dogs.",
@@ -496,7 +496,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many votes blue and red have.",
   "steps": [
    "8 children vote, so draw 8 circles.",
    "Draw 5 circles for blue.",

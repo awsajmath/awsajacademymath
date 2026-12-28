@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "2": "What is 10 more than 30?"},
   "goal": "We find: 10, 20, 30, ? Is it 31 or 40?",
   "steps": [
    "Each number is 10 more.",
@@ -434,6 +435,7 @@
   "answer": "The 2nd tower is taller."
  },
  "pre-0": {
+  "asks": {"n": 4, "2": "How many ones do we have with 1 more?"},
   "goal": "We find: 36, 37, 38, ?",
   "steps": [
    "Each number is 1 more.",
@@ -449,6 +451,7 @@
   "answer": "The next number is 39."
  },
  "pre-1": {
+  "asks": {"n": 4, "2": "How many tens do we have with 1 more?"},
   "goal": "We find: 0, 10, 20, ?",
   "steps": [
    "Each jump is 10.",
@@ -485,7 +488,7 @@
    "Go up in 1s. Put 30 in the third box.",
    "Count back: 29, 28. Count on: 31.",
    "Go up in 10s. Before 30 is 20, then 10. After 30 is 40.",
-   "So 30 is on 2 different lines."
+   "So 30 is on 2 different lines. Now find another way."
   ],
   "why": "A number line can go up in 1s or in 10s.",
   "say": [

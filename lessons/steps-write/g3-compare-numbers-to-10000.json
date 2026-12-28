@@ -398,12 +398,12 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Which first digit always works: 4, 5 or 7?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different numbers between 4,500 and 7,200.",
   "steps": [
    "The thousands digit can be 4, 5 or 7.",
    "5 thousands is between 4,500 and 7,200.",
    "Use 1, 4 and 7 after the 5.",
-   "So 5,147 works."
+   "So 5,147 works. Now find another way."
   ],
   "why": "The thousands digit is worth the most.",
   "say": [

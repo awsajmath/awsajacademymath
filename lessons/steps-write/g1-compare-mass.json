@@ -84,7 +84,7 @@
   "answer": "The pencil is lighter than the apple."
  },
  "wedo-3": {
-  "asks": {"n": 5, "3": "Which is fewer: 3 cubes or 5 cubes?"},
+  "asks": {"n": 4, "2": "Which is fewer: 3 cubes or 5 cubes?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "The apple balances 3 cubes.",
@@ -148,7 +148,7 @@
   "answer": "The pencil is lighter."
  },
  "youdo-4": {
-  "asks": {"n": 5, "3": "Which is fewer: 6 cubes or 2 cubes?"},
+  "asks": {"n": 4, "2": "Which is fewer: 6 cubes or 2 cubes?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "The bag balances 6 cubes.",
@@ -164,7 +164,7 @@
   "answer": "The cup is lighter."
  },
  "exit-1": {
-  "asks": {"n": 5, "3": "Which is more: 3 cubes or 5 cubes?"},
+  "asks": {"n": 4, "2": "Which is more: 3 cubes or 5 cubes?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "The apple balances 3 cubes.",
@@ -492,7 +492,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Must the object on the right be heavy or light?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 1 heavy object and 1 lighter object to draw.",
   "steps": [
    "The left side is down. It is heavier.",
    "Draw a heavy object on the left: a melon.",

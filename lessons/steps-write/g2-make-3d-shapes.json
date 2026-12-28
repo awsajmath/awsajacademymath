@@ -552,7 +552,7 @@
    "A cube needs 12 straws.",
    "18 − 12 = 6 straws are left.",
    "A triangular pyramid needs 6 straws.",
-   "So he can make a cube and a triangular pyramid."
+   "So he can make a cube and a triangular pyramid. Now find another way."
   ],
   "why": "Each straw is one edge of the shape.",
   "say": [
@@ -564,12 +564,12 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["cube and ?: ? straws"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["cube and ?: ? straws"]}], [{"k": "own"}, {"k": "eq", "rows": ["cube and ?: 18 straws"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["cube and triangular pyramid: 18 straws", "triangular prism and square-based pyramid: 17 straws", "triangular prism and triangular prism: 18 straws"]}]]}
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different rectangular prisms to build with 8 cubes.",
   "steps": [
    "Make 1 row of 4 cubes.",
    "Make 1 more row of 4 next to it.",
    "4 + 4 = 8 cubes.",
-   "So it is 4 long, 2 wide and 1 tall."
+   "So it is 4 long, 2 wide and 1 tall. Now find another way."
   ],
   "why": "The same number of cubes can make different shapes.",
   "say": [

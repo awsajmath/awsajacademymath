@@ -142,7 +142,7 @@
    "ask": "What do you multiply the bottom by to make 100?",
    "look_for": {
     "right": "Dana. × 2 top and bottom: 36 hundredths = 36%.",
-    "mistake": "Picks Juan: reads the top number as the percent."
+    "mistake": "Picks Omar: reads the top number as the percent."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Who is right, Juan or Dana?",
+   "ask": "Who is right, Omar or Dana?",
    "look_for": {
     "right": "1: 70 hundredths = 70%. · 2: × 20: 80 hundredths = 80%. · 3: Dana. × 2 top and bottom: 36 hundredths = 36%. · 4: 11, 12, 13 and 14. They are 55%, 60%, 65% and 70%.",
-    "mistake": "Choosing Juan by using the numerator."
+    "mistake": "Choosing Omar by using the numerator."
    }
   },
   {

@@ -346,7 +346,8 @@
   "keep": [{"k": "own", "marks": [], "crop": [-8, -9, 995.2, 205.4]}, {"k": "own", "marks": [["ring", 55.0, -5, 177, 155, "b"], ["ring", 555.8, -5, 177, 155, "b"]], "crop": [-8, -9, 995.2, 205.4]}, {"k": "own", "marks": [["ring", 55.0, -5, 177, 155, "b"], ["ring", 555.8, -5, 177, 155, "b"], ["ring", 305.4, -5, 177, 155], ["ring", 806.2, -5, 177, 155]], "crop": [-8, -9, 995.2, 205.4]}, {"k": "own", "marks": [["ring", 55.0, -5, 177, 155, "b"], ["ring", 555.8, -5, 177, 155, "b"], ["t", 394, 176, "day", "r", 34], ["t", 895, 176, "day", "r", 34]], "crop": [-8, -9, 995.2, 205.4]}]
  },
  "youdo-3": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 3, "2": "What do I do first at night?"},
+  "goal": "We find: 2 things I do at night, in order.",
   "steps": [
    "Think of night. Draw what you do first.",
    "Draw what you do after that.",
@@ -364,7 +365,7 @@
  },
  "youdo-4": {
   "asks": {"n": 3, "1": "What do you do at night?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: what I do in the day and at night.",
   "steps": [
    "Think of the day: I go to school. Draw it.",
    "Think of the night: I sleep. Draw it.",

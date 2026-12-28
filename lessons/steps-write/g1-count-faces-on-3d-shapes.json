@@ -204,7 +204,7 @@
  },
  "youdo-6": {
   "asks": {"n": 5, "3": "Which shape are all the faces of E? How many?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We decide: which shapes have a triangle face.",
   "steps": [
    "A has only squares. C has circles.",
    "B has 4 triangles and 1 square: 5 faces.",
@@ -491,7 +491,7 @@
    "A cube has 6 faces.",
    "6 + 5 = 11. I need a shape with 5 faces.",
    "A square-based pyramid has 5 faces.",
-   "So the shapes are a cube and a square-based pyramid."
+   "So the shapes are a cube and a square-based pyramid. Now find another way."
   ],
   "why": "6 faces and 5 faces make 11 faces.",
   "say": [

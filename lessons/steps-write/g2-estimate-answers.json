@@ -403,7 +403,7 @@
    "Pick a number closest to 300: 312.",
    "Pick a number closest to 200: 195.",
    "300 + 200 = 500.",
-   "So the numbers could be 312 and 195."
+   "So the numbers could be 312 and 195. Now find another way."
   ],
   "why": "We use the closest hundreds to estimate.",
   "say": [
@@ -416,12 +416,12 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}]], "write": [{"k": "eq", "rows": ["312 + ? Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500"]}, {"k": "eq", "rows": ["312 + 195 Estimate: 300 + 200 = 500", "289 + 230 Estimate: 300 + 200 = 500"]}]}
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 things that Sara can buy with QR 650.",
   "steps": [
    "96 is closest to 100.",
    "198 is closest to 200.",
    "100 + 200 = 300. That is less than 650.",
-   "So Sara can buy the things for QR 96 and QR 198."
+   "So Sara can buy the things for QR 96 and QR 198. Now find another way."
   ],
   "why": "An estimate shows quickly if the money is enough.",
   "say": [

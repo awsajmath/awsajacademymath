@@ -303,7 +303,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "A is 3 squares. C is 10. How long can B be?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how long to draw lines A, B and C.",
   "steps": [
    "A is the shortest: 3 squares.",
    "C is the longest: 10 squares.",

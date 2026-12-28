@@ -201,6 +201,7 @@
 #stChip.off{padding:0;justify-content:center;width:44px;border-color:#C9CCD3}
 #stChip .st-c-t{font-variant-numeric:tabular-nums}
 #stChip small{font:600 13px Lexend,'Segoe UI',sans-serif;color:#454A55}
+@media (max-width:1500px){#coachRow #stChip{padding:0 8px;margin-right:4px;font-size:15px;gap:5px}#coachRow #stChip.off{padding:0}#coachRow #stChip small{display:none}#coachRow #stChip [data-s]{font-size:0}#coachRow #stChip [data-s]::after{content:attr(data-s);font-size:15px}}   /* a laptop: the lesson parts need the room */
 #stChip.run{border-color:#1F5FA8}
 #stChip.pause{border-style:dashed}
 #stChip.up,#stChip.flash{background:#B3261E;border-color:#B3261E;color:#fff}
@@ -383,19 +384,19 @@
         `<p class="st-sum ${sum === s.min ? 'ok' : 'no'}">${sum === s.min ? '✓ ' : ''}${sum} of ${s.min} minutes${sum > s.min ? ': ' + (sum - s.min) + ' over' : sum < s.min ? ': ' + (s.min - sum) + ' left over' : ''}</p>` +
         `<p class="st-note">${o.sound ? 'A soft ding at each new section. ' : ''}0 minutes skips a section.</p>` : '');
   }
-  let lastChip = '', lastPanel = '';
+  let lastChip = '', lastPanel = '', chipLen = -1;
   function draw() {
     if (!chip) return;
     const s = S, ph = phase(s), fl = s.flash && ph === 'run';
     let c;
     if (ph === 'off') c = svg(TIMER, 22);
-    else if (ph === 'up') c = svg(TIMER) + `<span>${s.groups === 1 ? 'Time is up' : 'Time is up: rotate'}</span>`;
+    else if (ph === 'up') c = svg(TIMER) + (s.groups === 1 ? '<span>Time is up</span>' : '<span data-s="Rotate">Time is up: rotate</span>');
     else if (ph === 'done') c = svg(TIMER) + `<span>${s.groups === 1 ? 'Time is up' : 'Rotation done'}</span>`;
     else if (fl && s.groups > 1) c = svg(TIMER) + `<span>Rotate!</span><small>Round ${s.round + 1}</small>`;
     else c = svg(TIMER) + `<span class="st-c-t">${fmt(s.left)}</span><small>${ph === 'pause' ? 'Paused · ' : ''}${s.sec && s.sec.name ? esc(s.sec.name) : s.groups === 1 ? '' : 'Round ' + (s.round + 1)}</small>`;
     const label = ph === 'off' ? 'Stations timer' : ph === 'up' ? 'Stations timer: time is up, rotate' : ph === 'done' ? 'Stations timer: rotation done' : `Stations timer: round ${s.round + 1} of ${s.groups}, ${fmt(s.left)} left${ph === 'pause' ? ', paused' : ''}`;
     const key = ph + fl + c;
-    if (key !== lastChip) { lastChip = key; chip.innerHTML = c; chip.className = ph + (fl ? ' flash' : ''); chip.dataset.st = ph; chip.title = ph === 'off' ? 'Stations timer: the same one as the Stations page' : label; chip.setAttribute('aria-label', label); }
+    if (key !== lastChip) { lastChip = key; chip.innerHTML = c; chip.className = ph + (fl ? ' flash' : ''); chip.dataset.st = ph; chip.title = ph === 'off' ? 'Stations timer: the same one as the Stations page' : label; chip.setAttribute('aria-label', label); if (chip.textContent.length !== chipLen) { chipLen = chip.textContent.length; if (window.AwsajFitParts) window.AwsajFitParts(); } }
     if (!panel || panel.hidden) return;
     // never redraw under a name being typed
     if (document.activeElement && document.activeElement.matches && document.activeElement.matches('#stPanel input')) return;

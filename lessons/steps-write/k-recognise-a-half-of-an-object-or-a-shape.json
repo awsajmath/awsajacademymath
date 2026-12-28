@@ -481,7 +481,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "How else can we cut a square?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: different ways to cut a square in half.",
   "steps": [
    "Find the middle of the top. Draw a line down.",
    "The 2 parts are equal.",
@@ -499,7 +499,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Which other 2 parts can we color?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: different ways to color half of a square.",
   "steps": [
    "Each big square has 4 equal parts.",
    "Color the 2 top parts. 2 parts are white.",

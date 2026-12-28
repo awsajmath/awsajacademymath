@@ -287,6 +287,7 @@
   "answer": "Draw the arrow between 15 and 20, close to 15."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Is 14 before or after halfway?"},
   "goal": "We decide: where 14 goes on the number line.",
   "steps": [
    "The line goes from 10 to 20. Halfway is 15.",
@@ -632,7 +633,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "1": "Which side of 15 is closer to 20?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that are closer to 20 than to 10.",
   "steps": [
    "15 is halfway.",
    "Numbers after 15 are closer to 20.",

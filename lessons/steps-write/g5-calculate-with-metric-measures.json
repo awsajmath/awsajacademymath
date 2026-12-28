@@ -406,7 +406,7 @@
    "1 kg is 1,000 g. 2 kg is 2,000 g.",
    "Try 400 g: 3 × 400 = 1,200 g.",
    "1,200 ÷ 1,000 = 1.2.",
-   "So 3 packages of 400 g are 1.2 kg."
+   "So 3 packages of 400 g are 1.2 kg. Now find another way."
   ],
   "why": "1,000 g is the same mass as 1 kg.",
   "say": [
@@ -424,7 +424,7 @@
    "2.5 m = 250 cm.",
    "Pick 1.2 m. That is 120 cm.",
    "250 − 120 = 130.",
-   "So the pieces are 1.2 m and 130 cm."
+   "So the pieces are 1.2 m and 130 cm. Now find another way."
   ],
   "why": "100 cm is the same length as 1 m.",
   "say": [

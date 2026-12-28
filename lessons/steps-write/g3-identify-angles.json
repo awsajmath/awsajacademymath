@@ -392,7 +392,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "What kinds of angles does the shape have now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape with 2 right angles and 1 acute angle.",
   "steps": [
    "Draw a straight side at the bottom.",
    "Draw a right angle at each end of the left side.",
@@ -547,7 +547,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "How many square corners do T and E have?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 capital letters that have a right angle.",
   "steps": [
    "A right angle is a square corner.",
    "L has 1 square corner.",

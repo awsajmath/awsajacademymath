@@ -372,7 +372,7 @@
    "3 × 16 = 48 ounces.",
    "4 × 16 = 64 is too many.",
    "Pick 52: 52 − 48 = 4.",
-   "So 52 ounces is 3 pounds 4 ounces."
+   "So 52 ounces is 3 pounds 4 ounces. Now find another way."
   ],
   "why": "Every 16 ounces make 1 pound.",
   "say": [
@@ -445,7 +445,7 @@
   }
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 cards for each line that make equal measures.",
   "steps": [
    "1 foot = 12 inches. 3 × 12 = 36.",
    "1 gallon = 8 pints. 3 × 8 = 24.",

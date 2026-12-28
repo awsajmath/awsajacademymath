@@ -168,7 +168,7 @@
    "Start at cube 2.",
    "Count 5 cubes: 2, 3, 4, 5, 6.",
    "Draw the line over these 5 cubes.",
-   "So it starts at cube 2 and ends at cube 6."
+   "So it starts at cube 2 and ends at cube 6. Now find another way."
   ],
   "why": "We count only the cubes under the line.",
   "say": [

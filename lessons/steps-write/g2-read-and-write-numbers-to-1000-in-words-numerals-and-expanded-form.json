@@ -432,7 +432,7 @@
    "Use a 0 so 1 part is gone.",
    "Put 0 in the tens: 306.",
    "306 is 3 hundreds and 6 ones.",
-   "So 306 = 300 + 6."
+   "So 306 = 300 + 6. Now find another way."
   ],
   "why": "0 tens or 0 ones adds nothing.",
   "say": [
@@ -560,7 +560,7 @@
    "Pick two hundred, thirty and four.",
    "2 hundreds, 3 tens and 4 ones.",
    "Write the digits: 2, 3, 4.",
-   "So two hundred thirty-four is 234."
+   "So two hundred thirty-four is 234. Now find another way."
   ],
   "why": "Each word tells the value of 1 digit.",
   "say": [

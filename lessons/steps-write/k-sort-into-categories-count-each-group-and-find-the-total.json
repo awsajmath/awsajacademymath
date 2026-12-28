@@ -135,6 +135,7 @@
   "answer": "There are 4 frogs and 2 birds. The total is 6."
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many are there in all?"},
   "goal": "We find: how many in each group, and the total.",
   "steps": [
    "Count the balls: 1, 2, 3, 4, 5, 6.",
@@ -558,7 +559,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How many balls did you draw?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many apples and balls make 8 in all.",
   "steps": [
    "Draw 5 apples.",
    "Draw balls. Count on: 6, 7, 8.",
@@ -576,7 +577,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "3": "Does the total change when we sort again?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to sort, and the total each time.",
   "steps": [
    "Sort by kind: cars and balls.",
    "Count: 5 cars and 4 balls. The total is 9.",

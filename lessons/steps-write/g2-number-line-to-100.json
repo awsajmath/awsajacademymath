@@ -500,7 +500,7 @@
    "Count the intervals: 5.",
    "Pick 50 for the end.",
    "50 ÷ 5 = 10.",
-   "So each interval is worth 10."
+   "So each interval is worth 10. Now find another way."
   ],
   "why": "All the intervals are worth the same.",
   "say": [

@@ -362,7 +362,7 @@
    "Pick card 16.",
    "6 + 4 = 10, so 16 + 4 = 20.",
    "Use cards 16 and 4.",
-   "So 16 + 4 = 20."
+   "So 16 + 4 = 20. Now find another way."
   ],
   "why": "Bonds to 10 help us make 20.",
   "say": [
@@ -463,7 +463,7 @@
    "20 is 10 and 10 more.",
    "The missing digits must make 10.",
    "4 + 6 = 10.",
-   "So 14 + 6 = 20."
+   "So 14 + 6 = 20. Now find another way."
   ],
   "why": "If 4 + 6 = 10, then 14 + 6 = 20.",
   "say": [

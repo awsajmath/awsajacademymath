@@ -451,7 +451,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "What length is 2 cm shorter than 9 cm?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 lines to draw, with B 2 cm shorter.",
   "steps": [
    "Draw line A: 9 cm.",
    "B is 2 cm shorter: 7 cm.",

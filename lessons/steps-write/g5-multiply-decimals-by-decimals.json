@@ -374,7 +374,7 @@
   "fill": ["0.06"]
  },
  "youdo-5": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a length of ribbon Omar can buy, and its cost.",
   "steps": [
    "Try 1.5 m.",
    "32 × 15 = 480.",

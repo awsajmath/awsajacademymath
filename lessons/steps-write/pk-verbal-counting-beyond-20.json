@@ -409,7 +409,7 @@
  },
  "youdo-4": {
   "asks": {"n": 3, "1": "Which number comes after 21?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the next 3 numbers to say.",
   "steps": [
    "Circle 21.",
    "Say the next number: 22.",
@@ -425,7 +425,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "What do 20 and 3 make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many fish there are.",
   "steps": [
    "There are 20 fish.",
    "Draw 3 more fish.",

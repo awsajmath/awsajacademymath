@@ -1716,6 +1716,9 @@
   // the choices that the answer names, or none when it does not name them exactly
   function rightPills(pills, a) {
     const main = flat(noParen(a)), bare = t => t.replace(/^\(?[a-e]\)\s*/, ''), txt = pills.map(c => norm(textOf(c)));
+    // True or False (Yes or No) asked for each of 2 or more sums: "True. False (4 + 5 = 9). True." gives one ring for each, in order
+    const two = txt.length > 3 && txt.length % 2 === 0 && /^(true|yes)$/.test(txt[0]) && /^(false|no)$/.test(txt[1]) && txt.every((t, i) => t === txt[i % 2]);
+    if (two) { const say = (noParen(String(a)).toLowerCase().match(/\b(?:true|false|yes|no)\b/g) || []); return say.length === txt.length / 2 && say.every(w => w === txt[0] || w === txt[1]) ? say.map((w, k) => pills[2 * k + (w === txt[0] ? 0 : 1)]) : []; }
     // "a) 2 × 7" for the choice 2 × 7 or the choice a, and "(0, 0)": the answer names one choice exactly
     const m = /^([a-e])\)\s*(.+)$/.exec(String(a).trim()), one = [m ? m[2] : String(a), m ? m[1] : ''].map(w => w && pills.filter((c, i) => txt[i] === norm(w))).find(r => r && r.length === 1);
     if (one) return one;
@@ -1770,11 +1773,28 @@
     all.forEach((s, i) => { showSlot(s, v[i], true); s.setAttribute('data-mg-rev', '1'); });
     return true;
   }
+  // You Do answers: each row is one of the You Do slides again. When its picture and choices are the same as on that slide, the
+  // row gets the slide's own checked numbers, rings and drawn parts (show_answers.json, showpic). Nothing alike, or two slides alike: false
+  function twinFill(c) {
+    const SP = window.AwsajShowPic; if (!SP || !SP.drawAs || !(SP.pics(c).length || SP.choices(c).length)) return false;
+    const g = SP.hash(c), ask = e => flat(prompt(e)).replace(/[^a-z\d]+/gi, '').toLowerCase(), q = ask(c), here = c.closest('section');
+    let T = slides.filter(s => s !== here && s.dataset.sec === here.dataset.sec && s.querySelector('.answer') && !s.querySelector('.ylist.ans, .nn-on') && SP.hash(s) === g);
+    if (T.length > 1 || !SP.pics(c).length) T = T.filter(s => ask(s) === q || ask(s).includes(q) || q.includes(ask(s)));
+    if (T.length !== 1) return false;
+    const s = T[0], key = slideKey(s), d = SHOWN[key]; let did = false;
+    // the slide is out of sight now, so its spaces cannot be counted: the pictures are the same, so the row's own count tells. The
+    // slide's extra pictures (aw-more, last in the list) are not in the row
+    const v = d && (Array.isArray(d) ? d : d.v || []), n = slotsIn(c).length, m = shapesIn(c).length, more = s.querySelector('aw-more') && !c.querySelector('aw-more');
+    if (v && (n === v.length || (more && n < v.length)) && (!d.at || more || m === shapesIn(s).length)) { putList(c, { ...(Array.isArray(d) ? {} : d), v: v.slice(0, n), at: Object.fromEntries(Object.entries(d.at || {}).filter(([i]) => +i < m)) }); did = !!c.querySelector('[data-mg-on], .mg-pick'); }
+    if (SP.drawAs(c, s, key)) { c.setAttribute('data-mg-red', '1'); c.setAttribute('data-mg-rev', '1'); did = true; }
+    return did;
+  }
   // the answers slides again: the drawn boxes of the problem fill in while its answer shows (boxes with a place for each digit hold theirs already)
   function keyFill(v, on) {
     const c = v.matches('.aval') ? v.closest('.acell, .ccell') : v.closest('.ylist.ans > li'); if (!c) return;
     if (!on) { hideIn(c); return; }
     if (c.querySelector('.ringa') && !c.matches('.ccell')) return;
+    try { if (c.matches('li') && twinFill(c)) return; } catch (e) { hideIn(c); }
     if (c.matches('li')) {      // You Do answers: the red ring round the right choice
       const pills = [...c.querySelectorAll('.q .sch, .q .spick')]; let right = pills.length ? rightPills(pills, textOf(v).trim().replace(/^=\s*/, '')) : [];
       // "No. 40 hundredths is more", "False: ...": the first word is the choice, when the problem asks it once ("8 · 16 · Yes, both are even": the part that says it)
@@ -1882,15 +1902,17 @@
     const own = [...S.root.querySelectorAll('.sbox[data-an], svg [data-cell="1"][data-an]')].filter(b => !b.closest('.answer'));
     own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
     if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
-    if (!d) return;
-    const v = Array.isArray(d) ? d : d.v || [], all = slotsIn(S.root); if (all.length !== v.length && !(d.nn && !v.length)) return;
+    if (d) putList(S.root, d);
+  }
+  function putList(root, d) {
+    const v = Array.isArray(d) ? d : d.v || [], all = slotsIn(root); if (all.length !== v.length && !(d.nn && !v.length)) return;
     const fill = (s, x) => { if (!s || x == null || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
-    const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
+    const at = d.at ? shapesIn(root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
     all.forEach((s, i) => fill(s, v[i]));
     // the choice to circle: pick = its place among the choice boxes; ring = the letter on the picture ("A")
-    const ch = [...S.root.querySelectorAll('.spick, .sch')].filter(e => !e.closest('.answer')); (d.pick || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick'));
-    (d.ring || []).forEach(w => { const x = [...S.root.querySelectorAll('.pvis svg text')].find(e => e.textContent.trim() === w), r = x && x.previousElementSibling; if (r && r.tagName === 'rect') r.classList.add('mg-pick'); });
-    S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1');
+    const ch = [...root.querySelectorAll('.spick, .sch')].filter(e => !e.closest('.answer')); (d.pick || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick'));
+    (d.ring || []).forEach(w => { const x = [...root.querySelectorAll('.pvis svg text, .ymini svg text')].find(e => e.textContent.trim() === w), r = x && x.previousElementSibling; if (r && r.tagName === 'rect') r.classList.add('mg-pick'); });
+    root.setAttribute('data-mg-red', '1'); root.setAttribute('data-mg-rev', '1');
   }
   function hideIn(root) {
     if (window.AwsajHomework) window.AwsajHomework.hide(root);

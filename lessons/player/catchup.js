@@ -85,7 +85,7 @@
     const t = x => (D.lessons[x] || {}).t || x;
     const pick = gs.length > 1 ? `<div class="cu-gs" role="radiogroup" aria-label="Which group">${gs.map(x => `<button type="button" role="radio" aria-checked="${x.id === g.id}" data-cu-g="${esc(x.id)}">${esc(x.name)}</button>`).join('')}</div>` : '';
     const back = `<a class="cu-back" href="${esc(pathHref())}">Back to the Catch-up path</a>`;
-    const tail = st === 'p' ? (nx ? `<a class="cu-big y" href="${esc(SITE + 'lessons/' + nx.slug + '/' + hash(true))}"><small>Go on. The next lesson:</small>${esc(t(nx.slug))}</a>` : '<p class="cu-end"><b>That was the last lesson.</b> Give the strand retest (Form B).</p>') + back
+    const tail = st === 'p' ? (nx ? `<a class="cu-big y" href="${esc(SITE + 'lessons/' + nx.slug + '/' + hash(true))}"><small>Go on. The next lesson:</small>${esc(t(nx.slug))}</a>` : `<p class="cu-end">${esc(S().after(D, STRAND, SLUG))}</p>`) + back
       : st === 'n' ? `<a class="cu-big n" href="${esc(fullHref())}"><small>Teach it again with more time:</small>Open the full lesson</a>` + back : back;
     card.innerHTML = `<div class="cu-in" role="dialog" aria-modal="false" aria-labelledby="cuH"><button type="button" class="cu-x" data-cu="close" title="Close: back to the slide (Esc)">Close</button>` +
       `<p class="cu-k">Catch-up · ${esc(l.t)}${g ? ' · ' + esc(g.name) : ''}</p><h2 id="cuH">Did the group pass?</h2><p class="cu-rl">Pass: about <b>8 of every 10</b> students got both check questions right.</p>${pick}` +

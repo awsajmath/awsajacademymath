@@ -64,6 +64,7 @@
   "answer": "70 − 30 = 40."
  },
  "pre-2": {
+  "asks": {"n": 3, "1": "How many jumps is it from 52 to 60?"},
   "goal": "We find: 52 + ? = 60",
   "steps": [
    "Start at 52. Count up to 60.",
@@ -181,12 +182,12 @@
   "keep": [0, {"k": "gk", "p": [["nl", 55, 85, 1, {"m": {"58": "r", "78": "b"}, "l": [55, 85], "j": [[58, 78, "+20", 1]]}], ["eq", "58 + 20 = 78", 34]]}, {"k": "gk", "p": [["nl", 55, 85, 1, {"m": {"58": "r", "78": "b"}, "l": [55, 85], "j": [[58, 78, "+20", 0], [78, 77, "−1", 1]]}], ["eq", "78 − 1 = [?]", 34]]}, {"k": "gk", "p": [["eq", "78 − 1 = [77]", 34], ["eq", "58 + 19 = [77]", 34]]}]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different answers we can make with + and −.",
   "steps": [
    "Pick + and −.",
    "50 + 20 = 70.",
    "70 − 15 = 55.",
-   "So 50 + 20 − 15 = 55."
+   "So 50 + 20 − 15 = 55. Now find another way."
   ],
   "why": "Adding makes more. Subtracting makes less.",
   "say": [
@@ -203,7 +204,7 @@
    "Subtract the green: 60 − 25 = 35.",
    "Pick 20 blue marbles.",
    "35 − 20 = 15 red marbles.",
-   "So 25 + 20 + 15 = 60."
+   "So 25 + 20 + 15 = 60. Now find another way."
   ],
   "why": "The 3 parts make the whole.",
   "say": [

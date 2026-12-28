@@ -164,6 +164,7 @@
   ]
  },
  "wedo-3": {
+  "asks": {"n": 3, "2": "How many students are there?"},
   "goal": "We find: how many students there are.",
   "steps": [
    "There are 20 in all. Each group has 1.",

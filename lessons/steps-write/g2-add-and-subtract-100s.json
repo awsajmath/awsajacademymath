@@ -107,6 +107,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 5, "3": "What mistake did Ahmed make?"},
   "goal": "We decide: is 547 − 400 = 507 true?",
   "steps": [
    "400 is 4 hundreds.",
@@ -217,7 +218,7 @@
    "From 434 to 634 is 200 more.",
    "Add too much: 434 + 300 = 734.",
    "Go back 100: 734 − 100 = 634.",
-   "So add 300, then subtract 100."
+   "So add 300, then subtract 100. Now find another way."
   ],
   "why": "Only the hundreds digit changes.",
   "say": [

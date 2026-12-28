@@ -485,7 +485,7 @@
    "Put a 6 in the ones place: 316. It is worth 6.",
    "10 × 6 = 60.",
    "Put a 6 in the tens place: 164. It is worth 60.",
-   "So 164 and 316 work."
+   "So 164 and 316 work. Now find another way."
   ],
   "why": "Each place is worth 10 times the place to its right.",
   "say": [
@@ -675,7 +675,7 @@
    "Put one 4 in the tens place: 40.",
    "10 × 40 = 400, so put the other 4 in the hundreds place.",
    "Put 7 and 2 in the other places.",
-   "So 7,442 works."
+   "So 7,442 works. Now find another way."
   ],
   "why": "Each place is worth 10 times the place to its right.",
   "say": [

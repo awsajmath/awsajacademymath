@@ -343,7 +343,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "The 6 is worth 6 tens. Which place does it go in?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a 3-digit number where the 6 is worth 60.",
   "steps": [
    "60 is 6 tens.",
    "Put 6 in the tens place.",
@@ -422,7 +422,7 @@
    "Use the card 500.",
    "Use a tens card: 30.",
    "Use a ones card: 4.",
-   "So 500 + 30 + 4 = 534."
+   "So 500 + 30 + 4 = 534. Now find another way."
   ],
   "why": "Hundreds, tens and ones make the whole.",
   "say": [

@@ -498,7 +498,7 @@
    "Look at the 5s.",
    "Count in 5s: 5, 10.",
    "That is 2 counters.",
-   "So 2 counters of 5 make 10."
+   "So 2 counters of 5 make 10. Now find another way."
   ],
   "why": "1 counter can be worth more than 1.",
   "say": [
@@ -599,7 +599,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "How much are 3 fives?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the total value of 3 counters.",
   "steps": [
    "Write 5 on each counter.",
    "There are 3 counters.",

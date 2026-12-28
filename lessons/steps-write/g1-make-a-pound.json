@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 5, "2": "What is 10 more than 60?"},
   "goal": "We find: the next 2 numbers in 10s: 40, 50, 60, ?, ?",
   "steps": [
    "Read 40, 50, 60.",
@@ -368,7 +369,7 @@
    "QR 1 is 100 dh.",
    "Start with one 50 dh coin. 50 dh more is needed.",
    "Two 25 dh coins make 50 dh.",
-   "So 50 dh, 25 dh and 25 dh make QR 1."
+   "So 50 dh, 25 dh and 25 dh make QR 1. Now find another way."
   ],
   "why": "Different coins can make the same 100 dh.",
   "say": [
@@ -387,7 +388,7 @@
    "QR 1 is 100 dh.",
    "Ali needs less than 10 dh more. Pick 5 dh.",
    "5 less than 100 is 95.",
-   "So 95 dh + 5 dh = 100 dh."
+   "So 95 dh + 5 dh = 100 dh. Now find another way."
   ],
   "why": "QR 1 is the same as 100 dh.",
   "say": [

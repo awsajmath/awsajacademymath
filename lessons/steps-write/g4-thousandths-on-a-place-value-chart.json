@@ -1163,7 +1163,7 @@
    "Less than 1 means no counters in the ones.",
    "Put 2 counters in the tenths.",
    "Put 0 in the hundredths and 1 in the thousandths.",
-   "So the number is 0.201."
+   "So the number is 0.201. Now find another way."
   ],
   "why": "0 holds the empty place.",
   "say": [
@@ -1518,12 +1518,12 @@
    "n": 4,
    "1": "There are 0 tenths. What do we write after the point?"
   },
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers with 0 tenths and 4 thousandths.",
   "steps": [
    "The ones digit is 3.",
    "0 tenths: write 0 after the point.",
    "Pick a hundredths digit: 1. Then write 4.",
-   "So the number is 3.014."
+   "So the number is 3.014. Now find another way."
   ],
   "why": "0 holds the empty tenths place.",
   "say": [

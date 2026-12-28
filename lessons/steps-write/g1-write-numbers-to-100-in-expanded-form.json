@@ -615,7 +615,7 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "2": "How much is 8 tens?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers between 80 and 90 in expanded form.",
   "steps": [
    "Pick 83.",
    "It has 8 tens and 3 ones.",
@@ -631,12 +631,12 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["83 = ? + ?"]}]], "write": [{"k": "eq", "rows": ["83 = ? + ?"]}, {"k": "eq", "rows": ["83 = ? + 3"]}, {"k": "eq", "rows": ["83 = 80 + 3"]}, {"k": "eq", "rows": ["83 = 80 + 3", "87 = 80 + 7", "81 = 80 + 1"]}]}
  },
  "youdo-13": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers to make with tens and ones cards.",
   "steps": [
    "Pick 30. It is 3 tens.",
    "Pick 4. It is 4 ones.",
    "3 tens and 4 ones is 34.",
-   "So 30 + 4 = 34."
+   "So 30 + 4 = 34. Now find another way."
   ],
   "why": "The tens part and the ones part make the number.",
   "say": [

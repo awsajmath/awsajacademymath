@@ -419,7 +419,7 @@
    "type": "wp_timesmany",
    "unknown": "one",
    "band": 1,
-   "q": "Lily has QR 28. That is 4 times as much as Saad has. How much does Saad have?"
+   "q": "Huda has QR 28. That is 4 times as much as Saad has. How much does Saad have?"
   },
   "G4_Solve_problems_with_multiplication|youdo|2": {
    "type": "wp_equalgroups",

@@ -461,7 +461,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "What game needs a shape that rolls?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a way to use the shape we pick.",
   "steps": [
    "Pick the sphere.",
    "It rolls every way.",

@@ -82,7 +82,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Which shape has 5 straight sides?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 shapes with more than 4 straight sides.",
   "steps": [
    "More than 4 sides is 5, 6 or more.",
    "Draw 5 straight sides that join: a pentagon.",
@@ -567,7 +567,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Which 3D shape is a can?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 things in the room and their 3D shapes.",
   "steps": [
    "Pick up a ball. It is round all over: a sphere.",
    "Pick up a book. It has 6 flat faces: a rectangular prism.",

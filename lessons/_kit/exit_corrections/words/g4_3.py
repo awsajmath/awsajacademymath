@@ -525,16 +525,16 @@ D['g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-mul
         S('Divide', BM([(1, '9', 'y')] * 5, l=['rope'], top='45'), '“45 ÷ 9 = 5, so n = **5**. 5 times as long.”')],
         ('Rope: 30 feet. String: 5 feet. How many times as long?', '6', '150'), use='paper strips')], short='The rope'),
     Q('28 = 4 × s, so s = 7', '7', [
-    W('112', 'Multiplied', 'Saw “times” and did **28 × 4 = 112**. But Lily has more, so Saad has less.', 'Lily has the bigger number.', [
-        S('Who has more?', times('Saad', 'Lily', 4, '?'), '“Lily has 4 times as much. **Lily** has more. Saad has less than 28.”'),
-        S('Share 28 into 4 parts', BM([(1, '?', 'b')] * 4, l=['Lily'], top='28'), '“4 equal parts make 28. What is 1 part?”'),
-        S('Find 1 part', times('Saad', 'Lily', 4, 7), '“28 ÷ 4 = 7. s = 7. Saad has **QR 7**.”')],
-        ('Lily has QR 20. That is 5 times what Saad has. Saad?', 'QR 4', 'QR 100'), use='28 counters'),
+    W('112', 'Multiplied', 'Saw “times” and did **28 × 4 = 112**. But Huda has more, so Saad has less.', 'Huda has the bigger number.', [
+        S('Who has more?', times('Saad', 'Huda', 4, '?'), '“Huda has 4 times as much. **Huda** has more. Saad has less than 28.”'),
+        S('Share 28 into 4 parts', BM([(1, '?', 'b')] * 4, l=['Huda'], top='28'), '“4 equal parts make 28. What is 1 part?”'),
+        S('Find 1 part', times('Saad', 'Huda', 4, 7), '“28 ÷ 4 = 7. s = 7. Saad has **QR 7**.”')],
+        ('Huda has QR 20. That is 5 times what Saad has. Saad?', 'QR 4', 'QR 100'), use='28 counters'),
     W('24', 'Subtracted 4', 'Did **28 − 4 = 24**. That is 4 riyals less, not 4 times.', '4 equal parts make 28. Divide.', [
-        S('Draw 4 equal parts', BM([(1, '?', 'b')] * 4, l=['Lily'], top='28'), '“4 times as much: Lily has **4 equal parts**.”'),
+        S('Draw 4 equal parts', BM([(1, '?', 'b')] * 4, l=['Huda'], top='28'), '“4 times as much: Huda has **4 equal parts**.”'),
         S('Share 28', G(7, 7, 7, 7), '“I share 28 into 4 groups. Each group has **7**.”'),
-        S('Check it', times('Saad', 'Lily', 4, 7), '“4 × 7 = 28. It works. Saad has **QR 7**.”')],
-        ('Lily has QR 18. That is 3 times what Saad has. Saad?', 'QR 6', 'QR 15'), use='28 counters')], short='Lily and Saad')]
+        S('Check it', times('Saad', 'Huda', 4, 7), '“4 × 7 = 28. It works. Saad has **QR 7**.”')],
+        ('Huda has QR 18. That is 3 times what Saad has. Saad?', 'QR 6', 'QR 15'), use='28 counters')], short='Huda and Saad')]
 
 D['g4-find-missing-numbers'] = [Q('536 + 275 = 540 + 271', '271', [
     W('279', 'Added 4 to both', '536 to 540 is 4 more. Then added 4 to 275 too: **275 + 4 = 279**. Now one side is 8 too much.', 'One number goes up 4, so the other goes down 4.', [

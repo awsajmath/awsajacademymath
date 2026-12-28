@@ -68,5 +68,13 @@
 "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number|youdo-6|rounding": ["3 ways:", "1,980 × 31, 3,010 × 21, 1,020 × 58"],
 "g5-ratio-and-fractions|youdo-8|datatable": ["Blue:", "3 : 4 is 4/7, 2 : 5 is 5/7, 1 : 6 is 6/7"],
 "g5-solve-one-step-equations-with-a-bar-model|youdo-7|partwhole": "n − [1] = 12, n = [13];   n − [4] = 12, n = [16];   n − [7] = 12, n = [19]",
-"g5-solve-one-step-equations-with-a-bar-model|youdo-7|barmodel": "n − [2] = 12, n = [14];   n − [3] = 12, n = [15];   n − [6] = 12, n = [18]"
+"g5-solve-one-step-equations-with-a-bar-model|youdo-7|barmodel": "n − [2] = 12, n = [14];   n − [3] = 12, n = [15];   n − [6] = 12, n = [18]",
+"g1-recognise-tens-and-ones|youdo-8|bundles": "The 3 ways: [32], [52] and [53]",
+"g1-subtract-across-10|youdo-10|tenframe": "*14 − 4 = 10, 10 − 4 = 6* ; *16 − 6 = 10, 10 − 2 = 8*",
+"g2-equivalent-capacities-and-volumes-litres-and-millilitres|youdo-10|convert": ["1 L = ", "5 × 200 mL, 10 × 100 mL, 20 × 50 mL"],
+"g4-convert-units-of-time|youdo-8|hundred": "3 ways: [15], [17] and [20] days",
+"g4-convert-units-of-time|youdo-9|convert": ["", "2 hours = 120 minutes ; 2 minutes = 120 seconds"],
+"g5-classify-two-dimensional-figures-in-a-hierarchy|youdo-8|datatable": ["3 ways:", "square, rectangle ; rhombus, parallelogram ; parallelogram, quadrilateral"],
+"g5-classify-two-dimensional-figures-in-a-hierarchy|youdo-8|geoboard": "Every square is a [rectangle] .  Every rhombus is a [parallelogram]",
+"g5-classify-two-dimensional-figures-in-a-hierarchy|youdo-8|grid": "Every square is a [rhombus] .  Every rectangle is a [parallelogram]"
 }

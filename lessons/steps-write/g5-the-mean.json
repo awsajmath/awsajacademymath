@@ -292,7 +292,7 @@
    "The mean is 8, so the total is 3 × 8 = 24.",
    "24 − 10 = 14 is left.",
    "Break 14 into 2 numbers: 6 and 8.",
-   "So the numbers could be 10, 6 and 8."
+   "So the numbers could be 10, 6 and 8. Now find another way."
   ],
   "why": "The total is the mean × how many numbers.",
   "say": [
@@ -433,7 +433,7 @@
    "2 + 5 + 8 = 15.",
    "The new total must be a multiple of 4. Choose 16.",
    "15 + 1 = 16, so add the number 1.",
-   "So the mean is 16 ÷ 4 = 4."
+   "So the mean is 16 ÷ 4 = 4. Now find another way."
   ],
   "why": "The mean is the total ÷ how many numbers.",
   "say": [

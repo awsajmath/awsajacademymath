@@ -215,12 +215,12 @@
   "answer": "The perimeter is 24 cm."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different rectangles with a perimeter of 18 cm.",
   "steps": [
    "A length and a width make half the perimeter.",
    "Half of 18 is 9.",
    "6 + 3 = 9. Draw 6 squares by 3 squares.",
-   "So one rectangle is 6 cm by 3 cm."
+   "So one rectangle is 6 cm by 3 cm. Now find another way."
   ],
   "why": "Different rectangles can have the same perimeter.",
   "say": [
@@ -318,7 +318,7 @@
    "Pick a shape: a square has 4 sides.",
    "Try 5 cm: 5 + 5 + 5 + 5 = 20. Too small.",
    "Try 6 cm: 6 + 6 + 6 + 6 = 24.",
-   "So 4 sides of 6 cm make 24 cm."
+   "So 4 sides of 6 cm make 24 cm. Now find another way."
   ],
   "why": "The perimeter is all the sides added together.",
   "say": [

@@ -630,7 +630,7 @@
    "2 m is 8 fourths. 3 fourths are left.",
    "8 fourths − 3 fourths = 5 fourths. This is cut.",
    "Break 5 fourths into 2 fourths and 3 fourths. 2 fourths is 1 half.",
-   "So the pieces could be 1 half m and 3 fourths m."
+   "So the pieces could be 1 half m and 3 fourths m. Now find another way."
   ],
   "why": "The pieces and the rope that is left make 2 m.",
   "say": [
@@ -681,7 +681,7 @@
   }
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: both ways to make an answer less than 1.",
   "steps": [
    "Change to eighths: 7, 4 and 2 eighths.",
    "7 + 4 = 11 eighths. This is too much, so use − first.",

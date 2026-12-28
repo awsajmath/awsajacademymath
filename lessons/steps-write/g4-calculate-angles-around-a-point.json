@@ -276,7 +276,7 @@
    "Around a point is 360°.",
    "360 − 150 = 210.",
    "Break 210 into 100 and 110.",
-   "So the other angles can be 100° and 110°."
+   "So the other angles can be 100° and 110°. Now find another way."
   ],
   "why": "A full turn is 360°.",
   "say": [
@@ -373,6 +373,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What mistake did Jassim make?"},
   "goal": "We decide: is it true that x is 50°?",
   "steps": [
    "The angles go all the way around a point. The sum is 360°.",
@@ -508,7 +509,7 @@
    "All the angles make 360°.",
    "Pick 4 equal angles.",
    "360 ÷ 4 = 90.",
-   "So 4 angles of 90° go around a point."
+   "So 4 angles of 90° go around a point. Now find another way."
   ],
   "why": "Equal angles share 360° equally.",
   "say": [

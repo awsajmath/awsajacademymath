@@ -1489,7 +1489,7 @@
    "240 is 24 tens.",
    "Pick 3 tens in each box.",
    "24 tens ÷ 3 tens = 8.",
-   "So 240 ÷ 30 = 8 boxes."
+   "So 240 ÷ 30 = 8 boxes. Now find another way."
   ],
   "why": "Tens ÷ tens gives a number of groups.",
   "say": [
@@ -2922,7 +2922,7 @@
    "1,800 is 18 hundreds.",
    "3 × 6 = 18.",
    "3 tens × 6 tens = 18 hundreds.",
-   "So 30 × 60 = 1,800."
+   "So 30 × 60 = 1,800. Now find another way."
   ],
   "why": "Tens × tens makes hundreds.",
   "say": [

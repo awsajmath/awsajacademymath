@@ -414,7 +414,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "How can we make a different shape?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes to make with triangles.",
   "steps": [
    "Color 2 triangles side by side.",
    "They make 1 new shape.",
@@ -432,7 +432,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What shapes did the line make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: different pieces we can make with 1 line.",
   "steps": [
    "Draw a line from the top corner to the bottom.",
    "That makes 2 triangles.",

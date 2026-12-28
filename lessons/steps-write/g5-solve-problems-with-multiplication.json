@@ -416,7 +416,7 @@
    "Choose 12.",
    "12 × 100 = 1,200.",
    "1,200 − 12 = 1,188.",
-   "So 12 × 99 = 1,188. It is between 1,000 and 2,000."
+   "So 12 × 99 = 1,188. It is between 1,000 and 2,000. Now find another way."
   ],
   "why": "99 groups are 1 group fewer than 100 groups.",
   "say": [
@@ -552,7 +552,7 @@
    "24 = 12 × 2.",
    "Move the 2 to the other number.",
    "2 × 15 = 30.",
-   "So 24 × 15 = 12 × 30."
+   "So 24 × 15 = 12 × 30. Now find another way."
   ],
   "why": "We only change the order of the factors.",
   "say": [

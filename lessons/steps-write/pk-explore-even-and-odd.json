@@ -484,7 +484,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Is 4 even or odd?"},
-  "goal": "We find: one that works.",
+  "goal": "We decide: if the number of eyes is odd or even.",
   "steps": [
    "Draw an alien.",
    "Draw 2 eyes. They are partners.",

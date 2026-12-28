@@ -269,7 +269,7 @@
   "keep": [{"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "5", "?"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["box", "1", "700"], ["bag", "4", "300"], ["total", "5", "1,000"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, 2, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["eq", "5 kg + 1 kg = 6 kg", 34]]}, {"k": "gk", "p": [["bar", [["Tamim", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1,000 g", "r"]]], ["Reem", [[1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"], [1, "1 kg", "b"]]]]], ["opt", ["Tamim", "Reem", ["both", "now"]]]]}]
  },
  "youdo-5": {
-  "asks": {"n": 4, "3": "We have 4 kg. What is 200 g + 600 g?"},
+  "asks": {"n": 3, "2": "We have 4 kg. What is 200 g + 600 g?"},
   "goal": "We find: the total mass of the flour and the sugar.",
   "steps": [
    "Add the kilograms: 3 + 1.",
@@ -286,12 +286,12 @@
   "keep": [-1, 2, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "?"]], {"hl": [[1, 2], [2, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["", "kg", "g"], ["flour", "3", "200"], ["sugar", "1", "600"], ["total", "4", "800"]], {"hl": [[3, 1], [3, 2]]}], ["opt", ["2 kg 400 g", "4 kg 200 g", ["4 kg 800 g", "now"], "5 kg 800 g"], {"per": 2}]]}]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 pairs of masses that are 500 g apart.",
   "steps": [
    "Pick the light bag: 200 g.",
    "The heavy bag is 500 g more.",
    "200 + 500 = 700.",
-   "So 700 g − 200 g = 500 g."
+   "So 700 g − 200 g = 500 g. Now find another way."
   ],
   "why": "The difference is how much heavier one bag is.",
   "say": [
@@ -487,7 +487,7 @@
    "Pick 2 bags: 1 kg 100 g and 1 kg 700 g.",
    "1 kg + 1 kg = 2 kg.",
    "100 g + 700 g = 800 g.",
-   "So the total is 2 kg 800 g. It is less than 4 kg."
+   "So the total is 2 kg 800 g. It is less than 4 kg. Now find another way."
   ],
   "why": "We add kilograms to kilograms and grams to grams.",
   "say": [

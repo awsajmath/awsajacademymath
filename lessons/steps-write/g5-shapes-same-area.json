@@ -320,12 +320,12 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different shapes with an area of 10 cm².",
   "steps": [
    "Draw a rectangle with 8 squares: 4 by 2.",
    "Add 2 squares on one side.",
    "Count all the squares: 8 + 2 = 10.",
-   "So the shape has an area of 10 cm² and is not a rectangle."
+   "So the shape has an area of 10 cm² and is not a rectangle. Now find another way."
   ],
   "why": "Area counts the squares inside, not the shape.",
   "say": [
@@ -486,6 +486,7 @@
   }
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "Which numbers multiply to make 18?"},
   "goal": "We find: 2 different rectangles with an area of 18 cm².",
   "steps": [
    "Area = length × width. Find 2 numbers that multiply to make 18.",

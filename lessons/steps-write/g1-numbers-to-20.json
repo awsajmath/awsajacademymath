@@ -16,6 +16,7 @@
   "answer": "15 comes after 14."
  },
  "youdo-3": {
+  "asks": {"n": 5, "1": "What number is 1 less than 10?"},
   "goal": "We find: the missing numbers on the number track.",
   "steps": [
    "Read 10, 11 and 14.",
@@ -613,7 +614,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-14": {
-  "goal": "We find: one that works.",
+  "goal": "We find: the number we make with 10 and some more.",
   "steps": [
    "The first ten frame is full: 10.",
    "Draw 4 counters in the second ten frame.",

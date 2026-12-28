@@ -539,7 +539,8 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 51.5, 48, "1", "k", 30], ["t", 142, 48, "2", "k", 30], ["t", 51.5, 138.6, "3", "k", 30], ["t", 142, 138.6, "4", "k", 30]]}, {"k": "own", "marks": [["ring", 5.3, 3.7, 181.1, 90.5]]}, {"k": "own", "marks": [["paint", "M6.0 4h90v90h-90z", "b"], ["paint", "M96.0 4h90v90h-90z", "b"]]}, {"k": "own", "marks": [["paint", "M6.0 4h90v90h-90z", "b"], ["paint", "M96.0 4h90v90h-90z", "b"], ["paint", "M230.0 4h90v90h-90z", "b"], ["paint", "M230.0 94h90v90h-90z", "b"], ["paint", "M454.0 4h90v90h-90z", "b"], ["paint", "M544.0 94h90v90h-90z", "b"]]}]}
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 4, "1": "How many dots are in 1 half of the bar?"},
+  "goal": "We find: 1 half and 2 fourths of the same number.",
   "steps": [
    "Draw 3 dots in each part. That is 12 dots.",
    "1 half of the bar has 6 dots.",

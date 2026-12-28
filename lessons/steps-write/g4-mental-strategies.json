@@ -604,7 +604,7 @@
    "Pick a number that ends in 99: 2,999.",
    "Round it to 3,000. 6,250 − 3,000 = 3,250.",
    "I took away 1 too many. Add 1: 3,251.",
-   "So 6,250 − 2,999 = 3,251."
+   "So 6,250 − 2,999 = 3,251. Now find another way."
   ],
   "why": "2,999 is 3,000 − 1, so we add 1 back.",
   "say": [
@@ -621,7 +621,7 @@
    "Pick a number that ends in 99: 1,999.",
    "It is 1 less than 2,000.",
    "2,000 + 3,000 = 5,000, so add 1 to 3,000.",
-   "So 1,999 + 3,001 = 5,000."
+   "So 1,999 + 3,001 = 5,000. Now find another way."
   ],
   "why": "1 less in one number is 1 more in the other number.",
   "say": [

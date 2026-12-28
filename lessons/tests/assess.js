@@ -350,8 +350,9 @@
   function minimalBtns(name, x) {
     if (!x || !x.paper) return '';
     return `<span class="ab3-min" data-ab3-min><b>Minimal help</b><a href="${esc(url(x.paper))}" target="_blank" rel="noreferrer" title="${esc(name)} with only the problems and room to work (PDF)" data-min-part="paper">${IC3.paper}Paper</a>` +
-      (x.key ? `<a class="k" href="${esc(url(x.key))}" target="_blank" rel="noreferrer" title="The answer key of this minimal help paper (PDF)" data-min-part="key">${IC3.key}Key</a>` : '') + '</span>';
+      (x.key ? `<a class="k" href="${esc(url(x.key))}" target="_blank" rel="noreferrer" title="The answer key of this minimal help paper (PDF)" data-min-part="key">${IC3.key}Key</a>` : '') + minAssign(x.paper) + '</span>';
   }
+  const minAssign = p => { const A = window.AwsajAssign, t = A && A.testOf(p); return t && A.on(t) ? `<button type="button" class="asg-mb" data-assign-test="${esc(t)}" title="Assign the minimal help paper: Seesaw, Google Classroom or a Google Form with scores">Assign</button>` : ''; };
   // the two forms of a domain test for block3. Its explain page opens from the Challenge button (home/challenge.js), not here (Tim, 25 Dec)
   // each is [name, paper, key, its minimal help paper and key]
   function examForms(e) {

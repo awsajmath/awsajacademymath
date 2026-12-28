@@ -300,6 +300,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How do we move the triangle?"},
   "goal": "We find: how to move each shape to make the roof.",
   "steps": [
    "Look at the 2 spaces in the roof.",
@@ -447,7 +448,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "What can a square and triangle make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a picture with 1 square and 2 triangles.",
   "steps": [
    "Draw 1 square.",
    "Put a triangle on top. It is a house.",

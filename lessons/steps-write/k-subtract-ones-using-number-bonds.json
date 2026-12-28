@@ -296,7 +296,7 @@
   "answer": "9 − 5 = 4. 19 − 5 = 14."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a subtraction fact and its matching teen fact.",
   "steps": [
    "Pick a fact: 8 − 5 = 3.",
    "Put a ten with the 8: 18.",
@@ -463,7 +463,7 @@
    "13 has 1 ten and 3 ones.",
    "The ones must leave 3.",
    "7 − 4 = 3.",
-   "So 17 − 4 = 13."
+   "So 17 − 4 = 13. Now find another way."
   ],
   "why": "The ten stays the same. Only the ones change.",
   "say": [

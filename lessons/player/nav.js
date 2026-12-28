@@ -311,13 +311,15 @@
       h += row('mats', 'list', 'Materials list', 'What to get ready: manipulatives and how many', '', null);
     }
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is checked<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Check at least one row'}</small></button>`;
+    // the Print button has a foot of its own under the rows, so it never lies over one of them ("Answer keys")
+    const foot = `<div class="pp-foot"><button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is checked<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Check at least one row'}</small></button></div>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
     // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
     if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
     { const HW = window.AwsajHomework; if (HW && HW.print && HW.support) h += `<div class="pp-more">Homework: ${open(HW.support, 'Support level')}</div>`; }
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
-    printBox.innerHTML = h + '</div>';
+    const at = printBox.querySelector('.npb'), y = at ? at.scrollTop : 0;
+    printBox.innerHTML = h + '</div>' + foot; if (y) printBox.querySelector('.npb').scrollTop = y;
   }
   printBox.addEventListener('change', e => {
     /* student pages switches (printSt) */

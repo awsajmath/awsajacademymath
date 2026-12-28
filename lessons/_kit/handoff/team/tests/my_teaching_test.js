@@ -121,6 +121,8 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   // the intervention group follows the Grade 3 calendar; its first step is Form A (audit #42), then the lessons
   ok(/Give the strand assessment \(Form A\)/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()), 'the one next step: Form A before the first lesson');
   await p.evaluate(F => { const g = AwsajTeaching.store.get().groups.find(x => x.id === F); AwsajTeaching.store.give(F, 'strand:' + g.strand + ':d:1', 'g'); }, F); await p.waitForTimeout(300);
+  // audit 3: after Form A the card asks for the start grade and the path, then the lessons start
+  ok(/Choose the start grade/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()), 'after Form A: the start grade is asked'); await p.locator(`[data-mt-group="${F}"] [data-ns-do="grade"]`).last().click(); await p.locator(`[data-mt-group="${F}"] [data-ns-do="place"]`).click(); await p.waitForTimeout(300);
   ok(/follows the Grade 3 calendar/i.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] [data-mt-today] .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
   // both tests at the end of a domain are required for an Intervention group (Tim, 25 Dec): the strand retest (Form B) on the
   // school day before, then the grade level domain assessment; no lesson on those two days

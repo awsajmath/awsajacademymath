@@ -244,7 +244,7 @@
    "Pick a jump: 1 half.",
    "2 halves make 1.",
    "4 halves make 2.",
-   "So 4 × 1 half = 2."
+   "So 4 × 1 half = 2. Now find another way."
   ],
   "why": "2 halves make each whole.",
   "say": [
@@ -538,7 +538,7 @@
    "Pick a unit fraction: 1 fourth.",
    "4 fourths make 1. I need 1 more.",
    "5 × 1 fourth = 5 fourths.",
-   "So 5 × 1 fourth = 1 and 1 fourth."
+   "So 5 × 1 fourth = 1 and 1 fourth. Now find another way."
   ],
   "why": "5 fourths is 1 whole and 1 fourth.",
   "say": [

@@ -2070,6 +2070,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Which shape has 1 circle and a point?"},
   "goal": "We find: the thing that matches each shape.",
   "steps": [
    "The cylinder has 2 circle ends. Match the can.",
@@ -5504,6 +5505,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "Which shape has flat faces and a point?"},
   "goal": "We find: the cone and the pyramid.",
   "steps": [
    "Say each name: cylinder, cone, cube, pyramid, sphere.",
@@ -5980,7 +5982,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What thing looks like a cylinder?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a sphere and a cylinder to draw.",
   "steps": [
    "A sphere is round like a ball.",
    "Draw a ball.",
@@ -5999,7 +6001,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Which shape has no flat face?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: all the shapes that have a flat face.",
   "steps": [
    "The cube and the pyramid have flat faces.",
    "The cylinder has 2 flat faces.",

@@ -322,7 +322,7 @@
   "answer": "The total volume is 20 L."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how much water is in A and in B.",
   "steps": [
    "Pick A: 50 mL.",
    "70 − 50 = 20. B has 20 mL.",
@@ -459,7 +459,7 @@
    "Pick 1 size: 2 L.",
    "Count in 2s to 10: 2, 4, 6, 8, 10.",
    "That is 5 bottles.",
-   "So 5 bottles of 2 L make 10 L."
+   "So 5 bottles of 2 L make 10 L. Now find another way."
   ],
   "why": "Equal bottles make equal groups.",
   "say": [

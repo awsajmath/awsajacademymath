@@ -404,7 +404,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What shape is a cylinder's flat face?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the shape of each print.",
   "steps": [
    "Pick the cube. Its face is a square. Draw a square.",
    "Pick the cylinder. Its flat face is a circle.",

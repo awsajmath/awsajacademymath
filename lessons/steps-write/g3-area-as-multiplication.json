@@ -186,7 +186,7 @@
   "keep": [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7 cm", "side": "2 cm"}, {"k": "eq", "rows": ["2 × 7 = 14", "Area = 14 square cm"], "size": 32}]]
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different rectangles with an area of 18 square units.",
   "steps": [
    "Find 2 numbers that multiply to 18: 3 and 6.",
    "Draw 3 rows of 6 squares.",

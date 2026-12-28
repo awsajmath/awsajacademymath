@@ -2,6 +2,7 @@
 //   python3 -m http.server PORT   (repo root)   then   node lessons/_kit/handoff/team/tests/next_step_test.js PORT [clicks|year]
 // clicks: one Grade 4 group goes from Base Ten to Fractions to Geometry. Every school day the step's own buttons are pressed, on a
 //         different page each time, and the three pages are compared.
+//         (the start grade, the required step check and the end at the group's own grade: next_step_paths_test.js, no browser)
 // year:   every grade, pacing and path (and the Intervention pathway's own dates), every school day of the year: the step, My
 //         Teaching's week, its next assessment and its dates agree, and no lesson comes before a required assessment.
 'use strict';
@@ -42,12 +43,13 @@ async function clicks(way) {
       if (/wait|practice|end/.test(m.k) || (taught && /lesson|full/.test(m.k))) break;
       if (/retest|domain/.test(m.k) && (await M.evaluate(() => AwsajNext.stepOf(AwsajNext.groupNow('g1')).date)) > day) break;
       const P = [M, S][turn++ % 2], b = P.locator('[data-ns="g1"] [data-ns-do]:visible'); 
-      if (m.k === 'place') await P.click('[data-ns="g1"] [data-ns-val="G2"]'); else if (way === 'catch' && m.k === 'lesson' && turn % 5 === 0) { await P.click('[data-ns="g1"] [data-ns-do="not"]'); continue; } else await b.first().click();
+      if (m.k === 'place') { await P.click('[data-ns="g1"] [data-ns-do="grade"][data-ns-val="G2"]'); await P.click(`[data-ns="g1"] [data-ns-do="pway"][data-ns-val="${way}"]`); await P.click('[data-ns="g1"] [data-ns-do="place"]'); }   // audit 3: the grade, the path, then Start
+      else if (m.k === 'move') { await P.click('[data-ns="g1"] [data-ns-do="stay"]'); continue; } else if (way === 'catch' && m.k === 'lesson' && turn % 5 === 0) { await P.click('[data-ns="g1"] [data-ns-do="not"]'); continue; } else await b.first().click();
       if (/lesson|full/.test(m.k)) taught = true; if (m.k === 'full') taught = false;
     }
   }
   const order = seen.filter(k => /start|place|retest|domain|wait/.test(k)).join(' ');
-  ok(order === 'start retest domain wait start place retest domain wait start place', way + ': the order was ' + order);
+  ok(order === 'start place retest domain wait start place retest domain wait start place', way + ': the order was ' + order);
   const g = await M.evaluate(() => AwsajNext.groupNow('g1')); ok(g.strand === 'geometry' && (g.was || []).length === 2, way + ': the group is on Geometry, with 2 earlier settings: ' + g.strand + ' ' + JSON.stringify(g.was));
   await M.reload(); await M.waitForFunction(() => window.AwsajHome); await M.evaluate(() => AwsajHome.go({ p: 'track' })); await M.waitForSelector('[data-mt-group] .ns:not([hidden])'); await same('after a reload');
   ok(!c.errs.length, way + ': page errors ' + c.errs.slice(0, 3)); await c.close();
@@ -68,7 +70,7 @@ async function year(grades) {
           const v = T.view(g, D), A = T.assess(v, D), wk = T.week(v), b = wk.blocks.find(x => x.d >= t), q = b && b.items.find(x => !v.g.marks[x.key]);
           if (v.C.id !== r.cur) F('block', `${id}: the card is in ${r.cur}, My Teaching in ${v.C.id}`);
           if (/lesson|full/.test(r.kind) && !taught && !(b && b.test) && (q || (T.nextLesson(v, b ? b.d : t) || {}).q || {}).key !== r.key) F('lesson', `${id}: card ${r.key}, week ${q && q.key} on ${b && b.d}`);
-          if (!/lesson|full|practice|check|wait|end/.test(r.kind) && b && b.d === t && q) F('lesson too early', `${id}: "${r.title}", but the week shows ${q.key}`);
+          if (!/lesson|full|practice|check|reteach|move|wait|end/.test(r.kind) && b && b.d === t && q) F('lesson too early', `${id}: "${r.title}", but the week shows ${q.key}`);
           if (/start|retest|domain/.test(r.kind)) { const x = A.all.find(y => y.key === r.key); if (!x) F('no assessment', `${id}: ${r.key} is not on My Teaching`); else { if (x.date !== r.date) F('date', `${id}: ${r.key} card ${r.date}, My Teaching ${x.date}`); if (!A.up || A.up.key !== r.key) F('upcoming', `${id}: card ${r.key}, soonest ${A.up && A.up.key}`); } if (r.date < t) F('late', `${id}: ${r.key} ${r.date}`); }
           if (/lesson|practice/.test(r.kind)) { const x = A.up; if (x && x.key === 'strand2:' + r.sl + ':' + r.cur && x.date !== r.order[2].date) F('date', `${id}: retest card ${r.order[2].date}, My Teaching ${x.date}`); }
           const ov = r.kind === 'lesson' || r.kind === 'full';

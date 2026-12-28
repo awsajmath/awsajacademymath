@@ -136,7 +136,7 @@
    "4 × 20 = 80, so use 80.",
    "92 − 80 = 12.",
    "12 ÷ 4 = 3, so 12 works too.",
-   "So 92 = 80 + 12."
+   "So 92 = 80 + 12. Now find another way."
   ],
   "why": "In an area model we can break the number in different ways.",
   "say": [
@@ -315,7 +315,7 @@
    "3 × 20 = 60, so the number is more than 60.",
    "Add 4 more threes: 60 + 12 = 72.",
    "20 + 4 = 24.",
-   "So 72 ÷ 3 = 24."
+   "So 72 ÷ 3 = 24. Now find another way."
   ],
   "why": "The area model adds the parts of the answer.",
   "say": [

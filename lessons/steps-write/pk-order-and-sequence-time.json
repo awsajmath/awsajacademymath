@@ -375,7 +375,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "3": "Which order goes from short to tall?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 towers to draw, from short to tall.",
   "steps": [
    "Draw a tower of 1 cube.",
    "Draw a tower of 3 cubes.",

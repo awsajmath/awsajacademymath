@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 2 more than 22?"},
   "goal": "We find: the next number in 2s: 18, 20, 22, ?",
   "steps": [
    "Read 18, 20, 22.",
@@ -499,7 +500,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "3": "The clock shows 8 again. Is it morning or night?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the 2 times of day our clock can show.",
   "steps": [
    "Draw 8 o'clock.",
    "The clock shows 8 in the morning.",

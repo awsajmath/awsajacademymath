@@ -514,12 +514,12 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 shapes to draw with a perimeter of 30 cm.",
   "steps": [
    "30 ÷ 5 = 6, so the shape has 6 outside sides.",
    "Draw 2 squares side by side.",
    "Count the outside sides: 6.",
-   "So the perimeter is 6 × 5 = 30 cm."
+   "So the perimeter is 6 × 5 = 30 cm. Now find another way."
   ],
   "why": "The perimeter is only the sides around the outside.",
   "say": [
@@ -591,7 +591,7 @@
    "The corner is 90°.",
    "Pick a bigger than 45°: 50°.",
    "90 − 50 = 40.",
-   "So a = 50° and b = 40°."
+   "So a = 50° and b = 40°. Now find another way."
   ],
   "why": "The 2 angles make the whole corner.",
   "say": [

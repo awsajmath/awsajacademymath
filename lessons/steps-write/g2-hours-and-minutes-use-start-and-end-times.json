@@ -279,7 +279,7 @@
    "Pick a start time: 5:45.",
    "1 hour later is 6:45.",
    "15 minutes later is 7:00. 5 more is 7:05.",
-   "So the movie is from 5:45 to 7:05."
+   "So the movie is from 5:45 to 7:05. Now find another way."
   ],
   "why": "The duration is the time from start to end.",
   "say": [
@@ -490,7 +490,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Where is the long hand after 35 minutes?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a start time and a finish time 35 minutes apart.",
   "steps": [
    "Pick a start: 2:10. The long hand is at 2.",
    "Count on in 5s: 5, 10, 15, 20, 25, 30, 35.",

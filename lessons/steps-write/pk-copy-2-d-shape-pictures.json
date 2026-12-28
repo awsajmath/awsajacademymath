@@ -263,7 +263,8 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 4, "1": "Which shape do we copy first?"},
+  "goal": "We find: 2 more shapes to draw, and how to copy them.",
   "steps": [
    "Draw a door and a window.",
    "Copy the square, then the roof.",
@@ -444,7 +445,7 @@
  },
  "youdo-5": {
   "asks": {"n": 3, "1": "How can we make a different picture?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different pictures with the same shapes.",
   "steps": [
    "Put the triangle on the square. Add the rectangle and the circle.",
    "Now move the shapes to new places.",

@@ -62,6 +62,10 @@ def _forms(s, esc):
     return a | {x.replace('</', '<\\/') for x in a}
 
 
+# a row at the very end of a text, plain or inside a JSON string
+THERE = re.compile(r'<div class=\\?"gbest\\?"(?:(?!<\\?/div>).)*<\\{0,2}/div>$', re.S)
+
+
 def _new(text, F, esc):
     """The rows of problems that had none. A row that is there already is left alone (its pre and post are apart)."""
     n, miss = 0, []
@@ -70,7 +74,7 @@ def _new(text, F, esc):
         for a in _forms(f['pre'] + f['post'], esc):
             k = next(len(x) for x in _forms(f['pre'], esc) if a.startswith(x)); parts = text.split(a); out = parts[0]
             for x in parts[1:]:                                                    # the slide note and the problem's own note
-                there = not k and 'gbest' in out[max(0, out.rfind('<div')):]       # it stands there already
+                there = not k and THERE.search(out[-3000:])                       # it stands there already (right before, not in the slide before)
                 out += a[:k] + ('' if there else json.dumps(d, ensure_ascii=False)[1:-1] if esc else d) + a[k:] + x; n += not there
             text = out
         if n == k0: miss.append(f['q'])

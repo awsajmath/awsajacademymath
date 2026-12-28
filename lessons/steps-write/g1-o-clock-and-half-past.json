@@ -298,7 +298,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Where does each hand go for 8:00?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: where the clock hands point at lunch and at bedtime.",
   "steps": [
    "Pick 12:30 for lunch.",
    "Minute hand on 6. Hour hand halfway between 12 and 1.",

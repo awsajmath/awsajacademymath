@@ -292,7 +292,7 @@
   "answer": "a), b) and d) have an area of 24 square cm."
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: two rectangles where B is 2 times A.",
   "steps": [
    "Draw A with 2 rows of 3. The area is 6 squares.",
    "2 × 6 = 12, so B has 12 squares.",
@@ -378,7 +378,7 @@
    "Area is length × width.",
    "I need 2 numbers with a product of 40.",
    "4 × 10 = 40.",
-   "So the sides can be 4 cm and 10 cm."
+   "So the sides can be 4 cm and 10 cm. Now find another way."
   ],
   "why": "Different rectangles can have the same area.",
   "say": [

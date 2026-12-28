@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "2": "What is 10 more than 30?"},
   "goal": "We find: the next 2 numbers in 10s: 10, 20, 30, ?, ?",
   "steps": [
    "Read 10, 20, 30.",
@@ -345,12 +346,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Which way must the token turn to face the house?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different routes from the token to the house.",
   "steps": [
    "The token faces up. Move 2 squares forward.",
    "Turn right. Now it faces right.",
    "Move 2 squares forward.",
-   "So the token stops at the house."
+   "So the token stops at the house. Now find another way."
   ],
   "why": "There is more than 1 way to go.",
   "say": [

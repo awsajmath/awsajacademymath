@@ -420,7 +420,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Is red above or below blue?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where each color goes on the tower.",
   "steps": [
    "Color the top cube red.",
    "Color the middle cube blue.",
@@ -454,7 +454,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "3": "Is the star above or below the circle?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where to draw the star and the circle.",
   "steps": [
    "Draw a circle.",
    "Draw a star over the circle.",

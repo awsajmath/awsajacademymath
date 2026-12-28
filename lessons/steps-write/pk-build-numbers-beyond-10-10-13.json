@@ -448,7 +448,7 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: one that works.",
+  "goal": "We find: the number we make when we draw more.",
   "steps": [
    "The first frame has 10.",
    "Draw 3 more counters.",
@@ -466,7 +466,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "13 is 10 and how many more?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 numbers that have 10 and some more.",
   "steps": [
    "Look at 12. It has 10 and 2 more.",
    "Look at 13. It has 10 and 3 more.",

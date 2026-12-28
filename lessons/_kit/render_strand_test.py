@@ -235,8 +235,8 @@ def notes(s, grades, form):
     lead = (f'<p class="lead"><b>{FORM_NAME[form]}.</b> Give the strand assessment before the strand is first taught. '
             f'Use Form A, and Form B for a second check later. About 3 to 4 minutes per grade; no timer, no calculator.</p>'
             '<ul class="rules"><li><b>Where to start:</b> every student starts at PK4 and climbs one grade at a time.</li>'
-            '<li><b>Pass a grade:</b> 2 or 3 of 3 right. <b>Miss a grade:</b> 0 or 1 right.</li><li><b>Stop rule:</b> after a missed grade, try the next one. If the student passes it, keep going. Stop after <b>2 missed grades in a row</b>. The paper shows every grade.</li>'
-            '<li><b>Start at</b> = the first of the 2 missed grades. If only Grade 5 is missed, start at Grade 5. <b>Secure at</b> = the grade before it. <b>3 or more grades below</b> the student\'s grade: generally '
+            '<li><b>Pass a grade:</b> 2 or 3 of 3 right. <b>Miss a grade:</b> 0 or 1 right.</li><li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. <b>Levels</b> (the whole score): <b>At Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less. The levels do not change the start grade.</li><li><b>Stop rule:</b> after a missed grade, try the next one. If the student passes it, keep going. Stop after <b>2 missed grades in a row</b>. The paper shows every grade.</li>'
+            '<li><b>Start at</b> = the first of the 2 missed grades. If only Grade 5 is missed, start at Grade 5. <b>At Target through</b> = the grade before it. <b>3 or more grades below</b> the student\'s grade: generally '
             'the pathway for this strand, starting at that grade; within 2 grades: grade level with support. The teacher decides (class, student, grouping).</li>'
             f'<li>Read any question aloud (the line is below). Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li>Every question is a problem from a key (critical) step of that grade on the strand pathway, drawn the same way, with new numbers.</li></ul>')

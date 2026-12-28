@@ -428,15 +428,15 @@
     return [page(cells(x0, 22, cols, rows, cell, cell, (x, y, i, c, r) => ICON[kinds[r % 4]](x + cell / 2, y + cell / 2, fills[Math.floor(r / 4)])),
       { title: 'Picture counters to count and sort', how: CUT })];
   }
-  // 30. Jug scale picture cards (0 to 1,000 ml): color in the water
+  // 30. Jug scale picture cards (0 to 1,000 mL): color in the water
   function jugCards() {
     const w = 92, h = 128, x0 = (210 - 2 * w) / 2;
     return [page(cells(x0, 24, 2, 2, w, h, (x, y) => { const jx = x + 22, jy = y + 18, jw = 42, jh = 92; let b = '';
       b += `<path d="M${jx} ${jy} h${jw} v${jh} q0 4 -4 4 h${-jw + 8} q-4 0 -4 -4 z" fill="#fff" stroke="${C.ink}" stroke-width=".8"/>` +
         `<path d="M${jx + jw} ${jy + 12} q16 0 16 22 q0 22 -16 22" fill="none" stroke="${C.ink}" stroke-width="2.4"/>`;
       for (let ml = 0; ml <= 1000; ml += 50) { const ty = jy + jh - ml / 1000 * (jh - 6), big = ml % 100 === 0;
-        b += ln(jx, ty, jx + (big ? 8 : 5), ty, { sw: big ? 0.5 : 0.3 }); if (big) b += tx(jx + 10, ty + 1.3, ml === 1000 ? '1,000 ml' : ml, 3.2, { a: 'start' }); }
-      return b + tx(x + w / 2, y + h - 6, 'Color the water up to the line.', 3.6); }), { title: 'Pitcher picture cards (0 to 1,000 ml)', how: CUT })];
+        b += ln(jx, ty, jx + (big ? 8 : 5), ty, { sw: big ? 0.5 : 0.3 }); if (big) b += tx(jx + 10, ty + 1.3, ml === 1000 ? '1,000 mL' : ml, 3.2, { a: 'start' }); }
+      return b + tx(x + w / 2, y + h - 6, 'Color the water up to the line.', 3.6); }), { title: 'Pitcher picture cards (0 to 1,000 mL)', how: CUT })];
   }
   // 31. Balance scale picture cards (no real weighing): a pan balance and a kitchen scale (0 to 1 kg)
   function balanceCards() {
