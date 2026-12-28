@@ -213,16 +213,28 @@
 
   // a click anywhere on a part (its name or its empty space, Tim 6 Dec) goes to its first slide; in the PDF view, to the
   // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
+  // Show or Print (home/grouppop.js): the Group lesson, Extra Practice, Advanced Practice and Homework ask first. The part you are
+  // already in does not, and neither does a teacher who chose Show in the Print settings
+  const ASK = { 'Extra Practice': 'extra', 'Mastery Practice': 'ms', 'Advanced Practice': 'ms', Homework: 'hw' };
+  function ask(at, title, rows) {
+    const A = window.AwsajShowPrint, N = window.AwsajNav;
+    A.open(at, { title, rows: rows.map(r => ({ name: r.name, note: r.note, show: r.show, print: () => N.openPrint({ only: r.only }) })) });
+  }
   function onClick(e) {
     if (e.target.closest('a')) return;                       // the Paper link opens its deck
     if (e.target.closest('.pb-hwy, .pb-hwback')) return void window.AwsajHwCheck.click();
     const S = window.AwsajShort, gb = e.target.closest('[data-groups]');
+    const can = e.isTrusted && window.AwsajShowPrint && window.AwsajNav;
+    if (gb && S && can && +gb.dataset.groups > 1 && !gb.classList.contains('on')) { const n = +gb.dataset.groups;
+      return void ask(gb, n + ' groups', [{ only: 'g' + n, show: () => S.start(n) }]); }
     if (gb && S) return void (gb.dataset.groups === '1' ? S.setOn(false) : S.start(+gb.dataset.groups));
     if (e.target.closest('[data-who]') && S) return void S.who(e.target.closest('[data-who]'));
     const two = e.target.closest('[data-two-go]'), pt = two ? el.querySelector('.pb-part[data-name="You Do"]') : e.target.closest('.pb-part');   // "Day 2 starts" = You Do
     const g = e.target.closest('.pb-dot'); if (!g && !pt) return;
     if (!g && !two && e.isTrusted && pt.classList.contains('here') && pt.querySelector('.pb-dot.c') && pt.querySelectorAll('.pb-dot').length > 1) return void openPick(pt);
     openPick(null);
+    if (can && !g && !two && ASK[pt.dataset.name] && !pt.classList.contains('here')) { const i = +pt.dataset.part.split(' ')[0];
+      return void ask(pt, pt.dataset.name, [{ only: ASK[pt.dataset.name], show: () => go(i) }]); }
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
     go(i);
@@ -250,6 +262,7 @@
     const before = ap ? document.getElementById('apHdrAns') || document.getElementById('apHdrPrint') : document.getElementById('navTitle');
     if (ap) host.insertBefore(el, before); else host.insertBefore(el, before);
     el.addEventListener('click', onClick);
+    if (!window.AwsajShowPrint && siteRoot) { const sc = document.createElement('script'); sc.src = new URL('home/grouppop.js', siteRoot).href; document.body.appendChild(sc); }
     render();
     loadDecks().then(render);
     // yesterday's homework: its button before Warm-up, and its own row when it is open (hwcheck.js)

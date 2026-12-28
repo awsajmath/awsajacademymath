@@ -37,7 +37,7 @@
    localStorage awsaj_pathway (as seqbar.js). Saved: localStorage awsajShort. Opened by the Lesson menu's "Short lesson"
    (aplus.js), by #short on the address (the old Group view, group.html, sends teachers here) and by the Short chip.
    API: window.AwsajShort = { on, open, close, setOn, setOpt, setGroups, groups, opt, pos, plan, grid, setCell, saveSetup,
-     useSetup, setups, homework, setReached, printRows, setPrint, print, keep, segs } */
+     useSetup, setups, homework, setReached, printOpts, setPrint, print, keep, segs } */
 (function () {
   'use strict';
   if (window.AwsajShort) return;
@@ -849,7 +849,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     if (b.dataset.rv != null) return openView(VPI[+b.dataset.rv]);
     if (b.dataset.start) return start();
     if (b.dataset.review) return openView(null);
-    if (b.dataset.print) { close(); menuFlag = 1; try { window.AwsajNav && window.AwsajNav.openPrint ? window.AwsajNav.openPrint() : print('stu'); } catch (er) { print('stu'); } return; }
+    if (b.dataset.print) { close(); try { window.AwsajNav && window.AwsajNav.openPrint ? window.AwsajNav.openPrint({ only: 'g' + G() }) : print('stu'); } catch (er) { print('stu'); } return; }
   }
   function onBoxChange(e) {
     const t = e.target;
@@ -891,30 +891,13 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   }
 
   /* ------------------------------------------------------------------ print: the student packet and the adult set
-     (the print menu, nav.js, shows these rows first when the Short lesson is on or was opened from the panel) */
-  let menuFlag = false;
-  function menu() { if (!menuFlag) return false; const o = !!document.querySelector('#navPrintBox.open'); if (o) menuFlag = 2; else if (menuFlag === 2) { menuFlag = false; return false; } return true; }
-  function printRows() {
-    const r = (k, ic, t, sub, on) => `<div class="pm-row${on ? ' on' : ''}"><label><input type="checkbox" data-shortk="${k}" ${on ? 'checked' : ''}><span class="ic">${LU(ic)}</span><span><b>${t}</b><small>${sub}</small></span></label></div>`;
-    const g = G(), name = S.opt === 'M' ? 'My setup' + (S.my && S.my.name ? ': ' + S.my.name : '') : S.opt + ' ' + OPTS[S.opt].name;
-    const pl = PLAN && planFor === planKey() ? PLAN : null;
-    const usesYday = pl ? !!(pl.grid.yday && pl.prev) : (S.opt === 'A' || S.opt === 'C' || (S.opt === 'D' && g === 3));
-    const prac = pl ? !!pl.prac.blocks.length && g === 3 : g === 3, flu = pl ? !!pl.grid.flu : false, xpIn = pl ? !!pl.grid.xp : g === 3 || S.xpPages;
-    const stu = ['Lesson sheet (labeled)', usesYday && 'yesterday\'s practice page', flu && 'practice sheet', 'homework paper', xpIn && 'Extra Practice pages', xpsOn() && S.xpSheet && 'Extra practice sheet'].filter(Boolean).join(', ');
-    return `<div class="pm-dd on" style="cursor:default"><span class="ic">${LU('clock')}</span><span><b>Short lesson · ${esc(name)} · ${g} groups</b><small>One packet: the lesson's own pages, each problem labeled Review, Teach, Practice or Homework</small></span></div>` +
-      `<button class="pp-go" data-shortgo="stu">${LU('printer')} Student packet · 1 per student<small>${esc(stu)}</small></button>` +
-      (S.opt !== 'M' && g !== 3 && S.opt !== 'D' ? r('xpPages', 'plus', 'Extra Practice pages', 'In the packet, labeled Homework', S.xpPages) : '') +
-      (xpsOn() && S.opt !== 'M' ? r('xpSheet', 'sparkles', 'Extra practice sheet', 'In the packet, labeled Homework', S.xpSheet) : '') +
-      r('dbl', 'copy', 'Double-sided', 'Each paper starts on a new sheet', S.print.dbl) +
-      `<button class="pp-go" data-shortgo="adult">${LU('printer')} Adult set · 1 copy<small>Teaching slides, small group instruction pages, answer cards and keys, the homework note</small></button>` +
-      r('slides', 'presentation', 'Teaching slides', `The ${KEEP.size} short slides, 2 on a page`, S.print.slides) +
-      r('foldR', 'book-open', 'Small group instruction pages: Review', 'Fold once: the problems face the group, your words face you', S.print.foldR) +
-      r('foldT', 'book-open', 'Small group instruction pages: Teach', 'For a lesson without the board: 3 pages in teaching order', S.print.foldT) +
-      (prac ? r('foldP', 'book-open', 'Small group instruction card: Practice', 'How to run the Practice table', S.print.foldP) : '') +
-      r('keys', 'check', 'Answer cards and keys', flu ? 'Warm-up key, fluency answer card, homework key' : 'The homework key', S.print.keys) +
-      r('note', 'house', 'Homework note', 'Half a page: what goes home, what to say, what comes back', S.print.note) +
-      `<button class="pm-build" data-shortset="1">${LU('settings')}<span><b>Change the short lesson</b><small>Groups, option, My setup, Show all</small></span></button>` +
-      `<div class="pp-more" style="margin:8px 0 2px">The full lesson:</div>`;
+     (the Print screen, printscreen.js, has both under More, for 2 or 3 groups) */
+  // what goes in a packet: of = the packet (stu, adult), g = only for that number of groups
+  function printOpts() {
+    const P = S.print, o = (of, k, t, on, g) => ({ of, k, t, on: !!on, g });
+    return [S.opt !== 'M' && S.opt !== 'D' && o('stu', 'xpPages', 'Extra Practice pages', S.xpPages, 2), xpsOn() && S.opt !== 'M' && o('stu', 'xpSheet', 'Extra practice sheet', S.xpSheet), o('stu', 'dbl', 'Print on both sides', P.dbl),
+      o('adult', 'slides', 'Teaching slides', P.slides), o('adult', 'foldR', 'Folded pages: Review', P.foldR), o('adult', 'foldT', 'Folded pages: Teach', P.foldT), o('adult', 'foldP', 'Folded card: Practice', P.foldP, 3),
+      o('adult', 'keys', 'Answer cards and keys', P.keys), o('adult', 'note', 'Homework note', P.note)].filter(Boolean);
   }
   function setPrint(k, v) {
     if (k === 'xpPages') S.xpPages = !!v; else if (k === 'xpSheet') S.xpSheet = !!v; else S.print[k] = !!v;
@@ -923,6 +906,10 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   // which: 'stu' (the student packet) or 'adult' (the adult set). to = { win, print } writes it in a window of the caller's, with
   // the caller's own parts, and saves nothing (home/weekpack.js)
   async function print(which, to) {
+    const was = S.groups; if (to && to.groups) S.groups = to.groups;   // the Print screen can ask for the other number of groups
+    try { return await printNow(which, to); } finally { S.groups = was; }
+  }
+  async function printNow(which, to) {
     which = which === 'adult' ? 'adult' : 'stu';
     const w = to ? to.win : window.open('', '_blank');
     if (!w) { toast('Allow pop-ups for this site to open the print document.'); return; }
@@ -938,7 +925,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   /* ------------------------------------------------------------------ start */
   window.AwsajShort = { flat, on: () => !!(S.on && KEEP.size > 1), open, close, setOn, start, who, alone, atEnd, turnInfo, turnOver, nextTurn, groupMin: GMIN, min: MIN, setOpt, setGroups, groups: G, opt: () => S.opt, pos, plan: () => getPlan(),
     grid: () => getPlan().then(p => p && p.grid), setCell, saveSetup, useSetup, setups: () => Object.keys(S.setups), setReached,
-    homework: () => getPlan().then(p => p && homework(p)), printRows, setPrint, print, menu, keep: () => [...KEEP].sort((a, b) => a - b), segs: () => SEGS,
+    homework: () => getPlan().then(p => p && homework(p)), printOpts, setPrint, print, keep: () => [...KEEP].sort((a, b) => a - b), segs: () => SEGS,
     // the Extra practice sheet (xpsheet.js): loads it and finds out if this lesson has one
     xpsheet: () => ensureXps() };
   compute();
