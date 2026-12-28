@@ -699,11 +699,12 @@
     if (window.AwsajSheetProblem) return window.AwsajSheetProblem;   // an MW4K sheet (lessons/sheet/steps.js): the picked problem's words and answer
     // an assessment question with help on (lessons/paper/paper.js): the problem as its lesson shows it, words, picture and answer, as the Steps read it
     if (window.AwsajAsk && ((window.LESSON || {}).paper || {}).asks) { const on = document.querySelector('#stage section.on[data-q]'), a = on && window.AwsajAsk(on.dataset.q); if (a && a.el) return a.el; }
-    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
-    // the sheet's focus frame is an empty overlay: the problem is the sheet page's own box with that data-q (in the page's
-    // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
-    // 9 cm by 4 cm rectangle, no Show me)
-    if (pick && pick.classList.contains('sfocus')) { const el = sheetProb(pick); if (el) return el; }
+    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || sheetFocus() || document.querySelector('#stage section.on .picked');
+    // the sheet's focus frame is an empty overlay: the problem is read from its own slide, as in the slides view. The page's box has
+    // no answer and its number runs into the words ("1" + "1. Sara has 4 bags" is 11), so the steps written for the problem were not
+    // found and a tool opened on its own example (28 Dec: Equal groups showed 3 groups of 4 for 4 bags of 5). A problem that is only
+    // on the page is read from the page's box (in the page's frame): without it a tool had no problem words (Tim, 22 Dec: Grid paper)
+    if (pick && pick.classList.contains('sfocus')) { const el = slideProb(pick.dataset.q) || sheetProb(pick); if (el) return el; }
     // a line of the You Do answers page has the words only: its own slide also has the picture ("75°"), so it is read from there
     if (pick && pick.closest('.ylist.ans')) {
       try { const q = window.AwsajPlayer.currentProblem(), m = q && document.querySelector('#stage section .pm[data-q="' + q.key + '"]'); if (m && m.parentElement && !m.closest('.ylist')) return m.parentElement; } catch (e) { /* the line itself */ }
@@ -712,6 +713,25 @@
     const sec = document.querySelector('#stage section.on'); if (!sec) return null;
     const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell');
     return cells.length === 1 ? cells[0] : sec;
+  }
+  // the sheet's focus frame, only while the sheet is the view: it stays on its page after the teacher goes back to the slides, and every
+  // tool there then opened on the last problem of the sheet
+  function sheetFocus() {
+    try { if (window.AwsajPlayer.nav.mode() !== 'sheet') return null; } catch (e) { /* no player: a page with only a sheet */ }
+    return document.querySelector('#sheet .sfocus');
+  }
+  // problem q of the sheet, as its slide has it: its box, the slide when it is alone there, or its own You Do slide (see the answers page below)
+  function slideProb(q) {
+    try {
+      const nv = window.AwsajNav, toc = q && nv && (typeof nv.toc === 'function' ? nv.toc() : nv.toc) || [];
+      for (const t of toc) for (const it of t.items) if (it.key === q && it.slide != null) {
+        const sec = document.querySelectorAll('#stage > section')[it.slide]; if (!sec) return null;
+        const cells = sec.querySelectorAll('.wcell, .acell, .ccell, .ylist > li, .ecell'), el = it.pick != null && it.pick >= 0 ? cells[it.pick] : cells.length === 1 ? cells[0] : sec;
+        if (el && el.closest('.ylist.ans')) { const m = document.querySelector('#stage section .pm[data-q="' + q + '"]'); if (m && m.parentElement && !m.closest('.ylist')) return m.parentElement; }
+        return el || null;
+      }
+    } catch (e) { /* no player */ }
+    return null;
   }
   function sheetProb(f) {
     try {
@@ -2232,7 +2252,7 @@
   const area = () => (window.AwsajAplus && window.AwsajAplus.area ? window.AwsajAplus.area() : { l: 4, t: navTop() + 4, r: window.innerWidth - 4, b: window.innerHeight - 64 - 4 });   // A+: between its header and bar
   // the problem in view (the picked one, the You Do pop-up, the sheet's problem): the window tries not to cover it
   function problemRect() {
-    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
+    const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || sheetFocus() || document.querySelector('#stage section.on .picked');
     const el = pick || document.querySelector('#stage section.on .wcell, #stage section.on .acell, #stage section.on .ccell, #stage section.on .ylist > li, #stage section.on .ecell');
     if (!el) return null;
     const r = el.getBoundingClientRect(); return r.width ? r : null;
