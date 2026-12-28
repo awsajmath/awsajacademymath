@@ -1,0 +1,20 @@
+{
+ "A car has 4 wheels. How many wheels do 9 cars have?": [
+  "للسيارة 4 عجلات. كم عجلة لـ 9 سيارات؟",
+  0,
+  9209,
+  "bf9c4e5329"
+ ],
+ "A farm has 459 date palms and 273 lemon trees. How many trees does it have in all?": [
+  "في المزرعة 459 نخلة و273 شجرة ليمون. كم عدد الأشجار كلها؟",
+  9209,
+  26883,
+  "fbf093f151"
+ ],
+ "A ribbon is cut into 5 equal pieces. Sara takes 1 piece. What fraction of the ribbon does she take?": [
+  "نقطع الشريط إلى 5 قطع متساوية. تأخذ سارة قطعة واحدة. ما الكسر الذي تأخذه سارة من الشريط؟",
+  36092,
+  23625,
+  "33afa1e860"
+ ]
+}

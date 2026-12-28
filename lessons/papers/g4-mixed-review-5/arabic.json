@@ -1,0 +1,26 @@
+{
+ "50 children go on a trip. 1 van holds 8 children. How many vans are needed?": [
+  "يذهب 50 طفلا في رحلة. في كل سيارة 8 أطفال. كم سيارة نحتاج؟",
+  0,
+  15368,
+  "688f3d7eeb"
+ ],
+ "Omar walks 6 10 km. Then he walks 17 100 km. How far is that?": [
+  "يمشي عمر 6/10 كيلومتر. ثم يمشي 17/100 كيلومتر. كم كيلومترا يمشي عمر في المجموع؟",
+  15368,
+  25939,
+  "d02b5f13ce"
+ ],
+ "1 shirt needs 6 buttons. Noor has 45 buttons. How many shirts can she finish?": [
+  "يحتاج القميص الواحد إلى 6 أزرار. لدى نور 45 زرا. كم قميصا يمكن أن تكمل نور؟",
+  41307,
+  23879,
+  "509bc6e67e"
+ ],
+ "1 cake needs 3 8 of a cup of sugar. How many cups of sugar do 5 cakes need?": [
+  "تحتاج الكعكة الواحدة إلى 3/8 كوب من السكر. إلى كم كوب من السكر تحتاج 5 كعكات؟",
+  65186,
+  25489,
+  "417495ed06"
+ ]
+}

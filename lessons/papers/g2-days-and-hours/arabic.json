@@ -1,7 +1,13 @@
 {
+ "Huda is away for 50 hours. Is it more than 2 days?": [
+  "تغيب هدى لمدة 50 ساعة. هل هذا أكثر من يومين؟",
+  0,
+  11417,
+  "9f2c32ca52"
+ ],
  "A trip is longer than 2 days. It is shorter than 3 days. Find 3 answers in hours.": [
   "رحلة مدتها أطول من يومين وأقصر من 3 أيام. أوجد 3 إجابات بالساعات.",
-  0,
+  11417,
   21254,
   "16cf0d88ea"
  ]

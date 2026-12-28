@@ -35,16 +35,16 @@
   26381,
   "1ba5a14442"
  ],
- "1 table seats 14 people. We need 5 tables. The last table is not full. Find 3 ways.": [
-  "تتسع كل طاولة لـ 14 شخصا. نحتاج إلى 5 طاولات. الطاولة الأخيرة ليست ممتلئة. كم شخصا يمكن أن يكون هناك؟ أوجد 3 طرق.",
-  156283,
-  30002,
-  "9bd1973fa3"
- ],
  "A baker has 500 cookies. 1 box holds 18 cookies. How many boxes are needed for all the cookies?": [
   "لدى الخباز 500 قطعة بسكويت. تتسع العلبة الواحدة لـ 18 قطعة. كم علبة نحتاج لكل القطع؟",
-  186285,
+  156283,
   24914,
   "23e685fa83"
+ ],
+ "1 table seats 14 people. We need 5 tables. The last table is not full. Find 3 ways.": [
+  "تتسع كل طاولة لـ 14 شخصا. نحتاج إلى 5 طاولات. الطاولة الأخيرة ليست ممتلئة. كم شخصا يمكن أن يكون هناك؟ أوجد 3 طرق.",
+  181197,
+  30002,
+  "9bd1973fa3"
  ]
 }

@@ -1,13 +1,31 @@
 {
+ "36 children chose a fruit. Find the degrees for each fruit.": [
+  "اختار 36 طفلا فاكهة. أوجد زاوية كل فاكهة بالدرجات.",
+  0,
+  13616,
+  "648b5f3e4d"
+ ],
+ "40 children chose a sport: running 1 2 , swimming 1 8 , cycling 1 4 , rowing 1 8 . Draw the pie chart on the circle in 8 parts. Write each angle.": [
+  "اختار 40 طفلا رياضة: الجري 1/2، والسباحة 1/8، وركوب الدراجة 1/4، والتجديف 1/8. ارسم الرسم الدائري على الدائرة المقسمة إلى 8 أجزاء. اكتب كل زاوية.",
+  13616,
+  47838,
+  "d949ca4412"
+ ],
  "36 children chose a sport. More than half chose football. Some chose each sport. Find 2 ways.": [
   "اختار 36 طفلا رياضة. أكثر من النصف اختاروا كرة القدم. كل رياضة اختارها بعض الأطفال. أوجد طريقتين.",
-  0,
+  61454,
   25696,
   "44a4a8fc77"
  ],
+ "40 children chose a fruit: apple 1 4 , banana 1 8 , orange 3 8 , pear 1 4 . Color the pie chart. Write the key.": [
+  "اختار 40 طفلا فاكهة: التفاح 1/4، والموز 1/8، والبرتقال 3/8، والكمثرى 1/4. لوّن الرسم الدائري. اكتب المفتاح.",
+  87150,
+  37071,
+  "d2309bb8fb"
+ ],
  "60 people chose a lunch. 15 chose fish. What is the angle of the fish sector? Circle.": [
   "اختار 60 شخصا وجبة غداء. اختار 15 شخصا السمك. ما زاوية قطاع السمك في الدائرة؟ ضع دائرة حول الإجابة.",
-  25696,
+  124221,
   24854,
   "2481513fec"
  ]

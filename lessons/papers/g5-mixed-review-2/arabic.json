@@ -1,0 +1,20 @@
+{
+ "A toy car goes 3 . 28 m. Round to the nearest tenth of a meter.": [
+  "تسير السيارة اللعبة 3.28 متر. قرّب المسافة إلى أقرب جزء من عشرة من المتر.",
+  0,
+  28481,
+  "ecc756aa80"
+ ],
+ "450 students go on a trip. 1 bus holds 32 students. How many buses are needed?": [
+  "يذهب 450 طالبا في رحلة. في كل حافلة 32 طالبا. كم حافلة نحتاج؟",
+  28481,
+  22091,
+  "1497fa5ce1"
+ ],
+ "2 5 of a garden is for vegetables. 2 3 of that part is for carrots. What part of the garden is for carrots?": [
+  "2/5 الحديقة للخضروات. 2/3 هذا الجزء للجزر. ما الكسر الذي يمثل جزء الجزر من الحديقة كلها؟",
+  50572,
+  24006,
+  "1774efd7e9"
+ ]
+}

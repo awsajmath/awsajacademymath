@@ -1,7 +1,13 @@
 {
+ "Noor fills a cone with cubes. Noor estimates 15 cm³. Is the real volume greater or less? Circle one.": [
+  "تملأ نور المخروط بالمكعبات. تقدّر نور الحجم بـ 15 سنتيمترا مكعبا. هل الحجم الحقيقي أكبر أم أصغر؟ ضع دائرة حول إجابة واحدة.",
+  0,
+  35994,
+  "5d9779f198"
+ ],
  "A box has a volume of about 48 cm³. What could the layers be? Find 3 ways.": [
   "حجم الصندوق حوالي 48 سنتيمترا مكعبا. كيف يمكن أن تكون الطبقات؟ أوجد 3 طرق.",
-  0,
+  35994,
   26470,
   "ff96eed052"
  ]

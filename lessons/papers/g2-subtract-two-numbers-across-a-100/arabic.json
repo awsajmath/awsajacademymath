@@ -11,16 +11,16 @@
   22473,
   "c5ce2da114"
  ],
- "A shop has 425 dates. It sells some. Between 150 and 200 are left. Find 3 ways.": [
-  "في المتجر 425 تمرة. يبيع المتجر بعض التمرات. يبقى بين 150 و200 تمرة. أوجد 3 طرق.",
-  53076,
-  30579,
-  "4a629459c2"
- ],
  "Dana has 647 shells. Dana has 285 more than Omar. Find how many shells Omar has.": [
   "لدى دانة 647 صدفة. لدى دانة أكثر من عمر بـ 285 صدفة. كم صدفة لدى عمر؟",
-  83655,
+  53076,
   29994,
   "30b0bc90db"
+ ],
+ "A shop has 425 dates. It sells some. Between 150 and 200 are left. Find 3 ways.": [
+  "في المتجر 425 تمرة. يبيع المتجر بعض التمرات. يبقى بين 150 و200 تمرة. أوجد 3 طرق.",
+  83070,
+  30579,
+  "4a629459c2"
  ]
 }

@@ -1,0 +1,26 @@
+{
+ "There are 26 boxes. Each box has 10 pens. How many pens are there?": [
+  "هناك 26 علبة. في كل علبة 10 أقلام. كم عدد الأقلام كلها؟",
+  0,
+  15826,
+  "ba81946a24"
+ ],
+ "There are 21 counters. How many equal groups of 3 can you make?": [
+  "هناك 21 قرصا. في كل مجموعة 3 أقراص. كم مجموعة متساوية يمكن أن تكوّن؟",
+  15826,
+  21204,
+  "217ab79d8e"
+ ],
+ "A book has 30 pages. Reem reads 6 of these books. How many pages does she read?": [
+  "في كل كتاب 30 صفحة. تقرأ ريم 6 كتب. كم صفحة تقرأ ريم؟",
+  37030,
+  14023,
+  "14f9cb06da"
+ ],
+ "There are 45 cupcakes. One box holds 5 cupcakes. How many boxes are there?": [
+  "هناك 45 كعكة صغيرة. في كل علبة 5 كعكات. كم عدد العلب؟",
+  51053,
+  17096,
+  "7ac083ec18"
+ ]
+}

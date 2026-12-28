@@ -5,70 +5,82 @@
   26801,
   "5069ed70e9"
  ],
+ "4 carrots feed 2 people. Find the carrots for 1 person. Then for 6 people.": [
+  "4 جزرات تكفي شخصين. كم جزرة تكفي شخصا واحدا؟ وكم جزرة تكفي 6 أشخاص؟",
+  26801,
+  17714,
+  "0a97d65120"
+ ],
  "Pancakes for 4 people use 200 g flour. Find the flour for 10 people.": [
   "نحتاج إلى 200 غرام من الطحين لفطائر تكفي 4 أشخاص. أوجد كمية الطحين لـ 10 أشخاص.",
-  26801,
+  44515,
   24223,
   "0fd58c7a7a"
  ],
  "Rice for 2 people uses 150 g rice and 300 mL water. Find the amounts for 6 people.": [
   "نطبخ الأرز لشخصين. نحتاج إلى 150 غراما من الأرز و300 مليلتر من الماء. أوجد الكميات لـ 6 أشخاص.",
-  51024,
+  68738,
   30593,
   "5c5b8d9d87"
  ],
  "Date cookies for 12 people use 300 g flour. Find the flour for 6 people.": [
   "نصنع بسكويتا بالتمر لـ 12 شخصا. نحتاج إلى 300 غرام من الطحين. أوجد كمية الطحين لـ 6 أشخاص.",
-  81617,
+  99331,
   25530,
   "4f70b4a01f"
  ],
  "A salad for 3 people uses 6 tomatoes. How many tomatoes for 9 people? Circle it.": [
   "نصنع سلطة لـ 3 أشخاص. نحتاج إلى 6 حبات طماطم. كم حبة طماطم نحتاج لـ 9 أشخاص؟ ضع دائرة حول الإجابة.",
-  107147,
+  124861,
   26935,
   "5e50112ac9"
  ],
  "Hummus for 2 people uses 100 g chickpeas. Find the chickpeas for 4 people.": [
   "نصنع الحمص لشخصين. نحتاج إلى 100 غرام من حبات الحمص. أوجد كمية حبات الحمص لـ 4 أشخاص.",
-  134082,
+  151796,
   24613,
   "6dcf006820"
  ],
  "Tea for 4 cups uses 8 g tea and 400 mL milk. Find the amounts for 12 cups.": [
   "نصنع 4 أكواب من الشاي. نحتاج إلى 8 غرامات من الشاي و400 مليلتر من الحليب. أوجد الكميات لـ 12 كوبا.",
-  158695,
+  176409,
   31092,
   "05e713036b"
  ],
  "4 cakes use 50 g sugar and 2 eggs. Sara has 300 g sugar and 8 eggs. She makes full recipes. How many cakes? Find all.": [
   "تحتاج 4 كعكات إلى 50 غراما من السكر وبيضتين. لدى سارة 300 غرام من السكر و8 بيضات. تصنع سارة وصفات كاملة. كم كعكة يمكن أن تصنع؟ أوجد كل الإجابات.",
-  189787,
+  207501,
   44460,
   "340020b4b6"
  ],
+ "Halve the pancake recipe. Find the amounts for 2 people.": [
+  "خذ نصف وصفة الفطائر. أوجد الكميات لشخصين.",
+  251961,
+  10590,
+  "7a47579901"
+ ],
  "A recipe for 3 people uses 2 eggs and 150 g flour. Circle all the amounts for 6 people.": [
   "وصفة لـ 3 أشخاص فيها بيضتان و150 غراما من الطحين. ضع دائرة حول كل الكميات لـ 6 أشخاص.",
-  234247,
+  262551,
   27195,
   "73b569ba43"
  ],
  "Cookies for 4 people use 120 g butter. Find the butter for 6 people.": [
   "نصنع البسكويت لـ 4 أشخاص. نحتاج إلى 120 غراما من الزبدة. أوجد كمية الزبدة لـ 6 أشخاص.",
-  261442,
+  289746,
   24078,
   "8c90c08e81"
  ],
- "Rice for 6 people uses 4 cups. Find 3 other amounts. Use whole cups and whole people.": [
-  "نطبخ الأرز لـ 6 أشخاص. نحتاج إلى 4 أكواب من الأرز. أوجد 3 كميات أخرى. استخدم أكوابا كاملة وأعدادا كاملة من الأشخاص.",
-  285520,
-  33092,
-  "ca1a4ff514"
- ],
  "6 cookies use 60 g chocolate chips. Amir has 240 g. Find the greatest number of cookies.": [
   "تحتاج 6 قطع بسكويت إلى 60 غراما من حبيبات الشوكولاتة. لدى أمير 240 غراما. أوجد أكبر عدد من قطع البسكويت يمكن أن يصنعه.",
-  318612,
+  313824,
   39024,
   "f5dc969166"
+ ],
+ "Rice for 6 people uses 4 cups. Find 3 other amounts. Use whole cups and whole people.": [
+  "نطبخ الأرز لـ 6 أشخاص. نحتاج إلى 4 أكواب من الأرز. أوجد 3 كميات أخرى. استخدم أكوابا كاملة وأعدادا كاملة من الأشخاص.",
+  352848,
+  33092,
+  "ca1a4ff514"
  ]
 }

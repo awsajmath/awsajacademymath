@@ -1,0 +1,32 @@
+{
+ "How many books do the students read on Monday?": [
+  "كم كتابا يقرأ الطلاب يوم الاثنين؟",
+  0,
+  9488,
+  "d989eaa64a"
+ ],
+ "A big bottle holds 5 liters of water. How many liters do 6 bottles hold?": [
+  "في الزجاجة الكبيرة 5 لترات من الماء. كم لترا في 6 زجاجات؟",
+  9488,
+  15966,
+  "2503ca8913"
+ ],
+ "There are 3 boxes. Each box has 2 rows of 5 muffins. How many muffins are there?": [
+  "هناك 3 علب. في كل علبة صفان. في كل صف 5 كعكات. كم عدد الكعكات كلها؟",
+  25454,
+  16933,
+  "109bff9f9b"
+ ],
+ "A tank has 85 liters of water. We use 37 liters. How many liters are left?": [
+  "في الخزان 85 لترا من الماء. نستعمل 37 لترا. كم لترا بقي؟",
+  42387,
+  19521,
+  "47aaf27238"
+ ],
+ "There are 4 boxes. Each box has 70 paper cups. How many paper cups are there?": [
+  "هناك 4 علب. في كل علبة 70 كوبا ورقيا. كم عدد الأكواب الورقية كلها؟",
+  61908,
+  16870,
+  "9e61ac8db5"
+ ]
+}

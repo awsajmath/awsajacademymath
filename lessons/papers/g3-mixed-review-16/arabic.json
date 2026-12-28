@@ -1,0 +1,26 @@
+{
+ "282 people come to a show on Monday. 354 people come on Tuesday. How many people come in all?": [
+  "يأتي 282 شخصا إلى العرض يوم الاثنين. يأتي 354 شخصا يوم الثلاثاء. كم عدد الأشخاص في اليومين؟",
+  0,
+  36855,
+  "7a66679780"
+ ],
+ "A movie is 2 hours and 15 minutes long. How many minutes is that?": [
+  "مدة الفيلم ساعتان و15 دقيقة. كم دقيقة مدة الفيلم؟",
+  36855,
+  15148,
+  "29b1fa5558"
+ ],
+ "There are 36 dots in 4 rows of 9. How many dots are in 8 rows of 9?": [
+  "هناك 36 نقطة في 4 صفوف. في كل صف 9 نقاط. كم نقطة في 8 صفوف؟",
+  52003,
+  21258,
+  "8a451c419c"
+ ],
+ "A chocolate bar has 10 equal pieces. Maryam eats 3 pieces. What fraction of the bar does she eat?": [
+  "في لوح الشوكولاتة 10 قطع متساوية. تأكل مريم 3 قطع. ما الكسر الذي تأكله مريم من اللوح؟",
+  73261,
+  24109,
+  "e8882fa6fc"
+ ]
+}

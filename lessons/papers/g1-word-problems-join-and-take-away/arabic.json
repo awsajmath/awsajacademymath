@@ -5,65 +5,65 @@
   20112,
   "e0580ad0bd"
  ],
- "Adam has 13 grapes. Adam eats some. Now Adam has 7 grapes. Find how many grapes Adam ate.": [
-  "لدى آدم 13 حبة عنب. يأكل آدم بعض الحبات. الآن لدى آدم 7 حبات. كم حبة أكل آدم؟",
+ "There are 16 cupcakes. The children eat 7 cupcakes. Find how many cupcakes are left.": [
+  "هناك 16 كعكة صغيرة. يأكل الأطفال 7 كعكات. كم كعكة بقيت؟",
   20112,
-  22337,
-  "6035242e25"
+  15266,
+  "0529e51046"
  ],
  "Maryam has some balloons. 4 balloons pop. Now Maryam has 7 balloons. Find how many balloons Maryam had at first.": [
   "لدى مريم بعض البالونات. تنفجر 4 بالونات. الآن لدى مريم 7 بالونات. كم بالونا كان لدى مريم في البداية؟",
-  42449,
+  35378,
   26955,
   "e1fa158de5"
  ],
  "8 children are in the pool. 6 more children get in. Find how many children are in the pool now.": [
   "في المسبح 8 أطفال. يدخل 6 أطفال آخرون. كم طفلا في المسبح الآن؟",
-  69404,
+  62333,
   16997,
   "26de6ad1bc"
  ],
  "Some birds are in a tree. 5 more birds come. Now there are 14 birds. Find how many birds were in the tree at first.": [
   "بعض الطيور على الشجرة. تأتي 5 طيور أخرى. الآن هناك 14 طائرا. كم طائرا كان على الشجرة في البداية؟",
-  86401,
+  79330,
   25458,
   "5fc1dd5840"
  ],
  "There are 9 cars in the parking lot. Some more cars come. Now there are 17 cars. Find how many cars came.": [
   "في موقف السيارات 9 سيارات. تأتي سيارات أخرى. الآن هناك 17 سيارة. كم سيارة جاءت؟",
-  111859,
+  104788,
   19987,
   "f3f7a8ef6e"
  ],
- "There are 16 cupcakes. The children eat 7 cupcakes. Find how many cupcakes are left.": [
-  "هناك 16 كعكة صغيرة. يأكل الأطفال 7 كعكات. كم كعكة بقيت؟",
-  131846,
-  15266,
-  "0529e51046"
+ "Adam has 13 grapes. Adam eats some. Now Adam has 7 grapes. Find how many grapes Adam ate.": [
+  "لدى آدم 13 حبة عنب. يأكل آدم بعض الحبات. الآن لدى آدم 7 حبات. كم حبة أكل آدم؟",
+  124775,
+  22337,
+  "6035242e25"
  ],
- "6 ducks are on the pond. 5 more ducks come. Find how many ducks are on the pond now.": [
-  "في البركة 6 بطات. تأتي 5 بطات أخرى. كم بطة في البركة الآن؟",
+ "Dana has 14 pencils. Dana gives away 6 pencils. Find how many pencils are left.": [
+  "لدى دانة 14 قلم رصاص. تعطي دانة 6 أقلام لأصدقائها. كم قلما بقي؟",
   147112,
-  14135,
-  "0ffb039e99"
+  19861,
+  "9181c427e7"
  ],
  "Ali has 9 stickers. Ali gets some more. Now Ali has 12 stickers. Find how many stickers Ali got.": [
   "لدى علي 9 ملصقات. يحصل علي على ملصقات أخرى. الآن لدى علي 12 ملصقا. كم ملصقا أخذ علي؟",
-  161247,
+  166973,
   21260,
   "b42888a67b"
  ],
  "Lulwa has 11 dates. Lulwa eats some. Some dates are left. How many could there be?": [
   "لدى لولوة 11 تمرة. تأكل لولوة بعض التمرات. تبقى بعض التمرات. كم تمرة يمكن أن تبقى؟",
-  182507,
+  188233,
   21362,
   "810eda7b6c"
  ],
- "Dana has 14 pencils. Dana gives away 6 pencils. Find how many pencils are left.": [
-  "لدى دانة 14 قلم رصاص. تعطي دانة 6 أقلام لأصدقائها. كم قلما بقي؟",
-  203869,
-  19861,
-  "9181c427e7"
+ "6 ducks are on the pond. 5 more ducks come. Find how many ducks are on the pond now.": [
+  "في البركة 6 بطات. تأتي 5 بطات أخرى. كم بطة في البركة الآن؟",
+  209595,
+  14135,
+  "0ffb039e99"
  ],
  "Some children are on a bus. 8 children get off. Now 5 children are on the bus. Find how many children were on the bus at first.": [
   "بعض الأطفال في الحافلة. ينزل 8 أطفال. الآن في الحافلة 5 أطفال. كم طفلا كان في الحافلة في البداية؟",
@@ -83,16 +83,16 @@
   20002,
   "ce4fa5b99a"
  ],
- "Some books are on a shelf. Some more books come. Now there are 13 books. How many could there be?": [
-  "بعض الكتب على الرف. نضع كتبا أخرى على الرف. الآن هناك 13 كتابا. كم كتابا يمكن أن يكون هناك في البداية؟ وكم كتابا وضعنا؟",
-  292417,
-  29437,
-  "4fc2b29006"
- ],
  "Some cups are on a table. Hamad takes 3 cups. Now 9 cups are on the table. Find how many cups there were at first.": [
   "بعض الأكواب على الطاولة. يأخذ حمد 3 أكواب. الآن على الطاولة 9 أكواب. كم كوبا كان على الطاولة في البداية؟",
-  321854,
+  292417,
   25551,
   "22dbcec510"
+ ],
+ "Some books are on a shelf. Some more books come. Now there are 13 books. How many could there be?": [
+  "بعض الكتب على الرف. نضع كتبا أخرى على الرف. الآن هناك 13 كتابا. كم كتابا يمكن أن يكون هناك في البداية؟ وكم كتابا وضعنا؟",
+  317968,
+  29437,
+  "4fc2b29006"
  ]
 }

@@ -1,8 +1,32 @@
 {
+ "3 cups fill 1 bottle. How many cups fill 2 bottles?": [
+  "3 أكواب تملأ زجاجة واحدة. كم كوبا يملأ زجاجتين؟",
+  0,
+  13359,
+  "55161cfef7"
+ ],
+ "4 cups fill 1 pitcher. How many cups fill 2 pitchers?": [
+  "4 أكواب تملأ إبريقا واحدا. كم كوبا يملأ إبريقين؟",
+  13359,
+  14539,
+  "5924aa16a7"
+ ],
  "The capacity is more than 5 cups. Color the full cups.": [
   "يسع الوعاء أكثر من 5 أكواب. لوّن الأكواب الممتلئة.",
-  0,
+  27898,
   13021,
   "e7a4c76612"
+ ],
+ "5 cups fill 1 bucket. How many cups fill 2 buckets?": [
+  "5 أكواب تملأ دلوا واحدا. كم كوبا يملأ دلوين؟",
+  40919,
+  11193,
+  "474fc5f7f1"
+ ],
+ "5 cups fill a pitcher. 3 pitchers fill a bucket. How many cups fill the bucket?": [
+  "5 أكواب تملأ إبريقا واحدا. 3 أباريق تملأ دلوا واحدا. كم كوبا يملأ الدلو؟",
+  52112,
+  20946,
+  "c02598c773"
  ]
 }
