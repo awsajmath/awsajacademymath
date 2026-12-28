@@ -4678,27 +4678,22 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "How much is shaded? Circle it.",
-       "form_prompt": "How much is shaded? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "one half",
-        "one whole",
-        "one quarter",
-        "three quarters"
-       ],
-       "answer": "one half",
+       "prompt": "Split the square in half. Shade 1 part.",
+       "form_prompt": "Split the square in half. Shade 1 part. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "one half"
+        "1"
        ],
-       "paper_answer": "one half",
-       "answer_full": "one half",
+       "paper_answer": "1 of 2 equal parts is shaded",
+       "answer_full": "1 of 2 equal parts is shaded",
        "points": 1,
-       "help": "How much is shaded? Circle it. Is it one half, one whole, one quarter or two quarters?",
-       "read_aloud": "How much is shaded? Circle it. Is it one half, one whole, one quarter or two quarters?",
+       "help": "Split the square in half. Shade 1 part. Write the fraction.",
+       "read_aloud": "Split the square in half. Shade 1 part. Write the fraction.",
        "model_boxes": false,
-       "answer_line": "one half one whole one quarter two quarters",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4712,10 +4707,10 @@
         "url": "/lessons/g1-recognise-a-half/",
         "slug": "g1-recognise-a-half",
         "week": "W12",
-        "problem": "You Do 4",
-        "helper": "circle_parts"
+        "problem": "Exit ticket 1",
+        "helper": "blank"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {

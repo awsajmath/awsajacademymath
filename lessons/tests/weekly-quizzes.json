@@ -5589,7 +5589,7 @@
    "week": 19,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Forwards and backwards; left and right; turns",
+   "topic": "Forward and backward; left and right; turns",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w19.pdf",
     "key": "lessons/tests/quiz-k-priority/w19-key.pdf"
@@ -6839,7 +6839,7 @@
    "week": 20,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Forwards and backwards",
+   "topic": "Forward and backward",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w20.pdf",
     "key": "lessons/tests/quiz-k-essential/w20-key.pdf"

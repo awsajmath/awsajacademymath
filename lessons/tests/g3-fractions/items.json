@@ -1596,14 +1596,13 @@
        "review": false,
        "ccss_label": "3.NF.A.1",
        "prompt": "What fraction of the bar is shaded?",
-       "form_prompt": "What fraction of the bar is shaded? ___ /",
+       "form_prompt": "What fraction of the bar is shaded? ___ Type the fraction.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "5/8",
        "accept": [
-        "5/8",
-        "5 / 8"
+        "5/8"
        ],
        "paper_answer": "5/8",
        "answer_full": "5/8",
