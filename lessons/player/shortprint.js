@@ -534,13 +534,13 @@ document.querySelectorAll('.fold .its').forEach(function(b){var k=1,over=functio
       [['1', 'Get it', flu ? 'Take the practice sheet.' : 'Take your lesson sheet.'], ['2', 'Answer', flu ? 'Front, then back. Try every one.' : 'Do each problem marked Practice.'], ['3', 'Check', flu ? 'Use the answer card. Circle what you fixed.' : 'Check with a partner. Circle what you fixed.']].map(s => `<div class="st"><span class="n">${s[0]}</span><b>${s[1]}</b><span>${s[2]}</span></div>`).join('') + '</div>';
     const bot = `<div class="bh"><span class="pp practice">${ICON.practice}Practice</span><b>Your side · how to run the Practice table</b><span class="bs">${pl.groups === 3 ? '13 minutes · ' : ''}the same every day</span></div><dl>` +
       `<dt>The work</dt><dd>${names.length ? esc(work.join(', then ')) + '. ' : ''}${flu ? 'The practice sheet: the warm-up paper on the front (' + S0(pl) + '), the fluency page on the back.' : ''}</dd>` +
-      (names.length ? `<dt>Not taught yet?</dt><dd>A group that has not been with the teacher today does yesterday's Mastery Practice (back page) first.</dd>` : '') +
+      (names.length ? `<dt>Not taught yet?</dt><dd>A group that has not been with the teacher today does yesterday's Advanced Practice (back page) first.</dd>` : '') +
       `<dt>1 Get it</dt><dd>Each student takes ${flu && !names.length ? 'a practice sheet' : 'the lesson sheet'} and a pencil. Name and date first.</dd>` +
       `<dt>2 Answer</dt><dd>${flu && !names.length ? 'Front first, then the back. ' : 'Do the problems marked Practice, in order. '}Read each one quietly. Try every question.</dd>` +
       `<dt>3 Check</dt><dd>When it is done, check with ${flu ? 'the answer card' : 'a partner, or with the Key in the lesson\'s PDF view'}. Circle a wrong answer and fix it.</dd>` +
       `<dt>Stuck?</dt><dd>Put a dot next to it and go on. Ask a friend at the table quietly. The dots are for the adult at the next rotation.</dd>` +
       (flu ? `<dt>Answer cards</dt><dd>In this adult set: the warm-up key and the fluency answer card. Print 2 of each and keep them face down at the table.</dd>` : '') +
-      `<dt>Done early?</dt><dd>${flu ? 'Do the back again, faster, or read the facts to a partner.' : 'Mastery Practice, back page.'}</dd></dl>`;
+      `<dt>Done early?</dt><dd>${flu ? 'Do the back again, faster, or read the facts to a partner.' : 'Advanced Practice, back page.'}</dd></dl>`;
     return `<div class="fold pcard" data-fold="practice-card"><div class="top" style="display:flex;flex-direction:column">${top}</div><div class="fl"><span>fold here</span></div><div class="bot">${bot}</div></div>`;
   }
   const S0 = pl => pl.papers && pl.warmup ? (/support/.test(pl.warmup) ? 'Support' : 'Core') : 'no warm-up paper in this lesson';

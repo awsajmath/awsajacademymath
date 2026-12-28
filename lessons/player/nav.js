@@ -25,7 +25,7 @@
   const barOf = s => ((s.querySelector('.bar span') || {}).textContent || '').trim();
   const XP0 = slides.findIndex(s => /Extra Practice/i.test(barOf(s)));
   const isXpSlide = i => XP0 >= 0 && i >= XP0 && /Extra Practice/i.test(barOf(slides[i]));
-  // Mastery Practice (mastery.js): its slides and its exit ticket, after Extra Practice
+  // Advanced Practice (mastery.js): its slides, after Extra Practice
   const isMsSlide = i => !!(slides[i] && slides[i].dataset.ms);
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   const GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
@@ -83,12 +83,12 @@
         items.push({ label: key ? GP[key].label : `Extra Practice ${k + 1}`, key, slide: xs[k] != null ? xs[k] : xs[0], xp: true, text: xs[k] != null ? slideText(xs[k]) : '' }); }
       toc.push({ sec: 'XP', title: 'Extra Practice', pfx: 'xp', color: xs.length ? colorOf('XP', xs[0]) : COLORS.XP, slide: xs.length ? xs[0] : null, slides: xs, items, xp: true });
     }
-    // Mastery Practice: one entry per problem; its place in the PDF view is known once its pages are loaded there
+    // Advanced Practice: one entry per problem; its place in the PDF view is known once its pages are loaded there
     const ms = slides.map((s, i) => i).filter(isMsSlide);
     if (ms.length) {
       const items = ms.map(i => { const d = slides[i].dataset, key = d.msq || d.msc;
         return { label: d.msc ? 'Anchor chart ' + key.slice(7) : (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: slideText(i) }; });
-      toc.push({ sec: 'MP', title: 'Mastery Practice', pfx: 'mastery', color: colorOf('MP', ms[0]), slide: ms[0], slides: ms, items, get sheet() { return items[0].sheet; }, ms: true });
+      toc.push({ sec: 'MP', title: 'Advanced Practice', pfx: 'mastery', color: colorOf('MP', ms[0]), slide: ms[0], slides: ms, items, get sheet() { return items[0].sheet; }, ms: true });
     }
     const hs = slides.map((s, i) => i).filter(isHwSlide);
     if (hs.length) {
