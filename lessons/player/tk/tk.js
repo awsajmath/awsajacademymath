@@ -2477,7 +2477,7 @@
 
   /* Adding and subtracting start with the smallest place (Ana, 28 Dec 2026): the ones, then the tens; the dirhams, then the
      riyals. These lessons teach a different way (jump the tens first, add the wholes first), so their tools keep that way. */
-  const BIG_FIRST = /^(g2-add-and-subtract-within-100-on-a-number-line|g2-mixed-review-15$|g4-mental-strategies|g5-mental-calculations-and-estimation|g4-efficient-strategies-for-adding-and-subtracting-decimals)/;
+  const BIG_FIRST = /^g2-add-and-subtract-within-100-on-a-number-line/;
   const bigFirst = () => BIG_FIRST.test((location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '');
   // the place of a number with one digit that is not 0: 300 -> 2, 40 -> 1, 7 -> 0, 0.2 -> -1; null for 25
   function onePlace(v) { const [i, d] = String(Math.round(Math.abs(v) * 1e6) / 1e6).split('.'), s = i.replace(/^0+/, '') + (d || ''), t = s.replace(/^0+|0+$/g, ''); if (t.length !== 1) return null; return d ? -(d.length) : i.length - 1; }

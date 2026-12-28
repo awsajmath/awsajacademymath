@@ -36,7 +36,7 @@
    "work": "<p class=\"choices\"><span class=\"ch\">15 − 4.25</span><span class=\"ch\">15.32 − 4.78</span></p><p class=\"frame\">Answer: <span class=\"box\" data-an=\"10.75\"></span></p>",
    "teacher": {
     "introduce": "In this problem we look at the numbers. We choose the one that is easy in jumps.",
-    "ell": "Students say: “*Look* at the numbers first. | 15 is a whole number. / Jumps are easy. | 15 − 4 = [11]. / [11] − 0.25 = [10.75].”",
+    "ell": "Students say: “*Look* at the numbers first. | 15 is a whole number. / Jumps are easy. | 15 − 0.25 = [14.75]. / [14.75] − 4 = [10.75].”",
     "tier2": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
    }
   },

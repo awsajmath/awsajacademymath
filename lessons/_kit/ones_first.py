@@ -11,8 +11,7 @@ import glob, html, itertools, json, os, re, sys
 
 L = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WHERE = ['steps-write/*.json', '_kit/students_say/*.json', 'guide3/*.json', 'papers/*/*.json', 'tests/help/*.json', '_kit/assess_help/*.json', 'exit-corrections/*.json']
-OTHER_WAY = re.compile(r'g2-add-and-subtract-within-100-on-a-number-line|g2-mixed-review-15\b|g4-mental-strategies|g5-mental-calculations-and-estimation'
-                       r'|g4-efficient-strategies-for-adding-and-subtracting-decimals|g[45]-(?:add|subtract)-(?:two-)?mixed-numbers|g3-partition-a-mixed-number|g4-multiply-a-mixed-number')
+OTHER_WAY = re.compile(r'g2-add-and-subtract-within-100-on-a-number-line|g[45]-(?:add|subtract)-(?:two-)?mixed-numbers')      # their goal or rule teaches the bigger part first (Ana, 28 Dec: keep these, change every other lesson)
 OK = re.compile(r'''g1-partition-numbers-to-100\.json[ ]/youdo-3/pic/make       # builds one number, no sum
 |own-g4\.json[ ]/(?:912aa8573d8c|c2b78bd0466b)/|g4-place-value\.json[ ]/G4_NBT_1-   # 2 sums, + 1,000 and + 10, in the problem's order
 |students_say/(?:g3-multiply-by-10|g3-number-lines-with-mixed-numbers)\.json  # counts money, the notes first
@@ -28,6 +27,7 @@ LABEL = re.compile(r'(?<!\d )\b(Ones|Tens|Hundreds|Thousands|Tenths|Hundredths|D
 PUSH = re.compile(r'\b(Push|Put|Take) (?:all )?the (notes|coins|rods|cubes|hundreds|tens|ones) (together|away)', re.I)
 THINGS = {'notes': 'riyals', 'coins': 'dirhams', 'rods': 'tens', 'cubes': 'ones'}
 QR_SUMS = re.compile(r'\b\d [+−] \d = \d and \d{2,3} [+−] \d\d = \d+[. ]*“?QR')      # 5 − 3 = 2 and 100 − 45 = 55. QR 2 and 55 dh
+WHOLE = re.compile(r'\b(jump back|jump|subtract|add) (?:the whole number )?([1-9]\d*)\b(?!\.\d)[^/.]{0,25}[/., ]+(?:then |and then )(?:\1 )?(0\.\d+)', re.I)      # Jump 3, then jump 0.5
 SUM = re.compile(r'(\d[\d,.]*) ([+−]) (\d[\d,.]*) = \[?(\d[\d,.]*)\]? (' + U + r')\b')
 
 
@@ -42,6 +42,8 @@ def wrong(lines):
     t = re.sub(r'<[^>]*>|[*]', '', ' / '.join(lines)).replace('\u00a0', ' ')
     if 'Count the notes' in t: return None      # counting money goes from the biggest: the notes, then the coins
     m = QR_SUMS.search(t)
+    if m: return m[0]
+    m = WHOLE.search(t)
     if m: return m[0]
     for R, op, what in ((DOES, 1, 2), (SUM, 2, 5), (LABEL, 2, 1), (PUSH, 3, 2)):
         M = list(R.finditer(t))

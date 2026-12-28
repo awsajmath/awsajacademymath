@@ -132,7 +132,7 @@
    "say": "Now try this one on your own.",
    "ask": "What are the tens and what are the ones?",
    "look_for": {
-    "right": "60, 13, 73",
+    "right": "13, 60, 73",
     "mistake": "Adds the tens and forgets the ones."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is QR 10 − QR 5.99?",
    "look_for": {
-    "right": "1: 60, 13, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
+    "right": "1: 13, 60, 73 · 2: QR 130 · 3: QR 0.01 + QR 4 = QR 4.01 · 4: 49 + 69 = 118 · 39 + 79 = 118 · 29 + 89 = 118. Also 9 + 109, 19 + 99 and 59 + 59.",
     "mistake": "Writes QR 5.01 for 4: counts 5 from QR 6 to QR 10, not 4."
    }
   },

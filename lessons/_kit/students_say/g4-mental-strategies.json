@@ -32,6 +32,6 @@
   "f0a3c7831a": "Add 100, then *take 1 away*. / Take away 100, then *add 1*. | 4,250 + 99 = [4,349]. / 4,250 − 99 = [4,151].",
   "34020daf9e": "2,999 is 1 less than 3,000. / Round and *adjust*. | 6,250 − [2,999] = [3,251]",
   "88ff04568c": "Round and *adjust*. / 1,999 is almost 2,000. | [1,999] + [3,001] = 5,000",
-  "d714c51a29": "I *break apart* both numbers. | 6,000 + 2,000 = [8,000]. / 40 + 30 = [70]. / The sum is [8,070]."
+  "ef1f1f4db8": "I *break apart* both numbers. | 40 + 30 = [70]. / 6,000 + 2,000 = [8,000]. / The sum is [8,070]."
  }
 }
