@@ -6,15 +6,48 @@ on:
 permissions:
   contents: read
 jobs:
-  same-on-live:
+  clean:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      matrix: { ref: [main, claude/audit-3-fixes-2] }
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-        with: { ref: '${{ matrix.ref }}' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Browser
+        run: npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 && "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+      - name: Clean site passes
+        env: { NODE_PATH: '${{ runner.temp }}/pw/node_modules' }
+        run: python3 lessons/_kit/before_publish.py
+      - name: Pack and squeeze
+        run: |
+          python3 lessons/_kit/publish.py --stage _site --compress
+          cd _site
+          find lessons/player lessons/paper home -name '*.js' -not -path '*/vendor/*' > "$RUNNER_TEMP/js.txt"
+          npx -y esbuild@0.28.2 $(cat "$RUNNER_TEMP/js.txt") --minify-whitespace --charset=utf8 --outdir=. --outbase=. --allow-overwrite --log-level=error
+      - name: Packed site opens
+        env: { NODE_PATH: '${{ runner.temp }}/pw/node_modules' }
+        run: node lessons/_kit/player_check.js --files --root _site && node lessons/_kit/player_check.js --root _site
+      - name: Planted faults stop it
+        env: { NODE_PATH: '${{ runner.temp }}/pw/node_modules' }
+        run: |
+          echo 'function (' >> lessons/player/short.js
+          python3 - <<'P'
+          import glob, re
+          for f in sorted(glob.glob('lessons/papers/g3-*/homework.json')) or sorted(glob.glob('lessons/papers/g3-*/*.json')):
+              t = open(f, encoding='utf-8').read(); m = re.search(r'(\d+) × (\d+) = (\d+)', t)
+              if m: open(f, 'w', encoding='utf-8').write(t.replace(m[0], f'{m[1]} × {m[2]} = {int(m[3]) + 1}')); print('planted', f, m[0]); break
+          P
+          if python3 lessons/_kit/before_publish.py --only files,homework,player; then echo "::error::the planted fault was not stopped"; exit 1; else echo "stopped, as it should"; fi
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: { t: ['problems_test 1/6','problems_test 2/6','problems_test 3/6','problems_test 4/6','problems_test 5/6','problems_test 6/6','hearit_test','wordcards_test'] }
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - run: npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 && "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
@@ -22,6 +55,6 @@ jobs:
         env: { NODE_PATH: '${{ runner.temp }}/pw/node_modules' }
         run: |
           python3 -m http.server 8811 --directory . >/dev/null 2>&1 &
-          sleep 2; git log --oneline -1; T=lessons/_kit/handoff/team/tests; bad=0
-          for i in 1 2 3 4 5 6; do node $T/problems_test.js 8811 g5-mixed-review-6 | grep -E 'FAIL|passed' | sed "s/^/story $i: /"; done
-          for i in 1 2; do node $T/wordcards_test.js 8811 lessons | grep -E 'FAIL|passed' | sed "s/^/words $i: /"; done
+          sleep 2; set -- ${{ matrix.t }}
+          set -o pipefail
+          node lessons/_kit/handoff/team/tests/$1.js 8811 $2 | tee log.txt || { grep FAIL log.txt | head -8 | sed 's/^/::error::/'; exit 1; }
