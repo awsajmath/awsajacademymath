@@ -3217,6 +3217,12 @@
   const fToks = t => [...String(t).matchAll(FTOK)].filter(m => !m[3] || +m[3] > 0).map(m => m[3] ? { s: m[0], w: +(m[1] || 0), n: +m[2], d: +m[3], v: +(m[1] || 0) + m[2] / m[3], i: m.index } : { s: m[0], w: 0, n: +m[0].replace(/,/g, ''), d: 1, v: +m[0].replace(/,/g, ''), i: m.index });
   const fgcd = (a, b) => b ? fgcd(b, a % b) : a, flcm = (a, b) => a * b / fgcd(a, b);
   const fSay = (n, d) => { const g = fgcd(n, d) || 1, N = n / g, D = d / g, w = Math.floor(N / D), r = N % D; return !r ? String(w) : (w ? w + ' ' : '') + r + '/' + D; };   // 6, 5: "1 1/5"
+  // a picture of groups that is right beside a fraction: its two numbers stand in the problem as whole numbers ("5 oranges, each cut into
+  // 2 halves": 5 groups of 2; "1⁄4 of 24": 24 shared into 4), never the bottom of a fraction (1⁄5 × 6: 5 groups of 6)
+  function fWhole(p, P) {
+    const L = fToks(P).filter(t => t.d === 1).map(t => t.v), take = v => { const i = L.findIndex(x => near(x, v)); return i >= 0 && L.splice(i, 1).length > 0; }, div = p.op === '/', A = p.total != null ? p.total : p.a;
+    return div ? take(A) && (/ of /.test(' ' + P) || take(A / p.r)) : !/ right\?/.test(P) && take(p.g != null ? p.g : p.a) && take(p.each != null ? p.each : p.b);
+  }
   function fracModel(src, shownAns) {
     const P = fslash(src.shownPrompt || src.prompt || ''), S = src.steps.map(x => fslash((x.text || '') + ' ' + (x.change || ''))).join(' ; '), A = fslash(shownAns || src.answer || '').replace(/^answer:\s*/i, '');
     if (!/\d\/\d|(?<!\d)\/\d/.test(P + ' ' + A)) return null;
@@ -4063,8 +4069,8 @@
     { const fg = !src.example && window.AwsajMastery && window.AwsajMastery.fig && window.AwsajMastery.fig(it.q); if (fg && it.data && !(fg[2] && modelVis(it.data.model) === 'column')) { model = { kind: 'chips', list: [], ans: ansCore(src.answer), fig: fg }; it.data = { src, model, plan: plan(model, src.steps), it }; delete S.words[it.q]; } }
     // a problem with a fraction, and a picture made of its loose numbers (number boxes, counters, groups): drawn again with its fractions whole
     try { const m0 = it.data && it.data.model, mk = modelVis(m0), p0 = m0 && m0.parts && m0.parts[0] || {}, a0 = fToks(fslash(shownAns || src.answer || '').replace(/^answer:\s*/i, ''))[0];
-      let fr = !src.example && !gp && /^(chips|count|groups|eq)$/.test(mk) && !m0.fig ? fracModel(src, shownAns) : null;
-      if (fr && (mk === 'count' && a0 && near(a0.v, m0.n) || /^(groups|eq)$/.test(mk) && (p0.op === '/' && / of /.test(' ' + src.shownPrompt) && fToks(fslash(src.shownPrompt)).some(t => t.d === 1 && near(t.v, mk === 'eq' ? p0.a : p0.total))))) fr = null;   // 5 of the 30 loaves counted, 24 shared into 4 groups: these pictures are right
+      let fr = !src.example && !gp && (/^(chips|count|groups|eq)$/.test(mk) || mk === 'words' && !m0.html && src.from === 'guide') && !m0.fig ? fracModel(src, shownAns) : null; if (fr && mk === 'words' && fr.parts[0].scene !== 'times') fr = null;   // words only: every fraction × whole number gets its bars
+      if (fr && (mk === 'count' && a0 && near(a0.v, m0.n) || /^(groups|eq)$/.test(mk) && fWhole(p0, fslash(src.shownPrompt || src.prompt || '')))) fr = null;   // 5 of the 30 loaves counted, 24 shared into 4 groups: these pictures are right
       if (fr) { if (fr.parts[0].scene === 'times' && src.from === 'guide') fr.parts[0].top = 1; model = fr; it.data = { src, model, plan: plan(model, src.steps), it }; delete S.words[it.q]; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
