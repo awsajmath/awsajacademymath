@@ -39,7 +39,7 @@ L = dict(
     intro=dict(
         vocab=[("tens", "rods: groups of 10"), ("ones", "single cubes"), ("make 10", "two ones that add to 10")],
         svg=plus(b10(23), b10(14), b10(31)),
-        rule="Add the ones. Add the tens (look for a 10). Then put them together.",
+        rule="Add the ones (look for a 10). Add the tens. Then put them together.",
         stem="Tens: ___. Ones: ___. ___ + ___ = ___.",
     ),
     ido=[

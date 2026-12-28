@@ -37,7 +37,7 @@ L = dict(
         vocab=[("total", "all the amounts added together"), ("change", "the money you get back"), ("difference", "how much more one amount is")],
         svg=bar2(["QR 3 and 19 dh", "QR 1 and 54 dh"], whole=None, w=520, h=60, fs=26),
         rule="Add the dirhams: 19 + 54 = 73 dh. Add the riyals: QR 3 + QR 1 = QR 4. The total is QR 4 and 73 dh.",
-        stem="QR ___ + QR ___ = QR ___, and ___ dh + ___ dh = ___ dh, so the total is QR ___ and ___ dh.",
+        stem="___ dh + ___ dh = ___ dh, and QR ___ + QR ___ = QR ___, so the total is QR ___ and ___ dh.",
     ),
     ido=[
         dict(prompt="Add. QR 3 and 19 dh + QR 1 and 54 dh", work=PART, a="QR 4 and 73 dh",
@@ -81,7 +81,7 @@ finish_warm(L, WARM4, "Double 6 × 4 for 6 × 8; find 347 on a number line from 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 5 · Calculate with money"
 L["guide_url"] = "https://drive.google.com/file/d/1jedA_zntolNwTcz61F2cCS2aJZd8JIYR/view"
 L["guide"] = guide(
-    one="We add and subtract money by breaking apart into riyals and dirhams, working on each part and putting them back together, or by counting up on a number line: “QR ___ + QR ___ = QR ___, and ___ dh + ___ dh = ___ dh, so the total is QR ___.”",
+    one="We add and subtract money by breaking apart into riyals and dirhams, working on each part and putting them back together, or by counting up on a number line: “___ dh + ___ dh = ___ dh, and QR ___ + QR ___ = QR ___, so the total is QR ___.”",
     dnm="100 dh make QR 1: 65 dh + 50 dh = 115 dh = QR 1 and 15 dh, so QR 3 and 115 dh is QR 4 and 15 dh. To subtract from a whole riyal amount, count up.",
     model="Plain notes and coins on a part-whole mat, a bar model, a count-up number line (to the next 10 dh, the next riyal, then on).",
     avoid="Leaving 100 dh or more in the dirhams, or dropping the exchanged riyal (QR 5 and 10 dh for QR 6 and 10 dh). “Bigger take smaller” in the dirhams. Lining up digits without place value.",
@@ -105,7 +105,7 @@ L["guide"] = guide(
     skip="Protect: add and subtract by breaking apart. Leave the ★★★ change problem until 1-step problems are secure.",
     exits=["QR 2 and 36 dh + QR 1 and 42 dh = QR 3 and 78 dh: adds riyals and dirhams.", "QR 6 − QR 3 and 45 dh = QR 2 and 55 dh: counts up to subtract from a whole."],
     show="Show QR 4 and 70 dh + QR 1 and 60 dh = QR 5 and 130 dh. “Is this right? Why not?” (130 dh = QR 1 and 30 dh: QR 6 and 30 dh.)",
-    stems="“QR ___ + QR ___ = QR ___.” “___ dh + ___ dh = ___ dh.” “I count up ___, ___ and ___.”",
+    stems="“___ dh + ___ dh = ___ dh.” “QR ___ + QR ___ = QR ___.” “I count up ___, ___ and ___.”",
     support="Plain QR notes and coins, part-whole mats, blank number lines, H T O column frames.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: total, change, difference.",
@@ -214,7 +214,7 @@ SUP = {
     "ido": [
         S(["Build QR 3 and 19 dh and QR 1 and 54 dh with notes and coins.", "Push the notes together: QR 4.", "Push the coins together: 73 dh."],
           ["Draw a bar: QR 3 and 19 dh and QR 1 and 54 dh.", "Write riyals under riyals, dirhams under dirhams.", "Put them together: QR 4 and 73 dh."],
-          "“Riyals with riyals. Dirhams with dirhams. Then put them together.”", "Partner A adds riyals, partner B adds dirhams.",
+          "“Riyals with riyals. Dirhams with dirhams. Then put them together.”", "Partner A adds dirhams, partner B adds riyals.",
           PW("?", [319, 154]), C((1, 1, 1), (10, 5, 1, 1, 1, 1))),
         S(["Build QR 2 and 65 dh and QR 1 and 50 dh.", "Join the coins: 115 dh.", "Swap 100 dh of coins for a QR 1 note.", "Count: QR 4 and 15 dh."],
           ["Draw 65 dh + 50 dh = 115 dh.", "Circle 100 dh. Write QR 1.", "QR 3 + QR 1 and 15 dh = QR 4 and 15 dh."],

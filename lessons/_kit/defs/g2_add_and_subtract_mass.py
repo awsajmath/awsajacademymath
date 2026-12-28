@@ -37,7 +37,7 @@ L = dict(
         vocab=[("mass", "how heavy something is"), ("total", "all the parts together"), ("difference", "how much more one is")],
         svg=bar([(1100, "1 kg 100 g"), (2700, "2 kg 700 g")], whole="3 kg 800 g", w=480),
         rule="Add the grams: 100 g + 700 g = 800 g. Add the kilograms: 1 kg + 2 kg = 3 kg. The total mass is 3 kg 800 g.",
-        stem="___ kg + ___ kg = ___ kg. ___ g + ___ g = ___ g. The total mass is ___ kg ___ g.",
+        stem="___ g + ___ g = ___ g. ___ kg + ___ kg = ___ kg. The total mass is ___ kg ___ g.",
     ),
     ido=[
         dict(prompt="Find the total mass.", svg=tagged([("book", "1 kg 100 g"), ("bag", "2 kg 700 g")], s=100, fs=26), work=KG, a="3 kg 800 g",

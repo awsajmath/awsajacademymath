@@ -357,9 +357,12 @@
         if (two) { const rowN = on => ({ lab: 'QR', it: on ? runs(allN, 'o') : allN, tot: on ? { t: 'QR ' + Rs, c: 'o' } : null }), rowC = on => ({ lab: 'dh', it: on ? runs(allC, 'g') : allC, tot: on ? { t: Ds + ' dh', c: 'g' } : null }), jr = r.filter(Boolean), jd = d.filter(Boolean);
           // the smallest first (Ana, 28 Dec): the dirhams, then 100 dh becomes QR 1, then the riyals with the new one
           const x1 = { id: 'x', v: 100 }, over = Ds >= 100, left = Ds % 100, dRow = over ? (left ? [{ lab: 'dh', it: mk(split(left), 'z'), tot: { t: left + ' dh', c: 'g' } }] : []) : [rowC(1)], qN = over ? allN.concat([x1]) : allN, Q = Rs + (over ? 1 : 0), jq = over ? jr.concat([1]) : jr;
+          // the slide has a box for the riyals and the dirhams before the exchange: both sums, then 100 dh becomes QR 1
+          const both = over && /riyals:.*dirhams:/i.test(T);
           st.push({ say: `Put the dirhams together. ${jd.length > 1 ? jd.join(' + ') + ' = ' : ''}${g(Ds + ' dh')}.`, D: { rows: [rowN(0), rowC(1)] } });
-          if (over) st.push({ say: `100 dh makes ${o('QR 1')}. ${left ? `${g(left + ' dh')} are left.` : 'No dirhams are left.'}`, D: { rows: [{ lab: 'QR', it: qN }].concat(dRow) } });
-          st.push({ say: `Put the riyals together. ${jq.length > 1 ? jq.join(' + ') + ' = ' : ''}${o('QR ' + Q)}.`, D: { rows: [{ lab: 'QR', it: runs(qN, 'o'), tot: { t: 'QR ' + Q, c: 'o' } }].concat(dRow) } });
+          if (both) st.push({ say: `Put the riyals together. ${jr.length > 1 ? jr.join(' + ') + ' = ' : ''}${o('QR ' + Rs)}.`, D: { rows: [rowN(1), rowC(1)] } });
+          if (over) st.push({ say: `100 dh makes ${o('QR 1')}. ${left ? `${g(left + ' dh')} are left.` : 'No dirhams are left.'}${both ? ` ${Rs} + 1 = ${o('QR ' + Q)}.` : ''}`, D: { rows: [{ lab: 'QR', it: qN }].concat(dRow) } });
+          if (!both) st.push({ say: `Put the riyals together. ${jq.length > 1 ? jq.join(' + ') + ' = ' : ''}${o('QR ' + Q)}.`, D: { rows: [{ lab: 'QR', it: runs(qN, 'o'), tot: { t: 'QR ' + Q, c: 'o' } }].concat(dRow) } });
           st.push({ say: `The total is ${a(M(tot))}.${tail}` + SM.end('Dirhams go with dirhams. Riyals go with riyals.', `The total is <b>${M(tot)}</b>.`), D: Object.assign({}, st[st.length - 1].D, { foot: { t: M(tot), c: 'a' } }) });
         } else { const j = allN.concat(allC), R = runs(j, 'o'), show = M => M; void show; const bg = Ds >= 100 && !Rs;
           st.push({ say: `Put them together. Count on: ${o(lst(nums(R)))}.`, D: { rows: [{ it: R }] } }, { say: `${V.map(v => Rs ? v / 100 : v).join(' + ')} = ${Rs ? Rs : Ds}. ${bg && !inDh(tot) ? '100 dh makes QR 1. ' : ''}The total is ${a(M(tot))}.${tail}` + SM.end('Add means put together.', `The total is <b>${M(tot)}</b>.`), D: { rows: [{ it: R }], foot: { t: M(tot), c: 'a' } } }); }

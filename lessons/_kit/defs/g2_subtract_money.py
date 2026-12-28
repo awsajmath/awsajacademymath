@@ -73,7 +73,7 @@ L = dict(
         vocab=[("subtract", "take away; find what is left"), ("exchange", "swap QR 1 for 100 dh"), ("difference", "how much more one amount is")],
         svg=bar2(["QR 2 and 10 dh", "QR 3 and 40 dh"], whole="QR 5 and 50 dh"),
         rule="Subtract the dirhams. Subtract the riyals. 50 dh − 10 dh = 40 dh. QR 5 − QR 2 = QR 3. QR 3 and 40 dh is left.",
-        stem="QR ___ − QR ___ = QR ___. ___ dh − ___ dh = ___ dh. The difference is QR ___ and ___ dh.",
+        stem="___ dh − ___ dh = ___ dh. QR ___ − QR ___ = QR ___. The difference is QR ___ and ___ dh.",
     ),
     ido=[
         dict(prompt="Subtract the money.", svg=M((5,), (50,)), work=diffq("QR 5 and 50 dh", "QR 2 and 10 dh"), a="QR 3 and 40 dh",
@@ -143,7 +143,7 @@ L["guide"] = guide(
     skip="Protect: subtract with no exchange. Leave the ★★★ problems until subtracting is secure.",
     exits=["QR 4 and 35 dh: subtracts riyals and dirhams.", "QR 2 and 90 dh: exchanges QR 1 for 100 dh."],
     show="Show QR 3 and 50 dh − QR 1 and 60 dh = QR 2 and 10 dh. “Is this right? Why not?” (50 − 60: exchange; QR 1 and 90 dh.)",
-    stems="“QR ___ − QR ___ = QR ___.” “___ dh − ___ dh = ___ dh.” “I exchanged QR 1 for 100 dh.”",
+    stems="“___ dh − ___ dh = ___ dh.” “QR ___ − QR ___ = QR ___.” “I exchanged QR 1 for 100 dh.”",
     support="Plain QR notes, dirham coins, part-whole mats and 0 to 100 number lines on the tables.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: subtract, exchange, difference.",

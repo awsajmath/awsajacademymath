@@ -159,7 +159,7 @@ attach(L, {
           tell="“Count each person. Compare the riyals first.”", reveals="Compares mixed amounts. Skip if overloaded.", tools=[CO((5,), (50,)), CO((1, 1, 1), (50, 25))]),
         N("In this problem Ahmed gets more money.", "Add the dirhams, then the riyals: QR 6 and 50 dh.", ["Dirhams: 20 + 30 = 50.", "Riyals: 5 + 1 = 6.", "QR 6 and 50 dh."],
           "Frame: “He has ___. He gets ___.”", "Lay both amounts in 2 trays.", "Writing 56. Response: “Add riyals to riyals.”",
-          tell="“Step 1: add the riyals. Step 2: add the dirhams.”", reveals="Adds in 2 parts. Skip if overloaded.", tools=[CO((5, 1), (10, 10, 25, 5))]),
+          tell="“Step 1: add the dirhams. Step 2: add the riyals.”", reveals="Adds in 2 parts. Skip if overloaded.", tools=[CO((5, 1), (10, 10, 25, 5))]),
     ],
     "exit": [
         N("In this problem we sort and count.", "Riyals 5, 6, 7; dirhams 25, 35, 36: QR 7 and 36 dh.", ["Riyals: QR 7.", "Dirhams: 36."], "Read the question aloud.", "Read aloud; no prompting.",

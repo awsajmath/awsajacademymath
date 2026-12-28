@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Adding and subtracting start with the smallest place (Ana, 28 Dec 2026): the ones, then the tens; the dirhams, then the riyals.
 This check reads every worked explanation (Steps, students say, Guides, homework and warm-up steps, test help, exit corrections, and
-the hand-written steps of the lesson tools) and stops when one adds or takes away a bigger place before a smaller one.
+the hand-written steps of the lesson tools, the Rule and Say it lines) and stops when one adds or takes away a bigger place before a smaller one.
 
   python3 lessons/_kit/ones_first.py              what is the wrong way round (exit code 1 when there is something)
   python3 lessons/_kit/ones_first.py <file> ...   those files only
 
 OTHER_WAY: lessons that teach a different way on purpose. OK: single lines that are right as they are, with the reason."""
-import glob, json, os, re, sys
+import glob, html, itertools, json, os, re, sys
 
 L = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WHERE = ['steps-write/*.json', '_kit/students_say/*.json', 'guide3/*.json', 'papers/*/*.json', 'tests/help/*.json', '_kit/assess_help/*.json', 'exit-corrections/*.json']
@@ -75,10 +75,19 @@ def tools():
             yield f, p[:60], [re.sub(r'[~{}]', '', s) for s in re.findall(r'\["((?:[^"\\]|\\.)*)",\{', p)]
 
 
+def boxes():
+    """The Rule and Say it lines of the key word box, on the slide and on the printed sheet. A blank reads as a number, QR 2 as 2 riyals."""
+    for f in sorted(glob.glob(os.path.join(L, '*', 'index.html')) + glob.glob(os.path.join(L, '*', 'sheet.html'))):
+        for m in re.finditer(r'<div class="(rule|say|stem)"[^>]*>(.*?)</div>', open(f, encoding='utf8').read(), re.S):
+            s = re.sub(r'_+', '1', html.unescape(re.sub(r'<[^>]*>', '', re.sub(r'<span class="(?:sbox|jbox|gapbox|blank)[^>]*></span>', '1', m[2])))).replace('\u00a0', ' ')
+            s = re.sub(r'(\d[\d,.]*) (' + U + r')(?= [+−=])', r'\1', re.sub(r'QR (\d+)', r'\1 riyals', s))
+            yield f, m[1], [s]
+
+
 def faults(files=None):
     out, n = [], 0
     if not files:
-        for f, at, S in tools():
+        for f, at, S in itertools.chain(tools(), boxes()):
             name = os.path.relpath(f, L); n += 1; w = None if OTHER_WAY.search(name) else wrong(S)
             if w and not OK.search(f'{name} {at}'): out.append({'file': name, 'at': at, 'says': w})
     for f in files or sorted(x for w in WHERE for x in glob.glob(os.path.join(L, w))):
