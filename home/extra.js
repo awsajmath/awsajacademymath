@@ -114,7 +114,7 @@
     ['1 to 3 groups', ['The whole class together is best when it works. Look at the assessment and at how your class works together. You can change groups and pathways any time.']],
     ['One shape for every lesson', [B('I Do'), ': you show it. ', B('We Do'), ': do it together. ', B('You Do'), ': students do it. ', B('Exit'), ': a quick check. The warm-up is for when you have time.']],
     ['Objects, pictures, numbers', ['New ideas start with real objects, move to pictures, and end with numbers. Teach one small step at a time. Give a lot of help first, then less.']],
-    ['Learned means later, too', ['A student has learned a skill when they can do it alone, days later. Warm-ups, homework and ', B('Mastery'), ' practice bring old skills back.']],
+    ['Learned means later, too', ['A student has learned a skill when they can do it alone, days later. Warm-ups, homework and ', B('Advanced Practice'), ' bring old skills back.']],
     ['Number Fluency', ['Practice facts for ', B('2 minutes a day'), '. Start at the level where your students need help, not at their grade.']],
     ['Help for ELL and SPED students', ['Open the ', B('Support'), ' part of the Guide: key words with Arabic, simpler tasks, and ways to answer without writing. In ', B('Class echo'), ', you say a short line and the class says it back.']],
     ['Assessments', [B('Required'), ': the strand assessment before a strand is first taught, and the domain assessment at the end of each domain. Intervention groups also take the strand retest. ', B('Suggested'), ': all the others.']]];

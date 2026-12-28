@@ -6,7 +6,7 @@
    Decks: LESSON.partsNav when the page sets it, else lessons/papers/<slug>/parts.json (format awsaj-parts/1, agreed with
    the paper player, handoff/assessment-player/PAPER_ITEM_FORMAT.md). A part with no deck shows as "coming".
    Tim, 25 Dec ("label the core", choice 1): the parts sit in labeled groups. Full lesson: If you have time (Warm-up), Core for
-   everyone (I Do, We Do, You Do, Exit), Then pick one (More practice = Extra Practice, On my own = Mastery), Homework. First in the row:
+   everyone (I Do, We Do, You Do, Exit), Then pick one (Extra Practice, Advanced Practice), Homework. First in the row:
    Whole class (every slide), 2 groups, 3 groups (the Group lesson, short.js). With groups on, the core is what the teacher teaches
    and the parts outside the plan are gray with a dashed frame; a tap opens them, and Next goes back to the plan. A part shows about how many minutes it takes; the part you are in shows its dots.
    Part of the simple layout: on with the simple toolbar (simplebar.js, html.sb). */
@@ -34,27 +34,27 @@
   // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
   // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
-    const out = PARTS.concat(['Extra Practice', 'Mastery Practice', 'Homework']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', hw: n === 'Homework', xp: n === 'Extra Practice', ms: n === 'Mastery Practice' }));
+    const out = PARTS.concat(['Extra Practice', 'Advanced Practice', 'Homework']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', hw: n === 'Homework', xp: n === 'Extra Practice', ms: n === 'Advanced Practice' }));
     (P.slides || []).forEach((s, i) => {
       let sec = FOLD[s.dataset.sec] || s.dataset.sec;
       if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) sec = 'Extra Practice';
-      if (s.dataset.ms) sec = 'Mastery Practice';
+      if (s.dataset.ms) sec = 'Advanced Practice';
       const part = out.find(p => p.name === sec); if (!part) return;
       part.idx.push(i); if (part.hw) return;
       const bar = s.querySelector('.bar'); if (bar && part.idx.length === 1) { const c = getComputedStyle(bar).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c)) part.col = c; }
     });
     return out.filter(p => p.idx.length);
   }
-  // the dots a part shows: one per slide; Mastery Practice (mastery.js) has about 20 slides, so one per chart (each type of
-  // problem) and one for its exit ticket. A dot stands for the slides up to the next dot.
+  // the dots a part shows: one per slide; Advanced Practice (mastery.js) has about 20 slides, so one per chart (each type of
+  // problem) and one for its skill page. A dot stands for the slides up to the next dot.
   function dotsOf(p) {
     const S = P.slides || [];
     // Homework (homework.js): one dot for each group of questions on its paper (Facts, This year, Before)
     if (p.hw) { const g = i => S[i].dataset.part || '', at = p.idx.filter((i, k) => !k || g(i) !== g(p.idx[k - 1]));
       return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: g(i) || 'questions' })); }
     if (!p.ms) return p.idx.map((i, k) => ({ i, to: i, name: 'slide ' + (k + 1) }));
-    const kind = i => S[i].dataset.ms, at = p.idx.filter((i, k) => kind(i) === 'chart' || (/^(exit|skill)$/.test(kind(i)) && (!k || kind(p.idx[k - 1]) !== kind(i))));      // the skill page and the exit ticket: 1 dot each
-    return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: kind(i) === 'exit' ? 'exit ticket' : kind(i) === 'skill' ? 'skill page' : 'type ' + at.slice(0, k + 1).filter(x => kind(x) === 'chart').length }));
+    const kind = i => S[i].dataset.ms, at = p.idx.filter((i, k) => kind(i) === 'chart' || (kind(i) === 'skill' && (!k || kind(p.idx[k - 1]) !== kind(i))));      // the skill page: 1 dot
+    return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: kind(i) === 'skill' ? 'skill page' : 'type ' + at.slice(0, k + 1).filter(x => kind(x) === 'chart').length }));
   }
   // the PDF (sheet) view follows too (Tim, 6 Dec): a sheet problem's dot is the dot of its slide (the lesson's problem map,
   // AwsajNav.toc: each problem's slide and its place on the sheet; else its data-q key)
@@ -134,7 +134,7 @@
   const minutes = () => { const o = {}; if (P) plan().forEach(p => { const m = minutesOf(p); if (m) o[p.name] = m; }); return o; };
   // what the bar shows: those minutes, or the teacher's own from the clock's Plan ('' = a part switched off there)
   function shownMin(p) { const C = window.AwsajCoach, q = C && C.ready && !(window.AwsajCatch && window.AwsajCatch.on) && C.plan().find(x => x.name === p.name); return q ? (q.on ? q.min : '') : minutesOf(p); }
-  const NAMES = { 'Extra Practice': ['More practice', 'Extra'], 'Mastery Practice': ['On my own', 'Mastery'], 'Homework': ['Homework', 'send home'] };
+  const NAMES = { 'Extra Practice': ['Extra Practice', ''], 'Advanced Practice': ['Advanced Practice', ''], 'Homework': ['Homework', 'send home'] };
   function partHtml(p, c, min, open, keep) {
     const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
     if (here && p.hw && window.AwsajHomework && window.AwsajHomework.given) window.AwsajHomework.given();      // the facts level this homework was shown at (paper.js hwGiven)
@@ -213,16 +213,28 @@
 
   // a click anywhere on a part (its name or its empty space, Tim 6 Dec) goes to its first slide; in the PDF view, to the
   // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
+  // Show or Print (home/grouppop.js): the Group lesson, Extra Practice, Advanced Practice and Homework ask first. The part you are
+  // already in does not, and neither does a teacher who chose Show in the Print settings
+  const ASK = { 'Extra Practice': 'extra', 'Mastery Practice': 'ms', 'Advanced Practice': 'ms', Homework: 'hw' };
+  function ask(at, title, rows) {
+    const A = window.AwsajShowPrint, N = window.AwsajNav;
+    A.open(at, { title, rows: rows.map(r => ({ name: r.name, note: r.note, show: r.show, print: () => N.openPrint({ only: r.only }) })) });
+  }
   function onClick(e) {
     if (e.target.closest('a')) return;                       // the Paper link opens its deck
     if (e.target.closest('.pb-hwy, .pb-hwback')) return void window.AwsajHwCheck.click();
     const S = window.AwsajShort, gb = e.target.closest('[data-groups]');
+    const can = e.isTrusted && window.AwsajShowPrint && window.AwsajNav;
+    if (gb && S && can && +gb.dataset.groups > 1 && !gb.classList.contains('on')) { const n = +gb.dataset.groups;
+      return void ask(gb, n + ' groups', [{ only: 'g' + n, show: () => S.start(n) }]); }
     if (gb && S) return void (gb.dataset.groups === '1' ? S.setOn(false) : S.start(+gb.dataset.groups));
     if (e.target.closest('[data-who]') && S) return void S.who(e.target.closest('[data-who]'));
     const two = e.target.closest('[data-two-go]'), pt = two ? el.querySelector('.pb-part[data-name="You Do"]') : e.target.closest('.pb-part');   // "Day 2 starts" = You Do
     const g = e.target.closest('.pb-dot'); if (!g && !pt) return;
     if (!g && !two && e.isTrusted && pt.classList.contains('here') && pt.querySelector('.pb-dot.c') && pt.querySelectorAll('.pb-dot').length > 1) return void openPick(pt);
     openPick(null);
+    if (can && !g && !two && ASK[pt.dataset.name] && !pt.classList.contains('here')) { const i = +pt.dataset.part.split(' ')[0];
+      return void ask(pt, pt.dataset.name, [{ only: ASK[pt.dataset.name], show: () => go(i) }]); }
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
     go(i);
@@ -250,6 +262,7 @@
     const before = ap ? document.getElementById('apHdrAns') || document.getElementById('apHdrPrint') : document.getElementById('navTitle');
     if (ap) host.insertBefore(el, before); else host.insertBefore(el, before);
     el.addEventListener('click', onClick);
+    if (!window.AwsajShowPrint && siteRoot) { const sc = document.createElement('script'); sc.src = new URL('home/grouppop.js', siteRoot).href; document.body.appendChild(sc); }
     render();
     loadDecks().then(render);
     // yesterday's homework: its button before Warm-up, and its own row when it is open (hwcheck.js)

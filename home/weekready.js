@@ -14,7 +14,7 @@
   var COLS = [
     { h: 'Lesson \u00b7 for students', c: '#1F5FA8', set: 's', parts: [
       ['warmup', 'Warm-up', 'The warm-up paper', 1, 1], ['sheet', 'Lesson sheet', 'I Do, We Do, You Do', 1, 3], ['exit', 'Exit ticket', 'The last check', 1, 1],
-      ['extra', 'Extra Practice', 'When they need more', 0, 2], ['mastery', 'Mastery Practice', 'For early finishers', 0, 4]] },
+      ['extra', 'Extra Practice', 'When they need more', 0, 2], ['mastery', 'Advanced Practice', 'For early finishers', 0, 4]] },
     { h: 'Homework, fluency, quiz', c: '#2E7D32', set: 's', parts: [
       ['homework', 'Homework', 'One paper a lesson', 1, 1, 'hw'], ['fluency', 'Number Fluency sheets', 'A new page each day, with keys', 1, 1, 'nf'],
       ['quiz', 'Weekly quiz', 'Suggested, not required', 0, 0], ['cards', 'Cards and manipulatives', 'To cut out for this week\u2019s lessons', 0, 0]] },

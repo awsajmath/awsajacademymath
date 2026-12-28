@@ -8,7 +8,7 @@
              quiz: { paper, key, name }, duplex: true (each paper starts on a new sheet of paper) }
    Everything is made in this browser: nothing is stored on the site. Where each part comes from:
      sheet, exit ticket, Extra Practice    the lesson's PDFs (home/pack.js cuts them)
-     warm-up, homework, Mastery, keys      the papers' own print pages, opened in a hidden frame
+     warm-up, homework, Advanced, keys      the papers' own print pages, opened in a hidden frame
      Number Fluency                        lessons/student/fluency.js (the sheets Assign and the Number Fluency page make)
      teacher wording, small group pages    the lesson itself in a hidden frame (nav.js teacherParts, short.js print)
      cards, materials list                 lessons/materials/ (lists by grade, printables)
@@ -195,9 +195,8 @@
     return { get, done: () => { if (P) P.then(f => f.remove(), () => { }); P = null; } };
   }
   async function wording(job, L, F) {
-    const f = await F.get(), w = f.contentWindow; let tw = null;
-    try { tw = JSON.parse(localStorage.getItem('awsajPlayer:printTw') || 'null'); } catch (e) { }
-    const T = w.AwsajNav.teacherParts('lesson', job.tw === 'table' ? 'table' : 'cards', { tw: tw && typeof tw === 'object' ? tw : null });
+    const f = await F.get(), w = f.contentWindow;
+    const T = w.AwsajNav.teacherParts('lesson', job.tw === 'table' ? 'table' : 'cards', { tw: null });
     return flowShots(T.css, T.body, !T.portrait, L.title + ' \u00b7 Teacher wording');
   }
   async function group(L, F, what) {
@@ -249,7 +248,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-size:9.5pt;col
         if (on.warmup) add(L, 'Warm-up', warm(L, false));
         if (on.sheet || on.exit) add(L, on.sheet ? 'Lesson sheet' : 'Exit ticket', cut(L, [on.sheet && 'sheet', on.exit && 'exit'].filter(Boolean)));
         if (on.extra) add(L, 'Extra Practice', async () => one(await pdf(L.extra || L.path + 'extra.pdf')));
-        if (on.mastery) add(L, 'Mastery Practice', async () => ((await hasMastery(L)) ? one(await mastery(L, false)) : []));
+        if (on.mastery) add(L, 'Advanced Practice', async () => ((await hasMastery(L)) ? one(await mastery(L, false)) : []));
         if (on.homework) add(L, 'Homework', () => homeworks(job, L, false));
       }
       if (on.quiz) add(null, 'Weekly quiz', async () => (job.quiz && job.quiz.paper ? one(await pdf(job.quiz.paper)) : []));
@@ -274,7 +273,7 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-size:9.5pt;col
           if (on.warmup) key('Warm-up', warm(L, true));
           if (on.sheet || on.exit) key('Lesson sheet', async () => one(await shots(L.path + 'sheet.html?key', { ready: w => w.document.querySelector('.awk'), wait: 9000 })));
           if (on.extra) key('Extra Practice', async () => one(await shots(L.path + 'extra.html?key', { ready: w => w.document.querySelector('.awk'), wait: 9000 })));
-          if (on.mastery) key('Mastery Practice', async () => ((await hasMastery(L)) ? one(await mastery(L, true)) : []));
+          if (on.mastery) key('Advanced Practice', async () => ((await hasMastery(L)) ? one(await mastery(L, true)) : []));
           if (on.homework) key('Homework', () => homeworks(job, L, true));
         }
       });
