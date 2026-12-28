@@ -145,6 +145,10 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .tabs .tb.on{background:#fff;color:var(--ink);box-shadow:inset 0 3px 0 var(--acc)}
 .nf .tabs .tb small{font:400 13px Lexend;color:var(--mute)}
 .nf .tabpanel{background:#fff;border-radius:0 0 14px 14px;flex:1;min-height:0;padding:14px;overflow:auto}
+.nf .fold{border-radius:12px;margin-bottom:10px;border-left:6px solid var(--fc,#1F4E8C);background:#E8F0FB}.nf .fold.sc{background:var(--fb)}
+.nf .fold>.fh{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px 14px;border:0;border-radius:12px;background:none;color:#1b1b1b;text-align:left;font:700 19px Lexend}.nf .fold>.fh:hover{background:rgba(28,39,51,.06)}
+.nf .fold>.fh .ic{flex:none;transition:transform .15s}.nf .fold.open>.fh .ic{transform:rotate(90deg)}.nf .fold>.fh small{font:400 15px Lexend;color:var(--mute)}.nf .fold>.fh .chk{margin-left:auto;background:var(--acc);color:#fff;border-radius:20px;padding:4px 12px;font:700 15px Lexend}
+.nf .fold>.fb{padding:2px 12px 6px}
 .nf .row{display:flex;align-items:center;gap:12px;min-height:60px;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:8px 12px;margin-bottom:8px;width:100%;text-align:left;color:#1b1b1b}
 .nf .row.on{background:var(--oksoft);border-color:var(--ok)}
 .nf .row b{display:block;font:700 17px Lexend}.nf .row small{display:block;font:400 13.5px Lexend;color:#555}
@@ -259,6 +263,16 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 @media (max-width:1500px){.nf .tstrip:has([data-nfback]){flex-wrap:wrap;gap:8px 10px}.nf .tstrip:has([data-nfback]) :is(.lvb,.meta){display:none}.nf .tstrip:has([data-nfback]) .left{flex:none}.nf .tstrip:has([data-nfback]) .tbar{min-width:80px}.nf .tstrip .nfback{flex:none!important;width:auto;min-height:56px;padding:4px 14px;font-size:18px;white-space:nowrap}.nf .tstrip .nfback svg{width:20px!important;height:20px!important}}
 .nf .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
 .nf .rec{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:96px}
+/* the paused bar never lies over itself (28 Dec): the skill's name wraps in its box on a wide screen; under 1800 px the name stands over
+   Easier and Harder in place of their label (the top bar has it in full), the buttons get smaller, and under 1280 px
+   there are two low rows with the labels beside their buttons, so the problem stays in view */
+.nf .stage:has(>.adj) .note{display:none}
+.nf .adj .now b{max-width:100%;white-space:normal;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.nf .adj .now small{-webkit-line-clamp:1}
+@media (max-width:1800px){.nf .adj{flex-wrap:wrap;row-gap:8px}.nf .adj .ag{flex:none}.nf .adj .ag.lv{flex:1 0 auto}.nf .adj .ag.lv .al{display:none}.nf .adj .ag.lv .ar{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:20px auto;row-gap:8px}
+.nf .adj .ag.lv .now{grid-area:1/1/2/3;width:0;min-width:100%;display:block;padding:0;background:none;border-radius:0;text-align:left}.nf .adj .ag.lv .now b{display:block;font-size:16px;line-height:20px;white-space:nowrap;text-overflow:ellipsis}.nf .adj .ag.lv .now small{display:none}.nf .adj .ag.lv .b{grid-row:2}}
+@media (max-width:1680px){.nf .adj{gap:8px 14px;padding:10px 12px 12px}.nf .adj .ar{gap:5px}.nf .adj .ag.lv .ar{gap:8px 5px}.nf .adj .ar .b{min-width:46px;padding:0 7px;font-size:19px}.nf .adj .ar .b[data-act=lvstep]{font-size:16px;padding:0 9px}.nf .adj .go{min-width:112px;padding:0 10px;font-size:20px}}
+@media (max-width:1300px){.nf .adj{gap:6px 10px}.nf .adj .ar{gap:4px}.nf .adj .ag.lv .ar{gap:8px 4px}.nf .adj .ar .b{min-width:42px;padding:0 6px}.nf .adj .ar .b[data-act=lvstep]{padding:0 7px}.nf .adj .go{min-width:104px}}
+@media (max-width:1279px){.nf .adj .ag{flex-direction:row;align-items:center}.nf .adj .ar,.nf .adj .ar .b{min-height:52px}.nf .adj .ag.lv .ar{grid-template-rows:auto;flex:1}.nf .adj .ag.lv .now{display:none}.nf .adj .ag.lv .b{grid-row:1}.nf .adj .ag:has([data-act=adjsh]) .al{display:none}.nf .adj .go{flex:1;min-height:52px}}
 .nf .rec b{font:700 20px Lexend}.nf .rec small{font:400 14px Lexend;color:var(--mute)}
 .nf .rec.on{border-color:var(--acc);background:var(--soft)}
 .nf .pq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.nf .pq .b{flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:4px;text-align:center}.nf .pq .b b{font:700 16px Lexend}.nf .pq .b small{font:400 12px Lexend;color:var(--mute)}.nf .pq.sm .b{min-height:44px}.nf .pq.sm .b b{font:700 15px Lexend}
@@ -689,7 +703,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   };
 
   /* ---------------------------------------------------------------- the panel */
-  let root = null, tab = 'mix', ptab = 'ladder', lgrade = GID, bgrade = GID, keyFn = null;
+  let root = null, tab = 'mix', ptab = 'ladder', keyFn = null;
   function ensureRoot() {
     if (root) return root;
     const host = document.createElement('div'); host.id = 'nfRoot'; document.body.appendChild(host);
@@ -776,9 +790,11 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   function render() {
     if (!root || root.classList.contains('full')) return; setTimeout(shFill, 0);
     savePicks(); kidRounds();
+    const was = root.querySelector('.tabpanel'), y = was ? was.scrollTop : 0;   // Practice a skill: the list stays where it is when a skill is checked
     let h = nav();
     if (tab === 'door' && window.AwsajNFDoors) h += window.AwsajNFDoors.html(doorCtx()); else if (tab === 'mix' || tab === 'door') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'run') h += runView(); else if (tab === 'mark') h += markView();
     GD = ''; root.innerHTML = h;
+    const tp = y && root.querySelector('.tabpanel'); if (tp && tp.dataset.k === was.dataset.k) tp.scrollTop = y;
   }
 
   /* --- This lesson's mix */
@@ -822,21 +838,25 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     let inner = '';
     if (ptab === 'ladder') inner = ladderView(); else if (ptab === 'strand') inner = strandView(); else inner = gradeView();
     const yp = picks.map((p, i) => { const nm = pickName(p); return `<div class="pick"><span class="n">${LET[i]}</span><div style="min-width:0"><b>${esc(nm.t)}</b><small>${esc(nm.s)}</small></div><button class="b" data-act="unpick" data-i="${i}" aria-label="Take out">${I('x')}</button></div>`; }).join('');
-    return `<div class="body"><div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="tabs">${T('ladder', 'Skill ladders', 'level by level')}${T('strand', 'By strand', (INDEX ? INDEX.strands.length : 6) + ' strands')}${T('grade', 'By grade', 'PK4 to Grade 5')}</div><div class="tabpanel">${inner}</div></div>
+    return `<div class="body"><div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="tabs">${T('ladder', 'Skill ladders', 'level by level')}${T('strand', 'By strand', (INDEX ? INDEX.strands.length : 6) + ' strands')}${T('grade', 'By grade', 'PK4 to Grade 5')}</div><div class="tabpanel" data-k="${ptab}">${inner}</div></div>
       <div class="side pra${picks.length > 1 ? ' many' : ''}"><div class="card" style="flex:1;display:flex;flex-direction:column;overflow:auto"><div class="kick">Your skill</div><div class="h2" style="margin:0 0 6px">${picks.length} ${picks.length === 1 ? 'choice' : 'choices'}${picks.length > 1 ? ', mixed' : ''}</div>${yp || '<div class="sub">Check a level or a skill. Then print it, or run it as a drill.</div>'}
       ${picks.length ? '' : '<div class="sub" style="margin-top:4px">You can check up to 6. Problems take turns from each choice.</div>'}<span class="sp"></span>
 ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('printer') + ' Print it')}<div class="prm">${[['eight', 'Eight-up'], ['ladder20', 'Ladder of 20'], ['nod', 'Number of the Day']].filter(([k]) => k === 'nod' || !window.AwsajNFPrint || fitG(k)).map(([k, n]) => `<button class="b" data-act="pstyle" data-v="${k}">${n}</button>`).join('')}<button class="b" data-tab="print" data-psub="sheets">All styles</button></div></div><div class="prh"><i>or</i> ${I('zap')} Run it as a drill</div><div class="prd">${[['paper', 'One at a time'], ['four', 'Four boxes']].concat(GID === 'PK' || GID === 'K' ? [['say', 'Say it']] : [['chain', 'Chain']], [['one', 'One student']]).map(([v, t]) => `<div class="gw"><button class="prt" data-act="rdrun" data-v="${v}">${PIC[v]()}<b>${t}</b></button>${gBtn('d_' + v)}</div>`).join('')}</div></div>` : ''}</div></div></div>`;
   }
-  const gradeSeg = (cur, act) => `<div class="seg" style="margin-bottom:12px">${GRADES.map(g => `<button class="${g === cur ? 'on' : ''}" data-act="${act}" data-g="${g}">${GNAME(g)}</button>`).join('')}</div>`;
-  function ladderView() {
+  /* Practice a skill: each grade and strand is a list that opens and closes (Ana 28 Dec); every list is closed when the screen first opens */
+  const FOLD = {}, foldOpen = k => !!FOLD[k];
+  const fold = (k, name, sub, n, body, col) => { const o = foldOpen(k); return `<div class="fold${o ? ' open' : ''}${col ? ' sc' : ''}"${col ? ` style="--fc:${col[0]};--fb:${col[1]}"` : ''}><button class="fh" data-fold="${k}" aria-expanded="${o}">${I('right')}<span>${esc(name)}</span><small>${sub}</small>${n ? `<span class="chk">${n} checked</span>` : ''}</button>${o ? `<div class="fb">${body()}</div>` : ''}</div>`; };
+  const nPick = f => picks.filter(f).length;
+  const ladderView = () => GRADES.map(g => fold('ladder:' + g, GNAME(g), (INDEX ? INDEX.grades[g].levels.length : 18) + ' levels', nPick(p => p.g === g && p.k === 'L'), () => ladderOf(g))).join('');
+  function ladderOf(lgrade) {
     const D = cache[lgrade] && cache[lgrade].v;
-    if (!D) { loadV(lgrade).then(render); return gradeSeg(lgrade, 'lgrade') + '<div class="sub">Loading…</div>'; }
+    if (!D) { loadV(lgrade).then(render); return '<div class="sub">Loading…</div>'; }
     const lad = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)); const here = lgrade === GID && lv.l === lessonLevel;
       return `<button class="n ${on ? '' : 'todo'}${here ? ' now' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}" aria-label="Level ${lv.l}">${lv.l}</button>`; }).join('');
     const rows = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)), f = lv.facts[0];
       return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="n${lgrade === GID && lv.l === lessonLevel ? ' now' : ' todo'}" style="pointer-events:none">${lv.l}</span><span style="min-width:0"><b>Level ${lv.l}${lgrade === GID && lv.l === lessonLevel ? (HOME ? ' · chosen' : ' · this lesson') : ''}</b><small>${esc(lv.skills.map(id => skillOf(D, id).name).join(' · '))}</small></span><span class="ex fact">${factHTML(f, false)}</span></button>`; }).join('');
     const xs = (D.skills || []).filter(s => s.extra), xg = xs.length ? `<div class="xgrp"><div class="h2" title="${XTIP}">Extra skills ${xtag()}</div><div class="sub" style="margin-bottom:8px">${xs.length} skills from the old ${GNAME(lgrade)} ladder that are not on the Common Core ladder. Pick or print them any time.</div>${xs.map(s => skillRow(lgrade, [s.id, s.name, s.strand, [], s.facts.length, 1])).join('')}</div>` : '';
-    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is ${HOME ? 'the level chosen on the page' : 'this lesson’s level'}.</div><div class="lad">${lad}</div>` + rows + xg;
+    return `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is ${HOME ? 'the level chosen on the page' : 'this lesson’s level'}.</div><div class="lad">${lad}</div>` + rows + xg;
   }
   function skillRow(g, s) {
     const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), col = (SCOL[s[2]] || SCOL.addsub)[0];
@@ -847,13 +867,13 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
     return INDEX.strands.map(([k, name]) => {
       const rows = GRADES.map(g => (INDEX.grades[g].skills || []).filter(s => s[2] === k).map(s => skillRow(g, s)).join('')).join('');
       const c = SCOL[k] || SCOL.addsub;
-      return rows ? `<div style="background:${c[1]};border-left:6px solid ${c[0]};border-radius:12px;padding:10px 12px;margin-bottom:14px"><div class="h2" style="margin-bottom:8px">${esc(name)}</div>${rows}</div>` : '';
+      const ids = GRADES.flatMap(g => (INDEX.grades[g].skills || []).filter(s => s[2] === k).map(s => g + s[0]));
+      return rows ? fold('strand:' + k, name, ids.length + ' skills', nPick(p => p.k === 'S' && ids.includes(p.g + p.id)), () => rows, c) : '';
     }).join('') + `<div class="sub">Skills marked New skill or Extra are not in a grade ladder: pick them here or By grade. Extra skills come from the old ladders.</div>`;
   }
   function gradeView() {
     if (!INDEX) { loadIndex().then(render); return '<div class="sub">Loading…</div>'; }
-    const G = INDEX.grades[bgrade];
-    return gradeSeg(bgrade, 'bgrade') + `<div class="sub" style="margin-bottom:10px">Every ${GNAME(bgrade)} skill on its own. Pick one to practice just that skill.</div>` + G.skills.map(s => skillRow(bgrade, s)).join('');
+    return GRADES.map(g => fold('grade:' + g, GNAME(g), INDEX.grades[g].skills.length + ' skills', nPick(p => p.g === g && p.k === 'S'), () => INDEX.grades[g].skills.map(s => skillRow(g, s)).join(''))).join('');
   }
 
   /* --- Settings (the player's Settings panel: two columns, segmented choices and switches) */
@@ -2382,6 +2402,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const d = b.dataset;
     if (d.psub) psub = d.psub;
     if (d.tab) { tab = d.tab; if (tab === 'pick' && !INDEX) loadIndex().then(render); return render(); }
+    if (d.fold) { FOLD[d.fold] = !foldOpen(d.fold); render(); root.querySelector(`[data-fold="${d.fold}"]`).focus({ preventScroll: true }); return; }
     if (d.ptab) { ptab = d.ptab; return render(); }
     if (d.set) { SET[d.set] = /^\d+$/.test(d.v) ? +d.v : d.v; if (d.set === 'ptype') SET.pnod = false; save(); return render(); }
     if (d.tg) { SET[d.tg] = !SET[d.tg]; if (d.tg === 'pweek' && SET.pweek) { SET.psets = 5; SET.pkeys = 'end'; } save(); return render(); }
@@ -2400,9 +2421,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
     if (a === 'topic') { picks = d.id.split(' ').map(id => ({ g: GID, k: 'S', id })); return render(); }
-    if (a === 'only') { picks = [{ g: d.g, k: 'S', id: d.id }]; ptab = 'grade'; bgrade = d.g; tab = 'pick'; loadIndex().then(render).then(() => { const on = root.querySelector('.row.on'); if (on) on.scrollIntoView({ block: 'center' }); }); return; }   // the search box: this one skill
-    if (a === 'lgrade') { lgrade = d.g; return render(); }
-    if (a === 'bgrade') { bgrade = d.g; return render(); }
+    if (a === 'only') { picks = [{ g: d.g, k: 'S', id: d.id }]; ptab = 'grade'; FOLD['grade:' + d.g] = true; tab = 'pick'; loadIndex().then(render).then(() => { const on = root.querySelector('.row.on'); if (on) on.scrollIntoView({ block: 'center' }); }); return; }   // the search box: this one skill
     if (a === 'tog') {
       return addPick({ g: d.g, k: d.k, id: d.k === 'L' ? +d.id : d.id });
     }
@@ -2565,7 +2584,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     open('mark'); findSheet(decodeURIComponent(qm[1])).then(render); try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) { } }, 250); }
   // the home page: set the grade and level (kept on this device), and run a panel action as if its button was pressed
   function home(g, l) { GID = GRADES.includes(g) ? g : GID; HG = { g: GID, l: +l || 1 }; try { localStorage.setItem('awsajNF:home', JSON.stringify(HG)); } catch (e) { }
-    lessonLevel = HG.l; picks = [{ g: GID, k: 'L', id: HG.l }]; lgrade = bgrade = GID; savePicks(); }
+    lessonLevel = HG.l; picks = [{ g: GID, k: 'L', id: HG.l }]; savePicks(); }
   function act(d) { ensureRoot(); const b = document.createElement('button'); Object.assign(b.dataset, d); root.appendChild(b); b.style.display = 'none'; b.click(); b.remove(); }
   const state = () => (kidRounds(), { drill: drillOf(), chain: chainLens().length > 0, name: DRILLS[drillOf()], line: drillLine(), sec: SET.sec });
   // the switch (nfswitch.js): away(true) hides the panel and pauses a running round, both keep their place; away(false)
