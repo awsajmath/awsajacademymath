@@ -18,4 +18,6 @@ Rows: CCSS 174 (all top-level K-5 standards + 21 PK4 rows), EE 91. Lessons per c
 ## One class file per grade (Ana, 28 Dec 2026: picked "A: one file per class")
 Class list (groups optional, pathway and pacing per group), scores for both pathways for the whole year, CCSS and EE standards, Summary by domain or unit.
 Build: python3 lessons/_kit/tracker/build_class.py G3 [out folder]. Quizzes, assessments and points come from lessons/tests/*.json, so rebuild after they change.
-Grade 3 is with Ana to try. Not on the site yet, and the other grades are not checked yet. Blank files only: never save student names or scores in this repository.
+Files: lessons/tests/skills-tracker/class-tracker-<grade>.xlsx and class-tracker-intervention.xlsx (Intervention only: every strand and step, PK4 to Grade 5).
+Build all: build_class.py all. Then check_class.py fills copies with made-up scores and compares every Summary number (needs LibreOffice).
+Shown on the Assessments page, each grade page and each strand page (assess-lib.js, ctBlock). Blank files only: never save student names or scores in this repository.
