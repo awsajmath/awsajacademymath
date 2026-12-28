@@ -1,7 +1,7 @@
 {
  "slug": "g2-compare-lengths",
  "scripts": {
-  "4ecbf2c1ec": "I take away *tens*, / then ones. | 90 − 40 = [50]. / [50] − 5 = [45]. / 90 − 45 = [45].",
+  "4ecbf2c1ec": "I take away *ones*, / then tens. | 90 − 5 = [85]. / [85] − 40 = [45]. / 90 − 45 = [45].",
   "1cd4399489": "1 cm is *10 mm*. | 6 cm = [60] mm.",
   "4af7f58a3c": "I compare the *greatest place* first. | 0 tens is [less] / than 5 tens. / 405 [<] 450.",
   "ff32a0034c": "*Ones* from ones, / tens from tens. | 7 − 5 = [2] ones. / 4 − 2 = [2] tens. / 47 − 25 = [22].",

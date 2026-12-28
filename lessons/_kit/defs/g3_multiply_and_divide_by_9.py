@@ -249,7 +249,7 @@ L["warm4_guides"] = [
        watch="Writing 813 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”",
        tools=[{"k": "column", "op": "+", "a": 75, "b": 18}, NL_T(70, 95, 5, marks=[75], jumps=[[75, 85, "+10"], [85, 93, "+8"]])],
        support=S(["Make 75 and 18 with tens and ones.", "Put the ones together: 13.", "Exchange 10 ones for 1 ten.", "Count: 9 tens and 3 ones."],
-                 ["Draw a number line.", "Jump 10 from 75 to 85.", "Jump 8 from 85 to 93."],
+                 ["Draw a number line.", "Jump 8 from 75 to 83.", "Jump 10 from 83 to 93."],
                  "“13 ones is 1 ten and 3 ones, so we exchange.”", "Try 75 + 10 first, then add 8.", [{"k": "column", "op": "+", "a": 75, "b": 18}])),
     gd(intro="In this box we find a time.", steps=["Start at 4:15.", "30 minutes: the minute hand goes half way around.", "Write 4:45."],
        point="30 minutes is half an hour. 15 + 30 = 45 minutes past 4.", ell="Frame: “30 minutes after 4:15 is ___.”", tier2="Give a clock with hands to move.",

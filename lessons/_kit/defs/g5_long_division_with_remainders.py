@@ -135,7 +135,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: remainder, divisor a
 attach(L, {
     "prereq": [
         N("In this problem we list multiples of 16.", "Add 16 each time: 32 + 16 = 48, then 64, 80, 96, 112, 128. This is the times table of 16.",
-          ["Start at 32.", "Add 10, then 6.", "Keep adding 16."], "Frame: “The next multiple is ___.”", "Number line: jump 10, then 6.",
+          ["Start at 32.", "Add 6, then 10.", "Keep adding 16."], "Frame: “The next multiple is ___.”", "Number line: jump 6, then 10.",
           "Adding 10 only. Response: “Add 16: 10 and 6.”", tools=[{"k": "numberline", "from": 0, "to": 130, "step": 2, "labels": [0, 16, 32, 48, 64, 80, 96, 112, 128]}]),
         N("In this problem we find a remainder.", "13 counters in groups of 4: 3 full groups use 12. 1 counter is left over. 13 ÷ 4 = 3 r 1.",
           ["Loop groups of 4.", "Count the groups: 3.", "Count what is left: 1."], "Frame: “13 ÷ 4 = 3 r 1. 1 is left over.”",

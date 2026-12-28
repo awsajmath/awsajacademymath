@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "I add the liters, then I add the milliliters.",
+   "say": "I add the milliliters, then I add the liters.",
    "ask": "What is 3 L 500 mL + 2 L 400 mL?",
    "look_for": {
     "right": "5 L 900 mL",
@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "Add the liters, then add the milliliters.",
+   "say": "Add the milliliters, then add the liters.",
    "ask": "What is 2 L 300 mL + 4 L 200 mL?",
    "look_for": {
     "right": "6 L 500 mL",
@@ -147,7 +147,7 @@
   },
   {
    "n": 17,
-   "say": "Subtract the liters, then subtract the milliliters.",
+   "say": "Subtract the milliliters, then subtract the liters.",
    "ask": "What is 3 L 600 mL − 2 L 400 mL?",
    "look_for": {
     "right": "1 L 200 mL",
@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "Add the liters. Add the milliliters.",
+   "say": "Add the milliliters. Add the liters.",
    "ask": "Which 2 numbers add to 5?",
    "look_for": {
     "right": "3 L 500 mL + 2 L 400 mL = 5 L 900 mL · 4 L 200 mL + 1 L 700 mL = 5 L 900 mL. The liters add to 5. The milliliters add to 900.",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Add the liters, then add the milliliters.",
+   "say": "Add the milliliters, then add the liters.",
    "ask": "What is 1 L 200 mL + 3 L 500 mL?",
    "look_for": {
     "right": "4 L 700 mL",

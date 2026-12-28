@@ -119,7 +119,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The Roman numeral ___ represents the number ___.” “IV is 1 before 5, so it is 4.” “VI is 1 after 5, so it is 6.”</p><h4>Support</h4><p>Numeral cards I to XII and a clock with Roman numerals.</p>""",
 }
-L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 4s 3 times; count the coins from the biggest; add all 4 sides: 5 + 3 + 5 + 3; add tens, then ones.")
+L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 4s 3 times; count the coins from the biggest; add all 4 sides: 5 + 3 + 5 + 3; add ones, then tens.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we read o’clock.", steps=["The minute hand points to 12.", "The hour hand points to 4.", "Circle 4 o’clock."], tools=[CLK("4:00")],
         point="Read o’clock.", say="“Where is the minute hand?”", ell="Frame: “It is ___ o’clock.”", tier2="Use a clock with hands that move.",
@@ -237,7 +237,7 @@ L["warm4_guides"] = [
         tools=[{"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 16}, {"k": "grid", "cols": 7, "rows": 5}],
         support=dict(concrete=["Make the rectangle with a 16 cm string.", "Measure each side: 5, 3, 5, 3."], visual=["Draw the rectangle on cm grid paper.", "Write a length on every side and add."],
                      say="“Around the outside: 16 cm.”", tools=[{"k": "grid", "cols": 7, "rows": 5}])),
-    _gd(intro="In this box we find 56 + 37.", steps=["Add the tens: 50 + 30 = 80.", "Add the ones: 6 + 7 = 13.", "80 + 13 = 93."],
+    _gd(intro="In this box we find 56 + 37.", steps=["Add the ones: 6 + 7 = 13.", "Add the tens: 50 + 30 = 80.", "80 + 13 = 93."],
         point="13 ones is 1 ten and 3 ones, so the tens grow to 9: 93.", ell="Frame: “56 + 37 = ___.”",
         tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 813. Response: “13 ones is 1 ten and 3 ones.”",
         tools=[{"k": "column", "op": "+", "a": 56, "b": 37}, {"k": "numberline", "from": 50, "to": 100, "step": 10, "labels": "all", "open": True, "jumps": [[56, 86, "+30"], [86, 93, "+7"]]}],

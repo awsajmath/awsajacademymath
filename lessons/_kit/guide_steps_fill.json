@@ -8828,8 +8828,8 @@
    "intro": "In this problem we add 57 + 35 and say our strategy.",
    "steps": [
     "Break apart 35 into 30 and 5.",
-    "57 + 30 = 87.",
-    "87 + 5 = 92.",
+    "57 + 5 = 62.",
+    "62 + 30 = 92.",
     "57 + 35 = 92. I used breaking apart."
    ],
    "from": "written"

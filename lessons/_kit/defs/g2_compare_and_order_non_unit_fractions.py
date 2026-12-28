@@ -270,7 +270,7 @@ L["warm4_guides"] = [
          ell="Frame: “The 4 is in the tens. It is worth 40.”", tier2="Build 347 with base 10.", watch="Circling 4. Response: “Which place is it in?”", tools=[_B10(347)],
          support=dict(concrete=["Build 347: 3 flats, 4 rods, 7 cubes.", "Point to the 4 rods: 40."], visual=["Draw a place value chart: H, T, O.", "Write 3, 4, 7.", "The 4 under T is 40."],
                       say="“4 tens is 40.”", tools=[_B10(347)])),
-    _G26(intro="In this box we subtract 17 from 52.", steps=["Take away 10: 42.", "Take away 2: 40.", "Take away 5: 35."], point="Taking 17 in parts (10, 2, 5) keeps each jump easy; stopping at 40 avoids an exchange.",
+    _G26(intro="In this box we subtract 17 from 52.", steps=["Take away 2: 50.", "Take away 5: 45.", "Take away 10: 35."], point="Taking 17 in parts (2, 5, 10) keeps each jump easy; stopping at 50 avoids an exchange.",
          ell="Frame: “52 take away 17 is ___.”", tier2="Base 10 for 52: exchange 1 ten for 10 ones.", watch="Writing 45 (7 − 2). Response: “Take 7 away from 2? Exchange a ten.”",
          tools=[{"k": "numberline", "from": 30, "to": 55, "step": 1, "labels": "all", "jumps": [[52, 42, "−10"], [42, 40, "−2"], [40, 35, "−5"]]}],
          support=dict(concrete=["Make 52: 5 rods, 2 cubes.", "Swap 1 rod for 10 cubes.", "Take away 1 rod and 7 cubes: 35."], visual=["Draw a number line from 52.", "Jump back 10, 2, then 5."],

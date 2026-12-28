@@ -482,7 +482,7 @@ D['g3-convert-to-the-24-hour-clock'] = [Q('5:50 p.m. = 17:50', '17:50', [
 D['g3-convert-from-the-24-hour-clock'] = [Q('22:35 = 10:35 p.m.', '10:35', [
     W('12:35', 'Subtracted 10', 'Took away 10: **22 − 10 = 12**. Take away 12.', 'After 12:00, take away 12.', [
         S('Find 22:35', DAY((22 + 35 / 60, '22:35', 'r')), '“It is after noon, late in the evening.”'),
-        S('Take away 12', L(10, (22, 12, '− 10'), (12, 10, '− 2')), '“22 − 12 = **10**. The first 12 hours are done.”'),
+        S('Take away 12', L(10, (22, 20, '− 2'), (20, 10, '− 10')), '“22 − 12 = **10**. The first 12 hours are done.”'),
         S('Write the time', E('22:35', '**10:35** p.m.'), '“The minutes stay the same. **10:35 p.m.**”')],
         ('Write 21:15 as a 12-hour time.', '9:15 p.m.', '11:15 p.m.'), use='a paper clock'),
     W('22:35', 'Did not change the hour', 'Copied the hour. A 12-hour clock has no 22. It stops at 12.', '12-hour clocks go from 1 to 12 only.', [

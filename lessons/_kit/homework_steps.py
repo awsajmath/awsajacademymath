@@ -154,7 +154,7 @@ HAND = {
     ('0.6 = ___ hundredths', '60'): ['0.6 is 6 tenths.', '1 tenth is 10 hundredths.', 'So 6 tenths are 60 hundredths.'],
     ('0.5 = ___ tenths', '5'): ['The first digit after the decimal point is the tenths.', 'That digit is 5.', 'So 0.5 = 5 tenths.'],
     ('25/100 as a decimal: 0.25, 2.5 or 0.52?', '0.25'): ['25/100 is 25 hundredths.', 'Hundredths have 2 digits after the decimal point.', 'So 25/100 = 0.25.'],
-    ('200 + 100 + 60 + 30 = ___', '390'): ['Add the hundreds: 200 + 100 = 300.', 'Add the tens: 60 + 30 = 90.', 'So 300 + 90 = 390.'],
+    ('200 + 100 + 60 + 30 = ___', '390'): ['Add the tens: 60 + 30 = 90.', 'Add the hundreds: 200 + 100 = 300.', 'So 300 + 90 = 390.'],
     ('2,500 ÷ 100 = ___: 2.5, 25 or 250?', '25'): ['2,500 is 25 hundreds.', 'Each digit moves 2 places to the right.', 'So 2,500 ÷ 100 = 25.'],
     ('13 ÷ 4 = ___ r ___', '3 remainder 1'): ['Count in 4s: 4, 8, 12. That is 3 groups.', '13 − 12 = 1. 1 is left over.', 'So 13 ÷ 4 = 3 r 1.'],
     ('13 ___ 6: greater than, less than or equal to?', '> (13 is greater than 6)'): ['13 has 1 ten. 6 has no tens.', '13 is greater than 6.', 'So write >: 13 > 6.'],

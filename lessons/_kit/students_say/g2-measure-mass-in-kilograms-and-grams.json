@@ -3,7 +3,7 @@
  "scripts": {
   "59fcfc7f9c": "5 × 4 is / 4 *groups of 5*. | 5, 10, 15, [20]. / 5 × 4 = [20].",
   "8c31249864": "Each number is *5 minutes*. / The hour hand is past [6]. | 5, 10, [15]. / The time is [6:15].",
-  "e2d107d121": "I take away the *tens*, / then the ones. | 81 − 40 = [41]. / [41] − 7 = [34]. / So 81 − 47 = [34].",
+  "e2d107d121": "I take away the *ones*, / then the tens. | 81 − 7 = [74]. / [74] − 40 = [34]. / So 81 − 47 = [34].",
   "fc28d45a26": "Each number is *100 more*. / Only the hundreds digit changes. | 600, 700, 800, [900].",
   "4f5c4c2bd5": "*Kilo* means 1,000. | 1 kg = [1,000] g.",
   "50315393ba": "10 hundreds / make 1,000. / I *share* into 10 equal parts. | 1,000 ÷ 10 = [100].",

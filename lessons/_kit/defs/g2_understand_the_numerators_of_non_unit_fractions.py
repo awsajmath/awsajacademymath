@@ -248,7 +248,7 @@ L["warm4_guides"] = [
         tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
         support=dict(concrete=["Make 5 cups of 4 counters.", "Count all: 20."], visual=["Draw a 4 by 5 array.", "Count in 5s: 20."],
                      say="“5 fours is 20.”", tools=[{"k": "equalgroups", "groups": 5, "each": 4, "total": 20}])),
-    _gd(intro="In this box we find 46 + 27.", steps=["Add the tens: 40 + 20 = 60.", "Add the ones: 6 + 7 = 13.", "60 + 13 = 73."],
+    _gd(intro="In this box we find 46 + 27.", steps=["Add the ones: 6 + 7 = 13.", "Add the tens: 40 + 20 = 60.", "60 + 13 = 73."],
         point="13 ones is 1 ten and 3 ones, so the tens grow to 7: 73.", ell="Frame: “46 + 27 = ___.”",
         tier2="Build both with base 10; swap 10 cubes for a rod.", watch="Writing 613. Response: “13 ones is 1 ten and 3 ones.”",
         tools=[{"k": "column", "op": "+", "a": 46, "b": 27}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "open": True, "jumps": [[46, 66, "+20"], [66, 73, "+7"]]}],

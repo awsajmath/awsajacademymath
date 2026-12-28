@@ -216,7 +216,7 @@ DG = lambda a, b: {"k": "decimalgrid", "shaded": a, "shaded2": b, "show": "hidde
 _add_support(L, {
     "prereq": [
         _sup(["Build 457 and 286 with base 10.", "Ones: 13. Swap 10 ones for 1 ten.", "Tens: 14. Swap 10 tens for 1 hundred.", "Count: 7 hundreds, 4 tens, 3 ones."],
-             ["Number line: 457, jump 200 to 657, jump 80 to 737, jump 6 to 743."],
+             ["Number line: 457, jump 6 to 463, jump 80 to 543, jump 200 to 743."],
              "“10 ones make 1 ten. 10 tens make 1 hundred.”", [CA(457, 286), {"k": "pvchart", "cols": ["H", "T", "O"], "digits": 457}]),
         _sup(["Build 1.45 with place value counters: 1 one, 4 tenths, 5 hundredths.", "Point to the 4 tenth counters.", "4 tenths = 0.4."],
              ["Draw a chart: O | t | h. Write 1, 4, 5.", "The 4 is under t: tenths."],

@@ -235,7 +235,7 @@ L["warm4_guides"] = [
          tools=[{"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": "?", "answer": 8}],
          support=dict(concrete=["Share 16 counters onto 2 plates, one at a time.", "Count one plate: 8."], visual=["Draw a bar of 16 split into 2 equal parts.", "Each part is 8."],
                       say="“8 and 8 make 16.”", tools=[{"k": "equalgroups", "groups": 2, "each": 8, "total": 16}])),
-    _gdl(intro="In this box we find 35 + 24.", steps=["Add the tens: 30 + 20 = 50.", "Add the ones: 5 + 4 = 9.", "Write 59."],
+    _gdl(intro="In this box we find 35 + 24.", steps=["Add the ones: 5 + 4 = 9.", "Add the tens: 30 + 20 = 50.", "Write 59."],
          point="Tens join tens and ones join ones: 5 tens and 9 ones is 59.", ell="Frame: “35 + 24 = ___.”",
          tier2="Build both numbers with base 10.", watch="Writing 5 + 9 = 14. Response: “5 tens is 50.”",
          tools=[{"k": "bundles", "tens": 5, "ones": 9}, {"k": "numberline", "from": 30, "to": 60, "step": 10, "labels": "all", "open": True, "jumps": [[35, 55, "+20"], [55, 59, "+4"]]}],

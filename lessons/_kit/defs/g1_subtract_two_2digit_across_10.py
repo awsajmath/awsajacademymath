@@ -154,7 +154,7 @@ for p, g in zip(L["wedo"], [
         ell="Frame: “There are 0 ones, so I exchange 1 ten for 10 ones.”",
         tier2="Build 80 with 8 rods; break one into 10 cubes.",
         watch="Writing 46 or 40 − 6 = 46. Response: “0 ones cannot take away 6. Exchange.”",
-        stuck="Count back on a number line: 80 − 40 = 40, 40 − 6 = 34."),
+        stuck="Count back on a number line: 80 − 6 = 74, 74 − 40 = 34."),
     _gd(point="“The rest” means subtract the part.", say="“Is the whole missing or a part?”",
         ell="Pre-teach “the rest” as “the others”. Frame: “___ are orange.”",
         tier2="Point to the bar: 56 is the whole, 29 is blue, the other part is orange.",

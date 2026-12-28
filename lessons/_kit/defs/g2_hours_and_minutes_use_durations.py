@@ -131,7 +131,7 @@ attach(L, {
           "Frame: “From 4:45 to 5:00 is 15 minutes.”", "Move the minute hand on a clock.", "Writing 55. Response: “Count on to the 12.”", tools=[CK("4:45", "5:00")]),
         N("In this problem we say the minutes in 1 hour.", "The minute hand goes around once: 60 minutes.", ["Think: around once.", "Count in 5s to 60.", "Circle 60."],
           "Frame: “1 hour = 60 minutes.”", "Count the 12 jumps of 5.", "Circling 100. Response: “Count in 5s around the clock.”"),
-        N("In this problem we subtract 15.", "45 − 15 = 30: back 1 ten and 5 ones.", ["Take away 10: 35.", "Take away 5: 30.", "Write 30."],
+        N("In this problem we subtract 15.", "45 − 15 = 30: back 1 ten and 5 ones.", ["Take away 5: 40.", "Take away 10: 30.", "Write 30."],
           "Frame: “45 − 15 = 30.”", "Use base 10.", "Writing 20. Response: “Take away 1 ten, not 2.”", tools=[GR]),
     ],
     "ido": [
@@ -241,7 +241,7 @@ _add_support(L, {
                  ["Draw a 5-minute strip from 45 to 60.", "Count the jumps: 15."], "“From 9 to 12 on the clock is 15 minutes.”", [CK("4:45", "5:00"), MIN(45, 60, (45, 60, "15"))]),
                S(["Turn the minute hand once around a clock.", "Count in 5s at each number: 5 to 60."], ["Draw a clock. Write 5, 10 … 60 by the numbers."],
                  "“Once around is 60 minutes, 1 hour.”", [CK("3:00", "4:00")]),
-               S(["Build 45 with 4 rods and 5 cubes.", "Take away 1 rod and 5 cubes.", "Count: 30."], ["Number line: back 10 to 35, back 5 to 30."],
+               S(["Build 45 with 4 rods and 5 cubes.", "Take away 1 rod and 5 cubes.", "Count: 30."], ["Number line: back 5 to 40, back 10 to 30."],
                  "“15 is 1 ten and 5 ones.”", [{"k": "bundles", "tens": 4, "ones": 5}, MIN(25, 50, (45, 35, "−10"), (35, 30, "−5"))])],
     "ido": [_on("4:10", "4:35", "25 minutes", "10, 10, 5"),
             _on("6:45", "8:08", "1 hour and 23 minutes", "1 hour, 15, 8"),

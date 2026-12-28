@@ -128,8 +128,8 @@ COL = lambda op, a, b: {"k": "column", "op": op, "a": a, "b": b}
 for p, g in zip(L["prereq"], [
     _gd(intro="We add 200 to 345.", steps=["Add the hundreds: 3 + 2 = 5.", "Tens and ones stay: 545."], tools=[{"k": "pvchart", "digits": 345}],
         point="345 + 200: only the hundreds change, 3 hundreds + 2 hundreds.", ell="Frame: “345 plus 200 is ___.”", tier2="Place value counters: add 2 hundreds.", watch="Writing 365 (adds to the tens). Response: “200 is 2 hundreds.”"),
-    _gd(intro="We subtract 250 from 600.", steps=["600 − 200 = 400.", "400 − 50 = 350."], tools=[{"k": "numberline", "from": 300, "to": 600, "step": 50, "jumps": [[600, 400, "−200"], [400, 350, "−50"]]}],
-        point="600 − 250: take 200, then 50.", ell="Frame: “600 minus 250 is ___.”", tier2="Jump back on a number line in 50s.", watch="Writing 450. Response: “Take 200, then 50.”"),
+    _gd(intro="We subtract 250 from 600.", steps=["600 − 50 = 550.", "550 − 200 = 350."], tools=[{"k": "numberline", "from": 300, "to": 600, "step": 50, "jumps": [[600, 400, "−200"], [400, 350, "−50"]]}],
+        point="600 − 250: take 50, then 200.", ell="Frame: “600 minus 250 is ___.”", tier2="Jump back on a number line in 50s.", watch="Writing 450. Response: “Take 50, then 200.”"),
     _gd(intro="We find the whole from 2 parts.", steps=["Read the parts: 30 and 40.", "Parts → add: 30 + 40 = 70."], tools=[BM(mode="partwhole", whole="?", parts=[30, 40], answer=70)],
         point="The 2 parts make the whole, so the whole is 30 + 40.", ell="Frame: “The whole is ___.”", tier2="3 tens and 4 tens: 7 tens.", watch="Writing 10 (subtracts). Response: “The whole is all of it.”",
         stuck="Gate: if this is not secure, use part-whole bars to 20 with cubes first."),
@@ -195,7 +195,7 @@ _SUP = {
     "prereq": [
         S(["Make 345 with base 10 blocks.", "Add 2 hundred flats.", "Count: 5 hundreds, 4 tens, 5 ones."], ["Draw a place value chart.", "Write 345.", "Add 2 to the hundreds."],
           "“200 is 2 hundreds. Only the hundreds change.”", "Do 45 + 200 first.", [PV(345)]),
-        S(["Make 600 with 6 hundred flats.", "Take away 2 flats.", "Exchange 1 flat for 10 tens. Take away 5 tens."], ["Draw a number line from 300 to 600.", "Jump back 200, then 50."],
+        S(["Make 600 with 6 hundred flats.", "Take away 2 flats.", "Exchange 1 flat for 10 tens. Take away 5 tens."], ["Draw a number line from 300 to 600.", "Jump back 50, then 200."],
           "“250 is 200 and 50. Take them one at a time.”", "Do 600 − 200 first.", [{"k": "numberline", "from": 300, "to": 600, "step": 50, "jumps": [[600, 400, "−200"], [400, 350, "−50"]]}]),
         S(["Make a tower of 3 tens and a tower of 4 tens.", "Put them together. Count in 10s: 70."], ["Draw a bar: 30 and 40.", "Draw the whole bar over both parts.", "Write 70."],
           "“The parts together make the whole.”", "Do 3 + 4 first, then 3 tens + 4 tens.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [30, 40], "answer": 70}]),
@@ -229,7 +229,7 @@ _SUP = {
         S(["Make 135 and 242 with base 10 blocks.", "Put them together.", "Count: 377."], ["Draw the bar: 135 and 242.", "Write ? over the whole.", "Add."],
           "“Red cars and blue cars are the parts. Add.”", "No exchange here: add each place.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [135, 242], "answer": 377}, PV(135)]),
         S(["Make 690 with base 10 blocks.", "Take away 250.", "Count: 440."], ["Draw the bar: 690 is the whole.", "Shade 250 full.", "The rest is empty: ?"],
-          "“Full seats and empty seats make all the seats.”", "Count back 200, then 50.", [{"k": "barmodel", "mode": "partwhole", "whole": 690, "parts": [250, "?"], "answer": 440}, PV(690)]),
+          "“Full seats and empty seats make all the seats.”", "Count back 50, then 200.", [{"k": "barmodel", "mode": "partwhole", "whole": 690, "parts": [250, "?"], "answer": 440}, PV(690)]),
         S(["Make a tower of 56 cubes and 34 cubes: 1 cube is 10 stickers.", "Line them up. Count the extra: 22, so 220."], ["Draw 2 bars lined up.", "Mark the gap.", "560 − 340 = 220."],
           "“How many more? Find the gap.”", "Count on from 340 to 560 in 10s.", [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 560}, {"label": "Noor", "value": 340}], "diff": "?", "answer": 220}]),
         S(["Make 304 with base 10 blocks.", "Exchange 1 flat for 10 tens, then 1 ten for 10 ones.", "Take away 178. Count: 126."], ["Draw the bar: 304 is the whole.", "Shade 178.", "The rest is ?"],

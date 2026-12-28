@@ -2,7 +2,7 @@
  "slug": "g2-mixed-review-26",
  "lines": {
   "13c062ad2b": "Fewer: count only the tens first, 10, 20, 30, 40, 50, 60.",
-  "758d63d908": "Fewer: add the tens first, 40 + 20 = 60. Then add the ones.",
+  "758d63d908": "Fewer: add the ones first, 6 + 8 = 14. Then add the tens.",
   "9d45672ab8": "Fewer: do only the ones first. Then stop and check.",
   "c1bdf90a7e": "Fewer: read only Dog and Fish. Cover the other rows.",
   "5f65231520": "Give the first step: write 54 + 37 in columns.",

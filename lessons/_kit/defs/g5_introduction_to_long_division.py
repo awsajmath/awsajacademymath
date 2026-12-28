@@ -329,7 +329,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: divisor, multiple an
 attach(L, {
     "prereq": [
         N("In this problem we list multiples of 13.", "Add 13 each time: 39 + 13 = 52, then 65, 78, 91, 104. The list is the times table of 13.",
-          ["Start at 39.", "Add 13: 52.", "Keep adding 13."], "Frame: “The next multiple is ___.”", "Count on 10, then 3, on a number line.",
+          ["Start at 39.", "Add 13: 52.", "Keep adding 13."], "Frame: “The next multiple is ___.”", "Count on 3, then 10, on a number line.",
           "Adding 10 only. Response: “Add 13: 10 and 3.”", tools=[{"k": "numberline", "from": 0, "to": 110, "step": 1, "labels": [0, 13, 26, 39, 52, 65, 78, 91, 104]}]),
         N("In this problem we multiply by tens.", "13 × 40 is 13 × 4 = 52, then × 10 = 520.", ["13 × 4 = 52.", "× 10: 520."],
           "Frame: “13 × 40 = ___.”", "Place value chart: digits move 1 place left.", "Writing 52. Response: “That is × 4. Now × 10.”",
@@ -378,7 +378,7 @@ attach(L, {
           "Multiples track.", "Choosing 13 × 4 = 52 for 44. Response: “Is 52 more than 44? Use the one before.”",
           tell="“Pick the biggest multiple that fits.”", tools=[COL(442, 13)]),
         N("In this problem we list multiples of 23.", "Add 23 each time: 69 + 23 = 92, 115, 138, 161, 184.",
-          ["Start at 69.", "Add 20, then 3.", "Write each one."], "Frame: “69 + 23 = ___.”", "Number line: jump 20, then 3.",
+          ["Start at 69.", "Add 3, then 20.", "Write each one."], "Frame: “69 + 23 = ___.”", "Number line: jump 3, then 20.",
           "Adding 20 only. Response: “Add 23: 20 and 3.”", tell="“Add 23 each time. Check: 23 × 5 = 115.”"),
         N("In this problem we divide 943 by 23.", "94 ÷ 23 = 4, 2 left. Bring down 3: 23. 23 ÷ 23 = 1. 41.",
           ["D: 94 ÷ 23 = 4.", "M: 92. S: 2.", "B: 23. D: 1."], "Frame: “94 tens divided by 23 is 4 tens with 2 left.”",

@@ -276,7 +276,7 @@ L["warm4_guides"] = [
         tier2="Shade 3 columns of a hundred square and count.", watch="Writing 3%. Response: “How many squares in 3 columns?”",
         tools=[DG(30)], support=dict(concrete=["Shade 3 columns of a hundred square.", "Count the squares: 30."], visual=["Draw a tenths bar over a 100% bar."],
                                      say="“3 tenths cover 30 out of 100.”", tools=[DG(30), TB(3)])),
-    _gd(intro="In this box we add 460 + 350.", steps=["Hundreds: 400 + 300 = 700.", "Tens: 60 + 50 = 110.", "700 + 110 = 810."],
+    _gd(intro="In this box we add 460 + 350.", steps=["Tens: 60 + 50 = 110.", "Hundreds: 400 + 300 = 700.", "700 + 110 = 810."],
         point="We add the same places; 11 tens exchange for 1 hundred and 1 ten.", ell="Frame: “460 + 350 = ___.”",
         tier2="Build both with base 10 blocks.", watch="Writing 710 (no exchange). Response: “11 tens: exchange 10 tens.”",
         tools=[{"k": "column", "op": "+", "a": 460, "b": 350}],

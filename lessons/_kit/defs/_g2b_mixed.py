@@ -432,7 +432,7 @@ def _(s):
     def one(ns, pair):
         T, O = sum(n // 10 * 10 for n in ns), sum(n % 10 for n in ns); sm = " + ".join(map(str, ns)); od = " + ".join(str(n % 10) for n in ns)
         return Q(f"Fewer: add only {ns[0]} + {ns[1]} first. Then add the next number.", s, f"Find {sm}.", f"{T} + {O} = {T + O}", [COL("+", ns[0], ns[1]), PW("?", ns, answer=T + O), PWM("?", [T, O], T + O)], sm, [f"Add the tens: {' + '.join(str(n // 10 * 10) for n in ns)} = {T}.", f"Add the ones: {od} = {O}. {pair[0]} and {pair[1]} make 10.", f"{T} + {O} = {T + O}."],
-                 "Look for ones that make 10. It is a fast way.", [f"The tens make {T}.", f"The ones make {O}.", f"{T} + {O} = {T + O}."], f"Adds only 2 numbers: {ns[0]} + {ns[1]} = {ns[0] + ns[1]}.", ["Build each number with base 10 blocks.", "Put all the tens together. Put all the ones together."], ["Write the numbers in a T, O chart.", "Ring 2 ones that make 10."],
+                 "Look for ones that make 10. It is a fast way.", [f"The tens make {T}.", f"The ones make {O}.", f"{T} + {O} = {T + O}."], f"Adds only 2 numbers: {ns[0]} + {ns[1]} = {ns[0] + ns[1]}.", ["Build each number with base 10 blocks.", "Put all the ones together. Put all the tens together."], ["Write the numbers in a T, O chart.", "Ring 2 ones that make 10."],
                  svg=svg.side_by_side(*[svg.base10(n // 10, n % 10, s=11) for n in ns], gap=40), work=fr("{B} + {B} = {B}"), keep=[E(f"tens: [{T}]"), E(f"ones: [{O}]"), E(f"{T} + {O} = [{T + O}]")], ask="Which ones make 10?")
     return [one([24, 36, 15], (4, 6)), one([12, 28, 31, 14], (2, 8))]
 
@@ -466,13 +466,13 @@ def two(src, a, b, op, prompt, unit, goal, tier, wrong, first=None, cc=None, u2=
 
 
 @lesson("Add lengths", "2.MD.B.5")
-def _(s): return [two(s, 46, 28, "+", "A red ribbon is 46 cm. A blue ribbon is 28 cm. How long are they together?", "cm", "how long the 2 ribbons are together", "Fewer: add the tens first, 40 + 20 = 60. Then add the ones.", "Writes 64: forgets the exchanged 1."),
+def _(s): return [two(s, 46, 28, "+", "A red ribbon is 46 cm. A blue ribbon is 28 cm. How long are they together?", "cm", "how long the 2 ribbons are together", "Fewer: add the ones first, 6 + 8 = 14. Then add the tens.", "Writes 64: forgets the exchanged 1."),
                   two(s, 54, 37, "+", "Ali walks 54 m. Then he walks 37 m more. How far does he walk?", "m", "how far Ali walks", "Give the first step: write 54 + 37 in columns.", "Subtracts: 54 − 37 = 17.")]
 
 
 @lesson("Subtract lengths", "2.MD.B.5")
 def _(s): return [two(s, 90, 34, "-", "A string is 90 cm. We cut off 34 cm. How long is it now?", "cm", "how long the string is now", "Give the first step: there are 0 ones. Exchange 1 ten for 10 ones.", "Writes 64: takes 0 from 4."),
-                  two(s, 72, 26, "-", "A path is 72 m. Noor walks 26 m. How much is left?", "m", "how far Noor has left to walk", "Fewer: take away the tens first, 72 − 20 = 52. Then take away 6.", "Adds: 72 + 26 = 98.")]
+                  two(s, 72, 26, "-", "A path is 72 m. Noor walks 26 m. How much is left?", "m", "how far Noor has left to walk", "Fewer: take away the ones first, 72 − 6 = 66. Then take away 20.", "Adds: 72 + 26 = 98.")]
 
 
 @lesson("Measure and estimate in inches and feet", "2.MD.A.1")

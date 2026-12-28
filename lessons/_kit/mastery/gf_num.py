@@ -253,8 +253,8 @@ class Many(K):
     def key(s): return tuple(sorted(s.L))
     def ok(s): return s.r < 100 and len(set(s.L)) == len(s.L) and all(v % 10 for v in s.L)
     def how(s): return [f'Add the tens: {" + ".join(str(v // 10) for v in s.L)} = [[{s.t}]] tens', f'Add the ones: {" + ".join(str(v % 10) for v in s.L)} = [[{s.o}]]', f'Put them together: {s.t * 10} + {s.o} = [[{s.a}]]']
-    def say(s): return 'I add all the tens. / Then I add all the ones. / I put them together.'
-    def cv(s): return (['Build each number with base 10 blocks.', 'Put all the tens together. Put all the ones together.', 'Exchange 10 ones for 1 ten.' if s.o > 9 else 'Count the tens and the ones.'], [f'Draw a bar with {len(s.L)} parts.', 'Write a number in each part.', 'Add the tens, then the ones.'])
+    def say(s): return 'I add all the ones. / Then I add all the tens. / I put them together.'
+    def cv(s): return (['Build each number with base 10 blocks.', 'Put all the ones together. Put all the tens together.', 'Exchange 10 ones for 1 ten.' if s.o > 9 else 'Count the tens and the ones.'], [f'Draw a bar with {len(s.L)} parts.', 'Write a number in each part.', 'Add the ones, then the tens.'])
     def tools(s): return [bm('?', s.L, s.r), dict(k='column', op='+', rows=s.L, mode='steps'), pw('?', s.L, s.r)]
     def bar(s, q, y=54):
         o, x = '', 10; k = sum(max(v, 14) for v in s.L)

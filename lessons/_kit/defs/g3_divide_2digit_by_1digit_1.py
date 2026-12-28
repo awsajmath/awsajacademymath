@@ -343,7 +343,7 @@ for _sec, _lst in SUP.items():
     for _p, _s in zip(L[_sec], _lst): _p["guide"] += _gd(support=_s)
 
 L["warm4_guides"] = [
-    _gd(intro="In this box we add.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 6 + 8 = 14.", "70 + 14 = 84."],
+    _gd(intro="In this box we add.", steps=["Add the ones: 6 + 8 = 14.", "Add the tens: 40 + 30 = 70.", "70 + 14 = 84."],
         point="Break apart into tens and ones, then add the parts.", ell="Frame: “46 + 38 = ___.”", tier2="Use base 10 to build both numbers.",
         watch="Writing 74 (forgets the exchanged ten). Response: “6 + 8 is 14: 1 ten and 4 ones.”",
         tools=[{"k": "column", "op": "+", "a": 46, "b": 38}, {"k": "numberline", "from": 40, "to": 90, "step": 2, "jumps": [[46, 76, "+30"], [76, 84, "+8"]]}],

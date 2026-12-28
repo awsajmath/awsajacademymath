@@ -286,7 +286,7 @@ L["warm4_guides"] = [
        point="We exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “83 − 47 = ___.”", tier2="Give base 10 blocks to make 83.",
        watch="Writing 44 (7 − 3 in the ones). Response: “Top number first: 3 − 7. Exchange a ten.”", tools=[{"k": "column", "op": "-", "a": 83, "b": 47}],
        support=S(["Make 83 with 8 tens and 3 ones.", "Exchange 1 ten for 10 ones.", "Take away 4 tens and 7 ones.", "Count: 36."],
-                 ["Draw a number line.", "Jump back 40 from 83 to 43.", "Jump back 7 to 36."], "“Not enough ones: exchange a ten.”", "Try 83 − 40 first.",
+                 ["Draw a number line.", "Jump back 7 from 83 to 76.", "Jump back 40 to 36."], "“Not enough ones: exchange a ten.”", "Try 83 − 40 first.",
                  [{"k": "numberline", "from": 30, "to": 90, "step": 5, "marks": [83], "jumps": [[83, 43, "−40"], [43, 36, "−7"]]}])),
     gd(intro="In this box we find half.", steps=["Half means 2 equal parts.", "Share 18 into 2 equal groups.", "Write 9."],
        point="Half of 18 is one of 2 equal parts: 9 + 9 = 18.", ell="Frame: “Half of 18 is ___.”", tier2="Give 18 counters to share.",

@@ -19735,20 +19735,20 @@
 ]
 ],
 [
-"Take away 63: jump back 60, then 3. Where do you land?",
+"Take away 63: jump back 3, then 60. Where do you land?",
 [
 {
 "hi": 6300,
 "jumps": [
 [
 6300,
-6240,
-"− 60"
+6297,
+"− 3"
 ],
 [
-6240,
+6297,
 6237,
-"− 3"
+"− 60"
 ]
 ],
 "k": "line",
@@ -19817,13 +19817,13 @@
 "jumps": [
 [
 6300,
-6240,
-"− 60"
+6297,
+"− 3"
 ],
 [
-6240,
+6297,
 6237,
-"− 3"
+"− 60"
 ]
 ],
 "k": "line",
@@ -19861,7 +19861,7 @@
 "99 is 1 less than 100. First find 63 × 100.",
 "63 × 100 = 6,300.",
 "That is 1 group of 63 too many. Take away 63.",
-"6,300 − 60 = 6,240. 6,240 − 3 = 6,237.",
+"6,300 − 3 = 6,297. 6,297 − 60 = 6,237.",
 "So 63 × 100 = 6,300, and 6,300 − 63 = 6,237."
 ],
 "why": "99 groups is 1 group less than 100 groups."
@@ -43241,20 +43241,20 @@ null,
 ]
 ],
 [
-"Take away 73: jump back 70, then 3. Where do you land?",
+"Take away 73: jump back 3, then 70. Where do you land?",
 [
 {
 "hi": 7300,
 "jumps": [
 [
 7300,
-7230,
-"− 70"
+7297,
+"− 3"
 ],
 [
-7230,
+7297,
 7227,
-"− 3"
+"− 70"
 ]
 ],
 "k": "line",
@@ -43323,13 +43323,13 @@ null,
 "jumps": [
 [
 7300,
-7230,
-"− 70"
+7297,
+"− 3"
 ],
 [
-7230,
+7297,
 7227,
-"− 3"
+"− 70"
 ]
 ],
 "k": "line",
@@ -43367,7 +43367,7 @@ null,
 "99 is 1 less than 100. First find 73 × 100.",
 "73 × 100 = 7,300.",
 "That is 1 group of 73 too many. Take away 73.",
-"7,300 − 70 = 7,230. 7,230 − 3 = 7,227.",
+"7,300 − 3 = 7,297. 7,297 − 70 = 7,227.",
 "So 73 × 100 = 7,300, and 7,300 − 73 = 7,227."
 ],
 "why": "99 groups is 1 group less than 100 groups."
@@ -49557,20 +49557,20 @@ null,
 ]
 ],
 [
-"Take away 83: jump back 80, then 3. Where do you land?",
+"Take away 83: jump back 3, then 80. Where do you land?",
 [
 {
 "hi": 8300,
 "jumps": [
 [
 8300,
-8220,
-"− 80"
+8297,
+"− 3"
 ],
 [
-8220,
+8297,
 8217,
-"− 3"
+"− 80"
 ]
 ],
 "k": "line",
@@ -49639,13 +49639,13 @@ null,
 "jumps": [
 [
 8300,
-8220,
-"− 80"
+8297,
+"− 3"
 ],
 [
-8220,
+8297,
 8217,
-"− 3"
+"− 80"
 ]
 ],
 "k": "line",
@@ -49683,7 +49683,7 @@ null,
 "99 is 1 less than 100. First find 83 × 100.",
 "83 × 100 = 8,300.",
 "That is 1 group of 83 too many. Take away 83.",
-"8,300 − 80 = 8,220. 8,220 − 3 = 8,217.",
+"8,300 − 3 = 8,297. 8,297 − 80 = 8,217.",
 "So 83 × 100 = 8,300, and 8,300 − 83 = 8,217."
 ],
 "why": "99 groups is 1 group less than 100 groups."

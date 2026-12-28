@@ -23931,7 +23931,7 @@
 },
 "3ade0e5a8a6b": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;longer by&#x27; problems using bar models</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">mat</text><rect x=\"96.0\" y=\"4\" width=\"151.5\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"171.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">50</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">rug</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"247.5\" y=\"4\" width=\"98.5\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"296.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">16</text></svg></div><div class=\"frame\">50 + / − 16 = ?<br>? = <span class=\"jbox\" data-an=\"66\"><span class=\"jd\"><span class=\"kd ans\">66</span></span></span> in</div><div class=\"answer\" hidden=\"\">Answer: 50 + 16 = ? · ? = 66 inches</div></section>",
-"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 50 + 16 = 66.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>50 + 10 = 60. 60 + 6 = 66.</li><li>Check: 66 − 16 = 50.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 50 + 16 = [66]. / The rug is [66] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 50 with 5 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 50.</li><li>Point to the 16 after it.</li><li>Count on 16 from 50.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [50, 16], &quot;answer&quot;: 66}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 50, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50, 60, 70], &quot;jumps&quot;: [[50, 60, &quot;+10&quot;], [60, 66, &quot;+6&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 50 + 16 = 66.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>50 + 6 = 56. 56 + 10 = 66.</li><li>Check: 66 − 16 = 50.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 50 + 16 = [66]. / The rug is [66] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 50 with 5 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 50.</li><li>Point to the 16 after it.</li><li>Count on 16 from 50.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [50, 16], &quot;answer&quot;: 66}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 50, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50, 60, 70], &quot;jumps&quot;: [[50, 60, &quot;+10&quot;], [60, 66, &quot;+6&quot;]]}]\"></div>",
 "l": "g2-solve-longer-by-problems-using-bar-models",
 "q": "exit-1",
 "write": {
@@ -23981,8 +23981,8 @@
 "jumps": [
 [
 50,
-60,
-"+10"
+56,
+"+6"
 ]
 ],
 "k": "line",
@@ -23998,13 +23998,13 @@
 "jumps": [
 [
 50,
-60,
-"+10"
+56,
+"+6"
 ],
 [
-60,
+56,
 66,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -24154,7 +24154,7 @@
 ]
 ],
 [
-"We add. Start at 50. Jump 10, then jump 6. Where do you land?",
+"We add. Start at 50. Jump 6, then jump 10. Where do you land?",
 {
 "ask": [
 66
@@ -24163,13 +24163,13 @@
 "jumps": [
 [
 50,
-60,
-"+10"
+56,
+"+6"
 ],
 [
-60,
+56,
 66,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -24188,8 +24188,8 @@
 "steps": [
 "The rug is the mat and 16 more. Add: 50 + 16.",
 "16 is 1 ten and 6 ones.",
-"Add the ten: 50 + 10 = 60.",
-"Add the ones: 60 + 6 = 66.",
+"Add the ones: 50 + 6 = 56.",
+"Add the ten: 56 + 10 = 66.",
 "So 50 + 16 = 66. The rug is 66 inches."
 ],
 "why": "The long bar is the short bar and the gap together. Check: 66 − 16 = 50."
@@ -41545,7 +41545,7 @@
 },
 "672ba0b61530": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;longer by&#x27; problems using bar models</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">mat</text><rect x=\"96.0\" y=\"4\" width=\"151.5\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"171.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">60</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">rug</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"247.5\" y=\"4\" width=\"98.5\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"296.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">16</text></svg></div><div class=\"frame\">60 + / − 16 = ?<br>? = <span class=\"jbox\" data-an=\"76\"><span class=\"jd\"><span class=\"kd ans\">76</span></span></span> in</div><div class=\"answer\" hidden=\"\">Answer: 60 + 16 = ? · ? = 76 inches</div></section>",
-"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 60 + 16 = 76.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>60 + 10 = 70. 70 + 6 = 76.</li><li>Check: 76 − 16 = 60.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 60 + 16 = [76]. / The rug is [76] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 60 with 6 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 60.</li><li>Point to the 16 after it.</li><li>Count on 16 from 60.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [60, 16], &quot;answer&quot;: 76}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 60, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;step&quot;: 1, &quot;labels&quot;: [50, 60, 70, 80], &quot;jumps&quot;: [[60, 70, &quot;+10&quot;], [70, 76, &quot;+6&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 60 + 16 = 76.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>60 + 6 = 66. 66 + 10 = 76.</li><li>Check: 76 − 16 = 60.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 60 + 16 = [76]. / The rug is [76] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 60 with 6 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 60.</li><li>Point to the 16 after it.</li><li>Count on 16 from 60.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [60, 16], &quot;answer&quot;: 76}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 60, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;step&quot;: 1, &quot;labels&quot;: [50, 60, 70, 80], &quot;jumps&quot;: [[60, 70, &quot;+10&quot;], [70, 76, &quot;+6&quot;]]}]\"></div>",
 "l": "g2-solve-longer-by-problems-using-bar-models",
 "q": "exit-1",
 "write": {
@@ -41595,8 +41595,8 @@
 "jumps": [
 [
 60,
-70,
-"+10"
+66,
+"+6"
 ]
 ],
 "k": "line",
@@ -41612,13 +41612,13 @@
 "jumps": [
 [
 60,
-70,
-"+10"
+66,
+"+6"
 ],
 [
-70,
+66,
 76,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -41768,7 +41768,7 @@
 ]
 ],
 [
-"We add. Start at 60. Jump 10, then jump 6. Where do you land?",
+"We add. Start at 60. Jump 6, then jump 10. Where do you land?",
 {
 "ask": [
 76
@@ -41777,13 +41777,13 @@
 "jumps": [
 [
 60,
-70,
-"+10"
+66,
+"+6"
 ],
 [
-70,
+66,
 76,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -41802,8 +41802,8 @@
 "steps": [
 "The rug is the mat and 16 more. Add: 60 + 16.",
 "16 is 1 ten and 6 ones.",
-"Add the ten: 60 + 10 = 70.",
-"Add the ones: 70 + 6 = 76.",
+"Add the ones: 60 + 6 = 66.",
+"Add the ten: 66 + 10 = 76.",
 "So 60 + 16 = 76. The rug is 76 inches."
 ],
 "why": "The long bar is the short bar and the gap together. Check: 76 − 16 = 60."
@@ -46503,7 +46503,7 @@
 },
 "702ac4f38d6e": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add money (riyals and dirhams)</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ Complete the bar model. Write the total at the top.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 308 148\" width=\"308\" height=\"148\"><rect x=\"4\" y=\"4\" width=\"300\" height=\"70\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"4.0\" y=\"74\" width=\"150.0\" height=\"70\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"79.0\" y=\"114.4\" font-family=\"Andika, sans-serif\" font-size=\"15\" text-anchor=\"middle\">QR 3 and 70 dh</text><rect x=\"154.0\" y=\"74\" width=\"150.0\" height=\"70\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"229.0\" y=\"114.4\" font-family=\"Andika, sans-serif\" font-size=\"15\" text-anchor=\"middle\">QR 4 and 20 dh</text></svg></div><div class=\"frame\">QR <span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span> and <span class=\"jbox\" data-an=\"90\"><span class=\"jd\"><span class=\"kd ans\">90</span></span></span> dh</div><div class=\"answer\" hidden=\"\">Answer: QR 7 and 90 dh</div></section>",
-"card": "<h4>Teaching point</h4><p>The whole bar is the 2 parts together. Add the riyals. Then add the dirhams.</p><h4>How to do it</h4><ol><li>Riyals: 3 + 4 = 7.</li><li>Dirhams: 70 + 20 = 90.</li><li>Write QR 7 and 90 dh at the top.</li></ol><h4>ELL access</h4><p>Students say: “The *whole* bar is the total. / Riyals, then dirhams. | 3 + 4 = [7] riyals. / 70 + 20 = [90] dh. / Total: QR [7] and [90] dh.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make QR 3 and 70 dh with notes and coins.</li><li>Make QR 4 and 20 dh under it.</li><li>Count all the riyals.</li><li>Count all the dirhams.</li></ol><h5>Visual</h5><ol><li>Point to the 2 parts of the bar.</li><li>Add the riyals.</li><li>Add the dirhams.</li><li>Write the total at the top of the bar.</li></ol><h5>Teacher words</h5><p>“Riyals add to riyals. Dirhams add to dirhams.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [&quot;QR 3 and 70 dh&quot;, &quot;QR 4 and 20 dh&quot;], &quot;unit&quot;: &quot;QR&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1, 1, 1, 1, 1, 1, 1], &quot;coins&quot;: [50, 10, 10, 10, 10], &quot;total&quot;: false}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;QR&quot;, &quot;dh&quot;], &quot;rows&quot;: [&quot;part 1&quot;, &quot;part 2&quot;, &quot;total&quot;], &quot;data&quot;: [[3, 70], [4, 20], [&quot;?&quot;, &quot;?&quot;]], &quot;answers&quot;: [7, 90]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The whole bar is the 2 parts together. Add the dirhams. Then add the riyals.</p><h4>How to do it</h4><ol><li>Dirhams: 70 + 20 = 90.</li><li>Riyals: 3 + 4 = 7.</li><li>Write QR 7 and 90 dh at the top.</li></ol><h4>ELL access</h4><p>Students say: “The *whole* bar is the total. / Riyals, then dirhams. | 3 + 4 = [7] riyals. / 70 + 20 = [90] dh. / Total: QR [7] and [90] dh.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make QR 3 and 70 dh with notes and coins.</li><li>Make QR 4 and 20 dh under it.</li><li>Count all the riyals.</li><li>Count all the dirhams.</li></ol><h5>Visual</h5><ol><li>Point to the 2 parts of the bar.</li><li>Add the dirhams.</li><li>Add the riyals.</li><li>Write the total at the top of the bar.</li></ol><h5>Teacher words</h5><p>“Riyals add to riyals. Dirhams add to dirhams.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [&quot;QR 3 and 70 dh&quot;, &quot;QR 4 and 20 dh&quot;], &quot;unit&quot;: &quot;QR&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1, 1, 1, 1, 1, 1, 1], &quot;coins&quot;: [50, 10, 10, 10, 10], &quot;total&quot;: false}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;QR&quot;, &quot;dh&quot;], &quot;rows&quot;: [&quot;part 1&quot;, &quot;part 2&quot;, &quot;total&quot;], &quot;data&quot;: [[3, 70], [4, 20], [&quot;?&quot;, &quot;?&quot;]], &quot;answers&quot;: [7, 90]}]\"></div>",
 "l": "g2-add-money-us-dollars-cents",
 "q": "youdo-3",
 "write": {
@@ -46689,7 +46689,55 @@
 ]
 ],
 [
-"Riyals first. 3 + 4 = ?",
+"Dirhams first. 70 + 20 = ?",
+[
+{
+"h": 150,
+"k": "own",
+"marks": [
+[
+"t",
+154,
+39,
+"?",
+"r",
+24
+]
+]
+},
+{
+"first": true,
+"hc": [
+2
+],
+"head": [
+"",
+"QR",
+"dh"
+],
+"k": "tab",
+"rows": [
+[
+"part 1",
+"3",
+"70"
+],
+[
+"part 2",
+"4",
+"20"
+],
+[
+"total",
+"",
+"?"
+]
+]
+}
+]
+],
+[
+"70 + 20 = 90. So add the riyals. Write the total at the top.",
 [
 {
 "h": 150,
@@ -46730,55 +46778,7 @@
 [
 "total",
 "?",
-""
-]
-]
-}
-]
-],
-[
-"3 + 4 = 7. So add the dirhams. Write the total at the top.",
-[
-{
-"h": 150,
-"k": "own",
-"marks": [
-[
-"t",
-154,
-39,
-"?",
-"r",
-24
-]
-]
-},
-{
-"first": true,
-"hc": [
-2
-],
-"head": [
-"",
-"QR",
-"dh"
-],
-"k": "tab",
-"rows": [
-[
-"part 1",
-"3",
-"70"
-],
-[
-"part 2",
-"4",
-"20"
-],
-[
-"total",
-"7",
-"?"
+"90"
 ]
 ]
 }
@@ -46817,7 +46817,7 @@
 {
 "first": true,
 "hc": [
-1
+2
 ],
 "head": [
 "",
@@ -46838,8 +46838,8 @@
 ],
 [
 "total",
-"?",
-""
+"",
+"?"
 ]
 ]
 }
@@ -46862,7 +46862,7 @@
 {
 "first": true,
 "hc": [
-2
+1
 ],
 "head": [
 "",
@@ -46883,8 +46883,8 @@
 ],
 [
 "total",
-"7",
-"?"
+"?",
+"90"
 ]
 ]
 }
@@ -46905,14 +46905,14 @@
 ]
 },
 "say": [
-"Add the riyals.",
 "Add the dirhams.",
+"Add the riyals.",
 "It is QR 7 and 90 dh."
 ],
 "steps": [
 "The top is the whole. Add the 2 parts.",
-"Riyals: 3 + 4 = 7.",
 "Dirhams: 70 + 20 = 90.",
+"Riyals: 3 + 4 = 7.",
 "So the total is QR 7 and 90 dh."
 ],
 "why": "The whole bar is the 2 parts together. Riyals and dirhams are different units, so we add each on its own."
@@ -53532,7 +53532,7 @@
 },
 "8310e699f558": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract money (riyals and dirhams)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Subtract the money.</div><div class=\"frame\">QR 5 and 70 dh −<br>QR 3 and 30 dh =<br>QR <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> and <span class=\"jbox\" data-an=\"40\"><span class=\"jd\"><span class=\"kd ans\">40</span></span></span> dh</div><div class=\"answer\" hidden=\"\">Answer: QR 2 and 40 dh</div></section>",
-"card": "<h4>Teaching point</h4><p>Take riyals from riyals and dirhams from dirhams: QR 2 and 40 dh.</p><h4>How to do it</h4><ol><li>Riyals: 5 − 3 = 2.</li><li>Dirhams: 70 − 30 = 40.</li><li>QR 2 and 40 dh.</li></ol><h4>ELL access</h4><p>Students say: “Riyals from riyals. / *Dirhams from dirhams*. | 5 − 3 = [2] riyals. / 70 − 30 = [40] dirhams.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put down 5 notes of QR 1 and 7 coins of 10 dh.</li><li>Take away 3 notes: QR 3.</li><li>Take away 3 coins: 30 dh.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars: QR 5 and 70 dh.</li><li>Cut off QR 3 from the riyals.</li><li>Cut off 30 dh from the dirhams.</li><li>Find the 2 parts that are left.</li></ol><h5>Teacher words</h5><p>“Take away the riyals. Then take away the dirhams.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5, &quot;parts&quot;: [3, &quot;?&quot;], &quot;unit&quot;: &quot;QR&quot;, &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 70, &quot;parts&quot;: [30, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;, &quot;answer&quot;: 40}]\"></div>",
+"card": "<h4>Teaching point</h4><p>Take riyals from riyals and dirhams from dirhams: QR 2 and 40 dh.</p><h4>How to do it</h4><ol><li>Dirhams: 70 − 30 = 40.</li><li>Riyals: 5 − 3 = 2.</li><li>QR 2 and 40 dh.</li></ol><h4>ELL access</h4><p>Students say: “Riyals from riyals. / *Dirhams from dirhams*. | 5 − 3 = [2] riyals. / 70 − 30 = [40] dirhams.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put down 5 notes of QR 1 and 7 coins of 10 dh.</li><li>Take away 3 notes: QR 3.</li><li>Take away 3 coins: 30 dh.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars: QR 5 and 70 dh.</li><li>Cut off QR 3 from the riyals.</li><li>Cut off 30 dh from the dirhams.</li><li>Find the 2 parts that are left.</li></ol><h5>Teacher words</h5><p>“Take away the dirhams. Then take away the riyals.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5, &quot;parts&quot;: [3, &quot;?&quot;], &quot;unit&quot;: &quot;QR&quot;, &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 70, &quot;parts&quot;: [30, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;, &quot;answer&quot;: 40}]\"></div>",
 "l": "g2-subtract-money-us-dollars-cents",
 "q": "youdo-0",
 "write": {
@@ -53986,15 +53986,15 @@
 ]
 },
 "say": [
-"Riyals: 5 − 3 = 2.",
 "Dirhams: 70 − 30 = 40.",
+"Riyals: 5 − 3 = 2.",
 "QR 2 and 40 dh are left."
 ],
 "steps": [
 "Draw 2 bars. One is QR 5. One is 70 dh.",
 "Take away QR 3 and 30 dh. The other parts are left.",
-"Riyals: 5 − 3 = 2.",
 "Dirhams: 70 − 30 = 40.",
+"Riyals: 5 − 3 = 2.",
 "So QR 2 and 40 dh are left."
 ],
 "why": "We take riyals from riyals and dirhams from dirhams. There are enough of both."
@@ -56825,7 +56825,7 @@
 },
 "8bb6e7c32609": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;longer by&#x27; problems using bar models</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">mat</text><rect x=\"96.0\" y=\"4\" width=\"151.5\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"171.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">60</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">rug</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"247.5\" y=\"4\" width=\"98.5\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"296.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">16</text></svg></div><div class=\"frame\">60 + / − 16 = ?<br>? = <span class=\"jbox\" data-an=\"76\"><span class=\"jd\"><span class=\"kd ans\">76</span></span></span> in</div><div class=\"answer\" hidden=\"\">Answer: 60 + 16 = ? · ? = 76 inches</div></section>",
-"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 60 + 16 = 76.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>60 + 10 = 70. 70 + 6 = 76.</li><li>Check: 76 − 16 = 60.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 60 + 16 = [76]. / The rug is [76] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 60 with 6 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 60.</li><li>Point to the 16 after it.</li><li>Count on 16 from 60.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [60, 16], &quot;answer&quot;: 76}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 60, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;step&quot;: 1, &quot;labels&quot;: [50, 60, 70, 80], &quot;jumps&quot;: [[60, 70, &quot;+10&quot;], [70, 76, &quot;+6&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 60 + 16 = 76.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>60 + 6 = 66. 66 + 10 = 76.</li><li>Check: 76 − 16 = 60.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 60 + 16 = [76]. / The rug is [76] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 60 with 6 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 60.</li><li>Point to the 16 after it.</li><li>Count on 16 from 60.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [60, 16], &quot;answer&quot;: 76}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 60, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 80, &quot;step&quot;: 1, &quot;labels&quot;: [50, 60, 70, 80], &quot;jumps&quot;: [[60, 70, &quot;+10&quot;], [70, 76, &quot;+6&quot;]]}]\"></div>",
 "l": "g2-solve-longer-by-problems-using-bar-models",
 "q": "exit-1",
 "write": {
@@ -56875,8 +56875,8 @@
 "jumps": [
 [
 60,
-70,
-"+10"
+66,
+"+6"
 ]
 ],
 "k": "line",
@@ -56892,13 +56892,13 @@
 "jumps": [
 [
 60,
-70,
-"+10"
+66,
+"+6"
 ],
 [
-70,
+66,
 76,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -57048,7 +57048,7 @@
 ]
 ],
 [
-"We add. Start at 60. Jump 10, then jump 6. Where do you land?",
+"We add. Start at 60. Jump 6, then jump 10. Where do you land?",
 {
 "ask": [
 76
@@ -57057,13 +57057,13 @@
 "jumps": [
 [
 60,
-70,
-"+10"
+66,
+"+6"
 ],
 [
-70,
+66,
 76,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -57082,8 +57082,8 @@
 "steps": [
 "The rug is the mat and 16 more. Add: 60 + 16.",
 "16 is 1 ten and 6 ones.",
-"Add the ten: 60 + 10 = 70.",
-"Add the ones: 70 + 6 = 76.",
+"Add the ones: 60 + 6 = 66.",
+"Add the ten: 66 + 10 = 76.",
 "So 60 + 16 = 76. The rug is 76 inches."
 ],
 "why": "The long bar is the short bar and the gap together. Check: 76 − 16 = 60."
@@ -58176,7 +58176,7 @@
 },
 "90bb99d87286": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;shorter by&#x27; problems using bar models</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">straw</text><rect x=\"96.0\" y=\"4\" width=\"146.6\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"169.3\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">stick</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">48</text><rect x=\"242.6\" y=\"4\" width=\"103.4\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"294.3\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">14</text></svg></div><div class=\"frame\">48 + / − 14 = ?<br>? = <span class=\"jbox\" data-an=\"34\"><span class=\"jd\"><span class=\"kd ans\">34</span></span></span> cm</div><div class=\"answer\" hidden=\"\">Answer: 48 − 14 = ? · ? = 34 cm</div></section>",
-"card": "<h4>Teaching point</h4><p>The straw is the stick take away the gap, so subtract: 48 − 14 = 34.</p><h4>How to do it</h4><ol><li>14 is 1 ten and 4 ones.</li><li>48 − 10 = 38. 38 − 4 = 34.</li><li>Check: 34 + 14 = 48.</li></ol><h4>ELL access</h4><p>Students say: “The straw is the stick / *take away the gap*. / I subtract. | 48 − 14 = [34]. / The straw is [34] cm.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a 48 cm strip for the stick.</li><li>Cut off 14 cm.</li><li>Measure the part left. It is the straw.</li></ol><h5>Visual</h5><ol><li>Point to the stick bar: 48.</li><li>Point to the straw bar and the gap, 14.</li><li>Count back 14 from 48.</li></ol><h5>Teacher words</h5><p>“Shorter than: take the extra part away. Subtract.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 48, &quot;parts&quot;: [14, &quot;?&quot;], &quot;answer&quot;: 34}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 48, &quot;b&quot;: 14, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [30, 38, 48, 50], &quot;jumps&quot;: [[48, 38, &quot;−10&quot;], [38, 34, &quot;−4&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The straw is the stick take away the gap, so subtract: 48 − 14 = 34.</p><h4>How to do it</h4><ol><li>14 is 1 ten and 4 ones.</li><li>48 − 4 = 44. 44 − 10 = 34.</li><li>Check: 34 + 14 = 48.</li></ol><h4>ELL access</h4><p>Students say: “The straw is the stick / *take away the gap*. / I subtract. | 48 − 14 = [34]. / The straw is [34] cm.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a 48 cm strip for the stick.</li><li>Cut off 14 cm.</li><li>Measure the part left. It is the straw.</li></ol><h5>Visual</h5><ol><li>Point to the stick bar: 48.</li><li>Point to the straw bar and the gap, 14.</li><li>Count back 14 from 48.</li></ol><h5>Teacher words</h5><p>“Shorter than: take the extra part away. Subtract.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 48, &quot;parts&quot;: [14, &quot;?&quot;], &quot;answer&quot;: 34}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 48, &quot;b&quot;: 14, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [30, 38, 48, 50], &quot;jumps&quot;: [[48, 38, &quot;−10&quot;], [38, 34, &quot;−4&quot;]]}]\"></div>",
 "l": "g2-solve-shorter-by-problems-using-bar-models",
 "q": "exit-1",
 "write": {
@@ -58226,8 +58226,8 @@
 "jumps": [
 [
 48,
-38,
-"−10"
+44,
+"−4"
 ]
 ],
 "k": "line",
@@ -58250,13 +58250,13 @@
 "jumps": [
 [
 48,
-38,
-"−10"
+44,
+"−4"
 ],
 [
-38,
+44,
 34,
-"−4"
+"−10"
 ]
 ],
 "k": "line",
@@ -58424,7 +58424,7 @@
 ]
 ],
 [
-"Start at 48. Jump back 10, then jump back 4. Where do you land?",
+"Start at 48. Jump back 4, then jump back 10. Where do you land?",
 {
 "ask": [
 34
@@ -58433,13 +58433,13 @@
 "jumps": [
 [
 48,
-38,
-"−10"
+44,
+"−4"
 ],
 [
-38,
+44,
 34,
-"−4"
+"−10"
 ]
 ],
 "k": "line",
@@ -58469,8 +58469,8 @@
 "steps": [
 "The straw is 14 cm shorter. Take away: 48 − 14.",
 "14 is 1 ten and 4 ones.",
-"Take away the ten: 48 − 10 = 38.",
-"Take away the ones: 38 − 4 = 34.",
+"Take away the ones: 48 − 4 = 44.",
+"Take away the ten: 44 − 10 = 34.",
 "So 48 − 14 = 34. The straw is 34 cm long."
 ],
 "why": "Shorter means less, so we take away. Check: 34 + 14 = 48."
@@ -64031,7 +64031,7 @@
 },
 "a175832091ef": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;shorter by&#x27; problems using bar models</small></div><b class=\"badge pb\">5</b><div class=\"prompt\">★★ The table is 44 inches. The bench is 15 inches shorter. Find the length of the bench.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">bench</text><rect x=\"96.0\" y=\"4\" width=\"152.3\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"172.2\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">table</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">44</text><rect x=\"248.3\" y=\"4\" width=\"97.7\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"297.2\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">15</text></svg></div><div class=\"frame\">44 + / − 15 = ?<br>? = <span class=\"jbox\" data-an=\"29\"><span class=\"jd\"><span class=\"kd ans\">29</span></span></span> in</div><div class=\"answer\" hidden=\"\">Answer: 44 − 15 = ? · ? = 29 inches</div></section>",
-"card": "<h4>Teaching point</h4><p>The bench is the table take away the gap, so subtract: 44 − 15 = 29.</p><h4>How to do it</h4><ol><li>15 is 1 ten and 5 ones.</li><li>44 − 10 = 34. 34 − 5 = 29.</li><li>Check: 29 + 15 = 44.</li></ol><h4>ELL access</h4><p>Students say: “The bench is the table / *take away the gap*. / I subtract. | 44 − 15 = [29]. / The bench is [29] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a 44 inch strip for the table.</li><li>Cut off 15 inches.</li><li>Measure the part left. It is the bench.</li></ol><h5>Visual</h5><ol><li>Point to the table bar: 44.</li><li>Point to the bench bar and the gap, 15.</li><li>Count back 15 from 44.</li></ol><h5>Teacher words</h5><p>“Shorter than: take the extra part away. Subtract.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 44, &quot;parts&quot;: [15, &quot;?&quot;], &quot;answer&quot;: 29}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 44, &quot;b&quot;: 15, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [20, 34, 44, 50], &quot;jumps&quot;: [[44, 34, &quot;−10&quot;], [34, 29, &quot;−5&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The bench is the table take away the gap, so subtract: 44 − 15 = 29.</p><h4>How to do it</h4><ol><li>15 is 1 ten and 5 ones.</li><li>44 − 5 = 39. 39 − 10 = 29.</li><li>Check: 29 + 15 = 44.</li></ol><h4>ELL access</h4><p>Students say: “The bench is the table / *take away the gap*. / I subtract. | 44 − 15 = [29]. / The bench is [29] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a 44 inch strip for the table.</li><li>Cut off 15 inches.</li><li>Measure the part left. It is the bench.</li></ol><h5>Visual</h5><ol><li>Point to the table bar: 44.</li><li>Point to the bench bar and the gap, 15.</li><li>Count back 15 from 44.</li></ol><h5>Teacher words</h5><p>“Shorter than: take the extra part away. Subtract.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 44, &quot;parts&quot;: [15, &quot;?&quot;], &quot;answer&quot;: 29}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 44, &quot;b&quot;: 15, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [20, 34, 44, 50], &quot;jumps&quot;: [[44, 34, &quot;−10&quot;], [34, 29, &quot;−5&quot;]]}]\"></div>",
 "l": "g2-solve-shorter-by-problems-using-bar-models",
 "q": "youdo-4",
 "write": {
@@ -64081,8 +64081,8 @@
 "jumps": [
 [
 44,
-34,
-"−10"
+39,
+"−5"
 ]
 ],
 "k": "line",
@@ -64105,13 +64105,13 @@
 "jumps": [
 [
 44,
-34,
-"−10"
+39,
+"−5"
 ],
 [
-34,
+39,
 29,
-"−5"
+"−10"
 ]
 ],
 "k": "line",
@@ -64279,7 +64279,7 @@
 ]
 ],
 [
-"Start at 44. Jump back 10, then jump back 5. Where do you land?",
+"Start at 44. Jump back 5, then jump back 10. Where do you land?",
 {
 "ask": [
 29
@@ -64288,13 +64288,13 @@
 "jumps": [
 [
 44,
-34,
-"−10"
+39,
+"−5"
 ],
 [
-34,
+39,
 29,
-"−5"
+"−10"
 ]
 ],
 "k": "line",
@@ -64324,8 +64324,8 @@
 "steps": [
 "The bench is 15 inches shorter. Take away: 44 − 15.",
 "15 is 1 ten and 5 ones.",
-"Take away the ten: 44 − 10 = 34.",
-"Take away the ones: 34 − 5 = 29.",
+"Take away the ones: 44 − 5 = 39.",
+"Take away the ten: 39 − 10 = 29.",
 "So 44 − 15 = 29. The bench is 29 inches long."
 ],
 "why": "Shorter means less, so we take away. Check: 29 + 15 = 44."
@@ -65891,7 +65891,7 @@
 },
 "a2a78e529162": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add money (riyals and dirhams)</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">★★ Complete the bar model. Write the total at the top.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 308 148\" width=\"308\" height=\"148\"><rect x=\"4\" y=\"4\" width=\"300\" height=\"70\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"4.0\" y=\"74\" width=\"150.0\" height=\"70\" fill=\"#d6ecd0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"79.0\" y=\"114.4\" font-family=\"Andika, sans-serif\" font-size=\"15\" text-anchor=\"middle\">QR 3 and 80 dh</text><rect x=\"154.0\" y=\"74\" width=\"150.0\" height=\"70\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"229.0\" y=\"114.4\" font-family=\"Andika, sans-serif\" font-size=\"15\" text-anchor=\"middle\">QR 5 and 10 dh</text></svg></div><div class=\"frame\">QR <span class=\"jbox\" data-an=\"8\"><span class=\"jd\"><span class=\"kd ans\">8</span></span></span> and <span class=\"jbox\" data-an=\"90\"><span class=\"jd\"><span class=\"kd ans\">90</span></span></span> dh</div><div class=\"answer\" hidden=\"\">Answer: QR 8 and 90 dh</div></section>",
-"card": "<h4>Teaching point</h4><p>The whole bar is the 2 parts together. Add the riyals. Then add the dirhams.</p><h4>How to do it</h4><ol><li>Riyals: 3 + 5 = 8.</li><li>Dirhams: 80 + 10 = 90.</li><li>Write QR 8 and 90 dh at the top.</li></ol><h4>ELL access</h4><p>Students say: “The *whole* bar is the total. / Riyals, then dirhams. | 3 + 5 = [8] riyals. / 80 + 10 = [90] dh. / Total: QR [8] and [90] dh.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make QR 3 and 80 dh with notes and coins.</li><li>Make QR 5 and 10 dh under it.</li><li>Count all the riyals.</li><li>Count all the dirhams.</li></ol><h5>Visual</h5><ol><li>Point to the 2 parts of the bar.</li><li>Add the riyals.</li><li>Add the dirhams.</li><li>Write the total at the top of the bar.</li></ol><h5>Teacher words</h5><p>“Riyals add to riyals. Dirhams add to dirhams.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [&quot;QR 3 and 80 dh&quot;, &quot;QR 5 and 10 dh&quot;], &quot;unit&quot;: &quot;QR&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1, 1, 1, 1, 1, 1, 1, 1], &quot;coins&quot;: [50, 10, 10, 10, 10], &quot;total&quot;: false}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;QR&quot;, &quot;dh&quot;], &quot;rows&quot;: [&quot;part 1&quot;, &quot;part 2&quot;, &quot;total&quot;], &quot;data&quot;: [[3, 80], [5, 10], [&quot;?&quot;, &quot;?&quot;]], &quot;answers&quot;: [8, 90]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The whole bar is the 2 parts together. Add the dirhams. Then add the riyals.</p><h4>How to do it</h4><ol><li>Dirhams: 80 + 10 = 90.</li><li>Riyals: 3 + 5 = 8.</li><li>Write QR 8 and 90 dh at the top.</li></ol><h4>ELL access</h4><p>Students say: “The *whole* bar is the total. / Riyals, then dirhams. | 3 + 5 = [8] riyals. / 80 + 10 = [90] dh. / Total: QR [8] and [90] dh.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make QR 3 and 80 dh with notes and coins.</li><li>Make QR 5 and 10 dh under it.</li><li>Count all the riyals.</li><li>Count all the dirhams.</li></ol><h5>Visual</h5><ol><li>Point to the 2 parts of the bar.</li><li>Add the dirhams.</li><li>Add the riyals.</li><li>Write the total at the top of the bar.</li></ol><h5>Teacher words</h5><p>“Riyals add to riyals. Dirhams add to dirhams.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [&quot;QR 3 and 80 dh&quot;, &quot;QR 5 and 10 dh&quot;], &quot;unit&quot;: &quot;QR&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1, 1, 1, 1, 1, 1, 1, 1], &quot;coins&quot;: [50, 10, 10, 10, 10], &quot;total&quot;: false}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;QR&quot;, &quot;dh&quot;], &quot;rows&quot;: [&quot;part 1&quot;, &quot;part 2&quot;, &quot;total&quot;], &quot;data&quot;: [[3, 80], [5, 10], [&quot;?&quot;, &quot;?&quot;]], &quot;answers&quot;: [8, 90]}]\"></div>",
 "l": "g2-add-money-us-dollars-cents",
 "q": "youdo-3",
 "write": {
@@ -66080,7 +66080,55 @@
 ]
 ],
 [
-"Riyals first. 3 + 5 = ?",
+"Dirhams first. 80 + 10 = ?",
+[
+{
+"h": 150,
+"k": "own",
+"marks": [
+[
+"t",
+154,
+39,
+"?",
+"r",
+24
+]
+]
+},
+{
+"first": true,
+"hc": [
+2
+],
+"head": [
+"",
+"QR",
+"dh"
+],
+"k": "tab",
+"rows": [
+[
+"part 1",
+"3",
+"80"
+],
+[
+"part 2",
+"5",
+"10"
+],
+[
+"total",
+"",
+"?"
+]
+]
+}
+]
+],
+[
+"80 + 10 = 90. So add the riyals. Write the total at the top.",
 [
 {
 "h": 150,
@@ -66121,55 +66169,7 @@
 [
 "total",
 "?",
-""
-]
-]
-}
-]
-],
-[
-"3 + 5 = 8. So add the dirhams. Write the total at the top.",
-[
-{
-"h": 150,
-"k": "own",
-"marks": [
-[
-"t",
-154,
-39,
-"?",
-"r",
-24
-]
-]
-},
-{
-"first": true,
-"hc": [
-2
-],
-"head": [
-"",
-"QR",
-"dh"
-],
-"k": "tab",
-"rows": [
-[
-"part 1",
-"3",
-"80"
-],
-[
-"part 2",
-"5",
-"10"
-],
-[
-"total",
-"8",
-"?"
+"90"
 ]
 ]
 }
@@ -66208,7 +66208,7 @@
 {
 "first": true,
 "hc": [
-1
+2
 ],
 "head": [
 "",
@@ -66229,8 +66229,8 @@
 ],
 [
 "total",
-"?",
-""
+"",
+"?"
 ]
 ]
 }
@@ -66253,7 +66253,7 @@
 {
 "first": true,
 "hc": [
-2
+1
 ],
 "head": [
 "",
@@ -66274,8 +66274,8 @@
 ],
 [
 "total",
-"8",
-"?"
+"?",
+"90"
 ]
 ]
 }
@@ -66296,14 +66296,14 @@
 ]
 },
 "say": [
-"Add the riyals.",
 "Add the dirhams.",
+"Add the riyals.",
 "It is QR 8 and 90 dh."
 ],
 "steps": [
 "The top is the whole. Add the 2 parts.",
-"Riyals: 3 + 5 = 8.",
 "Dirhams: 80 + 10 = 90.",
+"Riyals: 3 + 5 = 8.",
 "So the total is QR 8 and 90 dh."
 ],
 "why": "The whole bar is the 2 parts together. Riyals and dirhams are different units, so we add each on its own."
@@ -83409,7 +83409,7 @@
 },
 "cee9e95b2be8": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;longer by&#x27; problems using bar models</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">mat</text><rect x=\"96.0\" y=\"4\" width=\"151.5\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"171.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">70</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">rug</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"247.5\" y=\"4\" width=\"98.5\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"296.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">16</text></svg></div><div class=\"frame\">70 + / − 16 = ?<br>? = <span class=\"jbox\" data-an=\"86\"><span class=\"jd\"><span class=\"kd ans\">86</span></span></span> in</div><div class=\"answer\" hidden=\"\">Answer: 70 + 16 = ? · ? = 86 inches</div></section>",
-"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 70 + 16 = 86.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>70 + 10 = 80. 80 + 6 = 86.</li><li>Check: 86 − 16 = 70.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 70 + 16 = [86]. / The rug is [86] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 70 with 7 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 70.</li><li>Point to the 16 after it.</li><li>Count on 16 from 70.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [70, 16], &quot;answer&quot;: 86}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 70, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 90, &quot;step&quot;: 1, &quot;labels&quot;: [60, 70, 80, 90], &quot;jumps&quot;: [[70, 80, &quot;+10&quot;], [80, 86, &quot;+6&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 70 + 16 = 86.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>70 + 6 = 76. 76 + 10 = 86.</li><li>Check: 86 − 16 = 70.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 70 + 16 = [86]. / The rug is [86] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 70 with 7 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 70.</li><li>Point to the 16 after it.</li><li>Count on 16 from 70.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [70, 16], &quot;answer&quot;: 86}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 70, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 90, &quot;step&quot;: 1, &quot;labels&quot;: [60, 70, 80, 90], &quot;jumps&quot;: [[70, 80, &quot;+10&quot;], [80, 86, &quot;+6&quot;]]}]\"></div>",
 "l": "g2-solve-longer-by-problems-using-bar-models",
 "q": "exit-1",
 "write": {
@@ -83459,8 +83459,8 @@
 "jumps": [
 [
 70,
-80,
-"+10"
+76,
+"+6"
 ]
 ],
 "k": "line",
@@ -83476,13 +83476,13 @@
 "jumps": [
 [
 70,
-80,
-"+10"
+76,
+"+6"
 ],
 [
-80,
+76,
 86,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -83632,7 +83632,7 @@
 ]
 ],
 [
-"We add. Start at 70. Jump 10, then jump 6. Where do you land?",
+"We add. Start at 70. Jump 6, then jump 10. Where do you land?",
 {
 "ask": [
 86
@@ -83641,13 +83641,13 @@
 "jumps": [
 [
 70,
-80,
-"+10"
+76,
+"+6"
 ],
 [
-80,
+76,
 86,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -83666,8 +83666,8 @@
 "steps": [
 "The rug is the mat and 16 more. Add: 70 + 16.",
 "16 is 1 ten and 6 ones.",
-"Add the ten: 70 + 10 = 80.",
-"Add the ones: 80 + 6 = 86.",
+"Add the ones: 70 + 6 = 76.",
+"Add the ten: 76 + 10 = 86.",
 "So 70 + 16 = 86. The rug is 86 inches."
 ],
 "why": "The long bar is the short bar and the gap together. Check: 86 − 16 = 70."
@@ -85190,7 +85190,7 @@
 },
 "d266c8efb8e8": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;longer by&#x27; problems using bar models</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">mat</text><rect x=\"96.0\" y=\"4\" width=\"151.5\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"171.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">50</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">rug</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><rect x=\"247.5\" y=\"4\" width=\"98.5\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"296.8\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">16</text></svg></div><div class=\"frame\">50 + / − 16 = ?<br>? = <span class=\"jbox\" data-an=\"66\"><span class=\"jd\"><span class=\"kd ans\">66</span></span></span> in</div><div class=\"answer\" hidden=\"\">Answer: 50 + 16 = ? · ? = 66 inches</div></section>",
-"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 50 + 16 = 66.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>50 + 10 = 60. 60 + 6 = 66.</li><li>Check: 66 − 16 = 50.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 50 + 16 = [66]. / The rug is [66] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 50 with 5 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 50.</li><li>Point to the 16 after it.</li><li>Count on 16 from 50.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [50, 16], &quot;answer&quot;: 66}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 50, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50, 60, 70], &quot;jumps&quot;: [[50, 60, &quot;+10&quot;], [60, 66, &quot;+6&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The rug is the mat and 16 more, so add: 50 + 16 = 66.</p><h4>How to do it</h4><ol><li>16 is 1 ten and 6 ones.</li><li>50 + 6 = 56. 56 + 10 = 66.</li><li>Check: 66 − 16 = 50.</li></ol><h4>ELL access</h4><p>Students say: “The rug is the mat / *and 16 more*. / I add. | 50 + 16 = [66]. / The rug is [66] inches.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 50 with 5 rods for the mat.</li><li>Put 16 more: 1 rod and 6 cubes.</li><li>Count all of it: the rug.</li></ol><h5>Visual</h5><ol><li>Point to the mat bar: 50.</li><li>Point to the 16 after it.</li><li>Count on 16 from 50.</li></ol><h5>Teacher words</h5><p>“Longer than: the short one and the extra part. Add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [50, 16], &quot;answer&quot;: 66}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 50, &quot;b&quot;: 16, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;labels&quot;: [40, 50, 60, 70], &quot;jumps&quot;: [[50, 60, &quot;+10&quot;], [60, 66, &quot;+6&quot;]]}]\"></div>",
 "l": "g2-solve-longer-by-problems-using-bar-models",
 "q": "exit-1",
 "write": {
@@ -85240,8 +85240,8 @@
 "jumps": [
 [
 50,
-60,
-"+10"
+56,
+"+6"
 ]
 ],
 "k": "line",
@@ -85257,13 +85257,13 @@
 "jumps": [
 [
 50,
-60,
-"+10"
+56,
+"+6"
 ],
 [
-60,
+56,
 66,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -85413,7 +85413,7 @@
 ]
 ],
 [
-"We add. Start at 50. Jump 10, then jump 6. Where do you land?",
+"We add. Start at 50. Jump 6, then jump 10. Where do you land?",
 {
 "ask": [
 66
@@ -85422,13 +85422,13 @@
 "jumps": [
 [
 50,
-60,
-"+10"
+56,
+"+6"
 ],
 [
-60,
+56,
 66,
-"+6"
+"+10"
 ]
 ],
 "k": "line",
@@ -85447,8 +85447,8 @@
 "steps": [
 "The rug is the mat and 16 more. Add: 50 + 16.",
 "16 is 1 ten and 6 ones.",
-"Add the ten: 50 + 10 = 60.",
-"Add the ones: 60 + 6 = 66.",
+"Add the ones: 50 + 6 = 56.",
+"Add the ten: 56 + 10 = 66.",
 "So 50 + 16 = 66. The rug is 66 inches."
 ],
 "why": "The long bar is the short bar and the gap together. Check: 66 − 16 = 50."
@@ -88423,7 +88423,7 @@
 },
 "d857a893449c": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Subtract money (riyals and dirhams)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Subtract the money.</div><div class=\"frame\">QR 5 and 80 dh −<br>QR 3 and 30 dh =<br>QR <span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> and <span class=\"jbox\" data-an=\"50\"><span class=\"jd\"><span class=\"kd ans\">50</span></span></span> dh</div><div class=\"answer\" hidden=\"\">Answer: QR 2 and 50 dh</div></section>",
-"card": "<h4>Teaching point</h4><p>Take riyals from riyals and dirhams from dirhams: QR 2 and 50 dh.</p><h4>How to do it</h4><ol><li>Riyals: 5 − 3 = 2.</li><li>Dirhams: 80 − 30 = 50.</li><li>QR 2 and 50 dh.</li></ol><h4>ELL access</h4><p>Students say: “Riyals from riyals. / *Dirhams from dirhams*. | 5 − 3 = [2] riyals. / 80 − 30 = [50] dirhams.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put down 5 notes of QR 1 and 8 coins of 10 dh.</li><li>Take away 3 notes: QR 3.</li><li>Take away 3 coins: 30 dh.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars: QR 5 and 80 dh.</li><li>Cut off QR 3 from the riyals.</li><li>Cut off 30 dh from the dirhams.</li><li>Find the 2 parts that are left.</li></ol><h5>Teacher words</h5><p>“Take away the riyals. Then take away the dirhams.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5, &quot;parts&quot;: [3, &quot;?&quot;], &quot;unit&quot;: &quot;QR&quot;, &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [30, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;, &quot;answer&quot;: 50}]\"></div>",
+"card": "<h4>Teaching point</h4><p>Take riyals from riyals and dirhams from dirhams: QR 2 and 50 dh.</p><h4>How to do it</h4><ol><li>Dirhams: 80 − 30 = 50.</li><li>Riyals: 5 − 3 = 2.</li><li>QR 2 and 50 dh.</li></ol><h4>ELL access</h4><p>Students say: “Riyals from riyals. / *Dirhams from dirhams*. | 5 − 3 = [2] riyals. / 80 − 30 = [50] dirhams.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put down 5 notes of QR 1 and 8 coins of 10 dh.</li><li>Take away 3 notes: QR 3.</li><li>Take away 3 coins: 30 dh.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars: QR 5 and 80 dh.</li><li>Cut off QR 3 from the riyals.</li><li>Cut off 30 dh from the dirhams.</li><li>Find the 2 parts that are left.</li></ol><h5>Teacher words</h5><p>“Take away the dirhams. Then take away the riyals.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5, &quot;parts&quot;: [3, &quot;?&quot;], &quot;unit&quot;: &quot;QR&quot;, &quot;answer&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [30, &quot;?&quot;], &quot;unit&quot;: &quot;dh&quot;, &quot;answer&quot;: 50}]\"></div>",
 "l": "g2-subtract-money-us-dollars-cents",
 "q": "youdo-0",
 "write": {
@@ -88880,15 +88880,15 @@
 ]
 },
 "say": [
-"Riyals: 5 − 3 = 2.",
 "Dirhams: 80 − 30 = 50.",
+"Riyals: 5 − 3 = 2.",
 "QR 2 and 50 dh are left."
 ],
 "steps": [
 "Draw 2 bars. One is QR 5. One is 80 dh.",
 "Take away QR 3 and 30 dh. The other parts are left.",
-"Riyals: 5 − 3 = 2.",
 "Dirhams: 80 − 30 = 50.",
+"Riyals: 5 − 3 = 2.",
 "So QR 2 and 50 dh are left."
 ],
 "why": "We take riyals from riyals and dirhams from dirhams. There are enough of both."
@@ -92384,7 +92384,7 @@
 },
 "e256071be471": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Add and subtract capacity and volume</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">Find 1,000 mL − 450 mL.</div><div class=\"frame\"><span class=\"jbox\" data-an=\"550\"><span class=\"jd\"><span class=\"kd ans\">550</span></span></span> mL</div><div class=\"answer\" hidden=\"\">Answer: 550 mL</div></section>",
-"card": "<h4>Teaching point</h4><p>Take 450 mL away from the whole 1,000 mL. 1,000 − 450 = 550.</p><h4>How to do it</h4><ol><li>Take away 400: 1,000 − 400 = 600.</li><li>Take away 50: 600 − 50 = 550.</li><li>Write 550 mL.</li></ol><h4>ELL access</h4><p>Students say: “I take away 450: / first 400, then 50. | 1,000 − 400 = [600]. / 600 − 50 = [550]. / [550] mL is left.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fill a pitcher to 1,000 mL.</li><li>Pour out 450 mL.</li><li>Read the level.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 1,000 mL.</li><li>Mark off 450 mL.</li><li>Find the part that is left.</li></ol><h5>Teacher words</h5><p>“Take away the hundreds, then the tens.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [450, &quot;?&quot;], &quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 1000, &quot;b&quot;: 450, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 1000, &quot;b&quot;: 450}]\"></div>",
+"card": "<h4>Teaching point</h4><p>Take 450 mL away from the whole 1,000 mL. 1,000 − 450 = 550.</p><h4>How to do it</h4><ol><li>Take away 50: 1,000 − 50 = 950.</li><li>Take away 400: 950 − 400 = 550.</li><li>Write 550 mL.</li></ol><h4>ELL access</h4><p>Students say: “I take away 450: / first 50, then 400. | 1,000 − 50 = [950]. / 950 − 400 = [550]. / [550] mL is left.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fill a pitcher to 1,000 mL.</li><li>Pour out 450 mL.</li><li>Read the level.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 1,000 mL.</li><li>Mark off 450 mL.</li><li>Find the part that is left.</li></ol><h5>Teacher words</h5><p>“Take away the tens, then the hundreds.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [450, &quot;?&quot;], &quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 1000, &quot;b&quot;: 450, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 1000, &quot;b&quot;: 450}]\"></div>",
 "l": "g2-add-and-subtract-capacity-and-volume",
 "q": "exit-1",
 "write": {
@@ -92515,17 +92515,17 @@
 }
 ],
 [
-"Start at 1,000. Jump back 400. 1,000 − 400 = ?",
+"Start at 1,000. Jump back 50. 1,000 − 50 = ?",
 {
 "ask": [
-600
+950
 ],
 "hi": 1000,
 "jumps": [
 [
 1000,
-600,
-"−400"
+950,
+"−50"
 ]
 ],
 "k": "line",
@@ -92538,7 +92538,7 @@
 }
 ],
 [
-"1,000 − 400 = 600. So jump back 50 more. Where do you land?",
+"1,000 − 50 = 950. So jump back 400 more. Where do you land?",
 {
 "ask": [
 550
@@ -92547,19 +92547,19 @@
 "jumps": [
 [
 1000,
-600,
-"−400"
+950,
+"−50"
 ],
 [
-600,
+950,
 550,
-"−50"
+"−400"
 ]
 ],
 "k": "line",
 "lab": [
 500,
-600,
+950,
 1000
 ],
 "lo": 500,
@@ -92606,14 +92606,14 @@
 "jumps": [
 [
 1000,
-600,
-"−400"
+950,
+"−50"
 ]
 ],
 "k": "line",
 "lab": [
 500,
-600,
+950,
 1000
 ],
 "lo": 500,
@@ -92624,13 +92624,13 @@
 "jumps": [
 [
 1000,
-600,
-"−400"
+950,
+"−50"
 ],
 [
-600,
+950,
 550,
-"−50"
+"−400"
 ]
 ],
 "k": "line",
@@ -92670,15 +92670,15 @@
 },
 "say": [
 "450 is 400 and 50.",
-"1,000 − 400 = 600.",
-"600 − 50 = 550.",
+"1,000 − 50 = 950.",
+"950 − 400 = 550.",
 "550 mL is left."
 ],
 "steps": [
 "Draw a bar. The whole is 1,000 mL. One part is 450 mL.",
 "450 is 400 and 50.",
-"Take away 400: 1,000 − 400 = 600.",
-"Take away 50: 600 − 50 = 550.",
+"Take away 50: 1,000 − 50 = 950.",
+"Take away 400: 950 − 400 = 550.",
 "So 1,000 mL − 450 mL = 550 mL."
 ],
 "why": "The whole is 1,000. We take away one part to find the other part. Check: 450 + 550 = 1,000."
@@ -98248,7 +98248,7 @@
 },
 "f544117d9bf9": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve &#x27;shorter by&#x27; problems using bar models</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">The stick is 38 cm. The straw is 14 cm shorter. Find the length of the straw.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 352 142\" width=\"352\" height=\"142\"><text x=\"4\" y=\"41.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">straw</text><rect x=\"96.0\" y=\"4\" width=\"146.6\" height=\"58\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"169.3\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text><text x=\"4\" y=\"117.0\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"23\">stick</text><rect x=\"96.0\" y=\"80\" width=\"250.0\" height=\"58\" fill=\"#e3f3dc\" stroke=\"#222\" stroke-width=\"2.4\"></rect><text x=\"221.0\" y=\"119.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">38</text><rect x=\"242.6\" y=\"4\" width=\"103.4\" height=\"58\" fill=\"none\" stroke=\"#888\" stroke-width=\"2\" stroke-dasharray=\"7 5\"></rect><text x=\"294.3\" y=\"43.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">14</text></svg></div><div class=\"frame\">38 + / − 14 = ?<br>? = <span class=\"jbox\" data-an=\"24\"><span class=\"jd\"><span class=\"kd ans\">24</span></span></span> cm</div><div class=\"answer\" hidden=\"\">Answer: 38 − 14 = ? · ? = 24 cm</div></section>",
-"card": "<h4>Teaching point</h4><p>The straw is the stick take away the gap, so subtract: 38 − 14 = 24.</p><h4>How to do it</h4><ol><li>14 is 1 ten and 4 ones.</li><li>38 − 10 = 28. 28 − 4 = 24.</li><li>Check: 24 + 14 = 38.</li></ol><h4>ELL access</h4><p>Students say: “The straw is the stick / *take away the gap*. / I subtract. | 38 − 14 = [24]. / The straw is [24] cm.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a 38 cm strip for the stick.</li><li>Cut off 14 cm.</li><li>Measure the part left. It is the straw.</li></ol><h5>Visual</h5><ol><li>Point to the stick bar: 38.</li><li>Point to the straw bar and the gap, 14.</li><li>Count back 14 from 38.</li></ol><h5>Teacher words</h5><p>“Shorter than: take the extra part away. Subtract.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 38, &quot;parts&quot;: [14, &quot;?&quot;], &quot;answer&quot;: 24}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 38, &quot;b&quot;: 14, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [20, 28, 38, 40], &quot;jumps&quot;: [[38, 28, &quot;−10&quot;], [28, 24, &quot;−4&quot;]]}]\"></div>",
+"card": "<h4>Teaching point</h4><p>The straw is the stick take away the gap, so subtract: 38 − 14 = 24.</p><h4>How to do it</h4><ol><li>14 is 1 ten and 4 ones.</li><li>38 − 4 = 34. 34 − 10 = 24.</li><li>Check: 24 + 14 = 38.</li></ol><h4>ELL access</h4><p>Students say: “The straw is the stick / *take away the gap*. / I subtract. | 38 − 14 = [24]. / The straw is [24] cm.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut a 38 cm strip for the stick.</li><li>Cut off 14 cm.</li><li>Measure the part left. It is the straw.</li></ol><h5>Visual</h5><ol><li>Point to the stick bar: 38.</li><li>Point to the straw bar and the gap, 14.</li><li>Count back 14 from 38.</li></ol><h5>Teacher words</h5><p>“Shorter than: take the extra part away. Subtract.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 38, &quot;parts&quot;: [14, &quot;?&quot;], &quot;answer&quot;: 24}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 38, &quot;b&quot;: 14, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [20, 28, 38, 40], &quot;jumps&quot;: [[38, 28, &quot;−10&quot;], [28, 24, &quot;−4&quot;]]}]\"></div>",
 "l": "g2-solve-shorter-by-problems-using-bar-models",
 "q": "exit-1",
 "write": {
@@ -98298,8 +98298,8 @@
 "jumps": [
 [
 38,
-28,
-"−10"
+34,
+"−4"
 ]
 ],
 "k": "line",
@@ -98322,13 +98322,13 @@
 "jumps": [
 [
 38,
-28,
-"−10"
+34,
+"−4"
 ],
 [
-28,
+34,
 24,
-"−4"
+"−10"
 ]
 ],
 "k": "line",
@@ -98496,7 +98496,7 @@
 ]
 ],
 [
-"Start at 38. Jump back 10, then jump back 4. Where do you land?",
+"Start at 38. Jump back 4, then jump back 10. Where do you land?",
 {
 "ask": [
 24
@@ -98505,13 +98505,13 @@
 "jumps": [
 [
 38,
-28,
-"−10"
+34,
+"−4"
 ],
 [
-28,
+34,
 24,
-"−4"
+"−10"
 ]
 ],
 "k": "line",
@@ -98541,8 +98541,8 @@
 "steps": [
 "The straw is 14 cm shorter. Take away: 38 − 14.",
 "14 is 1 ten and 4 ones.",
-"Take away the ten: 38 − 10 = 28.",
-"Take away the ones: 28 − 4 = 24.",
+"Take away the ones: 38 − 4 = 34.",
+"Take away the ten: 34 − 10 = 24.",
 "So 38 − 14 = 24. The straw is 24 cm long."
 ],
 "why": "Shorter means less, so we take away. Check: 24 + 14 = 38."

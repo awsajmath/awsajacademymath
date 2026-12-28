@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Add the riyals, then add the dirhams.",
+   "say": "Add the dirhams, then add the riyals.",
    "ask": "What is QR 2 + QR 2?",
    "look_for": {
     "right": "QR 4",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "I add the riyals, then I add the dirhams.",
+   "say": "I add the dirhams, then I add the riyals.",
    "ask": "How much does Dana spend?",
    "look_for": {
     "right": "QR 4 and 35 dh",
@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Add the riyals, then add the dirhams.",
+   "say": "Add the dirhams, then add the riyals.",
    "ask": "What is QR 6 and 30 dh + QR 1 and 41 dh?",
    "look_for": {
     "right": "QR 7 and 71 dh",
@@ -165,7 +165,7 @@
   },
   {
    "n": 19,
-   "say": "Add the riyals, then add the dirhams.",
+   "say": "Add the dirhams, then add the riyals.",
    "ask": "What is the total cost?",
    "look_for": {
     "right": "QR 5 and 60 dh",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "Add the riyals, then add the dirhams.",
+   "say": "Add the dirhams, then add the riyals.",
    "ask": "What is the total?",
    "look_for": {
     "right": "QR 8 and 55 dh",
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Add the riyals, then add the dirhams.",
+   "say": "Add the dirhams, then add the riyals.",
    "ask": "Is it true or false?",
    "look_for": {
     "right": "True. QR 3 and 90 dh.",
@@ -222,7 +222,7 @@
    "say": "Add riyals to riyals and dirhams to dirhams.",
    "ask": "Which 2 numbers of riyals make 5?",
    "look_for": {
-    "right": "QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh · QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh. Check: add the riyals. Then add the dirhams.",
+    "right": "QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh · QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh. Check: add the dirhams. Then add the riyals.",
     "mistake": "Adds riyals and dirhams together."
    }
   }

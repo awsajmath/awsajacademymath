@@ -259,7 +259,7 @@ L["warm4_guides"] = [
         tools=[{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}],
         support=dict(concrete=["Fold a paper square: side to side, top to bottom, corner to corner 2 ways."], visual=["Draw a square. Draw the 4 fold lines."],
                      say="“Each fold makes 2 matching halves.”", tools=[{"k": "shapes2d", "shape": "square", "show": ["symmetry"]}])),
-    _gd(intro="In this box we add 250 + 350.", steps=["Hundreds: 200 + 300 = 500.", "Tens: 50 + 50 = 100.", "500 + 100 = 600."],
+    _gd(intro="In this box we add 250 + 350.", steps=["Tens: 50 + 50 = 100.", "Hundreds: 200 + 300 = 500.", "500 + 100 = 600."],
         point="We add the same places; 10 tens make 1 hundred.", ell="Frame: “250 + 350 = ___.”",
         tier2="Build both with base 10 blocks.", watch="Writing 500 or 5,100. Response: “10 tens make 1 hundred.”",
         tools=[{"k": "column", "op": "+", "a": 250, "b": 350}],

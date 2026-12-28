@@ -284,7 +284,7 @@ L["warm4_guides"] = [
         point="When a place has 10 or more, we exchange for 1 of the next place.", ell="Frame: “325 + 487 = ___.”", tier2="Give base 10 blocks.",
         watch="Writing 7112 (no exchange). Response: “12 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 325, "b": 487}, {"k": "pvchart", "digits": 325}],
         support=S(["Make 325 and 487 with base 10 blocks.", "Put the ones together: 12. Exchange 10 ones.", "Put the tens together: 11. Exchange 10 tens.", "Count: 812."],
-                  ["Draw a number line from 325.", "Jump + 400, + 80, + 7."], "“10 ones make 1 ten. 10 tens make 1 hundred.”", "Add the hundreds first: 300 + 400 = 700.",
+                  ["Draw a number line from 325.", "Jump + 400, + 80, + 7."], "“10 ones make 1 ten. 10 tens make 1 hundred.”", "Add the ones and tens first. Then the hundreds.",
                   [{"k": "column", "op": "+", "a": 325, "b": 487}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

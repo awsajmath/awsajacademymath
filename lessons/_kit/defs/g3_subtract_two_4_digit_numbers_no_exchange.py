@@ -289,7 +289,7 @@ _SUP = {
     "youdo": [
         SS(9316, 7205), SS(4927, 315, "315 has no thousands: the 5 goes under the 7 ones."), SS(3412, 1201),
         SS(8061, 3060, "0 take away 0 is 0: write the 0 to hold the place."),
-        Sp(["Make 5,400 with counters. Take away 3,400: 2,000 left.", "Do the same for each card."], ["Subtract the thousands, then the hundreds, for each card.", "Ring every answer of 2,000."],
+        Sp(["Make 5,400 with counters. Take away 3,400: 2,000 left.", "Do the same for each card."], ["Subtract the hundreds, then the thousands, for each card.", "Ring every answer of 2,000."],
            "“Check every card. More than 1 can be right.”", "Do the cards with no hundreds to take away first.", [SUBT(5400, 3400), SUBT(6500, 4000), SUBT(8275, 6275), SUBT(9000, 7500)]),
         Sp(["Make 3,749 with counters: all the pencils.", "Take away the 1,642 blue pencils.", "Count what is left: 2,107."], ["Draw the part-whole model.", "Whole − part = the other part."],
            "“Not blue is the other part. Subtract.”", "Point to the empty circle first.", [PW(3749, 1642), SUBT(3749, 1642)]),

@@ -180,7 +180,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read. 2. The ? is the whole. 3. Add 34 + 25.",
         tell="“The ? is on top. Top means add.”",
         ell="Frame: “There are ___ animals altogether.”",
-        tier2="Base 10: tens first, then ones.",
+        tier2="Base 10: ones first, then tens.",
         watch="Subtracting. Response: “Where is the ? on the bar?”"),
     _gd(point="Take from: subtract.",
         steps="1. 56 is the whole. 2. 31 are used. 3. Subtract.",

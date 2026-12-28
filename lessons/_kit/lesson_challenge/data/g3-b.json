@@ -2066,7 +2066,7 @@
    "find": "[c for c in it.combinations_with_replacement((250,325,475),3) if sum(c)<=1000]",
    "count": 5,
    "also": "1 of each costs QR 10 and 50 dh. Too much.",
-   "say": "Add the riyals. Then add the dirhams.",
+   "say": "Add the dirhams. Then add the riyals.",
    "ask": "How much do the first 2 things cost?",
    "mistake": "Forgets that 100 dh make QR 1.",
    "steps": [
@@ -2088,13 +2088,13 @@
    "test": "v==[3,75] if len(v)==2 else v[2]*100+v[3]==v[0]*100+v[1]+150",
    "find": "[(q,d) for q in range(1,9) for d in (0,25,50,75)]",
    "also": "Any price works for the pen. Add QR 1 and 50 dh.",
-   "say": "Add the riyals. Then add the dirhams.",
+   "say": "Add the dirhams. Then add the riyals.",
    "ask": "What is 25 dh and 50 dh more?",
    "mistake": "Adds the riyals but forgets the dirhams.",
    "steps": [
     "The pen is QR 2 and 25 dh.",
-    "Add the riyals: 2 + 1 = 3.",
     "Add the dirhams: 25 + 50 = 75.",
+    "Add the riyals: 2 + 1 = 3.",
     "So the book is QR 3 and 75 dh."
    ],
    "why": "100 dh make QR 1, so we add riyals and dirhams apart.",

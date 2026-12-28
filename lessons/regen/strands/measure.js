@@ -329,22 +329,22 @@
         if (v.op === '+') {
           res = v.a + v.b; expr = qr(v.a) + ' + ' + qr(v.b);
           var ds = a + b;
-          steps = [{ text: 'Add the riyals.', change: 'QR ' + A + ' + QR ' + B + ' = QR ' + (A + B), say: 'Riyals first.' },
-            { text: 'Add the dirhams.', change: a + ' dh + ' + b + ' dh = ' + ds + ' dh', say: ds > 100 ? ds + ' dh is more than 100 dh.' : 'Now the dirhams.' }];
+          steps = [{ text: 'Add the dirhams.', change: a + ' dh + ' + b + ' dh = ' + ds + ' dh', say: ds > 100 ? ds + ' dh is more than 100 dh.' : 'Dirhams first.' }];
           if (ds > 100) steps.push({ text: 'Exchange 100 dh for QR 1.', change: ds + ' dh = QR 1 and ' + (ds - 100) + ' dh', say: '100 dirhams make 1 riyal.' });
+          steps.push({ text: 'Add the riyals.', change: 'QR ' + A + ' + QR ' + B + (ds > 100 ? ' + QR 1' : '') + ' = QR ' + (A + B + (ds > 100 ? 1 : 0)), say: ds > 100 ? 'Do not forget the new riyal.' : 'Now the riyals.' });
           steps.push({ text: 'Put them together.', change: qr(res), say: 'The total is ' + qr(res) + '.' });
           M = [ds > 100 ? [qrRaw(A + B, ds - 100), 'exchanged 100 dh but did not add the QR 1'] : [qr((A + B) * 100 + a), 'did not add the dirhams'],
             [qr(Math.abs(A - B) * 100 + Math.abs(a - b)), 'subtracted, not added'], [qr((A + B) * 100 + b), 'added only one of the dirham amounts']];
         } else {
           res = v.a - v.b; expr = qr(v.a) + ' ' + MINUS + ' ' + qr(v.b);
           if (a >= b) {
-            steps = [{ text: 'Take away the riyals.', change: 'QR ' + A + ' − QR ' + B + ' = QR ' + (A - B), say: 'Riyals first.' },
-              { text: 'Take away the dirhams.', change: a + ' dh − ' + b + ' dh = ' + (a - b) + ' dh', say: 'Now the dirhams.' },
+            steps = [{ text: 'Take away the dirhams.', change: a + ' dh − ' + b + ' dh = ' + (a - b) + ' dh', say: 'Dirhams first.' },
+              { text: 'Take away the riyals.', change: 'QR ' + A + ' − QR ' + B + ' = QR ' + (A - B), say: 'Now the riyals.' },
               { text: 'Put them together.', change: qr(res), say: 'The answer is ' + qr(res) + '.' }];
             M = [[qr((A - B) * 100 + a), 'did not take away the dirhams'], [qr(v.a + v.b), 'added, not subtracted'], [qr((A - B) * 100 + a + b), 'added the dirhams, not took them away']];
           } else {
             steps = [{ text: 'Exchange QR 1 for 100 dh.', change: qr(v.a) + ' = QR ' + (A - 1) + ' and ' + (a + 100) + ' dh', say: 'There are not enough dirhams to take away ' + b + '.' },
-              { text: 'Take away the riyals and the dirhams.', change: 'QR ' + (A - 1 - B) + ' and ' + (a + 100 - b) + ' dh', say: (a + 100) + ' − ' + b + ' = ' + (a + 100 - b) + '.' },
+              { text: 'Take away the dirhams, then the riyals.', change: (a + 100 - b) + ' dh and QR ' + (A - 1 - B), say: (a + 100) + ' − ' + b + ' = ' + (a + 100 - b) + '. ' + (A - 1) + ' − ' + B + ' = ' + (A - 1 - B) + '.' },
               { text: 'Write the answer.', change: qr(res), say: 'The answer is ' + qr(res) + '.' }];
             M = [[qr((A - B) * 100 + (b - a)), 'took the smaller dirhams from the bigger'], [qrRaw(A - B, a + 100 - b), 'did not take away the QR 1 used in the exchange']];
           }

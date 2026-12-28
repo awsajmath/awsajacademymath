@@ -2,7 +2,7 @@
  "slug": "g3-perimeter-on-a-grid",
  "scripts": {
   "6bd420d915": "3 groups of 7 / is the same as / *7 groups of 3*. | 3 × 7 = [21].",
-  "81b1284132": "I take away 100 dh, / then *50 dh*. | 500 − 100 = [400]. / [400] − 50 = [350]. / It is [350] dh.",
+  "81b1284132": "I take away 50 dh, / then *100 dh*. | 500 − 50 = [450]. / [450] − 100 = [350]. / It is [350] dh.",
   "3b34581992": "[4] *equal parts*. / [3] are shaded. | It is [3 fourths].",
   "33c4eb9f8e": "*Ones under ones*, / tens under tens. / I exchange 10 ones for 1 ten. | 6 + 8 = [14]. / 5 + 2 + 1 = [8]. / 356 + 128 = [484].",
   "da48c5c24f": "[4] *equal parts*. / [3] are shaded. | It is [3 fourths].",

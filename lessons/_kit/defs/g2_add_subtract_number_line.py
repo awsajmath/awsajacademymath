@@ -158,7 +158,7 @@ for p, g in zip(L["prereq"], [
         tier2="Jump a finger from 37 to 38.", watch="Counting the dot as 1 and answering 37. Response: “The dot is where we stand. Jump to the next mark.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: jump, forward, backward.",
-                       point="Start at the first number. Jump the tens, then the ones. + forward, − backward. Tens first is quicker, because one big jump is 10 small jumps.",
+                       point="Start at the first number. Jump the ones, then the tens. + forward, − backward. Tens first is quicker, because one big jump is 10 small jumps.",
                        ell="Pre-teach 3 words only: jump, forward, backward. Jump a hand forward for + and backward for −.",
                        student="“Start at ___. Jump ___ tens and ___ ones. I land on ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model with rods and cubes first: one rod for each big jump, one cube for each small jump. EE.2.MD.6 access: one more unit at a time on a floor number line.")
@@ -276,7 +276,7 @@ L["warm4"] = [
     dict(q=f'Count the counters. 4 groups of 4.<div class="vis">{groups(4, 4, r=9)}</div><p class="frame">{BOX} counters</p>', a="16",
          slide="4 groups of 4 = ___", strand="4 times table", when="last week", calc=False),
 ]
-L["student_intro"] = "In this lesson we will add and subtract on a number line. We will jump the tens, then the ones."
+L["student_intro"] = "In this lesson we will add and subtract on a number line. We will jump the ones, then the tens."
 
 
 # ---- 27 Nov (player QA gaps): Visual / concrete support card on every problem; wording and tools for each warm-up box

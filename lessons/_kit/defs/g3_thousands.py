@@ -354,7 +354,7 @@ L["warm4_guides"] = [
                      tools=[{"k": "array", "rows": 6, "cols": 8, "split": 5, "showTotal": True}])),
     _gd(intro="In this box we add 2 amounts of money in dirhams.", point="Add the hundreds, then the rest: 600 dh and 75 dh is 675 dh.",
         steps=["Add the hundreds: 400 + 200 = 600.", "Add the rest: 25 + 50 = 75.", "Write 675 dh."], ell="Frame: “The total is 675 dh.”",
-        tier2="Give notes and coins: QR 4 and a 25 dh coin, then QR 2 and a 50 dh coin. Each QR 1 note is 100 dh.", watch="Writing 657 dh or 6,075 dh. Response: “Add the hundreds, then the tens and ones.”",
+        tier2="Give notes and coins: QR 4 and a 25 dh coin, then QR 2 and a 50 dh coin. Each QR 1 note is 100 dh.", watch="Writing 657 dh or 6,075 dh. Response: “Add the tens, then the hundreds and ones.”",
         tools=[{"k": "coins", "bills": [1, 1, 1, 1, 1, 1], "coins": [50, 25], "price": "675 dh", "grade": 3}],
         support=dict(concrete=["Put out 425 dh: 4 notes of QR 1 and a 25 dh coin.", "Put out 250 dh: 2 notes and a 50 dh coin.", "Count the notes: 600 dh. The coins: 75 dh."],
                      visual=["Draw the notes and coins.", "Ring the notes, then the coins.", "Write 675 dh."],

@@ -237,7 +237,7 @@ close_gaps(L, {
          point="How many more: match the pictures one to one, then count the extra.", ell="Frame: “___ more chose red.”", tier2="Put a counter on each picture.",
          watch="Writing the red total. Response: “How many more? Match them first.”", tools=[_pg(["Red", "Blue"], [6, 4])],
          support=S(["Make the 2 rows with cubes.", "Line them up. Count the extra."], ["Draw lines from each blue to a red."], "“Match, then count the extra.”", [_pg(["Red", "Blue"], [6, 4])])),
-    dict(intro="In this box we add money.", steps=["50 + 25.", "50 + 20 = 70. 70 + 5 = 75.", "Write 75 dh."], point="Add the tens, then the ones.",
+    dict(intro="In this box we add money.", steps=["50 + 25.", "50 + 5 = 55. 55 + 20 = 75.", "Write 75 dh."], point="Add the ones, then the tens.",
          ell="Frame: “50 dh and 25 dh is ___ dh.”", tier2="Use play coins.", watch="Writing 70. Response: “Add the 5 too.”", tools=[{"k": "coins", "coins": [50, 25]}],
          support=S(["Use play coins: 50 and 25.", "Count on from 50: 75."], ["Draw the 2 coins. Count on."], "“Start with 50, count on 25.”", [{"k": "coins", "coins": [50, 25]}])),
     dict(intro="In this box we add 46 + 27.", steps=["Ones: 6 + 7 = 13. Exchange 10 ones.", "Tens: 4 + 2 + 1 = 7.", "Write 73."],

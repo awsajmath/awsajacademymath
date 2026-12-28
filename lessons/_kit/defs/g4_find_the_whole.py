@@ -288,7 +288,7 @@ L["warm4_guides"] = [
          tier2="Base 10 on a place value chart.", watch="Writing 523 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”",
          tools=[{"k": "column", "op": "+", "a": 347, "b": 286}],
          support=_sup(["Build 347 and 286 with base 10.", "Put the ones together: 13. Swap 10 ones for 1 ten.", "Tens: 13. Swap 10 tens for 1 hundred. Read 633."],
-                      ["Number line: 347, jump 200 to 547, jump 80 to 627, jump 6 to 633."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
+                      ["Number line: 347, jump 6 to 353, jump 80 to 433, jump 200 to 633."], "“10 ones make 1 ten. 10 tens make 1 hundred.”",
                       [{"k": "pvchart", "cols": ["H", "T", "O"], "digits": "347"}, {"k": "numberline", "from": 340, "to": 640, "step": 20, "labels": "ends", "open": True, "jumps": [[347, 547, "+200"], [547, 627, "+80"], [627, 633, "+6"]]}])),
     _gd0(intro="In this box we find a factor of 24.", steps=["Try each number: does it go into 24?", "3 × 8 = 24. 5 and 7 do not.", "Circle 8."],
          point="A factor divides the number with nothing left over. 8 × 3 = 24, so 8 is a factor.", ell="Frame: “8 is a factor of 24 because 8 × 3 = 24.”",

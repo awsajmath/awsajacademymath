@@ -1282,7 +1282,7 @@
         "8, 10, 10, 80, 90"
        ],
        "paper_answer": "90",
-       "answer_full": "Tens 30 + 10 + 20 + 20 = 80. Ones 4 + 2 + 1 + 3 = 10. 90",
+       "answer_full": "Ones 4 + 2 + 1 + 3 = 10. Tens 30 + 10 + 20 + 20 = 80. 90",
        "points": 1,
        "help": "Say: \"Find 34 + 12 + 21 + 23.\" Read the answer line: \"Tens: blank Ones: blank blank + blank = blank\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find 34 + 12 + 21 + 23.\" Read the answer line: \"Tens: blank Ones: blank blank + blank = blank\". Do not read out numbers that are only in the picture.",

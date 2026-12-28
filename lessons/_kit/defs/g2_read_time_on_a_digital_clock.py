@@ -242,7 +242,7 @@ warm(L, [
        S(["Put a counter on 45. Jump in 5s to 60: 3 jumps.", "3 fives is 15."], ["Draw a bar of 60. Mark 45. The rest is 15."], "“Count on to 60.”",
          [NL(40, 60, 5, jumps=[[45, 50, "+5"], [50, 55, "+5"], [55, 60, "+5"]]), PW(60, [45, "?"], answer=15)])),
     Wn("In this box we add 30 and 45.", ["30 is 3 tens.", "45 is 4 tens and 5 ones.", "7 tens and 5 ones: 75."],
-       "Add the tens, then the ones.", "Frame: “3 tens and 4 tens is 7 tens.”", "Build both numbers with base 10.",
+       "Add the ones, then the tens.", "Frame: “3 tens and 4 tens is 7 tens.”", "Build both numbers with base 10.",
        "Writing 48 (30 as 3). Response: “30 is 3 tens.”", [BUN(75), HUND([45, 55, 65, 75])],
        S(["Build 45. Add 3 rods. Count in 10s: 55, 65, 75."], ["Find 45 on a 100 square. Jump down 3 rows: 75."], "“Only the tens change.”",
          [BUN(75), HUND([45, 55, 65, 75])])),

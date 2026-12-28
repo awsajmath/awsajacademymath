@@ -320,7 +320,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we subtract.", steps=["Write 534 − 245 in columns.", "Ones: 4 − 5? Exchange 1 ten: 14 − 5 = 9.", "Tens: 2 − 4? Exchange 1 hundred: 12 − 4 = 8.", "Hundreds: 4 − 2 = 2. Write 289."],
         point="We exchange when the top digit is too small.", ell="Frame: “534 − 245 = ___.”", tier2="Give base 10 blocks to make 534.",
         watch="Writing 311 (smaller from bigger). Response: “Top number first: 4 − 5. Exchange.”", tools=[COLT("534", "245")],
-        support=S(["Make 534 with base 10 blocks.", "Exchange 1 ten for 10 ones, 1 hundred for 10 tens.", "Take away 245. Count: 289."], ["Draw a number line.", "Jump back 200 from 534 to 334.", "Jump back 45 from 334 to 289."],
+        support=S(["Make 534 with base 10 blocks.", "Exchange 1 ten for 10 ones, 1 hundred for 10 tens.", "Take away 245. Count: 289."], ["Draw a number line.", "Jump back 45 from 534 to 489.", "Jump back 200 from 489 to 289."],
                   "“Not enough ones, so we exchange a ten.”", "Check: 289 + 245 = 534.", [COLT("534", "245"), NLJ(280, 540, 20, [[534, 334, "− 200"], [334, 289, "− 45"]])])),
     _gd(intro="In this box we find a fraction equal to 1 half.", steps=["1 half is 1 of 2 equal parts.", "Shade 2 of 4 parts: it is the same size.", "Circle a."],
         point="2 fourths covers the same part of the whole as 1 half.", ell="Frame: “2 fourths is equal to 1 half.”", tier2="Give fraction strips for halves and fourths.",

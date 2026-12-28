@@ -288,7 +288,7 @@ L["warm4_guides"] = [
         point="There are not enough ones, so we exchange 1 ten for 10 ones.", ell="Frame: “352 − 27 = ___.”", tier2="Give base 10 to make 352.",
         watch="Writing 335 (7 − 2 in the ones). Response: “Top number first: 2 − 7. Exchange a ten.”",
         tools=[{"k": "column", "op": "-", "a": 352, "b": 27}, {"k": "numberline", "from": 320, "to": 355, "step": 5, "jumps": [[352, 332, "−20"], [332, 325, "−7"]]}],
-        support=S(["Make 352 with base 10.", "Exchange 1 ten for 10 ones.", "Take away 2 tens and 7 ones.", "Count: 325."], ["Jump back 20 from 352 to 332.", "Jump back 7 to 325."],
+        support=S(["Make 352 with base 10.", "Exchange 1 ten for 10 ones.", "Take away 2 tens and 7 ones.", "Count: 325."], ["Jump back 7 from 352 to 345.", "Jump back 20 to 325."],
                   "“We need 7 ones but have 2, so we exchange a ten.”", "Do 352 − 20 first.", [{"k": "column", "op": "-", "a": 352, "b": 27}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

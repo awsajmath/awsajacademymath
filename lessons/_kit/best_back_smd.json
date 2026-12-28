@@ -38542,7 +38542,7 @@
       "eq": "Money",
       "say": [
        "Look at the money: [o|2 riyals], [g|50 dirhams] and [y|10 dirhams].",
-       "Put the riyals first. Then put the dirhams together.",
+       "Put the dirhams together first. Then put the riyals.",
        "50 dh + 10 dh = 60 dh. 60 is less than 100, so it stays as dirhams. We have [a|QR 2 and 60 dh]."
       ],
       "why": "100 dirhams make 1 riyal. 60 is not enough.",
@@ -51028,7 +51028,7 @@
  "g3-perimeter-of-polygons": [
   {
    "q": "smd-back-22dec ido-1",
-   "pre": "e once: 29 cm.”</p><h5>More ideas</h5><p>Add the 2 tens first: 10 + 10 = 20.</p></details>",
+   "pre": "e once: 29 cm.”</p><h5>More ideas</h5><p>Add the 3 and the 6 first: 3 + 6 = 9.</p></details>",
    "post": "",
    "add": [
     {

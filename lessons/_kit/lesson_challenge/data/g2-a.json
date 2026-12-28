@@ -275,7 +275,7 @@
    "test": "v[0]*1000+v[1]+v[2]*1000+v[3]==5900",
    "find": "[(a,m,5-a,900-m) for a in range(1,5) for m in range(100,900,100)]",
    "also": "The liters add to 5. The milliliters add to 900.",
-   "say": "Add the liters. Add the milliliters.",
+   "say": "Add the milliliters. Add the liters.",
    "ask": "Which 2 numbers add to 5?",
    "mistake": "Mixes up the liters and the milliliters.",
    "steps": [
@@ -356,13 +356,13 @@
    "find": "[c for c in it.combinations((1100,1700,2200,3300),2) if sum(c)<4000]",
    "count": 3,
    "also": "The 3 kg 300 g bag is too heavy for every pair.",
-   "say": "Add the kilograms. Then add the grams.",
+   "say": "Add the grams. Then add the kilograms.",
    "ask": "How many kilograms do you have? How many grams?",
    "mistake": "Uses the 3 kg 300 g bag. The total is over 4 kg.",
    "steps": [
     "Pick 2 bags: 1 kg 100 g and 1 kg 700 g.",
-    "1 kg + 1 kg = 2 kg.",
     "100 g + 700 g = 800 g.",
+    "1 kg + 1 kg = 2 kg.",
     "So the total is 2 kg 800 g. It is less than 4 kg."
    ],
    "why": "We add kilograms to kilograms and grams to grams.",
@@ -544,7 +544,7 @@
    ],
    "test": "100*v[0]+v[1]+100*v[2]+v[3]==580",
    "find": "[(r,d,5-r,80-d) for r in range(1,5) for d in range(10,80,10)]",
-   "also": "Check: add the riyals. Then add the dirhams.",
+   "also": "Check: add the dirhams. Then add the riyals.",
    "say": "Add riyals to riyals and dirhams to dirhams.",
    "ask": "Which 2 numbers of riyals make 5?",
    "mistake": "Adds riyals and dirhams together.",
@@ -705,8 +705,8 @@
    "ask": "Which 2 digits make 8 ones?",
    "mistake": "Makes the ones add to 18. That is an exchange.",
    "steps": [
-    "Hundreds: 3 + 2 = 5.",
     "Tens: 2 + 4 = 6.",
+    "Hundreds: 3 + 2 = 5.",
     "Ones: 5 + 3 = 8.",
     "So 325 + 243 = 568."
    ],

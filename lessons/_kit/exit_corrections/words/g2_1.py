@@ -62,7 +62,7 @@ D['g2-partition-numbers-to-100'] = [Q('67 = 60 + 7', '60 + 7', [
         S('Write the new parts', PW(67, 50, 17), '“10 + 7 = 17. **67 = 50 + 17**”')], ('48 = 30 + ?', '18', '8'), use=BLOCKS),
     W('10', 'Forgot the 7 ones', 'Moved the 1 ten but forgot the 7 ones. **50 + 10 = 60**, not 67.', 'The other part has 1 ten and 7 ones.', [
         S('Make 67', B(67), '“I take 5 tens away for the 50. What is left?”'), S('Look at what is left', B(17), '“1 ten **and** 7 ones. That is **17**.”'),
-        S('Check the total', PW(67, 50, 17, hi=1), '“50 + 10 = 60. 60 + 7 = 67. So **67 = 50 + 17**”')], ('48 = 30 + ?', '18', '10'), use=BLOCKS)], short='67 = 50 + ?')]
+        S('Check the total', PW(67, 50, 17, hi=1), '“50 + 7 = 57. 57 + 10 = 67. So **67 = 50 + 17**”')], ('48 = 30 + ?', '18', '10'), use=BLOCKS)], short='67 = 50 + ?')]
 
 D['g2-hundreds'] = [Q('100 = 10 tens', '10', [
     W('1', 'Saw 1 hundred', 'Wrote 1 because 100 is **1 hundred**. The question asks for tens.', 'Build 1 hundred with tens. Count the tens.', [
@@ -441,8 +441,8 @@ _c33 = 'QR 3 and 20 dh + QR 5 and 45 dh = ?'
 _a33 = lambda *k: TB(['riyals', 'dirhams'], [4, 25], ['+ 2', '+ 30'], *k, h=1)
 D['g2-add-money-us-dollars-cents'] = [Q('QR 4 and 25 dh + QR 2 and 30 dh = QR 6 and 55 dh', 'QR 6 and 55 dh', [
     W('QR 61', 'Added all 4 numbers', 'Added everything as one number: **4 + 2 + 25 + 30 = 61**. Riyals and dirhams are not the same.', 'Riyals with riyals. Dirhams with dirhams.', [
-        S('Put them in 2 columns', _a33(), '“Riyals here. Dirhams here. They do not mix.”'), S('Add the riyals', TB(['riyals', 'dirhams'], [4, 25], ['+ 2', '+ 30'], ['6', ' '], h=1, hi=[(3, 0)]), '“4 + 2 = **6** riyals.”'),
-        S('Add the dirhams', TB(['riyals', 'dirhams'], [4, 25], ['+ 2', '+ 30'], ['6', '55'], h=1, hi=[(3, 1)]), '“25 + 30 = 55 dirhams. **QR 6 and 55 dh**”')], (_c33, 'QR 8 and 65 dh', 'QR 73'), use=COINS),
+        S('Put them in 2 columns', _a33(), '“Riyals here. Dirhams here. They do not mix.”'), S('Add the dirhams', TB(['riyals', 'dirhams'], [4, 25], ['+ 2', '+ 30'], [' ', '55'], h=1, hi=[(3, 1)]), '“25 + 30 = **55** dirhams.”'),
+        S('Add the riyals', TB(['riyals', 'dirhams'], [4, 25], ['+ 2', '+ 30'], ['6', '55'], h=1, hi=[(3, 0)]), '“4 + 2 = 6 riyals. **QR 6 and 55 dh**”')], (_c33, 'QR 8 and 65 dh', 'QR 73'), use=COINS),
     W('QR 6 and 28 dh', 'Added 3, not 30', 'The riyals are right. Then added 3 dirhams, not 30: **25 + 3 = 28**.', '30 is 3 tens. Count on in tens.', [
         S('Make 25 and 30', {'k': 'b2', 'a': B(25), 'b': B(30)}, '“30 is **3 tens**, not 3 ones.”'), S('Count on in tens', L(55, (25, 35, '+ 10'), (35, 45, '+ 10'), (45, 55, '+ 10')), '“25 ... 35, 45, **55** dirhams.”'),
         S('Write both numbers', E('QR **6** and **55** dh'), '“4 + 2 is 6 riyals. 55 dirhams. **QR 6 and 55 dh**”')], (_c33, 'QR 8 and 65 dh', 'QR 8 and 24 dh'), use=BLOCKS)])]
@@ -533,7 +533,7 @@ _b41 = BM([(60, '60'), (60, '60'), (60, '60'), (30, '25', 'y')], top='3 min and 
 D['g2-minutes-and-seconds'] = [Q('3 minutes and 25 seconds = 205 seconds', '205', [
     W('325', 'Put 3 next to 25', 'Wrote 3 and 25 next to each other, as if 1 minute is 100 seconds. It is **60** seconds.', '3 minutes is 60 + 60 + 60 = 180 seconds.', [
         S('Show 1 minute', CK((None, 0, '1 minute'), five=2), '“One time round is **60** seconds, not 100.”'), S('Change each minute', _b41, '“3 minutes: 60, 120, **180** seconds.”'),
-        S('Add the 25 seconds', L(205, (180, 200, '+ 20'), (200, 205, '+ 5')), '“180 + 25 = 205. It is **205 seconds**.”')], (_c41, '135', '215'), use='a clock with a second hand'),
+        S('Add the 25 seconds', L(205, (180, 185, '+ 5'), (185, 205, '+ 20')), '“180 + 25 = 205. It is **205 seconds**.”')], (_c41, '135', '215'), use='a clock with a second hand'),
     W('28', 'Added 3 and 25', 'Added the numbers: **3 + 25 = 28**. But the 3 is minutes, not seconds.', 'Change the minutes to seconds first.', [
         S('Circle the units', E('3 ((minutes))', '25 ((seconds))'), '“The units are not the same. I cannot add them yet.”'), S('Change each minute', _b41, '“3 minutes: 60, 120, **180** seconds.”'),
         S('Add the seconds', E('180 + 25 = **205**'), '“Now all are seconds. It is **205 seconds**.”')], (_c41, '135', '17'), use='a clock with a second hand')], short='3 min and 25 s'),

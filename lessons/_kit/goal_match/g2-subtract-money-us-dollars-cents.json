@@ -11,8 +11,8 @@
     "how": [
      "30 dh is less than 70 dh.",
      "Exchange QR 1 for 100 dh: QR 6 and 130 dh.",
-     "Riyals: 6 − 2 = 4.",
-     "Dirhams: 130 − 70 = 60."
+     "Dirhams: 130 − 70 = 60.",
+     "Riyals: 6 − 2 = 4."
     ],
     "say": "30 dirhams is less / than 70 dirhams. / I *exchange* 1 riyal / for 100 dirhams. | 6 − 2 = [4] riyals. / 130 − 70 = [60] dirhams.",
     "tier": "Do the exchange together: QR 6 and 130 dh. Then subtract.",
@@ -90,8 +90,8 @@
     "steps": [
      "Look at the dirhams. 30 dh is not enough to take away 70 dh.",
      "Exchange QR 1 for 100 dh: QR 6 and 130 dh.",
-     "Subtract the riyals: QR 6 − QR 2 = QR 4.",
      "Subtract the dirhams: 130 dh − 70 dh = 60 dh.",
+     "Subtract the riyals: QR 6 − QR 2 = QR 4.",
      "So what is left is QR 4 and 60 dh."
     ],
     "why": "There were not enough dirhams. QR 1 is 100 dh, and the exchange gives more dirhams.",

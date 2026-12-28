@@ -241,7 +241,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we add 3-digit numbers.", steps=["Write 345 + 128 in columns.", "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.", "Tens: 4 + 2 + 1 = 7.", "Hundreds: 3 + 1 = 4: 473."],
        point="We exchange 10 ones for 1 ten.", ell="Frame: “345 + 128 = ___.”", tier2="Give base 10 blocks.",
        watch="Writing 4,613 or 463 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 345, "b": 128}],
-       support=S(["Make 345 and 128 with base 10.", "Put the ones together: 13. Exchange.", "Count: 473."], ["Draw a number line.", "Jump 100, then 20, then 8 from 345."],
+       support=S(["Make 345 and 128 with base 10.", "Put the ones together: 13. Exchange.", "Count: 473."], ["Draw a number line.", "Jump 8, then 20, then 100 from 345."],
                  "“10 ones make 1 ten.”", "Try 45 + 28 first.", [{"k": "pvchart", "digits": 345}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

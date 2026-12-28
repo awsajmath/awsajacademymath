@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Add the riyals, then add the dirhams.",
+   "say": "Add the dirhams, then add the riyals.",
    "ask": "What is QR 3 and 19 dh + QR 1 and 54 dh?",
    "look_for": {
     "right": "QR 4 and 73 dh",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "I add the riyals, then the dirhams.",
+   "say": "I add the dirhams, then the riyals.",
    "ask": "What is 19 dh + 54 dh?",
    "look_for": {
     "right": "QR 4 and 73 dh",

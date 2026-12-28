@@ -373,10 +373,10 @@ for _sec, _ss in _SUP.items():
 
 # ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
 L["warm4_guides"] = [
-    _gd(intro="In this box we add 57 + 26.", steps=["Add the tens: 50 + 20 = 70.", "Add the ones: 7 + 6 = 13.", "70 + 13 = 83."],
+    _gd(intro="In this box we add 57 + 26.", steps=["Add the ones: 7 + 6 = 13.", "Add the tens: 50 + 20 = 70.", "70 + 13 = 83."],
         point="13 ones is 1 ten and 3 ones, so 83.", ell="Frame: “57 + 26 = ___.”", tier2="Give base 10 blocks.",
         watch="Writing 713. Response: “13 ones is 1 ten and 3 ones.”", tools=[{"k": "column", "op": "+", "a": 57, "b": 26}],
-        support=SP(["Build 57 and 26 with rods and cubes.", "Put the cubes together: 13. Exchange 10 for a rod.", "Count: 8 tens, 3 ones."], ["Draw a number line.", "Jump 20 from 57 to 77.", "Jump 6 to 83."],
+        support=SP(["Build 57 and 26 with rods and cubes.", "Put the cubes together: 13. Exchange 10 for a rod.", "Count: 8 tens, 3 ones."], ["Draw a number line.", "Jump 6 from 57 to 63.", "Jump 20 to 83."],
                    "“10 ones make 1 ten.”", "Make 57 + 3 = 60 first, then add 23.", [{"k": "numberline", "from": 50, "to": 90, "step": 10, "open": True, "jumps": [[57, 77, "+20"], [77, 83, "+6"]]}])),
     _gd(intro="In this box we change QR 1 into dirhams.", steps=["QR 1 is 100 dirhams.", "Write 100."],
         point="100 dirhams make QR 1.", ell="Frame: “QR 1 = ___ dirhams.”", tier2="Give a play QR 1 note and dirham coins.",

@@ -236,7 +236,7 @@ L["warm4_guides"] = [
          tools=[{"k": "array", "rows": 4, "cols": 5, "showTotal": True}],
          support=dict(concrete=["Make 4 rows of 5 counters.", "Count in 5s: 20."], visual=["Draw a 4 by 5 array.", "Count in 5s down the rows."],
                       say="“4 fives is 20.”", tools=[{"k": "array", "rows": 4, "cols": 5}])),
-    _gdl(intro="In this box we find 75 − 32.", steps=["Subtract the tens: 70 − 30 = 40.", "Subtract the ones: 5 − 2 = 3.", "Write 43."],
+    _gdl(intro="In this box we find 75 − 32.", steps=["Subtract the ones: 5 − 2 = 3.", "Subtract the tens: 70 − 30 = 40.", "Write 43."],
          point="Take tens from tens and ones from ones: 4 tens and 3 ones is 43.", ell="Frame: “75 − 32 = ___.”",
          tier2="Build 75 with base 10 and take away 3 rods and 2 cubes.", watch="Writing 47 (5 − 2 the wrong way). Response: “Tens from tens, ones from ones.”",
          tools=[{"k": "bundles", "tens": 7, "ones": 5}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "open": True, "jumps": [[75, 45, "−30"], [45, 43, "−2"]]}],

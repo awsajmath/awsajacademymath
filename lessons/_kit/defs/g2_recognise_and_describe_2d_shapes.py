@@ -266,7 +266,7 @@ L["warm4_guides"] = [
        point="2 equal parts are halves; 1 shaded part is 1 half.", ell="Frame: “1 of 2 equal parts is shaded.”", tier2="Fold a paper strip in 2.",
        watch="Circling No. Response: “Are the 2 parts equal?”", tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
        support=S(["Fold a strip in half. Color 1 part."], ["Draw a bar in 2 equal parts. Shade 1."], "“Halves are 2 equal parts.”", [{"k": "fractionbar", "den": 2, "shaded": 1}])),
-    gd(intro="In this box we subtract 52 − 17.", steps=["52 − 10 = 42.", "42 − 2 = 40.", "40 − 5 = 35."],
+    gd(intro="In this box we subtract 52 − 17.", steps=["52 − 2 = 50.", "50 − 5 = 45.", "45 − 10 = 35."],
        point="Taking 17 as 10, 2 and 5 uses 40 as a stop.", ell="Frame: “52 take away 17 is ___.”", tier2="Use base 10.",
        watch="Writing 45 (7 − 2). Response: “Can we take 7 ones from 2 ones?”",
        tools=[{"k": "numberline", "from": 30, "to": 55, "step": 5, "labels": "all", "jumps": [[52, 42, "−10"], [42, 40, "−2"], [40, 35, "−5"]]}],

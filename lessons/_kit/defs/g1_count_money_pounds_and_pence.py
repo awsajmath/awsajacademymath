@@ -157,7 +157,7 @@ attach(L, {
         N("In this problem we compare 2 amounts.", "Huda QR 5 and 50 dh; Ali QR 3 and 75 dh. Compare the riyals first: 5 is more than 3.", ["Huda: QR 5 and 50 dh.", "Ali: QR 3 and 75 dh.", "Huda."],
           "Frame: “Huda has more because ___.”", "Count each row with real money.", "Choosing Ali (more pieces). Response: “Compare the riyals.”",
           tell="“Count each person. Compare the riyals first.”", reveals="Compares mixed amounts. Skip if overloaded.", tools=[CO((5,), (50,)), CO((1, 1, 1), (50, 25))]),
-        N("In this problem Ahmed gets more money.", "Add the riyals, then the dirhams: QR 6 and 50 dh.", ["Riyals: 5 + 1 = 6.", "Dirhams: 20 + 30 = 50.", "QR 6 and 50 dh."],
+        N("In this problem Ahmed gets more money.", "Add the dirhams, then the riyals: QR 6 and 50 dh.", ["Dirhams: 20 + 30 = 50.", "Riyals: 5 + 1 = 6.", "QR 6 and 50 dh."],
           "Frame: “He has ___. He gets ___.”", "Lay both amounts in 2 trays.", "Writing 56. Response: “Add riyals to riyals.”",
           tell="“Step 1: add the riyals. Step 2: add the dirhams.”", reveals="Adds in 2 parts. Skip if overloaded.", tools=[CO((5, 1), (10, 10, 25, 5))]),
     ],
@@ -225,7 +225,7 @@ add_support(L, {
           [PW(11, 10, "?")]),
         S(["Lay out Huda's and Ali's money in trays.", "Compare the QR trays first: 5 and 3.", "5 riyals is more."], ["Draw a bar for each riyals part: 5 and 3."], "“Compare the riyals first. Huda has more.”",
           [CO((5,), (50,)), CO((1, 1, 1), (50, 25)), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Huda", "value": 5}, {"label": "Ali", "value": 3}], "unit": "riyals"}]),
-        S(["Put Ahmed's money in 2 trays: QR 5, 20 dh.", "Add QR 1 to the QR tray: 6.", "Add 30 dh to the dh tray: 50."], ["Draw 2 bars: riyals 5 + 1, dirhams 20 + 30."],
+        S(["Put Ahmed's money in 2 trays: QR 5, 20 dh.", "Add QR 1 to the QR tray: 6.", "Add 30 dh to the dh tray: 50."], ["Draw 2 bars: dirhams 20 + 30, riyals 5 + 1."],
           "“Riyals with riyals, dirhams with dirhams. QR 6 and 50 dh.”", [CO((5, 1), (10, 10, 25, 5)), PW("QR 6 and 50 dh", "QR 6", "50 dh")]),
     ],
     "exit": [

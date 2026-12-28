@@ -20834,7 +20834,7 @@
  "g2-add-money-us-dollars-cents": [
   {
    "q": "youdo-8",
-   "pre": " riyals and the dirhams separately.”</p><h5>More ideas</h5><p>Check: add the riyals. Then add the dirhams.</p></details>",
+   "pre": " riyals and the dirhams separately.”</p><h5>More ideas</h5><p>Check: add the dirhams. Then add the riyals.</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 1 answer that work",
    "add": [
     {
@@ -24912,7 +24912,7 @@
  "g3-perimeter-of-polygons": [
   {
    "q": "ido-1",
-   "pre": "er words</h5><p>“Add every side once: 29 cm.”</p><h5>More ideas</h5><p>Add the 2 tens first: 10 + 10 = 20.</p></details>",
+   "pre": "er words</h5><p>“Add every side once: 29 cm.”</p><h5>More ideas</h5><p>Add the 3 and the 6 first: 3 + 6 = 9.</p></details>",
    "post": "",
    "items": [
     {

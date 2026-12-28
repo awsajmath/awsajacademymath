@@ -72,14 +72,14 @@ L = dict(
     intro=dict(
         vocab=[("subtract", "take away; find what is left"), ("exchange", "swap QR 1 for 100 dh"), ("difference", "how much more one amount is")],
         svg=bar2(["QR 2 and 10 dh", "QR 3 and 40 dh"], whole="QR 5 and 50 dh"),
-        rule="Subtract the riyals. Subtract the dirhams. QR 5 − QR 2 = QR 3. 50 dh − 10 dh = 40 dh. QR 3 and 40 dh is left.",
+        rule="Subtract the dirhams. Subtract the riyals. 50 dh − 10 dh = 40 dh. QR 5 − QR 2 = QR 3. QR 3 and 40 dh is left.",
         stem="QR ___ − QR ___ = QR ___. ___ dh − ___ dh = ___ dh. The difference is QR ___ and ___ dh.",
     ),
     ido=[
         dict(prompt="Subtract the money.", svg=M((5,), (50,)), work=diffq("QR 5 and 50 dh", "QR 2 and 10 dh"), a="QR 3 and 40 dh",
-             notes="Riyals: 5 − 2 = 3. Dirhams: 50 − 10 = 40. QR 3 and 40 dh is left."),
+             notes="Dirhams: 50 − 10 = 40. Riyals: 5 − 2 = 3. QR 3 and 40 dh is left."),
         dict(prompt="Subtract the money.", svg=M((6,), (10, 10)), work=diffq("QR 6 and 20 dh", "QR 2 and 50 dh"), a="QR 3 and 70 dh",
-             notes="Riyals: 6 − 2 = 4. Dirhams: 20 − 50? Not enough. Exchange QR 1 for 100 dh: QR 3 and 120 dh. 120 − 50 = 70. QR 3 and 70 dh."),
+             notes="Dirhams: 20 − 50? Not enough. Exchange QR 1 for 100 dh: QR 5 and 120 dh. 120 − 50 = 70. Riyals: 5 − 2 = 3. QR 3 and 70 dh."),
         dict(prompt="Count on to find the difference. QR 5 − QR 3 and 65 dh",
              svg=mline([(0.05, "QR 3 and 65 dh"), (0.3, "QR 4"), (0.95, "QR 5")], [(0, 1, "+35 dh", False), (1, 2, "+QR 1", False)]),
              work=QD2, a="QR 1 and 35 dh", notes="Count on from QR 3 and 65 dh: + 35 dh makes QR 4, + QR 1 makes QR 5. Jumps: QR 1 and 35 dh."),
@@ -89,9 +89,9 @@ L = dict(
              svg=mline([(0.05, "?"), (0.25, "QR 3"), (0.95, "QR 8")], [(2, 1, "−QR 5", True), (1, 0, "−75 dh", True)]),
              work=QD2, a="QR 2 and 25 dh", notes="Count back QR 5 from QR 8: QR 3. Count back 75 dh from QR 3: QR 2 and 25 dh."),
         dict(prompt="Omar has QR 4 and 80 dh. He buys a cap. How much money is left?", svg=shop([("cap", "QR 2 and 65 dh")], s=110, fs=26),
-             work=QD2, a="QR 2 and 15 dh", notes="Take away: subtract. Riyals: 4 − 2 = 2. Dirhams: 80 − 65 = 15."),
+             work=QD2, a="QR 2 and 15 dh", notes="Take away: subtract. Dirhams: 80 − 65 = 15. Riyals: 4 − 2 = 2."),
         dict(prompt="Subtract the money.", work=diffq("QR 3 and 50 dh", "QR 1 and 60 dh"), a="QR 1 and 90 dh",
-             notes="50 − 60: not enough dirhams. Exchange QR 1: QR 2 and 150 dh. Riyals: 2 − 1 = 1. Dirhams: 150 − 60 = 90."),
+             notes="50 − 60: not enough dirhams. Exchange QR 1: QR 2 and 150 dh. Dirhams: 150 − 60 = 90. Riyals: 2 − 1 = 1."),
     ],
     youdo=[
         dict(stars=1, prompt="Subtract the money.", work=diffq("QR 7 and 90 dh", "QR 4 and 40 dh"), a="QR 3 and 50 dh"),
@@ -114,13 +114,13 @@ L = dict(
         dict(wide=True, prompt="Ali has QR 4 and 80 dh. He spends QR 1 and 90 dh. How much is left?", work=QD2, a="QR 2 and 90 dh", multistep=False),
     ],
 )
-L["student_intro"] = "In this lesson we will subtract amounts of money. We subtract the riyals, then the dirhams."
+L["student_intro"] = "In this lesson we will subtract amounts of money. We subtract the dirhams, then the riyals."
 finish_warm(L, WARM4, "Use rods for 90 − 30; count coins from the biggest; use a bead string for 100 − 35; count in 5s.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 2 · Step 4 · Subtract money"
 L["guide_url"] = "https://drive.google.com/file/d/1AuLIng7dh0V7sRR26O3B6JHPi0u4qS1P/view"
 L["guide"] = guide(
-    one="To subtract money we subtract the riyals, then the dirhams (exchange QR 1 for 100 dh when the dirhams are too few), or count on or back on a number line: “The difference is QR ___ and ___ dh.”",
+    one="To subtract money we subtract the dirhams, then the riyals (exchange QR 1 for 100 dh when the dirhams are too few), or count on or back on a number line: “The difference is QR ___ and ___ dh.”",
     dnm="riyals from riyals and dirhams from dirhams. Not enough dirhams? Exchange QR 1 for 100 dh first; never take the smaller digit from the bigger.",
     model="Plain QR notes and dirham coins on a part-whole mat, a bar model, then a number line that counts back or counts on.",
     avoid="“Bigger minus smaller” in the dirhams (20 − 50 written as 30). Saying “borrow”: say “exchange”. Decimal points (QR 3.20 is for Grade 3).",
@@ -128,9 +128,9 @@ L["guide"] = guide(
     checks=["100 − 40 = 60.", "QR 1 = 100 dh.", "QR 7 − QR 3 = QR 4."],
     gate="if bonds to 100 or QR 1 = 100 dh are shaky, exchange fails: run the instructional assistant pre-teach (subtract riyals only, then dirhams only, with real coins).",
     vocab=[("subtract", "take away; find what is left"), ("exchange", "swap QR 1 for 100 dh"), ("difference", "how much more one amount is")],
-    words=["“Subtract the riyals first. How many riyals are left?”", "“Now the dirhams. Are there enough dirhams?”",
+    words=["“Look at the dirhams first. Are there enough dirhams?”", "“Now the riyals. How many riyals are left?”",
            "“Not enough? Exchange QR 1 for 100 dh.”", "“Count on or count back: which is easier here? Why?”"],
-    routine="Read the whole and the part, subtract riyals, subtract dirhams (exchange if needed), say the answer.",
+    routine="Read the whole and the part, subtract dirhams, subtract riyals (exchange if needed), say the answer.",
     route=["Make QR 5 and 50 dh with a note and a coin.", "Take QR 2, then 10 dh: QR 3 and 40 dh.",
            "QR 6 and 20 dh − QR 2 and 50 dh: not enough dirhams.", "Exchange QR 1 for 100 dh: QR 3 and 120 dh. 120 − 50 = 70.",
            "Count on from QR 3 and 65 dh to QR 5: + 35 dh, + QR 1."],
@@ -149,7 +149,7 @@ L["guide"] = guide(
 L["learn_guide"] = gd(intro="In this part we learn 3 words: subtract, exchange, difference.",
                       point="We subtract riyals from riyals and dirhams from dirhams. When the dirhams are too few, we exchange QR 1 for 100 dh. The bar shows the whole and the 2 parts.",
                       ell="Take a coin away: “subtract”. Swap a note for coins: “exchange”. Hold 2 amounts apart: “difference”. Students echo.",
-                      student="“QR 5 − QR 2 = QR 3. 50 dh − 10 dh = 40 dh. QR 3 and 40 dh is left.” Choral, partner, alone.",
+                      student="“50 dh − 10 dh = 40 dh. QR 5 − QR 2 = QR 3. QR 3 and 40 dh is left.” Choral, partner, alone.",
                       tier2="Make QR 5 and 50 dh with a note and a coin. Take away QR 2, then 10 dh. Count what is left.")
 
 C = lambda bills=(), coins=(), **k: {"k": "coins", "bills": list(bills), "coins": list(coins), **k}
@@ -168,12 +168,12 @@ attach(L, {
           stuck="Gate: if this is not secure, run the instructional assistant pre-teach first.", tools=[C((1, 1, 1, 1, 1, 1, 1))]),
     ],
     "ido": [
-        N("In this problem we subtract 2 amounts.", "Subtract riyals from riyals, dirhams from dirhams.", ["Riyals: 5 − 2 = 3.", "Dirhams: 50 − 10 = 40.", "QR 3 and 40 dh."],
+        N("In this problem we subtract 2 amounts.", "Subtract riyals from riyals, dirhams from dirhams.", ["Dirhams: 50 − 10 = 40.", "Riyals: 5 − 2 = 3.", "QR 3 and 40 dh."],
           "Point to “QR” and “dh” in each amount.", "Make QR 5 and 50 dh with a note and a coin. Take away QR 2 and 10 dh.",
           "Writing QR 3 and 60 dh (adds the dirhams). Response: “Take away 10.”",
-          say="“Subtract the riyals. Then the dirhams.”", student="“QR 3 and 40 dh is left.”", tools=[C((5,), (50,)), PW("QR 5 and 50 dh", "QR 2 and 10 dh")]),
+          say="“Subtract the dirhams. Then the riyals.”", student="“QR 3 and 40 dh is left.”", tools=[C((5,), (50,)), PW("QR 5 and 50 dh", "QR 2 and 10 dh")]),
         N("In this problem there are not enough dirhams.", "20 dh is less than 50 dh, so we exchange QR 1 for 100 dh: now 120 dh.",
-          ["Riyals first: we need dirhams, so exchange.", "QR 6 and 20 dh = QR 5 and 120 dh.", "Riyals: 5 − 2 = 3.", "Dirhams: 120 − 50 = 70.", "QR 3 and 70 dh."],
+          ["Dirhams first: we need more, so exchange.", "QR 6 and 20 dh = QR 5 and 120 dh.", "Dirhams: 120 − 50 = 70.", "Riyals: 5 − 2 = 3.", "QR 3 and 70 dh."],
           "Pre-teach “exchange” = swap. Frame: “I exchanged QR 1 for 100 dh.”", "Swap a QR 1 note for two 50 dh coins on the mat.",
           "Writing 30 dh (50 − 20). Response: “Are there 50 dirhams to take away?”", student="“The answer is QR 3 and 70 dh.”", tools=[C((5, 1), (10, 10))]),
         N("In this problem we count on.", "The amounts are close, so count on from the smaller to the bigger: the jumps are the difference.",
@@ -182,22 +182,22 @@ attach(L, {
           tools=[NL(3, 5, [[3.65, 4, "+35 dh"], [4, 5, "+QR 1"]])]),
     ],
     "wedo": [
-        N("In this problem we count back.", "Take away the riyals, then the dirhams: QR 8 − QR 5 = QR 3, QR 3 − 75 dh = QR 2 and 25 dh.",
+        N("In this problem we count back.", "Take away the dirhams, then the riyals: QR 8 − QR 5 = QR 3, QR 3 − 75 dh = QR 2 and 25 dh.",
           ["Jump back QR 5: QR 3.", "Jump back 75 dh.", "QR 3 is QR 2 and 100 dh. 100 − 75 = 25.", "QR 2 and 25 dh."],
           "Frame: “I count back ___.”", "Use coins for the 75 dh jump.", "Writing QR 3 and 75 dh. Response: “Back means less.”",
           tools=[NL(2, 8, [[8, 3, "−QR 5"], [3, 2.25, "−75 dh"]])]),
-        N("In this problem Omar buys a cap.", "Take away: the price comes off his money.", ["Riyals: 4 − 2 = 2.", "Dirhams: 80 − 65 = 15.", "QR 2 and 15 dh."],
+        N("In this problem Omar buys a cap.", "Take away: the price comes off his money.", ["Dirhams: 80 − 65 = 15.", "Riyals: 4 − 2 = 2.", "QR 2 and 15 dh."],
           "Pre-teach “left” = still there.", "Act it out with notes and coins.", "Adding the price. Response: “He spends money: less is left.”",
           tools=[C((1, 1, 1, 1), (50, 25, 5)), PW("QR 4 and 80 dh", "QR 2 and 65 dh")]),
-        N("In this problem we exchange.", "50 dh is less than 60 dh, so exchange QR 1: QR 2 and 150 dh.", ["Exchange: QR 2 and 150 dh.", "Riyals: 2 − 1 = 1.", "Dirhams: 150 − 60 = 90.", "QR 1 and 90 dh."],
+        N("In this problem we exchange.", "50 dh is less than 60 dh, so exchange QR 1: QR 2 and 150 dh.", ["Exchange: QR 2 and 150 dh.", "Dirhams: 150 − 60 = 90.", "Riyals: 2 − 1 = 1.", "QR 1 and 90 dh."],
           "Frame: “I exchanged QR 1 for 100 dh.”", "Swap a note for coins.", "Writing QR 2 and 10 dh (60 − 50). Response: “Is there enough to take 60?”",
           tools=[C((1, 1, 1), (50,))]),
     ],
     "youdo": [
-        N("In this problem we subtract 2 amounts.", "No exchange: riyals 7 − 4, dirhams 90 − 40.", ["Riyals: 3.", "Dirhams: 50.", "QR 3 and 50 dh."],
-          "Say each part aloud.", "Use notes and coins.", "Writing QR 11 (adds). Response: “Take away.”", tell="“Riyals first. Then dirhams.”",
+        N("In this problem we subtract 2 amounts.", "No exchange: dirhams 90 − 40, riyals 7 − 4.", ["Riyals: 3.", "Dirhams: 50.", "QR 3 and 50 dh."],
+          "Say each part aloud.", "Use notes and coins.", "Writing QR 11 (adds). Response: “Take away.”", tell="“Dirhams first. Then riyals.”",
           tools=[PW("QR 7 and 90 dh", "QR 4 and 40 dh")]),
-        N("In this problem Sara saves some money.", "Count her money: QR 5 and 75 dh. Take away QR 2 and 50 dh.", ["Count: QR 5 and 75 dh.", "Riyals: 5 − 2 = 3.", "Dirhams: 75 − 50 = 25.", "QR 3 and 25 dh."],
+        N("In this problem Sara saves some money.", "Count her money: QR 5 and 75 dh. Take away QR 2 and 50 dh.", ["Count: QR 5 and 75 dh.", "Dirhams: 75 − 50 = 25.", "Riyals: 5 − 2 = 3.", "QR 3 and 25 dh."],
           "Pre-teach “money box”.", "Move the coins she saves away.", "Writing QR 8 and 25 dh (adds). Response: “She puts money away: less is left.”",
           tell="“Count the money first. Then take away.”", tools=[C((1, 1, 1, 1, 1), (50, 25))]),
         N("In this problem we subtract in columns.", "5 ones take 7 ones: not enough, so exchange 1 ten for 10 ones: 15 − 7 = 8, 7 − 3 = 4.",
@@ -209,11 +209,11 @@ attach(L, {
           "Frame: “The missing part is ___.”", "Point to the whole, then the part.", "Writing QR 1 and 10 dh (bigger minus smaller). Response: “Count on.”",
           tell="“The top is the whole. Find the other part.”", tools=[PW("QR 8 and 86 dh", "QR 7 and 96 dh")]),
         N("In this problem we choose the answer.", "50 − 60 needs an exchange: QR 2 and 150 dh − QR 1 and 60 dh = QR 1 and 90 dh.",
-          ["Not enough dirhams: exchange.", "Riyals: 2 − 1 = 1.", "Dirhams: 150 − 60 = 90.", "Circle QR 1 and 90 dh."],
+          ["Not enough dirhams: exchange.", "Dirhams: 150 − 60 = 90.", "Riyals: 2 − 1 = 1.", "Circle QR 1 and 90 dh."],
           "Read each choice aloud.", "Swap QR 1 for coins.", "Circling QR 2 and 10 dh. Response: “Can you take 60 from 50?”",
           tell="“Work it out first. Then circle.”", tools=[C((1, 1, 1), (50,))]),
         N("In this problem we check a subtraction.", "QR 6 − QR 2 = QR 4, but the 40 dh must come from a riyal too: QR 3 and 60 dh.",
-          ["Exchange: QR 5 and 100 dh.", "Riyals: 5 − 2 = 3.", "Dirhams: 100 − 40 = 60.", "False: QR 3 and 60 dh."],
+          ["Exchange: QR 5 and 100 dh.", "Dirhams: 100 − 40 = 60.", "Riyals: 5 − 2 = 3.", "False: QR 3 and 60 dh."],
           "Frame: “It is false because ___.”", "Use a QR 6 set of notes; take QR 2 and 40 dh.", "Circling true. Response: “Did you take away the 40 dh?”",
           tell="“Work it out. Then decide. Write why.”", tools=[C((1, 1, 1, 1, 1, 1))]),
         N("In this problem Huda buys 2 things.", "Two steps: add the 2 prices, then subtract from QR 10.",
@@ -263,7 +263,7 @@ def _sub(q1, d1, q2, d2):
         steps = [f"Make {_qd(q1, d1)} with play notes and coins.", f"Take away QR {q2}: QR {q1 - q2} is left.", f"Take away {d2} dh: {d1 - d2} dh is left. {_qd(rq, rd)}."]
     return S(steps,
              [f"Draw a bar: {_qd(q1, d1)}. Cut off {_qd(q2, d2)}.", f"The part left is {_qd(rq, rd)}."],
-             "“Take away the riyals, then the dirhams. Change QR 1 for 100 dh if you need to.”" if ex else "“Take away the riyals. Take away the dirhams.”",
+             "“Take away the dirhams, then the riyals. Change QR 1 for 100 dh if you need to.”" if ex else "“Take away the dirhams. Take away the riyals.”",
              [MONEY(coins=_coins(d1), bills=[1] * q1), PW(_qd(q1, d1), [_qd(q2, d2), "?"], "QR", answer=_qd(rq, rd))])
 
 

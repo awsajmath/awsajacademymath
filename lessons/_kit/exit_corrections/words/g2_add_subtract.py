@@ -198,8 +198,8 @@ D['g2-add-up-to-four-two-digit-numbers'] = [Q('34 + 12 + 21 + 23 = 90', '90', [
         S('Show 8 tens and 10 ones', B((0, 8, 10), r=1), '“I have 10 ones. That is a ten.”'), S('Exchange 10 ones', B(90, n={'t': 1}), '“Now I have **9 tens** and 0 ones.”'),
         S('Write the sum', E('80 + 10 = **90**'), '“**34 + 12 + 21 + 23 = 90**”')], ('23 + 14 + 31 + 12 =', '80', '710'), use=BLOCKS),
     W('80', 'Forgot the ones', 'Added only the tens: **30 + 10 + 20 + 20 = 80**.', 'Add the ones too.', [
-        S('Add the tens', E('30 + 10 + 20 + 20', '= **80**'), '“3 + 1 + 2 + 2 = 8 tens.”'), S('Add the ones', E('4 + 2 + 1 + 3', '= **10**'), '“The ones make 10.”'),
-        S('Put them together', E('80 + 10 = **90**'), '“**34 + 12 + 21 + 23 = 90**”')], ('23 + 14 + 31 + 12 =', '80', '70')),
+        S('Add the ones', E('4 + 2 + 1 + 3', '= **10**'), '“The ones make 10.”'), S('Add the tens', E('30 + 10 + 20 + 20', '= **80**'), '“3 + 1 + 2 + 2 = 8 tens.”'),
+        S('Put them together', E('10 + 80 = **90**'), '“**34 + 12 + 21 + 23 = 90**”')], ('23 + 14 + 31 + 12 =', '80', '70')),
     W('67', 'Missed a number', 'Added only 3 numbers: **34 + 12 + 21 = 67**.', 'Tick each number as you add it.', [
         S('Count the numbers', E('34 + 12 + 21 + 23'), '“How many numbers?” (4)'), S('Tick as you go', E('34 ✓  12 ✓  21 ✓', '((23))'), '“34 + 12 + 21 = 67. 23 has no tick.”'),
         S('Add the last one', E('67 + 23 = **90**'), '“4 ticks. Now I am done.”')], ('23 + 14 + 31 + 12 =', '80', '68'))])]

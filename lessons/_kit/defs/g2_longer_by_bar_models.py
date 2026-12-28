@@ -227,7 +227,7 @@ L["youdo"].insert(3, dict(stars=2, wide=True, prompt="Ali starts on the 17-meter
         point="How far = the gap between the start and the stop, like the difference between 2 lengths. "
               "17 + ? = 54, so we can count on from 17 to 54, or subtract 54 − 17. Both find the gap: 37 m.",
         steps=["Find the start on the field: 17.", "Find the stop: 54.", "Write it as 17 + ? = 54.",
-               "Count on: 17 + 3 = 20, 20 + 30 = 50, 50 + 4 = 54.", "Add the jumps: 3 + 30 + 4 = 37.", "Write: Ali runs 37 m."],
+               "Count on: 17 + 3 = 20, 20 + 4 = 24, 24 + 30 = 54.", "Add the jumps: 3 + 30 + 4 = 37.", "Write: Ali runs 37 m."],
         tools=[NL(17, 54, [[17, 20, "+3"], [20, 50, "+30"], [50, 54, "+4"]]), {"k": "barmodel", "mode": "partwhole", "whole": 54, "parts": [17, "?"], "answer": 37}],
         tell="“How far is the gap from start to stop. Count on from the start.”",
         ell="Act it out: walk from one line to another. Frame: “Ali starts at ___. He stops at ___. He runs ___ m.”",

@@ -287,7 +287,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find a square number.", steps=["6 × 6.", "36."], point="A square number makes a square array: 6 rows of 6.",
         ell="Frame: “6 squared is ___.”", tier2="6 by 6 grid.", watch="Writing 12 (6 + 6).", tools=[{"k": "array", "rows": 6, "cols": 6, "showTotal": True}],
         support=dict(concrete=["Make a 6 by 6 square with tiles.", "Count: 36."], visual=["6 by 6 grid."], say="“6 rows of 6 make a square.”", tools=[GR_(6, 6)])),
-    _gd(intro="In this box we subtract from 180.", steps=["180 − 65.", "180 − 60 = 120.", "120 − 5 = 115."], point="Angles on a straight line make 180°, so the other angle is 180 − 65.",
+    _gd(intro="In this box we subtract from 180.", steps=["180 − 65.", "180 − 5 = 175.", "175 − 60 = 115."], point="Angles on a straight line make 180°, so the other angle is 180 − 65.",
         ell="Frame: “180 take away 65 is ___.”", tier2="Number line from 65 to 180.", watch="Writing 125.",
         tools=[{"k": "numberline", "from": 60, "to": 180, "step": 5, "labels": [65, 100, 180], "marks": [65, 180], "jumps": [[65, 100, "35"], [100, 180, "80"]]}],
         support=dict(concrete=["Make 180 with counters: 1 hundred, 8 tens.", "Exchange 1 ten for 10 ones. Take away 6 tens and 5 ones: 115."], visual=["Bar of 180: 65 and ?."],

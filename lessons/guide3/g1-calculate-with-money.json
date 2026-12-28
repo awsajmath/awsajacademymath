@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Add the tens, then the ones.",
+   "say": "Add the ones, then the tens.",
    "ask": "What is 20 + 15?",
    "look_for": {
     "right": "35 dh",

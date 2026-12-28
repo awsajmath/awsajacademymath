@@ -676,9 +676,9 @@ def g_nb_dd(g):
         seen.add((a, b, int(plus)))
         bt, bo = b // 10 * 10, b % 10
         if plus:
-            out.append(nf(f'{a} + {b}', str(a + b), [(f'Add the tens: {a} + {bt} = {a + bt}.', f'{a + bt}'), (f'Add the ones: {a + bt} + {bo} = {a + b}.', str(a + b))]))
+            out.append(nf(f'{a} + {b}', str(a + b), [(f'Add the ones: {a} + {bo} = {a + bo}.', f'{a + bo}'), (f'Add the tens: {a + bo} + {bt} = {a + b}.', str(a + b))]))
         else:
-            out.append(nf(f'{a} − {b}', str(a - b), [(f'Take the tens: {a} − {bt} = {a - bt}.', f'{a - bt}'), (f'Take the ones: {a - bt} − {bo} = {a - b}.', str(a - b))]))
+            out.append(nf(f'{a} − {b}', str(a - b), [(f'Take the ones: {a} − {bo} = {a - bo}.', f'{a - bo}'), (f'Take the tens: {a - bo} − {bt} = {a - b}.', str(a - b))]))
     return out
 
 
