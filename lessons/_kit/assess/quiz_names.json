@@ -1044,6 +1044,14 @@
   "grade G5: g5-compare-and-order-any-integers, g5-solve-ratio-problems-with-a-ratio-table": "Ratio tables; compare and order integers",
   "grade G5: g5-find-a-percent-of-a-number-with-a-percent-bar": "Find a percent of a number",
   "grade G5: g4-thousandths-as-fractions": "Thousandths as fractions",
-  "grade G5: g4-round-to-the-nearest-whole-number": "Round to the nearest whole number"
+  "grade G5: g4-round-to-the-nearest-whole-number": "Round to the nearest whole number",
+  "grade G1: g1-mixed-addition-and-subtraction": "Mixed adding and subtracting",
+  "grade G1: g1-count-in-3s, g1-recognise-three-quarters": "Count in 3s; three quarters",
+  "grade G1: k-compare-numbers-with-the-same-number-of-tens, k-count-from-50-to-100": "Count from 50 to 100; compare numbers",
+  "grade G2: g2-draw-polygons, g2-recognise-and-describe-3d-shapes": "Draw polygons; solid shapes",
+  "grade G2: g2-collect-and-represent-data": "Collect and show data",
+  "grade G2: g2-make-3d-shapes, g2-recognise-and-describe-3d-shapes": "Name and make solid shapes",
+  "grade G5: g5-compare-and-order-any-integers, g5-round-any-integer": "Compare, order and round integers",
+  "grade K: k-describe-position-left-and-right, k-describe-turns": "Left and right; turns"
  }
 }

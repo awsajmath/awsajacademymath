@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W31",
+   "test_week": "W33",
    "lessons": [
     {
      "id": "G3_Area_as_multiplication",
      "title": "Area as multiplication",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.A",
@@ -43,7 +43,7 @@
     {
      "id": "G3_Distributive_and_additive_area",
      "title": "Distributive and additive area",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.C",
@@ -54,7 +54,7 @@
     {
      "id": "G2_What_is_perimeter",
      "title": "What is perimeter?",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.D.8",
       "2.MD.A.1"
@@ -64,7 +64,7 @@
     {
      "id": "G3_Perimeter_on_a_grid",
      "title": "Perimeter on a grid",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -73,7 +73,7 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -82,7 +82,7 @@
     {
      "id": "G3_Perimeter_of_rectilinear_shapes",
      "title": "Perimeter of rectilinear shapes",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -91,7 +91,7 @@
     {
      "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
      "title": "Find missing lengths in rectilinear shapes",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
@@ -100,7 +100,7 @@
     {
      "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
      "title": "Calculate the perimeter of rectilinear shapes",
-     "week": "W22",
+     "week": "W24",
      "codes": [
       "3.MD.D.8"
      ],
@@ -109,7 +109,7 @@
     {
      "id": "G3_Perimeter_of_regular_polygons",
      "title": "Perimeter of regular polygons",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.D.8"
      ],
@@ -118,7 +118,7 @@
     {
      "id": "G3_Perimeter_of_polygons",
      "title": "Perimeter of polygons",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.D.8"
      ],
@@ -127,7 +127,7 @@
     {
      "id": "G2_Use_scales",
      "title": "Use scales",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -137,7 +137,7 @@
     {
      "id": "G2_Measure_mass_in_kilograms_and_grams",
      "title": "Measure mass in kilograms and grams",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -147,7 +147,7 @@
     {
      "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
      "title": "Measure capacity and volume in liters and milliliters",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -157,7 +157,7 @@
     {
      "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
      "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-     "week": "W24",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -166,7 +166,7 @@
     {
      "id": "G3_Measure_to_the_half_and_quarter_inch",
      "title": "Measure to the half and quarter inch",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -175,7 +175,7 @@
     {
      "id": "G3_Build_a_line_plot_from_inch_measurements",
      "title": "Build a line plot from inch measurements",
-     "week": "W25",
+     "week": "W28",
      "codes": [
       "3.MD.B.4"
      ],
@@ -184,7 +184,7 @@
     {
      "id": "G2_Add_and_subtract_mass",
      "title": "Add and subtract mass",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -193,7 +193,7 @@
     {
      "id": "G1_Four_operations_with_volume_and_capacity",
      "title": "Four operations with volume and capacity",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.A.2"
      ],
@@ -202,7 +202,7 @@
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W31",
+     "week": "W33",
      "codes": [
       "3.G.A.2"
      ],
@@ -327,7 +327,7 @@
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -371,7 +371,7 @@
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "SPL"
        },
@@ -409,7 +409,7 @@
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
         "url": "/lessons/g3-find-missing-lengths-in-rectilinear-shapes/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 3",
         "helper": "rect"
        },
@@ -449,7 +449,7 @@
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W22",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -491,7 +491,7 @@
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
         "url": "/lessons/g3-perimeter-of-polygons/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "tri"
        },
@@ -533,7 +533,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W24",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -574,7 +574,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -615,7 +615,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "rparts"
        },
@@ -653,7 +653,7 @@
         "id": "G2_What_is_perimeter",
         "title": "What is perimeter?",
         "url": "/lessons/g2-what-is-perimeter/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "rect_lab"
        },
@@ -691,7 +691,7 @@
         "id": "G2_Use_scales",
         "title": "Use scales",
         "url": "/lessons/g2-use-scales/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "nline"
        },
@@ -732,7 +732,7 @@
         "id": "G2_Measure_mass_in_kilograms_and_grams",
         "title": "Measure mass in kilograms and grams",
         "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "kgdial"
        },
@@ -772,7 +772,7 @@
         "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
         "title": "Measure capacity and volume in liters and milliliters",
         "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "J"
        },
@@ -812,7 +812,7 @@
         "id": "G2_Add_and_subtract_mass",
         "title": "Add and subtract mass",
         "url": "/lessons/g2-add-and-subtract-mass/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -855,7 +855,7 @@
         "id": "G1_Four_operations_with_volume_and_capacity",
         "title": "Four operations with volume and capacity",
         "url": "/lessons/g1-four-operations-with-volume-and-capacity/",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 3",
         "helper": "col_sum"
        },
@@ -909,7 +909,7 @@
         "id": "G3_Area_as_multiplication",
         "title": "Area as multiplication",
         "url": "/lessons/g3-area-as-multiplication/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -952,7 +952,7 @@
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 2",
         "helper": "lshape"
        },
@@ -990,7 +990,7 @@
         "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
         "title": "Find missing lengths in rectilinear shapes",
         "url": "/lessons/g3-find-missing-lengths-in-rectilinear-shapes/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 3",
         "helper": "rect"
        },
@@ -1030,7 +1030,7 @@
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W22",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1072,7 +1072,7 @@
         "id": "G3_Perimeter_of_polygons",
         "title": "Perimeter of polygons",
         "url": "/lessons/g3-perimeter-of-polygons/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "tri"
        },
@@ -1113,7 +1113,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W24",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -1154,7 +1154,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -1195,7 +1195,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "cparts"
        },
@@ -1233,7 +1233,7 @@
         "id": "G2_What_is_perimeter",
         "title": "What is perimeter?",
         "url": "/lessons/g2-what-is-perimeter/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "rect_lab"
        },
@@ -1271,7 +1271,7 @@
         "id": "G2_Use_scales",
         "title": "Use scales",
         "url": "/lessons/g2-use-scales/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "nline"
        },
@@ -1312,7 +1312,7 @@
         "id": "G2_Measure_mass_in_kilograms_and_grams",
         "title": "Measure mass in kilograms and grams",
         "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "kgdial"
        },
@@ -1352,7 +1352,7 @@
         "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
         "title": "Measure capacity and volume in liters and milliliters",
         "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "J"
        },
@@ -1392,7 +1392,7 @@
         "id": "G2_Add_and_subtract_mass",
         "title": "Add and subtract mass",
         "url": "/lessons/g2-add-and-subtract-mass/",
-        "week": "W25",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1435,7 +1435,7 @@
         "id": "G1_Four_operations_with_volume_and_capacity",
         "title": "Four operations with volume and capacity",
         "url": "/lessons/g1-four-operations-with-volume-and-capacity/",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 3",
         "helper": "col_sum"
        },
@@ -1453,21 +1453,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W31",
+   "test_week": "W33",
    "lessons": [
-    {
-     "id": "G3_Perimeter_on_a_grid",
-     "title": "Perimeter on a grid",
-     "week": "W21",
-     "codes": [
-      "3.MD.D.8"
-     ],
-     "tested": true
-    },
     {
      "id": "G2_What_is_perimeter",
      "title": "What is perimeter?",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.D.8",
       "2.MD.A.1"
@@ -1475,20 +1466,29 @@
      "tested": true
     },
     {
+     "id": "G3_Perimeter_on_a_grid",
+     "title": "Perimeter on a grid",
+     "week": "W23",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false
+    },
+    {
      "id": "G3_Area_as_multiplication",
      "title": "Area as multiplication",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.A",
       "3.MD.C.7.B"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G3_Distributive_and_additive_area",
      "title": "Distributive and additive area",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.C",
@@ -1499,34 +1499,43 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W22",
-     "codes": [
-      "3.MD.D.8"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_Perimeter_of_rectilinear_shapes",
-     "title": "Perimeter of rectilinear shapes",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.D.8"
      ],
      "tested": false
     },
     {
-     "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-     "title": "Calculate the perimeter of rectilinear shapes",
-     "week": "W23",
+     "id": "G3_Perimeter_of_rectilinear_shapes",
+     "title": "Perimeter of rectilinear shapes",
+     "week": "W24",
      "codes": [
       "3.MD.D.8"
      ],
      "tested": true
     },
     {
+     "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+     "title": "Calculate the perimeter of rectilinear shapes",
+     "week": "W25",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G3_Find_missing_lengths_in_rectilinear_shapes",
+     "title": "Find missing lengths in rectilinear shapes",
+     "week": "W25",
+     "codes": [
+      "3.MD.D.8"
+     ],
+     "tested": false
+    },
+    {
      "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
      "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -1535,7 +1544,7 @@
     {
      "id": "G2_Use_scales",
      "title": "Use scales",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -1545,7 +1554,7 @@
     {
      "id": "G2_Measure_mass_in_kilograms_and_grams",
      "title": "Measure mass in kilograms and grams",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -1555,7 +1564,7 @@
     {
      "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
      "title": "Measure capacity and volume in liters and milliliters",
-     "week": "W24",
+     "week": "W26",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -1565,7 +1574,7 @@
     {
      "id": "G3_Measure_to_the_half_and_quarter_inch",
      "title": "Measure to the half and quarter inch",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -1574,7 +1583,7 @@
     {
      "id": "G3_Build_a_line_plot_from_inch_measurements",
      "title": "Build a line plot from inch measurements",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -1583,7 +1592,7 @@
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W31",
+     "week": "W33",
      "codes": [
       "3.G.A.2"
      ],
@@ -1592,14 +1601,8 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 15,
+    "warn": 14,
     "findings": [
-     {
-      "level": "WARN",
-      "where": "G3.MD.2 Priority pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_on_a_grid as the lesson has it"
-     },
      {
       "level": "WARN",
       "where": "G3.MD.2 Priority pre 2",
@@ -1610,7 +1613,7 @@
       "level": "WARN",
       "where": "G3.MD.2 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1632,21 +1635,15 @@
      },
      {
       "level": "WARN",
-      "where": "G3.MD.2 Priority post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_on_a_grid as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G3.MD.2 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Distributive_and_additive_area as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Distributive_and_additive_area as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Perimeter_of_a_rectangle as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1676,13 +1673,19 @@
       "level": "WARN",
       "where": "G3.MD.2 Priority",
       "rule": "sampled",
-      "msg": "\"Area as multiplication\" (G3_Area_as_multiplication, W22) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter on a grid\" (G3_Perimeter_on_a_grid, W23) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G3.MD.2 Priority",
       "rule": "sampled",
-      "msg": "\"Perimeter of rectilinear shapes\" (G3_Perimeter_of_rectilinear_shapes, W22) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W23) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G3.MD.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Find missing lengths in rectilinear shapes\" (G3_Find_missing_lengths_in_rectilinear_shapes, W25) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1691,46 +1694,51 @@
      "name": "Version A",
      "paper": "g3-length-and-perimeter/priority-pre.pdf",
      "key": "g3-length-and-perimeter/priority-pre-key.pdf",
-     "pages": 9,
+     "pages": 8,
      "minutes": 24,
      "items": [
       {
        "id": "G3_MD_2-priority-pre-1",
        "n": 1,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.C.7",
+        "3.MD.C.7.A"
        ],
        "review": false,
-       "ccss_label": "3.MD.D.8",
-       "prompt": "Each square is 1 cm. Find the perimeter.",
-       "form_prompt": "Each square is 1 cm. Find the perimeter. Perimeter = ___ cm",
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "18",
+       "answer": "12",
        "accept": [
-        "18"
+        "12"
        ],
-       "paper_answer": "7 + 2 + 7 + 2 = 18 cm",
-       "answer_full": "7 + 2 + 7 + 2 = 18 cm",
+       "paper_answer": "12 square units",
+       "answer_full": "12 square units (3 × 4)",
        "points": 1,
-       "help": "Say: \"Each square is 1 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each square is 1 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-1.png",
        "source_lesson": {
-        "id": "G3_Perimeter_on_a_grid",
-        "title": "Perimeter on a grid",
-        "url": "/lessons/g3-perimeter-on-a-grid/",
-        "week": "W21",
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W23",
         "problem": "Exit ticket 1",
-        "helper": "pgrid"
+        "helper": "area"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4",
+        "30": "12"
+       }
       },
       {
        "id": "G3_MD_2-priority-pre-2",
@@ -1765,7 +1773,7 @@
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "SPL"
        },
@@ -1780,32 +1788,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "The perimeter is 30 cm. Find the width.",
-       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "24",
        "accept": [
-        "4"
+        "24"
        ],
-       "paper_answer": "4 cm",
-       "answer_full": "4 cm",
+       "paper_answer": "24 cm",
+       "answer_full": "24 cm (6 sides)",
        "points": 1,
-       "help": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The width is ___ cm.",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-pre-3.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_a_rectangle",
-        "title": "Perimeter of a rectangle",
-        "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "rect"
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "lab"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1841,7 +1849,7 @@
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1883,7 +1891,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -1924,7 +1932,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -1965,7 +1973,7 @@
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "lplot"
        },
@@ -2003,7 +2011,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "rparts"
        },
@@ -2041,7 +2049,7 @@
         "id": "G2_What_is_perimeter",
         "title": "What is perimeter?",
         "url": "/lessons/g2-what-is-perimeter/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "rect_lab"
        },
@@ -2079,7 +2087,7 @@
         "id": "G2_Use_scales",
         "title": "Use scales",
         "url": "/lessons/g2-use-scales/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "nline"
        },
@@ -2120,7 +2128,7 @@
         "id": "G2_Measure_mass_in_kilograms_and_grams",
         "title": "Measure mass in kilograms and grams",
         "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "kgdial"
        },
@@ -2160,7 +2168,7 @@
         "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
         "title": "Measure capacity and volume in liters and milliliters",
         "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "J"
        },
@@ -2184,39 +2192,44 @@
        "id": "G3_MD_2-priority-post-1",
        "n": 1,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.C.7",
+        "3.MD.C.7.A"
        ],
        "review": false,
-       "ccss_label": "3.MD.D.8",
-       "prompt": "Each square is 1 cm. Find the perimeter of the shape.",
-       "form_prompt": "Each square is 1 cm. Find the perimeter of the shape. Perimeter = ___ cm",
+       "ccss_label": "3.MD.C.7 · 3.MD.C.7.A",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "21",
        "accept": [
-        "14"
+        "21"
        ],
-       "paper_answer": "14 cm",
-       "answer_full": "14 cm",
+       "paper_answer": "21 square units",
+       "answer_full": "21 square units (3 × 7)",
        "points": 1,
-       "help": "Say: \"Each square is 1 cm. Find the perimeter of the shape.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each square is 1 cm. Find the perimeter of the shape.\" Point to the picture. Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": "Area = ___ square units",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-1.png",
        "source_lesson": {
-        "id": "G3_Perimeter_on_a_grid",
-        "title": "Perimeter on a grid",
-        "url": "/lessons/g3-perimeter-on-a-grid/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "pgrid"
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "area"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "7",
+        "30": "21"
+       }
       },
       {
        "id": "G3_MD_2-priority-post-2",
@@ -2227,32 +2240,33 @@
        ],
        "review": false,
        "ccss_label": "3.MD.C.7 · 3.MD.C.7.C",
-       "prompt": "Find the area of the L shape.",
-       "form_prompt": "Find the area of the L shape. Part A is 6 cm by 2 cm. Part B is 4 cm by 3 cm. Area = ___ square cm",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the area of each part. Add.",
+       "form_prompt": "Find the area of each part. Add. A (a) ___ + B (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "24",
+       "answer": "12; 6; 18",
        "accept": [
-        "24"
+        "12; 6; 18",
+        "12, 6, 18"
        ],
-       "paper_answer": "A = 6 × 2 = 12",
-       "answer_full": "A = 6 × 2 = 12. B = 4 × 3 = 12. 12 + 12 = 24 square cm.",
+       "paper_answer": "A = 12",
+       "answer_full": "A = 12. B = 6. 12 + 6 = 18 square units.",
        "points": 1,
-       "help": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the area of the L shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the area of each part. Add.\" Point to the picture. Read the answer line: \"A blank + B blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the area of each part. Add.\" Point to the picture. Read the answer line: \"A blank + B blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
+       "answer_line": "A ___ + B ___ = ___",
+       "scoring": "teacher",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "lshape"
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "SPL"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2265,32 +2279,32 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
+       "prompt": "Find the perimeter. 1 square = 1 cm.",
+       "form_prompt": "Find the perimeter. 1 square = 1 cm. The perimeter is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "16",
+       "answer": "14",
        "accept": [
-        "16"
+        "14"
        ],
-       "paper_answer": "16 cm",
-       "answer_full": "16 cm",
+       "paper_answer": "14 cm",
+       "answer_full": "14 cm",
        "points": 1,
-       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 + 2 + 6 + 2 = ___ cm",
+       "answer_line": "The perimeter is ___ cm.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-length-and-perimeter/img/G3_MD_2-priority-post-3.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_a_rectangle",
-        "title": "Perimeter of a rectangle",
-        "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W22",
+        "id": "G3_Perimeter_of_rectilinear_shapes",
+        "title": "Perimeter of rectilinear shapes",
+        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "week": "W24",
         "problem": "You Do 1",
-        "helper": "rect"
+        "helper": "gridshape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2326,7 +2340,7 @@
         "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
         "title": "Calculate the perimeter of rectilinear shapes",
         "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -2368,7 +2382,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -2409,7 +2423,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -2450,7 +2464,7 @@
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "lplot"
        },
@@ -2488,7 +2502,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "cparts"
        },
@@ -2526,7 +2540,7 @@
         "id": "G2_What_is_perimeter",
         "title": "What is perimeter?",
         "url": "/lessons/g2-what-is-perimeter/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "rect_lab"
        },
@@ -2564,7 +2578,7 @@
         "id": "G2_Use_scales",
         "title": "Use scales",
         "url": "/lessons/g2-use-scales/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "nline"
        },
@@ -2605,7 +2619,7 @@
         "id": "G2_Measure_mass_in_kilograms_and_grams",
         "title": "Measure mass in kilograms and grams",
         "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "kgdial"
        },
@@ -2645,7 +2659,7 @@
         "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
         "title": "Measure capacity and volume in liters and milliliters",
         "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "J"
        },
@@ -2661,12 +2675,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W31",
+   "test_week": "W33",
    "lessons": [
     {
      "id": "G2_What_is_perimeter",
      "title": "What is perimeter?",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "3.MD.D.8",
       "2.MD.A.1"
@@ -2687,7 +2701,7 @@
     {
      "id": "G3_Distributive_and_additive_area",
      "title": "Distributive and additive area",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "3.MD.C.7",
       "3.MD.C.7.C",
@@ -2698,7 +2712,7 @@
     {
      "id": "G3_Perimeter_on_a_grid",
      "title": "Perimeter on a grid",
-     "week": "W22",
+     "week": "W24",
      "codes": [
       "3.MD.D.8"
      ],
@@ -2707,7 +2721,7 @@
     {
      "id": "G3_Perimeter_of_a_rectangle",
      "title": "Perimeter of a rectangle",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "3.MD.D.8"
      ],
@@ -2716,7 +2730,7 @@
     {
      "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
      "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2"
      ],
@@ -2725,7 +2739,7 @@
     {
      "id": "G2_Measure_mass_in_kilograms_and_grams",
      "title": "Measure mass in kilograms and grams",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -2735,7 +2749,7 @@
     {
      "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
      "title": "Measure capacity and volume in liters and milliliters",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "3.MD.A.2",
       "2.MD.B.6"
@@ -2745,7 +2759,7 @@
     {
      "id": "G3_Measure_to_the_half_and_quarter_inch",
      "title": "Measure to the half and quarter inch",
-     "week": "W24",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -2754,7 +2768,7 @@
     {
      "id": "G3_Build_a_line_plot_from_inch_measurements",
      "title": "Build a line plot from inch measurements",
-     "week": "W25",
+     "week": "W27",
      "codes": [
       "3.MD.B.4"
      ],
@@ -2763,7 +2777,7 @@
     {
      "id": "G3_Partition_shapes_into_equal_areas",
      "title": "Partition shapes into equal areas",
-     "week": "W31",
+     "week": "W33",
      "codes": [
       "3.G.A.2"
      ],
@@ -2932,7 +2946,7 @@
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "SPL"
        },
@@ -2970,7 +2984,7 @@
         "id": "G3_Perimeter_on_a_grid",
         "title": "Perimeter on a grid",
         "url": "/lessons/g3-perimeter-on-a-grid/",
-        "week": "W22",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "pgrid"
        },
@@ -3008,7 +3022,7 @@
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "rect"
        },
@@ -3046,7 +3060,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -3087,7 +3101,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W24",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -3128,7 +3142,7 @@
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W25",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": "lplot"
        },
@@ -3166,7 +3180,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "rparts"
        },
@@ -3204,7 +3218,7 @@
         "id": "G2_What_is_perimeter",
         "title": "What is perimeter?",
         "url": "/lessons/g2-what-is-perimeter/",
-        "week": "W21",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "rect_lab"
        },
@@ -3242,7 +3256,7 @@
         "id": "G2_Measure_mass_in_kilograms_and_grams",
         "title": "Measure mass in kilograms and grams",
         "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "kgdial"
        },
@@ -3282,7 +3296,7 @@
         "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
         "title": "Measure capacity and volume in liters and milliliters",
         "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "J"
        },
@@ -3377,7 +3391,7 @@
         "id": "G3_Distributive_and_additive_area",
         "title": "Distributive and additive area",
         "url": "/lessons/g3-distributive-and-additive-area/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "lshape"
        },
@@ -3415,7 +3429,7 @@
         "id": "G3_Perimeter_on_a_grid",
         "title": "Perimeter on a grid",
         "url": "/lessons/g3-perimeter-on-a-grid/",
-        "week": "W22",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "pgrid"
        },
@@ -3453,7 +3467,7 @@
         "id": "G3_Perimeter_of_a_rectangle",
         "title": "Perimeter of a rectangle",
         "url": "/lessons/g3-perimeter-of-a-rectangle/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "rect"
        },
@@ -3491,7 +3505,7 @@
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
         "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dial"
        },
@@ -3532,7 +3546,7 @@
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
         "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
-        "week": "W24",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "R"
        },
@@ -3573,7 +3587,7 @@
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
         "url": "/lessons/g3-build-a-line-plot-from-inch-measurements/",
-        "week": "W25",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "lplot"
        },
@@ -3611,7 +3625,7 @@
         "id": "G3_Partition_shapes_into_equal_areas",
         "title": "Partition shapes into equal areas",
         "url": "/lessons/g3-partition-shapes-into-equal-areas/",
-        "week": "W31",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "cparts"
        },
@@ -3649,7 +3663,7 @@
         "id": "G2_What_is_perimeter",
         "title": "What is perimeter?",
         "url": "/lessons/g2-what-is-perimeter/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "rect_lab"
        },
@@ -3687,7 +3701,7 @@
         "id": "G2_Measure_mass_in_kilograms_and_grams",
         "title": "Measure mass in kilograms and grams",
         "url": "/lessons/g2-measure-mass-in-kilograms-and-grams/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "kgdial"
        },
@@ -3727,7 +3741,7 @@
         "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
         "title": "Measure capacity and volume in liters and milliliters",
         "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "J"
        },

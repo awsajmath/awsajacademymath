@@ -1391,7 +1391,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W32",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "G4_Kilograms_and_kilometres",

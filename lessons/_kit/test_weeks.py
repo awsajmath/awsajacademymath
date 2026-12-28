@@ -58,8 +58,8 @@ def unit(uid, write, out, bad):
         for x in v['lessons']: x['week'] = new(x['week'], ids[x['id']])
         for f in v['forms'].values():
             for it in f['items']:
-                s = it.get('source_lesson') or {}
-                if s.get('slug') in weeks: s['week'] = new(s['week'], weeks[s['slug']])
+                s = it.get('source_lesson') or {}; at = (s.get('url') or '').strip('/').split('/')[-1]
+                if at in weeks and s.get('week'): s['week'] = new(s['week'], weeks[at])
         for k in glob.glob(os.path.join(d, f'{tr}-*-key.html')):
             h = open(k, encoding='utf-8', newline='').read()
             put(k, re.sub(r'( teaches by )W\d\d(, and nothing else)', rf'\g<1>{v["test_week"]}\2', keys(h, weeks)), write, out)
@@ -88,8 +88,8 @@ def domain(E, row, write, out, bad):
             if x.get('tested', True) and weeks.get(s, 99) > E['post_week']: bad.append(f'{E["uid"]}: {x["id"]} is not taught by {W(E["post_week"])}')
         for f in v['forms'].values():
             for it in f['items']:
-                s = it.get('source_lesson') or {}
-                if s.get('slug') in weeks: s['week'] = new(s['week'], weeks[s['slug']])
+                s = it.get('source_lesson') or {}; at = (s.get('url') or '').strip('/').split('/')[-1]
+                if at in weeks and s.get('week'): s['week'] = new(s['week'], weeks[at])
             f['week'] = W(E['post_week'])
     for x in (J, row):
         x['blocks'] = blocks; x['pre_week'] = W(E['pre_week']); x['post_week'] = W(E['post_week'])

@@ -4509,7 +4509,7 @@
      "key": "quiz-g2-essential/w16-key.pdf",
      "html": "quiz-g2-essential/w16.html",
      "key_html": "quiz-g2-essential/w16-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4557,7 +4557,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4671,45 +4671,44 @@
        "review_of": {
         "week": 13,
         "gap": 3,
-        "lesson": "G2_Compare_units_inches_feet_yards_cm"
+        "lesson": "G2_Measure_estimate_inches_feet"
        },
        "ccss": [
-        "2.MD.A.2",
         "2.MD.A.3"
        ],
-       "prompt": "The door is 2 yards tall. Circle: in feet, is the number bigger or smaller?",
-       "form_prompt": "The door is 2 yards tall. Circle: in feet, is the number bigger or smaller?",
+       "prompt": "Find the length of the ribbon.",
+       "form_prompt": "Find the length of the ribbon. ___ inches",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "smaller",
-        "bigger"
-       ],
-       "answer": "bigger",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
        "accept": [
-        "bigger"
+        "6"
        ],
-       "paper_answer": "bigger",
-       "answer_full": "bigger (2 yards = 6 feet)",
+       "paper_answer": "6 inches",
+       "answer_full": "6 inches",
        "points": 1,
-       "help": "The door is 2 yards tall. Circle: in feet, is the number bigger or smaller? Is it smaller or bigger?",
-       "read_aloud": "The door is 2 yards tall. Circle: in feet, is the number bigger or smaller? Is it smaller or bigger?",
+       "help": "Find the length of the ribbon. How many inches?",
+       "read_aloud": "Find the length of the ribbon. How many inches?",
        "model_boxes": false,
-       "answer_line": "smaller bigger",
+       "answer_line": "___ inches",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Compare_units_inches_feet_yards_cm",
-        "title": "Compare units: inches, feet, yards and centimeters",
-        "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
-        "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
-        "week": "W13",
-        "problem": "You Do 6",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g2-essential/w16.html",
+        "cell": "youdo-2"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G2_Measure_estimate_inches_feet",
+        "title": "Measure and estimate in inches and feet",
+        "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+        "slug": "g2-measure-and-estimate-in-inches-and-feet",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "ruler"
+       },
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -4999,7 +4998,7 @@
      "html": "quiz-g2-essential/w18.html",
      "key_html": "quiz-g2-essential/w18-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5013,22 +5012,23 @@
        "slug": "g2-add-money-us-dollars-cents",
        "id": "G2_Add_money",
        "title": "Add money (riyals and dirhams)"
-      },
-      {
-       "slug": "g2-subtract-money-us-dollars-cents",
-       "id": "G2_Subtract_money",
-       "title": "Subtract money (riyals and dirhams)"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g2-essential W18",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W18",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -5044,7 +5044,7 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W18 5",
+        "where": "quiz-g2-essential W18 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -5148,60 +5148,6 @@
       {
        "id": "quiz-g2-essential-w18-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.C.8"
-       ],
-       "prompt": "Subtract in columns. 95 dh − 27 dh",
-       "form_prompt": "Subtract in columns. 95 dh − 27 dh",
-       "form": "as on paper",
-       "kind": "money",
-       "choices": [],
-       "answer": "68 dh",
-       "accept": [
-        "68 dh",
-        "68",
-        "68 dirhams"
-       ],
-       "paper_answer": "68 dh",
-       "answer_full": "68 dh",
-       "points": 1,
-       "help": "Subtract in columns. 95 dh − 27 dh.",
-       "read_aloud": "Subtract in columns. 95 dh − 27 dh.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w18.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Subtract_money",
-        "title": "Subtract money (riyals and dirhams)",
-        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "slug": "g2-subtract-money-us-dollars-cents",
-        "week": "W18",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "37": "27",
-        "85": "95",
-        "48": "68"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w18-4",
-       "n": 4,
        "section": "review",
        "review_of": {
         "week": 16,
@@ -5232,7 +5178,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w18.html",
-        "cell": "youdo-3"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G2_Solve_shorter_by_problems_bar_models",
@@ -5256,8 +5202,8 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w18-5",
-       "n": 5,
+       "id": "quiz-g2-essential-w18-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -5289,7 +5235,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w18.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G2_Measure_set_of_objects_nearest_unit",
@@ -5309,7 +5255,7 @@
        }
       }
      ],
-     "topic": "Convert, add and subtract money"
+     "topic": "Convert and add dollars and cents"
     },
     "w19": {
      "name": "Week 9 quiz",
@@ -5321,12 +5267,17 @@
      "key": "quiz-g2-essential/w19-key.pdf",
      "html": "quiz-g2-essential/w19.html",
      "key_html": "quiz-g2-essential/w19-key.html",
-     "pages": 1,
-     "minutes": 4,
+     "pages": 2,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g2-subtract-money-us-dollars-cents",
+       "id": "G2_Subtract_money",
+       "title": "Subtract money (riyals and dirhams)"
+      },
       {
        "slug": "g2-find-change-us-dollars-cents",
        "id": "G2_Find_change",
@@ -5335,25 +5286,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g2-essential W19",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W19",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g2-essential W19",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -5363,12 +5308,66 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 4
      },
      "items": [
       {
        "id": "quiz-g2-essential-w19-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Subtract in columns. 95 dh − 27 dh",
+       "form_prompt": "Subtract in columns. 95 dh − 27 dh",
+       "form": "as on paper",
+       "kind": "money",
+       "choices": [],
+       "answer": "68 dh",
+       "accept": [
+        "68 dh",
+        "68",
+        "68 dirhams"
+       ],
+       "paper_answer": "68 dh",
+       "answer_full": "68 dh",
+       "points": 1,
+       "help": "Subtract in columns. 95 dh − 27 dh.",
+       "read_aloud": "Subtract in columns. 95 dh − 27 dh.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w19.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Subtract_money",
+        "title": "Subtract money (riyals and dirhams)",
+        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "slug": "g2-subtract-money-us-dollars-cents",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "37": "27",
+        "85": "95",
+        "48": "68"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w19-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -5397,7 +5396,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w19.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_Find_change",
@@ -5420,231 +5419,12 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w19-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 18,
-        "gap": 1,
-        "lesson": "G2_Subtract_money"
-       },
-       "ccss": [
-        "2.MD.C.8"
-       ],
-       "prompt": "Subtract in columns. 95 dh − 17 dh",
-       "form_prompt": "Subtract in columns. 95 dh − 17 dh",
-       "form": "as on paper",
-       "kind": "money",
-       "choices": [],
-       "answer": "78 dh",
-       "accept": [
-        "78 dh",
-        "78",
-        "78 dirhams"
-       ],
-       "paper_answer": "78 dh",
-       "answer_full": "78 dh",
-       "points": 1,
-       "help": "Subtract in columns. 95 dh − 17 dh.",
-       "read_aloud": "Subtract in columns. 95 dh − 17 dh.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w19.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_Subtract_money",
-        "title": "Subtract money (riyals and dirhams)",
-        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
-        "slug": "g2-subtract-money-us-dollars-cents",
-        "week": "W18",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "37": "17",
-        "85": "95",
-        "48": "78"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g2-essential-w19-3",
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 15,
-        "gap": 4,
-        "lesson": "G2_Show_measurement_data_on_a_line_plot"
-       },
-       "ccss": [
-        "2.MD.D.9"
-       ],
-       "prompt": "Draw an X for each pencil in the table.",
-       "form_prompt": "Draw an X for each pencil in the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "5: 2 Xs",
-       "answer_full": "5: 2 Xs · 6: 1 X · 7: 1 X",
-       "points": 1,
-       "help": "Draw an X for each pencil in the table.",
-       "read_aloud": "Draw an X for each pencil in the table.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w19.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Show_measurement_data_on_a_line_plot",
-        "title": "Show measurement data on a line plot",
-        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
-        "slug": "g2-show-measurement-data-on-a-line-plot",
-        "week": "W15",
-        "problem": "You Do 6",
-        "helper": "table"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Find change"
-    },
-    "w20": {
-     "name": "Week 10 quiz",
-     "week": 20,
-     "unit_week": 10,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g2-essential/w20.pdf",
-     "key": "quiz-g2-essential/w20-key.pdf",
-     "html": "quiz-g2-essential/w20.html",
-     "key_html": "quiz-g2-essential/w20-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g2-tell-the-time-to-5-minutes",
-       "id": "G2_Tell_the_time_to_5_minutes",
-       "title": "Tell the time to 5 minutes"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W20",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W20",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W20",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W20 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-g2-essential-w20-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "Draw the hands. Show 20 minutes to 2.",
-       "form_prompt": "Draw the hands. Show 20 minutes to 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Long hand on 8. Short hand between 1 and 2, nearer 2.",
-       "answer_full": "Long hand on 8. Short hand between 1 and 2, nearer 2.",
-       "points": 1,
-       "help": "Draw the hands. Show 20 minutes to 2.",
-       "read_aloud": "Draw the hands. Show 20 minutes to 2.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w20.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G2_Tell_the_time_to_5_minutes",
-        "title": "Tell the time to 5 minutes",
-        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "slug": "g2-tell-the-time-to-5-minutes",
-        "week": "W20",
-        "problem": "You Do 6",
-        "helper": "blank"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "2",
-        "8": "4"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w20-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
         "week": 18,
-        "gap": 2,
+        "gap": 1,
         "lesson": "G2_Convert_pounds_and_pence"
        },
        "ccss": [
@@ -5688,54 +5468,54 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w20-3",
-       "n": 3,
+       "id": "quiz-g2-essential-w19-4",
+       "n": 4,
        "section": "review",
        "review_of": {
-        "week": 16,
+        "week": 15,
         "gap": 4,
-        "lesson": "G2_Solve_shorter_by_problems_bar_models"
+        "lesson": "G2_Solve_longer_by_problems_bar_models"
        },
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "The blue ribbon is 50 cm. The green ribbon is 80 cm. Find how much shorter the blue ribbon is.",
-       "form_prompt": "The blue ribbon is 50 cm. The green ribbon is 80 cm. Find how much shorter the blue ribbon is. 80 + / − 50 = ? ? = ___ cm",
+       "prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is. 54 + / − 19 = ? ? = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "30",
+       "answer": "35",
        "accept": [
-        "30"
+        "35"
        ],
-       "paper_answer": "80 − 50 = ?",
-       "answer_full": "80 − 50 = ? · ? = 30 cm",
+       "paper_answer": "54 − 19 = ?",
+       "answer_full": "54 − 19 = ? · ? = 35 cm",
        "points": 1,
-       "help": "The blue ribbon is 50 cm. The green ribbon is 80 cm. Find how much shorter the blue ribbon is.",
-       "read_aloud": "The blue ribbon is 50 cm. The green ribbon is 80 cm. Find how much shorter the blue ribbon is.",
+       "help": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
+       "read_aloud": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
        "model_boxes": false,
-       "answer_line": "80 + / − 50 = ? ? = ___ cm",
+       "answer_line": "54 + / − 19 = ? ? = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w20.html",
-        "cell": "youdo-2"
+        "html": "quiz-g2-essential/w19.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G2_Solve_shorter_by_problems_bar_models",
-        "title": "Solve 'shorter by' problems using bar models",
-        "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
-        "slug": "g2-solve-shorter-by-problems-using-bar-models",
-        "week": "W16",
-        "problem": "You Do 3",
-        "helper": "cmp"
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "slug": "g2-solve-longer-by-problems-using-bar-models",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "40": "50",
-        "70": "80"
+        "29": "19",
+        "64": "54"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5743,12 +5523,12 @@
        }
       }
      ],
-     "topic": "Tell time to 5 minutes"
+     "topic": "Subtract money and find change"
     },
     "w21": {
-     "name": "Week 11 quiz",
+     "name": "Week 10 quiz",
      "week": 21,
-     "unit_week": 11,
+     "unit_week": 10,
      "block": "Measurement & Data",
      "subtitle": "Measurement",
      "paper": "quiz-g2-essential/w21.pdf",
@@ -5756,25 +5536,20 @@
      "html": "quiz-g2-essential/w21.html",
      "key_html": "quiz-g2-essential/w21-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "g2-tell-the-time-to-5-minutes",
+       "id": "G2_Tell_the_time_to_5_minutes",
+       "title": "Tell the time to 5 minutes"
+      },
+      {
        "slug": "g2-read-time-on-a-digital-clock",
        "id": "G2_Read_time_on_a_digital_clock",
        "title": "Read time on a digital clock"
-      },
-      {
-       "slug": "g2-use-am-and-pm",
-       "id": "G2_Use_am_and_pm",
-       "title": "Use am and pm"
-      },
-      {
-       "slug": "g2-years-months-and-days",
-       "id": "G2_Years_months_and_days",
-       "title": "Years, months and days"
       }
      ],
      "gate": {
@@ -5784,30 +5559,30 @@
        {
         "level": "WARN",
         "where": "quiz-g2-essential W21",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W21",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W21 2",
+        "where": "quiz-g2-essential W21 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W21 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W21 5",
+        "where": "quiz-g2-essential W21 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 4
      },
      "items": [
       {
@@ -5818,23 +5593,23 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Write the time on the digital clock.",
-       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "What time is it?",
+       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 30",
+       "answer": "5; 11",
        "accept": [
-        "4; 30",
-        "4, 30"
+        "5; 11",
+        "5, 11"
        ],
-       "paper_answer": "4:30",
-       "answer_full": "4:30",
+       "paper_answer": "5 minutes past 11",
+       "answer_full": "5 minutes past 11",
        "points": 1,
-       "help": "Write the time on the digital clock.",
-       "read_aloud": "Write the time on the digital clock.",
+       "help": "What time is it?",
+       "read_aloud": "What time is it?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5843,19 +5618,17 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G2_Read_time_on_a_digital_clock",
-        "title": "Read time on a digital clock",
-        "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "slug": "g2-read-time-on-a-digital-clock",
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "slug": "g2-tell-the-time-to-5-minutes",
         "week": "W21",
         "problem": "You Do 2",
-        "helper": "clock"
+        "helper": "clk"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2": "4"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5869,25 +5642,23 @@
        "ccss": [
         "2.MD.C.7"
        ],
-       "prompt": "Noor goes to bed. Circle the time.",
-       "form_prompt": "Noor goes to bed. Circle the time.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "8:15 p.m.",
-        "8:15 a.m."
-       ],
-       "answer": "8:15 p.m.",
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 40",
        "accept": [
-        "8:15 p.m."
+        "10; 40",
+        "10, 40"
        ],
-       "paper_answer": "8:15 p.m",
-       "answer_full": "8:15 p.m.",
+       "paper_answer": "10:40",
+       "answer_full": "10:40",
        "points": 1,
-       "help": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
-       "read_aloud": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
        "model_boxes": false,
-       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5896,17 +5667,19 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Use_am_and_pm",
-        "title": "Use am and pm",
-        "url": "/lessons/g2-use-am-and-pm/",
-        "slug": "g2-use-am-and-pm",
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
         "week": "W21",
-        "problem": "You Do 2",
-        "helper": "sky"
+        "problem": "You Do 5",
+        "helper": "clock"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "50": "40"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5915,44 +5688,56 @@
       {
        "id": "quiz-g2-essential-w21-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 19,
+        "gap": 2,
+        "lesson": "G2_Subtract_money"
+       },
        "ccss": [
-        "2.MD.C.7"
+        "2.MD.C.8"
        ],
-       "prompt": "Write the month after June.",
-       "form_prompt": "Write the month after June.",
+       "prompt": "Subtract in columns. 95 dh − 17 dh",
+       "form_prompt": "Subtract in columns. 95 dh − 17 dh",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "money",
        "choices": [],
-       "answer": "July",
+       "answer": "78 dh",
        "accept": [
-        "July",
-        "july"
+        "78 dh",
+        "78",
+        "78 dirhams"
        ],
-       "paper_answer": "July",
-       "answer_full": "July",
+       "paper_answer": "78 dh",
+       "answer_full": "78 dh",
        "points": 1,
-       "help": "Write the month after June. What number is missing in box?",
-       "read_aloud": "Write the month after June. What number is missing in box?",
+       "help": "Subtract in columns. 95 dh − 17 dh.",
+       "read_aloud": "Subtract in columns. 95 dh − 17 dh.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Years_months_and_days",
-        "title": "Years, months and days",
-        "url": "/lessons/g2-years-months-and-days/",
-        "slug": "g2-years-months-and-days",
-        "week": "W21",
-        "problem": "You Do 2",
-        "helper": "Constant"
+       "picture_ref": {
+        "html": "quiz-g2-essential/w21.html",
+        "cell": "youdo-2"
        },
-       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Subtract_money",
+        "title": "Subtract money (riyals and dirhams)",
+        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "slug": "g2-subtract-money-us-dollars-cents",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "37": "17",
+        "85": "95",
+        "48": "78"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5961,61 +5746,6 @@
       {
        "id": "quiz-g2-essential-w21-4",
        "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 20,
-        "gap": 1,
-        "lesson": "G2_Tell_the_time_to_5_minutes"
-       },
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "Draw the hands. Show 20 minutes to 3.",
-       "form_prompt": "Draw the hands. Show 20 minutes to 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Long hand on 8. Short hand between 2 and 3, nearer 3.",
-       "answer_full": "Long hand on 8. Short hand between 2 and 3, nearer 3.",
-       "points": 1,
-       "help": "Draw the hands. Show 20 minutes to 3.",
-       "read_aloud": "Draw the hands. Show 20 minutes to 3.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w21.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Tell_the_time_to_5_minutes",
-        "title": "Tell the time to 5 minutes",
-        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "slug": "g2-tell-the-time-to-5-minutes",
-        "week": "W20",
-        "problem": "You Do 6",
-        "helper": "blank"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "3",
-        "8": "6"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w21-5",
-       "n": 5,
        "section": "review",
        "review_of": {
         "week": 17,
@@ -6050,7 +5780,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g2-essential/w21.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G2_Pounds_and_pence",
@@ -6070,7 +5800,291 @@
        }
       }
      ],
-     "topic": "Digital clocks, a.m. and p.m., days and months"
+     "topic": "Time to 5 minutes; digital clocks"
+    },
+    "w22": {
+     "name": "Week 11 quiz",
+     "week": 22,
+     "unit_week": 11,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g2-essential/w22.pdf",
+     "key": "quiz-g2-essential/w22-key.pdf",
+     "html": "quiz-g2-essential/w22.html",
+     "key_html": "quiz-g2-essential/w22-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-use-am-and-pm",
+       "id": "G2_Use_am_and_pm",
+       "title": "Use am and pm"
+      },
+      {
+       "slug": "g2-years-months-and-days",
+       "id": "G2_Years_months_and_days",
+       "title": "Years, months and days"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W22",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W22",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W22 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W22 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W22 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W22 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W22 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w22-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Noor goes to bed. Circle the time.",
+       "form_prompt": "Noor goes to bed. Circle the time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "8:15 p.m.",
+        "8:15 a.m."
+       ],
+       "answer": "8:15 p.m.",
+       "accept": [
+        "8:15 p.m."
+       ],
+       "paper_answer": "8:15 p.m",
+       "answer_full": "8:15 p.m.",
+       "points": 1,
+       "help": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
+       "read_aloud": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
+       "model_boxes": false,
+       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w22.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "slug": "g2-use-am-and-pm",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "sky"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w22-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Circle the days in February in a leap year.",
+       "form_prompt": "Circle the days in February in a leap year.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 28",
+        "b) 29",
+        "c) 30",
+        "d) 31"
+       ],
+       "answer": "b) 29",
+       "accept": [
+        "b) 29",
+        "b",
+        "29"
+       ],
+       "paper_answer": "b) 29",
+       "answer_full": "b) 29",
+       "points": 1,
+       "help": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
+       "read_aloud": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
+       "model_boxes": false,
+       "answer_line": "a) 28 b) 29 c) 30 d) 31",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Years_months_and_days",
+        "title": "Years, months and days",
+        "url": "/lessons/g2-years-months-and-days/",
+        "slug": "g2-years-months-and-days",
+        "week": "W22",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w22-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 19,
+        "gap": 3,
+        "lesson": "G2_Subtract_money"
+       },
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Ali has QR 4 and 80 dh. He spends QR 1 and 90 dh. How much is left?",
+       "form_prompt": "Ali has QR 4 and 80 dh. He spends QR 1 and 90 dh. How much is left? QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 90",
+       "accept": [
+        "2; 90",
+        "2, 90"
+       ],
+       "paper_answer": "QR 2 and 90 dh",
+       "answer_full": "QR 2 and 90 dh",
+       "points": 1,
+       "help": "Ali has QR 4 and 80 dh. He spends QR 1 and 90 dh. How much is left?",
+       "read_aloud": "Ali has QR 4 and 80 dh. He spends QR 1 and 90 dh. How much is left?",
+       "model_boxes": false,
+       "answer_line": "QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Subtract_money",
+        "title": "Subtract money (riyals and dirhams)",
+        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "slug": "g2-subtract-money-us-dollars-cents",
+        "week": "W19",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w22-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 18,
+        "gap": 4,
+        "lesson": "G2_Convert_pounds_and_pence"
+       },
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Convert to riyals and dirhams.",
+       "form_prompt": "Convert to riyals and dirhams. 718 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 18",
+       "accept": [
+        "7; 18",
+        "7, 18"
+       ],
+       "paper_answer": "QR 7 and 18 dh",
+       "answer_full": "QR 7 and 18 dh",
+       "points": 1,
+       "help": "Convert to riyals and dirhams.",
+       "read_aloud": "Convert to riyals and dirhams.",
+       "model_boxes": false,
+       "answer_line": "718 dh = QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Convert_pounds_and_pence",
+        "title": "Convert riyals and dirhams",
+        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "a.m. and p.m.; years, months and days"
     },
     "w23": {
      "name": "Week 12 quiz",
@@ -6082,8 +6096,8 @@
      "key": "quiz-g2-essential/w23-key.pdf",
      "html": "quiz-g2-essential/w23.html",
      "key_html": "quiz-g2-essential/w23-key.html",
-     "pages": 2,
-     "minutes": 8,
+     "pages": 1,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -6092,27 +6106,29 @@
        "slug": "g1-interpret-pictograms-1-1",
        "id": "G1_Interpret_pictograms_1_1",
        "title": "Interpret picture graphs (1-1)"
-      },
-      {
-       "slug": "g2-interpret-bar-charts",
-       "id": "G2_Interpret_bar_charts",
-       "title": "Interpret bar charts"
-      },
-      {
-       "slug": "g2-draw-bar-charts",
-       "id": "G2_Draw_bar_charts",
-       "title": "Draw bar charts"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g2-essential W23",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W23",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W23",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -6128,13 +6144,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W23 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g2-essential W23 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -6195,28 +6211,36 @@
       {
        "id": "quiz-g2-essential-w23-2",
        "n": 2,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 22,
+        "gap": 1,
+        "lesson": "G2_Use_am_and_pm"
+       },
        "ccss": [
-        "2.MD.D.10"
+        "2.MD.C.7"
        ],
-       "prompt": "Find how many more points Saad got than Talal.",
-       "form_prompt": "Find how many more points Saad got than Talal. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "School starts in the morning. Write a.m. or p.m.",
+       "form_prompt": "School starts in the morning. Write a.m. or p.m. 7:30 ___",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "70; 40; 30",
+       "answer": "a.m.",
        "accept": [
-        "70; 40; 30",
-        "70, 40, 30"
+        "a.m.",
+        "a.m",
+        "am",
+        "AM",
+        "7:30 a.m.",
+        "7:30 am"
        ],
-       "paper_answer": "70 − 40 = 30 more",
-       "answer_full": "70 − 40 = 30 more",
+       "paper_answer": "a.m",
+       "answer_full": "a.m.",
        "points": 1,
-       "help": "Find how many more points Saad got than Talal. What numbers are missing in the number sentence?",
-       "read_aloud": "Find how many more points Saad got than Talal. What numbers are missing in the number sentence?",
+       "help": "School starts in the morning. Write a.m. or p.m.",
+       "read_aloud": "School starts in the morning. Write a.m. or p.m.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "7:30 ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6225,16 +6249,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Interpret_bar_charts",
-        "title": "Interpret bar charts",
-        "url": "/lessons/g2-interpret-bar-charts/",
-        "slug": "g2-interpret-bar-charts",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "C6"
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "slug": "g2-use-am-and-pm",
+        "week": "W22",
+        "problem": "You Do 3",
+        "helper": "dclock"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6244,117 +6268,6 @@
       {
        "id": "quiz-g2-essential-w23-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.MD.D.10"
-       ],
-       "prompt": "Laith drew the graph. Circle the wrong bar.",
-       "form_prompt": "Laith drew the graph. Circle the wrong bar.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Car",
-        "Walk",
-        "Bus"
-       ],
-       "answer": "Walk",
-       "accept": [
-        "Walk",
-        "walk"
-       ],
-       "paper_answer": "Walk",
-       "answer_full": "Walk (it shows 5, the table says 3)",
-       "points": 1,
-       "help": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
-       "read_aloud": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
-       "model_boxes": false,
-       "answer_line": "Car Walk Bus",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w23.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Draw_bar_charts",
-        "title": "Draw bar charts",
-        "url": "/lessons/g2-draw-bar-charts/",
-        "slug": "g2-draw-bar-charts",
-        "week": "W23",
-        "problem": "You Do 6",
-        "helper": "side_by_side"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w23-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 21,
-        "gap": 2,
-        "lesson": "G2_Read_time_on_a_digital_clock"
-       },
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "Write the time on the digital clock.",
-       "form_prompt": "Write the time on the digital clock.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "10:30",
-       "accept": [
-        "10:30",
-        "10; 30",
-        "10, 30",
-        "10.30",
-        "10 30"
-       ],
-       "paper_answer": "10:30",
-       "answer_full": "10:30",
-       "points": 1,
-       "help": "Write the time on the digital clock.",
-       "read_aloud": "Write the time on the digital clock.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w23.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Read_time_on_a_digital_clock",
-        "title": "Read time on a digital clock",
-        "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "slug": "g2-read-time-on-a-digital-clock",
-        "week": "W21",
-        "problem": "You Do 5",
-        "helper": "clock"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "50": "30"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w23-5",
-       "n": 5,
        "section": "review",
        "review_of": {
         "week": 19,
@@ -6405,28 +6318,33 @@
        }
       }
      ],
-     "topic": "Read and draw picture graphs and bar charts"
+     "topic": "Read picture graphs"
     },
-    "w24": {
-     "name": "Week 1 quiz",
-     "week": 24,
-     "unit_week": 1,
-     "block": "Geometry",
-     "subtitle": "Fractions",
-     "paper": "quiz-g2-essential/w24.pdf",
-     "key": "quiz-g2-essential/w24-key.pdf",
-     "html": "quiz-g2-essential/w24.html",
-     "key_html": "quiz-g2-essential/w24-key.html",
+    "w25": {
+     "name": "Week 13 quiz",
+     "week": 25,
+     "unit_week": 13,
+     "block": "Measurement & Data",
+     "subtitle": "Statistics and data",
+     "paper": "quiz-g2-essential/w25.pdf",
+     "key": "quiz-g2-essential/w25-key.pdf",
+     "html": "quiz-g2-essential/w25.html",
+     "key_html": "quiz-g2-essential/w25-key.html",
      "pages": 2,
-     "minutes": 4,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-       "id": "G2_Partition_rectangle_rows_columns_squares",
-       "title": "Partition a rectangle into rows and columns of squares"
+       "slug": "g2-interpret-bar-charts",
+       "id": "G2_Interpret_bar_charts",
+       "title": "Interpret bar charts"
+      },
+      {
+       "slug": "g2-draw-bar-charts",
+       "id": "G2_Draw_bar_charts",
+       "title": "Draw bar charts"
       }
      ],
      "gate": {
@@ -6435,37 +6353,339 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W24",
+        "where": "quiz-g2-essential W25",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W25",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W25 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W25 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W25 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W25 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w25-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more points Saad got than Talal.",
+       "form_prompt": "Find how many more points Saad got than Talal. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
+       "accept": [
+        "70; 40; 30",
+        "70, 40, 30"
+       ],
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
+       "points": 1,
+       "help": "Find how many more points Saad got than Talal. What numbers are missing in the number sentence?",
+       "read_aloud": "Find how many more points Saad got than Talal. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w25.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "slug": "g2-interpret-bar-charts",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "C6"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w25-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Laith drew the graph. Circle the wrong bar.",
+       "form_prompt": "Laith drew the graph. Circle the wrong bar.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Car",
+        "Walk",
+        "Bus"
+       ],
+       "answer": "Walk",
+       "accept": [
+        "Walk",
+        "walk"
+       ],
+       "paper_answer": "Walk",
+       "answer_full": "Walk (it shows 5, the table says 3)",
+       "points": 1,
+       "help": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
+       "read_aloud": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
+       "model_boxes": false,
+       "answer_line": "Car Walk Bus",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w25.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "slug": "g2-draw-bar-charts",
+        "week": "W25",
+        "problem": "You Do 6",
+        "helper": "side_by_side"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w25-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 23,
+        "gap": 2,
+        "lesson": "G1_Interpret_pictograms_1_1"
+       },
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Tariq says: “4 more children chose yellow than green.” Is Tariq right? Explain why.",
+       "form_prompt": "Tariq says: “4 more children chose yellow than green.” Is Tariq right? Type Yes or No: (a) ___ 6 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "No; 5",
+       "accept": [
+        "No; 5",
+        "no; 5",
+        "No, 5",
+        "no, 5"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 6 − 1 = 5 more.",
+       "points": 1,
+       "help": "Tariq says: “4 more children chose yellow than green.” Is Tariq right? Explain why. What is 6 minus 1?",
+       "read_aloud": "Tariq says: “4 more children chose yellow than green.” Is Tariq right? Explain why. What is 6 minus 1?",
+       "model_boxes": false,
+       "answer_line": "Yes No 6 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w25.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret picture graphs (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "slug": "g1-interpret-pictograms-1-1",
+        "week": "W23",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w25-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 21,
+        "gap": 4,
+        "lesson": "G2_Read_time_on_a_digital_clock"
+       },
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10:30",
+       "accept": [
+        "10:30",
+        "10; 30",
+        "10, 30",
+        "10.30",
+        "10 30"
+       ],
+       "paper_answer": "10:30",
+       "answer_full": "10:30",
+       "points": 1,
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w25.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
+        "week": "W21",
+        "problem": "You Do 5",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "50": "30"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Draw and read bar graphs"
+    },
+    "w27": {
+     "name": "Week 1 quiz",
+     "week": 27,
+     "unit_week": 1,
+     "block": "Geometry",
+     "subtitle": "Fractions",
+     "paper": "quiz-g2-essential/w27.pdf",
+     "key": "quiz-g2-essential/w27-key.pdf",
+     "html": "quiz-g2-essential/w27.html",
+     "key_html": "quiz-g2-essential/w27-key.html",
+     "pages": 2,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g1-recognise-a-third",
+       "title": "Recognize a third",
+       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
+      }
+     ],
+     "lessons": [
+      {
+       "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+       "id": "G2_Partition_rectangle_rows_columns_squares",
+       "title": "Partition a rectangle into rows and columns of squares"
+      },
+      {
+       "slug": "g1-recognise-a-third",
+       "id": "G1_Recognise_a_third",
+       "title": "Recognize a third"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W27",
         "rule": "count",
         "msg": "only 3 questions"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W24",
+        "where": "quiz-g2-essential W27",
         "rule": "balance",
         "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W24",
+        "where": "quiz-g2-essential W27",
         "rule": "count",
         "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W24 1",
+        "where": "quiz-g2-essential W27 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W24 2",
+        "where": "quiz-g2-essential W27 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W24 3",
+        "where": "quiz-g2-essential W27 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W27 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -6475,7 +6695,7 @@
      },
      "items": [
       {
-       "id": "quiz-g2-essential-w24-1",
+       "id": "quiz-g2-essential-w27-1",
        "n": 1,
        "section": "week",
        "review_of": null,
@@ -6503,7 +6723,7 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w24.html",
+        "html": "quiz-g2-essential/w27.html",
         "cell": "youdo-0"
        },
        "source_lesson": {
@@ -6511,7 +6731,7 @@
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
         "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-        "week": "W24",
+        "week": "W27",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -6524,275 +6744,57 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w24-2",
+       "id": "quiz-g2-essential-w27-2",
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 21,
-        "gap": 3,
-        "lesson": "G2_Years_months_and_days"
+        "week": 25,
+        "gap": 2,
+        "lesson": "G2_Interpret_bar_charts"
        },
        "ccss": [
-        "2.MD.C.7"
+        "2.MD.D.10"
        ],
-       "prompt": "Circle the days in February in a leap year.",
-       "form_prompt": "Circle the days in February in a leap year.",
+       "prompt": "Circle the pet with the fewest children.",
+       "form_prompt": "Circle the pet with the fewest children.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 28",
-        "b) 29",
-        "c) 30",
-        "d) 31"
+        "a) cat",
+        "b) fish",
+        "c) bird"
        ],
-       "answer": "b) 29",
+       "answer": "c) bird",
        "accept": [
-        "b) 29",
-        "b",
-        "29"
+        "c) bird",
+        "c",
+        "bird"
        ],
-       "paper_answer": "b) 29",
-       "answer_full": "b) 29",
+       "paper_answer": "c) bird",
+       "answer_full": "c) bird (2)",
        "points": 1,
-       "help": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
-       "read_aloud": "Circle the days in February in a leap year. Is it a) 28, b) 29, c) 30 or d) 31?",
+       "help": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
+       "read_aloud": "Circle the pet with the fewest children. Is it a) cat, b) fish or c) bird?",
        "model_boxes": false,
-       "answer_line": "a) 28 b) 29 c) 30 d) 31",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Years_months_and_days",
-        "title": "Years, months and days",
-        "url": "/lessons/g2-years-months-and-days/",
-        "slug": "g2-years-months-and-days",
-        "week": "W21",
-        "problem": "You Do 6",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w24-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 20,
-        "gap": 4,
-        "lesson": "G2_Tell_the_time_to_5_minutes"
-       },
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "What time is it?",
-       "form_prompt": "What time is it? (a) ___ minutes past (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 11",
-       "accept": [
-        "5; 11",
-        "5, 11"
-       ],
-       "paper_answer": "5 minutes past 11",
-       "answer_full": "5 minutes past 11",
-       "points": 1,
-       "help": "What time is it?",
-       "read_aloud": "What time is it?",
-       "model_boxes": false,
-       "answer_line": "___ minutes past ___",
+       "answer_line": "a) cat b) fish c) bird",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w24.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Tell_the_time_to_5_minutes",
-        "title": "Tell the time to 5 minutes",
-        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "slug": "g2-tell-the-time-to-5-minutes",
-        "week": "W20",
-        "problem": "You Do 2",
-        "helper": "clk"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Rows and columns in a rectangle"
-    },
-    "w25": {
-     "name": "Week 2 quiz",
-     "week": 25,
-     "unit_week": 2,
-     "block": "Geometry",
-     "subtitle": "Fractions",
-     "paper": "quiz-g2-essential/w25.pdf",
-     "key": "quiz-g2-essential/w25-key.pdf",
-     "html": "quiz-g2-essential/w25.html",
-     "key_html": "quiz-g2-essential/w25-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g2-understand-the-whole",
-       "id": "G2_Understand_the_whole",
-       "title": "Understand the whole"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W25",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W25",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W25",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W25 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W25 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W25 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-g2-essential-w25-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.G.A.3"
-       ],
-       "prompt": "Complete to make 1 whole.",
-       "form_prompt": "Complete to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1 and 1",
-       "answer_full": "1 and 1 (1 quarter; 1 half)",
-       "points": 1,
-       "help": "Complete to make 1 whole.",
-       "read_aloud": "Complete to make 1 whole.",
-       "model_boxes": false,
-       "answer_line": "3 quarters and ___ quarter make 1 whole. 1 half and ___ half make 1 whole.",
-       "scoring": "teacher",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "slug": "g2-understand-the-whole",
-        "week": "W25",
-        "problem": "You Do 4",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w25-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 24,
-        "gap": 1,
-        "lesson": "G2_Partition_rectangle_rows_columns_squares"
-       },
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12 squares",
-       "answer_full": "12 squares (4 + 4 + 4)",
-       "points": 1,
-       "help": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
-       "read_aloud": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
-       "model_boxes": false,
-       "answer_line": "___ squares",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w25.html",
+        "html": "quiz-g2-essential/w27.html",
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-        "week": "W24",
-        "problem": "You Do 4",
-        "helper": "rect_grid"
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "slug": "g2-interpret-bar-charts",
+        "week": "W25",
+        "problem": "You Do 2",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6800,12 +6802,12 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w25-3",
+       "id": "quiz-g2-essential-w27-3",
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 21,
-        "gap": 4,
+        "week": 22,
+        "gap": 5,
         "lesson": "G2_Years_months_and_days"
        },
        "ccss": [
@@ -6842,12 +6844,12 @@
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
         "slug": "g2-years-months-and-days",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 4",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6856,303 +6858,14 @@
        "multi": true
       }
      ],
-     "topic": "The whole in fractions"
-    },
-    "w26": {
-     "name": "Week 3 quiz",
-     "week": 26,
-     "unit_week": 3,
-     "block": "Geometry",
-     "subtitle": "Geometry",
-     "paper": "quiz-g2-essential/w26.pdf",
-     "key": "quiz-g2-essential/w26-key.pdf",
-     "html": "quiz-g2-essential/w26.html",
-     "key_html": "quiz-g2-essential/w26-key.html",
-     "pages": 2,
-     "minutes": 6,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g2-right-angles",
-       "title": "Right angles",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
-     "lessons": [
-      {
-       "slug": "g2-recognise-and-describe-2d-shapes",
-       "id": "G2_Recognise_and_describe_2D_shapes",
-       "title": "Recognize and describe 2D shapes"
-      },
-      {
-       "slug": "g2-recognise-and-describe-3d-shapes",
-       "id": "G2_Recognise_and_describe_3D_shapes",
-       "title": "Recognize and describe 3D shapes"
-      },
-      {
-       "slug": "g2-right-angles",
-       "id": "G2_Right_angles",
-       "title": "Right angles"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W26",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W26",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W26 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W26 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W26 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W26 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-g2-essential-w26-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.B.4"
-       ],
-       "prompt": "Is this shape a triangle? Circle.",
-       "form_prompt": "Is this shape a triangle? Circle.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. Straight.",
-       "points": 1,
-       "help": "Is this shape a triangle? Circle.",
-       "read_aloud": "Is this shape a triangle? Circle.",
-       "model_boxes": false,
-       "answer_line": "Yes No A triangle has 3 straight curved sides.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w26.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_2D_shapes",
-        "title": "Recognize and describe 2D shapes",
-        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "slug": "g2-recognise-and-describe-2d-shapes",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "pshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w26-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "cone",
-       "accept": [
-        "cone"
-       ],
-       "paper_answer": "cone",
-       "answer_full": "cone",
-       "points": 1,
-       "help": "Write the name of the shape.",
-       "read_aloud": "Write the name of the shape.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w26.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "slug": "g2-recognise-and-describe-3d-shapes",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w26-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 24,
-        "gap": 2,
-        "lesson": "G2_Partition_rectangle_rows_columns_squares"
-       },
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "prompt": "Are these same-size squares? Circle.",
-       "form_prompt": "Are these same-size squares? Circle.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
-       "points": 1,
-       "help": "Are these same-size squares? Circle.",
-       "read_aloud": "Are these same-size squares? Circle.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w26.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-        "week": "W24",
-        "problem": "You Do 5",
-        "helper": "rect_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w26-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 21,
-        "gap": 5,
-        "lesson": "G2_Read_time_on_a_digital_clock"
-       },
-       "ccss": [
-        "2.MD.C.7"
-       ],
-       "prompt": "Write the time on the digital clock.",
-       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "7; 10",
-       "accept": [
-        "7; 10",
-        "7, 10"
-       ],
-       "paper_answer": "7:10",
-       "answer_full": "7:10",
-       "points": 1,
-       "help": "Write the time on the digital clock.",
-       "read_aloud": "Write the time on the digital clock.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w26.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Read_time_on_a_digital_clock",
-        "title": "Read time on a digital clock",
-        "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "slug": "g2-read-time-on-a-digital-clock",
-        "week": "W21",
-        "problem": "You Do 1",
-        "helper": "clock"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "2D and 3D shapes"
+     "topic": "Rows and columns in a rectangle"
     },
     "w28": {
-     "name": "Week 4 quiz",
+     "name": "Week 2 quiz",
      "week": 28,
-     "unit_week": 4,
+     "unit_week": 2,
      "block": "Geometry",
-     "subtitle": "Multiplication and division",
+     "subtitle": "Fractions",
      "paper": "quiz-g2-essential/w28.pdf",
      "key": "quiz-g2-essential/w28-key.pdf",
      "html": "quiz-g2-essential/w28.html",
@@ -7164,14 +6877,14 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-multiplication-equal-groups",
-       "id": "G2_Multiplication_equal_groups",
-       "title": "Multiplication - equal groups"
+       "slug": "g2-understand-the-whole",
+       "id": "G2_Understand_the_whole",
+       "title": "Understand the whole"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -7205,13 +6918,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-essential W28 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-essential W28 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -7220,40 +6939,36 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.OA.C.4"
+        "2.G.A.3"
        ],
-       "prompt": "Match the words to the pictures.",
-       "form_prompt": "Match the words to the pictures. Type top, middle or bottom for each one. 3 equal groups of 4: (a) ___ 3 equal groups of 3: (b) ___ 4 equal groups of 3: (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Complete to make 1 whole.",
+       "form_prompt": "Complete to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "middle; bottom; top",
+       "answer": "1",
        "accept": [
-        "middle; bottom; top",
-        "middle, bottom, top"
+        "1"
        ],
-       "paper_answer": "3 groups of 4: middle",
-       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
+       "paper_answer": "1 and 1",
+       "answer_full": "1 and 1 (1 quarter; 1 half)",
        "points": 1,
-       "help": "Match the words to the pictures.",
-       "read_aloud": "Match the words to the pictures.",
+       "help": "Complete to make 1 whole.",
+       "read_aloud": "Complete to make 1 whole.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "3 quarters and ___ quarter make 1 whole. 1 half and ___ half make 1 whole.",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w28.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G2_Multiplication_equal_groups",
-        "title": "Multiplication - equal groups",
-        "url": "/lessons/g2-multiplication-equal-groups/",
-        "slug": "g2-multiplication-equal-groups",
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "slug": "g2-understand-the-whole",
         "week": "W28",
-        "problem": "You Do 5",
-        "helper": "match"
+        "problem": "You Do 4",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7268,28 +6983,28 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 26,
-        "gap": 2,
-        "lesson": "G2_Recognise_and_describe_3D_shapes"
+        "week": 25,
+        "gap": 3,
+        "lesson": "G2_Interpret_bar_charts"
        },
        "ccss": [
-        "2.G.A.1"
+        "2.MD.D.10"
        ],
-       "prompt": "Complete the table.",
-       "form_prompt": "Complete the table. Rectangular prism: (a) ___ faces, (b) ___ edges, (c) ___ vertices. Square pyramid: (d) ___ faces, (e) ___ edges, (f) ___ vertices. Type the answers in order, with a ; between them.",
-       "form": "paper",
+       "prompt": "Find how many more children have a cat than a fish.",
+       "form_prompt": "Find how many more children have a cat than a fish. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 12; 8; 5; 8; 5",
+       "answer": "5; 3; 2",
        "accept": [
-        "6; 12; 8; 5; 8; 5",
-        "6, 12, 8, 5, 8, 5"
+        "5; 3; 2",
+        "5, 3, 2"
        ],
-       "paper_answer": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
-       "answer_full": "Rectangular prism 6, 12, 8. Square pyramid 5, 8, 5.",
+       "paper_answer": "5 − 3 = 2 more",
+       "answer_full": "5 − 3 = 2 more",
        "points": 1,
-       "help": "Complete the table.",
-       "read_aloud": "Complete the table.",
+       "help": "Find how many more children have a cat than a fish. What numbers are missing in the number sentence?",
+       "read_aloud": "Find how many more children have a cat than a fish. What numbers are missing in the number sentence?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7300,16 +7015,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "slug": "g2-recognise-and-describe-3d-shapes",
-        "week": "W26",
-        "problem": "You Do 5",
-        "helper": "dtable"
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "slug": "g2-interpret-bar-charts",
+        "week": "W25",
+        "problem": "You Do 3",
+        "helper": "C4"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7321,29 +7036,30 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 24,
-        "gap": 4,
-        "lesson": "G2_Partition_rectangle_rows_columns_squares"
+        "week": 21,
+        "gap": 7,
+        "lesson": "G2_Read_time_on_a_digital_clock"
        },
        "ccss": [
-        "2.G.A.2"
+        "2.MD.C.7"
        ],
-       "prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "7; 10",
        "accept": [
-        "12"
+        "7; 10",
+        "7, 10"
        ],
-       "paper_answer": "12 squares",
-       "answer_full": "12 squares (4 rows of 3)",
+       "paper_answer": "7:10",
+       "answer_full": "7:10",
        "points": 1,
-       "help": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
-       "read_aloud": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
        "model_boxes": false,
-       "answer_line": "___ squares",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7352,13 +7068,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-        "week": "W24",
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
+        "week": "W21",
         "problem": "You Do 6",
-        "helper": "rect_grid"
+        "helper": "clock"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7369,53 +7085,77 @@
        }
       }
      ],
-     "topic": "Equal groups"
+     "topic": "The whole in fractions"
     },
     "w29": {
-     "name": "Week 1 quiz",
+     "name": "Week 3 quiz",
      "week": 29,
-     "unit_week": 1,
-     "block": "Operations & Algebraic Thinking",
-     "subtitle": "Operations and algebraic thinking",
+     "unit_week": 3,
+     "block": "Geometry",
+     "subtitle": "Geometry",
      "paper": "quiz-g2-essential/w29.pdf",
      "key": "quiz-g2-essential/w29-key.pdf",
      "html": "quiz-g2-essential/w29.html",
      "key_html": "quiz-g2-essential/w29-key.html",
      "pages": 2,
-     "minutes": 8,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [],
+     "left_out": [
+      {
+       "slug": "g2-right-angles",
+       "title": "Right angles",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
      "lessons": [
       {
-       "slug": "g1-make-equal-groups",
-       "id": "G1_Make_equal_groups",
-       "title": "Make equal groups"
+       "slug": "g2-recognise-and-describe-2d-shapes",
+       "id": "G2_Recognise_and_describe_2D_shapes",
+       "title": "Recognize and describe 2D shapes"
       },
       {
-       "slug": "g1-add-equal-groups",
-       "id": "G1_Add_equal_groups",
-       "title": "Add equal groups"
+       "slug": "g2-recognise-and-describe-3d-shapes",
+       "id": "G2_Recognise_and_describe_3D_shapes",
+       "title": "Recognize and describe 3D shapes"
       },
       {
-       "slug": "k-make-arrays",
-       "id": "K_Make_arrays",
-       "title": "Make arrays"
+       "slug": "g2-right-angles",
+       "id": "G2_Right_angles",
+       "title": "Right angles"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g2-essential W29",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W29",
         "rule": "count",
-        "msg": "5 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W29 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
         "where": "quiz-g2-essential W29 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W29 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -7427,13 +7167,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W29 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g2-essential W29 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -7442,24 +7182,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.OA.C.4"
+        "K.G.B.4"
        ],
-       "prompt": "Draw 4 equal groups of 6.",
-       "form_prompt": "Draw 4 equal groups of 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Is this shape a triangle? Circle.",
+       "form_prompt": "Is this shape a triangle? Circle.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "Yes",
        "accept": [
-        "1"
+        "Yes",
+        "yes"
        ],
-       "paper_answer": "4 plates with 6 counters on each",
-       "answer_full": "4 plates with 6 counters on each",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. Straight.",
        "points": 1,
-       "help": "Draw 4 equal groups of 6.",
-       "read_aloud": "Draw 4 equal groups of 6.",
+       "help": "Is this shape a triangle? Circle.",
+       "read_aloud": "Is this shape a triangle? Circle.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No A triangle has 3 straight curved sides.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7468,20 +7209,17 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G1_Make_equal_groups",
-        "title": "Make equal groups",
-        "url": "/lessons/g1-make-equal-groups/",
-        "slug": "g1-make-equal-groups",
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "slug": "g2-recognise-and-describe-2d-shapes",
         "week": "W29",
-        "problem": "You Do 3",
-        "helper": "plates"
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "4",
-        "4": "6"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7493,25 +7231,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "2.OA.C.4"
+        "K.G.A.2"
        ],
-       "prompt": "Write the addition.",
-       "form_prompt": "Write the addition. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6; 6; 12",
+       "answer": "cone",
        "accept": [
-        "6; 6; 12",
-        "6, 6, 12"
+        "cone"
        ],
-       "paper_answer": "6 + 6 = 12",
-       "answer_full": "6 + 6 = 12",
+       "paper_answer": "cone",
+       "answer_full": "cone",
        "points": 1,
-       "help": "Write the addition. What numbers are missing in the number sentence?",
-       "read_aloud": "Write the addition. What numbers are missing in the number sentence?",
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7520,13 +7257,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G1_Add_equal_groups",
-        "title": "Add equal groups",
-        "url": "/lessons/g1-add-equal-groups/",
-        "slug": "g1-add-equal-groups",
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
         "week": "W29",
-        "problem": "You Do 2",
-        "helper": "grp"
+        "problem": "Exit ticket 2",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7539,114 +7276,10 @@
       {
        "id": "quiz-g2-essential-w29-3",
        "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "How many columns?",
-       "form_prompt": "How many columns? (a) ___ columns of (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 4",
-       "accept": [
-        "8; 4",
-        "8, 4"
-       ],
-       "paper_answer": "8 columns of 4",
-       "answer_full": "8 columns of 4",
-       "points": 1,
-       "help": "How many columns?",
-       "read_aloud": "How many columns?",
-       "model_boxes": false,
-       "answer_line": "___ columns of ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w29.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Make_arrays",
-        "title": "Make arrays",
-        "url": "/lessons/k-make-arrays/",
-        "slug": "k-make-arrays",
-        "week": "W29",
-        "problem": "You Do 5",
-        "helper": "objarr"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2": "4",
-        "6": "8"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w29-4",
-       "n": 4,
        "section": "review",
        "review_of": {
         "week": 28,
         "gap": 1,
-        "lesson": "G2_Multiplication_equal_groups"
-       },
-       "ccss": [
-        "2.OA.C.4"
-       ],
-       "prompt": "Circle 4 groups of 2 in the array.",
-       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "Circle each column of 2",
-       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
-       "points": 1,
-       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
-       "model_boxes": false,
-       "answer_line": "2 + 2 + 2 + 2 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w29.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Multiplication_equal_groups",
-        "title": "Multiplication - equal groups",
-        "url": "/lessons/g2-multiplication-equal-groups/",
-        "slug": "g2-multiplication-equal-groups",
-        "week": "W28",
-        "problem": "You Do 6",
-        "helper": "WR"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w29-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 25,
-        "gap": 4,
         "lesson": "G2_Understand_the_whole"
        },
        "ccss": [
@@ -7678,7 +7311,7 @@
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
         "slug": "g2-understand-the-whole",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 5",
         "helper": "Constant"
        },
@@ -7689,69 +7322,349 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-g2-essential-w29-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 25,
+        "gap": 4,
+        "lesson": "G2_Draw_bar_charts"
+       },
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "How many more chose Red than Blue?",
+       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "How many more chose Red than Blue?",
+       "read_aloud": "How many more chose Red than Blue?",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w29.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Draw_bar_charts",
+        "title": "Draw bar charts",
+        "url": "/lessons/g2-draw-bar-charts/",
+        "slug": "g2-draw-bar-charts",
+        "week": "W25",
+        "problem": "Exit ticket 2",
+        "helper": "bar_graph"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ],
-     "topic": "Equal groups and arrays"
+     "topic": "2D and 3D shapes"
     },
-    "w30": {
-     "name": "Week 2 quiz",
-     "week": 30,
-     "unit_week": 2,
-     "block": "Operations & Algebraic Thinking",
+    "w31": {
+     "name": "Week 4 quiz",
+     "week": 31,
+     "unit_week": 4,
+     "block": "Geometry",
      "subtitle": "Multiplication and division",
-     "paper": "quiz-g2-essential/w30.pdf",
-     "key": "quiz-g2-essential/w30-key.pdf",
-     "html": "quiz-g2-essential/w30.html",
-     "key_html": "quiz-g2-essential/w30-key.html",
-     "pages": 2,
+     "paper": "quiz-g2-essential/w31.pdf",
+     "key": "quiz-g2-essential/w31-key.pdf",
+     "html": "quiz-g2-essential/w31.html",
+     "key_html": "quiz-g2-essential/w31-key.html",
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g2-odd-and-even-numbers",
-       "id": "G2_Odd_and_even_numbers",
-       "title": "Odd and even numbers"
+       "slug": "g2-multiplication-equal-groups",
+       "id": "G2_Multiplication_equal_groups",
+       "title": "Multiplication - equal groups"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W30",
+        "where": "quiz-g2-essential W31",
         "rule": "count",
         "msg": "only 3 questions"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W30",
+        "where": "quiz-g2-essential W31",
         "rule": "balance",
         "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W30",
+        "where": "quiz-g2-essential W31",
         "rule": "count",
         "msg": "3 questions (aim 7)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W30 1",
+        "where": "quiz-g2-essential W31 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W30 2",
+        "where": "quiz-g2-essential W31 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W30 3",
+        "where": "quiz-g2-essential W31 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W31 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w31-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Match the words to the pictures.",
+       "form_prompt": "Match the words to the pictures. Type top, middle or bottom for each one. 3 equal groups of 4: (a) ___ 3 equal groups of 3: (b) ___ 4 equal groups of 3: (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle; bottom; top",
+       "accept": [
+        "middle; bottom; top",
+        "middle, bottom, top"
+       ],
+       "paper_answer": "3 groups of 4: middle",
+       "answer_full": "3 groups of 4: middle. 3 groups of 3: bottom. 4 groups of 3: top",
+       "points": 1,
+       "help": "Match the words to the pictures.",
+       "read_aloud": "Match the words to the pictures.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w31.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "slug": "g2-multiplication-equal-groups",
+        "week": "W31",
+        "problem": "You Do 5",
+        "helper": "match"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w31-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 29,
+        "gap": 2,
+        "lesson": "G2_Recognise_and_describe_2D_shapes"
+       },
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w31.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "slug": "g2-recognise-and-describe-2d-shapes",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w31-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 27,
+        "gap": 4,
+        "lesson": "G2_Partition_rectangle_rows_columns_squares"
+       },
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 squares",
+       "answer_full": "12 squares (4 + 4 + 4)",
+       "points": 1,
+       "help": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
+       "read_aloud": "1. Draw lines to make 3 rows and 4 columns. 2. Count the squares. How many squares?",
+       "model_boxes": false,
+       "answer_line": "___ squares",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w31.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "W27",
+        "problem": "You Do 4",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Equal groups"
+    },
+    "w32": {
+     "name": "Week 1 quiz",
+     "week": 32,
+     "unit_week": 1,
+     "block": "Operations & Algebraic Thinking",
+     "subtitle": "Multiplication and division",
+     "paper": "quiz-g2-essential/w32.pdf",
+     "key": "quiz-g2-essential/w32-key.pdf",
+     "html": "quiz-g2-essential/w32.html",
+     "key_html": "quiz-g2-essential/w32-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-make-equal-groups",
+       "id": "G1_Make_equal_groups",
+       "title": "Make equal groups"
+      },
+      {
+       "slug": "g1-add-equal-groups",
+       "id": "G1_Add_equal_groups",
+       "title": "Add equal groups"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W32",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W32",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W32 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W32 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W32 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -7761,8 +7674,328 @@
      },
      "items": [
       {
-       "id": "quiz-g2-essential-w30-1",
+       "id": "quiz-g2-essential-w32-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Draw 4 equal groups of 6.",
+       "form_prompt": "Draw 4 equal groups of 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4 plates with 6 counters on each",
+       "answer_full": "4 plates with 6 counters on each",
+       "points": 1,
+       "help": "Draw 4 equal groups of 6.",
+       "read_aloud": "Draw 4 equal groups of 6.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w32.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Make_equal_groups",
+        "title": "Make equal groups",
+        "url": "/lessons/g1-make-equal-groups/",
+        "slug": "g1-make-equal-groups",
+        "week": "W32",
+        "problem": "You Do 3",
+        "helper": "plates"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "4",
+        "4": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w32-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Write the addition.",
+       "form_prompt": "Write the addition. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 6; 12",
+       "accept": [
+        "6; 6; 12",
+        "6, 6, 12"
+       ],
+       "paper_answer": "6 + 6 = 12",
+       "answer_full": "6 + 6 = 12",
+       "points": 1,
+       "help": "Write the addition. What numbers are missing in the number sentence?",
+       "read_aloud": "Write the addition. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w32.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Add_equal_groups",
+        "title": "Add equal groups",
+        "url": "/lessons/g1-add-equal-groups/",
+        "slug": "g1-add-equal-groups",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "grp"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w32-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 29,
+        "gap": 3,
+        "lesson": "G2_Recognise_and_describe_3D_shapes"
+       },
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
+       "points": 1,
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w32.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w32-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 27,
+        "gap": 5,
+        "lesson": "G2_Partition_rectangle_rows_columns_squares"
+       },
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Are these same-size squares? Circle.",
+       "form_prompt": "Are these same-size squares? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
+       "points": 1,
+       "help": "Are these same-size squares? Circle.",
+       "read_aloud": "Are these same-size squares? Circle.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w32.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "W27",
+        "problem": "You Do 5",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Make and add equal groups"
+    },
+    "w33": {
+     "name": "Week 2 quiz",
+     "week": 33,
+     "unit_week": 2,
+     "block": "Operations & Algebraic Thinking",
+     "subtitle": "Multiplication and division",
+     "paper": "quiz-g2-essential/w33.pdf",
+     "key": "quiz-g2-essential/w33-key.pdf",
+     "html": "quiz-g2-essential/w33.html",
+     "key_html": "quiz-g2-essential/w33-key.html",
+     "pages": 1,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-make-arrays",
+       "id": "K_Make_arrays",
+       "title": "Make arrays"
+      },
+      {
+       "slug": "g2-odd-and-even-numbers",
+       "id": "G2_Odd_and_even_numbers",
+       "title": "Odd and even numbers"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W33",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W33",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W33 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W33 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w33-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "How many columns?",
+       "form_prompt": "How many columns? (a) ___ columns of (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 4",
+       "accept": [
+        "8; 4",
+        "8, 4"
+       ],
+       "paper_answer": "8 columns of 4",
+       "answer_full": "8 columns of 4",
+       "points": 1,
+       "help": "How many columns?",
+       "read_aloud": "How many columns?",
+       "model_boxes": false,
+       "answer_line": "___ columns of ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w33.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Make_arrays",
+        "title": "Make arrays",
+        "url": "/lessons/k-make-arrays/",
+        "slug": "k-make-arrays",
+        "week": "W33",
+        "problem": "You Do 5",
+        "helper": "objarr"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "4",
+        "6": "8"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w33-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -7805,7 +8038,7 @@
         "title": "Odd and even numbers",
         "url": "/lessons/g2-odd-and-even-numbers/",
         "slug": "g2-odd-and-even-numbers",
-        "week": "W30",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -7819,19 +8052,19 @@
        "multi": true
       },
       {
-       "id": "quiz-g2-essential-w30-2",
-       "n": 2,
+       "id": "quiz-g2-essential-w33-3",
+       "n": 3,
        "section": "review",
        "review_of": {
-        "week": 28,
-        "gap": 2,
-        "lesson": "G2_Multiplication_equal_groups"
+        "week": 32,
+        "gap": 1,
+        "lesson": "G1_Make_equal_groups"
        },
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Circle equal or not equal. Explain why.",
-       "form_prompt": "Circle equal or not equal. Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 2 equal groups of 6.",
+       "form_prompt": "Draw 2 equal groups of 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -7839,28 +8072,257 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A equal",
-       "answer_full": "A equal (5, 5, 5). B not equal (4, 5, 4): each group needs the same number",
+       "paper_answer": "2 plates with 6 counters on each",
+       "answer_full": "2 plates with 6 counters on each",
        "points": 1,
-       "help": "Circle equal or not equal. Explain why.",
-       "read_aloud": "Circle equal or not equal. Explain why.",
+       "help": "Draw 2 equal groups of 6.",
+       "read_aloud": "Draw 2 equal groups of 6.",
        "model_boxes": false,
-       "answer_line": "A: equal not equal B: equal not equal B is not equal because",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w30.html",
+        "html": "quiz-g2-essential/w33.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Make_equal_groups",
+        "title": "Make equal groups",
+        "url": "/lessons/g1-make-equal-groups/",
+        "slug": "g1-make-equal-groups",
+        "week": "W32",
+        "problem": "You Do 3",
+        "helper": "plates"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "2",
+        "4": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w33-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 27,
+        "gap": 6,
+        "lesson": "G2_Partition_rectangle_rows_columns_squares"
+       },
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 squares",
+       "answer_full": "12 squares (4 rows of 3)",
+       "points": 1,
+       "help": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "read_aloud": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "model_boxes": false,
+       "answer_line": "___ squares",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w33.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "W27",
+        "problem": "You Do 6",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Arrays; odd and even numbers"
+    },
+    "w34": {
+     "name": "Week 3 quiz",
+     "week": 34,
+     "unit_week": 3,
+     "block": "Operations & Algebraic Thinking",
+     "subtitle": "Operations and algebra",
+     "paper": "quiz-g2-essential/w34.pdf",
+     "key": "quiz-g2-essential/w34-key.pdf",
+     "html": "quiz-g2-essential/w34.html",
+     "key_html": "quiz-g2-essential/w34-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-solve-one-step-word-problems-using-bar-models",
+       "id": "G2_One_step_word_problems_bar_models",
+       "title": "Solve one-step word problems using bar models"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W34",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W34",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W34",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W34 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W34 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W34 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w34-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
+       "form_prompt": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first? ? + 15 = 51 ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "36",
+       "accept": [
+        "36"
+       ],
+       "paper_answer": "? + 15 = 51",
+       "answer_full": "? + 15 = 51 · ? = 36",
+       "points": 1,
+       "help": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
+       "read_aloud": "There were some apples. Mom bought 15 more. Now there are 51. How many apples were there at first?",
+       "model_boxes": false,
+       "answer_line": "? + 15 = 51 ? = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w34.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "slug": "g2-solve-one-step-word-problems-using-bar-models",
+        "week": "W34",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "25": "15",
+        "61": "51"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w34-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 32,
+        "gap": 2,
+        "lesson": "G1_Make_equal_groups"
+       },
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. There are (a) ___ equal groups of (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 2",
+       "accept": [
+        "5; 2",
+        "5, 2"
+       ],
+       "paper_answer": "5 equal groups of 2",
+       "answer_full": "5 equal groups of 2",
+       "points": 1,
+       "help": "Complete the sentence.",
+       "read_aloud": "Complete the sentence.",
+       "model_boxes": false,
+       "answer_line": "There are ___ equal groups of ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w34.html",
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G2_Multiplication_equal_groups",
-        "title": "Multiplication - equal groups",
-        "url": "/lessons/g2-multiplication-equal-groups/",
-        "slug": "g2-multiplication-equal-groups",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "ab"
+        "id": "G1_Make_equal_groups",
+        "title": "Make equal groups",
+        "url": "/lessons/g1-make-equal-groups/",
+        "slug": "g1-make-equal-groups",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": "plates"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7871,50 +8333,51 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w30-3",
+       "id": "quiz-g2-essential-w34-3",
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 25,
-        "gap": 5,
-        "lesson": "G2_Understand_the_whole"
+        "week": 31,
+        "gap": 3,
+        "lesson": "G2_Multiplication_equal_groups"
        },
        "ccss": [
-        "2.G.A.3"
+        "2.OA.C.4"
        ],
-       "prompt": "All the parts are shaded. Complete.",
-       "form_prompt": "All the parts are shaded. Complete. ___ thirds = 1 whole",
+       "prompt": "Put the 6 coins into 3 equal groups. Draw them.",
+       "form_prompt": "Put the 6 coins into 3 equal groups. Draw them. There are ___ coins in each group.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "3 thirds = 1 whole",
-       "answer_full": "3 thirds = 1 whole",
+       "paper_answer": "2 coins in each group",
+       "answer_full": "2 coins in each group",
        "points": 1,
-       "help": "All the parts are shaded. Complete.",
-       "read_aloud": "All the parts are shaded. Complete.",
+       "help": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
+       "read_aloud": "Put the 6 coins into 3 equal groups. Draw them. How many coins in each group?",
        "model_boxes": false,
-       "answer_line": "___ thirds = 1 whole",
+       "answer_line": "There are ___ coins in each group.",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w30.html",
+        "html": "quiz-g2-essential/w34.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "slug": "g2-understand-the-whole",
-        "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "BAR"
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "slug": "g2-multiplication-equal-groups",
+        "week": "W31",
+        "problem": "You Do 4",
+        "helper": "WR"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7922,29 +8385,24 @@
        }
       }
      ],
-     "topic": "Odd and even numbers"
+     "topic": "One-step word problems"
     },
-    "w31": {
-     "name": "Week 3 quiz",
-     "week": 31,
-     "unit_week": 3,
+    "w35": {
+     "name": "Week 4 quiz",
+     "week": 35,
+     "unit_week": 4,
      "block": "Operations & Algebraic Thinking",
      "subtitle": "Operations and algebra",
-     "paper": "quiz-g2-essential/w31.pdf",
-     "key": "quiz-g2-essential/w31-key.pdf",
-     "html": "quiz-g2-essential/w31.html",
-     "key_html": "quiz-g2-essential/w31-key.html",
+     "paper": "quiz-g2-essential/w35.pdf",
+     "key": "quiz-g2-essential/w35-key.pdf",
+     "html": "quiz-g2-essential/w35.html",
+     "key_html": "quiz-g2-essential/w35-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
-      {
-       "slug": "g2-solve-one-step-word-problems-using-bar-models",
-       "id": "G2_One_step_word_problems_bar_models",
-       "title": "Solve one-step word problems using bar models"
-      },
       {
        "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
        "id": "G2_Two_step_word_problems",
@@ -7953,48 +8411,333 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W31",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g2-essential W31",
+        "where": "quiz-g2-essential W35",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "only 3 questions"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W31 2",
+        "where": "quiz-g2-essential W35",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W35",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W35 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W31 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-g2-essential W35 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g2-essential W31 4",
+        "where": "quiz-g2-essential W35 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W35 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
-       "id": "quiz-g2-essential-w31-1",
+       "id": "quiz-g2-essential-w35-1",
        "n": 1,
        "section": "week",
        "review_of": null,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "35; 35; 25",
+       "accept": [
+        "35; 35; 25",
+        "35, 35, 25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "35 · 25",
+       "points": 1,
+       "help": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "read_aloud": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "model_boxes": false,
+       "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w35.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+        "week": "W35",
+        "problem": "You Do 1",
+        "helper": "steps2"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w35-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 34,
+        "gap": 1,
+        "lesson": "G2_One_step_word_problems_bar_models"
+       },
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
+       "form_prompt": "A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "55; 38; 17",
+       "accept": [
+        "55; 38; 17",
+        "55, 38, 17"
+       ],
+       "paper_answer": "17 cm",
+       "answer_full": "55 − 38 = ? · ? = 17 cm",
+       "points": 1,
+       "help": "A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
+       "read_aloud": "A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w35.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "slug": "g2-solve-one-step-word-problems-using-bar-models",
+        "week": "W34",
+        "problem": "You Do 6",
+        "helper": "cmp"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "28": "38",
+        "45": "55"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w35-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 31,
+        "gap": 4,
+        "lesson": "G2_Multiplication_equal_groups"
+       },
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "prompt": "Circle 4 groups of 2 in the array.",
+       "form_prompt": "Circle 4 groups of 2 in the array. 2 + 2 + 2 + 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "Circle each column of 2",
+       "answer_full": "Circle each column of 2. 2 + 2 + 2 + 2 = 8",
+       "points": 1,
+       "help": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "read_aloud": "Circle 4 groups of 2 in the array. What is 2 plus 2 plus 2 plus 2?",
+       "model_boxes": false,
+       "answer_line": "2 + 2 + 2 + 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g2-essential/w35.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Multiplication_equal_groups",
+        "title": "Multiplication - equal groups",
+        "url": "/lessons/g2-multiplication-equal-groups/",
+        "slug": "g2-multiplication-equal-groups",
+        "week": "W31",
+        "problem": "You Do 6",
+        "helper": "WR"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Two-step word problems"
+    },
+    "w36": {
+     "name": "Week 1 quiz",
+     "week": 36,
+     "unit_week": 1,
+     "block": "Enrichment lessons",
+     "subtitle": "Addition and subtraction",
+     "paper": "quiz-g2-essential/w36.pdf",
+     "key": "quiz-g2-essential/w36-key.pdf",
+     "html": "quiz-g2-essential/w36.html",
+     "key_html": "quiz-g2-essential/w36-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-make-connections",
+       "id": "G2_Make_connections",
+       "title": "Make connections"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W36",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W36",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W36",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W36 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W36 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g2-essential-w36-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.9"
+       ],
+       "prompt": "I know 6 + 4 = 10. Complete.",
+       "form_prompt": "I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "100; 1,000",
+       "accept": [
+        "100; 1,000",
+        "100; 1000",
+        "100, 1,000"
+       ],
+       "paper_answer": "1,000",
+       "answer_full": "100. 1,000.",
+       "points": 1,
+       "help": "I know 6 + 4 = 10. Complete. What is 60 plus 40? What is 600 plus 400?",
+       "read_aloud": "I know 6 + 4 = 10. Complete. What is 60 plus 40? What is 600 plus 400?",
+       "model_boxes": false,
+       "answer_line": "60 + 40 = ___ 600 + 400 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Make_connections",
+        "title": "Make connections",
+        "url": "/lessons/g2-make-connections/",
+        "slug": "g2-make-connections",
+        "week": "W36",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g2-essential-w36-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 34,
+        "gap": 2,
+        "lesson": "G2_One_step_word_problems_bar_models"
+       },
        "ccss": [
         "2.OA.A.1"
        ],
@@ -8018,15 +8761,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w31.html",
-        "cell": "youdo-0"
+        "html": "quiz-g2-essential/w36.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
         "slug": "g2-solve-one-step-word-problems-using-bar-models",
-        "week": "W31",
+        "week": "W34",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -8043,150 +8786,49 @@
        }
       },
       {
-       "id": "quiz-g2-essential-w31-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.OA.A.1"
-       ],
-       "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Answer: (i) ___ books Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "53",
-       "accept": [
-        "53"
-       ],
-       "paper_answer": "53",
-       "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
-       "points": 1,
-       "help": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "read_aloud": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "model_boxes": false,
-       "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___ Answer: ___ books",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G2_Two_step_word_problems",
-        "title": "Solve two-step word problems identifying both operations",
-        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
-        "week": "W31",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w31-3",
+       "id": "quiz-g2-essential-w36-3",
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 29,
-        "gap": 2,
-        "lesson": "G1_Add_equal_groups"
+        "week": 32,
+        "gap": 4,
+        "lesson": "G1_Make_equal_groups"
        },
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Circle the addition that matches the picture.",
-       "form_prompt": "Circle the addition that matches the picture.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "4 + 4 + 4",
-        "3 + 3 + 3",
-        "3 + 4",
-        "4 + 4"
-       ],
-       "answer": "4 + 4 + 4",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. There are (a) ___ equal groups of (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5",
        "accept": [
-        "4 + 4 + 4"
+        "2; 5",
+        "2, 5"
        ],
-       "paper_answer": "4 + 4 + 4",
-       "answer_full": "4 + 4 + 4",
+       "paper_answer": "2 equal groups of 5",
+       "answer_full": "2 equal groups of 5",
        "points": 1,
-       "help": "Circle the addition that matches the picture. Is it 4 + 4 + 4, 3 + 3 + 3, 3 + 4 or 4 + 4?",
-       "read_aloud": "Circle the addition that matches the picture. Is it 4 + 4 + 4, 3 + 3 + 3, 3 + 4 or 4 + 4?",
+       "help": "Complete the sentence.",
+       "read_aloud": "Complete the sentence.",
        "model_boxes": false,
-       "answer_line": "4 + 4 + 4 3 + 3 + 3 3 + 4 4 + 4",
+       "answer_line": "There are ___ equal groups of ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g2-essential/w31.html",
+        "html": "quiz-g2-essential/w36.html",
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Add_equal_groups",
-        "title": "Add equal groups",
-        "url": "/lessons/g1-add-equal-groups/",
-        "slug": "g1-add-equal-groups",
-        "week": "W29",
-        "problem": "You Do 4",
-        "helper": "grp"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g2-essential-w31-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 26,
-        "gap": 5,
-        "lesson": "G2_Recognise_and_describe_3D_shapes"
-       },
-       "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "sphere",
-       "accept": [
-        "sphere"
-       ],
-       "paper_answer": "sphere",
-       "answer_full": "sphere",
-       "points": 1,
-       "help": "Write the name of the shape.",
-       "read_aloud": "Write the name of the shape.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g2-essential/w31.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "slug": "g2-recognise-and-describe-3d-shapes",
-        "week": "W26",
+        "id": "G1_Make_equal_groups",
+        "title": "Make equal groups",
+        "url": "/lessons/g1-make-equal-groups/",
+        "slug": "g1-make-equal-groups",
+        "week": "W32",
         "problem": "You Do 1",
-        "helper": "solid"
+        "helper": "ring_rows"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -8197,7 +8839,7 @@
        }
       }
      ],
-     "topic": "One-step and two-step word problems"
+     "topic": "Make connections"
     }
    }
   }

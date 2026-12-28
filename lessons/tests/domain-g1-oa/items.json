@@ -31,7 +31,7 @@
     {
      "id": "G1_Bonds_to_10",
      "title": "Bonds to 10",
-     "week": "W19",
+     "week": "W05",
      "codes": [
       "1.OA.C.6",
       "K.OA.A.4"
@@ -46,7 +46,7 @@
     {
      "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
      "title": "Fact families - addition and subtraction bonds within 20",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "1.OA.B.3",
       "1.OA.B.4",
@@ -62,7 +62,7 @@
     {
      "id": "G1_Related_facts",
      "title": "Related facts",
-     "week": "W20",
+     "week": "W24",
      "codes": [
       "1.OA.B.3",
       "1.OA.B.4"
@@ -76,7 +76,7 @@
     {
      "id": "G1_Add_and_subtract_1s",
      "title": "Add and subtract 1s",
-     "week": "W20",
+     "week": "W25",
      "codes": [
       "1.OA.C.5",
       "1.OA.C.6"
@@ -91,7 +91,7 @@
     {
      "id": "K_Add_by_counting_on_within_20",
      "title": "Add by counting on within 10",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -106,7 +106,7 @@
     {
      "id": "K_Subtraction_counting_back",
      "title": "Subtraction - counting back",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
@@ -120,7 +120,7 @@
     {
      "id": "G1_Add_by_making_10",
      "title": "Add by making 10",
-     "week": "W21",
+     "week": "W05",
      "codes": [
       "1.OA.B.3",
       "1.OA.C.6"
@@ -135,7 +135,7 @@
     {
      "id": "G1_Add_three_1digit_numbers",
      "title": "Add three 1-digit numbers",
-     "week": "W22",
+     "week": "W25",
      "codes": [
       "1.OA.A.2"
      ],
@@ -148,7 +148,7 @@
     {
      "id": "G1_Subtract_across_10",
      "title": "Subtract across 10",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "1.OA.C.6"
      ],
@@ -162,7 +162,7 @@
     {
      "id": "G1_Compare_number_sentences",
      "title": "Compare number sentences",
-     "week": "W22",
+     "week": "W30",
      "codes": [
       "1.OA.D.7"
      ],
@@ -176,7 +176,7 @@
     {
      "id": "G1_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W23",
+     "week": "W31",
      "codes": [
       "1.OA.D.8"
      ],
@@ -190,7 +190,7 @@
     {
      "id": "G1_Word_problems_within_20_bar_models",
      "title": "Solve one-step word problems within 20 using bar models",
-     "week": "W23",
+     "week": "W33",
      "codes": [
       "1.OA.A.1"
      ],
@@ -344,7 +344,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "PW",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -399,7 +399,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -455,7 +455,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "",
         "slug": "g1-add-and-subtract-1s"
@@ -511,7 +511,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "b10t",
         "slug": "g1-add-and-subtract-1s"
@@ -561,7 +561,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W21",
+        "week": "W25",
         "problem": "You Do 6",
         "helper": "",
         "slug": "k-add-by-counting-on-within-20"
@@ -616,7 +616,7 @@
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
         "url": "/lessons/g1-add-by-making-10/",
-        "week": "W21",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "frames_start",
         "slug": "g1-add-by-making-10"
@@ -666,7 +666,7 @@
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
+        "week": "W25",
         "problem": "New question",
         "helper": "dots3",
         "slug": "g1-add-three-1-digit-numbers"
@@ -716,7 +716,7 @@
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g1-add-three-1-digit-numbers"
@@ -765,7 +765,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "two_bars",
         "slug": "g1-compare-number-sentences"
@@ -819,7 +819,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g1-compare-number-sentences"
@@ -873,7 +873,7 @@
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/g1-missing-number-problems/",
-        "week": "W23",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "frames",
         "slug": "g1-missing-number-problems"
@@ -923,7 +923,7 @@
         "id": "G1_Word_problems_how_many_more_how_many_fewer",
         "title": "Word problems: how many more, how many fewer",
         "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
-        "week": "W23",
+        "week": "W33",
         "problem": "New question",
         "helper": "",
         "slug": "g1-word-problems-how-many-more-how-many-fewer"
@@ -973,7 +973,7 @@
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
         "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W23",
+        "week": "W33",
         "problem": "New question",
         "helper": "bm",
         "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
@@ -994,7 +994,7 @@
        ]
       }
      ],
-     "week": "W25"
+     "week": "W35"
     },
     "post": {
      "name": "Version B",
@@ -1035,7 +1035,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "PW",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -1090,7 +1090,7 @@
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
@@ -1146,7 +1146,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 3",
         "helper": "",
         "slug": "g1-add-and-subtract-1s"
@@ -1201,7 +1201,7 @@
         "id": "G1_Add_and_subtract_1s",
         "title": "Add and subtract 1s",
         "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W20",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "b10t",
         "slug": "g1-add-and-subtract-1s"
@@ -1251,7 +1251,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W21",
+        "week": "W25",
         "problem": "You Do 6",
         "helper": "",
         "slug": "k-add-by-counting-on-within-20"
@@ -1307,7 +1307,7 @@
         "id": "G1_Add_by_making_10",
         "title": "Add by making 10",
         "url": "/lessons/g1-add-by-making-10/",
-        "week": "W21",
+        "week": "W05",
         "problem": "You Do 2",
         "helper": "frames_start",
         "slug": "g1-add-by-making-10"
@@ -1357,7 +1357,7 @@
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
+        "week": "W25",
         "problem": "New question",
         "helper": "dots3",
         "slug": "g1-add-three-1-digit-numbers"
@@ -1407,7 +1407,7 @@
         "id": "G1_Add_three_1digit_numbers",
         "title": "Add three 1-digit numbers",
         "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W22",
+        "week": "W25",
         "problem": "You Do 5",
         "helper": "tf_row",
         "slug": "g1-add-three-1-digit-numbers"
@@ -1456,7 +1456,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "two_bars",
         "slug": "g1-compare-number-sentences"
@@ -1510,7 +1510,7 @@
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W22",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "",
         "slug": "g1-compare-number-sentences"
@@ -1564,7 +1564,7 @@
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/g1-missing-number-problems/",
-        "week": "W23",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": "",
         "slug": "g1-missing-number-problems"
@@ -1614,7 +1614,7 @@
         "id": "G1_Word_problems_how_many_more_how_many_fewer",
         "title": "Word problems: how many more, how many fewer",
         "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
-        "week": "W23",
+        "week": "W33",
         "problem": "New question",
         "helper": "",
         "slug": "g1-word-problems-how-many-more-how-many-fewer"
@@ -1664,7 +1664,7 @@
         "id": "G1_Word_problems_within_20_bar_models",
         "title": "Solve one-step word problems within 20 using bar models",
         "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W23",
+        "week": "W33",
         "problem": "New question",
         "helper": "bm",
         "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models"
@@ -1685,7 +1685,7 @@
        ]
       }
      ],
-     "week": "W25"
+     "week": "W35"
     }
    }
   }
@@ -1696,11 +1696,11 @@
  "blocks": [
   {
    "id": "1",
-   "weeks": "W19-W25"
+   "weeks": "W23-W35"
   }
  ],
- "pre_week": "W19",
- "post_week": "W25",
+ "pre_week": "W23",
+ "post_week": "W35",
  "standards_taught": [
   "1.OA.A.1",
   "1.OA.A.2",

@@ -31,7 +31,7 @@
     {
      "id": "K_Introduce_parts_and_wholes",
      "title": "Introduce parts and wholes",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
@@ -44,7 +44,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
@@ -58,7 +58,7 @@
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W21",
+     "week": "W26",
      "codes": [
       "K.OA.A.3"
      ],
@@ -72,7 +72,7 @@
     {
      "id": "K_Fact_families_addition_facts",
      "title": "Fact families - addition facts",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.1",
       "K.OA.A.3",
@@ -88,7 +88,7 @@
     {
      "id": "K_Number_bonds_within_10",
      "title": "Number bonds within 10",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.3"
      ],
@@ -102,7 +102,7 @@
     {
      "id": "K_Systematic_number_bonds_within_10",
      "title": "Systematic number bonds within 10",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.3"
      ],
@@ -116,7 +116,7 @@
     {
      "id": "K_Number_bonds_to_10",
      "title": "Number bonds to 10",
-     "week": "W22",
+     "week": "W27",
      "codes": [
       "K.OA.A.4"
      ],
@@ -130,7 +130,7 @@
     {
      "id": "K_Addition_add_together",
      "title": "Addition - add together",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.1"
      ],
@@ -144,7 +144,7 @@
     {
      "id": "K_Addition_add_more",
      "title": "Addition - add more",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.2"
      ],
@@ -158,7 +158,7 @@
     {
      "id": "K_Addition_problems",
      "title": "Addition problems",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.2"
      ],
@@ -172,7 +172,7 @@
     {
      "id": "K_Find_a_part",
      "title": "Find a part",
-     "week": "W24",
+     "week": "W29",
      "codes": [
       "K.OA.A.3"
      ],
@@ -186,7 +186,7 @@
     {
      "id": "K_Fact_families_the_eight_facts",
      "title": "Fact families - the eight facts",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "K.OA.A.1",
       "1.OA.B.3",
@@ -202,7 +202,7 @@
     {
      "id": "K_Subtraction_find_a_part",
      "title": "Subtraction - find a part",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "K.OA.A.1"
      ],
@@ -216,7 +216,7 @@
     {
      "id": "K_Subtraction_take_away_cross_out",
      "title": "Subtraction - take away cross out (How many left)",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "K.OA.A.1"
      ],
@@ -230,7 +230,7 @@
     {
      "id": "K_Subtraction_take_away_How_many_left",
      "title": "Subtraction - take away (How many left)",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.2"
      ],
@@ -243,7 +243,7 @@
     {
      "id": "K_Subtraction_on_a_number_line",
      "title": "Subtraction on a number line",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.1"
      ],
@@ -256,7 +256,7 @@
     {
      "id": "K_Add_or_subtract_1_or_2",
      "title": "Add or subtract 1 or 2",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.5"
      ],
@@ -270,7 +270,7 @@
     {
      "id": "K_Add_subtract_within_5_column",
      "title": "Add and subtract within 5 written vertically (column form)",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "K.OA.A.5"
      ],
@@ -284,7 +284,7 @@
     {
      "id": "K_Add_by_counting_on_within_20",
      "title": "Add by counting on within 10",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -299,7 +299,7 @@
     {
      "id": "K_Doubles",
      "title": "Doubles",
-     "week": "W27",
+     "week": "W33",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -313,7 +313,7 @@
     {
      "id": "K_Subtraction_counting_back",
      "title": "Subtraction - counting back",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
@@ -328,7 +328,7 @@
     {
      "id": "K_Subtraction_finding_the_difference",
      "title": "Subtraction - finding the difference",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
@@ -342,7 +342,7 @@
     {
      "id": "K_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "K.OA.A.1",
       "1.OA.D.8"
@@ -355,7 +355,7 @@
     {
      "id": "K_Make_doubles",
      "title": "Make doubles",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -504,7 +504,7 @@
         "id": "K_Systematic_number_bonds_within_10",
         "title": "Systematic number bonds within 10",
         "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "crow",
         "slug": "k-systematic-number-bonds-within-10"
@@ -556,7 +556,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W22",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pw",
         "slug": "k-number-bonds-to-10"
@@ -609,7 +609,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W22",
+        "week": "W27",
         "problem": "You Do 4",
         "helper": "bar10",
         "slug": "k-number-bonds-to-10"
@@ -662,7 +662,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs",
         "slug": "k-addition-add-more"
@@ -720,7 +720,7 @@
         "id": "K_Addition_problems",
         "title": "Addition problems",
         "url": "/lessons/k-addition-problems/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "story",
         "slug": "k-addition-problems"
@@ -774,7 +774,7 @@
         "id": "K_Find_a_part",
         "title": "Find a part",
         "url": "/lessons/k-find-a-part/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "pw_side",
         "slug": "k-find-a-part"
@@ -828,7 +828,7 @@
         "id": "K_Subtraction_find_a_part",
         "title": "Subtraction - find a part",
         "url": "/lessons/k-subtraction-find-a-part/",
-        "week": "W25",
+        "week": "W29",
         "problem": "You Do 4",
         "helper": "pw_small",
         "slug": "k-subtraction-find-a-part"
@@ -881,7 +881,7 @@
         "id": "K_Subtraction_take_away_cross_out",
         "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "week": "W25",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "take_row",
         "slug": "k-subtraction-take-away-cross-out-how-many-left"
@@ -934,7 +934,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "nlj",
         "slug": "k-add-or-subtract-1-or-2"
@@ -987,7 +987,7 @@
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 5",
         "helper": "col",
         "slug": "k-add-and-subtract-within-5-written-vertically-column-form"
@@ -1009,7 +1009,7 @@
        ]
       }
      ],
-     "week": "W30"
+     "week": "W35"
     },
     "post": {
      "name": "Version B",
@@ -1052,7 +1052,7 @@
         "id": "K_Systematic_number_bonds_within_10",
         "title": "Systematic number bonds within 10",
         "url": "/lessons/k-systematic-number-bonds-within-10/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "crow",
         "slug": "k-systematic-number-bonds-within-10"
@@ -1104,7 +1104,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W22",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pw",
         "slug": "k-number-bonds-to-10"
@@ -1157,7 +1157,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W22",
+        "week": "W27",
         "problem": "You Do 4",
         "helper": "bar10",
         "slug": "k-number-bonds-to-10"
@@ -1210,7 +1210,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs",
         "slug": "k-addition-add-more"
@@ -1269,7 +1269,7 @@
         "id": "K_Addition_problems",
         "title": "Addition problems",
         "url": "/lessons/k-addition-problems/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "story",
         "slug": "k-addition-problems"
@@ -1323,7 +1323,7 @@
         "id": "K_Find_a_part",
         "title": "Find a part",
         "url": "/lessons/k-find-a-part/",
-        "week": "W24",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "pw_side",
         "slug": "k-find-a-part"
@@ -1377,7 +1377,7 @@
         "id": "K_Subtraction_find_a_part",
         "title": "Subtraction - find a part",
         "url": "/lessons/k-subtraction-find-a-part/",
-        "week": "W25",
+        "week": "W29",
         "problem": "You Do 4",
         "helper": "pw_small",
         "slug": "k-subtraction-find-a-part"
@@ -1430,7 +1430,7 @@
         "id": "K_Subtraction_take_away_cross_out",
         "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "week": "W25",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "take_row",
         "slug": "k-subtraction-take-away-cross-out-how-many-left"
@@ -1483,7 +1483,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "nlj",
         "slug": "k-add-or-subtract-1-or-2"
@@ -1536,7 +1536,7 @@
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 5",
         "helper": "col",
         "slug": "k-add-and-subtract-within-5-written-vertically-column-form"
@@ -1558,7 +1558,7 @@
        ]
       }
      ],
-     "week": "W30"
+     "week": "W35"
     }
    }
   }
@@ -1569,11 +1569,11 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W21-W30"
+   "weeks": "W25-W35"
   }
  ],
- "pre_week": "W21",
- "post_week": "W30",
+ "pre_week": "W25",
+ "post_week": "W35",
  "standards_taught": [
   "K.OA.A.1",
   "K.OA.A.2",

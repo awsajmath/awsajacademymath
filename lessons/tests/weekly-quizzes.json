@@ -4236,7 +4236,7 @@
    "week": 15,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Compare mass; full and empty",
+   "topic": "Measure and compare mass",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w15.pdf",
     "key": "lessons/tests/quiz-k-standard/w15-key.pdf"
@@ -4274,7 +4274,7 @@
    "week": 16,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Compare volume and capacity",
+   "topic": "Full and empty; compare capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w16.pdf",
     "key": "lessons/tests/quiz-k-standard/w16-key.pdf"
@@ -4314,7 +4314,7 @@
    "week": 17,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Left and right",
+   "topic": "Measure and compare capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w17.pdf",
     "key": "lessons/tests/quiz-k-standard/w17-key.pdf"
@@ -4393,7 +4393,7 @@
    "week": 19,
    "title": "Week 3 quiz",
    "subtitle": "Geometry",
-   "topic": "2D shapes: name, sides, vertices and sort",
+   "topic": "Left and right; turns",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w19.pdf",
     "key": "lessons/tests/quiz-k-standard/w19-key.pdf"
@@ -4434,7 +4434,7 @@
    "week": 20,
    "title": "Week 4 quiz",
    "subtitle": "Geometry",
-   "topic": "Shape patterns; build shapes",
+   "topic": "Position words",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w20.pdf",
     "key": "lessons/tests/quiz-k-standard/w20-key.pdf"
@@ -4474,7 +4474,7 @@
    "week": 21,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Parts and wholes",
+   "topic": "Name flat and solid shapes; sort solid shapes",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w21.pdf",
     "key": "lessons/tests/quiz-k-standard/w21-key.pdf"
@@ -4512,7 +4512,7 @@
    "week": 22,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Number sentences; number bonds to 10",
+   "topic": "Count sides and vertices; sort flat shapes",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w22.pdf",
     "key": "lessons/tests/quiz-k-standard/w22-key.pdf"
@@ -4554,7 +4554,7 @@
    "week": 23,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add together and add more",
+   "topic": "Build shapes; flat faces on solids; shape patterns",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w23.pdf",
     "key": "lessons/tests/quiz-k-standard/w23-key.pdf"
@@ -4630,7 +4630,7 @@
    "week": 25,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Fact families; take away",
+   "topic": "Parts and wholes",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w25.pdf",
     "key": "lessons/tests/quiz-k-standard/w25-key.pdf"
@@ -4667,7 +4667,7 @@
    "week": 26,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Take away; subtract on a number line",
+   "topic": "Part-whole; number sentences and fact families",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w26.pdf",
     "key": "lessons/tests/quiz-k-standard/w26-key.pdf"
@@ -4706,7 +4706,7 @@
    "week": 27,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract within 5; count on; doubles",
+   "topic": "Number bonds to 10",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w27.pdf",
     "key": "lessons/tests/quiz-k-standard/w27-key.pdf"
@@ -4744,7 +4744,7 @@
    "week": 28,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Subtract by counting back",
+   "topic": "Number bonds to 10; addition",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w28.pdf",
     "key": "lessons/tests/quiz-k-standard/w28-key.pdf"
@@ -4780,7 +4780,7 @@
    "week": 29,
    "title": "Week 9 quiz",
    "subtitle": "Measurement",
-   "topic": "Missing numbers; doubles",
+   "topic": "Find a part; eight facts in a fact family",
    "files": {
     "paper": "lessons/tests/quiz-k-standard/w29.pdf",
     "key": "lessons/tests/quiz-k-standard/w29-key.pdf"
@@ -5404,7 +5404,7 @@
    "week": 16,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Full and empty; measure and compare capacity",
+   "topic": "Full and empty; measure capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w16.pdf",
     "key": "lessons/tests/quiz-k-priority/w16-key.pdf"
@@ -5443,7 +5443,7 @@
    "week": 17,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Left and right",
+   "topic": "Compare capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w17.pdf",
     "key": "lessons/tests/quiz-k-priority/w17-key.pdf"
@@ -5518,7 +5518,7 @@
    "week": 19,
    "title": "Week 3 quiz",
    "subtitle": "Geometry",
-   "topic": "2D and 3D shapes; parts and wholes",
+   "topic": "Forwards and backwards; left and right; turns",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w19.pdf",
     "key": "lessons/tests/quiz-k-priority/w19-key.pdf"
@@ -5561,7 +5561,7 @@
    "week": 20,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction · Geometry",
-   "topic": "Part-whole; build and put together shapes",
+   "topic": "Above and below",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w20.pdf",
     "key": "lessons/tests/quiz-k-priority/w20-key.pdf"
@@ -5602,7 +5602,7 @@
    "week": 21,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Write number sentences",
+   "topic": "Name and sort solid shapes; find their flat faces",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w21.pdf",
     "key": "lessons/tests/quiz-k-priority/w21-key.pdf"
@@ -5638,7 +5638,7 @@
    "week": 22,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10",
+   "topic": "Name flat shapes; count sides; parts and wholes",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w22.pdf",
     "key": "lessons/tests/quiz-k-priority/w22-key.pdf"
@@ -5675,7 +5675,7 @@
    "week": 23,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10; addition",
+   "topic": "Part-whole; build and put together shapes",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w23.pdf",
     "key": "lessons/tests/quiz-k-priority/w23-key.pdf"
@@ -5717,7 +5717,7 @@
    "week": 25,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Find a part; fact families",
+   "topic": "Write number sentences",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w25.pdf",
     "key": "lessons/tests/quiz-k-priority/w25-key.pdf"
@@ -5755,7 +5755,7 @@
    "week": 26,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Take away; subtract on a number line",
+   "topic": "Fact families; number bonds within 10",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w26.pdf",
     "key": "lessons/tests/quiz-k-priority/w26-key.pdf"
@@ -5796,7 +5796,7 @@
    "week": 28,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add and subtract within 5; count on; doubles",
+   "topic": "Add together and add more",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w28.pdf",
     "key": "lessons/tests/quiz-k-priority/w28-key.pdf"
@@ -5834,7 +5834,7 @@
    "week": 29,
    "title": "Week 7 quiz",
    "subtitle": "Addition and subtraction · Measurement",
-   "topic": "Count back; missing numbers",
+   "topic": "Find a part; fact families",
    "files": {
     "paper": "lessons/tests/quiz-k-priority/w29.pdf",
     "key": "lessons/tests/quiz-k-priority/w29-key.pdf"
@@ -6450,7 +6450,7 @@
    "week": 16,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Full and empty; measure and compare capacity",
+   "topic": "Full and empty; measure capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w16.pdf",
     "key": "lessons/tests/quiz-k-essential/w16-key.pdf"
@@ -6488,7 +6488,7 @@
    "week": 17,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Above and below",
+   "topic": "Compare capacity",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w17.pdf",
     "key": "lessons/tests/quiz-k-essential/w17-key.pdf"
@@ -6561,7 +6561,7 @@
    "week": 19,
    "title": "Week 3 quiz",
    "subtitle": "Geometry",
-   "topic": "Name 2D and 3D shapes; count sides",
+   "topic": "Above and below; left and right",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w19.pdf",
     "key": "lessons/tests/quiz-k-essential/w19-key.pdf"
@@ -6601,7 +6601,7 @@
    "week": 20,
    "title": "Week 4 quiz",
    "subtitle": "Geometry · Fractions",
-   "topic": "Build and put together shapes",
+   "topic": "Forwards and backwards",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w20.pdf",
     "key": "lessons/tests/quiz-k-essential/w20-key.pdf"
@@ -6639,7 +6639,7 @@
    "week": 21,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Parts and wholes",
+   "topic": "Name flat shapes and count their sides",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w21.pdf",
     "key": "lessons/tests/quiz-k-essential/w21-key.pdf"
@@ -6677,7 +6677,7 @@
    "week": 22,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Number sentences; number bonds to 10",
+   "topic": "Name solid shapes; find their flat faces",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w22.pdf",
     "key": "lessons/tests/quiz-k-essential/w22-key.pdf"
@@ -6716,7 +6716,7 @@
    "week": 23,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Number bonds to 10; add together",
+   "topic": "Build and put together shapes",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w23.pdf",
     "key": "lessons/tests/quiz-k-essential/w23-key.pdf"
@@ -6789,7 +6789,7 @@
    "week": 25,
    "title": "Week 5 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Addition problems; find a part",
+   "topic": "Parts and wholes",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w25.pdf",
     "key": "lessons/tests/quiz-k-essential/w25-key.pdf"
@@ -6825,7 +6825,7 @@
    "week": 26,
    "title": "Week 6 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Subtract: find a part and take away",
+   "topic": "Part-whole; number sentences and fact families",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w26.pdf",
     "key": "lessons/tests/quiz-k-essential/w26-key.pdf"
@@ -6897,7 +6897,7 @@
    "week": 28,
    "title": "Week 8 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add by counting on",
+   "topic": "Add together; number bonds to 10",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w28.pdf",
     "key": "lessons/tests/quiz-k-essential/w28-key.pdf"
@@ -6932,7 +6932,7 @@
    "week": 29,
    "title": "Week 9 quiz",
    "subtitle": "Addition and subtraction · Measurement",
-   "topic": "Count back; missing numbers",
+   "topic": "Add more; addition problems",
    "files": {
     "paper": "lessons/tests/quiz-k-essential/w29.pdf",
     "key": "lessons/tests/quiz-k-essential/w29-key.pdf"
@@ -7479,7 +7479,7 @@
    "week": 15,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure length with objects and cubes",
+   "topic": "Measure length with objects",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w15.pdf",
     "key": "lessons/tests/quiz-g1-standard/w15-key.pdf"
@@ -7517,7 +7517,7 @@
    "week": 16,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Compare and order lengths; o'clock and half past",
+   "topic": "Measure, compare and order lengths",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w16.pdf",
     "key": "lessons/tests/quiz-g1-standard/w16-key.pdf"
@@ -7562,7 +7562,7 @@
    "week": 18,
    "title": "Week 3 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Tally charts, tables and picture graphs",
+   "topic": "Time to the hour and half hour",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w18.pdf",
     "key": "lessons/tests/quiz-g1-standard/w18-key.pdf"
@@ -7602,7 +7602,7 @@
    "week": 20,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Fact families to 20; add and subtract 1s",
+   "topic": "Minutes in an hour",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w20.pdf",
     "key": "lessons/tests/quiz-g1-standard/w20-key.pdf"
@@ -7643,7 +7643,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on and back; subtract across 10",
+   "topic": "Tally charts",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w21.pdf",
     "key": "lessons/tests/quiz-g1-standard/w21-key.pdf"
@@ -7686,7 +7686,7 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Missing numbers; word problems to 20",
+   "topic": "Tables, block graphs and picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w22.pdf",
     "key": "lessons/tests/quiz-g1-standard/w22-key.pdf"
@@ -7729,7 +7729,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction · Multiplication and division",
-   "topic": "“How many more” and “how many fewer” problems",
+   "topic": "Read picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g1-standard/w23.pdf",
     "key": "lessons/tests/quiz-g1-standard/w23-key.pdf"
@@ -8302,7 +8302,7 @@
    "week": 16,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Compare and order lengths; o'clock and half past",
+   "topic": "Compare and order lengths and heights",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w16.pdf",
     "key": "lessons/tests/quiz-g1-priority/w16-key.pdf"
@@ -8343,7 +8343,7 @@
    "week": 17,
    "title": "Week 3 quiz",
    "subtitle": "Measurement · Statistics and data",
-   "topic": "Tally charts",
+   "topic": "Compare lengths with a string; time to the half hour",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w17.pdf",
     "key": "lessons/tests/quiz-g1-priority/w17-key.pdf"
@@ -8380,7 +8380,7 @@
    "week": 18,
    "title": "Week 4 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Tables, block diagrams and picture graphs",
+   "topic": "Tell the time to the hour",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w18.pdf",
     "key": "lessons/tests/quiz-g1-priority/w18-key.pdf"
@@ -8419,7 +8419,7 @@
    "week": 20,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Fact families to 20; add and subtract 1s",
+   "topic": "Tally charts and tables",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w20.pdf",
     "key": "lessons/tests/quiz-g1-priority/w20-key.pdf"
@@ -8461,7 +8461,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on and back; add three numbers",
+   "topic": "Block diagrams and picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w21.pdf",
     "key": "lessons/tests/quiz-g1-priority/w21-key.pdf"
@@ -8545,7 +8545,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "One-step word problems to 20",
+   "topic": "Fact families with bonds within 20",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w23.pdf",
     "key": "lessons/tests/quiz-g1-priority/w23-key.pdf"
@@ -8584,7 +8584,7 @@
    "week": 32,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value · Multiplication and division",
-   "topic": "Count in 3s",
+   "topic": "Word problems: join, take away and put together",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w32.pdf",
     "key": "lessons/tests/quiz-g1-priority/w32-key.pdf"
@@ -8624,7 +8624,7 @@
    "week": 36,
    "title": "Week 2 quiz",
    "subtitle": "Fractions",
-   "topic": "Three quarters",
+   "topic": "Count in 3s; three quarters",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w36.pdf",
     "key": "lessons/tests/quiz-g1-priority/w36-key.pdf"
@@ -8660,7 +8660,7 @@
    "week": 38,
    "title": "Week 3 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Compare objects",
+   "topic": "Add 2-digit numbers across a 10; two quarters make a half",
    "files": {
     "paper": "lessons/tests/quiz-g1-priority/w38.pdf",
     "key": "lessons/tests/quiz-g1-priority/w38-key.pdf"
@@ -9249,7 +9249,7 @@
    "week": 16,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure, compare and order lengths",
+   "topic": "Measure with cubes; compare lengths and heights",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w16.pdf",
     "key": "lessons/tests/quiz-g1-essential/w16-key.pdf"
@@ -9289,7 +9289,7 @@
    "week": 17,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Time: o'clock and half past",
+   "topic": "Order lengths and heights",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w17.pdf",
     "key": "lessons/tests/quiz-g1-essential/w17-key.pdf"
@@ -9327,7 +9327,7 @@
    "week": 18,
    "title": "Week 4 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Tally charts",
+   "topic": "Compare lengths with a string; time to the hour",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w18.pdf",
     "key": "lessons/tests/quiz-g1-essential/w18-key.pdf"
@@ -9363,7 +9363,7 @@
    "week": 19,
    "title": "Week 5 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Block diagrams and picture graphs",
+   "topic": "Time: o'clock and half past",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w19.pdf",
     "key": "lessons/tests/quiz-g1-essential/w19-key.pdf"
@@ -9400,7 +9400,7 @@
    "week": 20,
    "title": "Week 1 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Add three numbers",
+   "topic": "Minutes in an hour",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w20.pdf",
     "key": "lessons/tests/quiz-g1-essential/w20-key.pdf"
@@ -9438,7 +9438,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Count on; fact families; add and subtract 1s",
+   "topic": "Tally charts and block graphs",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w21.pdf",
     "key": "lessons/tests/quiz-g1-essential/w21-key.pdf"
@@ -9480,7 +9480,7 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Subtract across 10; missing numbers to 20",
+   "topic": "Draw picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w22.pdf",
     "key": "lessons/tests/quiz-g1-essential/w22-key.pdf"
@@ -9519,7 +9519,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction",
-   "topic": "Missing numbers; word problems to 20",
+   "topic": "Read picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g1-essential/w23.pdf",
     "key": "lessons/tests/quiz-g1-essential/w23-key.pdf"
@@ -10155,7 +10155,7 @@
    "week": 15,
    "title": "Week 5 quiz",
    "subtitle": "Measurement",
-   "topic": "Inches and feet; compare units; measure objects",
+   "topic": "Measure in inches and feet; compare units",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w15.pdf",
     "key": "lessons/tests/quiz-g2-standard/w15-key.pdf"
@@ -10197,7 +10197,7 @@
    "week": 16,
    "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Line plots; “longer by” and “shorter by” problems",
+   "topic": "Line plots and tables; “longer by” and “shorter by”",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w16.pdf",
     "key": "lessons/tests/quiz-g2-standard/w16-key.pdf"
@@ -10274,7 +10274,7 @@
    "week": 18,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "Add and subtract money; find change",
+   "topic": "Count, convert and add money",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w18.pdf",
     "key": "lessons/tests/quiz-g2-standard/w18-key.pdf"
@@ -10311,7 +10311,7 @@
    "week": 19,
    "title": "Week 9 quiz",
    "subtitle": "Measurement",
-   "topic": "Tell time to 5 minutes; a.m. and p.m.; days and months",
+   "topic": "Subtract money and find change",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w19.pdf",
     "key": "lessons/tests/quiz-g2-standard/w19-key.pdf"
@@ -10350,7 +10350,7 @@
    "week": 20,
    "title": "Week 10 quiz",
    "subtitle": "Measurement",
-   "topic": "Days and hours; a.m. and p.m.; units of time",
+   "topic": "Time to 5 minutes; digital clocks; a.m. and p.m.",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w20.pdf",
     "key": "lessons/tests/quiz-g2-standard/w20-key.pdf"
@@ -10388,7 +10388,7 @@
    "week": 21,
    "title": "Week 11 quiz",
    "subtitle": "Geometry",
-   "topic": "Measure and draw lines",
+   "topic": "Seconds, minutes, hours, days, months and years",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w21.pdf",
     "key": "lessons/tests/quiz-g2-standard/w21-key.pdf"
@@ -10424,7 +10424,7 @@
    "week": 22,
    "title": "Week 12 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Picture graphs and bar charts",
+   "topic": "Units of time",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w22.pdf",
     "key": "lessons/tests/quiz-g2-standard/w22-key.pdf"
@@ -10463,7 +10463,7 @@
    "week": 23,
    "title": "Week 13 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Collect data; two-way tables; rows and columns",
+   "topic": "Read picture graphs; measure and draw accurately",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w23.pdf",
     "key": "lessons/tests/quiz-g2-standard/w23-key.pdf"
@@ -10502,7 +10502,7 @@
    "week": 24,
    "title": "Week 1 quiz",
    "subtitle": "Fractions",
-   "topic": "The whole in fractions",
+   "topic": "Draw picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w24.pdf",
     "key": "lessons/tests/quiz-g2-standard/w24-key.pdf"
@@ -10538,7 +10538,7 @@
    "week": 25,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "2D and 3D shapes",
+   "topic": "Draw and read bar graphs",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w25.pdf",
     "key": "lessons/tests/quiz-g2-standard/w25-key.pdf"
@@ -10576,7 +10576,7 @@
    "week": 26,
    "title": "Week 3 quiz",
    "subtitle": "Geometry",
-   "topic": "Make 3D shapes; draw polygons",
+   "topic": "Collect and show data",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w26.pdf",
     "key": "lessons/tests/quiz-g2-standard/w26-key.pdf"
@@ -10615,7 +10615,7 @@
    "week": 28,
    "title": "Week 4 quiz",
    "subtitle": "Addition and subtraction · Multiplication and division",
-   "topic": "Number bonds to 10; equal groups",
+   "topic": "Name flat shapes; understand the whole",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w28.pdf",
     "key": "lessons/tests/quiz-g2-standard/w28-key.pdf"
@@ -10653,7 +10653,7 @@
    "week": 29,
    "title": "Week 1 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Equal groups, arrays, odd and even",
+   "topic": "Name and make solid shapes",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w29.pdf",
     "key": "lessons/tests/quiz-g2-standard/w29-key.pdf"
@@ -10693,7 +10693,7 @@
    "week": 30,
    "title": "Week 2 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "One-step word problems",
+   "topic": "Draw polygons",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w30.pdf",
     "key": "lessons/tests/quiz-g2-standard/w30-key.pdf"
@@ -10729,7 +10729,7 @@
    "week": 31,
    "title": "Week 3 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Two-step word problems",
+   "topic": "Use number bonds to 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-standard/w31.pdf",
     "key": "lessons/tests/quiz-g2-standard/w31-key.pdf"
@@ -11359,7 +11359,7 @@
    "week": 16,
    "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Count money: riyals and dirhams",
+   "topic": "Count money",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w16.pdf",
     "key": "lessons/tests/quiz-g2-priority/w16-key.pdf"
@@ -11396,7 +11396,7 @@
    "week": 17,
    "title": "Week 7 quiz",
    "subtitle": "Measurement",
-   "topic": "Convert, add and subtract money",
+   "topic": "Dollars and cents; convert money",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w17.pdf",
     "key": "lessons/tests/quiz-g2-priority/w17-key.pdf"
@@ -11433,7 +11433,7 @@
    "week": 18,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "Find change",
+   "topic": "Add and subtract money; find change",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w18.pdf",
     "key": "lessons/tests/quiz-g2-priority/w18-key.pdf"
@@ -11468,7 +11468,7 @@
    "week": 19,
    "title": "Week 9 quiz",
    "subtitle": "Measurement",
-   "topic": "Tell time to 5 minutes; a.m. and p.m.; days and months",
+   "topic": "Tell time to 5 minutes",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w19.pdf",
     "key": "lessons/tests/quiz-g2-priority/w19-key.pdf"
@@ -11507,7 +11507,7 @@
    "week": 20,
    "title": "Week 10 quiz",
    "subtitle": "Measurement",
-   "topic": "Years, months and days",
+   "topic": "Digital clocks; a.m. and p.m.",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w20.pdf",
     "key": "lessons/tests/quiz-g2-priority/w20-key.pdf"
@@ -11542,7 +11542,7 @@
    "week": 21,
    "title": "Week 11 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Read picture graphs",
+   "topic": "Minutes and seconds; years, months and days",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w21.pdf",
     "key": "lessons/tests/quiz-g2-priority/w21-key.pdf"
@@ -11578,7 +11578,7 @@
    "week": 22,
    "title": "Week 12 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Picture graphs and bar charts",
+   "topic": "Read picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w22.pdf",
     "key": "lessons/tests/quiz-g2-priority/w22-key.pdf"
@@ -11615,7 +11615,7 @@
    "week": 23,
    "title": "Week 13 quiz",
    "subtitle": "Statistics and data · Fractions",
-   "topic": "Draw bar charts; rows and columns",
+   "topic": "Draw picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w23.pdf",
     "key": "lessons/tests/quiz-g2-priority/w23-key.pdf"
@@ -11728,7 +11728,7 @@
    "week": 28,
    "title": "Week 3 quiz",
    "subtitle": "Addition and subtraction · Multiplication and division",
-   "topic": "Number bonds to 10; equal groups",
+   "topic": "Name flat shapes; understand the whole",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w28.pdf",
     "key": "lessons/tests/quiz-g2-priority/w28-key.pdf"
@@ -11766,7 +11766,7 @@
    "week": 29,
    "title": "Week 1 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Equal groups and arrays",
+   "topic": "Draw polygons; solid shapes",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w29.pdf",
     "key": "lessons/tests/quiz-g2-priority/w29-key.pdf"
@@ -11842,7 +11842,7 @@
    "week": 31,
    "title": "Week 3 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Two-step word problems",
+   "topic": "Use number bonds to 10",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w31.pdf",
     "key": "lessons/tests/quiz-g2-priority/w31-key.pdf"
@@ -11877,7 +11877,7 @@
    "week": 32,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value",
-   "topic": "1, 10 or 100 more or less",
+   "topic": "Make and add equal groups",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w32.pdf",
     "key": "lessons/tests/quiz-g2-priority/w32-key.pdf"
@@ -11913,7 +11913,7 @@
    "week": 34,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Draw polygons",
+   "topic": "Odd and even; one-step word problems",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w34.pdf",
     "key": "lessons/tests/quiz-g2-priority/w34-key.pdf"
@@ -11949,7 +11949,7 @@
    "week": 35,
    "title": "Week 3 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Count in 50s",
+   "topic": "Two-step word problems",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w35.pdf",
     "key": "lessons/tests/quiz-g2-priority/w35-key.pdf"
@@ -11985,7 +11985,7 @@
    "week": 37,
    "title": "Week 4 quiz",
    "subtitle": "Counting and place value",
-   "topic": "Order numbers to 1,000",
+   "topic": "Count in 50s",
    "files": {
     "paper": "lessons/tests/quiz-g2-priority/w37.pdf",
     "key": "lessons/tests/quiz-g2-priority/w37-key.pdf"
@@ -12673,7 +12673,7 @@
    "week": 18,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "Convert, add and subtract money",
+   "topic": "Convert and add dollars and cents",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w18.pdf",
     "key": "lessons/tests/quiz-g2-essential/w18-key.pdf"
@@ -12711,7 +12711,7 @@
    "week": 19,
    "title": "Week 9 quiz",
    "subtitle": "Measurement",
-   "topic": "Find change",
+   "topic": "Subtract money and find change",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w19.pdf",
     "key": "lessons/tests/quiz-g2-essential/w19-key.pdf"
@@ -12782,7 +12782,7 @@
    "week": 21,
    "title": "Week 11 quiz",
    "subtitle": "Measurement",
-   "topic": "Digital clocks, a.m. and p.m., days and months",
+   "topic": "Time to 5 minutes; digital clocks",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w21.pdf",
     "key": "lessons/tests/quiz-g2-essential/w21-key.pdf"
@@ -12819,7 +12819,7 @@
    "week": 23,
    "title": "Week 12 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Read and draw picture graphs and bar charts",
+   "topic": "Read picture graphs",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w23.pdf",
     "key": "lessons/tests/quiz-g2-essential/w23-key.pdf"
@@ -12892,7 +12892,7 @@
    "week": 25,
    "title": "Week 2 quiz",
    "subtitle": "Fractions",
-   "topic": "The whole in fractions",
+   "topic": "Draw and read bar graphs",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w25.pdf",
     "key": "lessons/tests/quiz-g2-essential/w25-key.pdf"
@@ -12967,7 +12967,7 @@
    "week": 28,
    "title": "Week 4 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Equal groups",
+   "topic": "The whole in fractions",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w28.pdf",
     "key": "lessons/tests/quiz-g2-essential/w28-key.pdf"
@@ -13003,7 +13003,7 @@
    "week": 29,
    "title": "Week 1 quiz",
    "subtitle": "Operations and algebraic thinking",
-   "topic": "Equal groups and arrays",
+   "topic": "2D and 3D shapes",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w29.pdf",
     "key": "lessons/tests/quiz-g2-essential/w29-key.pdf"
@@ -13076,7 +13076,7 @@
    "week": 31,
    "title": "Week 3 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "One-step and two-step word problems",
+   "topic": "Equal groups",
    "files": {
     "paper": "lessons/tests/quiz-g2-essential/w31.pdf",
     "key": "lessons/tests/quiz-g2-essential/w31-key.pdf"
@@ -13823,7 +13823,7 @@
    "week": 20,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Area: count squares, make shapes and compare",
+   "topic": "What is area?",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w20.pdf",
     "key": "lessons/tests/quiz-g3-standard/w20-key.pdf"
@@ -13863,7 +13863,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Area by multiplying; what is perimeter?",
+   "topic": "Count squares, make shapes and compare areas",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w21.pdf",
     "key": "lessons/tests/quiz-g3-standard/w21-key.pdf"
@@ -13904,7 +13904,7 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Perimeter of rectangles and rectilinear shapes",
+   "topic": "Area by multiplying; what is perimeter?",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w22.pdf",
     "key": "lessons/tests/quiz-g3-standard/w22-key.pdf"
@@ -13945,7 +13945,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Perimeter of polygons; mass and capacity",
+   "topic": "Perimeter of rectangles and rectilinear shapes",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w23.pdf",
     "key": "lessons/tests/quiz-g3-standard/w23-key.pdf"
@@ -13985,7 +13985,7 @@
    "week": 24,
    "title": "Week 5 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure and estimate mass and liquid volume",
+   "topic": "Perimeter of rectilinear shapes",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w24.pdf",
     "key": "lessons/tests/quiz-g3-standard/w24-key.pdf"
@@ -14021,7 +14021,7 @@
    "week": 25,
    "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Problems with mass and volume; inches and line plots",
+   "topic": "Perimeter of polygons; read scales",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w25.pdf",
     "key": "lessons/tests/quiz-g3-standard/w25-key.pdf"
@@ -14060,7 +14060,7 @@
    "week": 26,
    "title": "Week 7 quiz",
    "subtitle": "Measurement",
-   "topic": "Years to days; tell time to the minute",
+   "topic": "Mass and capacity",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w26.pdf",
     "key": "lessons/tests/quiz-g3-standard/w26-key.pdf"
@@ -14100,7 +14100,7 @@
    "week": 27,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "Start and end times; 24-hour clock",
+   "topic": "Capacity problems; measure to the quarter inch",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w27.pdf",
     "key": "lessons/tests/quiz-g3-standard/w27-key.pdf"
@@ -14137,7 +14137,7 @@
    "week": 28,
    "title": "Week 9 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Time problems; draw bar charts",
+   "topic": "Line plots in inches; units of time",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w28.pdf",
     "key": "lessons/tests/quiz-g3-standard/w28-key.pdf"
@@ -14175,7 +14175,7 @@
    "week": 29,
    "title": "Week 10 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Picture graphs and scaled bar graphs",
+   "topic": "Time to the minute; start and end times; 24-hour clock",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w29.pdf",
     "key": "lessons/tests/quiz-g3-standard/w29-key.pdf"
@@ -14215,7 +14215,7 @@
    "week": 31,
    "title": "Week 1 quiz",
    "subtitle": "Measurement · Geometry",
-   "topic": "Equal areas in shapes; polygons",
+   "topic": "Draw bar graphs",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w31.pdf",
     "key": "lessons/tests/quiz-g3-standard/w31-key.pdf"
@@ -14253,7 +14253,7 @@
    "week": 32,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Triangles and quadrilaterals",
+   "topic": "Draw and read picture graphs and bar graphs",
    "files": {
     "paper": "lessons/tests/quiz-g3-standard/w32.pdf",
     "key": "lessons/tests/quiz-g3-standard/w32-key.pdf"
@@ -14910,7 +14910,7 @@
    "week": 17,
    "title": "Week 2 quiz",
    "subtitle": "Fractions",
-   "topic": "Parts of a fraction; compare fractions",
+   "topic": "Compare fractions; fractions on a number line",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w17.pdf",
     "key": "lessons/tests/quiz-g3-priority/w17-key.pdf"
@@ -14993,7 +14993,7 @@
    "week": 20,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Area: count squares and make shapes",
+   "topic": "What is area?",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w20.pdf",
     "key": "lessons/tests/quiz-g3-priority/w20-key.pdf"
@@ -15032,7 +15032,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Compare areas; perimeter on a grid",
+   "topic": "Count squares, make shapes and compare areas",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w21.pdf",
     "key": "lessons/tests/quiz-g3-priority/w21-key.pdf"
@@ -15070,7 +15070,7 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Area by multiplying; perimeter of rectangles",
+   "topic": "What is perimeter?",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w22.pdf",
     "key": "lessons/tests/quiz-g3-priority/w22-key.pdf"
@@ -15112,7 +15112,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Perimeter; mass and liquid volume",
+   "topic": "Area by multiplying; perimeter of rectangles",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w23.pdf",
     "key": "lessons/tests/quiz-g3-priority/w23-key.pdf"
@@ -15153,7 +15153,7 @@
    "week": 24,
    "title": "Week 5 quiz",
    "subtitle": "Measurement and data",
-   "topic": "Liters and milliliters",
+   "topic": "Find the perimeter of rectilinear shapes",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w24.pdf",
     "key": "lessons/tests/quiz-g3-priority/w24-key.pdf"
@@ -15189,7 +15189,7 @@
    "week": 25,
    "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure in inches and line plots; years to days",
+   "topic": "Missing lengths in rectilinear shapes",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w25.pdf",
     "key": "lessons/tests/quiz-g3-priority/w25-key.pdf"
@@ -15228,7 +15228,7 @@
    "week": 26,
    "title": "Week 7 quiz",
    "subtitle": "Measurement",
-   "topic": "Tell time to the minute; start and end times",
+   "topic": "Read scales; mass and capacity",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w26.pdf",
     "key": "lessons/tests/quiz-g3-priority/w26-key.pdf"
@@ -15268,7 +15268,7 @@
    "week": 27,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "24-hour clock",
+   "topic": "Measure to the quarter inch; line plots",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w27.pdf",
     "key": "lessons/tests/quiz-g3-priority/w27-key.pdf"
@@ -15303,7 +15303,7 @@
    "week": 28,
    "title": "Week 9 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Read and draw scaled graphs",
+   "topic": "Time to the minute; units of time",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w28.pdf",
     "key": "lessons/tests/quiz-g3-priority/w28-key.pdf"
@@ -15340,7 +15340,7 @@
    "week": 29,
    "title": "Week 10 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Compare, add and subtract with graphs",
+   "topic": "Start and end times; 24-hour clock",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w29.pdf",
     "key": "lessons/tests/quiz-g3-priority/w29-key.pdf"
@@ -15412,7 +15412,7 @@
    "week": 31,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Split shapes into equal areas",
+   "topic": "Read and draw scaled graphs",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w31.pdf",
     "key": "lessons/tests/quiz-g3-priority/w31-key.pdf"
@@ -15448,7 +15448,7 @@
    "week": 32,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Quadrilaterals",
+   "topic": "Compare, add and subtract with graphs",
    "files": {
     "paper": "lessons/tests/quiz-g3-priority/w32.pdf",
     "key": "lessons/tests/quiz-g3-priority/w32-key.pdf"
@@ -16082,7 +16082,7 @@
    "week": 15,
    "title": "Week 11 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Multiplication table patterns",
+   "topic": "Factor pairs; patterns in the times tables",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w15.pdf",
     "key": "lessons/tests/quiz-g3-essential/w15-key.pdf"
@@ -16310,7 +16310,7 @@
    "week": 21,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Compare areas; what is perimeter?",
+   "topic": "Compare areas",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w21.pdf",
     "key": "lessons/tests/quiz-g3-essential/w21-key.pdf"
@@ -16349,7 +16349,7 @@
    "week": 22,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Area by multiplying; perimeter on a grid",
+   "topic": "Area by multiplying; what is perimeter?",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w22.pdf",
     "key": "lessons/tests/quiz-g3-essential/w22-key.pdf"
@@ -16390,7 +16390,7 @@
    "week": 23,
    "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Perimeter of a rectangle; mass and liquid volume",
+   "topic": "Split a shape to find its area",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w23.pdf",
     "key": "lessons/tests/quiz-g3-essential/w23-key.pdf"
@@ -16431,7 +16431,7 @@
    "week": 24,
    "title": "Week 5 quiz",
    "subtitle": "Measurement",
-   "topic": "Measure to half and quarter inches",
+   "topic": "Perimeter on a grid",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w24.pdf",
     "key": "lessons/tests/quiz-g3-essential/w24-key.pdf"
@@ -16467,7 +16467,7 @@
    "week": 25,
    "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Line plots in inches; years, months, weeks and days",
+   "topic": "Perimeter of a rectangle",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w25.pdf",
     "key": "lessons/tests/quiz-g3-essential/w25-key.pdf"
@@ -16504,7 +16504,7 @@
    "week": 26,
    "title": "Week 7 quiz",
    "subtitle": "Measurement",
-   "topic": "Tell time to the minute; analog and digital",
+   "topic": "Measure mass and capacity",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w26.pdf",
     "key": "lessons/tests/quiz-g3-essential/w26-key.pdf"
@@ -16544,7 +16544,7 @@
    "week": 27,
    "title": "Week 8 quiz",
    "subtitle": "Measurement",
-   "topic": "Start and end times",
+   "topic": "Measure to the quarter inch; line plots",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w27.pdf",
     "key": "lessons/tests/quiz-g3-essential/w27-key.pdf"
@@ -16580,7 +16580,7 @@
    "week": 29,
    "title": "Week 9 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Read and draw scaled graphs",
+   "topic": "Time to the minute; analog and digital clocks",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w29.pdf",
     "key": "lessons/tests/quiz-g3-essential/w29-key.pdf"
@@ -16617,7 +16617,7 @@
    "week": 30,
    "title": "Week 10 quiz",
    "subtitle": "Geometry",
-   "topic": "Polygons",
+   "topic": "Start and end times",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w30.pdf",
     "key": "lessons/tests/quiz-g3-essential/w30-key.pdf"
@@ -16652,7 +16652,7 @@
    "week": 31,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Split shapes into equal areas",
+   "topic": "Read charts",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w31.pdf",
     "key": "lessons/tests/quiz-g3-essential/w31-key.pdf"
@@ -16688,7 +16688,7 @@
    "week": 32,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Triangles and quadrilaterals",
+   "topic": "Draw scaled graphs; sum and difference",
    "files": {
     "paper": "lessons/tests/quiz-g3-essential/w32.pdf",
     "key": "lessons/tests/quiz-g3-essential/w32-key.pdf"
@@ -21416,7 +21416,7 @@
    "week": 15,
    "title": "Week 5 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Divide by a unit fraction; fractions and decimals",
+   "topic": "Simplify fractions; divide a whole number by a unit fraction",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w15.pdf",
     "key": "lessons/tests/quiz-g5-standard/w15-key.pdf"
@@ -21457,7 +21457,7 @@
    "week": 16,
    "title": "Week 6 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Add or multiply?",
+   "topic": "Fractions as division and as decimals; add or multiply",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w16.pdf",
     "key": "lessons/tests/quiz-g5-standard/w16-key.pdf"
@@ -21653,7 +21653,7 @@
    "week": 23,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Read and plot coordinates",
+   "topic": "Problems with coordinates",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w23.pdf",
     "key": "lessons/tests/quiz-g5-standard/w23-key.pdf"
@@ -21693,7 +21693,7 @@
    "week": 24,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Problems with coordinates",
+   "topic": "Line graphs",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w24.pdf",
     "key": "lessons/tests/quiz-g5-standard/w24-key.pdf"
@@ -21731,7 +21731,7 @@
    "week": 25,
    "title": "Week 3 quiz",
    "subtitle": "Statistics and data",
-   "topic": "Line graphs",
+   "topic": "Line graphs; regular and irregular polygons",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w25.pdf",
     "key": "lessons/tests/quiz-g5-standard/w25-key.pdf"
@@ -21768,7 +21768,7 @@
    "week": 26,
    "title": "Week 4 quiz",
    "subtitle": "Geometry · Multiplication and division",
-   "topic": "Sort 2D shapes; mental math and estimating",
+   "topic": "Sort 2D shapes into groups and subgroups",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w26.pdf",
     "key": "lessons/tests/quiz-g5-standard/w26-key.pdf"
@@ -21808,7 +21808,7 @@
    "week": 28,
    "title": "Week 1 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Expressions and function machines",
+   "topic": "Order of operations; expressions; function machines",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w28.pdf",
     "key": "lessons/tests/quiz-g5-standard/w28-key.pdf"
@@ -21852,7 +21852,7 @@
    "week": 29,
    "title": "Week 2 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Number patterns, ordered pairs and integers",
+   "topic": "Function machines; number patterns and ordered pairs",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w29.pdf",
     "key": "lessons/tests/quiz-g5-standard/w29-key.pdf"
@@ -21891,7 +21891,7 @@
    "week": 30,
    "title": "Week 1 quiz",
    "subtitle": "Counting and place value · Fractions and decimals",
-   "topic": "Round integers",
+   "topic": "Compare, order and round integers",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w30.pdf",
     "key": "lessons/tests/quiz-g5-standard/w30-key.pdf"
@@ -21932,7 +21932,7 @@
    "week": 35,
    "title": "Week 2 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Add and subtract decimals",
+   "topic": "Reasoning, problem solving and projects",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w35.pdf",
     "key": "lessons/tests/quiz-g5-standard/w35-key.pdf"
@@ -21971,7 +21971,7 @@
    "week": 36,
    "title": "Week 3 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Subtract decimals; decimal patterns",
+   "topic": "Round decimals; thousandths as fractions",
    "files": {
     "paper": "lessons/tests/quiz-g5-standard/w36.pdf",
     "key": "lessons/tests/quiz-g5-standard/w36-key.pdf"
@@ -22636,7 +22636,7 @@
    "week": 16,
    "title": "Week 5 quiz",
    "subtitle": "Measurement",
-   "topic": "Metric measures",
+   "topic": "Convert metric measures; simplify fractions",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w16.pdf",
     "key": "lessons/tests/quiz-g5-priority/w16-key.pdf"
@@ -22676,7 +22676,7 @@
    "week": 17,
    "title": "Week 1 quiz",
    "subtitle": "Measurement and data",
-   "topic": "Cubic centimeters",
+   "topic": "Calculate with metric measures",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w17.pdf",
     "key": "lessons/tests/quiz-g5-priority/w17-key.pdf"
@@ -22713,7 +22713,7 @@
    "week": 18,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Convert customary units",
+   "topic": "Convert customary units; cubic centimeters",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w18.pdf",
     "key": "lessons/tests/quiz-g5-priority/w18-key.pdf"
@@ -22867,7 +22867,7 @@
    "week": 23,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Coordinates in the first quadrant",
+   "topic": "Line graphs",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w23.pdf",
     "key": "lessons/tests/quiz-g5-priority/w23-key.pdf"
@@ -22941,7 +22941,7 @@
    "week": 25,
    "title": "Week 3 quiz",
    "subtitle": "Operations and algebra · Geometry",
-   "topic": "Draw line graphs; order of operations; sort 2D shapes",
+   "topic": "Regular and irregular polygons; order of operations",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w25.pdf",
     "key": "lessons/tests/quiz-g5-priority/w25-key.pdf"
@@ -23018,7 +23018,7 @@
    "week": 28,
    "title": "Week 2 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Expressions, function machines and integers",
+   "topic": "Expressions, function machines and ordered pairs",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w28.pdf",
     "key": "lessons/tests/quiz-g5-priority/w28-key.pdf"
@@ -23058,7 +23058,7 @@
    "week": 29,
    "title": "Week 3 quiz",
    "subtitle": "Operations and algebra",
-   "topic": "Number patterns and ordered pairs; round integers",
+   "topic": "Number patterns; estimate and round",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w29.pdf",
     "key": "lessons/tests/quiz-g5-priority/w29-key.pdf"
@@ -23103,7 +23103,7 @@
    "week": 32,
    "title": "Week 1 quiz",
    "subtitle": "Multiplication and division",
-   "topic": "Mental math and estimation",
+   "topic": "Add and subtract decimals within 1",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w32.pdf",
     "key": "lessons/tests/quiz-g5-priority/w32-key.pdf"
@@ -23139,7 +23139,7 @@
    "week": 34,
    "title": "Week 2 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Add and subtract decimals within 1",
+   "topic": "Add and subtract decimals of different lengths",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w34.pdf",
     "key": "lessons/tests/quiz-g5-priority/w34-key.pdf"
@@ -23175,7 +23175,7 @@
    "week": 35,
    "title": "Week 3 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Decimals that make 1",
+   "topic": "Decimal patterns; quick ways to add and subtract decimals",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w35.pdf",
     "key": "lessons/tests/quiz-g5-priority/w35-key.pdf"
@@ -23210,7 +23210,7 @@
    "week": 36,
    "title": "Week 4 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Add and subtract decimals across 1",
+   "topic": "Round decimals; thousandths as fractions",
    "files": {
     "paper": "lessons/tests/quiz-g5-priority/w36.pdf",
     "key": "lessons/tests/quiz-g5-priority/w36-key.pdf"
@@ -23852,7 +23852,7 @@
    "week": 15,
    "title": "Week 5 quiz",
    "subtitle": "Fractions and decimals",
-   "topic": "Divide with fractions; mixed fraction problems",
+   "topic": "Simplify fractions; divide a fraction by a whole number",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w15.pdf",
     "key": "lessons/tests/quiz-g5-essential/w15-key.pdf"
@@ -23892,7 +23892,7 @@
    "week": 16,
    "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Convert metric measures",
+   "topic": "Divide by a unit fraction; mixed fraction questions",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w16.pdf",
     "key": "lessons/tests/quiz-g5-essential/w16-key.pdf"
@@ -23928,7 +23928,7 @@
    "week": 17,
    "title": "Week 1 quiz",
    "subtitle": "Measurement",
-   "topic": "Metric measure problems; customary units of length",
+   "topic": "Convert and calculate metric measures",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w17.pdf",
     "key": "lessons/tests/quiz-g5-essential/w17-key.pdf"
@@ -23965,7 +23965,7 @@
    "week": 18,
    "title": "Week 2 quiz",
    "subtitle": "Measurement",
-   "topic": "Customary weight and capacity; count cubes",
+   "topic": "Convert customary units",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w18.pdf",
     "key": "lessons/tests/quiz-g5-essential/w18-key.pdf"
@@ -24004,7 +24004,7 @@
    "week": 19,
    "title": "Week 3 quiz",
    "subtitle": "Measurement",
-   "topic": "Volume of prisms and composite solids",
+   "topic": "Cubic centimeters; volume by counting cubes",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w19.pdf",
     "key": "lessons/tests/quiz-g5-essential/w19-key.pdf"
@@ -24044,7 +24044,7 @@
    "week": 20,
    "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Fraction line plots",
+   "topic": "Volume of boxes and joined solids; fraction line plots",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w20.pdf",
     "key": "lessons/tests/quiz-g5-essential/w20-key.pdf"
@@ -24118,7 +24118,7 @@
    "week": 23,
    "title": "Week 1 quiz",
    "subtitle": "Geometry",
-   "topic": "Coordinates in the first quadrant",
+   "topic": "Problems with coordinates",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w23.pdf",
     "key": "lessons/tests/quiz-g5-essential/w23-key.pdf"
@@ -24156,7 +24156,7 @@
    "week": 24,
    "title": "Week 2 quiz",
    "subtitle": "Geometry",
-   "topic": "Sort 2D shapes into groups and subgroups",
+   "topic": "Line graphs",
    "files": {
     "paper": "lessons/tests/quiz-g5-essential/w24.pdf",
     "key": "lessons/tests/quiz-g5-essential/w24-key.pdf"

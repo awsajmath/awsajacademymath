@@ -31,7 +31,7 @@
     {
      "id": "K_Describe_turns",
      "title": "Describe turns",
-     "week": "W17",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "K_Describe_position_left_and_right",
      "title": "Describe position - left and right",
-     "week": "W17",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "K_Describe_position_forwards_and_backwards",
      "title": "Describe position - forward and backward",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -73,7 +73,7 @@
     {
      "id": "K_Describe_position_above_and_below",
      "title": "Describe position - above and below",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -87,7 +87,7 @@
     {
      "id": "K_Recognise_and_name_3D_shapes",
      "title": "Recognize and name 3D shapes",
-     "week": "W18",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -102,7 +102,7 @@
     {
      "id": "K_Sort_3D_shapes",
      "title": "Sort 3D shapes",
-     "week": "W18",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -116,7 +116,7 @@
     {
      "id": "K_Recognise_and_name_2D_shapes",
      "title": "Recognize and name 2D shapes",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -130,7 +130,7 @@
     {
      "id": "G1_Count_sides_on_2D_shapes",
      "title": "Count sides on 2D shapes",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "K.G.B.4"
      ],
@@ -144,7 +144,7 @@
     {
      "id": "G1_Count_vertices_on_2D_shapes",
      "title": "Count vertices on 2D shapes",
-     "week": "W19",
+     "week": "W22",
      "codes": [
       "K.G.B.4"
      ],
@@ -156,7 +156,7 @@
     {
      "id": "K_Sort_2D_shapes",
      "title": "Sort 2D shapes",
-     "week": "W19",
+     "week": "W22",
      "codes": [
       "K.G.A.2",
       "K.G.B.4"
@@ -169,7 +169,7 @@
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W19",
+     "week": "W23",
      "codes": [
       "K.OA.A.3"
      ],
@@ -183,7 +183,7 @@
     {
      "id": "K_Introduce_parts_and_wholes",
      "title": "Introduce parts and wholes",
-     "week": "W19",
+     "week": "W22",
      "codes": [
       "K.OA.A.1"
      ],
@@ -196,7 +196,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W19",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
@@ -209,7 +209,7 @@
     {
      "id": "K_Patterns_with_2D_and_3D_shapes",
      "title": "Patterns with 2D and 3D shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.A.2"
      ],
@@ -221,7 +221,7 @@
     {
      "id": "K_Build_and_draw_shapes",
      "title": "Build and draw shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.5"
      ],
@@ -235,7 +235,7 @@
     {
      "id": "K_Compose_shapes",
      "title": "Compose shapes from smaller shapes",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.G.B.6"
      ],
@@ -508,7 +508,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forward and backward",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "track",
         "slug": "k-describe-position-forwards-and-backwards"
@@ -558,7 +558,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "stack_v",
         "slug": "k-describe-position-above-and-below"
@@ -609,7 +609,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "row3",
         "slug": "k-recognise-and-name-3d-shapes"
@@ -660,7 +660,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "row3",
         "slug": "k-recognise-and-name-3d-shapes"
@@ -715,7 +715,7 @@
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
         "url": "/lessons/g1-count-sides-on-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "shape",
         "slug": "g1-count-sides-on-2d-shapes"
@@ -772,7 +772,7 @@
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
         "url": "/lessons/g1-count-sides-on-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "shape",
         "slug": "g1-count-sides-on-2d-shapes"
@@ -822,7 +822,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "sticks",
         "slug": "k-build-and-draw-shapes"
@@ -872,7 +872,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "sticks",
         "slug": "k-build-and-draw-shapes"
@@ -925,7 +925,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "join",
         "slug": "k-compose-shapes-from-smaller-shapes"
@@ -975,7 +975,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "tiles",
         "slug": "k-compose-shapes-from-smaller-shapes"
@@ -995,7 +995,7 @@
        ]
       }
      ],
-     "week": "W21"
+     "week": "W25"
     },
     "post": {
      "name": "Version B",
@@ -1045,7 +1045,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forward and backward",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "track",
         "slug": "k-describe-position-forwards-and-backwards"
@@ -1095,7 +1095,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "draw_space",
         "slug": "k-describe-position-above-and-below"
@@ -1146,7 +1146,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "row3",
         "slug": "k-recognise-and-name-3d-shapes"
@@ -1197,7 +1197,7 @@
         "id": "K_Recognise_and_name_3D_shapes",
         "title": "Recognize and name 3D shapes",
         "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "week": "W18",
+        "week": "W21",
         "problem": "You Do 4",
         "helper": "mixrow",
         "slug": "k-recognise-and-name-3d-shapes"
@@ -1248,7 +1248,7 @@
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
         "url": "/lessons/g1-count-sides-on-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "replace",
         "slug": "g1-count-sides-on-2d-shapes"
@@ -1311,7 +1311,7 @@
         "id": "G1_Count_sides_on_2D_shapes",
         "title": "Count sides on 2D shapes",
         "url": "/lessons/g1-count-sides-on-2d-shapes/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "shape",
         "slug": "g1-count-sides-on-2d-shapes"
@@ -1363,7 +1363,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 4",
         "helper": "dotgrid",
         "slug": "k-build-and-draw-shapes"
@@ -1413,7 +1413,7 @@
         "id": "K_Build_and_draw_shapes",
         "title": "Build and draw shapes",
         "url": "/lessons/k-build-and-draw-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 5",
         "helper": "sticks",
         "slug": "k-build-and-draw-shapes"
@@ -1466,7 +1466,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "stacked_q",
         "slug": "k-compose-shapes-from-smaller-shapes"
@@ -1516,7 +1516,7 @@
         "id": "K_Compose_shapes",
         "title": "Compose shapes from smaller shapes",
         "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "week": "W20",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "tiles",
         "slug": "k-compose-shapes-from-smaller-shapes"
@@ -1536,7 +1536,7 @@
        ]
       }
      ],
-     "week": "W21"
+     "week": "W25"
     }
    }
   }
@@ -1547,11 +1547,11 @@
  "blocks": [
   {
    "id": "5",
-   "weeks": "W17-W21"
+   "weeks": "W19-W25"
   }
  ],
- "pre_week": "W17",
- "post_week": "W21",
+ "pre_week": "W19",
+ "post_week": "W25",
  "standards_taught": [
   "K.G.A.1",
   "K.G.A.2",

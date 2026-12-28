@@ -46,7 +46,7 @@
     {
      "id": "G3_Understand_angles_as_turns",
      "title": "Understand angles as turns",
-     "week": "W25",
+     "week": "W22",
      "codes": [
       "4.MD.C.5"
      ],
@@ -60,7 +60,7 @@
     {
      "id": "G3_Identify_angles",
      "title": "Identify angles",
-     "week": "W26",
+     "week": "W22",
      "codes": [
       "3.G.A.1",
       "4.MD.C.5"
@@ -75,7 +75,7 @@
     {
      "id": "G4_Understand_and_use_degrees",
      "title": "Understand and use degrees",
-     "week": "W26",
+     "week": "W22",
      "codes": [
       "4.MD.C.6"
      ],
@@ -89,7 +89,7 @@
     {
      "id": "G4_Measure_angles_up_to_180",
      "title": "Measure angles up to 180°",
-     "week": "W26",
+     "week": "W22",
      "codes": [
       "4.MD.C.6"
      ],
@@ -142,7 +142,7 @@
     {
      "id": "G4_Calculate_angles_on_a_straight_line",
      "title": "Calculate angles on a straight line",
-     "week": "W27",
+     "week": "W26",
      "codes": [
       "4.MD.C.7"
      ],
@@ -632,7 +632,7 @@
         "id": "G3_Identify_angles",
         "title": "Identify angles",
         "url": "/lessons/g3-identify-angles/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "draw_space",
         "slug": "g3-identify-angles"
@@ -684,7 +684,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "clock_turn",
         "slug": "g4-understand-and-use-degrees"
@@ -734,7 +734,7 @@
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
         "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W26",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "P",
         "slug": "g4-measure-angles-up-to-180"
@@ -1367,7 +1367,7 @@
         "id": "G3_Identify_angles",
         "title": "Identify angles",
         "url": "/lessons/g3-identify-angles/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "draw_space",
         "slug": "g3-identify-angles"
@@ -1419,7 +1419,7 @@
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
         "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "clock_turn",
         "slug": "g4-understand-and-use-degrees"
@@ -1469,7 +1469,7 @@
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
         "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W26",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": "P",
         "slug": "g4-measure-angles-up-to-180"

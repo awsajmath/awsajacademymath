@@ -199,7 +199,7 @@
  },
  "unit_tests": {
   "about": "Lesson-focused unit assessments, every unit PK4-G5, three versions (Standard, Priority, Essential pacing), pre and post. Built by lessons/_kit/render_unit_test.py; items from real lesson problems (tests/lesson_items.py).",
-  "generated": "2026-12-26",
+  "generated": "2026-12-28",
   "units": [
    {
     "unit": "PK.CC.1",
@@ -2626,9 +2626,10 @@
     },
     "versions": {
      "standard": {
-      "test_week": "W18",
+      "test_week": "W20",
       "lessons": [
        "K_Describe_turns",
+       "K_Ordinal_numbers",
        "K_Describe_position_left_and_right",
        "K_Describe_position_forwards_and_backwards",
        "K_Describe_position_above_and_below"
@@ -2637,19 +2638,19 @@
        "pre": {
         "paper": "k-position-and-direction/standard-pre.pdf",
         "key": "k-position-and-direction/standard-pre-key.pdf",
-        "items": 8,
-        "pages": 5
+        "items": 5,
+        "pages": 4
        },
        "post": {
         "paper": "k-position-and-direction/standard-post.pdf",
         "key": "k-position-and-direction/standard-post-key.pdf",
-        "items": 8,
-        "pages": 3
+        "items": 5,
+        "pages": 2
        }
       }
      },
      "priority": {
-      "test_week": "W18",
+      "test_week": "W20",
       "lessons": [
        "K_Describe_turns",
        "K_Describe_position_left_and_right",
@@ -2672,7 +2673,7 @@
       }
      },
      "essential": {
-      "test_week": "W18",
+      "test_week": "W20",
       "lessons": [
        "K_Describe_position_above_and_below",
        "K_Describe_position_left_and_right",
@@ -2811,7 +2812,7 @@
     },
     "versions": {
      "standard": {
-      "test_week": "W23",
+      "test_week": "W34",
       "lessons": [
        "G1_Bonds_to_10",
        "G1_Bonds_to_100_tens",
@@ -2831,14 +2832,15 @@
        "G1_Word_problems_join_and_take_away",
        "G1_Word_problems_put_together_and_take_apart",
        "G1_Word_problems_how_many_more_how_many_fewer",
-       "G1_Word_problems_within_20_bar_models"
+       "G1_Word_problems_within_20_bar_models",
+       "G1_Mixed_addition_and_subtraction"
       ],
       "files": {
        "pre": {
         "paper": "g1-addition-and-subtraction/standard-pre.pdf",
         "key": "g1-addition-and-subtraction/standard-pre-key.pdf",
         "items": 12,
-        "pages": 8
+        "pages": 9
        },
        "post": {
         "paper": "g1-addition-and-subtraction/standard-post.pdf",
@@ -2849,7 +2851,7 @@
       }
      },
      "priority": {
-      "test_week": "W23",
+      "test_week": "W35",
       "lessons": [
        "G1_Bonds_to_10",
        "G1_Bonds_to_100_tens",
@@ -2869,14 +2871,15 @@
        "G1_Word_problems_join_and_take_away",
        "G1_Word_problems_put_together_and_take_apart",
        "G1_Word_problems_how_many_more_how_many_fewer",
-       "G1_Word_problems_within_20_bar_models"
+       "G1_Word_problems_within_20_bar_models",
+       "G1_Mixed_addition_and_subtraction"
       ],
       "files": {
        "pre": {
         "paper": "g1-addition-and-subtraction/priority-pre.pdf",
         "key": "g1-addition-and-subtraction/priority-pre-key.pdf",
         "items": 12,
-        "pages": 8
+        "pages": 9
        },
        "post": {
         "paper": "g1-addition-and-subtraction/priority-post.pdf",
@@ -2887,7 +2890,7 @@
       }
      },
      "essential": {
-      "test_week": "W24",
+      "test_week": "W35",
       "lessons": [
        "G1_Bonds_to_10",
        "G1_Add_by_making_10",
@@ -3789,49 +3792,51 @@
     },
     "versions": {
      "standard": {
-      "test_week": "W29",
+      "test_week": "W33",
       "lessons": [
        "G2_Multiplication_equal_groups",
+       "G2_Use_arrays",
        "G2_Odd_and_even_numbers"
       ],
       "files": {
        "pre": {
         "paper": "g2-multiplication-and-division-a/standard-pre.pdf",
         "key": "g2-multiplication-and-division-a/standard-pre-key.pdf",
-        "items": 4,
-        "pages": 4
+        "items": 6,
+        "pages": 5
        },
        "post": {
         "paper": "g2-multiplication-and-division-a/standard-post.pdf",
         "key": "g2-multiplication-and-division-a/standard-post-key.pdf",
-        "items": 4,
+        "items": 6,
         "pages": 2
        }
       }
      },
      "priority": {
-      "test_week": "W30",
+      "test_week": "W34",
       "lessons": [
        "G2_Multiplication_equal_groups",
+       "G2_Use_arrays",
        "G2_Odd_and_even_numbers"
       ],
       "files": {
        "pre": {
         "paper": "g2-multiplication-and-division-a/priority-pre.pdf",
         "key": "g2-multiplication-and-division-a/priority-pre-key.pdf",
-        "items": 4,
-        "pages": 4
+        "items": 6,
+        "pages": 5
        },
        "post": {
         "paper": "g2-multiplication-and-division-a/priority-post.pdf",
         "key": "g2-multiplication-and-division-a/priority-post-key.pdf",
-        "items": 4,
+        "items": 6,
         "pages": 2
        }
       }
      },
      "essential": {
-      "test_week": "W30",
+      "test_week": "W33",
       "lessons": [
        "G2_Multiplication_equal_groups",
        "G2_Odd_and_even_numbers"
@@ -4353,7 +4358,7 @@
     },
     "versions": {
      "standard": {
-      "test_week": "W26",
+      "test_week": "W30",
       "lessons": [
        "G2_Measure_and_draw_accurately",
        "G2_Recognise_and_describe_2D_shapes",
@@ -4379,30 +4384,31 @@
       }
      },
      "priority": {
-      "test_week": "W26",
+      "test_week": "W30",
       "lessons": [
        "G2_Recognise_and_describe_2D_shapes",
        "G2_Recognise_and_describe_3D_shapes",
        "G2_Turns_and_angles",
-       "G2_Right_angles"
+       "G2_Right_angles",
+       "G2_Draw_polygons"
       ],
       "files": {
        "pre": {
         "paper": "g2-shape/priority-pre.pdf",
         "key": "g2-shape/priority-pre-key.pdf",
-        "items": 4,
+        "items": 6,
         "pages": 4
        },
        "post": {
         "paper": "g2-shape/priority-post.pdf",
         "key": "g2-shape/priority-post-key.pdf",
-        "items": 4,
-        "pages": 2
+        "items": 6,
+        "pages": 3
        }
       }
      },
      "essential": {
-      "test_week": "W26",
+      "test_week": "W30",
       "lessons": [
        "G2_Recognise_and_describe_2D_shapes",
        "G2_Recognise_and_describe_3D_shapes",
@@ -4803,6 +4809,7 @@
        "G2_Understand_the_denominators_of_unit_fractions",
        "G3_Understand_the_whole",
        "G2_Understand_the_numerators_of_non_unit_fractions",
+       "G2_Fractions_on_a_number_line",
        "G2_Compare_and_order_unit_fractions",
        "G2_Compare_and_order_non_unit_fractions",
        "G3_Understand_improper_fractions",
@@ -4814,13 +4821,13 @@
        "pre": {
         "paper": "g3-fractions/priority-pre.pdf",
         "key": "g3-fractions/priority-pre-key.pdf",
-        "items": 12,
-        "pages": 5
+        "items": 13,
+        "pages": 6
        },
        "post": {
         "paper": "g3-fractions/priority-post.pdf",
         "key": "g3-fractions/priority-post-key.pdf",
-        "items": 12,
+        "items": 13,
         "pages": 4
        }
       }
@@ -5147,7 +5154,7 @@
     },
     "versions": {
      "standard": {
-      "test_week": "W31",
+      "test_week": "W33",
       "lessons": [
        "G3_Area_as_multiplication",
        "G3_Distributive_and_additive_area",
@@ -5160,13 +5167,13 @@
        "G3_Perimeter_of_regular_polygons",
        "G3_Perimeter_of_polygons",
        "G2_Use_scales",
+       "G3_Measure_and_estimate_mass_and_liquid_volume",
        "G2_Measure_mass_in_kilograms_and_grams",
        "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
-       "G3_Measure_and_estimate_mass_and_liquid_volume",
-       "G3_Measure_to_the_half_and_quarter_inch",
-       "G3_Build_a_line_plot_from_inch_measurements",
        "G2_Add_and_subtract_mass",
+       "G3_Measure_to_the_half_and_quarter_inch",
        "G1_Four_operations_with_volume_and_capacity",
+       "G3_Build_a_line_plot_from_inch_measurements",
        "G3_Partition_shapes_into_equal_areas"
       ],
       "files": {
@@ -5185,15 +5192,16 @@
       }
      },
      "priority": {
-      "test_week": "W31",
+      "test_week": "W33",
       "lessons": [
-       "G3_Perimeter_on_a_grid",
        "G2_What_is_perimeter",
+       "G3_Perimeter_on_a_grid",
        "G3_Area_as_multiplication",
        "G3_Distributive_and_additive_area",
        "G3_Perimeter_of_a_rectangle",
        "G3_Perimeter_of_rectilinear_shapes",
        "G3_Calculate_the_perimeter_of_rectilinear_shapes",
+       "G3_Find_missing_lengths_in_rectilinear_shapes",
        "G3_Measure_and_estimate_mass_and_liquid_volume",
        "G2_Use_scales",
        "G2_Measure_mass_in_kilograms_and_grams",
@@ -5207,7 +5215,7 @@
         "paper": "g3-length-and-perimeter/priority-pre.pdf",
         "key": "g3-length-and-perimeter/priority-pre-key.pdf",
         "items": 12,
-        "pages": 9
+        "pages": 8
        },
        "post": {
         "paper": "g3-length-and-perimeter/priority-post.pdf",
@@ -5218,10 +5226,10 @@
       }
      },
      "essential": {
-      "test_week": "W31",
+      "test_week": "W33",
       "lessons": [
-       "G2_What_is_perimeter",
        "G3_Area_as_multiplication",
+       "G2_What_is_perimeter",
        "G3_Distributive_and_additive_area",
        "G3_Perimeter_on_a_grid",
        "G3_Perimeter_of_a_rectangle",
@@ -7255,7 +7263,7 @@
     },
     "versions": {
      "standard": {
-      "test_week": "W31",
+      "test_week": "W29",
       "lessons": [
        "G5_Order_of_operations",
        "G5_Evaluate_expressions_with_brackets",
@@ -7263,26 +7271,25 @@
        "G5_1_step_function_machines",
        "G5_2_step_function_machines",
        "G5_Form_ordered_pairs",
-       "G5_Generate_two_sequences",
-       "G5_Solve_one_step_equations_with_a_bar_model"
+       "G5_Generate_two_sequences"
       ],
       "files": {
        "pre": {
         "paper": "g5-operations-and-algebra/standard-pre.pdf",
         "key": "g5-operations-and-algebra/standard-pre-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 6
        },
        "post": {
         "paper": "g5-operations-and-algebra/standard-post.pdf",
         "key": "g5-operations-and-algebra/standard-post-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 3
        }
       }
      },
      "priority": {
-      "test_week": "W31",
+      "test_week": "W29",
       "lessons": [
        "G5_Order_of_operations",
        "G5_1_step_function_machines",
@@ -7290,26 +7297,25 @@
        "G5_2_step_function_machines",
        "G5_Write_and_interpret_numerical_expressions",
        "G5_Form_ordered_pairs",
-       "G5_Generate_two_sequences",
-       "G5_Solve_one_step_equations_with_a_bar_model"
+       "G5_Generate_two_sequences"
       ],
       "files": {
        "pre": {
         "paper": "g5-operations-and-algebra/priority-pre.pdf",
         "key": "g5-operations-and-algebra/priority-pre-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 6
        },
        "post": {
         "paper": "g5-operations-and-algebra/priority-post.pdf",
         "key": "g5-operations-and-algebra/priority-post-key.pdf",
-        "items": 8,
+        "items": 7,
         "pages": 3
        }
       }
      },
      "essential": {
-      "test_week": "W31",
+      "test_week": "W29",
       "lessons": [
        "G5_Order_of_operations",
        "G5_Evaluate_expressions_with_brackets",
@@ -7834,32 +7840,34 @@
      "standard": {
       "test_week": "W26",
       "lessons": [
+       "G4_Problem_solving_with_coordinates",
        "G5_Line_graphs",
        "G4_Draw_line_graphs",
+       "G4_Regular_and_irregular_polygons",
        "G5_Classify_two_dimensional_figures_in_a_hierarchy"
       ],
       "files": {
        "pre": {
         "paper": "g5-shape/standard-pre.pdf",
         "key": "g5-shape/standard-pre-key.pdf",
-        "items": 5,
+        "items": 7,
         "pages": 4
        },
        "post": {
         "paper": "g5-shape/standard-post.pdf",
         "key": "g5-shape/standard-post-key.pdf",
-        "items": 5,
-        "pages": 2
+        "items": 7,
+        "pages": 3
        }
       }
      },
      "priority": {
       "test_week": "W26",
       "lessons": [
-       "G4_Problem_solving_with_coordinates",
        "G5_Line_graphs",
-       "G5_Classify_two_dimensional_figures_in_a_hierarchy",
-       "G4_Draw_line_graphs"
+       "G4_Draw_line_graphs",
+       "G4_Regular_and_irregular_polygons",
+       "G5_Classify_two_dimensional_figures_in_a_hierarchy"
       ],
       "files": {
        "pre": {
@@ -7879,20 +7887,21 @@
      "essential": {
       "test_week": "W26",
       "lessons": [
+       "G5_Line_graphs",
        "G5_Classify_two_dimensional_figures_in_a_hierarchy"
       ],
       "files": {
        "pre": {
         "paper": "g5-shape/essential-pre.pdf",
         "key": "g5-shape/essential-pre-key.pdf",
-        "items": 3,
+        "items": 4,
         "pages": 3
        },
        "post": {
         "paper": "g5-shape/essential-post.pdf",
         "key": "g5-shape/essential-post-key.pdf",
-        "items": 3,
-        "pages": 1
+        "items": 4,
+        "pages": 2
        }
       }
      }
@@ -7918,49 +7927,49 @@
     },
     "versions": {
      "standard": {
-      "test_week": "W24",
+      "test_week": "W23",
       "lessons": [
        "G5_The_first_quadrant",
-       "G4_Read_and_plot_coordinates",
-       "G4_Problem_solving_with_coordinates"
+       "G4_Read_and_plot_coordinates"
       ],
       "files": {
        "pre": {
         "paper": "g5-position-and-direction/standard-pre.pdf",
         "key": "g5-position-and-direction/standard-pre-key.pdf",
-        "items": 5,
+        "items": 4,
         "pages": 3
        },
        "post": {
         "paper": "g5-position-and-direction/standard-post.pdf",
         "key": "g5-position-and-direction/standard-post-key.pdf",
-        "items": 5,
+        "items": 4,
         "pages": 2
        }
       }
      },
      "priority": {
-      "test_week": "W24",
+      "test_week": "W23",
       "lessons": [
-       "G5_The_first_quadrant"
+       "G5_The_first_quadrant",
+       "G4_Problem_solving_with_coordinates"
       ],
       "files": {
        "pre": {
         "paper": "g5-position-and-direction/priority-pre.pdf",
         "key": "g5-position-and-direction/priority-pre-key.pdf",
-        "items": 3,
-        "pages": 2
+        "items": 4,
+        "pages": 3
        },
        "post": {
         "paper": "g5-position-and-direction/priority-post.pdf",
         "key": "g5-position-and-direction/priority-post-key.pdf",
-        "items": 3,
-        "pages": 1
+        "items": 4,
+        "pages": 2
        }
       }
      },
      "essential": {
-      "test_week": "W24",
+      "test_week": "W23",
       "lessons": [
        "G5_The_first_quadrant"
       ],

@@ -3148,10 +3148,10 @@
    "sig_now": "560f19cf7a50",
    "q": "10 candies. Sam has 2. Mo has the rest. How many candies does Mo have?",
    "seen_in": "quiz-k-priority/w26 5",
-   "why": "The question says candies but the answer line said candies.",
+   "why": "The question says candies but the answer line said sweets.",
    "student": [
     [
-     " candies.",
+     " sweets.",
      " candies."
     ]
    ],
@@ -3171,10 +3171,10 @@
    "sig_now": "8b63f000b3f4",
    "q": "10 candies. Sam has 3. Mo has the rest. How many candies does Mo have?",
    "seen_in": "quiz-k-essential/w23 1",
-   "why": "The question says candies but the answer line said candies.",
+   "why": "The question says candies but the answer line said sweets.",
    "student": [
     [
-     " candies.",
+     " sweets.",
      " candies."
     ]
    ],
@@ -23810,7 +23810,7 @@
    "why": "The answer line said \"sweets\"; the question says candies.",
    "student": [
     [
-     " candies.",
+     " sweets.",
      " candies."
     ]
    ],
@@ -23835,7 +23835,7 @@
    "why": "The answer line said \"sweets\"; the question says candies.",
    "student": [
     [
-     " candies.",
+     " sweets.",
      " candies."
     ]
    ],
@@ -23860,7 +23860,7 @@
    "why": "The answer line said \"sweets\"; the question says candies. The key boxes were empty.",
    "student": [
     [
-     "</span> candies</span>",
+     "</span> sweets</span>",
      "</span> candies</span>"
     ]
    ],

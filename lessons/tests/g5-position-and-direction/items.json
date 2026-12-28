@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W24",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "G5_The_first_quadrant",
      "title": "The first quadrant",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "5.G.A.1",
       "5.G.A.2"
@@ -42,28 +42,17 @@
     {
      "id": "G4_Read_and_plot_coordinates",
      "title": "Read and plot coordinates",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "5.G.A.1",
       "4.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Problem_solving_with_coordinates",
-     "title": "Problem solving with coordinates",
-     "week": "W24",
-     "codes": [
-      "5.G.A.2",
-      "4.G.A.1",
-      "5.G.A.1"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 4,
     "findings": [
      {
       "level": "WARN",
@@ -79,12 +68,6 @@
      },
      {
       "level": "WARN",
-      "where": "G5.G.2 Standard pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Problem_solving_with_coordinates as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G5.G.2 Standard post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_The_first_quadrant as the lesson has it"
@@ -94,12 +77,6 @@
       "where": "G5.G.2 Standard post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_The_first_quadrant as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.G.2 Standard post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Problem_solving_with_coordinates as the lesson has it"
      }
     ]
    },
@@ -109,7 +86,7 @@
      "paper": "g5-position-and-direction/standard-pre.pdf",
      "key": "g5-position-and-direction/standard-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_G_2-standard-pre-1",
@@ -147,7 +124,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "RG"
        },
@@ -190,7 +167,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "RG"
        },
@@ -229,7 +206,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "RG"
        },
@@ -267,7 +244,7 @@
         "id": "G4_Read_and_plot_coordinates",
         "title": "Read and plot coordinates",
         "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 2",
         "helper": "hstack"
        },
@@ -275,56 +252,17 @@
        "numbers_changed": {
         "7": "8"
        }
-      },
-      {
-       "id": "G5_G_2-standard-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.G.A.2",
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2 · 5.G.A.1",
-       "prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
-       "form_prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(1, 5)",
-       "accept": [
-        "(1, 5)"
-       ],
-       "paper_answer": "(1, 5)",
-       "answer_full": "(1, 5)",
-       "points": 1,
-       "help": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Problem_solving_with_coordinates",
-        "title": "Problem solving with coordinates",
-        "url": "/lessons/g4-problem-solving-with-coordinates/",
-        "week": "W24",
-        "problem": "Exit ticket 1",
-        "helper": "hstack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ],
      "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 8"
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-position-and-direction/standard-post.pdf",
      "key": "g5-position-and-direction/standard-post-key.pdf",
      "pages": 2,
-     "minutes": 5,
+     "minutes": 4,
      "items": [
       {
        "id": "G5_G_2-standard-post-1",
@@ -362,7 +300,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "RG"
        },
@@ -405,7 +343,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "RG"
        },
@@ -444,7 +382,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 6",
         "helper": "RG"
        },
@@ -482,7 +420,7 @@
         "id": "G4_Read_and_plot_coordinates",
         "title": "Read and plot coordinates",
         "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W23",
+        "week": "W22",
         "problem": "Exit ticket 2",
         "helper": "hstack"
        },
@@ -490,45 +428,6 @@
        "numbers_changed": {
         "7": "9"
        }
-      },
-      {
-       "id": "G5_G_2-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "5.G.A.2",
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.2 · 5.G.A.1",
-       "prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
-       "form_prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(6, 6)",
-       "accept": [
-        "(6, 6)"
-       ],
-       "paper_answer": "(6, 6)",
-       "answer_full": "(6, 6)",
-       "points": 1,
-       "help": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-standard-post-5.png",
-       "source_lesson": {
-        "id": "G4_Problem_solving_with_coordinates",
-        "title": "Problem solving with coordinates",
-        "url": "/lessons/g4-problem-solving-with-coordinates/",
-        "week": "W24",
-        "problem": "Exit ticket 2",
-        "helper": "hstack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ]
     }
@@ -537,22 +436,33 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W24",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "G5_The_first_quadrant",
      "title": "The first quadrant",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "5.G.A.1",
       "5.G.A.2"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Problem_solving_with_coordinates",
+     "title": "Problem solving with coordinates",
+     "week": "W22",
+     "codes": [
+      "5.G.A.2",
+      "4.G.A.1",
+      "5.G.A.1"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -568,6 +478,12 @@
      },
      {
       "level": "WARN",
+      "where": "G5.G.2 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Problem_solving_with_coordinates as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G5.G.2 Priority post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_The_first_quadrant as the lesson has it"
@@ -577,6 +493,12 @@
       "where": "G5.G.2 Priority post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_The_first_quadrant as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.G.2 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Problem_solving_with_coordinates as the lesson has it"
      }
     ]
    },
@@ -585,8 +507,8 @@
      "name": "Version A",
      "paper": "g5-position-and-direction/priority-pre.pdf",
      "key": "g5-position-and-direction/priority-pre-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_G_2-priority-pre-1",
@@ -624,7 +546,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "RG"
        },
@@ -667,7 +589,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "RG"
        },
@@ -706,23 +628,62 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "RG"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_2-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2",
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
+       "form_prompt": "A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(1, 5)",
+       "accept": [
+        "(1, 5)"
+       ],
+       "paper_answer": "(1, 5)",
+       "answer_full": "(1, 5)",
+       "points": 1,
+       "help": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A rectangle has vertices (1, 2), (6, 2) and (6, 5). Find the 4th vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-position-and-direction/priority-post.pdf",
      "key": "g5-position-and-direction/priority-post-key.pdf",
-     "pages": 1,
-     "minutes": 3,
+     "pages": 2,
+     "minutes": 4,
      "items": [
       {
        "id": "G5_G_2-priority-post-1",
@@ -760,7 +721,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "RG"
        },
@@ -803,7 +764,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "RG"
        },
@@ -842,9 +803,48 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 6",
         "helper": "RG"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_G_2-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "5.G.A.2",
+        "5.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.2 · 5.G.A.1",
+       "prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form_prompt": "A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "(6, 6)",
+       "accept": [
+        "(6, 6)"
+       ],
+       "paper_answer": "(6, 6)",
+       "answer_full": "(6, 6)",
+       "points": 1,
+       "help": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A square has sides of 4. Its bottom left vertex is (2, 2). Find the top right vertex.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-position-and-direction/img/G5_G_2-priority-post-4.png",
+       "source_lesson": {
+        "id": "G4_Problem_solving_with_coordinates",
+        "title": "Problem solving with coordinates",
+        "url": "/lessons/g4-problem-solving-with-coordinates/",
+        "week": "W22",
+        "problem": "Exit ticket 2",
+        "helper": "hstack"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -856,12 +856,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W24",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "G5_The_first_quadrant",
      "title": "The first quadrant",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "5.G.A.1",
       "5.G.A.2"
@@ -943,7 +943,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "RG"
        },
@@ -986,7 +986,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "RG"
        },
@@ -1025,7 +1025,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "RG"
        },
@@ -1079,7 +1079,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "RG"
        },
@@ -1122,7 +1122,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "RG"
        },
@@ -1161,7 +1161,7 @@
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
         "url": "/lessons/g5-the-first-quadrant/",
-        "week": "W23",
+        "week": "W22",
         "problem": "You Do 6",
         "helper": "RG"
        },
