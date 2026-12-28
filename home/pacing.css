@@ -199,7 +199,16 @@
 /* shading behind the lessons in the domain's color (strand pages: the strand's), each lesson its own white card with that color on the side (Tim, 23 Dec) */
 .pc-in{--e:var(--sh,var(--c,#F6C96A));background:color-mix(in srgb,var(--e) 38%,#fff);padding:12px 14px 16px;display:grid;gap:7px;grid-template-columns:minmax(0,1fr)}
 .pc-in .pc-row:not(.pc-lh),.pc-in .pc-test{border:1.5px solid var(--pl2);border-left:8px solid var(--e);border-radius:12px;padding-left:10px;padding-right:10px}
-.pc-in .pc-test{border-left-color:var(--p3);box-shadow:none;background:color-mix(in srgb,var(--e) 9%,#fff)}.pc-in .pc-test.req{border-left-color:#B3261E}
+/* assessments in the domain's color (Ana, 28 Dec): suggested a lighter shade with a dashed border, required the full color with a thick black one */
+.pc-in .pc-test{background:color-mix(in srgb,var(--e) 62%,#fff);border:2px dashed var(--pk);border-left:8px solid var(--pk);box-shadow:none}
+.pc-in .pc-test.req{background:var(--e);border:4px solid var(--pk);border-left-width:14px;padding-left:6px;padding-right:8px}
+.pc-in .pc-test .pc-tt small{color:var(--pk)}
+/* the strand pages' required rows sit in their own black box: the same color and tag */
+:is(.pw-start,.pw-end) .pc-test.req{background:var(--sh,var(--c,#F6C96A));border-left:14px solid var(--pk);padding-left:10px}
+:is(.pw-start,.pw-end) .pc-test .pc-tt small,:is(.pw-start,.pw-end) .pc-test .pc-tt small.nt{color:var(--pk)}
+:is(.pw-start,.pw-end) .pc-test.req+.pc-test.req{border-top:2px solid var(--pk)}
+:is(.pc-in,.pw-start,.pw-end) .pc-tag{font-size:13px;font-weight:800;padding:7px 0 6px;color:var(--pk);border-color:var(--pk)}
+:is(.pc-in,.pw-start,.pw-end) .pc-test.req .pc-tag{background:var(--pk);color:#fff}:is(.pc-in,.pw-start,.pw-end) .pc-test.req .pc-tag::before{content:"\2605  ";content:"\2605  " / ""}
 .pc-in .pc-row.now{box-shadow:none;background:#fff}
 .pc-in .pc-row.pc-lh{background:none;border:0;padding:0 11.5px 0 18px;min-height:20px;margin-bottom:-4px}
 .pc-in>.pc-note{border:0;background:none;padding:4px 10px}.pc-in>.pc-sec{border-radius:10px}
