@@ -14,3 +14,10 @@ Build (lessons/_kit/tracker/): map_strands.py (code -> strand from lesson tags o
 EE codes with the same words merged, e.g. M.EE.3.NF.1-3); ican.json (the plain lines); render_pdf.py; build_xlsx.py.
 Rebuild: python3 lessons/_kit/tracker/map_strands.py && python3 lessons/_kit/tracker/render_pdf.py && python3 lessons/_kit/tracker/build_xlsx.py
 Rows: CCSS 174 (all top-level K-5 standards + 21 PK4 rows), EE 91. Lessons per code come from home/std_index.json (some tags look loose, e.g. 2.NBT.A.4 lists Compare mass).
+
+## One class file per grade (Ana, 28 Dec 2026: picked "A: one file per class")
+Class list (groups optional, pathway and pacing per group), scores for both pathways for the whole year, CCSS and EE standards, Summary by domain or unit.
+Build: python3 lessons/_kit/tracker/build_class.py G3 [out folder]. Quizzes, assessments and points come from lessons/tests/*.json, so rebuild after they change.
+Files: lessons/tests/skills-tracker/class-tracker-<grade>.xlsx and class-tracker-intervention.xlsx (Intervention only: every strand and step, PK4 to Grade 5).
+Build all: build_class.py all. Then check_class.py fills copies with made-up scores and compares every Summary number (needs LibreOffice).
+Shown on the Assessments page, each grade page and each strand page (assess-lib.js, ctBlock). Blank files only: never save student names or scores in this repository.
