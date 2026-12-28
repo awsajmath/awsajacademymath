@@ -23,9 +23,15 @@
   27731,
   "6fec58e473"
  ],
+ "A lesson starts at 08:35. It ends at 09:20. Find how long the lesson is.": [
+  "يبدأ الدرس الساعة 8:35. ينتهي الدرس الساعة 9:20. أوجد مدة الدرس.",
+  120031,
+  27614,
+  "6ce7622148"
+ ],
  "Make a bus schedule. The trip from School to the Library takes 1 h 15 min.": [
   "اصنع جدولا للحافلات. مدة الرحلة من المدرسة إلى المكتبة ساعة واحدة و15 دقيقة.",
-  120031,
+  147645,
   22917,
   "8d0e37ea1f"
  ]

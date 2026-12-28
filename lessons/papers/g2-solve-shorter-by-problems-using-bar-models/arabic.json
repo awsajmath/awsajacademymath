@@ -23,39 +23,51 @@
   22674,
   "9469f9154d"
  ],
+ "The board is 90 cm. The strip is 55 cm. Write the lengths in the bars. Find how much shorter the strip is.": [
+  "طول اللوحة 90 سنتيمترا. طول الشريط 55 سنتيمترا. اكتب الأطوال في النموذج. بكم سنتيمترا يقل طول الشريط عن طول اللوحة؟",
+  109627,
+  32276,
+  "bbd85f2c5d"
+ ],
  "The eraser is 5 cm. The ruler is 12 cm. Find how much shorter the eraser is.": [
   "طول الممحاة 5 سنتيمترات. طول المسطرة 12 سنتيمترا. بكم سنتيمترا يقل طول الممحاة عن المسطرة؟",
-  109627,
+  141903,
   26256,
   "28229b622f"
  ],
  "The blue ribbon is 40 cm. The green ribbon is 70 cm. Find how much shorter the blue ribbon is.": [
   "طول الشريط الأزرق 40 سنتيمترا. طول الشريط الأخضر 70 سنتيمترا. بكم سنتيمترا يقل طول الشريط الأزرق عن الشريط الأخضر؟",
-  135883,
+  168159,
   34169,
   "ea8da686ee"
  ],
  "Sara's rope is 46 inches. Ali's rope is 83 inches. Find how much shorter Sara's rope is.": [
   "طول حبل سارة 46 بوصة. طول حبل علي 83 بوصة. بكم بوصة يقل طول حبل سارة عن طول حبل علي؟",
-  170052,
+  202328,
   26731,
   "8c73b4f6bf"
  ],
  "The table is 64 inches. The bench is 25 inches shorter. Find the length of the bench.": [
   "طول الطاولة 64 بوصة. المقعد أقصر منها بـ 25 بوصة. أوجد طول المقعد.",
-  196783,
+  229059,
   21524,
   "78e24b1b23"
  ],
  "The string is 12 inches shorter than the rope. Find 3 ways.": [
   "الخيط أقصر من الحبل بـ 12 بوصة. أوجد 3 طرق.",
-  218307,
+  250583,
   15208,
   "ba5aec7684"
  ],
+ "The poster is 75 cm. The card is 38 cm. Write the lengths in the bars. Find how much shorter the card is.": [
+  "طول الملصق 75 سنتيمترا. طول البطاقة 38 سنتيمترا. اكتب الأطوال في النموذج. بكم سنتيمترا يقل طول البطاقة عن طول الملصق؟",
+  265791,
+  38522,
+  "32cccb8699"
+ ],
  "The pencil is 19 cm. The crayon is between 8 and 14 cm. Find 3 ways.": [
   "طول قلم الرصاص 19 سنتيمترا. طول قلم التلوين بين 8 و14 سنتيمترا. أوجد 3 طرق.",
-  233515,
+  304313,
   26733,
   "ecded1f46a"
  ]

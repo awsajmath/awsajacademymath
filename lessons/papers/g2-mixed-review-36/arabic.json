@@ -1,0 +1,20 @@
+{
+ "A desk is 92 cm. A shelf is 55 cm. How much shorter is the shelf?": [
+  "طول المكتب 92 سنتيمترا. طول الرف 55 سنتيمترا. بكم سنتيمترا يقل طول الرف عن طول المكتب؟",
+  0,
+  28160,
+  "7409919f39"
+ ],
+ "Each pack has 50 cards. How many cards are in 8 packs?": [
+  "في كل علبة 50 بطاقة. كم بطاقة في 8 علب؟",
+  28160,
+  11805,
+  "aa2b21288a"
+ ],
+ "The pink ribbon is 86 cm. The black ribbon is 24 cm shorter. How long is the black ribbon?": [
+  "طول الشريط الوردي 86 سنتيمترا. الشريط الأسود أقصر منه بـ 24 سنتيمترا. كم سنتيمترا طول الشريط الأسود؟",
+  39965,
+  33199,
+  "ebd7f22c5f"
+ ]
+}

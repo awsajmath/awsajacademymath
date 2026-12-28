@@ -5,40 +5,40 @@
   13959,
   "61f2cd6d08"
  ],
- "Hamad has 11 apples. He eats 1 apple. How many apples are left?": [
-  "لدى حمد 11 تفاحة. يأكل تفاحة واحدة. كم تفاحة بقيت؟",
-  13959,
-  13896,
-  "0c788d1138"
- ],
  "Aisha has 16 balls. She gets 1 more ball. How many balls now?": [
   "لدى عائشة 16 كرة. تحصل على كرة أخرى. كم كرة لديها الآن؟",
-  27855,
+  13959,
   14335,
   "9dee65a790"
  ],
- "13 children sit down. 1 more child sits down. How many children now?": [
-  "يجلس 13 طفلا. ثم يجلس طفل آخر. كم طفلا يجلس الآن؟",
+ "Hamad has 11 apples. He eats 1 apple. How many apples are left?": [
+  "لدى حمد 11 تفاحة. يأكل تفاحة واحدة. كم تفاحة بقيت؟",
+  28294,
+  13896,
+  "0c788d1138"
+ ],
+ "There are 15 cars. 1 car goes. How many cars are left?": [
+  "هناك 15 سيارة. تذهب سيارة واحدة. كم سيارة بقيت؟",
   42190,
-  13992,
-  "ef55049c01"
+  12684,
+  "01fe60879a"
  ],
  "Rami has 11 cars. He gets 1 more car. How many cars now?": [
   "لدى رامي 11 سيارة. يحصل على سيارة أخرى. كم سيارة لديه الآن؟",
-  56182,
+  54874,
   15589,
   "77f5133848"
  ],
  "Salma has 17 apples. She gets 1 more apple. How many apples now?": [
   "لدى سلمى 17 تفاحة. تحصل على تفاحة أخرى. كم تفاحة لديها الآن؟",
-  71771,
+  70463,
   15902,
   "bfbf644178"
  ],
- "There are 15 cars. 1 car goes. How many cars are left?": [
-  "هناك 15 سيارة. تذهب سيارة واحدة. كم سيارة بقيت؟",
-  87673,
-  12684,
-  "01fe60879a"
+ "13 children sit down. 1 more child sits down. How many children now?": [
+  "يجلس 13 طفلا. ثم يجلس طفل آخر. كم طفلا يجلس الآن؟",
+  86365,
+  13992,
+  "ef55049c01"
  ]
 }

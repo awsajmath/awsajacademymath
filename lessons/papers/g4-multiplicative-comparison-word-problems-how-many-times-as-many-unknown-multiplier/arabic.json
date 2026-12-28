@@ -23,58 +23,70 @@
   26818,
   "ebc70020cd"
  ],
+ "Joud ran 24 laps. Majid ran 6 laps. How many more? How many times as many?": [
+  "جرت جود 24 لفة. جرى ماجد 6 لفات. بكم يزيد عدد لفات جود على عدد لفات ماجد؟ عدد لفات جود يساوي كم مرة عدد لفات ماجد؟",
+  117765,
+  32415,
+  "4e9d74843c"
+ ],
  "A cat weighs 12 pounds. A dog weighs 4 times as much. What does the dog weigh?": [
   "وزن القطة 12 رطلا. وزن الكلب 4 أمثال وزن القطة. كم رطلا وزن الكلب؟",
-  117765,
+  150180,
   19415,
   "1a70ccb7c7"
  ],
  "A game costs QR 40. That is 5 times as much as a book. How much is the book?": [
   "ثمن اللعبة 40 ريالا. هذا يساوي 5 أمثال ثمن الكتاب. كم ريالا ثمن الكتاب؟",
-  137180,
+  169595,
   18682,
   "c605b04b52"
  ],
  "Esraa has 9 apples. Saad has 27. How many times as many does Saad have?": [
   "لدى إسراء 9 تفاحات. لدى سعد 27 تفاحة. عدد تفاحات سعد يساوي كم مرة عدد تفاحات إسراء؟",
-  155862,
+  188277,
   24852,
   "2a6f5bc729"
  ],
  "A shirt costs QR 8. A jacket costs QR 56. How many times as much is the jacket? Circle.": [
   "ثمن القميص 8 ريالات. ثمن السترة 56 ريالا. ثمن السترة يساوي كم مرة ثمن القميص؟ ضع دائرة حول الإجابة.",
-  180714,
+  213129,
   30942,
   "29cb37406a"
  ],
  "Choose 2 different prices. How many times as much is the greater price? Find 3 ways.": [
   "اختر سعرين مختلفين. السعر الأكبر يساوي كم مرة السعر الأصغر؟ أوجد 3 طرق.",
-  211656,
+  244071,
   20283,
   "73bc352bb3"
  ],
- "A watch costs QR 54. That is 6 times as much as a cap. How much is the cap?": [
-  "ثمن الساعة 54 ريالا. هذا يساوي 6 أمثال ثمن القبعة. كم ريالا ثمن القبعة؟",
-  231939,
-  21677,
-  "4d0c62aebe"
- ],
  "Ty has 15 cards. Al has 5. How many more cards does Ty have?": [
   "لدى تاي 15 بطاقة. لدى آل 5 بطاقات. بكم بطاقة يزيد ما لدى تاي على ما لدى آل؟",
-  253616,
+  264354,
   21335,
   "f202b77b0c"
  ],
+ "A watch costs QR 54. That is 6 times as much as a cap. How much is the cap?": [
+  "ثمن الساعة 54 ريالا. هذا يساوي 6 أمثال ثمن القبعة. كم ريالا ثمن القبعة؟",
+  285689,
+  21677,
+  "4d0c62aebe"
+ ],
  "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?": [
   "ثمن الدراجة 90 ريالا. هذا يساوي 9 أمثال ثمن الخوذة. كم ريالا ثمن الخوذة؟",
-  274951,
+  307366,
   18490,
   "5e1a306b5f"
  ],
  "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n.": [
   "قرأت مها 6 كتب. قرأ طارق 42 كتابا. عدد كتب طارق يساوي كم مرة عدد كتب مها؟ استخدم الحرف n.",
-  293441,
+  325856,
   27754,
   "8dba93d2e5"
+ ],
+ "Mona has 12 more cards than Ali. How many times as many does Mona have? Use whole numbers. Find 3 ways.": [
+  "لدى منى أكثر من علي بـ 12 بطاقة. عدد بطاقات منى يساوي كم مرة عدد بطاقات علي؟ استعمل أعدادا كاملة. أوجد 3 طرق.",
+  353610,
+  32203,
+  "4c10724d62"
  ]
 }

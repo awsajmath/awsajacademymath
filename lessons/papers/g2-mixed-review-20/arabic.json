@@ -1,0 +1,20 @@
+{
+ "A game costs 36 riyals. You pay 50 riyals. How much change do you get?": [
+  "ثمن اللعبة 36 ريالا. تدفع أنت 50 ريالا. كم ريالا الباقي لك؟",
+  0,
+  15785,
+  "5bf37424dc"
+ ],
+ "A box has 82 dates. We eat 47 dates. How many dates are left?": [
+  "في الصندوق 82 تمرة. نأكل 47 تمرة. كم تمرة بقيت؟",
+  15785,
+  18820,
+  "3256be5c08"
+ ],
+ "A pen costs 64 dh. You pay 100 dh. How much change do you get?": [
+  "ثمن القلم 64 درهما. تدفع أنت 100 درهم. كم درهما الباقي لك؟",
+  34605,
+  16750,
+  "7639e9c640"
+ ]
+}

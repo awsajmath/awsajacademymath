@@ -1,0 +1,14 @@
+{
+ "Ali faces east. Ali turns 180°. Which way does Ali face now?": [
+  "ينظر علي إلى الشرق. يدور علي 180°. إلى أي اتجاه ينظر علي الآن؟",
+  0,
+  17984,
+  "0eb40bc690"
+ ],
+ "Sara faces north. Sara turns clockwise to face west. How many degrees does Sara turn?": [
+  "تنظر سارة إلى الشمال. تدور سارة مع اتجاه عقارب الساعة حتى تنظر إلى الغرب. كم درجة تدور سارة؟",
+  17984,
+  25783,
+  "e993e98b1e"
+ ]
+}

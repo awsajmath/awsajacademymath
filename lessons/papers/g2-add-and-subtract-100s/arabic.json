@@ -1,7 +1,13 @@
 {
+ "Sara subtracts 200 from a number. Sara gets 721. Find the number Sara started with.": [
+  "تطرح سارة 200 من عدد. الناتج 721. أوجد العدد الذي بدأت به سارة.",
+  0,
+  20944,
+  "45f4679a59"
+ ],
  "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.": [
   "لدى عمر 351 ملصقا. يحصل عمر على 300 ملصق آخر. احسب ⁦351 + 300⁩.",
-  0,
+  20944,
   32629,
   "aad1d7dbfc"
  ]

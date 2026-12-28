@@ -1,0 +1,14 @@
+{
+ "A hall has 34 rows. Each row has 27 chairs. How many chairs are there?": [
+  "في القاعة 34 صفا. في كل صف 27 كرسيا. كم عدد الكراسي كلها؟",
+  0,
+  17526,
+  "04eadd3f18"
+ ],
+ "Ali reads 3 5 of a book. Sara reads 3 4 of the same book. Who reads more?": [
+  "يقرأ علي 3/5 كتاب. تقرأ سارة 3/4 الكتاب نفسه. من يقرأ أكثر؟",
+  17526,
+  19050,
+  "391fdf3653"
+ ]
+}

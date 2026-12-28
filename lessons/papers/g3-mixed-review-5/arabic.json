@@ -1,0 +1,20 @@
+{
+ "A lesson starts at 9:10. It ends at 9:45. How many minutes long is it?": [
+  "يبدأ الدرس الساعة 9:10. ينتهي الدرس الساعة 9:45. كم دقيقة مدة الدرس؟",
+  0,
+  29212,
+  "a2ce36d805"
+ ],
+ "A bus leaves at 1:15. It arrives at 1:55. How many minutes does it take?": [
+  "تنطلق الحافلة الساعة 1:15. تصل الحافلة الساعة 1:55. كم دقيقة تستغرق الرحلة؟",
+  29212,
+  28901,
+  "c0169b2c59"
+ ],
+ "There are 7 days in a week. How many days are in 4 weeks?": [
+  "في الأسبوع الواحد 7 أيام. كم يوما في 4 أسابيع؟",
+  58113,
+  13238,
+  "4350c0816f"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "There are 20 chairs. One student sits on each chair. How many students are there?": [
+  "هناك 20 كرسيا. يجلس طالب واحد على كل كرسي. كم عدد الطلاب؟",
+  0,
+  13075,
+  "d0c60fecbf"
+ ],
+ "An ant has 6 legs. How many legs do 7 ants have?": [
+  "للنملة الواحدة 6 أرجل. كم عدد الأرجل لـ 7 نملات؟",
+  13075,
+  12310,
+  "339f61b30b"
+ ],
+ "A plane leaves at 22:35. Write this time on the 12-hour clock.": [
+  "تقلع الطائرة الساعة 22:35. اكتب هذا الوقت بنظام 12 ساعة.",
+  25385,
+  26091,
+  "3c551ac40d"
+ ]
+}

@@ -11,16 +11,16 @@
   23844,
   "26ef91e53c"
  ],
- "A bus holds 30 people. A trip needs 4 buses. The last bus has fewer than 10 people. How many people? Find 3 ways.": [
-  "تتسع الحافلة لـ 30 شخصا. تحتاج الرحلة إلى 4 حافلات. في الحافلة الأخيرة أقل من 10 أشخاص. الحافلات الأخرى ممتلئة. كم شخصا في الرحلة؟ أوجد 3 طرق.",
-  41826,
-  35919,
-  "46048045c2"
- ],
  "A bus seats 24 people. 768 people travel. How many buses are needed?": [
   "تتسع الحافلة لـ 24 شخصا. يسافر 768 شخصا. كم حافلة نحتاج؟",
-  77745,
+  41826,
   19710,
   "1464932f3c"
+ ],
+ "A bus holds 30 people. A trip needs 4 buses. The last bus has fewer than 10 people. How many people? Find 3 ways.": [
+  "تتسع الحافلة لـ 30 شخصا. تحتاج الرحلة إلى 4 حافلات. في الحافلة الأخيرة أقل من 10 أشخاص. الحافلات الأخرى ممتلئة. كم شخصا في الرحلة؟ أوجد 3 طرق.",
+  61536,
+  35919,
+  "46048045c2"
  ]
 }

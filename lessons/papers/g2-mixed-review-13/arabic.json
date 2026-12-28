@@ -1,0 +1,20 @@
+{
+ "A red ribbon is 57 cm. A blue ribbon is 34 cm. How long are they in all?": [
+  "طول الشريط الأحمر 57 سنتيمترا. طول الشريط الأزرق 34 سنتيمترا. كم سنتيمترا طول الشريطين في المجموع؟",
+  0,
+  33652,
+  "f933ad8f04"
+ ],
+ "A plant is 35 cm tall. It grows 19 cm more. How tall is it now?": [
+  "طول النبتة 35 سنتيمترا. يزيد طولها 19 سنتيمترا. كم سنتيمترا طول النبتة الآن؟",
+  33652,
+  23861,
+  "c6967005a0"
+ ],
+ "4 bags have 15, 25, 13 and 21 dates. How many dates are there in all?": [
+  "في 4 أكياس 15 و25 و13 و21 تمرة. كم عدد التمرات كلها؟",
+  57513,
+  25490,
+  "daffa33a1b"
+ ]
+}

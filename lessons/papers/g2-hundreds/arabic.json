@@ -1,20 +1,26 @@
 {
- "There are 100 pencils in each box. How many pencils?": [
-  "في كل علبة 100 قلم رصاص. كم عدد الأقلام كلها؟",
+ "Aisha has 5 bags. Each bag has 100 counters. Aisha gets 2 more bags. How many counters does Aisha have now?": [
+  "لدى عائشة 5 أكياس. في كل كيس 100 قرص. تحصل عائشة على كيسين آخرين. كم قرصا لدى عائشة الآن؟",
   0,
-  11399,
-  "f912dc8e64"
+  22743,
+  "a4d966f27b"
  ],
  "There are 100 balloons in each bag. How many balloons?": [
   "في كل كيس 100 بالون. كم عدد البالونات كلها؟",
-  11399,
+  22743,
   9969,
   "c336cd97d2"
  ],
  "There are 100 crayons in each box. How many crayons?": [
   "في كل علبة 100 قلم تلوين. كم عدد الأقلام كلها؟",
-  21368,
+  32712,
   11687,
   "ebfe2cc49c"
+ ],
+ "Noor has 3 bags. Each bag has 100 counters. Noor gets 5 more bags. How many counters does Noor have now?": [
+  "لدى نور 3 أكياس. في كل كيس 100 قرص. تحصل نور على 5 أكياس أخرى. كم قرصا لدى نور الآن؟",
+  44399,
+  23166,
+  "64ee30ab8a"
  ]
 }

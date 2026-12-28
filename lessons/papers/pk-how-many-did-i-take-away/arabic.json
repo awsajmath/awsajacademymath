@@ -1,8 +1,26 @@
 {
+ "First Ali had 10 shells. Now there are 5. How many were taken away?": [
+  "في البداية لدى علي 10 صدفات. الآن هناك 5 صدفات. كم صدفة أخذنا؟",
+  0,
+  15588,
+  "927ad9f049"
+ ],
  "First Sara had 8 pieces of fruit. Now there are 3. How many were taken away?": [
   "في البداية كان لدى سارة 8 حبات فاكهة. الآن هناك 3 حبات. كم حبة أخذنا؟",
-  0,
+  15588,
   18700,
   "cc76410c38"
+ ],
+ "The train: first 8 children at the station. Now 5. How many got on?": [
+  "القطار: في البداية هناك 8 أطفال في المحطة. الآن هناك 5 أطفال. كم طفلا ركب القطار؟",
+  34288,
+  23360,
+  "e11c4922aa"
+ ],
+ "First 4 ducks. Now 1. How many swam away?": [
+  "في البداية هناك 4 بطات. الآن هناك بطة واحدة. كم بطة سبحت بعيدا؟",
+  57648,
+  14794,
+  "b4dc5626d3"
  ]
 }

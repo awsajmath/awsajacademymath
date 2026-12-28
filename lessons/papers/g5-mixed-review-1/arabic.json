@@ -1,0 +1,26 @@
+{
+ "Mona has 4 5 of a liter of juice. She drinks 1 2 of a liter. How much is left?": [
+  "لدى منى 4/5 لتر من العصير. تشرب منى 1/2 لتر. كم لترا من العصير بقي؟",
+  0,
+  18803,
+  "86fe8a0d4a"
+ ],
+ "A box is 9 cm long, 4 cm wide and 3 cm tall. How many 1 cm cubes fill it?": [
+  "طول الصندوق 9 سنتيمترات وعرضه 4 سنتيمترات وارتفاعه 3 سنتيمترات. طول ضلع كل مكعب سنتيمتر واحد. كم مكعبا يملأ الصندوق؟",
+  18803,
+  35599,
+  "08e45a786b"
+ ],
+ "A rope is 8 . 2 m long. Ali cuts off 3 . 45 m. How much rope is left?": [
+  "طول الحبل 8.2 متر. يقطع علي منه 3.45 متر. كم مترا بقي من الحبل؟",
+  54402,
+  26181,
+  "7b9c6a6e23"
+ ],
+ "A school buys 45 boxes of pencils. Each box has 126 pencils. How many pencils is that?": [
+  "تشتري المدرسة 45 علبة من أقلام الرصاص. في كل علبة 126 قلما. كم عدد الأقلام كلها؟",
+  80583,
+  28591,
+  "8b437ce0ea"
+ ]
+}

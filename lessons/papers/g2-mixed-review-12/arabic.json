@@ -1,0 +1,20 @@
+{
+ "A bus has 25 people. 13 people get on. Then 10 people get off. How many people are on the bus now?": [
+  "في الحافلة 25 شخصا. يصعد إليها 13 شخصا. ثم ينزل منها 10 أشخاص. كم شخصا في الحافلة الآن؟",
+  0,
+  24174,
+  "c6ce41b4d2"
+ ],
+ "Sara has 17 cards. Ali has 5 more than Sara. How many cards do they have in all?": [
+  "لدى سارة 17 بطاقة. لدى علي أكثر من سارة بـ 5 بطاقات. كم بطاقة لديهما في المجموع؟",
+  24174,
+  23143,
+  "f375265b22"
+ ],
+ "A farm has 587 dates. It sells 253 dates. How many dates are left?": [
+  "في المزرعة 587 تمرة. تبيع المزرعة 253 تمرة. كم تمرة بقيت؟",
+  47317,
+  26985,
+  "fc10001570"
+ ]
+}
