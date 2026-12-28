@@ -22,8 +22,8 @@ let good = 0, bad = 0; const ok = (c, m) => { if (c) good++; else { bad++; conso
   async () => { const p = await open(), sk = require('../../../../player/fluency/index.json').grades.G4.skills.slice(-1)[0]; await p.evaluate(id => AwsajNF.act({ act: 'only', g: 'G4', id }), sk[0]); await p.q('.row.on').waitFor();
     await p.waitForTimeout(300); ok(await p.q('.fold.open').count() === 1 && await p.q('.row.on').evaluate(e => { const r = e.getBoundingClientRect(), t = e.closest('.tabpanel').getBoundingClientRect(); return r.top >= t.top && r.bottom <= t.bottom; }), 'the search box: Grade 4 is open, with the skill in view'); },
   async () => { const p = await open(true); await p.waitForTimeout(300); const R = await p.evaluate(() => { const L = c => { const [r, g, b] = c.match(/[\d.]+/g).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
-      return [...document.getElementById('nfRoot').shadowRoot.querySelectorAll('.fold')].map(f => { const a = L(getComputedStyle(f).backgroundColor), c = L(getComputedStyle(f.querySelector('.fh')).color); return (Math.max(a, c) + .05) / (Math.min(a, c) + .05); }); });
-    ok(R.length === 6 && R.every(x => x > 4.5), 'Dark: the headings can be read ' + R.map(x => x.toFixed(1))); await pic(p, 'lists-dark'); }];
+      return [...document.getElementById('nfRoot').shadowRoot.querySelectorAll('.fold')].map(f => Math.min(...['.fh', '.tl'].map(q => { const s = getComputedStyle(f.querySelector(q)), a = L(s.backgroundColor), c = L(s.color); return (Math.max(a, c) + .05) / (Math.min(a, c) + .05); }))); });
+    ok(R.length === 6 && R.every(x => x > 4.5), 'Dark: the headings and the big tiles can be read ' + R.map(x => x.toFixed(1))); await pic(p, 'lists-dark'); }];
   await Promise.all(jobs.map(j => j().catch(e => ok(false, String(e.message).split('\n')[0]))));
   ok(!errs.length, 'no page errors: ' + errs.slice(0, 3).join(' | ')); await b.close(); console.log(`nf_lists: ${good} passed, ${bad} failed`); process.exit(bad ? 1 : 0);
 })();
