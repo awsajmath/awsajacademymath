@@ -452,12 +452,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Must the top side be the same or different?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes with 4 sides that are not rectangles.",
   "steps": [
    "Draw a long side at the bottom.",
    "Draw a shorter side above it.",
    "Join the ends with a ruler.",
-   "So the shape has 4 sides, and it is not a rectangle."
+   "So the shape has 4 sides, and it is not a rectangle. Now find another way."
   ],
   "why": "Any closed shape with 4 straight sides has 4 vertices.",
   "say": [
@@ -561,7 +561,7 @@
   "fill": ["20"]
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 polygons to draw with 9 sides in all.",
   "steps": [
    "Pick a triangle. It has 3 sides.",
    "9 − 3 = 6 sides are left.",

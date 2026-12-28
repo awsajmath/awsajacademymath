@@ -10894,9 +10894,11 @@
         "(2 + 4) × 4",
         "48 ÷ (4 − 2)"
        ],
-       "answer": "(2 + 4) × 4, 48 ÷",
+       "answer": "(2 + 4) × 4; 48 ÷ (4 − 2); 30 − 3 × 2",
        "accept": [
-        "(2 + 4) × 4, 48 ÷"
+        "(2 + 4) × 4",
+        "48 ÷ (4 − 2)",
+        "30 − 3 × 2"
        ],
        "paper_answer": "(2 + 4) × 4, 48 ÷",
        "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
@@ -10924,7 +10926,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g5-standard-w36-4",

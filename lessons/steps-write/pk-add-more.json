@@ -389,7 +389,7 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many balls there are now.",
   "steps": [
    "First there are 6 balls.",
    "Draw 2 more balls.",
@@ -407,7 +407,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "5 and how many more make 8?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many to draw first, and how many more.",
   "steps": [
    "Draw 5 counters first.",
    "Count on to 8: 6, 7, 8.",

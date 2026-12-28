@@ -395,7 +395,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "The angles are equal. Are all the sides equal?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 irregular polygons to draw.",
   "steps": [
    "Draw a rectangle with a long side and a short side.",
    "It has 4 right angles, but the sides are not all equal.",

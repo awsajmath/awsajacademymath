@@ -2,6 +2,7 @@
 Our own questions, by standard: quick facts together, a quarter page and an answer line for each problem that needs work, few pictures.
 
     python3 lessons/_kit/minimal_tests/build.py [slug ...]          # lessons/tests/minimal/<slug>-a.pdf, -a-key.pdf, -b.pdf, -b-key.pdf + minimal.json
+    python3 lessons/_kit/minimal_tests/build.py --scores [slug ...] # no browser: only the last page of the keys (how to score, the level of each standard)
     python3 lessons/_kit/minimal_tests/build.py --check             # only the checks: sums, standards, fit, A and B not the same
 """
 import json, os, re, subprocess, sys, tempfile
@@ -17,8 +18,35 @@ CSS = f"""@font-face{{font-family:Andika;src:url('{FONT('andika-latin-400-normal
 """ + open(os.path.join(H, 'style.css')).read()
 
 
+def scoring(g, d, V, code, qs):
+    """the last page of the key: 1 point a question, and the level of each standard (the same rule as every other assessment, 27 Dec)"""
+    import math
+    def row(name, ks, cls=''):
+        of = len(ks); at, ap = math.ceil(of * .8 - 1e-9), math.ceil(of * .6 - 1e-9); rg = lambda a, b: '–' if a > b else f'{a}' if a == b else f'{a} to {b}'
+        return f'<tr class="{cls}"><td>{name}</td><td>{", ".join(map(str, ks)) if not cls else "all"}</td><td>___ / {of}</td><td class="at">{rg(at, of)}</td><td class="ap">{rg(ap, at - 1)}</td><td class="em">{rg(0, ap - 1)}</td></tr>'
+    st = {}
+    for q in qs: st.setdefault(q[1], []).append(q[0])
+    return (f'<div class="page {g}"><div class="hd"><i style="background:{GC[g]}">{GN[g]}</i>{NAME[d]}<br><i class="o">Version {V}</i><i class="m">Minimal help</i><i class=ky>Answer key</i></div><h2 class="sh">How to score</h2>'
+            '<ul class="su"><li><b>1 point for each question.</b> A question with 2 or more boxes scores 1 only when every box is right.</li><li><b>Give a level for each standard:</b> At Target 80% or more. Approaching 60 to 79%. Emerging 59% or less.</li>' + ('<li>Explain questions: any right reason scores 1 point. The key shows one.</li>' if any(q[2] == 'Explain.' for q in qs) else '') + '</ul>'
+            '<table class="st"><tr><th>Standard</th><th>Questions</th><th>Points</th><th>At Target</th><th>Approaching</th><th>Emerging</th></tr>' + ''.join(row(k, v) for k, v in st.items()) + row('Whole assessment', [q[0] for q in qs], 'all') +
+            f'</table><div style="flex:1"></div><div class="ft">{GN[g]} · {code} {NAME[d]} · Domain assessment · Version {V} · Minimal help · Answer key · scoring<div>© 2027 Cultivating the Digital</div></div></div>')
+
+
+def scores(names):
+    """no browser: the scoring page alone (WeasyPrint), as the last page of the keys that are there now"""
+    import io, pymupdf
+    from weasyprint import HTML
+    for s in names:
+        for v in 0, 1:
+            h, qs, log, np = sheet(s, v, 1); one = h[:h.index('<body>') + 6] + h[h.rindex('<div class="page '):]; f = f'{OUT}/{s}-{"ab"[v]}-key.pdf'
+            add = pymupdf.open(stream=HTML(string=one, base_url=H).write_pdf()); assert len(add) == 1, f; d = pymupdf.open(f)
+            while len(d) > np: d.delete_page(-1)
+            d.insert_pdf(add); assert len(d) == np + 1, f; b = d.tobytes(garbage=3, deflate=True); d.close(); open(f, 'wb').write(b)
+    print(len(names) * 2, 'keys have the scoring page')
+
+
 def sheet(slug, v, key):
-    """the pages of one test: (html, [the standard, the words and the answer of every question])"""
+    """the pages of one test (a key has one page more, how to score): (html, [the standard, the words and the answer of every question])"""
     draw.S.v, draw.S.key, draw.S.log = v, key, []; g, d = slug.split('-'); pages = D[slug](); V, k, out, qs = 'AB'[v], 0, [], []
     tot = sum(len(b['qs']) for p in pages for b in p['boxes']); code = (g[1:] if g != 'k' else 'K') + '.' + d.upper()
     for i, p in enumerate(pages):
@@ -30,6 +58,7 @@ def sheet(slug, v, key):
         rows = ' '.join(f'minmax(0,{r}fr)' for r in p['rows']) if p['rows'] else ''
         out.append(f'<div class="page {g}"><div class="nd"><span>Name: <u style="width:92mm"></u></span><span>Date: <u style="width:36mm"></u></span></div><div class="hd"><i style="background:{GC[g]}">{GN[g]}</i>{NAME[d]}<br><i class="o">Version {V}</i><i class="m">Minimal help</i>{"<i class=ky>Answer key</i>" if key else ""}</div>'
                    + ('' if i else f'<div class="sc"><span>Score <b></b> / {tot}</span><span>You may ask for any question to be read aloud.</span></div>') + f'<div class="bs" style="{f"grid-template-rows:{rows}" if rows else ""}">{bs}</div><div class="ft">{GN[g]} · {code} {NAME[d]} · Domain assessment · Version {V} · Minimal help{" · Answer key" if key else ""} · page {i + 1} of {len(pages)}<div>© 2027 Cultivating the Digital</div></div></div>')
+    if key: out.append(scoring(g, d, V, code, qs))
     return f'<!DOCTYPE html><html lang="en"><meta charset="utf-8"><title>{GN[g]} {NAME[d]}, Version {V}, Minimal help{", Answer key" if key else ""}</title><style>{CSS}</style><body>{"".join(out)}', qs, list(draw.S.log), len(pages)
 
 
@@ -77,4 +106,4 @@ def main(names, check=0):
 
 
 if __name__ == '__main__':
-    a = [x for x in sys.argv[1:] if x[0] != '-']; sys.exit(1 if main(a or list(D), '--check' in sys.argv) else 0)
+    a = [x for x in sys.argv[1:] if x[0] != '-']; sys.exit(scores(a or list(D)) if '--scores' in sys.argv else 1 if main(a or list(D), '--check' in sys.argv) else 0)

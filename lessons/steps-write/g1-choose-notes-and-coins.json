@@ -344,7 +344,7 @@
    "Pick 25 dh and 25 dh.",
    "25 + 25 = 50. Add 10 more.",
    "Count the coins: 3 coins.",
-   "So 25 + 25 + 10 = 60 dh."
+   "So 25 + 25 + 10 = 60 dh. Now find another way."
   ],
   "why": "Different coins can make the same amount.",
   "say": [

@@ -260,12 +260,13 @@
   "pic": {"fp": "61031a", "make": [["Build 6,821 and 1,245 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 6, "H": 8, "T": 2, "O": 1}, {"Th": 1, "H": 2, "T": 4, "O": 5}], "hl": ["H"]}], ["Round to thousands. 8 hundreds: go up to 7 thousands. 2 hundreds: stay at 1 thousand.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 7}, {"Th": 1}]}], ["Build Amna's answer, 18,066, in a new chart. It has 1 ten thousand. Does your estimate have one?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 1, "Th": 8, "T": 6, "O": 6}], "hl": ["TTh"]}]], "see": [["Find 6,821. It is past halfway. It rounds up to 7,000.", {"k": "line", "lo": 6000, "hi": 7000, "step": 100, "lab": "ends", "pts": [[6821, "6,821"]], "half": 6500}], ["Find 1,245. It is before halfway. It rounds to 1,000.", {"k": "line", "lo": 1000, "hi": 2000, "step": 100, "lab": "ends", "pts": [[1245, "1,245"]], "half": 1500}], ["Jump 7,000. Then jump 1,000 more. The estimate is here.", {"k": "line", "lo": 0, "hi": 20000, "step": 1000, "lab": [0, 20000], "jumps": [[0, 7000, "7,000"], [7000, 8000, ""]], "ask": [8000]}], ["Mark Amna's answer on the same line. Is it near the estimate?", {"+": 1, "pts": [[18066, "Amna: 18,066"]]}], ["So write the estimate. Circle Yes if Amna's answer is near it. Circle No if it is far.", [{"k": "eq", "rows": ["7,000 + 1,000 = ?"]}, {"k": "line", "lo": 0, "hi": 20000, "step": 1000, "lab": [0, 20000], "pts": [[18066, "Amna"]], "ask": [8000]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["6,821", 3], ["1,245", 3]], "op": "+"}, "at": "end"}]}
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "Which number can we pick that rounds to 30?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Find 2 tens that make 70: 30 and 40.",
    "Pick a number that rounds to 30: 32.",
    "Pick a number that rounds to 40: 41.",
-   "So 32 + 41 is about 70."
+   "So 32 + 41 is about 70. Now find another way."
   ],
   "why": "Many numbers round to the same ten.",
   "say": [
@@ -551,7 +552,7 @@
    "Pick 2 thousands: 4,000 + 5,000 = 9,000.",
    "3,912 rounds to 4,000.",
    "5,104 rounds to 5,000.",
-   "So 3,912 + 5,104 is about 9,000."
+   "So 3,912 + 5,104 is about 9,000. Now find another way."
   ],
   "why": "Rounded numbers make a quick check.",
   "say": [

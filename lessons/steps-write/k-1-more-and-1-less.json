@@ -340,12 +340,13 @@
   "keep": [0, 1, {"k": "gk", "p": [["nl", 9, 15, 1, {"j": [[12, 13, "1 more"]], "m": {"12": "b", "13": "b"}, "l": 1}], ["eq", "13 is 1 more than {b:12}.", 32], ["eq", "12 is 1 less than {b:13}.", 32]]}]
  },
  "youdo-9": {
+  "asks": {"n": 4, "1": "What number comes after 13?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Point to 13.",
    "Go 1 box on: 14.",
    "14 is 1 more.",
-   "So 14 is 1 more than 13."
+   "So 14 is 1 more than 13. Now find another way."
   ],
   "why": "Each box on the track is 1 more.",
   "say": [
@@ -458,7 +459,7 @@
    "Pick 13 on the track.",
    "Go back 1: 12.",
    "Go forward 1 from 13: 14.",
-   "So 1 less is 12 and 1 more is 14."
+   "So 1 less is 12 and 1 more is 14. Now find another way."
   ],
   "why": "1 less is just before. 1 more is just after.",
   "say": [

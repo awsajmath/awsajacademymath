@@ -249,7 +249,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "How many straight lines make a triangle?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: two different triangles to draw.",
   "steps": [
    "Pick 3 dots that are not in a line.",
    "Join them with 3 straight lines.",
@@ -413,7 +413,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What shape can the hat be?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a picture to draw with circles and triangles.",
   "steps": [
    "Draw a circle for the head.",
    "Draw a triangle for the hat.",

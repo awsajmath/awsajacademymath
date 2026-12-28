@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "1": "Which shapes are squares?"},
   "goal": "We find: the 2 groups and the rule.",
   "steps": [
    "B and D have 3 sides. They are triangles. Write B, D.",
@@ -100,6 +101,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 5, "2": "Which shape is in no group?"},
   "goal": "We find: the 2 groups and the rule.",
   "steps": [
    "A and D are round. They are circles. Write A, D.",
@@ -749,7 +751,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Which shapes are the same?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to sort the same shapes.",
   "steps": [
    "Look at the colors. A and B are red. C and D are blue.",
    "Way 1: A, B and C, D.",

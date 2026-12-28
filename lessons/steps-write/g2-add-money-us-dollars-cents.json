@@ -491,7 +491,7 @@
    "Pick riyals that make 5: 3 and 2.",
    "Pick dirhams that make 80: 50 and 30.",
    "Add to check: QR 5 and 80 dh.",
-   "So the prices are QR 3 and 50 dh, QR 2 and 30 dh."
+   "So the prices are QR 3 and 50 dh, QR 2 and 30 dh. Now find another way."
   ],
   "why": "We add the riyals and the dirhams separately.",
   "say": [

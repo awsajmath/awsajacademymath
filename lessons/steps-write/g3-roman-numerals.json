@@ -558,7 +558,7 @@
    "Choose L, X and V.",
    "L is 50, X is 10 and V is 5.",
    "The letters go from big to small, so add.",
-   "So LXV = 65."
+   "So LXV = 65. Now find another way."
   ],
   "why": "A small letter before a big letter means take away.",
   "say": [

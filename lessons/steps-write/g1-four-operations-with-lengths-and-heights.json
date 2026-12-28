@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 5 more than 15?"},
   "goal": "We find: the next number in 5s: 5, 10, 15, ?",
   "steps": [
    "Read 5, 10, 15.",
@@ -285,7 +286,7 @@
    "Pick a cube of 5 cm.",
    "Count: 5, 10, 15, 20.",
    "That is 4 cubes.",
-   "So 4 cubes of 5 cm make 20 cm."
+   "So 4 cubes of 5 cm make 20 cm. Now find another way."
   ],
   "why": "Equal cubes make equal jumps.",
   "say": [
@@ -399,7 +400,7 @@
    "Pick rope B: 5 cm.",
    "Double 5 cm = 10 cm. That is rope A.",
    "10 + 5 = 15.",
-   "So the total length is 15 cm."
+   "So the total length is 15 cm. Now find another way."
   ],
   "why": "Double means 2 times the same length.",
   "say": [

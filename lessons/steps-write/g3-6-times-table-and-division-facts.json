@@ -432,7 +432,7 @@
    "I need 12 groups of 6.",
    "Break apart 12 into 10 and 2.",
    "60 + 12 = 72.",
-   "So 10 × 6 + 2 × 6 = 72."
+   "So 10 × 6 + 2 × 6 = 72. Now find another way."
   ],
   "why": "The groups of 6 add to 12 groups.",
   "say": [

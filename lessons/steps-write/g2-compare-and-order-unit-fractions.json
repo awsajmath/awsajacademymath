@@ -452,7 +452,7 @@
    "The first fraction is smaller than 1 fifth.",
    "Smaller parts have a bigger denominator: 9.",
    "The last fraction is greater. Use a smaller denominator: 2.",
-   "So 1 ninth < 1 fifth < 1 half."
+   "So 1 ninth < 1 fifth < 1 half. Now find another way."
   ],
   "why": "More parts in the whole means smaller parts.",
   "say": [

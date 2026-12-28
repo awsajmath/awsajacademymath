@@ -422,12 +422,12 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "What is the word for 4 tens?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers between 40 and 50, written in words.",
   "steps": [
    "Pick 43. It has 4 tens and 3 ones.",
    "4 tens is forty.",
    "3 ones is three.",
-   "So 43 is forty-three."
+   "So 43 is forty-three. Now find another way."
   ],
   "why": "We write the tens word, a small line, then the ones word.",
   "say": [
@@ -575,7 +575,7 @@
    "Pick a tens word: twenty.",
    "Pick a ones word: three.",
    "Put a small line between them: twenty-three.",
-   "So twenty-three is 23."
+   "So twenty-three is 23. Now find another way."
   ],
   "why": "We say and write the tens first, then the ones.",
   "say": [

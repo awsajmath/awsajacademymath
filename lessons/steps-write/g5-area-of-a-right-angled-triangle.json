@@ -301,7 +301,7 @@
    "Try 8 and 3.",
    "8 × 3 = 24.",
    "24 ÷ 2 = 12.",
-   "So 12 is between 10 and 20. 8 and 3 work."
+   "So 12 is between 10 and 20. 8 and 3 work. Now find another way."
   ],
   "why": "The triangle is half of the rectangle.",
   "say": [
@@ -596,12 +596,12 @@
   "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [0, 4]], "sides": ["5 cm", "", "4 cm"], "right": [0], "c": "b"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "sides": ["5 cm", "", "", "4 cm"], "right": [0], "cut": [[1, 3]], "c": "y", "grid": true}], "h": 210}, {"k": "eq", "rows": ["5 × 4 = 20 square cm"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "sides": ["5 cm", "", "", "4 cm"], "right": [0], "cut": [[1, 3]], "c": "y", "grid": true}], "h": 210}, {"k": "eq", "rows": ["20 ÷ 2 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [0, 4]], "sides": ["5 cm", "", "4 cm"], "right": [0], "c": "b"}], "h": 210}, {"k": "eq", "rows": ["5 × 4 ÷ 2 = 10 square cm"]}]]
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different right triangles with an area of 6 squares.",
   "steps": [
    "The triangle is half of a rectangle.",
    "The rectangle is 2 × 6 = 12 squares.",
    "4 × 3 = 12, so draw sides 4 and 3 at the right angle.",
-   "So the area is 12 ÷ 2 = 6 squares."
+   "So the area is 12 ÷ 2 = 6 squares. Now find another way."
   ],
   "why": "2 equal right triangles make a rectangle.",
   "say": [

@@ -231,7 +231,7 @@
    "Pick 2 bags of 5 kg. That is 10 kg.",
    "20 − 10 = 10 kg more.",
    "10 ÷ 2 = 5 bags of 2 kg.",
-   "So 5 small bags and 2 big bags make 20 kg."
+   "So 5 small bags and 2 big bags make 20 kg. Now find another way."
   ],
   "why": "Multiply the bags by the kg in each bag.",
   "say": [
@@ -392,12 +392,12 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how much water is in each pitcher.",
   "steps": [
-   "Put 200 mL in the first jug.",
-   "Put 300 mL in the next jug. That is 500 mL.",
-   "1,000 − 500 = 500 mL for the last jug.",
-   "So the jugs have 200, 300 and 500 mL."
+   "Put 200 mL in the first pitcher.",
+   "Put 300 mL in the next pitcher. That is 500 mL.",
+   "1,000 − 500 = 500 mL for the last pitcher.",
+   "So the pitchers have 200, 300 and 500 mL."
   ],
   "why": "The total stays 1,000 mL.",
   "say": [
@@ -405,7 +405,7 @@
    "200 mL + 300 mL",
    "+ 500 mL = 1,000 mL"
   ],
-  "answer": "200 mL + 300 mL + 500 mL = 1,000 mL. Example: 100, 400 and 500. Each jug has some water.",
+  "answer": "200 mL + 300 mL + 500 mL = 1,000 mL. Example: 100, 400 and 500. Each pitcher has some water.",
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}]]], "write": [[{"k": "own", "marks": [["fill", 76, 238.0, 100, 44.0, "b"], ["line", 76, 238.0, 176, 238.0, "b"], ["t", 126.0, 310, "200 mL", "r", 26]]}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}], [{"k": "own", "marks": [["fill", 76, 238.0, 100, 44.0, "b"], ["line", 76, 238.0, 176, 238.0, "b"], ["t", 126.0, 310, "200 mL", "r", 26], ["fill", 284, 215.0, 100, 67.0, "b"], ["line", 284, 215.0, 384, 215.0, "b"], ["t", 334.0, 310, "300 mL", "r", 26]]}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}], [{"k": "own", "marks": [["fill", 76, 238.0, 100, 44.0, "b"], ["line", 76, 238.0, 176, 238.0, "b"], ["t", 126.0, 310, "200 mL", "r", 26], ["fill", 284, 215.0, 100, 67.0, "b"], ["line", 284, 215.0, 384, 215.0, "b"], ["t", 334.0, 310, "300 mL", "r", 26], ["fill", 492, 169.0, 100, 113.0, "b"], ["line", 492, 169.0, 592, 169.0, "b"], ["t", 542.0, 310, "500 mL", "r", 26]]}, {"k": "eq", "rows": ["200 mL + ? mL + ? mL = 1,000 mL"]}], [{"k": "own", "marks": [["fill", 76, 238.0, 100, 44.0, "b"], ["line", 76, 238.0, 176, 238.0, "b"], ["t", 126.0, 310, "200 mL", "r", 26], ["fill", 284, 215.0, 100, 67.0, "b"], ["line", 284, 215.0, 384, 215.0, "b"], ["t", 334.0, 310, "300 mL", "r", 26], ["fill", 492, 169.0, 100, 113.0, "b"], ["line", 492, 169.0, 592, 169.0, "b"], ["t", 542.0, 310, "500 mL", "r", 26]]}, {"k": "eq", "rows": ["200 mL + 300 mL + 500 mL = 1,000 mL"]}]]}
  },
  "exit-1": {

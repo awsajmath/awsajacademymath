@@ -86,8 +86,10 @@
     for (let k = s; ; k = Math.max(least, k * .93)) { v.style.width = w * k + 'px'; v.style.height = h * k + 'px'; if (k === least || clash() <= was + 1) break; }
   }
 
-  function draw(sec, slideKey) {
-    const NN = window.AwsajNewNums, own = NN && NN.marks && NN.marks(sec), d = own ? own.pic : DATA && DATA[slideKey + '.' + hash(sec)]; if (!d) return false;
+  // from: the slide that the marks were made for (a row of the You Do answers slide with the same picture)
+  const drawAs = (row, from, slideKey) => draw(row, slideKey, from);
+  function draw(sec, slideKey, from) {
+    const NN = window.AwsajNewNums, own = !from && NN && NN.marks && NN.marks(sec), d = own ? own.pic : DATA && DATA[slideKey + '.' + hash(from || sec)]; if (!d) return false;
     if (d.m && !sec.querySelector('g[data-mg="pic"]')) {
       const all = pics(sec);
       for (const [n, marks, u] of [[d.n || 0, d.m, d.u], ...(d.more || [])]) {
@@ -150,6 +152,13 @@
     const box = s.closest('div') || p, h = box.offsetHeight; if (/^[,.?!:;]/.test((s.nextSibling || {}).data || '')) { s.style.marginRight = '.16em'; if (box.offsetHeight !== h) s.style.marginRight = ''; }
     return true;
   }
+  // the kind of a simple drawn shape, or ''
+  function kindOf(e) {
+    const n = k => parseFloat(e.getAttribute(k)) || 0, t = e.tagName;
+    if (t === 'circle' || (t === 'ellipse' && Math.abs(n('rx') - n('ry')) < 1)) return 'circle';
+    if (t === 'rect') return Math.abs(n('width') - n('height')) < 1 ? 'square' : 'rectangle';
+    return t === 'polygon' && { 6: 'triangle', 10: 'pentagon', 12: 'hexagon', 20: 'star' }[(e.getAttribute('points') || '').trim().split(/[\s,]+/).length] || '';
+  }
   // the picture's choice: its letter (A), its number or word, or its place ("the triangle (in the middle)")
   function ringPic(p, all, core) {
     const V = pics(p), v = V[0], ask = low([...p.querySelectorAll('.ctxt, .wtxt, .atxt, .yq')].map(e => e.textContent).join(' ')); if (V.length !== 1 || !v.getScreenCTM()) return false;
@@ -181,6 +190,7 @@
     } else if (!letter) {
       const same = T.filter(x => low(x.t) === core), num = /^\d+$/.test(core), N = num ? T.filter(x => /^\d+$/.test(x.t)) : T;
       if (same.length === 1 && /circle|which/.test(ask) && (num ? /\bcircle\b/.test(ask) && row(N) : /[a-z]{3}/.test(core) && row(N))) { const c = D.filter(o => /^(rect|circle)$/.test(o.e.tagName) && has(o, same[0]) && N.filter(x => has(o, x)).length === 1).sort((o, s) => (s.r - s.x) - (o.r - o.x)); q = c[0] || same[0]; }
+      else if (/^(?:triangle|square|circle|rectangle|star|pentagon|hexagon)$/.test(core) && /\bcircle the\b/.test(ask) && !T.length) { const Z = D.filter(o => kindOf(o.e) === core); if (Z.length === 1) q = Z[0]; }      // "Circle the triangle.": the only one of its kind
       else if (at != null && !T.some(x => x.t === '?')) { const X = parts(false), Y = parts(true); q = X.length > 1 && Y.length > 1 ? null : pick(X, false) || pick(Y, true); }
     }
     if (!q) return false;
@@ -199,5 +209,5 @@
     root.querySelectorAll('svg[data-mg-over]').forEach(v => { const [st, vb] = JSON.parse(v.getAttribute('data-mg-over')); [['style', st], ['viewBox', vb]].forEach(([k, x]) => x == null ? v.removeAttribute(k) : v.setAttribute(k, x)); v.removeAttribute('data-mg-over'); });
     root.querySelectorAll('.mg-out').forEach(x => x.classList.remove('mg-out'));
   }
-  window.AwsajShowPic = { DRAWN, draw, ringOne, clear, hash, pics, choices, svgOf, ready, data: () => DATA };
+  window.AwsajShowPic = { DRAWN, draw, drawAs, ringOne, clear, hash, pics, choices, svgOf, ready, data: () => DATA };
 })();

@@ -148,6 +148,7 @@
   "answer": "The time is half past 11. Circle half past 11."
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "Which Roman numerals have 3 letters?"},
   "goal": "We find: all the answers that work.",
   "steps": [
    "Write the numbers in Roman numerals from 1 to 12.",

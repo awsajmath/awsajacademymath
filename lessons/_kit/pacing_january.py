@@ -25,7 +25,7 @@ PLAN = os.path.join(HERE, 'pacing_january.json')
 FIRST, MARK = 15, 'jan27'
 KIND = {'Strand assessment': 'strand', 'Unit pre-assessment': 'upre', 'Unit post-assessment': 'upost'}
 # the plan's name -> the lesson's name on the live site
-NAME = {'Tell time to the next hour': 'Tell time to the hour'}
+NAME = {}
 # lessons that join after their unit's last assessment (weeks 1 to 14): they keep their own place on the page (step key "lt")
 LATE = {('G5', 'Equivalent fractions and simplifying')}
 wn = lambda w: int(w[1:])

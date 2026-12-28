@@ -320,7 +320,7 @@
    "Pick the first step: × 2.",
    "2 × 6 = 12, so the next step is × 6.",
    "Check with input 1: 2, then 12. 1 × 12 = 12.",
-   "So × 2 then × 6 is the same as × 12."
+   "So × 2 then × 6 is the same as × 12. Now find another way."
   ],
   "why": "2 groups of 6 make 12.",
   "say": [
@@ -453,7 +453,7 @@
    "Pick the first step: × 5.",
    "4 × 5 = 20.",
    "20 + 2 = 22, so the next step is + 2.",
-   "So the steps are × 5, then + 2."
+   "So the steps are × 5, then + 2. Now find another way."
   ],
   "why": "The second step starts with the first output.",
   "say": [

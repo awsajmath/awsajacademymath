@@ -283,6 +283,7 @@
   }
  },
  "wedo-3": {
+  "asks": {"n": 3, "2": "What day was it yesterday?"},
   "goal": "We find: yesterday and tomorrow.",
   "steps": [
    "Today is Monday. Find Monday.",
@@ -341,6 +342,7 @@
   "answer": "Yesterday was Thursday. Circle Thursday."
  },
  "exit-0": {
+  "asks": {"n": 3, "2": "What day was it yesterday?"},
   "goal": "We find: yesterday and tomorrow.",
   "steps": [
    "Today is Thursday. Find Thursday.",
@@ -410,7 +412,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Which day comes before Tuesday?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the day it is today and the day before.",
   "steps": [
    "Color Tuesday. That is today.",
    "Go back 1 day.",

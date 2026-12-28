@@ -283,7 +283,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "The trip takes 1 h 15 min. When does this bus get to the Library?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: bus times that make a trip of 1 h 15 min.",
   "steps": [
    "Pick a start: 08:10.",
    "1 hour later is 09:10. 15 minutes more is 09:25.",
@@ -522,7 +522,7 @@
    "Pick a start before 10:00: 09:45.",
    "From 09:45 to 10:00 is 15 minutes.",
    "35 − 15 = 20 more minutes.",
-   "So the trip is 09:45 to 10:20."
+   "So the trip is 09:45 to 10:20. Now find another way."
   ],
   "why": "1 hour is 60 minutes, so we stop at 10:00.",
   "say": [

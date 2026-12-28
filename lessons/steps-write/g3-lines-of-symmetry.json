@@ -222,7 +222,7 @@
    "Draw a line on the grid.",
    "Shade 2 squares on one side of the line.",
    "Shade the 2 partner squares on the other side.",
-   "So the 4 squares have a line of symmetry."
+   "So the 4 squares have a line of symmetry. Now find another way."
   ],
   "why": "Partner squares are the same distance from the line.",
   "say": [
@@ -537,13 +537,13 @@
  },
  "youdo-8": {
   "asks": {"n": 5, "3": "Can we fold the heart another way and still match?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes with exactly 1 line of symmetry.",
   "steps": [
    "Draw a shape with 2 matching halves: a heart.",
    "Draw the line down the middle.",
    "Think of a fold. The 2 halves match.",
    "No other fold works.",
-   "So the heart has exactly 1 line of symmetry."
+   "So the heart has exactly 1 line of symmetry. Now find another way."
   ],
   "why": "A line of symmetry makes 2 matching halves.",
   "say": [

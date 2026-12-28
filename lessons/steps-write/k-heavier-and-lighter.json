@@ -172,6 +172,7 @@
   "answer": "The car is heavier than the ball."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which side is heavier, up or down?"},
   "goal": "We find: the heavier one on A, the lighter one on B.",
   "steps": [
    "Scale A: the bottle side is down.",
@@ -406,7 +407,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which is heavier: a book or a pencil?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 things to draw so side A goes down.",
   "steps": [
    "Side A is down.",
    "The heavier thing goes down.",
@@ -566,7 +567,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Which is hard to lift?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 things to draw, and which is heavier.",
   "steps": [
    "Draw a chair.",
    "Draw a pencil.",

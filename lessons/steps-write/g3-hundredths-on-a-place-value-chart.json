@@ -274,12 +274,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "4 counters are in the ones. Where do the other counters go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 numbers to make with 6 counters and empty tenths.",
   "steps": [
    "Draw 4 counters in the ones.",
    "Leave the tenths empty.",
    "Draw 2 counters in the hundredths. That is 6 counters.",
-   "So the number is 4.02."
+   "So the number is 4.02. Now find another way."
   ],
   "why": "The 0 shows that there are no tenths.",
   "say": [

@@ -458,7 +458,7 @@
    "Pick card 3 for the tens: 10, 20, 30.",
    "Pick card 5 for the ones.",
    "30 and 5 more is 35.",
-   "So 3 groups of ten and 5 more is 35."
+   "So 3 groups of ten and 5 more is 35. Now find another way."
   ],
   "why": "The tens and the ones make the number.",
   "say": [
@@ -694,7 +694,7 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "2": "Count on 4 from 20. What numbers?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many there are in all.",
   "steps": [
    "Draw 2 groups of ten: 20.",
    "Draw 4 more ones.",

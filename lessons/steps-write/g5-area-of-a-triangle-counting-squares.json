@@ -710,7 +710,7 @@
    "Pick a side for the square: 4 cm.",
    "Find the area of the square: 4 × 4 = 16.",
    "Halve it: 16 ÷ 2 = 8.",
-   "So the triangle is 8 square cm. That is less than 20."
+   "So the triangle is 8 square cm. That is less than 20. Now find another way."
   ],
   "why": "A line from corner to corner cuts a square into 2 equal triangles.",
   "say": [

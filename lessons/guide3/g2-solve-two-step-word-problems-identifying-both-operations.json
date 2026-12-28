@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "First find how many beads Amy has.",
+   "say": "First find how many beads Noor has.",
    "ask": "How many beads do they have altogether?",
    "look_for": {
     "right": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
-    "mistake": "Answering 49: only Amy's beads."
+    "mistake": "Answering 49: only Noor's beads."
    }
   },
   {

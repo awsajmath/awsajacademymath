@@ -206,7 +206,7 @@
    "38 + 2 = 40. That is easy to subtract.",
    "Do the same to 72: 72 + 2 = 74.",
    "The difference stays the same.",
-   "So 72 − 38 = 74 − 40."
+   "So 72 − 38 = 74 − 40. Now find another way."
   ],
   "why": "Moving both numbers the same amount keeps the difference.",
   "say": [
@@ -517,7 +517,7 @@
    "45 to 40 is 5 less.",
    "The other number must go up 5.",
    "Pick 10. 10 + 5 = 15.",
-   "So 45 + 10 = 40 + 15."
+   "So 45 + 10 = 40 + 15. Now find another way."
   ],
   "why": "If one part goes down 5 and the other goes up 5, the total is the same.",
   "say": [

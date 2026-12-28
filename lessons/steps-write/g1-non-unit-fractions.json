@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "What is 10 more than 50?"},
   "goal": "We find: the next number in 10s: 30, 40, 50, ?",
   "steps": [
    "Read 30, 40, 50.",
@@ -440,7 +441,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Which number goes on top: 3 or 5?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape to shade and the fraction it shows.",
   "steps": [
    "Draw a bar with 5 equal parts.",
    "Shade 3 parts.",
@@ -561,7 +562,7 @@
    "A non-unit fraction has more than 1 on top.",
    "Try 2 on top. The bottom is bigger: 3 or 4.",
    "Try 3 on top. The bottom is 4.",
-   "So the fractions are 2 thirds, 2 fourths and 3 fourths."
+   "So the fractions are 2 thirds, 2 fourths and 3 fourths. Now find another way."
   ],
   "why": "The top number counts the shaded parts. In a non-unit fraction it is more than 1.",
   "say": [

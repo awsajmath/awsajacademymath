@@ -405,7 +405,7 @@
    "Plot A. Draw the line x = 6.",
    "A is 2 squares left of the line.",
    "The image is 2 squares right of the line, at 8.",
-   "So A′ is (8, 3)."
+   "So A′ is (8, 3). Now find another way."
   ],
   "why": "A and its image are the same distance from the line.",
   "say": [
@@ -492,7 +492,7 @@
  },
  "youdo-8": {
   "asks": {"n": 5, "2": "How far above the line is the image of (2, 3)?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a vertex and its image in the line.",
   "steps": [
    "Draw a triangle with vertices (2, 3), (6, 3) and (6, 4).",
    "(2, 3) is 2 squares below the line.",

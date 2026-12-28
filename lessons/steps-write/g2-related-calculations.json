@@ -274,7 +274,7 @@
    "Pick a fact: 8 ÷ 2 = 4.",
    "Change 8 to 8 tens: 80.",
    "8 tens ÷ 2 = 4 tens.",
-   "So 80 ÷ 2 = 40."
+   "So 80 ÷ 2 = 40. Now find another way."
   ],
   "why": "If the whole is tens, each part is tens.",
   "say": [
@@ -420,7 +420,7 @@
    "120 is 12 tens.",
    "I know 3 × 4 = 12.",
    "3 × 4 tens = 12 tens.",
-   "So 3 × 40 = 120."
+   "So 3 × 40 = 120. Now find another way."
   ],
   "why": "A fact with ones helps with tens.",
   "say": [

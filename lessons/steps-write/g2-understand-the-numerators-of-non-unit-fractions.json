@@ -389,7 +389,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "0": "What does the denominator 6 tell us about each bar?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different non-unit fractions to shade and write.",
   "steps": [
    "Each bar has 6 equal parts. The denominator is 6.",
    "Shade 2 parts: 2 sixths.",
@@ -511,7 +511,7 @@
    "Draw 3 parts that are not shaded.",
    "Draw 2 more equal parts. Shade them.",
    "There are 5 equal parts and 2 are shaded.",
-   "So 2 fifths is shaded."
+   "So 2 fifths is shaded. Now find another way."
   ],
   "why": "The denominator counts all the parts, shaded and not shaded.",
   "say": [

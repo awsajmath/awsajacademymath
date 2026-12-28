@@ -442,7 +442,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "How many cats and cars are there?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 things that there are zero of.",
   "steps": [
    "Look at the picture.",
    "I look for cats. I cannot see any.",
@@ -459,7 +459,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "How do we show zero dates?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many dates to draw on each plate.",
   "steps": [
    "Draw 3 dates on the first plate.",
    "Draw 2 dates on the last plate.",

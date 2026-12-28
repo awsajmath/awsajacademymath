@@ -404,7 +404,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "What do we do after green, yellow?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a pattern with 2 colors for the train.",
   "steps": [
    "Pick green and yellow.",
    "Color the first car green, the next yellow.",
@@ -422,7 +422,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What comes after clap?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 actions that we can do again and again.",
   "steps": [
    "Color clap and stomp.",
    "Do clap, then stomp.",

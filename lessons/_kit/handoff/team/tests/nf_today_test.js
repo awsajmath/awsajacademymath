@@ -47,7 +47,7 @@ for (const g of GR) for (const [slug, raw] of Object.entries(T[g])) { const d = 
   }
   { const p = await open('g1-add-by-making-10'); await p.evaluate(() => AwsajNF.act({ act: 'topic', id: 'G1-w-b100' })); await p.waitForTimeout(400); await play(p); await p.q('.tqa').waitFor(); ok(true, 'own skills: as before'); await p.close(); }
   { // four boxes
-    const p = await open('g1-subtract-across-10', { round: 'four' }); await play(p); await p.q('.fb').first().waitFor(); ok(!(await p.q('#nfBar').count()) && !(await p.q('.lvb').count()), 'four boxes: set 1 has no timer');
+    const p = await open('g1-subtract-across-10', { round: 'four' }); await play(p); await p.q('.skd').waitFor(); await p.q('[data-act=cardgo]').click(); await p.q('.fb').first().waitFor(); ok(!(await p.q('#nfBar').count()) && !(await p.q('.lvb').count()), 'four boxes: set 1 has no timer');
     await p.q('.fb').first().click(); ok(await p.q('.fb.on').count() === 1, 'four boxes: a tap shows the answer'); await p.q('[data-act=fnext]').click(); await p.q('.tqa').waitFor(); await p.q('[data-act=asksec][data-v="20"]').click(); ok(await p.q('#nfBar').count() === 1 && /Set 2 of 2/.test(await p.q('.top').innerText()), 'four boxes: set 2 is timed'); await p.close(); }
   { const p = await open('g1-add-by-making-10', { round: 'chain' }); ok(!(await p.q('.nftd').count()), 'chain: no change'); await play(p); await p.q('.tqa').waitFor(); await p.close(); }
   { // one student: a wrong one comes back, without a timer

@@ -526,7 +526,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "How many coins does A have? How many does B have?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: coins to draw for A and for B.",
   "steps": [
    "Draw 3 coins of 5 dh for A: 15 dh.",
    "Draw 1 coin of 25 dh for B: 25 dh.",

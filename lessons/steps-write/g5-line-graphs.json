@@ -371,7 +371,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "What does the line look like when the bike stops?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a line graph to draw for the bike ride.",
   "steps": [
    "Start at 0 hours and 0 km.",
    "Go up to 8 km at 2 hours.",
@@ -492,7 +492,7 @@
    "Read week 0: 2 cm.",
    "2 + 6 = 8. Look for 8 cm on the graph.",
    "The plant is 8 cm at week 2.",
-   "So it grew 6 cm from week 0 to week 2."
+   "So it grew 6 cm from week 0 to week 2. Now find another way."
   ],
   "why": "The growth is the difference of 2 heights.",
   "say": [

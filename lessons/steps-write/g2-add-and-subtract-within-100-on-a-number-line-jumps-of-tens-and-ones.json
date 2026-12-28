@@ -594,7 +594,7 @@
    "Make 3 jumps of 10: 67, 57, 47.",
    "Make 1 jump of 1: 46.",
    "3 tens and 1 one is 31.",
-   "So 77 − 31 = 46."
+   "So 77 − 31 = 46. Now find another way."
   ],
   "why": "Tens jumps and ones jumps make the number we subtract.",
   "say": [

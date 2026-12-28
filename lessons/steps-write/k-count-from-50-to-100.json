@@ -97,6 +97,7 @@
   "fill": ["96", "97", "98", "99", "100", "100"]
  },
  "ido-2": {
+  "asks": {"n": 4, "2": "What is 1 less than 73?"},
   "goal": "We find: the missing numbers when we count back from 75.",
   "steps": [
    "Read the track: 75, 74, 73.",
@@ -112,6 +113,7 @@
   "answer": "The missing numbers are 72, 71 and 70."
  },
  "wedo-0": {
+  "asks": {"n": 5, "3": "What number comes after 61?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 58, 59, 60, 61.",
@@ -196,6 +198,7 @@
   "fill": ["90"]
  },
  "wedo-4": {
+  "asks": {"n": 5, "1": "What number comes just before 70?"},
   "goal": "We find: the missing numbers on the track, and the number before 70.",
   "steps": [
    "Read the track: 70, 71.",
@@ -229,6 +232,7 @@
   "answer": "The empty boxes are 53, 54 and 55."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "What number comes after 58?"},
   "goal": "We find: the missing numbers on the 2 tracks.",
   "steps": [
    "Read 57, 58. The numbers go up: 1 more.",
@@ -353,7 +357,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "We said 80. What numbers come next?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that Sara says.",
   "steps": [
    "Count: 76, 77, 78, 79, 80.",
    "Go on: 81, 82, 83, 84.",
@@ -496,6 +500,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "What is 1 less than 63?"},
   "goal": "We find: the missing numbers when we count back from 65.",
   "steps": [
    "Read the track: 65, 64, 63.",
@@ -536,7 +541,7 @@
    "Write 80 in box 3.",
    "Counting backward, after 80 comes 79.",
    "Boxes 1 and 2 are 82 and 81.",
-   "So the track is 82, 81, 80, 79."
+   "So the track is 82, 81, 80, 79. Now find another way."
   ],
   "why": "Counting backward is 1 less each time.",
   "say": [

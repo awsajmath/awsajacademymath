@@ -653,7 +653,7 @@
  },
  "youdo-12": {
   "asks": {"n": 5, "3": "Which is more: 3 tens or 1 ten?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 numbers where A is greater but has fewer ones.",
   "steps": [
    "Draw 3 tens and 1 one for A: 31.",
    "Draw 1 ten and 7 ones for B: 17.",

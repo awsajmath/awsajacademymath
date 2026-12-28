@@ -24,7 +24,7 @@
 {"word": "combine", "ar": "جمع", "tr": "jam'", "cue": "add"},
 {"word": "compound shape", "ar": "شكل مركب", "tr": "shakl murakkab"},
 {"word": "corresponding vertex", "ar": "الرأس المناظر", "tr": "ar-ra's al-munazir"},
-{"word": "count in 2s, 5s, 10s", "ar": "العدّ القفزي", "tr": "al-'add al-qafzi"},
+{"word": "count in 2s, 5s, 10s", "ar": "العدّ القفزي بمقدار اثنين أو خمسة أو عشرة", "tr": "al-'add al-qafzi bi-miqdar ithnayn aw khamsa aw 'ashara"},
 {"word": "count out", "ar": "عدّ", "tr": "'add"},
 {"word": "counter", "ar": "قطعة عدّ", "tr": "qit'at 'add"},
 {"word": "cubic centimeter", "ar": "سنتيمتر مكعب", "tr": "santimitr muka''ab"},

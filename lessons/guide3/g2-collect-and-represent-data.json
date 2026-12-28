@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "A graph has one key for every row.",
-   "ask": "Is Dev's sentence true or false?",
+   "ask": "Is Majid's sentence true or false?",
    "look_for": {
     "right": "False. One key is for the whole graph.",
     "mistake": "Circles True: thinks the bus row and the car row need different keys."

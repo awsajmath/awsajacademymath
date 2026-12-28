@@ -373,7 +373,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "Where else is next to the hay?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 places for a cow by the hay.",
   "steps": [
    "Find the hay.",
    "Draw a cow at one side of the hay.",
@@ -390,7 +390,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "Where can the hen sit?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a place to draw the hen, and its position.",
   "steps": [
    "Pick a place: the hay.",
    "Draw the hen on top of the hay.",

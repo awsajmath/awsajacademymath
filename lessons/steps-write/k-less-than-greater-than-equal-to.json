@@ -307,7 +307,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "What does the sign > mean?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: cards that make all 3 number sentences true.",
   "steps": [
    "= means the same: 6 = 6.",
    "> means is greater than: 9 > 3.",
@@ -604,7 +604,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "Must the next tower be taller or shorter?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 towers to draw that make the sentence true.",
   "steps": [
    "The sign < means is less than.",
    "Draw a tower of 2.",

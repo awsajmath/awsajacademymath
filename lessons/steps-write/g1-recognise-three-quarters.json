@@ -495,7 +495,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "How many of the 4 parts do we color?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes that show three fourths.",
   "steps": [
    "Draw a circle. Draw 1 line down and 1 line across the middle.",
    "Color 3 of the 4 parts.",

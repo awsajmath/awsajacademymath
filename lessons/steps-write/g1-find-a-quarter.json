@@ -292,7 +292,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "4 equal groups make 12. What is a fourth of 12?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a fourth of our number.",
   "steps": [
    "Draw 3 dots in each box.",
    "Count all: 3, 6, 9, 12.",

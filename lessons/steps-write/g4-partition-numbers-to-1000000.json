@@ -424,7 +424,7 @@
    "Pick 300,000, 5,000 and 9.",
    "The ten thousands, hundreds and tens have no card.",
    "Write 0 in those places.",
-   "So the number is 305,009."
+   "So the number is 305,009. Now find another way."
   ],
   "why": "0 holds the empty places.",
   "say": [
@@ -604,7 +604,7 @@
    "5,240 has 5 thousands, 2 hundreds and 4 tens.",
    "Exchange 1 thousand for 10 hundreds.",
    "Now there are 4 thousands and 12 hundreds.",
-   "So 5,240 = 4,000 + 1,200 + 40."
+   "So 5,240 = 4,000 + 1,200 + 40. Now find another way."
   ],
   "why": "The parts change, but the total stays the same.",
   "say": [

@@ -88,7 +88,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
              work=OPS() + S1() + S2() + eqn("Answer: {B} books"), a="−, + · 46 − 18 = 28 · 28 + 25 = 53"),
-        dict(wide=True, prompt="Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
+        dict(wide=True, prompt="Sara has 34 beads. Noor has 15 more than Sara. How many beads do they have altogether?",
              work=OPS() + S1() + S2(), a="+, + · 34 + 15 = 49 · 34 + 49 = 83"),
     ],
 )
@@ -233,7 +233,7 @@ for p, g in zip(L["exit"], [
         watch="Stopping at 28. Response: “Then 25 are put back.”",
         reveals="Names both operations and keeps the order."),
     _gd(point="Compare, then altogether.",
-        ell="Frame: “Amy has ___. Altogether ___.”",
+        ell="Frame: “Noor has ___. Altogether ___.”",
         tier2="Allow cube towers.",
         watch="Answering 49. Response: “Point to the whole: both children.”",
         reveals="Finds the hidden first step."),
@@ -353,8 +353,8 @@ upgrade(L, {
     "exit": [
         dict(intro="In this problem books are taken, then put back.", steps=["Circle − then +.", "Step 1: 46 − 18 = 28.", "Step 2: 28 + 25 = 53."],
              tools=[COL(46, 18, "-"), COL(28, 25, "+")]),
-        dict(intro="In this problem we compare, then find altogether.", steps=["Step 1: Amy = 34 + 15 = 49.", "Step 2: 34 + 49 = 83."],
-             tools=[CP("Sara", 34, "Amy", 49, "beads"), COL(34, 49, "+")]),
+        dict(intro="In this problem we compare, then find altogether.", steps=["Step 1: Noor = 34 + 15 = 49.", "Step 2: 34 + 49 = 83."],
+             tools=[CP("Sara", 34, "Noor", 49, "beads"), COL(34, 49, "+")]),
     ],
 }, WARM4, "In this lesson we will solve word problems in two steps. We name the operation for each step.",
    "Read every box aloud. Have a multiplication chart, base 10, play dirham coins and paper shapes to fold.",
@@ -382,7 +382,7 @@ for p, w in [
     (L["youdo"][4], "The empty seats are the seats left after the people sit down, so we need all the people first."),
     (L["youdo"][5], "Working back undoes each step: 20 flew away, so add 20 back; 16 came, so take 16 away."),
     (L["exit"][0], "Taken makes the books fewer (subtract); put back makes them more (add), in the order of the story."),
-    (L["exit"][1], "Amy's number is hidden: Amy's bar is Sara's bar and 15 more, so add first; then put both girls together."),
+    (L["exit"][1], "Noor's number is hidden: Noor's bar is Sara's bar and 15 more, so add first; then put both girls together."),
 ]:
     p["guide"] = _why(p["guide"], None, w)
 
@@ -446,7 +446,7 @@ _add_support(L, {
         _S(["Put 41 counters on a roof picture.", "Bring back the 20 that flew away: 61.", "Send away the 16 that came: 45."], ["Number line from 41: jump +20 to 61, then −16 to 45."], "“Go backward. Do the opposite.”",
            [{"k": "numberline", "from": 40, "to": 65, "step": 1, "labels": "ends", "open": True, "jumps": [[41, 61, "+20"], [61, 45, "−16"]]}]),
     ],
-    "exit": [_two(46, "-", 18, "+", 25, "books"), _cmp("Sara", 34, "Amy", 15, "beads")],
+    "exit": [_two(46, "-", 18, "+", 25, "books"), _cmp("Sara", 34, "Noor", 15, "beads")],
 })
 
 L["warm4_guides"] = [
@@ -500,7 +500,7 @@ set_best(L, {
     ],
     "exit": [
         [{"k": "barmodel", "mode": "partwhole", "whole": 46, "parts": [18, "?"], "answer": 28}, {"k": "column", "op": "-", "a": 46, "b": 18, "mode": "steps"}, {"k": "numberline", "from": 28, "to": 46, "step": 1, "labels": [28, 36, 46], "jumps": [[46, 36, "−10"], [36, 28, "−8"]]}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Amy", "value": 49}], "diff": "?", "unit": "beads"}, {"k": "barbuilder", "story": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Amy", "value": 49}], "diff": "?", "unit": "beads"}}, {"k": "column", "op": "+", "a": 34, "b": 49, "mode": "steps"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Noor", "value": 49}], "diff": "?", "unit": "beads"}, {"k": "barbuilder", "story": "Sara has 34 beads. Noor has 15 more than Sara. How many beads do they have altogether?", "target": {"mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Noor", "value": 49}], "diff": "?", "unit": "beads"}}, {"k": "column", "op": "+", "a": 34, "b": 49, "mode": "steps"}],
     ],
 })
 # the Visual / concrete support card's own tools: (concrete_tool, visual_tool) per problem
@@ -536,7 +536,7 @@ set_support_tools(L, {
     ],
     "exit": [
         ({"k": "column", "op": "-", "a": 46, "b": 18, "mode": "steps"}, {"k": "barmodel", "mode": "partwhole", "whole": 46, "parts": [18, "?"], "answer": 28}),
-        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Amy", "value": 49}], "diff": "?", "unit": "beads"}, {"k": "column", "op": "+", "a": 34, "b": 49, "mode": "steps"}),
+        ({"k": "barmodel", "mode": "compare", "bars": [{"label": "Sara", "value": 34}, {"label": "Noor", "value": 49}], "diff": "?", "unit": "beads"}, {"k": "column", "op": "+", "a": 34, "b": 49, "mode": "steps"}),
     ],
 })
 
@@ -576,7 +576,7 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show how many books with your number cards.', choices=[52, 53, 54], answer=53, correct_when='Shows 53 after the steps: −, + · 46 − 18 = 28 · 28 + 25 = 53', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 46, 'parts': [18, '?'], 'answer': 28}),
-        dict(mode='hold_up', card='number', prompt='Show how many beads with your number cards.', choices=[82, 83, 84], answer=83, correct_when='Shows 83 after the steps: +, + · 34 + 15 = 49 · 34 + 49 = 83', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Sara', 'value': 34}, {'label': 'Amy', 'value': 49}], 'diff': '?', 'unit': 'beads'}),
+        dict(mode='hold_up', card='number', prompt='Show how many beads with your number cards.', choices=[82, 83, 84], answer=83, correct_when='Shows 83 after the steps: +, + · 34 + 15 = 49 · 34 + 49 = 83', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Sara', 'value': 34}, {'label': 'Noor', 'value': 49}], 'diff': '?', 'unit': 'beads'}),
     ],
 })
 
@@ -601,6 +601,6 @@ WP.rcdws(L, {}, {
     ("youdo", 2): _two("18 and 9", "Compare", "18 + 9 = 27", "Put together", "27 + 18 = 45", "Point to Khadija's longer bar."),
     ("youdo", 4): _two("90, 38 and 27", "Put together", "38 + 27 = 65", "Take away", "90 − 65 = 25", "Point to the empty seats."),
     ("exit", 0): _two("46, 18 and 25", "Take away", "46 − 18 = 28", "Put together", "28 + 25 = 53", "Point to 28 in both bars."),
-    ("exit", 1): _two("34 and 15", "Compare", "34 + 15 = 49", "Put together", "49 + 34 = 83", "Point to Amy's longer bar."),
+    ("exit", 1): _two("34 and 15", "Compare", "34 + 15 = 49", "Put together", "49 + 34 = 83", "Point to Noor's longer bar."),
 })
 WP.vpics(L)

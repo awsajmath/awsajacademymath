@@ -251,7 +251,7 @@
    "Pick a start: 3:30.",
    "30 minutes to 4:00.",
    "45 − 30 = 15 minutes more.",
-   "So it ends at 4:15."
+   "So it ends at 4:15. Now find another way."
   ],
   "why": "60 minutes make a new hour.",
   "say": [
@@ -357,7 +357,7 @@
    "75 minutes is 1 hour and 15 minutes.",
    "1 hour after 1:30 is 2:30.",
    "15 minutes after 2:30 is 2:45.",
-   "So 1:30 to 2:45 is 75 minutes."
+   "So 1:30 to 2:45 is 75 minutes. Now find another way."
   ],
   "why": "1 hour is 60 minutes.",
   "say": [

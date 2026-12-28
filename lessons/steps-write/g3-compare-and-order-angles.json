@@ -616,7 +616,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What kind of angle must come last?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 angles in order from smallest to greatest.",
   "steps": [
    "Draw a right angle in the middle.",
    "The first angle must turn less. Draw an acute angle.",

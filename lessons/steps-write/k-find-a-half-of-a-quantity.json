@@ -443,7 +443,7 @@
   "ask": "Find the missing number. // 9 is half of [18]."
  },
  "youdo-10": {
-  "goal": "We find: one that works.",
+  "goal": "We find: half of the number of dots.",
   "steps": [
    "Draw 4 dots in each box.",
    "Count all the dots: 8.",

@@ -404,7 +404,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "How many more does group B need?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many more counters make 2 equal halves.",
   "steps": [
    "Count: 5 and 3. They are not equal.",
    "Draw 2 more in group B.",
@@ -590,7 +590,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "How many dots go on plate B?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the whole that the 2 halves make.",
   "steps": [
    "Draw 3 dots on plate A.",
    "Draw 3 dots on plate B. They are equal.",

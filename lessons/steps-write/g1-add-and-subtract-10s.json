@@ -186,7 +186,7 @@
   "steps": [
    "Add first: 35 + 30 = 65.",
    "Go back to 55. That is 1 ten less.",
-   "So 35 + 30 − 10 = 55."
+   "So 35 + 30 − 10 = 55. Now find another way."
   ],
   "why": "Adding 3 tens and taking away 1 ten adds 2 tens.",
   "say": [
@@ -232,7 +232,7 @@
   "answer": "Khadija has 70 marbles."
  },
  "youdo-4": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 1 addition and 1 subtraction with the cards.",
   "steps": [
    "Pick 63 and 20.",
    "6 tens + 2 tens = 8 tens. The ones stay 3.",

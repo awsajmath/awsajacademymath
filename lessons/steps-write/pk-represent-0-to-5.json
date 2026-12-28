@@ -435,7 +435,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "How can the next frame look different?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different ways to show 3.",
   "steps": [
    "Put 3 counters in the first 3 boxes.",
    "On the next frame, leave a gap between them.",
@@ -453,7 +453,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "How else can we show 3?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to show the number we circle.",
   "steps": [
    "Circle 3.",
    "Draw 3 dots in the first box.",

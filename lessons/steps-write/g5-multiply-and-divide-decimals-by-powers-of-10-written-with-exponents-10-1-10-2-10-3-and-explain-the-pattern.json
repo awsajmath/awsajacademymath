@@ -300,12 +300,12 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "How do we get from 250 to 25?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: both ways to make 25 from 2.5.",
   "steps": [
    "2.5 to 25 is 1 place left in all.",
    "Try × 10²: 2 places left. We get 250.",
    "Then ÷ 10¹: 1 place right. We get 25.",
-   "So 2.5 × 10² ÷ 10¹ = 25."
+   "So 2.5 × 10² ÷ 10¹ = 25. Now find another way."
   ],
   "why": "2 places left and 1 place right is 1 place left.",
   "say": [
@@ -693,7 +693,7 @@
    "Choose 10¹. The digits move 1 place left.",
    "Start 1 place to the right of 36.",
    "That number is 3.6.",
-   "So 3.6 × 10¹ = 36."
+   "So 3.6 × 10¹ = 36. Now find another way."
   ],
   "why": "The digits stay the same. Only their places change.",
   "say": [

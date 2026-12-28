@@ -91,6 +91,7 @@
   }
  },
  "warm-3": {
+  "asks": {"n": 3, "1": "How many circles are in 1 row?"},
   "goal": "We find: a multiplication for the circles.",
   "steps": [
    "Count the rows: 3.",
@@ -711,7 +712,7 @@
    "Pick a denominator: 2.",
    "1 whole is 2 halves.",
    "4 wholes are 4 × 2 = 8 halves.",
-   "So 8 halves = 4 wholes."
+   "So 8 halves = 4 wholes. Now find another way."
   ],
   "why": "Each whole has the same number of parts.",
   "say": [

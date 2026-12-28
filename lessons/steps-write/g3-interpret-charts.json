@@ -335,6 +335,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-8": {
+  "asks": {"n": 4, "3": "How many children chose science?"},
   "goal": "We find: how many children chose science.",
   "steps": [
    "Find the Science row. The key: 1 circle = 2.",
@@ -377,7 +378,7 @@
    "1 circle is 2 children.",
    "6 children are 3 circles.",
    "Draw 2 circles for Blue. Draw 2 + 3 = 5 for Red.",
-   "So Red has 10 children and Blue has 4: 6 more."
+   "So Red has 10 children and Blue has 4: 6 more. Now find another way."
   ],
   "why": "Each circle is worth 2, so 3 circles are worth 6.",
   "say": [

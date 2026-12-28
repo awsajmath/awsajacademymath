@@ -421,12 +421,12 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "The bag has 2 kg. How many grams more must it have?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 masses that Ali's bag could have.",
   "steps": [
    "It is lighter than 3 kg, so it has 2 kg.",
    "The grams must be more than 400.",
    "Pick 500 g.",
-   "So the bag could be 2 kg 500 g."
+   "So the bag could be 2 kg 500 g. Now find another way."
   ],
   "why": "If the kilograms are the same, compare the grams.",
   "say": [

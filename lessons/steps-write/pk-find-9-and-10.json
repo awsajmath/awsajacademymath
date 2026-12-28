@@ -496,7 +496,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "What do 5 and 4 make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many cookies we draw.",
   "steps": [
    "Draw a row of 5 cookies.",
    "Draw 4 more cookies.",
@@ -514,7 +514,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Which different box can be empty?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different ways to show 9.",
   "steps": [
    "In the first ten frame, leave the last box empty.",
    "In the second ten frame, leave the first box empty.",

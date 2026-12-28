@@ -435,12 +435,12 @@
   "fill": ["1"]
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 ways to draw 4 X's for 2 liters in all.",
   "steps": [
    "2 liters is 8 fourths.",
    "Pick 1, 2, 2 and 3 fourths.",
    "1 + 2 + 2 + 3 = 8.",
-   "So draw 1 X at 1 fourth, 2 at 1 half and 1 at 3 fourths."
+   "So draw 1 X at 1 fourth, 2 at 1 half and 1 at 3 fourths. Now find another way."
   ],
   "why": "Each X is 1 cup of water.",
   "say": [
@@ -526,7 +526,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: where to draw 6 X's for the ribbon lengths.",
   "steps": [
    "1 and 1 fourth is 5 fourths.",
    "Pick the shortest: 2 fourths. Then 2 + 5 = 7 fourths.",

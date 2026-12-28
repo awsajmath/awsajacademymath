@@ -451,7 +451,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Which ball is the biggest?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 balls to draw that get bigger and bigger.",
   "steps": [
    "Draw a small ball.",
    "Draw a bigger ball next to it.",

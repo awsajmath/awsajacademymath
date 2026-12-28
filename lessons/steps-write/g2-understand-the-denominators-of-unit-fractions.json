@@ -491,7 +491,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "1 of 3 equal parts is shaded. What fraction is it?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different unit fractions to shade.",
   "steps": [
    "Split the first bar into 3 equal parts. Shade 1.",
    "It shows 1 third.",

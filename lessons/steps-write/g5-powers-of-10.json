@@ -644,7 +644,7 @@
    "Pick a number more than 1,000: 3,600.",
    "Multiply by 10: every digit moves 1 place left.",
    "We get 36,000. It is less than 100,000.",
-   "So 3,600 is one-tenth the size of 36,000."
+   "So 3,600 is one-tenth the size of 36,000. Now find another way."
   ],
   "why": "÷ 10 undoes × 10.",
   "say": [

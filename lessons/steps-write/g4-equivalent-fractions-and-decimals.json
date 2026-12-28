@@ -520,7 +520,7 @@
   "steps": [
    "1 fifth is 2 tenths.",
    "2 tenths is 0.2.",
-   "So 1 fifth = 0.2."
+   "So 1 fifth = 0.2. Now find another way."
   ],
   "why": "Each fifth is 2 tenths.",
   "say": [
@@ -537,7 +537,7 @@
    "Pick 1 fourth.",
    "1 fourth = 25 hundredths.",
    "25 hundredths = 0.25. That has 2 decimal places.",
-   "So 1 fourth = 0.25."
+   "So 1 fourth = 0.25. Now find another way."
   ],
   "why": "100 ÷ 4 = 25, so 1 fourth is 25 hundredths.",
   "say": [

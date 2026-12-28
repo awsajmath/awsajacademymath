@@ -361,7 +361,7 @@ html.aplus .wyt .wy-head.tight .wy-step { width: 44px; height: 44px; }
 html.aplus .wyt .wy-eye, html.aplus .wyt .wy-seg button[aria-pressed="true"], html.aplus body .panel.wyp .ph button.wyink[aria-pressed="true"],
 html.aplus body .panel.wyp .ph button.wyhelp:hover, html.aplus .wy-mbar button.wyink[aria-pressed="true"], html.aplus .wy-mbar button.wyhelp:hover { color: var(--accent-ink); }
 /* the pressed Show me | Try it, and the round and long blue step buttons with their icons: white on blue (22 Dec: dark words on blue in A+) */
-html.aplus .wyt .wy-mode button[aria-pressed="true"], html.aplus .wyt .wy-dm .dm-next, html.aplus .wyt .wy-mode button[aria-pressed="true"] .ic, html.aplus .wyt .wy-dm .dm-next .ic { color: #fff; }
+html.aplus .wyt .wy-mode button[aria-pressed="true"], html.aplus .wyt .wy-dm .dm-next, html.aplus .wyt .wy-dm .dm-play[aria-pressed="true"], html.aplus .wyt .wy-mode button[aria-pressed="true"] .ic, html.aplus .wyt .wy-dm .dm-next .ic, html.aplus .wyt .wy-dm .dm-play[aria-pressed="true"] .ic { color: #fff; }
 /* the pressed eye (Hide answer) is light grey, so its words are dark ink, not the accent's white (M18: Hide was blank) */
 html.aplus .wyt .wy-eye[aria-pressed="true"] { color: var(--ink); }
 

@@ -72,7 +72,7 @@
    "Pick a whole number: 8.",
    "8 − 2 = 6.",
    "6 − 0.6 = 5.4.",
-   "So 8 − 2.6 = 5.4."
+   "So 8 − 2.6 = 5.4. Now find another way."
   ],
   "why": "We can subtract the ones first, then the tenths.",
   "say": [
@@ -439,7 +439,7 @@
    "Pick 4.99. It is close to 5.",
    "Pick a number to add: 3.2.",
    "5 + 3.2 = 8.2, and 8.2 − 0.01 = 8.19.",
-   "So 4.99 + 3.2 = 8.19."
+   "So 4.99 + 3.2 = 8.19. Now find another way."
   ],
   "why": "4.99 is 0.01 less than 5.",
   "say": [

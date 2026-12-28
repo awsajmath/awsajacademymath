@@ -407,7 +407,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "How can we make 1 more shape?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where 2 lines go to make 3 shapes.",
   "steps": [
    "Draw 1 line down. Now there are 2 shapes.",
    "Draw 1 more line. Do not cross the first line.",
@@ -455,7 +455,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "What shapes did the line make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: different shapes we can make with 1 line.",
   "steps": [
    "Draw a line from corner to corner.",
    "That makes 2 triangles.",

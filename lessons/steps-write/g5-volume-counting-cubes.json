@@ -296,7 +296,7 @@
    "Put 2 cubes on top. 14 − 2 = 12 are left.",
    "Put 4 in the middle. 12 − 4 = 8 are left.",
    "Put 8 at the bottom.",
-   "So 8 + 4 + 2 = 14 cm³. The layers go 8, 4, 2."
+   "So 8 + 4 + 2 = 14 cm³. The layers go 8, 4, 2. Now find another way."
   ],
   "why": "The volume is all the cubes in all the layers.",
   "say": [

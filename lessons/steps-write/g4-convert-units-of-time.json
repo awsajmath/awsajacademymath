@@ -499,7 +499,7 @@
    "2 × 7 = 14, so 2 weeks is 14 days.",
    "Pick some more days, less than 7: 3.",
    "14 + 3 = 17.",
-   "So 2 weeks and 3 days = 17 days."
+   "So 2 weeks and 3 days = 17 days. Now find another way."
   ],
   "why": "Each week is 7 days.",
   "say": [
@@ -516,7 +516,7 @@
    "120 ÷ 2 = 60.",
    "I need a unit with 60 smaller units in it.",
    "1 hour is 60 minutes.",
-   "So 2 hours = 120 minutes."
+   "So 2 hours = 120 minutes. Now find another way."
   ],
   "why": "1 hour is 60 minutes, and 1 minute is 60 seconds.",
   "say": [
