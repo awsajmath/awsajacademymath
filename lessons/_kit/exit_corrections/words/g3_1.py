@@ -204,7 +204,7 @@ D['g3-calculate-with-money-us-dollars-cents'] = [Q('QR 2, 36 dh + QR 1, 42 dh = 
     W('QR 3 and 55 dh', 'Kept the exchanged riyal', 'Made 100 dh, **100 − 45 = 55**, but still had 6 riyals: **6 − 3 = 3**. 1 riyal was used.', 'After the exchange there are 5 riyals.', [
         S('Exchange 1 riyal', MO(*['1r'] * 5, '50d', '25d', '10d', '10d', '5d'), '“QR 6 is the same as **5 riyals** and 100 dh.”'),
         S('Write it', TB(['', 'QR', 'dh'], ['', '5', '100'], [M, '3', '45'], h=1, hi=[(1, 1), (1, 2)]), '“I gave 1 riyal away. 6 is now **5**.”'),
-        S('Subtract', TB(['', 'QR', 'dh'], ['', '5', '100'], [M, '3', '45'], ['', '2', '55'], h=1, hi=[(3, 1), (3, 2)]), '“5 − 3 = 2 and 100 − 45 = 55. **QR 2 and 55 dh**.”')], ('QR 8 − QR 5 and 30 dh', 'QR 2 and 70 dh', 'QR 3 and 70 dh'), use='riyals and dirhams')], short='Subtract')]
+        S('Subtract', TB(['', 'QR', 'dh'], ['', '5', '100'], [M, '3', '45'], ['', '2', '55'], h=1, hi=[(3, 1), (3, 2)]), '“100 − 45 = 55 and 5 − 3 = 2. **QR 2 and 55 dh**.”')], ('QR 8 − QR 5 and 30 dh', 'QR 2 and 70 dh', 'QR 3 and 70 dh'), use='riyals and dirhams')], short='Subtract')]
 
 # ================================================================ times-tables and division facts
 D['g3-multiply-by-10'] = [Q('26 × 10 = 260', '260', [

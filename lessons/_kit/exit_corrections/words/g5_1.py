@@ -352,7 +352,7 @@ D['g5-reason-from-known-facts'] = [Q('8 × 9 = 72, so 720 ÷ 9 = 80 and 720 ÷ 8
     Q('65 × 5 = 325, so 65 × 6 = 390', '390', [
     W('326', 'Added 1, not 1 group', 'Saw that 6 is 1 more than 5 and added 1: **325 + 1 = 326**. It is one more **65**.', 'One more group is 65 more.', [
         s('Look at the bar', XT(0), '5 parts make 325. How big is the new part?|65'),
-        s('Add 1 more 65', L(390, (325, 385, '+ 60'), (385, 390, '+ 5')), '325 + 60 = 385. 385 + 5 = **390**.'),
+        s('Add 1 more 65', L(390, (325, 330, '+ 5'), (330, 390, '+ 60')), '325 + 5 = 330. 330 + 60 = **390**.'),
         s('Write both facts', TB(['65 × 5', '325'], ['65 × 6', '390'], hi=[(1, None)]), 'One more 65. **65 × 6 = 390**')],
         ('35 × 4 = 140. Find 35 × 5.', '175', '141'), use='paper strips')], short='65 × 6')]
 

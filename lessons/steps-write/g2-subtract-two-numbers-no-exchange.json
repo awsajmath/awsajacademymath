@@ -343,9 +343,9 @@
  "wedo-2": {
   "goal": "We find: the 2 missing digits.",
   "steps": [
-   "Hundreds: 7 − 4 = 3. This is right.",
    "Ones: 8 − 3 = 5. The bottom ones digit is 3.",
    "Tens: 5 − 3 = 2. The top tens digit is 5.",
+   "Hundreds: 7 − 4 = 3. This is right.",
    "So the digits are 5 and 3: 758 − 433 = 325."
   ],
   "why": "Work on one column at a time. Add back to find a top digit.",

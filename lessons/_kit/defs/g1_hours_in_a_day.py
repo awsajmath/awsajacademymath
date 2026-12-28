@@ -230,7 +230,7 @@ add_support(L, {
 })
 
 warm_guides(L, [
-    W("In this box we add 12 and 12.", ["12 + 12 is double 12.", "Add the tens: 10 + 10 = 20.", "Add the ones: 2 + 2 = 4. Write 24."], "Double 12 is 24.",
+    W("In this box we add 12 and 12.", ["12 + 12 is double 12.", "Add the ones: 2 + 2 = 4.", "Add the tens: 10 + 10 = 20. Write 24."], "Double 12 is 24.",
       "Frame: “12 + 12 = ___.”", "Build 12 twice with rods and cubes.", "Writing 14. Response: “Add the tens too.”", [BUN(12), COL("+", 12, 12)],
       S(["Build 12 twice with rods and cubes.", "Push them together: 2 rods and 4 cubes."], ["Draw 1 stick and 2 dots, twice.", "Count: 24."], "“12 and 12 is 24.”", [BUN(24), COL("+", 12, 12)])),
     W("In this box we say the minutes in 1 hour.", ["The minute hand goes all the way around.", "Count in 5s: 5, 10 ... 60.", "Write 60 minutes."], "1 hour = 60 minutes.",

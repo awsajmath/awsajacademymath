@@ -252,7 +252,7 @@ L["warm4_guides"] = [
     _G26(intro="In this box we add 45 and 26 in columns.", steps=["Ones: 5 + 6 = 11. Write 1, exchange 1 ten.", "Tens: 4 + 2 + 1 = 7.", "Write 71."],
          point="11 ones is 1 ten and 1 one, so the new ten goes in the tens column.", ell="Frame: “45 and 26 make 71.”", tier2="Base 10 on a place value chart.",
          watch="Writing 611. Response: “11 ones: exchange 10 for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 45, "b": 26}],
-         support=dict(concrete=["Make 45 and 26 with base 10.", "Join the cubes: 11. Swap 10 for 1 rod.", "Count: 7 rods, 1 cube: 71."], visual=["Draw a number line from 45.", "Jump 20, then 5, then 1."],
+         support=dict(concrete=["Make 45 and 26 with base 10.", "Join the cubes: 11. Swap 10 for 1 rod.", "Count: 7 rods, 1 cube: 71."], visual=["Draw a number line from 45.", "Jump 5, then 1, then 20."],
                       say="“Ones first. Exchange 10 ones for 1 ten.”", tools=[{"k": "numberline", "from": 40, "to": 75, "step": 5, "labels": "all", "jumps": [[45, 65, "+20"], [65, 70, "+5"], [70, 71, "+1"]]}])),
 ]
 

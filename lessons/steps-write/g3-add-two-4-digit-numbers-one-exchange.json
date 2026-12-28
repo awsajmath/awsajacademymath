@@ -122,18 +122,18 @@
  "warm-2": {
   "goal": "We find: 83 − 46 = ?",
   "steps": [
-   "46 is 40, 3 and 3.",
-   "Take away 40: 83 − 40 = 43.",
-   "Take away 3: 43 − 3 = 40.",
-   "Take away 3 more: 40 − 3 = 37.",
+   "46 is 3, 3 and 40.",
+   "Take away 3: 83 − 3 = 80.",
+   "Take away 3 more: 80 − 3 = 77.",
+   "Take away 40: 77 − 40 = 37.",
    "So 83 − 46 = 37."
   ],
   "why": "Check: 37 + 46 = 83.",
   "say": [
-   "46 is 40, 3 and 3.",
-   "83 − 40 = 43.",
-   "43 − 3 = 40.",
-   "40 − 3 = 37."
+   "46 is 3, 3 and 40.",
+   "83 − 3 = 80.",
+   "80 − 3 = 77.",
+   "77 − 40 = 37."
   ],
   "answer": "83 − 46 = 37."
  },
@@ -267,8 +267,8 @@
  "pre-0": {
   "goal": "We find: 55 + 37 = ?",
   "steps": [
-   "Add the tens: 50 + 30 = 80.",
    "Add the ones: 5 + 7 = 12.",
+   "Add the tens: 50 + 30 = 80.",
    "Put them together: 80 + 12 = 92.",
    "So 55 + 37 = 92."
   ],

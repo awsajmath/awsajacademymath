@@ -256,8 +256,8 @@ _sup(L, {
 })
 
 L["warm4_guides"] = [
-    gd(intro="We subtract 45 from 90.", steps=["Count back 40 from 90: 50.", "Count back 5 more: 45.", "Write 45."],
-       point="Subtracting the tens, then the ones, keeps each step small; the answer is what is left.", ell="Frame: “90 take away 45 is ___.”",
+    gd(intro="We subtract 45 from 90.", steps=["Count back 5 from 90: 85.", "Count back 40 more: 45.", "Write 45."],
+       point="Subtracting the ones, then the tens, keeps each step small; the answer is what is left.", ell="Frame: “90 take away 45 is ___.”",
        tier2="Use a hundred square: up 4 rows, back 5.", watch="Writing 55 (added back). Response: “Take away means count back.”",
        tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[90, 50, "−40"], [50, 45, "−5"]]}],
        support=_S(["Make 90 with 9 rods.", "Take away 4 rods. Swap 1 rod for 10 cubes. Take away 5 cubes."], ["Draw 9 sticks. Cross out 4 sticks and 5 dots."],

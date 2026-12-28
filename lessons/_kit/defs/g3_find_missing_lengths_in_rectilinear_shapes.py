@@ -232,7 +232,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we subtract 3-digit numbers.", steps=["Write 532 − 127 in columns.", "Ones: 2 − 7? Exchange 1 ten for 10 ones: 12 − 7 = 5.", "Tens: 2 − 2 = 0.", "Hundreds: 5 − 1 = 4: 405."],
        point="We exchange 1 ten for 10 ones when there are not enough ones.", ell="Frame: “532 − 127 = ___.”", tier2="Give base 10 blocks to make 532.",
        watch="Writing 415 (7 − 2 in the ones). Response: “Top number first: 2 − 7. Exchange.”", tools=[{"k": "column", "op": "-", "a": 532, "b": 127}],
-       support=S(["Make 532 with base 10.", "Exchange 1 ten for 10 ones.", "Take away 127. Count: 405."], ["Draw a number line.", "Jump back 100, then 20, then 7."],
+       support=S(["Make 532 with base 10.", "Exchange 1 ten for 10 ones.", "Take away 127. Count: 405."], ["Draw a number line.", "Jump back 7, then 20, then 100."],
                  "“Not enough ones: exchange a ten.”", "Try 32 − 27 first.", [{"k": "pvchart", "digits": 532}])),
     gd(intro="In this box we find half.", steps=["Half means 2 equal parts.", "Share 20 into 2 equal groups.", "Write 10."],
        point="Half of 20 is one of 2 equal parts: 10 + 10 = 20.", ell="Frame: “Half of 20 is ___.”", tier2="Give 20 counters to share.",

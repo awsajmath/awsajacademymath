@@ -254,7 +254,7 @@ L["warm4_guides"] = [
         tools=[{"k": "equalgroups", "groups": 2, "each": 9, "total": 18}],
         support=dict(concrete=["Make 2 rows of 9 counters.", "Count all: 18."], visual=["Draw 2 bars of 9.", "9 + 9 = 18."],
                      say="“Double 9 is 18.”", ideas="Use 10 + 10 = 20, then take away 2.", tools=[{"k": "array", "rows": 2, "cols": 9, "showTotal": True}])),
-    _gd(intro="In this box we subtract 47 from 83.", steps=["Take away 40: 43.", "Take away 3: 40.", "Take away 4: 36."], point="Taking 47 in parts (40, 3, 4) keeps each jump easy; stopping at 40 avoids an exchange.",
+    _gd(intro="In this box we subtract 47 from 83.", steps=["Take away 3: 80.", "Take away 4: 76.", "Take away 40: 36."], point="Taking 47 in parts (3, 4, 40) keeps each jump easy; stopping at 80 avoids an exchange.",
         ell="Frame: “83 take away 47 is ___.”", tier2="Base 10 for 83: exchange 1 ten for 10 ones.", watch="Writing 44 (7 − 3). Response: “3 take away 7? Exchange a ten.”",
         tools=[{"k": "numberline", "from": 30, "to": 85, "step": 1, "labels": "all", "open": True, "jumps": [[83, 43, "−40"], [43, 40, "−3"], [40, 36, "−4"]]}, {"k": "column", "op": "−", "a": 83, "b": 47}],
         support=dict(concrete=["Make 83: 8 rods, 3 cubes.", "Swap 1 rod for 10 cubes.", "Take away 4 rods and 7 cubes: 36."], visual=["Draw a number line from 83.", "Jump back 40, 3, then 4."],

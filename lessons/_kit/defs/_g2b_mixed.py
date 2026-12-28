@@ -432,7 +432,7 @@ def _(s):
     def one(ns, pair):
         T, O = sum(n // 10 * 10 for n in ns), sum(n % 10 for n in ns); sm = " + ".join(map(str, ns)); od = " + ".join(str(n % 10) for n in ns)
         return Q(f"Fewer: add only {ns[0]} + {ns[1]} first. Then add the next number.", s, f"Find {sm}.", f"{T} + {O} = {T + O}", [COL("+", ns[0], ns[1]), PW("?", ns, answer=T + O), PWM("?", [T, O], T + O)], sm, [f"Add the tens: {' + '.join(str(n // 10 * 10) for n in ns)} = {T}.", f"Add the ones: {od} = {O}. {pair[0]} and {pair[1]} make 10.", f"{T} + {O} = {T + O}."],
-                 "Look for ones that make 10. It is a fast way.", [f"The tens make {T}.", f"The ones make {O}.", f"{T} + {O} = {T + O}."], f"Adds only 2 numbers: {ns[0]} + {ns[1]} = {ns[0] + ns[1]}.", ["Build each number with base 10 blocks.", "Put all the tens together. Put all the ones together."], ["Write the numbers in a T, O chart.", "Ring 2 ones that make 10."],
+                 "Look for ones that make 10. It is a fast way.", [f"The tens make {T}.", f"The ones make {O}.", f"{T} + {O} = {T + O}."], f"Adds only 2 numbers: {ns[0]} + {ns[1]} = {ns[0] + ns[1]}.", ["Build each number with base 10 blocks.", "Put all the ones together. Put all the tens together."], ["Write the numbers in a T, O chart.", "Ring 2 ones that make 10."],
                  svg=svg.side_by_side(*[svg.base10(n // 10, n % 10, s=11) for n in ns], gap=40), work=fr("{B} + {B} = {B}"), keep=[E(f"tens: [{T}]"), E(f"ones: [{O}]"), E(f"{T} + {O} = [{T + O}]")], ask="Which ones make 10?")
     return [one([24, 36, 15], (4, 6)), one([12, 28, 31, 14], (2, 8))]
 
@@ -466,13 +466,13 @@ def two(src, a, b, op, prompt, unit, goal, tier, wrong, first=None, cc=None, u2=
 
 
 @lesson("Add lengths", "2.MD.B.5")
-def _(s): return [two(s, 46, 28, "+", "A red ribbon is 46 cm. A blue ribbon is 28 cm. How long are they together?", "cm", "how long the 2 ribbons are together", "Fewer: add the tens first, 40 + 20 = 60. Then add the ones.", "Writes 64: forgets the exchanged 1."),
+def _(s): return [two(s, 46, 28, "+", "A red ribbon is 46 cm. A blue ribbon is 28 cm. How long are they together?", "cm", "how long the 2 ribbons are together", "Fewer: add the ones first, 6 + 8 = 14. Then add the tens.", "Writes 64: forgets the exchanged 1."),
                   two(s, 54, 37, "+", "Ali walks 54 m. Then he walks 37 m more. How far does he walk?", "m", "how far Ali walks", "Give the first step: write 54 + 37 in columns.", "Subtracts: 54 − 37 = 17.")]
 
 
 @lesson("Subtract lengths", "2.MD.B.5")
 def _(s): return [two(s, 90, 34, "-", "A string is 90 cm. We cut off 34 cm. How long is it now?", "cm", "how long the string is now", "Give the first step: there are 0 ones. Exchange 1 ten for 10 ones.", "Writes 64: takes 0 from 4."),
-                  two(s, 72, 26, "-", "A path is 72 m. Noor walks 26 m. How much is left?", "m", "how far Noor has left to walk", "Fewer: take away the tens first, 72 − 20 = 52. Then take away 6.", "Adds: 72 + 26 = 98.")]
+                  two(s, 72, 26, "-", "A path is 72 m. Noor walks 26 m. How much is left?", "m", "how far Noor has left to walk", "Fewer: take away the ones first, 72 − 6 = 66. Then take away 20.", "Adds: 72 + 26 = 98.")]
 
 
 @lesson("Measure and estimate in inches and feet", "2.MD.A.1")
@@ -562,8 +562,8 @@ def _(s): return [
 def money2(src, a, b, op, story):
     (q, d), (k, e) = a, b; add = op == "+"; Q_, D = (q + k, d + e) if add else (q - k, d - e); o = "+" if add else "−"; f = lambda x, y: f"QR {x} and {y} dh"; pic = bm("?", [f(q, d), f(k, e)], widths=[1, 1], W=520, h=58) if add else bm(f(q, d), [f(k, e), "?"], widths=[1, 1], W=520, h=58)
     cs = lambda v: [x for x in (50, 25, 10, 5, 1) for _ in range(0)] or _coins(v)
-    return Q(f"Fewer: do only the riyals first, {q} {o} {k}. Then do the dirhams.", src, story, f(Q_, D), [{"k": "barmodel", "mode": "partwhole", "whole": "?" if add else f(q, d), "parts": [f(q, d), f(k, e)] if add else [f(k, e), "?"], "unit": "QR"}, MONEY((_coins(d) + _coins(e)) if add else _coins(d), (_notes(q) + _notes(k)) if add else _notes(q)), TBL(["", "Riyals", "Dirhams"], [["has" if not add else "first", str(q), str(d)], ["spends" if not add else "second", str(k), str(e)], ["left" if not add else "in all", f"{Q_}@1", f"{D}@2"]], [2, 2], [f"Riyals: {{{q}}} {o} {{{k}}} = |{Q_}|.", f"Dirhams: {{{d}}} {o} {{{e}}} = |{D}|. The answer is [{f(Q_, D)}]."], f"Riyals go with riyals. Dirhams go with dirhams.", f"The answer is {f(Q_, D)}.", ask="Put riyals under riyals and dirhams under dirhams.")], "how much money there is" if add else "how much money is left",
-             [f"{'Put the money together, so add.' if add else 'Some money goes away, so subtract.'}", f"Riyals: {q} {o} {k} = {Q_}. Dirhams: {d} {o} {e} = {D}.", f"The answer is {f(Q_, D)}."], f"{'Add' if add else 'Subtract'} riyals and riyals. {'Add' if add else 'Subtract'} dirhams and dirhams.", [f"Riyals: {q} {o} {k} = {Q_}.", f"Dirhams: {d} {o} {e} = {D}.", f"QR {Q_} and {D} dh."],
+    return Q(f"Fewer: do only the dirhams first, {d} {o} {e}. Then do the riyals.", src, story, f(Q_, D), [{"k": "barmodel", "mode": "partwhole", "whole": "?" if add else f(q, d), "parts": [f(q, d), f(k, e)] if add else [f(k, e), "?"], "unit": "QR"}, MONEY((_coins(d) + _coins(e)) if add else _coins(d), (_notes(q) + _notes(k)) if add else _notes(q)), TBL(["", "Riyals", "Dirhams"], [["has" if not add else "first", str(q), str(d)], ["spends" if not add else "second", str(k), str(e)], ["left" if not add else "in all", f"{Q_}@2", f"{D}@1"]], [2, 2], [f"Dirhams: {{{d}}} {o} {{{e}}} = |{D}|.", f"Riyals: {{{q}}} {o} {{{k}}} = |{Q_}|. The answer is [{f(Q_, D)}]."], f"Riyals go with riyals. Dirhams go with dirhams.", f"The answer is {f(Q_, D)}.", ask="Put riyals under riyals and dirhams under dirhams.")], "how much money there is" if add else "how much money is left",
+             [f"{'Put the money together, so add.' if add else 'Some money goes away, so subtract.'}", f"Dirhams: {d} {o} {e} = {D}. Riyals: {q} {o} {k} = {Q_}.", f"The answer is {f(Q_, D)}."], f"{'Add' if add else 'Subtract'} riyals and riyals. {'Add' if add else 'Subtract'} dirhams and dirhams.", [f"Dirhams: {d} {o} {e} = {D}.", f"Riyals: {q} {o} {k} = {Q_}.", f"QR {Q_} and {D} dh."],
              f"{'Adds' if add else 'Subtracts'} only the riyals: QR {Q_}.", ["Use play money. Put notes and coins in 2 groups.", "Put the groups together." if add else "Take away the money she spends."], ["Write 2 columns: riyals and dirhams.", "Work out 1 column at a time."], svg=pic, work=fr("QR {B} and {B} dh"), keep=[OWN, {"k": "tab", "head": ["riyals", "dirhams"], "rows": [[str(q), str(d)], [f"{o} {k}", f"{o} {e}"], [str(Q_), str(D)]], "hr": [2]}, E(f"QR [{Q_}] and [{D}] dh")], ask="Do we put together or take away?")
 
 

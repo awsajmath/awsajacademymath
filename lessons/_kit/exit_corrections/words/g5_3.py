@@ -248,7 +248,7 @@ D['g5-problem-solving-across-strands'] = [Q('3 × QR 7.50 = QR 22.50', '22.50', 
     W('65 cm', 'Used 1 m, not 2 m', 'Knew 1 m is 100 cm, but forgot there are 2 m: **100 − 35 = 65**.', '2 m is 200 cm.', [
         S('Draw 2 meters', BM([(100, '1 m', 'b'), (100, '1 m', 'b')], [(100, '100 cm'), (100, '100 cm')]), '“1 m is 100 cm. How many cm is 2 m? **200 cm**”'),
         S('Cut off 35 cm', BM([(165, '?', 'b'), (35, '35', 'd')], top='200 cm'), '“The whole ribbon is 200 cm. We cut 35 cm off the end.”'),
-        S('Find what is left', L(165, (200, 170, '− 30'), (170, 165, '− 5')), '“200 − 35 = 165. **165 cm** is left.”')],
+        S('Find what is left', L(165, (200, 195, '− 5'), (195, 165, '− 30')), '“200 − 35 = 165. **165 cm** is left.”')],
         ('A rope is 3 m long. 40 cm is cut off. How much is left in cm?', '260 cm', '60 cm'), use='a meter stick'),
     W('33 cm', 'Did not change m to cm', 'Took the numbers as they are: **35 − 2 = 33**. But the 2 is meters and the 35 is centimeters.', 'Change 2 m to 200 cm first.', [
         S('Circle the units', E('2 ((m))', '35 ((cm))'), '“Are the units the same?” (No) “Change meters to centimeters first.”'),

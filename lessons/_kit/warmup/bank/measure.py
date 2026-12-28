@@ -417,7 +417,7 @@ def _word_ops(skill, g, lv, rng, unit, nouns, op, lo, hi, step=1):
         return mk(skill, g, lv, p, dig(tot, unit), pic, calc=dict(a=a, b=b, op='+'),
                   read=p if sup(lv) else f'There are {a:,} {unit} of {n1} and {b:,} {unit} of {n2}. What is the total?',
                   mistakes=f'{abs(a - b):,}: subtracted. {tot - 10 if (a % 10 + b % 10) >= 10 else tot + 10}: an exchange slip.',
-                  say='Part plus part makes the whole.', stuck='Add the tens (or hundreds), then the ones.',
+                  say='Part plus part makes the whole.', stuck='Add the ones, then the tens (or hundreds).',
                   ell=f'Say: "{a:,} plus {b:,} equals {tot:,} {unit}."', tier2='Use base 10 to build both parts, then count all.',
                   steps=[('Part + part = whole.', f'{a:,} + {b:,}'), ('Add.', f'{a:,} + {b:,} = {tot:,}'), (f'The total is {tot:,} {unit}.', f'{tot:,} {unit}')], min_h=22)
     whole = a + b
@@ -792,10 +792,10 @@ def add_money(g, lv, rng, title=''):
     return mk('add_money', g, lv, 'Add the money.', {'type': 'choice', 'options': opts, 'right': r}, D.tags([A, B], '+'),
               calc=dict(a=[qa, da], b=[qb, db], op='+'), read=f'Add the money: {A} plus {B}.',
               mistakes=f'{wrong[0]}: did not exchange 100 dh for QR 1. {wrong[1]}: exchanged but forgot to add the QR 1.',
-              say='Add the riyals. Add the dirhams. 100 dh make QR 1.', stuck='Use play notes and coins; swap 100 dh for QR 1.',
+              say='Add the dirhams. Add the riyals. 100 dh make QR 1.', stuck='Use play notes and coins; swap 100 dh for QR 1.',
               ell='Say: "riyals, dirhams, exchange".', tier2='Use a riyals and dirhams place value chart.',
-              steps=[('Add the riyals.', f'QR {qa} + QR {qb} = QR {qa + qb}'), ('Add the dirhams.', f'{da} + {db} = {da + db} dh'),
-                     ('100 dh = QR 1.', f'{da + db} dh = QR 1 and {da + db - 100} dh'), ('The total.', right)], min_h=30)
+              steps=[('Add the dirhams.', f'{da} + {db} = {da + db} dh'), ('100 dh = QR 1.', f'{da + db} dh = QR 1 and {da + db - 100} dh'),
+                     ('Add the riyals.', f'QR {qa} + QR {qb} + QR 1 = QR {qa + qb + 1}'), ('The total.', right)], min_h=30)
 
 
 def sub_money(g, lv, rng, title=''):

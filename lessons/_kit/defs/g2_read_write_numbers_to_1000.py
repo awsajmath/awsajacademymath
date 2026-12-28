@@ -113,7 +113,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
     point="Warm-up is review, not new learning. Boxes 1 and 2 are easier. Boxes 3 and 4 are harder.",
-    tier2="Read every box aloud. Help: make 10 (8 + 2 + 5); fold a paper strip in half; count the coins in 10s then 5; subtract tens, then ones.")
+    tier2="Read every box aloud. Help: make 10 (8 + 2 + 5); fold a paper strip in half; count the coins in 10s then 5; subtract ones, then tens.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count tens and ones.", steps=["Count the rods in tens: 10, 20, 30.", "Count on the cubes: 31 ... 36.", "Write 36."], tools=[PV(36)],
         point="2-digit place value: a rod is 10 ones, so 3 rods and 6 cubes are 30 + 6 = 36.", say="“Tens first, then ones.”", ell="Frame: “3 tens and 6 ones is 36.”", tier2="EE access: read and match numerals to 30 first.",

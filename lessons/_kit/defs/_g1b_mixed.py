@@ -629,7 +629,7 @@ def hours(kind):
                  "Adds: 24 + 12 = 36.", ["Take 24 cubes for 24 hours.", "Take away 12. Count what is left."], ["Draw a bar for 1 day. Write 24.", "Cut it in 2 parts. Write 12 in one part."], "How many hours are in 1 day?", "Smaller: a day is 2 parts of 12 hours. Show 1 part, then the other.")
     return X("Hours in a day", "1 day is 24 hours. How many hours are in 2 days?", bm("?", [24, 24]), fr("{B} hours"), "48 hours", [BARPW("?", [24, 24]), dict(B10(24), b=24, op="+"), {"k": "column", "op": "+", "a": 24, "b": 24}], "how many hours are in 2 days",
              ["1 day is 24 hours. 2 days are 24 and 24.", "2 tens and 2 tens is 4 tens. 4 ones and 4 ones is 8 ones.", "24 + 24 = 48. There are 48 hours."], [OWN, G(["row", bt(24, lab="24"), bt(24, lab="24"), {"gap": 60}]), E("24 + 24 = [48]", pic=G(bt(48)))], "Add the hours of the 2 days.", ["1 day is 24 hours.", "Add 24 and 24.", "2 days are 48 hours."],
-             "Writes 26: adds 2 and 24.", ["Build 24 with rods and cubes 2 times.", "Put them together. Count."], ["Draw 2 sticks and 4 dots for each day.", "Count the sticks. Count the dots."], "How many hours are in 1 day?", "Give the first step: write 24 + 24. Add the tens, then the ones.")
+             "Writes 26: adds 2 and 24.", ["Build 24 with rods and cubes 2 times.", "Put them together. Count."], ["Draw 2 sticks and 4 dots for each day.", "Count the sticks. Count the dots."], "How many hours are in 1 day?", "Give the first step: write 24 + 24. Add the ones, then the tens.")
 
 
 def tal(n):

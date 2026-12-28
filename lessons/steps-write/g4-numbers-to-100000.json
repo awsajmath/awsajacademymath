@@ -431,14 +431,14 @@
  "warm-1": {
   "goal": "We find: QR 25 + QR 12 = ?",
   "steps": [
-   "Add the tens: QR 20 + QR 10 = QR 30.",
    "Add the ones: QR 5 + QR 2 = QR 7.",
+   "Add the tens: QR 20 + QR 10 = QR 30.",
    "So QR 30 + QR 7 = QR 37."
   ],
-  "why": "We add the tens, then the ones.",
+  "why": "We add the ones, then the tens.",
   "say": [
-   "Tens first.",
-   "Then the ones.",
+   "Ones first.",
+   "Then the tens.",
    "QR 37."
   ],
   "answer": "QR 37"

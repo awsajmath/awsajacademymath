@@ -127,14 +127,14 @@
  "pre-0": {
   "goal": "We find: QR 15 + QR 12 = ?",
   "steps": [
-   "Add the tens: QR 10 + QR 10 = QR 20.",
    "Add the ones: QR 5 + QR 2 = QR 7.",
+   "Add the tens: QR 10 + QR 10 = QR 20.",
    "So QR 20 + QR 7 = QR 27."
   ],
-  "why": "We add the tens, then the ones.",
+  "why": "We add the ones, then the tens.",
   "say": [
-   "Tens first.",
-   "Then the ones.",
+   "Ones first.",
+   "Then the tens.",
    "QR 27."
   ],
   "answer": "QR 27"
@@ -258,8 +258,8 @@
   "goal": "We find: how much money is left in the box.",
   "steps": [
    "Step 1: 83 − 22 = 61.",
-   "Step 2: 61 − 37. Take away 30 first: 61 − 30 = 31.",
-   "Then take away 7: 31 − 7.",
+   "Step 2: 61 − 37. Take away 7 first: 61 − 7 = 54.",
+   "Then take away 30: 54 − 30.",
    "So QR 24 is left in the box."
   ],
   "why": "Ali and Mona both take money, so we take away two times.",
@@ -269,7 +269,7 @@
    "QR 24 is left."
   ],
   "answer": "QR 24 is left in the box.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[22, "22 Ali", "r"], [61, "61", "y"]]]], {"top": "QR 83"}]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [31, "31", "y"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [7, "7", "b"], [24, "?", "e"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[37, "37 Mona", "b"], [24, "24 left", "y"]]]], {"top": "QR 61"}]]}]
+  "keep": [{"k": "gk", "p": [["bar", [["", [[22, "22 Ali", "r"], [61, "61", "y"]]]], {"top": "QR 83"}]]}, {"k": "gk", "p": [["bar", [["", [[7, "7", "b"], [54, "54", "y"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[7, "7", "b"], [30, "30", "b"], [24, "?", "e"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[37, "37 Mona", "b"], [24, "24 left", "y"]]]], {"top": "QR 61"}]]}]
  },
  "wedo-0": {
   "goal": "We find: QR 10 + QR 10, then take away QR 12.",

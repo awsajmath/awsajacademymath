@@ -375,9 +375,9 @@
   "goal": "We find: how long the blue rope is.",
   "steps": [
    "Blue is as long as red, and 15 more. Add 30 and 15.",
-   "Tens: 30 + 10 = 40.",
-   "Now add the 5 ones.",
-   "So 40 + 5 = 45. 30 + 15 = 45. The blue rope is 45 inches."
+   "Ones: 0 + 5 = 5. 30 + 5 = 35.",
+   "Now add the 1 ten.",
+   "So 35 + 10 = 45. 30 + 15 = 45. The blue rope is 45 inches."
   ],
   "why": "The long bar is the short bar and the gap together. Check: 45 − 15 = 30.",
   "say": [
@@ -391,21 +391,21 @@
    "make": [
     ["Build the red rope: 30.", {"k": "gk", "p": [["col", ["t", "red 30"], ["b10", 0, 3, 0]]]}],
     ["Build the blue rope: as long as red, and 15 more.", {"k": "gk", "p": [["col", ["t", "red 30"], ["b10", 0, 3, 0], ["t", "blue: 30"], ["b10", 0, 3, 0], ["t", "and 15 more"], ["b10", 0, 1, 5]]]}],
-    ["Put the rods of the blue rope together. 3 + 1 = ?", {"k": "gk", "p": [["col", ["t", "blue: 30"], ["b10", 0, 3, 0], ["t", "and 15 more"], ["b10", 0, 1, 5]]]}],
-    ["There are 4 rods. Now count the cubes too. How long is the blue rope?", {"k": "gk", "p": [["col", ["t", "blue: 30"], ["b10", 0, 3, 0], ["t", "and 15 more"], ["b10", 0, 1, 5]]]}]
+    ["Put the cubes of the blue rope together. There are 5 cubes. How many rods?", {"k": "gk", "p": [["col", ["t", "blue: 30"], ["b10", 0, 3, 0], ["t", "and 15 more"], ["b10", 0, 1, 5]]]}],
+    ["3 + 1 = 4 rods. Count the cubes and the rods. How long is the blue rope?", {"k": "gk", "p": [["col", ["t", "blue: 30"], ["b10", 0, 3, 0], ["t", "and 15 more"], ["b10", 0, 1, 5]]]}]
    ],
    "see": [
     ["Read the story two times. Circle 30 and 15.", {"k": "own", "marks": [["ring", 153.3, 10, 52, 44], ["ring", 278.4, 10, 52, 44]]}],
     ["Both ropes start at the same place. Which rope is longer?", {"k": "own"}],
     ["Blue is longer. It is as long as red, and 15 more. Put the 2 parts together.", [{"k": "own", "marks": [["path", "M262.7,2 V140", "r"]]}, {"k": "eq", "rows": ["30 + 15 = ?"]}]],
-    ["Start at 30. Jump 10. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30], "jumps": [[30, 40, "10"]], "ask": [40]}]],
-    ["So jump the last 5 from 40. Write how many inches.", [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 40], "jumps": [[30, 40, "10"], [40, 45, "5"]], "ask": [45]}]]
+    ["Start at 30. Jump 5. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30], "jumps": [[30, 35, "5"]], "ask": [35]}]],
+    ["So jump the last 10 from 35. Write how many inches.", [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 35], "jumps": [[30, 35, "5"], [35, 45, "10"]], "ask": [45]}]]
    ],
    "write": [
     [{"k": "own", "marks": [["path", "M262.7,2 V140", "r"]]}, {"k": "eq", "rows": ["30 + 15 = ?"]}],
-    [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30], "jumps": [[30, 40, "10"]], "ask": [40]}],
-    [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 40], "jumps": [[30, 40, "10"], [40, 45, "5"]], "ask": [45]}],
-    [{"k": "bar", "rows": [{"lab": "red", "parts": [[30, "30", "r"], [15, "15", "w", "d"]]}, {"lab": "blue", "parts": [[45, "45", "b"]]}]}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 40, 45], "jumps": [[30, 40, "10"], [40, 45, "5"]], "ring": [45]}, {"k": "gk", "p": [["eq", "30 + 15 = {b:45}", 32]]}]
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30], "jumps": [[30, 35, "5"]], "ask": [35]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 35], "jumps": [[30, 35, "5"], [35, 45, "10"]], "ask": [45]}],
+    [{"k": "bar", "rows": [{"lab": "red", "parts": [[30, "30", "r"], [15, "15", "w", "d"]]}, {"lab": "blue", "parts": [[45, "45", "b"]]}]}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [30, 35, 45], "jumps": [[30, 35, "5"], [35, 45, "10"]], "ring": [45]}, {"k": "gk", "p": [["eq", "30 + 15 = {b:45}", 32]]}]
    ]
   }
  },
@@ -413,9 +413,9 @@
   "goal": "We find: how long the yellow ribbon is.",
   "steps": [
    "Yellow is as long as green, and 18 more. Circle +.",
-   "Start at 24. Jump 10: 24 + 10 = 34.",
-   "18 is 10 and 8. Now jump 8 from 34.",
-   "So 34 + 8 = 42. 24 + 18 = 42. The yellow ribbon is 42 cm."
+   "Start at 24. Jump 8: 24 + 8 = 32.",
+   "18 is 10 and 8. Now jump 10 from 32.",
+   "So 32 + 10 = 42. 24 + 18 = 42. The yellow ribbon is 42 cm."
   ],
   "why": "The long bar is the short bar and the gap together. Check: 42 − 18 = 24.",
   "say": [
@@ -436,8 +436,8 @@
     ["Read the story two times. Circle 24 and 18.", {"k": "own", "marks": [["ring", 141.4, 10, 52, 44], ["ring", 266.4, 10, 52, 44]]}],
     ["Both ribbons start at the same place. Which ribbon is longer?", {"k": "own"}],
     ["Yellow is longer. It is as long as green, and 18 more. Put the 2 parts together.", [{"k": "own", "marks": [["path", "M238.9,2 V140", "r"]]}, {"k": "eq", "rows": ["24 + 18 = ?"]}]],
-    ["Start at 24. Jump 10. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24], "jumps": [[24, 34, "10"]], "ask": [34]}]],
-    ["So jump the last 8 from 34. Write how many cm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"], [34, 42, "8"]], "ask": [42]}]]
+    ["Start at 24. Jump 8. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24], "jumps": [[24, 32, "8"]], "ask": [32]}]],
+    ["So jump the last 10 from 32. Write how many cm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 32], "jumps": [[24, 32, "8"], [32, 42, "10"]], "ask": [42]}]]
    ],
    "w": [
     2,
@@ -447,9 +447,9 @@
    ],
    "write": [
     [{"k": "own", "marks": [["path", "M238.9,2 V140", "r"]]}, {"k": "eq", "rows": ["24 + 18 = ?"]}],
-    [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"]]}],
-    [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"], [34, 42, "8"]], "ask": [42]}],
-    [{"k": "own", "h": 130, "marks": [["fill", 196, 86, 50, 46, "w"], ["fill", 196, 86, 50, 46, "y"], ["t", 221, 109, "42", "b", 28]]}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"], [34, 42, "8"]], "pts": [[42, "42", "b"]]}, {"k": "gk", "p": [["eq", "24 + 18 = {b:42}", 30]]}]
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 32], "jumps": [[24, 32, "8"]]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 32], "jumps": [[24, 32, "8"], [32, 42, "10"]], "ask": [42]}],
+    [{"k": "own", "h": 130, "marks": [["fill", 196, 86, 50, 46, "w"], ["fill", 196, 86, 50, 46, "y"], ["t", 221, 109, "42", "b", 28]]}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 32], "jumps": [[24, 32, "8"], [32, 42, "10"]], "pts": [[42, "42", "b"]]}, {"k": "gk", "p": [["eq", "24 + 18 = {b:42}", 30]]}]
    ]
   }
  },
@@ -473,9 +473,9 @@
   "goal": "We find: how long the rug is.",
   "steps": [
    "The rug is as long as the mat, and 26 more. Circle +.",
-   "Tens: 40 + 20 = 60.",
-   "Now add the 6 ones.",
-   "So 60 + 6 = 66. 40 + 26 = 66. The rug is 66 inches."
+   "Ones: 0 + 6 = 6. 40 + 6 = 46.",
+   "Now add the 2 tens.",
+   "So 46 + 20 = 66. 40 + 26 = 66. The rug is 66 inches."
   ],
   "why": "The long bar is the short bar and the gap together. Check: 66 − 26 = 40.",
   "say": [
@@ -489,21 +489,21 @@
    "make": [
     ["Build the mat: 40.", {"k": "gk", "p": [["col", ["t", "mat 40"], ["b10", 0, 4, 0]]]}],
     ["Build the rug: as long as the mat, and 26 more.", {"k": "gk", "p": [["col", ["t", "mat 40"], ["b10", 0, 4, 0], ["t", "rug: 40"], ["b10", 0, 4, 0], ["t", "and 26 more"], ["b10", 0, 2, 6]]]}],
-    ["Put the rods of the rug together. 4 + 2 = ?", {"k": "gk", "p": [["col", ["t", "rug: 40"], ["b10", 0, 4, 0], ["t", "and 26 more"], ["b10", 0, 2, 6]]]}],
-    ["There are 6 rods. Now count the cubes too. How long is the rug?", {"k": "gk", "p": [["col", ["t", "rug: 40"], ["b10", 0, 4, 0], ["t", "and 26 more"], ["b10", 0, 2, 6]]]}]
+    ["Put the cubes of the rug together. There are 6 cubes. How many rods?", {"k": "gk", "p": [["col", ["t", "rug: 40"], ["b10", 0, 4, 0], ["t", "and 26 more"], ["b10", 0, 2, 6]]]}],
+    ["4 + 2 = 6 rods. Count the cubes and the rods. How long is the rug?", {"k": "gk", "p": [["col", ["t", "rug: 40"], ["b10", 0, 4, 0], ["t", "and 26 more"], ["b10", 0, 2, 6]]]}]
    ],
    "see": [
     ["Read the story two times. Circle 40 and 26.", {"k": "own", "marks": [["ring", 145.8, 10, 52, 44], ["ring", 270.8, 10, 52, 44]]}],
     ["The mat and the rug start at the same place. Which one is longer?", {"k": "own"}],
     ["The rug is longer. It is as long as the mat, and 26 more. Put the 2 parts together.", [{"k": "own", "marks": [["path", "M247.5,2 V140", "r"]]}, {"k": "eq", "rows": ["40 + 26 = ?"]}]],
-    ["Start at 40. Jump 20. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40], "jumps": [[40, 60, "20"]], "ask": [60]}]],
-    ["So jump the last 6 from 60. Write how many inches.", [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 60], "jumps": [[40, 60, "20"], [60, 66, "6"]], "ask": [66]}]]
+    ["Start at 40. Jump 6. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40], "jumps": [[40, 46, "6"]], "ask": [46]}]],
+    ["So jump the last 20 from 46. Write how many inches.", [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 46], "jumps": [[40, 46, "6"], [46, 66, "20"]], "ask": [66]}]]
    ],
    "write": [
     [{"k": "own", "marks": [["path", "M247.5,2 V140", "r"]]}, {"k": "eq", "rows": ["40 + 26 = ?"]}],
-    [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40], "jumps": [[40, 60, "20"]], "ask": [60]}],
-    [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 60], "jumps": [[40, 60, "20"], [60, 66, "6"]], "ask": [66]}],
-    [{"k": "bar", "rows": [{"lab": "mat", "parts": [[40, "40", "b"], [26, "26", "w", "d"]]}, {"lab": "rug", "parts": [[66, "66", "g"]]}]}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 60, 66], "jumps": [[40, 60, "20"], [60, 66, "6"]], "ring": [66]}, {"k": "gk", "p": [["eq", "40 + 26 = {b:66}", 32]]}]
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40], "jumps": [[40, 46, "6"]], "ask": [46]}],
+    [{"k": "own", "h": 130}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 46], "jumps": [[40, 46, "6"], [46, 66, "20"]], "ask": [66]}],
+    [{"k": "bar", "rows": [{"lab": "mat", "parts": [[40, "40", "b"], [26, "26", "w", "d"]]}, {"lab": "rug", "parts": [[66, "66", "g"]]}]}, {"k": "line", "lo": 35, "hi": 75, "step": 1, "lab": [40, 46, 66], "jumps": [[40, 46, "6"], [46, 66, "20"]], "ring": [66]}, {"k": "gk", "p": [["eq", "40 + 26 = {b:66}", 32]]}]
    ]
   }
  },

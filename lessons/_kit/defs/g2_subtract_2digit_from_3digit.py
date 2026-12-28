@@ -366,7 +366,7 @@ L["warm4_guides"] = [
          tools=[P3(407)],
          support=dict(concrete=["Put 4 flats and 7 cubes on the chart.", "The tens column is empty: write 0."], visual=["Draw the chart: 4, 0, 7."],
                       say="“0 holds the tens place.”", tools=[P3(407)])),
-    _gdl(intro="In this box we find 45 + 32.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 5 + 2 = 7.", "Write 77."],
+    _gdl(intro="In this box we find 45 + 32.", steps=["Add the ones: 5 + 2 = 7.", "Add the tens: 40 + 30 = 70.", "Write 77."],
          point="Tens join tens and ones join ones: 7 tens and 7 ones is 77.", ell="Frame: “45 + 32 = ___.”",
          tier2="Build both with base 10.", watch="Writing 7 + 7 = 14. Response: “7 tens is 70.”",
          tools=[{"k": "bundles", "tens": 7, "ones": 7}, {"k": "numberline", "from": 40, "to": 80, "step": 10, "labels": "all", "open": True, "jumps": [[45, 75, "+30"], [75, 77, "+2"]]}],

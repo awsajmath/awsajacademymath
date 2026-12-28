@@ -1105,7 +1105,7 @@
    "steps": [
     "Pick some tens: 30.",
     "15 is 10 and 5.",
-    "30 + 10 = 40, and 40 + 5 = 45.",
+    "30 + 5 = 35, and 35 + 10 = 45.",
     "So 45 = 30 + 15."
    ],
    "why": "15 has 1 ten hiding in it."
@@ -1269,8 +1269,8 @@
    "mistake": "Uses 25, 10 and 5 dh. That is only 40 dh.",
    "steps": [
     "Pick 50 dh, 10 dh and 5 dh.",
-    "50 + 10 = 60.",
-    "60 + 5 = 65.",
+    "50 + 5 = 55.",
+    "55 + 10 = 65.",
     "So the total is 65 dh. That is more than 50 dh."
    ],
    "why": "Every coin has its own value.",
@@ -2510,8 +2510,8 @@
    "mistake": "Subtracts the riyals but forgets the dirhams.",
    "steps": [
     "Pick the second money: QR 3 and 30 dh.",
-    "Add the riyals: 3 + 2 = 5.",
     "Add the dirhams: 30 + 50 = 80.",
+    "Add the riyals: 3 + 2 = 5.",
     "So the first money is QR 5 and 80 dh."
    ],
    "why": "The answer and the second money make the first money."

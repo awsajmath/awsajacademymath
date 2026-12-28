@@ -262,16 +262,16 @@ L["warm4_guides"] = [
          ell="Frame: “There are 8 tally marks.”", tier2="Touch each mark.", watch="Counting the gate line as 6. Response: “The line across makes 5.”", tools=[{"k": "tally", "n": 8}],
          support=dict(concrete=["Lay out 8 sticks: 4 and 1 across, then 3.", "Count 5, then 6, 7, 8."], visual=["Draw 1 gate and 3 marks.", "Count in 5s, then on."], say="“A gate is 5.”",
                       tools=[{"k": "tally", "n": 8, "hide": True}])),
-    _G26(intro="In this box we subtract 24 from 60.", steps=["Take away 20: 40.", "Take away 4: 36.", "Write 36."], point="Take 24 in parts: 2 tens, then 4 ones.",
+    _G26(intro="In this box we subtract 24 from 60.", steps=["Take away 4: 56.", "Take away 20: 36.", "Write 36."], point="Take 24 in parts: 4 ones, then 2 tens.",
          ell="Frame: “60 take away 24 is 36.”", tier2="6 ten rods: swap 1 for 10 cubes.", watch="Writing 44 (0 − 4 as 4). Response: “Exchange a ten.”",
          tools=[NL(30, 60, 2)],
-         support=dict(concrete=["Make 60 with 6 rods.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 4 cubes: 36."], visual=["Draw a number line.", "Jump back 20, then 4."],
+         support=dict(concrete=["Make 60 with 6 rods.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 4 cubes: 36."], visual=["Draw a number line.", "Jump back 4, then 20."],
                       say="“Take 24 away in 2 jumps.”", tools=[{"k": "numberline", "from": 30, "to": 60, "step": 2, "labels": "all", "jumps": [[60, 40, "−20"], [40, 36, "−4"]]}])),
-    _G26(intro="In this box we add 45 and 38.", steps=["Add the tens: 45 + 30 = 75.", "Add 5 to make 80.", "Add 3 more: 83."], point="We add the tens first, then make the next ten with the ones.",
+    _G26(intro="In this box we add 45 and 38.", steps=["Add 5 to make 50.", "Add 3 more: 53.", "Add the tens: 53 + 30 = 83."], point="We make the next ten with the ones first, then add the tens.",
          ell="Frame: “45 and 38 make 83.”", tier2="Base 10: exchange 10 ones for 1 ten.", watch="Writing 73 (no exchange). Response: “13 ones is 1 ten and 3.”",
          tools=[{"k": "column", "op": "+", "a": 45, "b": 38}],
-         support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 30, then 5, then 3."],
-                      say="“Tens first. Then make the next ten.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
+         support=dict(concrete=["Make 45 and 38 with base 10.", "Join the cubes: 13. Swap 10 cubes for 1 rod.", "Count: 83."], visual=["Draw a number line from 45.", "Jump 5, then 3, then 30."],
+                      say="“Ones first: make the next ten. Then the tens.”", tools=[{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[45, 75, "+30"], [75, 80, "+5"], [80, 83, "+3"]]}])),
 ]
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

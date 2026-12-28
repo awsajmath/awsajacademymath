@@ -35,7 +35,7 @@ SKILLS = {
     'subx10': 'subtract, exchange 1 ten for 10 ones',
     'subx100': 'subtract, exchange 1 hundred for 10 tens',
     'sub23': 'subtract a 2-digit number from a 3-digit number',
-    'add4': 'add three or four 2-digit numbers (tens, then ones)',
+    'add4': 'add three or four 2-digit numbers (ones, then tens)',
     'bonds10': 'use a bond within 10 for tens and hundreds (3 + 4 = 7, so 300 + 400)',
     'connect': 'use a fact within 20 for tens (8 + 5 = 13, so 80 + 50)',
     'comp100': 'complements to 100 (64 + ? = 100)',
@@ -364,12 +364,12 @@ def add4(skill, grade, level, rng):
     t, o = sum(x // 10 for x in nums) * 10, sum(x % 10 for x in nums)
     return mk(skill, grade, level, ' + '.join(map(str, nums)) + ' =', dig(r), pic, calc,
               mistakes=f'{t + o % 10}: forgot the ten made by the ones.' if o >= 10 else f'{r - 10} or {r + 10}: miscounted the tens.',
-              say='Add all the tens. Then add all the ones. Look for two ones that make 10.',
+              say='Add all the ones. Then add all the tens. Look for two ones that make 10.',
               stuck='Build each number with base 10. Put all the rods together, then all the cubes.',
               ell='Point and say: "tens", "ones", "in all". Students point with you.',
               tier2='Base 10 for each number. Count the rods in 10s, then the cubes.',
-              steps=[S('Add the tens.', ' + '.join(str(x // 10 * 10) for x in nums) + f' = {t}'),
-                     S('Add the ones.', ' + '.join(str(x % 10) for x in nums) + f' = {o}'),
+              steps=[S('Add the ones.', ' + '.join(str(x % 10) for x in nums) + f' = {o}'),
+                     S('Add the tens.', ' + '.join(str(x // 10 * 10) for x in nums) + f' = {t}'),
                      S('Put them together.', f'{t} + {o} = {r}'), S(f'The total is {r}.', str(r))])
 
 
@@ -529,7 +529,7 @@ def inverse(skill, grade, level, rng):
     else:
         prompt, ans, calc = f'? + {b} = {c}', a, dict(a=a, b=b, c=c, kind='missing')
         read = f'What plus {b} equals {c}?'
-        steps = [S('Use the inverse: subtract.', f'{c} {MINUS} {b}'), S('Subtract the tens, then the ones.', f'{c} {MINUS} {b} = {a}'),
+        steps = [S('Use the inverse: subtract.', f'{c} {MINUS} {b}'), S('Subtract the ones, then the tens.', f'{c} {MINUS} {b} = {a}'),
                  S('Check with addition.', f'{a} + {b} = {c}'), S(f'The missing number is {a}.', str(a))]
         mis = f'{c + b}: added the numbers it shows.'
     return mk(skill, grade, level, prompt, dig(ans), '', calc, mistakes=mis,
@@ -597,7 +597,7 @@ def decide(skill, grade, level, rng):
               mistakes=f'{a - b if add else a + b}: {"subtracted" if add else "added"} instead of {"adding" if add else "subtracting"}.',
               say='Do we put together (add) or take away (subtract)?',
               steps=[S('Put together or take away? ' + ('Put together: add.' if add else 'Take away: subtract.'), f'{a} {sgn(op)} {b}'),
-                     S(f'{"Add" if add else "Subtract"} the tens, then the ones.', f'{a} {sgn(op)} {b} = {r}'), S(f'The answer is {r}.', str(r))],
+                     S(f'{"Add" if add else "Subtract"} the ones, then the tens.', f'{a} {sgn(op)} {b} = {r}'), S(f'The answer is {r}.', str(r))],
               **common)
 
 

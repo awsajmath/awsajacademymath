@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Subtract the riyals, then subtract the dirhams.",
+   "say": "Subtract the dirhams, then subtract the riyals.",
    "ask": "What is 50 dh − 10 dh?",
    "look_for": {
     "right": "40 dh",
@@ -66,7 +66,7 @@
   },
   {
    "n": 8,
-   "say": "QR 5 − QR 2, then 50 dh − 10 dh.",
+   "say": "50 dh − 10 dh, then QR 5 − QR 2.",
    "ask": "How much is left?",
    "look_for": {
     "right": "QR 3 and 40 dh",
@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Take away the riyals, then the dirhams.",
+   "say": "Take away the dirhams, then the riyals.",
    "ask": "What is QR 7 and 90 dh − QR 4 and 40 dh?",
    "look_for": {
     "right": "QR 3 and 50 dh",

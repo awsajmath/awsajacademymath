@@ -356,15 +356,15 @@ D['g2-solve-one-step-word-problems-using-bar-models'] = [Q('63 − 28 = 35 fish 
 D['g2-solve-two-step-word-problems-identifying-both-operations'] = [Q('46 − 18 = 28, then 28 + 25 = 53 books', '53', [
     W('28', 'Stopped after step 1', 'Did step 1: **46 − 18 = 28**. Then stopped. 25 books are put back.', 'Read to the end. Then do step 2.', [
         S('Do step 1', BM([(18, '18', 'y'), (28, '?', 'l')], top='46'), '“18 are taken. **46 − 18 = 28**. Is the story finished?” (No)'), S('Read the next part', BM([(28, '28', 'b'), (25, '25', 'y')], top='?'), '“Then 25 are **put back**. More books.”'),
-        S('Do step 2', L(53, (28, 48, '+ 20'), (48, 53, '+ 5')), '“**28 + 25 = 53**. There are **53** books now.”')],
+        S('Do step 2', L(53, (28, 33, '+ 5'), (33, 53, '+ 20')), '“**28 + 25 = 53**. There are **53** books now.”')],
         ('30 cars are parked. 12 leave. Then 10 come. How many now?', '28', '18')),
     W('3', 'Subtracted 2 times', 'Subtracted again: **28 − 25 = 3**. But the 25 books are put **back**.', 'Put back means add.', [
         S('Act it out', TB(['taken', '−'], ['put back', '+'], hi=[(1, None)]), '“Taken: fewer books. Put back: **more** books.”'), S('Draw step 2', BM([(28, '28', 'b'), (25, '25', 'y')], top='?'), '“28 are on the shelf. 25 come back.”'),
-        S('Add', L(53, (28, 48, '+ 20'), (48, 53, '+ 5')), '“**28 + 25 = 53**. There are **53** books now.”')],
+        S('Add', L(53, (28, 33, '+ 5'), (33, 53, '+ 20')), '“**28 + 25 = 53**. There are **53** books now.”')],
         ('30 cars are parked. 12 leave. Then 10 come. How many now?', '28', '8')),
     W('89', 'Added 2 times', 'Added both numbers: **46 + 18 = 64** and **64 + 25 = 89**. But 18 books are taken away.', 'Taken means subtract.', [
         S('Act it out', TB(['taken', '−'], ['put back', '+'], hi=[(0, None)]), '“18 books are **taken**. Are there more or fewer?” (fewer)'), S('Do step 1', BM([(18, '18', 'y'), (28, '28', 'l')], top='46'), '“Take 18 away. **46 − 18 = 28**”'),
-        S('Do step 2', L(53, (28, 48, '+ 20'), (48, 53, '+ 5')), '“25 are put back. **28 + 25 = 53** books.”')],
+        S('Do step 2', L(53, (28, 33, '+ 5'), (33, 53, '+ 20')), '“25 are put back. **28 + 25 = 53** books.”')],
         ('30 cars are parked. 12 leave. Then 10 come. How many now?', '28', '52'))])]
 
 D['g2-sharing-and-grouping'] = [Q('20 ÷ 4 = 5 groups', '5', [

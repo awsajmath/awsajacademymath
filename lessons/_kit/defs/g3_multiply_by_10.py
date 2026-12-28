@@ -249,7 +249,7 @@ L["warm4_guides"] = [
         point="12 tens is 1 hundred and 2 tens, so we exchange.", ell="Frame: “472 + 156 = ___.”", tier2="Give base 10.", watch="Writing 5,128. Response: “12 tens: exchange 10 tens for a hundred.”",
         tools=[{"k": "column", "op": "+", "a": 472, "b": 156}],
         support=S(["Make 472 and 156 with base 10.", "Put the ones, tens and hundreds together.", "Exchange 10 tens for 1 hundred."], ["Jump + 100, + 50, + 6 on a number line from 472."],
-                  "“Ten tens make 1 hundred.”", "Add the hundreds first: 400 + 100.", [{"k": "column", "op": "+", "a": 472, "b": 156}])),
+                  "“Ten tens make 1 hundred.”", "Add the ones first. Then the tens and hundreds.", [{"k": "column", "op": "+", "a": 472, "b": 156}])),
     _gd(intro="In this box we count money.", steps=["Count the notes: QR 5 + QR 1 = QR 6.", "Count the coins: 50 dh + 10 dh = 60 dh.", "Write QR 6 and 60 dh."],
         point="Count the riyals first, then the dirhams.", ell="Frame: “QR ___ and ___ dh.”", tier2="Give play notes and coins.",
         watch="Writing QR 66. Response: “Notes are riyals. Coins are dirhams.”", tools=[{"k": "coins", "bills": [5, 1], "coins": [50, 10], "total": True}],

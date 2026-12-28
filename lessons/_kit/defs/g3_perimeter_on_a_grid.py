@@ -418,7 +418,7 @@ L["warm4_guides"] = [
         watch="Writing 450 dh (took away only 100 dh) or 300 dh. Response: “Take away 100 dh, then 50 dh.”",
         tools=[{"k": "coins", "bills": [1, 1, 1, 1, 1], "price": "150 dh", "grade": 3}],
         support=dict(concrete=["Put out 5 notes of QR 1. Each note is 100 dh.", "Take away 1 note: 400 dh.", "Exchange 1 note for two 50 dh coins. Take away 1 coin: 350 dh."],
-                     visual=["Draw a number line from 300 to 500.", "Jump back 100, then 50.", "Land on 350."],
+                     visual=["Draw a number line from 300 to 500.", "Jump back 50, then 100.", "Land on 350."],
                      say="“We exchange QR 1 for 100 dirhams so we can take away 50 dirhams.”", ideas="First do 500 − 100.",
                      tools=[{"k": "coins", "bills": [1, 1, 1, 1, 1], "price": "150 dh", "grade": 3},
                             {"k": "numberline", "from": 300, "to": 500, "step": 50, "jumps": [[500, 400, "−100"], [400, 350, "−50"]]}])),

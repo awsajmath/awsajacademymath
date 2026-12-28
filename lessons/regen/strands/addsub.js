@@ -610,8 +610,8 @@
       for (var i = 0; i < v.n; i++) { cells1.push({ c: RED }); cells2.push({ c: YEL }); }
       var pic = v.pic ? frameStack([{ cells: cells1, name: 'left' }, { cells: cells2, name: 'right' }], 44) : '';
       var steps = v.n > 10 ? [
-        { text: 'Double the tens.', change: Math.floor(v.n / 10) * 10 + ' + ' + Math.floor(v.n / 10) * 10 + ' = ' + Math.floor(v.n / 10) * 20, say: 'Double the tens first.' },
-        { text: 'Double the ones.', change: v.n % 10 + ' + ' + v.n % 10 + ' = ' + (v.n % 10) * 2, say: 'Then double the ones.' },
+        { text: 'Double the ones.', change: v.n % 10 + ' + ' + v.n % 10 + ' = ' + (v.n % 10) * 2, say: 'Double the ones first.' },
+        { text: 'Double the tens.', change: Math.floor(v.n / 10) * 10 + ' + ' + Math.floor(v.n / 10) * 10 + ' = ' + Math.floor(v.n / 10) * 20, say: 'Then double the tens.' },
         { text: 'Add them.', change: 'double ' + v.n + ' = ' + d, say: 'Double ' + v.n + ' is ' + d + '.' }]
         : [
         { text: 'Two groups, the same size.', change: v.n + ' and ' + v.n, say: 'A double has two equal groups.' },

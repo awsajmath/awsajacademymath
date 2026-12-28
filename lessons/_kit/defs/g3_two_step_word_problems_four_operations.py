@@ -231,7 +231,7 @@ ACT = "Act out step 1 with counters. Stop and write it. Then act out step 2."
 _SUP = {
     "prereq": [
         S(["Make 6 groups of 4 counters.", "Count in 4s: 24."], ["Draw 6 rows of 4 dots."], "“6 × 4 is 6 groups of 4.”", "Count in 4s on fingers.", [{"k": "equalgroups", "groups": 6, "each": 4, "total": 24}]),
-        S(["Make 35 with 3 tens and 5 ones.", "Take away 1 ten and 2 ones.", "Count: 23."], ["Draw a number line.", "Jump back 10, then 2."], "“Take the tens, then the ones.”", "Try 35 − 10 first.",
+        S(["Make 35 with 3 tens and 5 ones.", "Take away 1 ten and 2 ones.", "Count: 23."], ["Draw a number line.", "Jump back 2, then 10."], "“Take the ones, then the tens.”", "Try 35 − 2 first.",
           [{"k": "numberline", "from": 20, "to": 36, "jumps": [[35, 25, "−10"], [25, 23, "−2"]]}]),
         S(["Make a tower of 20 cubes: 12 red, the rest blue.", "Count the blue: 8."], ["Draw the bar.", "Count on from 12 to 20."], "“Whole take away the part you know.”", "Count on with fingers from 12.",
           [BM(mode="partwhole", whole=20, parts=[12, "?"], answer=8)]),
@@ -285,7 +285,7 @@ L["warm4_guides"] = [
         ell="Frame: “1 out of 2 equal parts is shaded.”", tier2="Give a fraction strip folded in half.", watch="Writing 2 on top. Response: “Top: shaded parts. Bottom: all the parts.”",
         tools=[{"k": "fractionbar", "den": 2, "shaded": 1}],
         support=S(["Fold a paper strip in half.", "Color 1 part."], ["Draw a bar in 2 equal parts.", "Shade 1."], "“1 of 2 equal parts: one half.”", "Fold and unfold a paper strip.", [{"k": "fractionbar", "den": 2, "shaded": 1}])),
-    _gd(intro="In this box we add.", steps=["Add the tens: 50 + 30 = 80.", "Add the ones: 8 + 6 = 14.", "80 + 14 = 94."], point="14 ones is 1 ten and 4 ones.",
+    _gd(intro="In this box we add.", steps=["Add the ones: 8 + 6 = 14.", "Add the tens: 50 + 30 = 80.", "80 + 14 = 94."], point="14 ones is 1 ten and 4 ones.",
         ell="Frame: “58 + 36 = ___.”", tier2="Give base 10 blocks.", watch="Writing 84 (forgets the ten). Response: “8 + 6 = 14: 1 more ten.”",
         tools=[{"k": "column", "op": "+", "a": 58, "b": 36}],
         support=S(["Make 58 and 36 with base 10.", "Exchange 10 ones for 1 ten.", "Count: 94."], ["Draw a number line.", "Jump 30 from 58, then 6."], "“10 ones make 1 ten.”", "Try 58 + 40 − 4.",

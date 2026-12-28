@@ -377,7 +377,7 @@ TIER = {
     "Solve addition and subtraction word problems within 1,000 using bar models": ("Smaller: 5 stickers and 3 stickers first. How many more?", "Smaller: 6 boys and 8 girls first. How many children?"),
     "The 8 times-table": ("Fewer: do 2 spiders first, 8 + 8 = 16. Then 3 spiders.", "Pattern first: count in 8s to 56. Then count the jumps."),
     "Understand the numerators of non-unit fractions": ("Prerequisite first: count all the parts, 8. Then count the shaded parts.", "Point: touch each slice Ali eats. Count 4."),
-    "Calculate with money (riyals and dirhams)": ("Smaller: 20 riyals + 10 riyals first. Then 8 + 5.", "Smaller: 50 − 30 first. Then take away 2 more."),
+    "Calculate with money (riyals and dirhams)": ("Smaller: 8 riyals + 5 riyals first. Then 20 + 10.", "Smaller: 50 − 30 first. Then take away 2 more."),
     "Measure mass in kilograms and grams": ("Prerequisite first: count in 100s from 0 to 600.", "Choice of 2: is it more than 2 kg or less than 2 kg?"),
     "9 times-table and division facts": ("Partly done: write 63 first in both facts. Students write the rest.", "Pattern first: count in 9s to 45. Then count the jumps."),
     "Compare and order unit fractions": ("Smaller: compare 1/2 and 1/4 first. Which part is bigger?", "Fewer: order 1/3 and 1/12 first. Then put in 1/6."),

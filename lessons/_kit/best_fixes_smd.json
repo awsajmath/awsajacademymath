@@ -16655,8 +16655,8 @@
        ],
        "say": [
         "Count the money. {QR 5} and 75 dh.",
-        "Riyals first: 5 − 2 = |3|. QR 3 is left.",
-        "Then dirhams: 75 − 50 = [25]. QR 3 and 25 dh is left. // We take riyals from riyals and dirhams from dirhams. // *QR 3 and 25 dh* is left."
+        "Dirhams first: 75 − 50 = [25]. 25 dh is left.",
+        "Then riyals: 5 − 2 = |3|. QR 3 and 25 dh is left. // We take riyals from riyals and dirhams from dirhams. // *QR 3 and 25 dh* is left."
        ],
        "eq": [
         "Left:",
@@ -16667,7 +16667,7 @@
      "why": "took away only the dirhams"
     }
    ],
-   "pre": "/div><h5>Teacher words</h5><p>“Take away the riyals. Take away the dirhams.”</p></details>",
+   "pre": "/div><h5>Teacher words</h5><p>“Take away the dirhams. Take away the riyals.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo"
   }
  ],
@@ -23721,7 +23721,7 @@
      "why": "another tool of this row works the problem; this one cannot show it"
     }
    ],
-   "pre": "e once: 29 cm.”</p><h5>More ideas</h5><p>Add the 2 tens first: 10 + 10 = 20.</p></details>",
+   "pre": "e once: 29 cm.”</p><h5>More ideas</h5><p>Add the 3 and the 6 first: 3 + 6 = 9.</p></details>",
    "post": ""
   },
   {

@@ -280,7 +280,7 @@ for _sec, _ss in _SUP.items():
 L["warm4_guides"] = [
     _gd0(intro="In this box we subtract 38 from 72.", steps=["Ones: 2 − 8? Exchange 1 ten.", "12 − 8 = 4.", "6 tens − 3 tens = 3 tens: 34."], point="We exchange 1 ten for 10 ones when there are not enough ones.",
          ell="Frame: “72 − 38 = ___.”", tier2="Base 10 blocks.", watch="Writing 46 (8 − 2). Response: “Top number first: 2 − 8. Exchange.”", tools=[{"k": "column", "op": "-", "a": 72, "b": 38}],
-         support=dict(concrete=["Make 72 with 7 tens and 2 ones.", "Exchange 1 ten for 10 ones.", "Take away 3 tens and 8 ones: 34."], visual=["Draw a number line.", "Jump back 30 from 72 to 42.", "Jump back 8 to 34."],
+         support=dict(concrete=["Make 72 with 7 tens and 2 ones.", "Exchange 1 ten for 10 ones.", "Take away 3 tens and 8 ones: 34."], visual=["Draw a number line.", "Jump back 8 from 72 to 64.", "Jump back 30 to 34."],
                       say="“Not enough ones, so we exchange a ten.”", ideas="Count on from 38 to 72: 2, 30, 2.", tools=[{"k": "numberline", "from": 30, "to": 75, "step": 1, "labels": [30, 34, 42, 72], "jumps": [[72, 42, "−30"], [42, 34, "−8"]]}])),
     _gd0(intro="In this box we round 46 to the nearest 10.", steps=["46 is between 40 and 50.", "The ones digit is 6: 5 or more.", "Round up: 50."], point="46 is 4 away from 50 and 6 away from 40, so it rounds to 50.",
          ell="Frame: “46 rounds to ___.”", tier2="Number line 40 to 50.", watch="Writing 40. Response: “Which ten is closer?”", tools=[{"k": "numberline", "from": 40, "to": 50, "step": 1, "marks": [46]}],

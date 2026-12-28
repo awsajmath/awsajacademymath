@@ -314,14 +314,14 @@
  "warm-3": {
   "goal": "We find: QR 2.50 + QR 1.25 = ?",
   "steps": [
-   "Add the riyals: QR 2 + QR 1 = QR 3.",
    "Add the dirhams: 50 dh + 25 dh = 75 dh.",
+   "Add the riyals: QR 2 + QR 1 = QR 3.",
    "So the total is QR 3 and 75 dh: QR 3.75."
   ],
   "why": "Riyals add to riyals. Dirhams add to dirhams.",
   "say": [
-   "Add the riyals.",
    "Add the dirhams.",
+   "Add the riyals.",
    "QR 3.75."
   ],
   "answer": "QR 3.75"

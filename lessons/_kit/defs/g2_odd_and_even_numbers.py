@@ -406,7 +406,7 @@ L["warm4"], L["warm"] = _w4([
 L["warm_domains"] = ["Times tables", "Bonds to 100", "Shapes", "Add"]
 L["guide"]["Warm-up"] = """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: times tables, bonds to 100, shapes, add.</p>"""
 L["guide"]["Sheet"] = L["guide"]["Sheet"].replace("warm-up (one side)", "warm-up (4 boxes)")
-L["warm_guide"] = _warm_guide("Read every box aloud. Help: count in 3s 5 times; count on in 10s from 60; touch each corner as you count; add tens, then ones.")
+L["warm_guide"] = _warm_guide("Read every box aloud. Help: count in 3s 5 times; count on in 10s from 60; touch each corner as you count; add ones, then tens.")
 L["student_intro"] = "In this lesson we will find out if a number is odd or even, and write an even number as a double."
 _add_intros(L, {
     "prereq": ["In this problem we count in 2s.", "In this problem we add a double: 5 + 5.", "In this problem we check if 2 groups are equal."],

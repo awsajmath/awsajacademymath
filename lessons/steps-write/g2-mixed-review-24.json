@@ -87,13 +87,13 @@
   "goal": "We find: how much money there is.",
   "steps": [
    "Put the money together, so add.",
-   "Riyals: 4 + 2 = 6. Dirhams: 30 + 45 = 75.",
+   "Dirhams: 30 + 45 = 75. Riyals: 4 + 2 = 6.",
    "The answer is QR 6 and 75 dh."
   ],
   "why": "Add riyals and riyals. Add dirhams and dirhams.",
   "say": [
-   "Riyals: 4 + 2 = 6.",
    "Dirhams: 30 + 45 = 75.",
+   "Riyals: 4 + 2 = 6.",
    "QR 6 and 75 dh."
   ],
   "answer": "QR 6 and 75 dh.",
@@ -338,13 +338,13 @@
   "goal": "We find: how much money there is.",
   "steps": [
    "Put the money together, so add.",
-   "Riyals: 8 + 6 = 14. Dirhams: 25 + 50 = 75.",
+   "Dirhams: 25 + 50 = 75. Riyals: 8 + 6 = 14.",
    "The answer is QR 14 and 75 dh."
   ],
   "why": "Add riyals and riyals. Add dirhams and dirhams.",
   "say": [
-   "Riyals: 8 + 6 = 14.",
    "Dirhams: 25 + 50 = 75.",
+   "Riyals: 8 + 6 = 14.",
    "QR 14 and 75 dh."
   ],
   "answer": "QR 14 and 75 dh.",

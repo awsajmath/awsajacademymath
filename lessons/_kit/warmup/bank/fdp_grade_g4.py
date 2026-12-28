@@ -1075,7 +1075,7 @@ def effdec(skill, g, level, rng):
         hi = max(lo + 1, int(max(r, Fraction(terms[0]))) + (0 if max(r, Fraction(terms[0])) == int(max(r, Fraction(terms[0]))) else 1))
         lo = min(lo, int(r))
         pic = P.dline(Fraction(lo), Fraction(hi), hi - lo, labels=[Fraction(v) for v in range(lo, hi + 1)], hops=[h for h in hops if h[0] != h[1]], box=r, fs=24)
-    tip = {'wplus': 'Start with the greater number. Add the ones, then the tenths and hundredths.',
+    tip = {'wplus': 'Start with the greater number. Add the hundredths and tenths, then the ones.',
            'wminus': 'Subtract the whole number part first, then the decimal part.',
            'near': f'{terms[0]} is close to a whole. Add the whole, then take away the difference.'}[kind]
     return mk(skill, g, level, f'{terms[0]} {op} {terms[1]} =', ans(sr), pic, focus=bool(pic), minh=22 if sup else None,

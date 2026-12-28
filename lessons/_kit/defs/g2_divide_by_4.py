@@ -226,7 +226,7 @@ L["warm4_guides"] = [
          ell="Frame: “Half of 16 is 8.”", tier2="16 counters in 2 rows.", watch="Writing 32 (double). Response: “Half is smaller.”", tools=[EG(2, 8)],
          support=dict(concrete=["Put 16 counters in 2 equal rows.", "Count 1 row: 8."], visual=["Draw a bar of 16 in 2 parts.", "8 in each."], say="“Half: 2 equal parts.”",
                       tools=[{"k": "barmodel", "mode": "share", "total": 16, "groups": 2, "each": "?"}])),
-    _G26(intro="In this box we subtract 28 from 72.", steps=["Take away 20: 52.", "Take away 2: 50.", "Take away 6: 44."], point="Take 28 in parts: tens first, then ones to 50, then the rest.",
+    _G26(intro="In this box we subtract 28 from 72.", steps=["Take away 2: 70.", "Take away 6: 64.", "Take away 20: 44."], point="Take 28 in parts: ones to the next ten, then the rest, then the tens.",
          ell="Frame: “72 take away 28 is ___.”", tier2="Base 10: exchange 1 ten for 10 ones.", watch="Writing 56 (8 − 2). Response: “Can we take 8 from 2? Exchange.”",
          tools=[{"k": "numberline", "from": 40, "to": 75, "step": 5, "labels": "all", "jumps": [[72, 52, "−20"], [52, 50, "−2"], [50, 44, "−6"]]}],
          support=dict(concrete=["Make 72: 7 rods, 2 cubes.", "Swap 1 rod for 10 cubes.", "Take away 2 rods and 8 cubes: 44."], visual=["Draw a number line.", "Jump back 20, 2, then 6."],

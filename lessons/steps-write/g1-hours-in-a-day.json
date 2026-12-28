@@ -35,8 +35,8 @@
   "goal": "We find: 12 + 12, the hours in 2 turns.",
   "steps": [
    "1 turn of the hour hand is 12 hours.",
-   "Add the tens: 10 + 10 = 20.",
    "Add the ones: 2 + 2 = 4.",
+   "Add the tens: 10 + 10 = 20.",
    "So 20 + 4 = 24. 2 turns is 24 hours."
   ],
   "why": "Each turn is 12 hours, and 2 turns make 1 day.",

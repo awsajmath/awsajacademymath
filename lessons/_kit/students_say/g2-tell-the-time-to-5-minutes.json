@@ -1,7 +1,7 @@
 {
  "slug": "g2-tell-the-time-to-5-minutes",
  "scripts": {
-  "afa33bcada": "I take away / *tens*, then ones. | 60 − 20 = [40]. / [40] − 4 = [36]. / So 60 − 24 = [36].",
+  "afa33bcada": "I take away / *ones*, then tens. | 60 − 4 = [56]. / [56] − 20 = [36]. / So 60 − 24 = [36].",
   "9e9300b582": "I take 9 in 2 parts. / I *stop at 10* first. | 17 − 7 = 10. / 10 − 2 = [8]. / 17 − 9 = [8].",
   "53a9f2ca39": "I start with / the *greatest* coin / and count on. | 50, 75, [85]. / There are [85] dirhams.",
   "bce11dacac": "The minute hand / goes *once around*. / That is 1 hour. | 1 hour = [60] minutes.",

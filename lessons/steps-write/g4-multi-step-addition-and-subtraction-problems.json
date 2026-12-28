@@ -890,8 +890,8 @@
   "goal": "We find: the whole.",
   "steps": [
    "The 2 parts are 150 and 130. Add the parts.",
-   "Hundreds: 100 + 100 = 200.",
    "Tens: 50 + 30 = 80.",
+   "Hundreds: 100 + 100 = 200.",
    "So 200 + 80 = 280. The whole is 280."
   ],
   "why": "When we know the 2 parts, we add to find the whole.",

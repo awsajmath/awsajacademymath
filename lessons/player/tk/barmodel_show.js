@@ -91,14 +91,14 @@
   /* ---------------- working out: friendly jumps */
   const lead = b => { const p = Math.pow(10, Math.floor(Math.log10(b) + 1e-9)); return r6(Math.floor(b / p + 1e-9) * p); };
   const isI = Number.isInteger;
-  // a + b in 1 or 2 jumps: through the next ten for a 1-digit part, else the biggest place first
+  // a + b in 1 or 2 jumps: through the next ten for a 1-digit part, else the smallest place first (45 + 28: + 8, then + 20)
   function jumpsAdd(a, b) {
     if (isI(a) && isI(b) && b < 10) { const r = Math.ceil(a / 10) * 10; return a % 10 && r < a + b ? [r - a, a + b - r] : [b]; }
-    const l = lead(b), x = r6(b - l); return x > 0 ? [l, x] : [b];
+    const l = lead(b), x = r6(b - l); return x > 0 ? (TK.util.bigFirst() ? [l, x] : [x, l]) : [b];
   }
   function jumpsSub(a, b) {
     if (isI(a) && isI(b) && b < 10) { const o = a % 10; return o && o < b ? [-o, -(b - o)] : [-b]; }
-    const l = lead(b), x = r6(b - l); return x > 0 ? [-l, -x] : [-b];
+    const l = lead(b), x = r6(b - l); return x > 0 ? (TK.util.bigFirst() ? [-l, -x] : [-x, -l]) : [-b];
   }
   // the gap from s up to b, when the two jumps are easy to add (20 + 150); else null (take the short bar away)
   function jumpsUp(s, b, dh) {

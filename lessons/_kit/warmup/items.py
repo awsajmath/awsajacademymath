@@ -428,7 +428,7 @@ def other(domain, grade, level, rng):
         if sup or gi <= 2:
             a = rng.randint(2, 4) * 10 + rng.randint(1, 4); b = rng.randint(1, 4) * 10 + rng.randint(1, 4)
             return item('addsub', grade, level, f'{a} + {b} =', _digits(a + b), b10(a, 6) if sup else '', focus=sup,
-                        mistakes='Added the tens to the ones.', say='Add the tens. Add the ones.', stuck='Build both numbers with base 10.')
+                        mistakes='Added the tens to the ones.', say='Add the ones. Add the tens.', stuck='Build both numbers with base 10.')
         a = rng.randint(120, 480); b = rng.randint(110, 399)
         return item('addsub', grade, level, f'{a} + {b} =', _digits(a + b), '', focus=False,
                     mistakes='Forgot to exchange 10 ones for a ten.', say='Line up the places.', stuck='Column method on grid paper.')

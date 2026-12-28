@@ -2010,7 +2010,7 @@
 ]
 ],
 [
-"Start at 2.56. Jump 0.1 to 2.66. Then jump 0.03 to 2.69. How much is that?",
+"Start at 2.56. Jump 0.03 to 2.59. Then jump 0.1 to 2.69. How much is that?",
 [
 {
 "k": "own",
@@ -2031,19 +2031,19 @@
 "jumps": [
 [
 2.56,
-2.66,
-"+ 0.1"
+2.59,
+"+ 0.03"
 ],
 [
-2.66,
+2.59,
 2.69,
-"+ 0.03"
+"+ 0.1"
 ]
 ],
 "k": "line",
 "lab": [
 2.56,
-2.66,
+2.59,
 2.69
 ],
 "lo": 2.5,
@@ -2195,7 +2195,7 @@
 "steps": [
 "The numbers go up. || The rule is add.",
 "Find the jump from 2.56 to 2.69.",
-"Jump 0.1, then 0.03. || That is 0.13.",
+"Jump 0.03, then 0.1. || That is 0.13.",
 "Check: 2.69 + 0.13 = 2.82.",
 "Make the same jump: 2.82 + 0.13 = 2.95.",
 "So the rule is add 0.13. The next term is 2.95."
@@ -2532,7 +2532,7 @@
 ]
 ],
 [
-"Start at 2.56. Jump 0.1 to 2.66. Then jump 0.03 to 2.69. How much is that?",
+"Start at 2.56. Jump 0.03 to 2.59. Then jump 0.1 to 2.69. How much is that?",
 [
 {
 "k": "own",
@@ -2553,19 +2553,19 @@
 "jumps": [
 [
 2.56,
-2.66,
-"+ 0.1"
+2.59,
+"+ 0.03"
 ],
 [
-2.66,
+2.59,
 2.69,
-"+ 0.03"
+"+ 0.1"
 ]
 ],
 "k": "line",
 "lab": [
 2.56,
-2.66,
+2.59,
 2.69
 ],
 "lo": 2.5,
@@ -2717,7 +2717,7 @@
 "steps": [
 "The numbers go up. || The rule is add.",
 "Find the jump from 2.56 to 2.69.",
-"Jump 0.1, then 0.03. || That is 0.13.",
+"Jump 0.03, then 0.1. || That is 0.13.",
 "Check: 2.69 + 0.13 = 2.82.",
 "Make the same jump: 2.82 + 0.13 = 2.95.",
 "So the rule is add 0.13. The next term is 2.95."
@@ -10488,7 +10488,7 @@
 }
 ],
 [
-"Start at 6,100. Jump back 60. Then jump back 1. Where do you land?",
+"Start at 6,100. Jump back 1. Then jump back 60. Where do you land?",
 {
 "hi": 6100,
 "jumps": [
@@ -15172,19 +15172,19 @@
 ],
 "see": [
 [
-"Work out the left side first. Jump 10,000. Then jump 2,000 more.",
+"Work out the left side first. Jump 2,000. Then jump 10,000 more.",
 {
 "hi": 15000,
 "jumps": [
 [
 0,
-10000,
-"10,000"
+2000,
+"2,000"
 ],
 [
-10000,
+2000,
 12000,
-"2,000"
+"10,000"
 ]
 ],
 "k": "line",
@@ -22871,19 +22871,19 @@
 ],
 "see": [
 [
-"Work out the left side first. Jump 10,000. Then jump 3,000 more.",
+"Work out the left side first. Jump 3,000. Then jump 10,000 more.",
 {
 "hi": 15000,
 "jumps": [
 [
 0,
-10000,
-"10,000"
+3000,
+"3,000"
 ],
 [
-10000,
+3000,
 13000,
-"3,000"
+"10,000"
 ]
 ],
 "k": "line",
@@ -25471,7 +25471,7 @@
 }
 ],
 [
-"Start at 6,100. Jump back 60. Then jump back 1. Where do you land?",
+"Start at 6,100. Jump back 1. Then jump back 60. Where do you land?",
 {
 "hi": 6100,
 "jumps": [
@@ -25674,19 +25674,19 @@
 ],
 "see": [
 [
-"Work out the left side first. Jump 10,000. Then jump 3,000 more.",
+"Work out the left side first. Jump 3,000. Then jump 10,000 more.",
 {
 "hi": 15000,
 "jumps": [
 [
 0,
-10000,
-"10,000"
+3000,
+"3,000"
 ],
 [
-10000,
+3000,
 13000,
-"3,000"
+"10,000"
 ]
 ],
 "k": "line",
@@ -41161,7 +41161,7 @@ null
 ]
 ],
 [
-"Start at 2.56. Jump 0.1 to 2.66. Then jump 0.03 to 2.69. How much is that?",
+"Start at 2.56. Jump 0.03 to 2.59. Then jump 0.1 to 2.69. How much is that?",
 [
 {
 "k": "own",
@@ -41182,19 +41182,19 @@ null
 "jumps": [
 [
 2.56,
-2.66,
-"+ 0.1"
+2.59,
+"+ 0.03"
 ],
 [
-2.66,
+2.59,
 2.69,
-"+ 0.03"
+"+ 0.1"
 ]
 ],
 "k": "line",
 "lab": [
 2.56,
-2.66,
+2.59,
 2.69
 ],
 "lo": 2.5,
@@ -41346,7 +41346,7 @@ null
 "steps": [
 "The numbers go up. || The rule is add.",
 "Find the jump from 2.56 to 2.69.",
-"Jump 0.1, then 0.03. || That is 0.13.",
+"Jump 0.03, then 0.1. || That is 0.13.",
 "Check: 2.69 + 0.13 = 2.82.",
 "Make the same jump: 2.82 + 0.13 = 2.95.",
 "So the rule is add 0.13. The next term is 2.95."

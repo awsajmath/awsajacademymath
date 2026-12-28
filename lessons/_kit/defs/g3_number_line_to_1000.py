@@ -355,7 +355,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we subtract.", steps=["Write 84 − 37 in columns.", "4 − 7? Exchange 1 ten: 14 − 7 = 7.", "7 tens − 3 tens = 4 tens: 47."], point="Exchange 1 ten for 10 ones when there are not enough ones.",
         ell="Frame: “84 − 37 = ___.”", tier2="Give base 10 blocks.", watch="Writing 53 (7 − 4). Response: “Top number first: 4 − 7. Exchange.”",
         tools=[{"k": "column", "op": "-", "a": 84, "b": 37}, NL(40, 85, 5, jumps=[[84, 54, "−30"], [54, 47, "−7"]])],
-        support=S(["Make 84 with 8 tens and 4 ones.", "Exchange 1 ten for 10 ones.", "Take away 3 tens and 7 ones: 47."], ["Draw a number line.", "Jump back 30, then 7."], "“Not enough ones: exchange a ten.”", "Try 84 − 30 first.",
+        support=S(["Make 84 with 8 tens and 4 ones.", "Exchange 1 ten for 10 ones.", "Take away 3 tens and 7 ones: 47."], ["Draw a number line.", "Jump back 7, then 30."], "“Not enough ones: exchange a ten.”", "Try 84 − 30 first.",
                   [{"k": "column", "op": "-", "a": 84, "b": 37}])),
     _gd(intro="In this box we find the total of money.", steps=["The note is QR 5.", "The coin is 50 dh.", "Write QR 5 and 50 dh."], point="Count the riyals, then the dirhams.",
         ell="Frame: “It is QR 5 and ___ dh.”", tier2="Give play notes and coins.", watch="Writing 55. Response: “QR 5 is riyals. 50 is dirhams.”",

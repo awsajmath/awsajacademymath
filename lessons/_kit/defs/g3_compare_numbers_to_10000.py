@@ -269,7 +269,7 @@ for _sec, _ss in _SUP.items():
 
 # ---------- Warm-up teacher wording, tools and support for each of the 4 boxes (QA 27 Nov) ----------
 L["warm4_guides"] = [
-    _gd0(intro="In this box we add 46 + 37.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 6 + 7 = 13.", "70 + 13 = 83."],
+    _gd0(intro="In this box we add 46 + 37.", steps=["Add the ones: 6 + 7 = 13.", "Add the tens: 40 + 30 = 70.", "70 + 13 = 83."],
          point="We add tens and ones. 13 ones is 1 ten and 3 ones, so the answer is 83.", ell="Frame: “46 + 37 = ___.”", tier2="Give base 10 blocks.",
          watch="Writing 713 (6 + 7 = 13 written whole). Response: “13 ones is 1 ten and 3 ones.”", tools=[{"k": "column", "op": "+", "a": 46, "b": 37}],
          support=dict(concrete=["Build 46 and 37 with tens and ones.", "Put the ones together: 13. Exchange 10 ones for 1 ten.", "Count: 8 tens and 3 ones."],

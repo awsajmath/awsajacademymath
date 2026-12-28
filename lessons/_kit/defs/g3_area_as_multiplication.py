@@ -255,7 +255,7 @@ L["warm4_guides"] = [
         watch="Writing 35 (7 − 2 in the ones). Response: “Top number first: 2 − 7. Exchange a ten.”",
         tools=[{"k": "column", "op": "-", "a": 52, "b": 27}, {"k": "numberline", "from": 20, "to": 55, "step": 5, "jumps": [[52, 32, "−20"], [32, 25, "−7"]]}],
         support=S(["Make 52 with 5 tens and 2 ones.", "Exchange 1 ten for 10 ones.", "Take away 2 tens and 7 ones.", "Count what is left: 25."],
-                  ["Draw a number line.", "Jump back 20 from 52 to 32.", "Jump back 7 from 32 to 25."], "“We need 7 ones but have 2, so we exchange a ten.”",
+                  ["Draw a number line.", "Jump back 7 from 52 to 45.", "Jump back 20 from 45 to 25."], "“We need 7 ones but have 2, so we exchange a ten.”",
                   "Do 52 − 20 first, then take 7 more.", [{"k": "column", "op": "-", "a": 52, "b": 27}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

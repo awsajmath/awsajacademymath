@@ -60,7 +60,7 @@ L = dict(
              notes="For each one ASK: 'Do we know the whole?' Partners draw a bar and point to the ?. No calculating, just decide."),
         dict(prompt="Factory A packs 37 boxes. B packs 28. C packs 16. Find how many altogether.", svg=bm("?", [37, 28, 16], W=360),
              work=OP() + eqn("37 {S} 28 {S} 16 = {B}"), a="Add: 81",
-             notes="SAY: 'Three parts, so add.' Quick way: tens first, 30 + 20 + 10 = 60; ones 7 + 8 + 6 = 21; 60 + 21 = 81."),
+             notes="SAY: 'Three parts, so add.' Quick way: ones first, 7 + 8 + 6 = 21; tens 30 + 20 + 10 = 60; 60 + 21 = 81."),
         dict(prompt="62 + 29. Use a quick way: + 30, then − 1.", svg=chain([62, None, None], ["+30", "−1"]),
              work=eqn("62 + 29 = {B}"), a="62 → 92 → 91. 62 + 29 = 91",
              notes="MODEL first: 29 is nearly 30. ASK: 'What is 29 close to?' (30.) Add 30: 92. We added 1 too many: take 1 away: 91."),
@@ -148,7 +148,7 @@ for p, g in zip(L["ido"], [
         student="“64 is the whole and 26 is a part, so I need to subtract.”",
         ell="Teach “left” = what stays. Frame: “There are ___ left.”",
         tier2="Build 64 with base 10 and remove 26.",
-        steps="1. Read. 2. Bar it: 64 on top. 3. Subtract. 4. Count back 20, then 6.",
+        steps="1. Read. 2. Bar it: 64 on top. 3. Subtract. 4. Count back 6, then 20.",
         watch="Adding 64 + 26 = 90. Response: “64 is the whole. Can the answer be bigger than the whole?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -164,7 +164,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Three parts: add.", say="“Three parts make the whole.”",
         student="“37, 28 and 16 are parts, so I add.”",
         ell="Frame: “Altogether there are ___ boxes.”",
-        tier2="Add tens first, then ones, with base 10.",
+        tier2="Add ones first, then tens, with base 10.",
         watch="Adding only two numbers. Response: “Point to every part. Did you add all three?”"),
     _gd(point="Near 30: add 30, take 1 back.", say="“29 is nearly 30.”",
         student="“62 + 30 = 92, then − 1: 91.”", steps="1. Add 30: 92. 2. Take 1 back: 91.",
@@ -267,7 +267,7 @@ _up(L, {
     "wedo": [dict(intro="In this problem Faisal has more than Nouf.", steps=["Faisal's bar is longer: 56.", "Nouf's bar is shorter by 18.", "56 − 18 = 38 riyals."],
                   tools=[CMPB("Faisal", 56, "Nouf", "?", 18)]),
              dict(intro="In this problem we decide for 3 stories.", steps=["Draw a bar for each story.", "Find the ? on each bar.", "? on the whole: circle +.", "? on a part: circle −.", "Why? Point to the ? on each bar."]),
-             dict(intro="In this problem 3 factories pack boxes.", steps=["3 parts: add.", "Tens: 30 + 20 + 10 = 60.", "Ones: 7 + 8 + 6 = 21.", "60 + 21 = 81."], tools=[BMT(81, [37, 28, 16])]),
+             dict(intro="In this problem 3 factories pack boxes.", steps=["3 parts: add.", "Ones: 7 + 8 + 6 = 21.", "Tens: 30 + 20 + 10 = 60.", "60 + 21 = 81."], tools=[BMT(81, [37, 28, 16])]),
              dict(intro="In this problem we add 29 a quick way.", steps=["29 is nearly 30.", "62 + 30 = 92.", "Take 1 back: 91."], tools=[NLJ(62, (62, 92, "+30"), (92, 91, "−1"))])],
     "youdo": [dict(intro="In this problem Mo scores points 2 times.", tools=[BMT(77, [45, 32])]),
               dict(intro="In this problem some cookies are eaten.", tools=[BMT(80, [35, 45])]),
@@ -319,7 +319,7 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Build 58.", "Add 2 rods: 78.", "Take 1 cube away: 77."], ["Number line from 58.", "Jump +20 to 78, back 1 to 77."], "“19 is 1 less than 20.”", [NLJ(58, (58, 78, "+20"), (78, 77, "−1"))]),
     (["Build 24.", "Add 5 rods: 74.", "Take away 15: 59."], ["Number line from 24.", "Jump +50 to 74, then −15 to 59."], "“Do the steps in order.”", [NLJ(24, (24, 74, "+50"), (74, 59, "−15"))]),
     (["Make towers: green 31 and blue 46. Join them: 77.", "Build a yellow tower 20 shorter: 57."], ["Draw a bar: green and blue together 77.", "Draw yellow 20 shorter: 77 − 20 = 57."], "“Yellow's bar is 20 shorter.”", [BMT("?", [31, 46]), CMPB("green and blue", 77, "yellow", "?", 20)]),
-    (ADD(46, 37), ["Draw the bar: ? on top, 46 and 37.", "40 + 30 = 70, 6 + 7 = 13: 83."], "“The ? is the whole: add.”"
+    (ADD(46, 37), ["Draw the bar: ? on top, 46 and 37.", "6 + 7 = 13, 40 + 30 = 70: 83."], "“The ? is the whole: add.”"
 , [BMT("?", [46, 37])]),
     (["Build 65.", "Take away 2 rods: 45.", "Give back 1 cube: 46."], ["Number line from 65.", "Jump −20 to 45, then +1 to 46."], "“We took 1 too many, so give 1 back.”", [NLJ(65, (65, 45, "−20"), (45, 46, "+1"))]),
 ]):
@@ -494,11 +494,11 @@ WP.rcdws(L, {
     ("ido", 0): dict(steps=_R("Circle 67 and 28.", "Draw a Put together bar.", "Write 67 + 28 = ?",
                               "Add 30: 67 + 30 = 97.", "Take 2 back: 97 − 2 = 95.", "Why? Point to the whole.")),
     ("ido", 1): dict(steps=_R("Circle 64 and 26.", "Draw a Take away bar.", "Write 64 − 26 = ?",
-                              "Take 20: 64 − 20 = 44.", "Take 6: 44 − 6 = 38.", "Why? Point to the missing part.")),
+                              "Take 6: 64 − 6 = 58.", "Take 20: 58 − 20 = 38.", "Why? Point to the missing part.")),
     ("wedo", 0): dict(steps=_R("Circle 56 and 18.", "Draw a Compare bar.", "Write 56 − 18 = ?",
                                "Solve: 56 − 18 = 38.", "Check: 38 + 18 = 56.", "Why? Point to Nouf's shorter bar.")),
     ("wedo", 2): dict(steps=_R("Circle 37, 28 and 16.", "Draw a Put together bar.", "Write 37 + 28 + 16 = ?",
-                               "Add the tens: 30 + 20 + 10 = 60.", "Add the ones: 7 + 8 + 6 = 21.",
+                               "Add the ones: 7 + 8 + 6 = 21.", "Add the tens: 30 + 20 + 10 = 60.",
                                "Solve: 60 + 21 = 81.", "Why? Point to the whole.")),
     ("youdo", 4): dict(steps=_R("Circle 92 and 39.", "Draw a Take away bar.", "Write 92 − 39 = ?",
                                 "Take 40: 92 − 40 = 52.", "Add 1 back: 52 + 1 = 53.", "Why? Point to the missing part.")),

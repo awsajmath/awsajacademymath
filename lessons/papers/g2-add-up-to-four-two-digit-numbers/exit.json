@@ -31,8 +31,8 @@
     "url": "lessons/g2-add-up-to-four-two-digit-numbers/",
     "problem": "Exit 1"
    },
-   "answer": "Tens 30 + 10 + 20 + 20 = 80. Ones 4 + 2 + 1 + 3 = 10. 90",
-   "answer_full": "Tens 30 + 10 + 20 + 20 = 80. Ones 4 + 2 + 1 + 3 = 10. 90",
+   "answer": "Ones 4 + 2 + 1 + 3 = 10. Tens 30 + 10 + 20 + 20 = 80. 90",
+   "answer_full": "Ones 4 + 2 + 1 + 3 = 10. Tens 30 + 10 + 20 + 20 = 80. 90",
    "work": "<p class=\"frame\">Tens: <span class=\"box\"></span> &nbsp; Ones: <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> + <span class=\"box\"></span> = <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we add 4 numbers.",

@@ -218,7 +218,7 @@ _add_support(L, {
         _sup(["Build 0.34 with counters: 3 tenths, 4 hundredths.", "Point to the 3: it is in the tenths column."], ["O | t | h chart: 0, 3, 4. Circle the tenths column."],
              "“The column tells us what the 3 is worth.”", [PV("0.34")]),
         _sup(["Lay 10 hundredths counters.", "Swap them for 1 tenth counter."], ["Hundred grid: 1 column is 10 small squares."], "“10 hundredths make 1 tenth.”", [DG(10)]),
-        _sup(["Build 34 and 15 with base 10.", "Join the tens: 4. Join the ones: 9. 49."], ["Number line: 34, jump 10 to 44, jump 5 to 49."],
+        _sup(["Build 34 and 15 with base 10.", "Join the tens: 4. Join the ones: 9. 49."], ["Number line: 34, jump 5 to 39, jump 10 to 49."],
              "“Tens with tens, ones with ones.”", [{"k": "numberline", "from": 30, "to": 50, "step": 1, "open": True, "jumps": [[34, 44, "+10"], [44, 49, "+5"]]}]),
     ],
     "ido": [

@@ -268,14 +268,14 @@ L["warm4_guides"] = [
          ell="Frame: “It is 3 o'clock.”", tier2="A geared clock.", watch="Writing 12 o'clock. Response: “The short hand shows the hour.”", tools=[CL("3:00")],
          support=dict(concrete=["Set a geared clock to 3:00.", "Point to each hand and say its job."], visual=["Color the short hand.", "Read the number it points to: 3."], say="“Long hand on 12: o'clock.”",
                       tools=[CL("3:00")])),
-    _G26(intro="In this box we subtract 35 from 70.", steps=["Take away 30: 40.", "Take away 5: 35.", "Write 35."], point="Take 35 in parts: 3 tens, then 5 ones.",
+    _G26(intro="In this box we subtract 35 from 70.", steps=["Take away 5: 65.", "Take away 30: 35.", "Write 35."], point="Take 35 in parts: 5 ones, then 3 tens.",
          ell="Frame: “70 take away 35 is 35.”", tier2="7 ten rods: swap 1 for 10 cubes.", watch="Writing 45. Response: “Exchange a ten for the ones.”",
          tools=[{"k": "numberline", "from": 30, "to": 70, "step": 5, "labels": "all", "jumps": [[70, 40, "−30"], [40, 35, "−5"]]}],
-         support=dict(concrete=["Make 70 with 7 rods.", "Swap 1 rod for 10 cubes.", "Take away 3 rods and 5 cubes: 35."], visual=["Draw a number line.", "Jump back 30, then 5."], say="“Tens first. Then ones.”",
+         support=dict(concrete=["Make 70 with 7 rods.", "Swap 1 rod for 10 cubes.", "Take away 3 rods and 5 cubes: 35."], visual=["Draw a number line.", "Jump back 5, then 30."], say="“Ones first. Then tens.”",
                       tools=[{"k": "bundles", "tens": 7, "ones": 0}])),
-    _G26(intro="In this box we add 28 and 46.", steps=["Add the tens: 28 + 40 = 68.", "Add 2 to make 70.", "Add 4 more: 74."], point="Add the tens first, then make the next ten with the ones.",
+    _G26(intro="In this box we add 28 and 46.", steps=["Add 2 to make 30.", "Add 4 more: 34.", "Add the tens: 34 + 40 = 74."], point="Make the next ten with the ones first, then add the tens.",
          ell="Frame: “28 and 46 make 74.”", tier2="Base 10: exchange 10 ones for 1 ten.", watch="Writing 64. Response: “14 ones is 1 ten and 4.”", tools=[{"k": "column", "op": "+", "a": 28, "b": 46}],
-         support=dict(concrete=["Make 28 and 46 with base 10.", "Join the cubes: 14. Swap 10 for 1 rod.", "Count: 74."], visual=["Draw a number line from 28.", "Jump 40, then 2, then 4."], say="“Tens first. Then make the next ten.”",
+         support=dict(concrete=["Make 28 and 46 with base 10.", "Join the cubes: 14. Swap 10 for 1 rod.", "Count: 74."], visual=["Draw a number line from 28.", "Jump 2, then 4, then 40."], say="“Ones first: make the next ten. Then the tens.”",
                       tools=[{"k": "numberline", "from": 25, "to": 80, "step": 5, "labels": "all", "jumps": [[28, 68, "+40"], [68, 70, "+2"], [70, 74, "+4"]]}])),
 ]
 

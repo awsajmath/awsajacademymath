@@ -84,13 +84,13 @@
   "goal": "We find: how much money is left.",
   "steps": [
    "Some money goes away, so subtract.",
-   "Riyals: 8 − 3 = 5. Dirhams: 60 − 25 = 35.",
+   "Dirhams: 60 − 25 = 35. Riyals: 8 − 3 = 5.",
    "The answer is QR 5 and 35 dh."
   ],
   "why": "Subtract riyals and riyals. Subtract dirhams and dirhams.",
   "say": [
-   "Riyals: 8 − 3 = 5.",
    "Dirhams: 60 − 25 = 35.",
+   "Riyals: 8 − 3 = 5.",
    "QR 5 and 35 dh."
   ],
   "answer": "QR 5 and 35 dh.",
@@ -260,13 +260,13 @@
   "goal": "We find: how much money is left.",
   "steps": [
    "Some money goes away, so subtract.",
-   "Riyals: 6 − 4 = 2. Dirhams: 75 − 50 = 25.",
+   "Dirhams: 75 − 50 = 25. Riyals: 6 − 4 = 2.",
    "The answer is QR 2 and 25 dh."
   ],
   "why": "Subtract riyals and riyals. Subtract dirhams and dirhams.",
   "say": [
-   "Riyals: 6 − 4 = 2.",
    "Dirhams: 75 − 50 = 25.",
+   "Riyals: 6 − 4 = 2.",
    "QR 2 and 25 dh."
   ],
   "answer": "QR 2 and 25 dh.",

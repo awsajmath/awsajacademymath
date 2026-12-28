@@ -36,7 +36,7 @@
    "work": "<p class=\"frame\">QR 7 and 30 dh −</p><p class=\"frame\">QR 2 and 70 dh =</p><p class=\"frame\">QR&nbsp;<span class=\"box sm\" data-an=\"4\"></span> and <span class=\"box sm\" data-an=\"60\"></span>&nbsp;dh</p>",
    "teacher": {
     "introduce": "In this problem there are not enough dirhams.",
-    "ell": "Students say: “30 dirhams is less / than 70 dirhams. / I *exchange* 1 riyal / for 100 dirhams. | 6 − 2 = [4] riyals. / 130 − 70 = [60] dirhams.”",
+    "ell": "Students say: “30 dirhams is less / than 70 dirhams. / I *exchange* 1 riyal / for 100 dirhams. | 130 − 70 = [60] dirhams. / 6 − 2 = [4] riyals.”",
     "tier2": "Do the exchange together: QR 6 and 130 dh. Then subtract."
    }
   },

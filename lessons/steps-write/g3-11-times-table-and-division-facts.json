@@ -304,7 +304,7 @@
     ["Look at the track. We know 11, 33 and 55. 3 boxes are empty.", {"k": "own", "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}],
     ["Draw a number line. Start at 0. Each jump is 11.", [{"k": "own", "h": 120, "marks": [["ring", 7, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[0, 11, "+ 11"]]}]],
     ["Jump on from 11. Then jump on from 33 and 55.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60], ["ring", 271, 7, 82, 60], ["ring", 447, 7, 82, 60]]}, {"k": "line", "lo": 0, "hi": 66, "step": 11, "ask": [22, 44, 66], "jumps": [[11, 22, "+ 11"], [33, 44, "+ 11"], [55, 66, "+ 11"]]}]],
-    ["To add 11, add 10, then add 1.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60]]}, {"k": "open", "stops": ["11", "21", "?"], "jumps": [[0, 1, "+ 10"], [1, 2, "+ 1"]], "at": [0, 10, 11]}]],
+    ["To add 11, add 1, then add 10.", [{"k": "own", "h": 120, "marks": [["ring", 95, 7, 82, 60]]}, {"k": "open", "stops": ["11", "12", "?"], "jumps": [[0, 1, "+ 1"], [1, 2, "+ 10"]], "at": [0, 1, 11]}]],
     ["So add 11 to the number before each empty box. Write the 3 numbers.", {"k": "own"}]
    ],
    "write": [

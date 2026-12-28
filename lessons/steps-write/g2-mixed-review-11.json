@@ -99,14 +99,14 @@
  "wedo-2": {
   "goal": "We find: how much money there is in all.",
   "steps": [
-   "Add the riyals: 3 + 5 = 8.",
    "Add the dirhams: 35 + 40 = 75.",
+   "Add the riyals: 3 + 5 = 8.",
    "The total is 8 riyals and 75 dirhams."
   ],
   "why": "Riyals go with riyals. Dirhams go with dirhams.",
   "say": [
-   "Add the riyals first.",
-   "Then add the dirhams.",
+   "Add the dirhams first.",
+   "Then add the riyals.",
    "8 riyals and 75 dirhams."
   ],
   "answer": "8 riyals and 75 dirhams.",
@@ -214,14 +214,14 @@
  "youdo-1": {
   "goal": "We find: how much money there is in all.",
   "steps": [
-   "Add the riyals: 5 + 1 = 6.",
    "Add the dirhams: 15 + 50 = 65.",
+   "Add the riyals: 5 + 1 = 6.",
    "The total is 6 riyals and 65 dirhams."
   ],
   "why": "Riyals go with riyals. Dirhams go with dirhams.",
   "say": [
-   "Add the riyals first.",
-   "Then add the dirhams.",
+   "Add the dirhams first.",
+   "Then add the riyals.",
    "6 riyals and 65 dirhams."
   ],
   "answer": "6 riyals and 65 dirhams.",

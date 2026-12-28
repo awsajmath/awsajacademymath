@@ -202,8 +202,8 @@
  "warm-0": {
   "goal": "We find: 56 + 37 = ?",
   "steps": [
-   "Add the tens: 50 + 30 = 80.",
    "Add the ones: 6 + 7 = 13.",
+   "Add the tens: 50 + 30 = 80.",
    "Put them together: 80 + 13 = 93.",
    "So 56 + 37 = 93."
   ],
@@ -307,23 +307,23 @@
   "goal": "We find: 60 + 12.",
   "steps": [
    "12 is 10 and 2.",
-   "60 + 10 = 70.",
-   "Now add the 2 ones.",
-   "So 70 + 2 = 72. 60 + 12 = 72."
+   "60 + 2 = 62.",
+   "Now add the 1 ten.",
+   "So 62 + 10 = 72. 60 + 12 = 72."
   ],
-  "why": "We add the tens first. Then we add the ones.",
+  "why": "We add the ones first. Then we add the tens.",
   "say": [
-   "60 and 10 is 70.",
-   "70 and 2 is 72."
+   "60 and 2 is 62.",
+   "62 and 10 is 72."
   ],
   "answer": "60 + 12 = 72.",
   "pic": {
    "fp": "yjf4c3",
    "see": [
     ["Look at the number sentence. We add 12 to 60. 12 is 1 ten and 2 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["pw", "12", ["10", "2"]]]}]],
-    ["Draw a number line. Start at 60. Jump the ten first. 60 + 10 = ?", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 80], "jumps": [[60, 70, "+ 10"]], "ask": [70]}]],
-    ["60 + 10 = 70. We land on 70.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"]]}]],
-    ["So jump the 2 ones from 70. Write the number where you land.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 70, 80], "jumps": [[60, 70, "+ 10"], [70, 72, "+ 2"]], "ask": [72]}]]
+    ["Draw a number line. Start at 60. Jump the ones first. 60 + 2 = ?", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 80], "jumps": [[60, 62, "+ 2"]], "ask": [62]}]],
+    ["60 + 2 = 62. We land on 62.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 62, 80], "jumps": [[60, 62, "+ 2"]]}]],
+    ["So jump the 1 ten from 62. Write the number where you land.", [{"k": "own", "h": 90}, {"k": "line", "lo": 60, "hi": 80, "step": 10, "lab": [60, 62, 80], "jumps": [[60, 62, "+ 2"], [62, 72, "+ 10"]], "ask": [72]}]]
    ]
   },
   "box": ["72"]

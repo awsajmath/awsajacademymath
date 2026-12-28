@@ -92,7 +92,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will draw pictograms with a key. We will choose a good key."
-finish_warm(L, WARM4, "Count in 2s on a number track; use a clock for box 2; take the tens first; count real dirham coins.")
+finish_warm(L, WARM4, "Count in 2s on a number track; use a clock for box 2; take the ones first; count real dirham coins.")
 
 L["guide_src"] = "Guide D · WRM Y3 · Summer · Block 5 · Step 2 · Draw pictograms"
 L["guide_url"] = "https://drive.google.com/file/d/1peWPV6FpxYNnVLKwPgqui3lVIj8UjaPu/view"

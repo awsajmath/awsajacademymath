@@ -61,7 +61,7 @@ L = dict(
              notes="Change is the missing part: price + ? = what she pays. Count up: + 25 dh to QR 7, + QR 3 to QR 10: QR 3 and 25 dh (325 dh)."),
         dict(prompt="A toy costs QR 7 and 95 dh. A book costs QR 4 and 50 dh. Hamad says the book is QR 3 and 45 dh cheaper. Is Hamad right? Explain.",
              work=fr(pick("yes", "no")) + fr("because") + lines(1), a="Yes. QR 7 and 95 dh − QR 4 and 50 dh = QR 3 and 45 dh.",
-             notes="Cheaper by: find the difference. Riyals 7 − 4 = 3, dirhams 95 − 50 = 45: QR 3 and 45 dh. Hamad is right."),
+             notes="Cheaper by: find the difference. Dirhams 95 − 50 = 45, riyals 7 − 4 = 3: QR 3 and 45 dh. Hamad is right."),
     ],
     youdo=[
         dict(stars=1, prompt="A juice costs QR 2 and 25 dh. A bag costs QR 3 and 50 dh. Find the total.", svg=shop([("juice", "QR 2 and 25 dh"), ("bag", "QR 3 and 50 dh")], s=90, fs=26),
@@ -84,7 +84,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will solve word problems with money. We draw a bar model first."
-finish_warm(L, WARM4, "Use 4 × 9 = 36 from doubling 2 × 9; add the hundreds, then the tens, then the ones; use a meter stick; share 36 counters into 4 groups.")
+finish_warm(L, WARM4, "Use 4 × 9 = 36 from doubling 2 × 9; add the ones, then the tens, then the hundreds; use a meter stick; share 36 counters into 4 groups.")
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 2 · Step 6 · Solve problems with money"
 L["guide_url"] = "https://drive.google.com/file/d/1Oka8XHrBpHzt9RXsypBms55RHNJkRPV5/view"
@@ -118,7 +118,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: each, total, differe
                       point="The bar model shows the story. Equal parts mean each (multiply or divide), parts of a whole mean total or change, 2 bars mean difference.",
                       ell="Point to 1 part: “each”. Sweep the whole bar: “total”. Show the gap between 2 bars: “difference”. Students echo.",
                       student="“First I need to multiply. 3 × QR 3 and 60 dh = QR 10 and 80 dh.” Choral, partner, alone.",
-                      tier2="Put 3 caps (pictures) with QR 3 and 60 dh each. Add the riyals, then the dirhams.")
+                      tier2="Put 3 caps (pictures) with QR 3 and 60 dh each. Add the dirhams, then the riyals.")
 
 attach(L, {
     "prereq": [
@@ -152,11 +152,11 @@ attach(L, {
         N("In this problem we choose the calculation.", "Change is what is left after paying: subtract the price from QR 10.",
           ["Change: subtract.", "Big amount first: 1,000 dh − 675 dh.", "Count up: + 25 dh, + QR 3.", "QR 3 and 25 dh."], "Frame: “Change means subtract.”",
           "Draw a part-whole bar: QR 10, QR 6 and 75 dh and ?", "Circling a). Response: “Does Huda get more money or less?”", tools=[PW(1000, [675, "?"])]),
-        N("In this problem we check Hamad's idea.", "Cheaper by means the difference: QR 7 and 95 dh − QR 4 and 50 dh.", ["Riyals: 7 − 4 = 3.", "Dirhams: 95 − 50 = 45.", "QR 3 and 45 dh: Hamad is right."],
+        N("In this problem we check Hamad's idea.", "Cheaper by means the difference: QR 7 and 95 dh − QR 4 and 50 dh.", ["Dirhams: 95 − 50 = 45.", "Riyals: 7 − 4 = 3.", "QR 3 and 45 dh: Hamad is right."],
           "Frame: “Hamad is right because ___.”", "Draw 2 bars to compare.", "Adding the prices. Response: “Cheaper: how much less?”", tools=[CMP(795, 450)]),
     ],
     "youdo": [
-        N("In this problem we find a total.", "Put together: add the 2 prices.", ["Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.", "QR 5 and 75 dh."], "Frame: “The total is ___.”",
+        N("In this problem we find a total.", "Put together: add the 2 prices.", ["Dirhams: 25 + 50 = 75.", "Riyals: 2 + 3 = 5.", "QR 5 and 75 dh."], "Frame: “The total is ___.”",
           "Use notes and coins.", "Writing QR 1 and 25 dh (subtracts). Response: “Total: all together.”", tell="“Put together: add.”", tools=[PW("?", [225, 350])]),
         N("In this problem Omar spends money.", "Take away: find the part left. Count up from QR 6 and 40 dh to QR 10.", ["+ 60 dh to QR 7.", "+ QR 3 to QR 10.", "QR 3 and 60 dh."],
           "Frame: “___ is left.”", "Draw the bar: QR 10, QR 6 and 40 dh, ?", "Writing QR 4 and 60 dh. Response: “Count up from QR 6 and 40 dh.”", tell="“Left: count up to QR 10.”", tools=[PW(1000, [640, "?"])]),
@@ -199,7 +199,7 @@ def amt(d):
 
 def add(parts, extra=None):
     t = sum(parts)
-    return S(["Make each amount with play notes and coins.", "Push them together. Add the riyals, then the dirhams.", f"Swap 100 dh for QR 1 if you can. Total: {amt(t)}."],
+    return S(["Make each amount with play notes and coins.", "Push them together. Add the dirhams, then the riyals.", f"Swap 100 dh for QR 1 if you can. Total: {amt(t)}."],
              [f"Draw a bar model: " + " + ".join(amt(p) for p in parts) + ".", "Write each part in dirhams and add: " + " + ".join(str(p) for p in parts) + f" = {t} dh."],
              "“Add riyals to riyals and dirhams to dirhams.”", [BM(mode="partwhole", whole="?", parts=list(parts)), COL("+", parts[0], parts[1])], extra)
 
@@ -360,9 +360,9 @@ WP.rcdws(L, {}, {
     ("wedo", 2): _R("QR 10 and QR 6 and 75 dh", "QR 10 is 1,000 dh.", "Draw a Take away bar.", "Write 675 + ? = 1,000.",
                     "Solve: use the inverse, ? = 1,000 − 675.", "Circle b: 1,000 dh − 675 dh.", "Check: add back, 675 + 325 = 1,000.",
                     WP.UNDO),
-    ("wedo", 3): _R("QR 7 and 95 dh, and QR 4 and 50 dh", "Draw a Compare bar.", "Riyals: 7 − 4 = 3.", "Dirhams: 95 − 50 = 45.",
+    ("wedo", 3): _R("QR 7 and 95 dh, and QR 4 and 50 dh", "Draw a Compare bar.", "Dirhams: 95 − 50 = 45.", "Riyals: 7 − 4 = 3.",
                     "Solve: QR 3 and 45 dh. Hamad is right.", "Why? Point to the gap."),
-    ("youdo", 0): _R("QR 2 and 25 dh, and QR 3 and 50 dh", "Draw a Put together bar.", "Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.",
+    ("youdo", 0): _R("QR 2 and 25 dh, and QR 3 and 50 dh", "Draw a Put together bar.", "Dirhams: 25 + 50 = 75.", "Riyals: 2 + 3 = 5.",
                      "Solve: QR 5 and 75 dh.", "Why? Point to the whole."),
     ("youdo", 1): _R("QR 10 and QR 6 and 40 dh", "QR 10 is 1,000 dh.", "Draw a Take away bar.", "Write 640 + ? = 1,000.",
                      "Solve: use the inverse, ? = 1,000 − 640.", "Subtract in columns: 1,000 − 640 = 360.",

@@ -106,7 +106,7 @@ L["guide"] = {
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The start is ___. The end is ___.” “There are ___ intervals.” “Each interval is ___.”</p><h4>Support</h4><p>A blank number line strip and a pencil to label marks.</p>""",
 }
-L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 5s 4 times; double 7 is 7 + 7; count the dots in rows of 4; add tens, then ones.")
+L["warm_guide"] = warm_guide("Read every box aloud. Help: count in 5s 4 times; double 7 is 7 + 7; count the dots in rows of 4; add ones, then tens.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we read a number line to 100.", steps=["Each interval is 10.", "Count in 10s to the arrow.", "Write 70."], tools=[NLT(0, 100, 10, labels=[0, 50, 100], marks=[{"at": 70, "show": "?"}], answer=70)],
         point="Read a line in 10s.", say="“Count the jumps in 10s.”", ell="Frame: “The arrow points to ___.”", tier2="Touch each mark and count in 10s.",

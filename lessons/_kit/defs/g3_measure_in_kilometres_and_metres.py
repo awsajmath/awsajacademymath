@@ -204,7 +204,7 @@ _SUP = {
         S(["Write each distance in m on a card: 1,200 m, 900 m, 2,000 m.", "Put the cards in order."], ["Draw a number line 0 to 2,000.", "Mark each distance."],
           "“Make the units the same, then order.”", "Find the shortest first.", [NL_T(0, 2000, 200)]),
         S(["Change both runs to m: 1,500 m and 2,800 m.", "Add with base 10 blocks: 4,300 m.", "Change back: 4 km 300 m."], ["Draw a bar model: 2 parts, 1,500 and 2,800.", "Add the parts."],
-          "“Change to meters, add, then change back.”", "Add the thousands first: 1,000 + 2,000.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1500, 2800], "unit": "m", "answer": 4300}]),
+          "“Change to meters, add, then change back.”", "Add the hundreds first: 500 + 800 = 1,300.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1500, 2800], "unit": "m", "answer": 4300}]),
         S(["Walk along a number line from 650.", "Count on to 700 (50), then to 1,000 (300).", "50 + 300 = 350 m."], ["Draw a bar of 1,000 m.", "Write 650 in one part.", "Find the other part."],
           "“1 km is 1,000 m. Count on from 650 to 1,000.”", "Count on to the next hundred first.", [NL_T(600, 1000, 50), PW_T(1000, [650, "?"])]),
     ],
@@ -241,7 +241,7 @@ L["warm4_guides"] = [
     gd(intro="In this box we add 3-digit numbers.", steps=["Write 345 + 128 in columns.", "Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.", "Tens: 4 + 2 + 1 = 7.", "Hundreds: 3 + 1 = 4: 473."],
        point="We exchange 10 ones for 1 ten.", ell="Frame: “345 + 128 = ___.”", tier2="Give base 10 blocks.",
        watch="Writing 4,613 or 463 (no exchange). Response: “13 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 345, "b": 128}],
-       support=S(["Make 345 and 128 with base 10.", "Put the ones together: 13. Exchange.", "Count: 473."], ["Draw a number line.", "Jump 100, then 20, then 8 from 345."],
+       support=S(["Make 345 and 128 with base 10.", "Put the ones together: 13. Exchange.", "Count: 473."], ["Draw a number line.", "Jump 8, then 20, then 100 from 345."],
                  "“10 ones make 1 ten.”", "Try 45 + 28 first.", [{"k": "pvchart", "digits": 345}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

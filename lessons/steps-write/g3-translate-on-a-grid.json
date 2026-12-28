@@ -322,18 +322,18 @@
  "warm-3": {
   "goal": "We find: 35 dh + 50 dh = ?",
   "steps": [
+   "Add the ones: 5 dh + 0 dh = 5 dh.",
    "Add the tens: 30 dh + 50 dh = 80 dh.",
-   "Add the ones: 5 dh.",
    "So 80 dh + 5 dh = 85 dh."
   ],
-  "why": "We add the tens, then the ones.",
+  "why": "We add the ones, then the tens.",
   "say": [
-   "Tens first.",
-   "Then 5 more.",
+   "Ones first: 5.",
+   "Then 8 tens.",
    "85 dh."
   ],
   "answer": "85 dh",
-  "keep": [{"k": "bar", "rows": [{"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"], [5, "", "g"]], "under": [[0, 1, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "o"], [5, "", "g"]], "top": "?", "under": [[1, 1, "5 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "o"], [5, "", "g"]], "top": "85 dh", "under": [[1, 1, "5 dh"]]}]}]
+  "keep": [{"k": "bar", "rows": [{"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"], [5, "", "g"]], "under": [[2, 2, "5 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"], [5, "", "g"]], "under": [[0, 1, "80 dh"], [2, 2, "5 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "o"], [5, "", "g"]], "top": "85 dh", "under": [[1, 1, "5 dh"]]}]}]
  },
  "pre-2": {
   "asks": {"n": 3, "1": "Rotate means turn. What does translate mean?"},

@@ -175,16 +175,16 @@
   "goal": "We find: 234 + 57 = ?",
   "steps": [
    "57 is 50 and 7.",
-   "Start at 234. Jump on the tens: 234 + 50 = 284.",
-   "So jump on the ones: 284 + 7 = 291."
+   "Start at 234. Jump on the ones: 234 + 7 = 241.",
+   "So jump on the tens: 241 + 50 = 291."
   ],
-  "why": "57 is 5 tens and 7 ones, so we add the tens, then the ones.",
+  "why": "57 is 5 tens and 7 ones, so we add the ones, then the tens.",
   "say": [
    "57 is 50 and 7.",
-   "234 + 50 = 284.",
-   "284 + 7 = 291."
+   "234 + 7 = 241.",
+   "241 + 50 = 291."
   ],
-  "answer": "234 + 50 = 284. 284 + 7 = 291. So 234 + 57 = 291."
+  "answer": "234 + 7 = 241. 241 + 50 = 291. So 234 + 57 = 291."
  },
  "youdo-1": {
   "goal": "We find: 147 + 38 = ?",
@@ -343,7 +343,7 @@
     ["Build 341 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}]}],
     ["Build 52 under it: 5 tens and 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}],
     ["Look at the hundreds. Does 52 have a hundreds counter?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}], "hl": ["H"]}],
-    ["Push the tens together. Push the ones together. Is it the same as 861?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}, {"k": "cards", "items": [["861", "Dalal's answer"]]}]]
+    ["Push the ones together. Push the tens together. Is it the same as 861?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}, {"k": "cards", "items": [["861", "Dalal's answer"]]}]]
    ],
    "see": [
     ["Look at Dalal's work. Dalal put the 5 under H and the 2 under T.", {"k": "own", "marks": [["ring", 44, 91, 100, 46]]}],
@@ -499,16 +499,16 @@
   "goal": "We find: 346 + 48 = ?",
   "steps": [
    "48 is 40 and 8.",
-   "Start at 346. Jump on the tens: 346 + 40 = 386.",
-   "So jump on the ones: 386 + 8 = 394."
+   "Start at 346. Jump on the ones: 346 + 8 = 354.",
+   "So jump on the tens: 354 + 40 = 394."
   ],
-  "why": "48 is 4 tens and 8 ones, so we add the tens, then the ones.",
+  "why": "48 is 4 tens and 8 ones, so we add the ones, then the tens.",
   "say": [
    "48 is 40 and 8.",
-   "346 + 40 = 386.",
-   "386 + 8 = 394."
+   "346 + 8 = 354.",
+   "354 + 40 = 394."
   ],
-  "answer": "346 + 40 = 386. 386 + 8 = 394. So 346 + 48 = 394."
+  "answer": "346 + 8 = 354. 354 + 40 = 394. So 346 + 48 = 394."
  },
  "youdo-10": {
   "goal": "We find: how much Sara and Ali save altogether.",

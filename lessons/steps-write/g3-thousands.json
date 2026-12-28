@@ -430,15 +430,15 @@
  "warm-1": {
   "goal": "We find: 425 dh + 250 dh = ?",
   "steps": [
-   "Add the hundreds: 400 dh + 200 dh = 600 dh.",
-   "Add the tens: 20 dh + 50 dh = 70 dh.",
    "Add the ones: 5 dh + 0 dh = 5 dh.",
+   "Add the tens: 20 dh + 50 dh = 70 dh.",
+   "Add the hundreds: 400 dh + 200 dh = 600 dh.",
    "So 600 dh + 70 dh + 5 dh = 675 dh."
   ],
-  "why": "We add each place: hundreds, tens, then ones.",
+  "why": "We add each place: ones, tens, then hundreds.",
   "say": [
-   "Hundreds first.",
-   "Then tens, then ones.",
+   "Ones first.",
+   "Then tens, then hundreds.",
    "675 dh."
   ],
   "answer": "675 dh"

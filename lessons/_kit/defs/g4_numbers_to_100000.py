@@ -260,7 +260,7 @@ L["warm4_guides"] = [
        tools=[{"k": "multchart", "col": 8, "hit": [6, 8]}, {"k": "array", "rows": 8, "cols": 6, "showTotal": True}],
        support=S(["Make 8 rows of 6 counters.", "Count 4 rows: 24. 4 more rows: 24. Total 48."], ["Draw an 8 by 6 array. Split it after 4 rows: 24 + 24."],
                  "“8 sixes is double 4 sixes.”", [{"k": "array", "rows": 8, "cols": 6, "split": 4, "showTotal": True}])),
-    gd(intro="In this box we add 2 prices: QR 25 and QR 12.", steps=["Add the tens: 20 + 10 = 30.", "Add the ones: 5 + 2 = 7.", "Write QR 37."],
+    gd(intro="In this box we add 2 prices: QR 25 and QR 12.", steps=["Add the ones: 5 + 2 = 7.", "Add the tens: 20 + 10 = 30.", "Write QR 37."],
        point="The total is what we pay for both. We add the riyals.", ell="Frame: “The total is QR 37.”",
        tier2="Use QR notes: 2 tens and 5 ones, then 1 ten and 2 ones.", watch="Writing 13 (subtracted). Response: “Total means add.”",
        tools=[{"k": "coins", "bills": [10, 10, 5, 10, 1, 1], "total": False}],

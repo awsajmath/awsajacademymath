@@ -197,13 +197,13 @@
   "goal": "We find: how much heavier the cat is.",
   "steps": [
    "Find the difference, so subtract.",
-   "Kilograms: 4 − 2 = 2. Grams: 300 − 100 = 200.",
+   "Grams: 300 − 100 = 200. Kilograms: 4 − 2 = 2.",
    "The cat is 2 kg 200 g heavier."
   ],
-  "why": "Subtract kilograms from kilograms and grams from grams.",
+  "why": "Subtract grams from grams and kilograms from kilograms.",
   "say": [
    "How much heavier? Subtract.",
-   "Kilograms first. Then grams.",
+   "Grams first. Then kilograms.",
    "It is 2 kg 200 g heavier."
   ],
   "answer": "It is 2 kg 200 g heavier.",

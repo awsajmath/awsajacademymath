@@ -129,7 +129,7 @@ attach(L, {
           stuck="Gate: if bonds to 100 are not secure, run the instructional assistant pre-teach first.", tools=[NL(0, 100, [[100, 60, "−40"]])]),
     ],
     "ido": [
-        N("In this problem Ali spends some money.", "Change from money we have: take the cost away, 60 then 3.", ["Count: 70 dh.", "70 − 60 = 10.", "10 − 3 = 7.", "7 dh left."],
+        N("In this problem Ali spends some money.", "Change from money we have: take the cost away, 3 then 60.", ["Count: 70 dh.", "70 − 3 = 67.", "67 − 60 = 7.", "7 dh left."],
           "Act it with play coins.", "Take the coins away one by one.", "Adding: 133. Response: “Does he have more or less after he buys?”",
           say="“The money left is the change.”", student="“Ali has 7 dh left.”", tools=[CO((), (50, 10, 10), "63 dh")]),
         N("In this problem Tariq pays with QR 1.", "Swap QR 1 for 100 dh, then count on: 2 to 30, 70 to 100.", ["QR 1 = 100 dh.", "28 to 30: 2.", "30 to 100: 70.", "72 dh."],

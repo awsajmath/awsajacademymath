@@ -61,11 +61,11 @@ D['g2-parallel-and-perpendicular'] = [Q('A is parallel, B is perpendicular', 'pa
 
 # ---------------------------------------------------------------- 3
 OUT = JG((450, 1000, 'poured out', 100), (550, 1000, 'left', 100))
-BACK = L(550, (1000, 600, '− 400'), (600, 550, '− 50'))
+BACK = L(550, (1000, 950, '− 50'), (950, 550, '− 400'))
 D['g2-add-and-subtract-capacity-and-volume'] = [Q('2 L 600 mL and 1 L 300 mL is 3 L 900 mL', '3 L 900 mL', [
-    W('2 L 900 mL', 'Forgot to add the 1 liter', 'Added only the milliliters: **600 + 300 = 900**. The 1 L was not added.', 'Add the liters, then add the milliliters.', [
-        S('Show 2 L 600 mL', full(2, (600, 1000, '600 mL')), '“2 full liters and 600 mL.”'), S('Add the liters', full(3), '“2 L and 1 L more. That is **3 L**.”'),
-        S('Add the milliliters', full(3, (900, 1000, '900 mL')), '“600 + 300 = 900. The answer is **3 L 900 mL**.”')], ('Add 3 L 200 mL and 2 L 500 mL.', '5 L 700 mL', '3 L 700 mL'), use='jugs')], short='Add'),
+    W('2 L 900 mL', 'Forgot to add the 1 liter', 'Added only the milliliters: **600 + 300 = 900**. The 1 L was not added.', 'Add the milliliters, then add the liters.', [
+        S('Show 2 L 600 mL', full(2, (600, 1000, '600 mL')), '“2 full liters and 600 mL.”'), S('Add the milliliters', full(2, (900, 1000, '900 mL')), '“600 + 300 = **900 mL**.”'),
+        S('Add the liters', full(3, (900, 1000, '900 mL')), '“2 L and 1 L more is 3 L. The answer is **3 L 900 mL**.”')], ('Add 3 L 200 mL and 2 L 500 mL.', '5 L 700 mL', '3 L 700 mL'), use='jugs')], short='Add'),
     Q('1 L − 450 mL is 550 mL', '550 mL', [
     W('450', 'Copied the 450', 'Wrote 450 again. That is what we take out, not what is left.', '1 L is 1,000 mL. Find what is left.', [
         S('Fill 1 liter', JG((1000, 1000, '1 L', 100)), '“1 liter is **1,000 mL**.”'), S('Pour out 450 mL', OUT, '“450 mL is out. How much is still in the jug?”'),
@@ -73,9 +73,9 @@ D['g2-add-and-subtract-capacity-and-volume'] = [Q('2 L 600 mL and 1 L 300 mL is 
     W('1,450', 'Added', 'Added: **1,000 + 450 = 1,450**.', 'Circle the sign. The answer is less than 1,000 mL.', [
         S('Circle the sign', E('1 L ((−)) 450 mL'), '“Take away. The answer is less than 1 L.”'), S('Pour out 450 mL', OUT, '“1 L is 1,000 mL. 450 mL is poured out.”'),
         S('Jump back 450', BACK, '“1,000 − 450 = 550. **550 mL** is left.”')], ('Find 1 L − 350 mL.', '650 mL', '1,350 mL'), use='jugs'),
-    W('650', 'Added the 50', 'Took away 400, then added the 50: **600 + 50 = 650**.', 'Take away 400, then take away 50 too.', [
-        S('Break apart 450', PW(450, 400, 50), '“450 is 400 and 50. I take away both.”'), S('Take away 400', L(600, (1000, 600, '− 400')), '“1,000 − 400 = 600. Now the 50.”'),
-        S('Take away 50 too', BACK, '“600 − 50 = 550. **550 mL** is left.”')], ('Find 1 L − 350 mL.', '650 mL', '750 mL'), show=2)], short='Subtract')]
+    W('650', 'Added the 50', 'Took away 400, then added the 50: **600 + 50 = 650**.', 'Take away 50, then take away 400 too.', [
+        S('Break apart 450', PW(450, 400, 50), '“450 is 400 and 50. I take away both.”'), S('Take away 50', L(950, (1000, 950, '− 50')), '“1,000 − 50 = 950. Now the 400.”'),
+        S('Take away 400 too', BACK, '“950 − 400 = 550. **550 mL** is left.”')], ('Find 1 L − 350 mL.', '650 mL', '750 mL'), show=2)], short='Subtract')]
 
 # ---------------------------------------------------------------- 4
 EI = BM([(1, '1/8', 'b')] * 5 + [(1, '1/8', 'y')] * 2 + [(1, '', 'w')])

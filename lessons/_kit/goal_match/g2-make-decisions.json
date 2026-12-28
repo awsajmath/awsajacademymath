@@ -260,7 +260,7 @@
      "The whole is 73. A part is gone. Subtract.",
      "A quick way: 73 − 50 = 23.",
      "Put 1 back: 24.",
-     "Another way is right too: 73 − 40 = 33, 33 − 9 = 24."
+     "Another way is right too: 73 − 9 = 64, 64 − 40 = 24."
     ],
     "say": "73 is the *whole*. / I [subtract]. | 49 is close to 50. / 73 − 50 = [23]. / Put 1 back: [24].",
     "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",

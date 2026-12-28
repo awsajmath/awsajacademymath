@@ -228,7 +228,7 @@ L["warm4_guides"] = [
        watch="Writing 8 (6 + 2). Response: “Double: 6 and 6 more.”", tools=[{"k": "tenframe", "count": 6, "count2": 6}],
        support=_S(["Build 2 towers of 6 cubes.", "Put them together and count: 12."], ["Draw 2 rows of 6 dots.", "Count: 12."], "“Double means 2 of the same.”",
                   [{"k": "tenframe", "count": 6, "count2": 6}])),
-    _G(intro="In this box we add 47 and 35.", steps=["Add the tens: 40 + 30 = 70.", "Add the ones: 7 + 5 = 12.", "70 + 12 = 82."],
+    _G(intro="In this box we add 47 and 35.", steps=["Add the ones: 7 + 5 = 12.", "Add the tens: 40 + 30 = 70.", "70 + 12 = 82."],
        point="12 ones is 1 ten and 2 ones, so the tens go up by 1.", ell="Frame: “47 + 35 = ___.”", tier2="Rods and cubes.",
        watch="Writing 712. Response: “12 ones: make a new ten.”", tools=[{"k": "column", "op": "+", "a": 47, "b": 35}],
        support=_S(["Show 47 and 35 with rods and cubes.", "Join the cubes: 12. Swap 10 for a rod.", "Count: 8 rods, 2 cubes is 82."], ["Draw a line from 47.", "Jump +30 to 77, +3 to 80, +2 to 82."],

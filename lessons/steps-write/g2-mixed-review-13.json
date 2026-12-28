@@ -55,14 +55,14 @@
  "wedo-1": {
   "goal": "We find: 31 + 14 + 22.",
   "steps": [
-   "Add the tens: 30 + 10 + 20 = 60.",
    "Add the ones: 1 + 4 + 2 = 7.",
+   "Add the tens: 30 + 10 + 20 = 60.",
    "60 + 7 = 67. The total is 67."
   ],
   "why": "We can add numbers in any order. Tens go with tens. Ones go with ones.",
   "say": [
-   "Add all the tens.",
    "Add all the ones.",
+   "Add all the tens.",
    "The total is 67."
   ],
   "answer": "The total is 67.",
@@ -406,14 +406,14 @@
  "youdo-3": {
   "goal": "We find: how many dates there are in all.",
   "steps": [
-   "Add the tens: 10 + 20 + 10 + 20 = 60.",
    "Add the ones: 5 + 5 + 3 + 1 = 14.",
+   "Add the tens: 10 + 20 + 10 + 20 = 60.",
    "60 + 14 = 74. The total is 74 dates."
   ],
   "why": "We can add numbers in any order. Tens go with tens. Ones go with ones.",
   "say": [
-   "Add all the tens.",
    "Add all the ones.",
+   "Add all the tens.",
    "The total is 74 dates."
   ],
   "answer": "The total is 74 dates.",

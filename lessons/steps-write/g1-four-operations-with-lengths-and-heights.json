@@ -365,7 +365,7 @@
   "steps": [
    "Sara's stick is 20 cm. Ali's stick is 12 cm.",
    "We find the gap. Subtract: 20 − 12.",
-   "20 − 10 = 10. 10 − 2 = 8.",
+   "20 − 2 = 18. 18 − 10 = 8.",
    "Check: 12 + 8 = 20.",
    "So circle subtract. Sara's stick is 8 cm longer."
   ],
@@ -376,7 +376,7 @@
    "It is 8 cm longer."
   ],
   "answer": "Subtract: 20 − 12 = 8. Sara's stick is 8 cm longer.",
-  "keep": [0, 2, {"k": "gk", "p": [["nl", 6, 22, 1, {"j": [[20, 10, "−10"], [10, 8, "−2"]], "m": {"20": "r", "8": "b"}, "l": [10, 15]}], ["eq", "20 − 12 = {b:8}", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "12 + 8 = 20", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "20 − 12 = {b:8} cm", 32], ["opt", ["add", "subtract", "double", "half"], {}]]}]
+  "keep": [0, 2, {"k": "gk", "p": [["nl", 6, 22, 1, {"j": [[20, 18, "−2"], [18, 8, "−10"]], "m": {"20": "r", "8": "b"}, "l": [18, 15]}], ["eq", "20 − 12 = {b:8}", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "12 + 8 = 20", 38]]}, {"k": "gk", "p": [["bar", [["Ali", [[12, "12 cm", "r"], [8, "8 cm", "b"]]], ["Sara", [[20, "20 cm", "b"]]]], {}], ["eq", "20 − 12 = {b:8} cm", 32], ["opt", ["add", "subtract", "double", "half"], {}]]}]
  },
  "youdo-5": {
   "asks": {"n": 5, "2": "There are 4 cubes of 5 cm. How do we count them?"},

@@ -256,7 +256,7 @@ L["warm4_guides"] = [
        point="10 ones make 1 ten. 10 tens make 1 hundred.", ell="Frame: “456 + 275 = ___.”", tier2="Give base 10 blocks.",
        watch="Writing 6111 (no exchange). Response: “11 ones: exchange 10 ones for 1 ten.”", tools=[{"k": "column", "op": "+", "a": 456, "b": 275}],
        support=SP(["Make 456 and 275 with base 10 blocks.", "Put the ones together and exchange, then the tens.", "Count: 731."], ["Draw a number line from 456.", "Jump + 200, + 70, + 5."],
-                  "“When a place has 10 or more, exchange.”", "Add the hundreds first: 400 + 200.", [{"k": "pvchart", "digits": 456}])),
+                  "“When a place has 10 or more, exchange.”", "Add the ones first. Then the tens and hundreds.", [{"k": "pvchart", "digits": 456}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

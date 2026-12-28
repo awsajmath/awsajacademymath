@@ -32,14 +32,14 @@
  "warm-2": {
   "goal": "We find: QR 1 + 50 dh + 25 dh = ?",
   "steps": [
-   "The riyals: one note of QR 1.",
    "Add the dirhams: 50 dh + 25 dh = 75 dh. That is less than 100 dh.",
+   "The riyals: one note of QR 1.",
    "So the total is QR 1 and 75 dh."
   ],
-  "why": "We add the riyals, then the dirhams. 75 dh is less than QR 1.",
+  "why": "We add the dirhams, then the riyals. 75 dh is less than QR 1.",
   "say": [
-   "The note is QR 1.",
    "The coins make 75 dh.",
+   "The note is QR 1.",
    "QR 1 and 75 dh."
   ],
   "answer": "QR 1 and 75 dh"

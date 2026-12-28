@@ -1101,7 +1101,7 @@ def _rv_mass(g, lv, rng):
     p = f'{a} g {"+" if op == "+" else "−"} {b} g = ? g'
     return mk('mass_prob', g, lv, p, dig(a + b if op == '+' else a - b, 'g'), calc=dict(op=op, a=a, b=b), read=p.replace('?', 'how many').replace('=', 'equals'),
               mistakes='Added when it says take away, or a slip with the hundreds.', say='Same units: add or subtract the numbers.',
-              stuck='Add or subtract the hundreds, then the tens.', ell='Say: "grams".', tier2='Use base 10 blocks for the grams.',
+              stuck='Add or subtract the tens, then the hundreds.', ell='Say: "grams".', tier2='Use base 10 blocks for the grams.',
               steps=[('Same unit: g.', 'g'), ('Work it out.', p.replace('?', str(a + b if op == '+' else a - b))), ('Write the unit.', 'g')], focus=False)
 
 

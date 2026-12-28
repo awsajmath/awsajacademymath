@@ -343,8 +343,8 @@
   "goal": "We find: how long the ribbon is now.",
   "steps": [
    "1 m = 100 cm.",
-   "100 − 20 = 80.",
-   "80 − 5 = 75.",
+   "100 − 5 = 95.",
+   "95 − 20 = 75.",
    "So the ribbon is 75 cm. Circle a)."
   ],
   "why": "We cut 25 cm from 100 cm, and 75 cm is left.",
