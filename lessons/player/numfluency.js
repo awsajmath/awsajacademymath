@@ -1883,11 +1883,17 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     }
     return sets;
   }
+  // Three chains for a round, as on paper: no step more than twice in the three (Tim 20 Dec). Where a level has few steps, the first two chains
+  // can use up the steps the third needs (Grade 5 level 15, half the time). Then all three are made again; last, from the fixed seeds with
+  // which plan() (nfpages-b.js) found three. So a Chain that is offered always starts.
   function makeChains() {
-    const NP = window.AwsajNFPrint, len = chainLen(), all = picks.flatMap(pool), C = [], used = new Map();   // as on paper: no step more than twice in the three chains (Tim 20 Dec)
-    for (let k = 0; k < 3 && NP && NP.chainFor; k++) { const p = picks[k % picks.length]; let c = (picks.length > 1 && NP.chainFor(pool(p), len, Math.random, used)) || null;
-      for (let t = 0; !c && t < 25; t++) c = NP.chainFor(all, len, Math.random, used); if (!c) break; C.push(c); }
-    return C;
+    const NP = window.AwsajNFPrint, len = chainLen(), all = picks.flatMap(pool); if (!NP || !NP.chainFor) return [];
+    const three = rnd => { const C = [], used = new Map();
+      for (let k = 0; k < 3; k++) { let c = (!rnd && picks.length > 1 && NP.chainFor(pool(picks[k % picks.length]), len, Math.random, used)) || null;
+        for (let t = 0; !c && t < 25; t++) c = NP.chainFor(all, len, rnd ? rnd(k, t) : Math.random, used); if (!c) break; C.push(c); }
+      return C; };
+    for (let n = 0; n < 4; n++) { const C = three(); if (C.length === 3) return C; }
+    return three((k, t) => NP.K.rng(t * 7919 + k * 131 + len));
   }
   function startBoard(td, asked) {
     const go = () => {
