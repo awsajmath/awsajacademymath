@@ -151,7 +151,7 @@
     const g = note(p, t);
     GP[p.id] = { label: exit ? `Mastery exit ${p.n}` : skill ? `Skill page ${p.n}` : `Mastery Practice ${p.n}`, sec: 'You Do', html: g, intro: intro(p) };
     add(own ? `<section data-sec="You Do" data-ms="${exit ? 'exit' : skill ? 'skill' : 'own'}" data-msq="${p.id}">${h}<b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${pict(p)}${ans(p)}</section>`
-      : `<section data-sec="You Do" data-ms="finish" data-msq="${p.id}">${h}<div class="ms ms-two"><div class="ms-l"><b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${steps(p)}</div><div class="wk"><small>Work here</small>${p.pic || p.art || ''}</div></div>${ans(p)}</section>`,
+      : `<section data-sec="You Do" data-ms="finish" data-msq="${p.id}">${h}<div class="ms ms-two"><div class="ms-l"><b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${steps(p)}</div><div class="wk${p.pic ? ' ms-aid' : ''}"><small>Work here</small>${p.pic || p.art || ''}</div></div>${ans(p)}</section>`,
       say(p), g, intro(p));
   }
   M.types.forEach((t, i) => {

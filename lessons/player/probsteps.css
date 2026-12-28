@@ -24,6 +24,16 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-q{display:flex;align-items:center;gap:1em;font-size:calc(var(--psf) * 1.08);margin:0 0 .3em}
 .ps-q .ps-qt{flex:1}
 .ps-q .ps-eqs{display:inline-block;margin-left:1.4em}
+/* the problem's own number sentence, picture or table beside its words (headPics in probsteps.js) */
+.ps-q.ps-qhas{flex-wrap:wrap;gap:.2em .9em;align-items:center}
+.ps-q.ps-qhas .ps-qt{flex:0 1 auto;max-width:100%}
+.ps-qpics{display:flex;flex-wrap:wrap;gap:.3em .9em;align-items:center;min-width:0;max-width:100%}
+.ps-qh{display:block;min-width:0;max-width:100%}
+.ps-qh[hidden]{display:none}
+.ps-qh svg.ps-hp{display:block;max-width:100%;height:auto;overflow:visible}
+.ps-qh img.ps-hp{display:block;max-width:100%;width:auto;height:auto;max-height:5.2em}
+.ps-qh table.ps-hp{border-collapse:collapse;font-size:.62em;line-height:1.2;margin:0;width:auto}
+.ps-qh table.ps-hp :is(td,th){border:2px solid #555;padding:.12em .55em;text-align:center;font-weight:600}
 .ps-q .ps-qpic{flex:none;max-height:calc(var(--psf) * 4);max-width:30%;width:auto;height:auto}
 .ps-r-given{color:var(--given);text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.15em}
 .ps-r-res{color:var(--res);border:.08em solid var(--res);border-radius:.25em;padding:0 .2em}

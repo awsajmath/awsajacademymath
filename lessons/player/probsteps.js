@@ -3320,6 +3320,70 @@
     return [...c.querySelectorAll('.sbox, .jbox, .kd')].filter(b => !(b.parentElement && b.parentElement.closest('.sbox, .jbox, .kd')))
       .map(b => ({ an: b.dataset.an || '', cells: b.classList.contains('jbox') ? b.querySelectorAll(':scope > .jd').length : 0, html: b.classList.contains('jbox') ? b.outerHTML : '' }));
   }
+  // the problem as its card or its own window (a You Do row's template) holds it, or as its lesson shows it (an assessment question)
+  function nodeOf(it) { const a = it.ask, t = a ? a.tpl : it.tpl; if (!t) return a ? a.el : it.el; const d = document.createElement('div'); d.appendChild(t.content.cloneNode(true)); return d; }
+  /* the whole problem at the top of the Steps (Ana, 28 Dec: "the problem should still be shown as reference"). A slide often draws its
+     number sentence, its story, its table or its chart as a picture, and textOf reads words only, so the top said "Write the answer as a
+     mixed number in simplest form" with no 3/4 × 2. headPics: copies of the problem's own pictures, never the finished one (.ms-kp) or a
+     mark of Show answer ([data-mg]). kind 'line': words, numbers, signs and empty boxes only, always shown; 'pic': a picture or a table,
+     shown unless the step already has the same one large (headSync). lessons/_kit/steps_head_check.js reads every lesson for it. */
+  const HEAD_NOT = '.ps-layer, .ps-btn, .talkf, .answer, .aval, .wansv, .ican, .stems, .say, .np-strip, .lead, .bar, .badge, .pp-n, .pm, .nnb, .rgb, .psb, .mg-a, button, template, .ms-kp, .ms-key, .ms-ck, .ms-aid';   // .ms-aid: the first step of a "finish it" problem, worked already (mastery.js, pic)
+  const headOut = (v, node) => { const c = v.closest(HEAD_NOT); return !!c && c !== node && node.contains(c); };   // only inside the problem: the page itself has a class stems
+  const headTok = t => String(t || '').replace(/\u2044/g, ' ').replace(/[−–]/g, '-').replace(/(\d),(?=\d{3})/g, '$1').toLowerCase().match(/\d+(?:\.\d+)?|[a-z]+|[+×÷=<>%-]/g) || [];
+  const headTexts = v => v.tagName.toLowerCase() === 'svg' ? [...v.querySelectorAll('text')].filter(t => !t.querySelector('text') && !t.closest('[data-mg]')) : [];
+  const picTok = v => v.tagName.toLowerCase() === 'svg' ? headTexts(v).flatMap(t => headTok(t.textContent)) : headTok(textOf(v));
+  // how many of the tokens A are in B, each one used once
+  const tokIn = (A, B) => { const c = {}; B.forEach(x => { c[x] = (c[x] || 0) + 1; }); return A.filter(x => c[x]-- > 0).length; };
+  // what a drawn number sentence adds to the words: nothing when only its signs, or one number that the words have too, are left ("3/7 + 2/7 = □" drawn again)
+  const adds = (A, B) => { const c = {}; B.forEach(x => { c[x] = (c[x] || 0) + 1; }); const l = A.filter(x => !(c[x]-- > 0)), n = l.filter(x => /[\da-z]/.test(x)); return n.length > 1 || n.length === 1 && (l.length > 1 || !B.includes(n[0])); };
+  const attr = (e, k) => +e.getAttribute(k) || 0;
+  // only words, numbers, signs, fraction bars and empty boxes: a number sentence or a story, not a table, a chart or a number line
+  function isLine(v) {
+    if (v.tagName.toLowerCase() !== 'svg') return false;
+    const T = headTexts(v); if (!T.length || v.querySelector('path, circle, ellipse, polygon, polyline, image, use, foreignObject')) return false;
+    const W = v.viewBox.baseVal && v.viewBox.baseVal.width || attr(v, 'width') || 1, sets = v.querySelector('svg, g[transform], text[transform]');
+    if (sets) return /[=×÷+−]/.test(T.map(t => t.textContent).join('')) && !v.querySelector('rect');
+    if ([...v.querySelectorAll('line')].some(l => Math.abs(attr(l, 'y1') - attr(l, 'y2')) > 1 || Math.abs(attr(l, 'x1') - attr(l, 'x2')) > W * .45)) return false;
+    const R = [...v.querySelectorAll('rect')]; if (R.some(r => T.some(t => { const x = attr(t, 'x'), y = attr(t, 'y') - 6; return x > attr(r, 'x') && x < attr(r, 'x') + attr(r, 'width') && y > attr(r, 'y') && y < attr(r, 'y') + attr(r, 'height'); }))) return false;
+    return !R.length || T.some(t => /[=×÷+−<>]/.test(t.textContent));   // empty boxes with no sign: a number track
+  }
+  function headPics(it, said) {
+    const node = nodeOf(it), words = headTok(said);
+    return [...node.querySelectorAll('svg, img, table')].filter(v => { const o = v.parentElement && v.parentElement.closest('svg, table');
+      return !headOut(v, node) && !(o && node.contains(o)) && v.style.display !== 'none' && !v.closest('[data-mg]'); }).map(v => {
+      const tok = picTok(v), line = isLine(v), kind = line ? 'line' : 'pic', all = tok.length && tokIn(tok, words) === tok.length;
+      if (line && !adds(tok, words) || !line && all && v.closest('.wk') && tok.some(t => /\d/.test(t))) return null;   // the words say it all already; a work space that only repeats its numbers
+      return { el: v, kind, tok };
+    }).filter(Boolean);
+  }
+  // the words of the problem line without its tables, which are drawn (headPics), not read out as a row of words; \u0003: a table's box keeps its place
+  function headWords(it, t) { const node = nodeOf(it); node.querySelectorAll('table').forEach(e => { const w = textOf(e); if (w && !headOut(e, node) && t.includes(w)) t = t.replace(w, () => w.replace(/[^□]/g, '').replace(/□/g, '\u0003') + ' ').trim(); }); return t; }
+  let headN = 0;
+  function headCopy(p) {
+    const c = p.el.cloneNode(true), n = 'psh' + (++headN) + '-', all = [c, ...c.querySelectorAll('*')], svg = c.tagName.toLowerCase() === 'svg';
+    c.querySelectorAll('[data-mg]').forEach(e => e.remove());
+    const ids = new Set(all.map(e => e.id).filter(Boolean));   // its own names for its patterns and arrow heads: the slide's are not on screen
+    all.forEach(e => { if (e.id) e.id = n + e.id; [...e.classList].filter(x => /^mg-/.test(x)).forEach(x => e.classList.remove(x));
+      if (ids.size) [...e.attributes].forEach(a => { const v = a.value.replace(/url\((['"]?)#([^)'"]+)\1\)/g, (m, q, i) => ids.has(i) ? `url(#${n + i})` : m).replace(/^#(.+)$/, (m, i) => /href$/.test(a.name) && ids.has(i) ? '#' + n + i : m); if (v !== a.value) a.value = v; }); });
+    c.classList.add('ps-hp');
+    // its size, in the letters of the problem line: a number sentence as large as the words, a picture no higher than about 5 lines
+    if (svg) {
+      const b = p.el.viewBox.baseVal, W = b && b.width || attr(p.el, 'width') || 100, H = b && b.height || attr(p.el, 'height') || 100;
+      if (!c.getAttribute('viewBox')) c.setAttribute('viewBox', `0 0 ${W} ${H}`);
+      const F = headTexts(p.el).map(t => parseFloat(t.getAttribute('font-size') || (t.closest('[font-size]') || t).getAttribute('font-size') || t.style.fontSize) || 0).filter(Boolean).sort((x, y) => x - y), story = p.kind === 'line' && headTexts(p.el).some(t => /[a-z]{3}/i.test(t.textContent)), f = (story ? F[0] : F[F.length >> 1]) || H / 4;   // a story's words, not its larger fractions, are as large as the line
+      const k = Math.min((story ? .95 : p.kind === 'line' ? 1.15 : .8) / f, (story ? 7 : p.kind === 'line' ? 7.2 : p.tok.includes('=') ? 6.6 : 5.2) / H);
+      c.removeAttribute('width'); c.removeAttribute('height'); c.setAttribute('style', `width:${(W * k).toFixed(2)}em;aspect-ratio:${W}/${H}`);
+    } else c.removeAttribute('style');
+    return c;
+  }
+  // the pictures of the step on screen that hold this one already: its labels, or (a picture with few labels) its shapes
+  const shapesOf = v => [...v.querySelectorAll('path, circle, ellipse, polygon, polyline, rect, line, image')].filter(e => !e.closest('defs, [data-mg]')).map(e => e.tagName + ['d', 'points', 'x', 'y', 'cx', 'cy', 'r', 'rx', 'x1', 'y1', 'x2', 'y2', 'width', 'height'].map(a => e.getAttribute(a) || '').join());
+  function headSync(st) {
+    const L = st.head || []; if (!L.some(p => p.kind === 'pic' && p.node.hidden)) return;
+    const seen = [...st.box.querySelectorAll('.ps-parts svg, .ps-parts table, .ps-parts img, .ps-cardpic svg, .ps-cardpic img')].filter(v => !(v.parentElement && v.parentElement.closest('svg, table')) && v.getClientRects().length), all = seen.flatMap(picTok), sh = seen.flatMap(shapesOf);
+    L.forEach(p => { if (p.kind !== 'pic' || !p.node.hidden) return;   // once it is needed it stays, so the top does not jump at each step
+      const on = p.tok.length >= 4 ? tokIn(p.tok, all) >= p.tok.length * .85 : p.shapes.length > 0 && tokIn(p.shapes, sh) >= p.shapes.length * .85; if (!on) p.node.hidden = false; });
+  }
   // the steps the lesson guide gives for this problem ("How to do it"); fr: read with its fractions as shown; card: the
   // problem ({el, tpl, ans}), to check they fit it. The reading chosen for a problem (S.reading) is kept, so the shown
   // re-read (fr) gives the same steps.
@@ -4417,12 +4481,16 @@
     if (!/□/.test(qtext) && !data.src.example && nums(ansCore(data.src.answer || '')).length === 1 && !/[⁄\/%]/.test(qtext + ' ' + (data.src.answer || '')) && /\d\s*[+−\-×÷*]\s*\d[\d\s+−\-×÷*]*=\s*$/.test(qtext.trim())) qtext = qtext.trim() + ' □';
     // number sentences on their own lines on the slide ("8 + □ = 15", "7 + □ = 15") come here as one line: each keeps together, with a gap before it
     qtext = qtext.replace(/(=\s*(?:\d[\d,]*(?:\.\d+)?|□))\s+(?=(?:\d[\d,]*(?:\.\d+)?|□)\s*[+−×÷]\s*(?:\d|□))/g, '$1 \u0002 ');
-    const qh = stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/□/g, () => ansBox(boxes[bi], bi++, data));
+    if (!data.src.example) qtext = headWords(it, qtext);
+    const qh = stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/[□\u0003]/g, c => c === '□' ? ansBox(boxes[bi], bi++, data) : `<span hidden>${ansBox(boxes[bi], bi++, data)}</span>`);
     qline.innerHTML = `<span class="ps-qt">${qh.split(/\s*\u0002\s*/).map((t, j) => j ? `<span class="ps-eqs">${t}</span>` : t).join(' ')}</span>`;
     if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
     // a box after a whole sentence ("Multiply 24 × 15."): room before it, and wide enough to look like a place for the answer
     qline.querySelectorAll('.ps-abox').forEach(b => { const t = b.previousSibling; if (t && t.nodeType === 3 && /[.!?]\s*$/.test(t.data) && b.querySelectorAll(':scope>.jd').length === 1) b.classList.add('ps-after'); });
     if (ask) { st.cs = null; qline.innerHTML = askLine(ask, given); }
+    st.head = data.src.example ? [] : headPics(it, qline.textContent);
+    if (st.head.length) { const w = document.createElement('span'); w.className = 'ps-qpics'; st.head.forEach(p => { p.node = document.createElement('span'); p.node.className = 'ps-qh ps-qh-' + p.kind; p.node.hidden = p.kind === 'pic'; p.shapes = p.kind === 'pic' ? shapesOf(p.el) : []; p.node.appendChild(headCopy(p)); w.appendChild(p.node); });
+      qline.appendChild(w); qline.classList.add('ps-qhas'); }
     st.boxes = [...qline.querySelectorAll('.ps-abox')].map(b => ({ el: b, empty: b.innerHTML }));
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
@@ -4910,8 +4978,8 @@
   const inkOf = st => (INK[st.it.q] = INK[st.it.q] || {});
   const inkAt = st => st.kn ? 'know' : st.pi >= 0 ? 'p' + st.pi : st.k;   // a Make it / See it step (cpa.js) keeps its own ink too
   // a Make it / See it step (L6, cpa.js): drawn by cpa.js, then this step's ink
-  function showPre(st) { window.AwsajCPA.paintPre(st, show); if (st.short) shortLook(st); requestAnimationFrame(() => sizeInk(st)); }
-  function showKnow(st) { st.pi = -1; st.ask = null; st.view = 'step'; st.kn = true; window.AwsajCPA.paintKnow(st, show); if (st.short) shortLook(st); requestAnimationFrame(() => sizeInk(st)); }   // Know it, after Write it
+  function showPre(st) { window.AwsajCPA.paintPre(st, show); headSync(st); if (st.short) shortLook(st); requestAnimationFrame(() => sizeInk(st)); }
+  function showKnow(st) { st.pi = -1; st.ask = null; st.view = 'step'; st.kn = true; window.AwsajCPA.paintKnow(st, show); headSync(st); if (st.short) shortLook(st); requestAnimationFrame(() => sizeInk(st)); }   // Know it, after Write it
   const LW = 1000;                                  // the ink's own width (its height follows the steps' height)
   function bindStepInk(st) {
     const api = P.inkApi; if (!api || !api.bind) return;
@@ -5201,7 +5269,7 @@
     if (st.pre && window.AwsajCPA) window.AwsajCPA.paintWrite(st, show);
     if (ask && kp === k && !wrap.querySelector('.ps-colw')) try { askMask(wrap, ask, st.picTx); } catch (e) { }
     if (!ask) st.picTx = picTexts(wrap);
-    if (st.short) shortLook(st);
+    headSync(st); if (st.short) shortLook(st);
     const gl = stepGuide(data)[k] || {}, P1 = st.pre && window.AwsajCPA ? st.pre.lines.length : 0;   // the Guide (guide3.js) follows the whole walk: Make it, See it, Write it, Know it
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl,
       stage: 'write', at: P1 + k + 1, of: P1 ? P1 + M + 1 : M, stAt: k + 1, stOf: M, text: sk.text, ask: ask ? ask.text : '', own: !!(ask && ask.own) } }));
@@ -5823,6 +5891,7 @@
     _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
     // what every step asks before it answers (checks): {prompt, answer, steps: [{t, ask}]}
     _why: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? String(d.src.why || '') : '', () => '') : Promise.resolve(''),
+    _node: q => S.byQ[q] ? nodeOf(S.byQ[q]) : null, _headTok: headTok, _picTok: picTok, _isLine: isLine, _adds: adds, _head: async q => { const it = S.byQ[q], w = await writeOf(q), t = w && w.ask ? askLine(w.ask, []).replace(/<[^>]*>/g, ' ') : headWords(it, textOf(nodeOf(it))); return { text: t, pics: headPics(it, t) }; },   // the check of the problem line (lessons/_kit/steps_head_check.js)
     _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { own: x.own, split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
