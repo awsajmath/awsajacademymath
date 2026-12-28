@@ -3255,7 +3255,7 @@
       const eq = [X.s, op === '-' ? '−' : op, Y.s];
       if (op === '×') { const f = X.d > 1 ? X : Y, w = f === X ? Y : X;
         const part = int(w) && f.d > 1 && !f.w && f.n < f.d && f.d <= 12 && w.n % f.d === 0 && (!/groups? of/i.test(S) && / ÷ /.test(S));   // steps that find 1 part of 24, not 24 groups
-        if (!part && int(w) && f.d > 1 && f.d <= 12 && un(f) * w.n <= 72 && w.n >= 1 && Math.ceil(r) <= 15) return M({ scene: 'times', D: f.d, G: Array(w.n).fill(un(f)), eq, ans: fSay(un(f) * w.n, f.d) });
+        if (!part && int(w) && f.d > 1 && f.d <= 12 && un(f) * w.n <= 72 && w.n >= 1 && Math.ceil(r) <= 15 && !(f.w && w.n === f.d && !op1)) return M({ scene: 'times', D: f.d, G: Array(w.n).fill(un(f)), eq, ans: fSay(un(f) * w.n, f.d) });
         if (int(w) && f.d > 1 && !f.w && f.n < f.d && f.d <= 12 && w.n % f.d === 0) return M({ scene: 'of', b: f.d, a: f.n, N: w.n, find: 'part', ans: fmt(w.n / f.d * f.n) });
         if (X.d > 1 && Y.d > 1 && X.v < 1 && Y.v < 1 && X.d <= 12 && Y.d <= 12) return M({ scene: 'area', x: X, y: Y, eq, ans: fSay(X.n * Y.n, X.d * Y.d) }); }
       if (op === '+' && D <= 24 && r <= 12) { const p = Math.round(X.v * D), q = Math.round(Y.v * D); if (p > 0 && q > 0) return M({ scene: 'add', D, G: [p, q], eq: blank ? (blank === 'x' ? ['?', '+', Y.s, '=', fSay(p + q, D)] : [X.s, '+', '?', '=', fSay(p + q, D)]) : eq, blank, ans: blank ? a1.s : fSay(p + q, D) }); }
