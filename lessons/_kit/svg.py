@@ -70,10 +70,11 @@ def base10(tens, ones, s=13):
             body += f'<rect x="{x}" y="{4+i*s}" width="{s}" height="{s}" fill="#f2c300" stroke="#222" stroke-width="1.3"/>'
         x += s + 7
     x += 10
+    nc = max(2, -(-ones // ((10 * s + 6) // (s + 6))))   # ones in pairs; more columns when two would stand taller than a ten
     for o in range(ones):
-        cx, cy = x + (o % 2) * (s + 6), 4 + 10 * s - (o // 2 + 1) * (s + 6) + 6
+        cx, cy = x + (o % nc) * (s + 6), 4 + 10 * s - (o // nc + 1) * (s + 6) + 6
         body += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="#d62828" stroke="#222" stroke-width="1.3"/>'
-    w = x + 2 * (s + 6) + 4
+    w = x + nc * (s + 6) + 4
     return _svg(w, 10 * s + 8, body)
 
 def two_lines(long_first=True):
@@ -263,10 +264,11 @@ def base10_hto(h, t, o, s=7):
     for _ in range(t):
         body += _rod(x, 4, s); x += s + 6
     if t: x += 8
+    nc = max(2, -(-o // ((10 * s + 5) // (s + 5))))      # ones in pairs; more columns when two would stand taller than a ten
     for i in range(o):
-        cx, cy = x + (i % 2) * (s + 5), 4 + 10 * s - (i // 2 + 1) * (s + 5) + 5
+        cx, cy = x + (i % nc) * (s + 5), 4 + 10 * s - (i // nc + 1) * (s + 5) + 5
         body += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="#d62828" stroke="#222" stroke-width="1.3"/>'
-    if o: x += 2 * (s + 5)
+    if o: x += nc * (s + 5)
     return _svg(x + 2, 10 * s + 8, body)
 
 def _counter(cx, cy, r, kind, label=True):
