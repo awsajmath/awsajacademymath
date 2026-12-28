@@ -44,7 +44,7 @@ const READ = async ([qs, OPEN]) => {
       const pics = find(node);
       const ex = S.state().source === 'example', shown = () => [...Qe.querySelectorAll('.ps-qh:not([hidden]) .ps-hp')], fits = [];
       const fit = () => { const b = box.getBoundingClientRect(), h = box.querySelector('.ps-head').getBoundingClientRect(), s = box.querySelector('.ps-scroll').getBoundingClientRect(), n = box.querySelector('.ps-stepnav').getBoundingClientRect();
-        const cut = [...Qe.querySelectorAll('.ps-qt, .ps-qh:not([hidden]) > *')].some(e => { const x = e.getBoundingClientRect(); return x.right > b.right + 1 || x.left < b.left - 1 || x.bottom > h.bottom + 2 && x.bottom > s.top + 2; });
+        const cut = [...Qe.querySelectorAll('.ps-qt, .ps-qh:not([hidden]) > *')].some(e => { const x = e.getBoundingClientRect(); return x.right > b.right + 1 || x.left < b.left - 1 || Qe.closest('.ps-head') && x.bottom > h.bottom + 2 && x.bottom > s.top + 2; });   // the long Steps have the problem in the part that scrolls
         return { cut, room: +(((n.top || s.bottom) - s.top) / b.height).toFixed(2), top: Math.round(h.height) }; };
       const lines = pics.filter(S._isLine).map(S._picTok), other = pics.filter(v => !S._isLine(v)).map(S._picTok);
       const first = shown().length; fits.push(fit());
