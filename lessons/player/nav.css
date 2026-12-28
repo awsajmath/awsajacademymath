@@ -233,3 +233,14 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 a.pm-chip.pm-key{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#1F4E8C}
 /* the Print button stays in sight while the rows scroll */
 #navPrintBox .pp-go{position:sticky;bottom:0;z-index:2}
+/* the part of the lesson on screen, in Print (bold look: ink edge, gold, hard shadow) */
+.pm-sub.pn{margin:6px 0 4px;border:3px solid #1A1614;border-radius:14px;background:#fff;color:#1A1614;padding:10px}
+.pn-h{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;margin-bottom:8px;font:700 15px Lexend,sans-serif}
+.pn-all{min-height:44px;border:2px solid #1A1614;border-radius:9px;background:#F6EEDC;color:#1A1614;padding:5px 12px;font:700 14px Lexend,sans-serif;cursor:pointer}
+.pn-now{display:flex;align-items:center;gap:12px;margin:0 4px 12px 0;padding:10px 12px;background:#F6C96A;color:#1A1614;border:3px solid #1A1614;border-radius:12px;box-shadow:4px 4px 0 #1A1614;cursor:pointer}
+.pn-now input{width:28px;height:28px;flex:none;margin:0;accent-color:#1A1614}.pn-now b{display:block;font:800 21px/1.2 Lexend,sans-serif}
+.navpop .pn-now small,.navpop .pm-build .pn-tag{display:inline-block;margin-bottom:3px;padding:2px 10px;border-radius:99px;background:#1A1614;color:#F6C96A;font:700 12px/1.4 Lexend,sans-serif}
+.pn-g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pn-g label{display:flex;align-items:center;gap:8px;min-height:44px;box-sizing:border-box;padding:0 10px;border:2px solid #c9d6ea;border-radius:10px;background:#fff;color:#444;font:700 14.5px Lexend,sans-serif;cursor:pointer}
+.pn-g label:has(input:checked){background:#e6f4ea;border-color:#2E7D32;color:#1b1b1b}.pn-g input{width:22px;height:22px;flex:none;margin:0;accent-color:#2E7D32}
+.navpop .pm-build.pn-row,.navpop .pm-build.pn-row:hover{background:#F6C96A;color:#1A1614;border:3px solid #1A1614;box-shadow:4px 4px 0 #1A1614}.navpop .pm-build.pn-row small:not(.pn-tag){color:#1A1614}
