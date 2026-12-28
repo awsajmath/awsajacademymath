@@ -153,7 +153,7 @@ for p, g in zip(L["ido"], [
         watch="Forgetting a number. Response: “Touch each number. Four numbers.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="Three numbers, no new ten.", say="“Rods, then cubes.”",
+    _gd(point="Three numbers, no new ten.", say="“Cubes, then rods.”",
         ell="Partners: one says tens, one says ones.",
         tier2="Base 10.",
         watch="Adding 3 + 1 + 2 = 6 and writing 6. Response: “6 tens: 60.”"),

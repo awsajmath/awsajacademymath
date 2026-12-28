@@ -72,7 +72,7 @@ D['g2-subtract-money-us-dollars-cents'] = [Q('QR 7 and 30 dh − QR 2 and 70 dh 
         S('Take away 2 riyals', MO(*['1r'] * 6, x=2), '“6 − 2 = 4 riyals. 130 − 70 = 60. **QR 4 and 60 dh**”')], (_s, 'QR 2 and 70 dh', 'QR 3 and 70 dh'), use=COINS),
     W('QR 9 and 100 dh', 'Added', 'Added: **7 + 2 = 9** riyals and **30 + 70 = 100** dirhams.', 'Circle the sign. Take away.', [
         S('Circle the sign', E('QR 7 and 30 dh', '((−)) QR 2 and 70 dh'), '“Take away. I will have **less** than QR 7.”'), S('Exchange 1 riyal', OPEN, '“30 dh is not enough. 100 and my 30 make **130** dirhams.”'),
-        S('Take away', RD([6, 130], ['− 2', '− 70'], [4, 60], hi=[(3, None)]), '“6 − 2 = 4 and 130 − 70 = 60. **QR 4 and 60 dh**”')], (_s, 'QR 2 and 70 dh', 'QR 9 and 70 dh'), use=COINS)])]
+        S('Take away', RD([6, 130], ['− 2', '− 70'], [4, 60], hi=[(3, None)]), '“130 − 70 = 60 and 6 − 2 = 4. **QR 4 and 60 dh**”')], (_s, 'QR 2 and 70 dh', 'QR 9 and 70 dh'), use=COINS)])]
 
 # ---------------------------------------------------------------- Roman numerals
 KEY, ROM, CARDS = g2_3.KEY, g2_3.ROM, 'letter cards I, V, X'

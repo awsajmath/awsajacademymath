@@ -16655,8 +16655,8 @@
        ],
        "say": [
         "Count the money. {QR 5} and 75 dh.",
-        "Riyals first: 5 − 2 = |3|. QR 3 is left.",
-        "Then dirhams: 75 − 50 = [25]. QR 3 and 25 dh is left. // We take riyals from riyals and dirhams from dirhams. // *QR 3 and 25 dh* is left."
+        "Dirhams first: 75 − 50 = [25]. 25 dh is left.",
+        "Then riyals: 5 − 2 = |3|. QR 3 and 25 dh is left. // We take riyals from riyals and dirhams from dirhams. // *QR 3 and 25 dh* is left."
        ],
        "eq": [
         "Left:",

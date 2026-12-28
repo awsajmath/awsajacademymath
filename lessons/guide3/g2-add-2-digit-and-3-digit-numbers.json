@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Add the tens first, then the ones.",
+   "say": "Add the ones first, then the tens.",
    "ask": "What is 234 + 57?",
    "look_for": {
     "right": "291",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Add the tens first, then the ones.",
+   "say": "Add the ones first, then the tens.",
    "ask": "What is 346 + 48?",
    "look_for": {
     "right": "346 + 8 = 354 · 354 + 40 = 394",

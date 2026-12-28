@@ -279,7 +279,7 @@ _SUP = {
         S(["Write 5,006, 1,574 and 3,432 on cards.", "Put the whole on top.", "Find the choice that starts with the whole and has a minus."], ["Draw the bar.", "Circle the whole in each choice."],
           "“Whole − part checks an addition.”", "Cross out c: it adds.", [BM(5006, [1574, 3432])]),
         S(["Make 1,105 and 1,306 with place value counters.", "Push them together.", "Count: 2,411. Same as Sara's whole: Yes."], ["Draw the bar: 2,411 on top, 1,306 and 1,105 below.", "Add the parts on the grid."],
-          "“Add the answer and the number taken away.”", "Add the thousands first: 1,000 + 1,000.", [BM(2411, [1306, 1105]), COLT("1,105", "1,306", "+")]),
+          "“Add the answer and the number taken away.”", "Add the ones first: 5 + 6 = 11.", [BM(2411, [1306, 1105]), COLT("1,105", "1,306", "+")]),
         S(["Work one row at a time with place value counters.", "Build 1,860 + 623. Count: 2,483, not 2,493."], ["Use the column grid for each row.", "Compare each digit."],
           "“Check every digit of the answer.”", "Do the first row together.", [COLT("623", "1,240", "+"), COLT("2,483", "617"), COLT("1,860", "623", "+")]),
         S(["Make 5,203 with place value counters.", "Exchange across the 0 tens.", "Take away 1,189: 4,014.", "Add 1,189 back: 5,203."], ["Use the column grid.", "Then add your answer and 1,189."],

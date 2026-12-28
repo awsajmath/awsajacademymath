@@ -218,7 +218,7 @@
     }
     const L = both.map(u => ({ l: `${F(A.find(x => x.u === u).v)} + ${F(B.find(x => x.u === u).v)} =`, r: F(sub[us.indexOf(u)]) }));
     L.push({ l: `${sub.slice().reverse().map(F).join(' + ')} =`, r: F(r6(ps[0] + ps[1])) });
-    return { L, how: both.length > 1 ? `Add the ${andL(both.map(u => PN[u]))}.` : `Add the ${PN[both[0]]} first.` };
+    return { L, how: both.length > 1 ? `Add the ${andL(both.map(u => PN[u]))}.` : `Add the ${PN[both[0]]}.` };
   }
   // W − k: the known part goes in steps, smallest place first (63 − 8 = 55, 55 − 20 = 35); one digit over a ten in two (63 − 3, 60 − 5)
   function subWork(W, k, F) {

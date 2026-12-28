@@ -204,7 +204,7 @@ _SUP = {
         S(["Write each distance in m on a card: 1,200 m, 900 m, 2,000 m.", "Put the cards in order."], ["Draw a number line 0 to 2,000.", "Mark each distance."],
           "“Make the units the same, then order.”", "Find the shortest first.", [NL_T(0, 2000, 200)]),
         S(["Change both runs to m: 1,500 m and 2,800 m.", "Add with base 10 blocks: 4,300 m.", "Change back: 4 km 300 m."], ["Draw a bar model: 2 parts, 1,500 and 2,800.", "Add the parts."],
-          "“Change to meters, add, then change back.”", "Add the thousands first: 1,000 + 2,000.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1500, 2800], "unit": "m", "answer": 4300}]),
+          "“Change to meters, add, then change back.”", "Add the hundreds first: 500 + 800 = 1,300.", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [1500, 2800], "unit": "m", "answer": 4300}]),
         S(["Walk along a number line from 650.", "Count on to 700 (50), then to 1,000 (300).", "50 + 300 = 350 m."], ["Draw a bar of 1,000 m.", "Write 650 in one part.", "Find the other part."],
           "“1 km is 1,000 m. Count on from 650 to 1,000.”", "Count on to the next hundred first.", [NL_T(600, 1000, 50), PW_T(1000, [650, "?"])]),
     ],

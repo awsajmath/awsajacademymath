@@ -153,7 +153,7 @@ NOTES = {
     ],
     "youdo": [
         N("In this problem we add.", "Dirhams: 30 + 50; riyals: 2 + 4.", ["QR 6.", "80 dh.", "QR 6 and 80 dh."], "Frame: “The total is QR 6 and 80 dh.”",
-          "Use notes and coins.", "Writing QR 6 and 8 dh. Response: “30 + 50 is 80 dirhams.”", tell="“Riyals, then dirhams.”", tools=[PW("?", [230, 450])]),
+          "Use notes and coins.", "Writing QR 6 and 8 dh. Response: “30 + 50 is 80 dirhams.”", tell="“Dirhams, then riyals.”", tools=[PW("?", [230, 450])]),
         N("In this problem we subtract.", "Dirhams: 60 − 20; riyals: 7 − 3.", ["QR 4.", "40 dh.", "QR 4 and 40 dh."], "Frame: “QR ___ is left.”",
           "Take notes, then coins.", "Writing QR 10 and 80 dh (adds). Response: “Subtract: take away.”", tell="“Take away dirhams, then riyals.”", tools=[PW(760, [320, "?"])]),
         N("In this problem we subtract in columns.", "Ones 5 − 8: exchange a ten; tens: exchange a hundred.", ["15 − 8 = 7.", "13 − 7 = 6.", "7 − 3 = 4.", "467 dh = QR 4 and 67 dh."],

@@ -14,7 +14,7 @@
      "Dirhams: 130 − 70 = 60.",
      "Riyals: 6 − 2 = 4."
     ],
-    "say": "30 dirhams is less / than 70 dirhams. / I *exchange* 1 riyal / for 100 dirhams. | 6 − 2 = [4] riyals. / 130 − 70 = [60] dirhams.",
+    "say": "30 dirhams is less / than 70 dirhams. / I *exchange* 1 riyal / for 100 dirhams. | 130 − 70 = [60] dirhams. / 6 − 2 = [4] riyals.",
     "tier": "Do the exchange together: QR 6 and 130 dh. Then subtract.",
     "watch": "Writing 40 dh (70 − 30). Response: “Are there 70 dirhams to take away?”",
     "concrete": [

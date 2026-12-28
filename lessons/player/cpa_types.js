@@ -12643,7 +12643,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const g = v => mcxN(v * f), gold = st === 'gold'; let s;
     if (it.note) { const q = it.dh / 100, c = CM_NOTE[q] || '#555';
       s = `<rect x="${mcxN(x - 46 * f)}" y="${mcxN(y - 28 * f)}" width="${g(92)}" height="${g(56)}" rx="${g(6)}" fill="#fff" stroke="${gold ? GOLD : c}" stroke-width="${g(gold ? 6 : 3)}"/><rect x="${mcxN(x - 40 * f)}" y="${mcxN(y - 22 * f)}" width="${g(80)}" height="${g(44)}" rx="${g(4)}" fill="${c}" fill-opacity=".14"/>`;
-      s += f < .55 ? txt(mcxN(x), mcxN(y + 1), q, { size: g(34), w: 800, fill: c }) : txt(mcxN(x), mcxN(y - 5 * f), q, { size: g(28), w: 800, fill: c }) + txt(mcxN(x), mcxN(y + 16 * f), q === 1 ? 'riyal' : 'riyals', { size: g(14), w: 600, fill: c }); }
+      s += f < .55 ? txt(mcxN(x), mcxN(y + 1), 'QR\u00a0' + q, { size: g(Math.min(34, 120 / (3 + String(q).length))), w: 800, fill: c }) : txt(mcxN(x), mcxN(y - 5 * f), q, { size: g(28), w: 800, fill: c }) + txt(mcxN(x), mcxN(y + 16 * f), q === 1 ? 'riyal' : 'riyals', { size: g(14), w: 600, fill: c }); }
     else { const r = it.dh >= 25 ? 32 : it.dh >= 5 ? 29 : 27;
       s = `<circle cx="${mcxN(x)}" cy="${mcxN(y)}" r="${g(r)}" fill="#eab98a" stroke="${gold ? GOLD : INK}" stroke-width="${g(gold ? 6 : 2.4)}"/><circle cx="${mcxN(x)}" cy="${mcxN(y)}" r="${g(r - 7)}" fill="#fff" fill-opacity=".4" stroke="${INK}" stroke-width="${g(1)}"/>`;
       s += f < .55 ? txt(mcxN(x), mcxN(y + 1), it.dh, { size: g(28), w: 800 }) : txt(mcxN(x), mcxN(y - 4 * f), it.dh, { size: g(23), w: 800 }) + txt(mcxN(x), mcxN(y + 14 * f), 'dh', { size: g(12), w: 600 }); }
@@ -20192,7 +20192,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
      The problem's own sum, printed in the text: "Use base 10. Find 45 + 37. 5 + 7 = ones 45 + 37 =", "Use place value
      counters. Work out 328 + 36.", "Work out 136 + 457.", "Find 27 + 6. Write it in columns.", Check items ("156 + 128 ="),
      2 sums in one problem ("Work out. Ones first. 46 + 37 = 517 + 234 =": the first is modeled), the number line ("Work out
-     234 + 57 on the number line. Add the tens, then the ones.", "Add with 2 jumps: 418 + 7. 7 = 2 + 5", "Complete the jumps:
+     234 + 57 on the number line. Add the ones, then the tens.", "Add with 2 jumps: 418 + 7. 7 = 2 + 5", "Complete the jumps:
      536 + 6.") and 3 or 4 two-digit numbers ("Find 14 + 26 + 33. Find a 10 in the ones. + ="). At least one column makes
      10 or more; the total is 999 or less. Claims (says, True or False, Yes or No), Circle/Which, Explain, How many
      exchanges, missing digits or numbers, stories, money, units, estimates and any other words are left out.

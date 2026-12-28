@@ -350,7 +350,7 @@
    "fp": "13mn08m",
    "see": [
     ["Make each number: 200, 100, 60 and 30.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 1}, {"T": 6}, {"T": 3}]}],
-    ["Put the hundreds together. Put the tens together.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9}]}],
+    ["Put the tens together. Put the hundreds together.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9}]}],
     ["So count the hundreds, then the tens. Write the total.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 9}]}, {"k": "eq", "rows": ["200 + 100 + 60 + 30 = ?"]}]]
    ]
   }

@@ -343,7 +343,7 @@
     ["Build 341 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}]}],
     ["Build 52 under it: 5 tens and 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}],
     ["Look at the hundreds. Does 52 have a hundreds counter?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}], "hl": ["H"]}],
-    ["Push the tens together. Push the ones together. Is it the same as 861?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}, {"k": "cards", "items": [["861", "Dalal's answer"]]}]]
+    ["Push the ones together. Push the tens together. Is it the same as 861?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 4, "O": 1}, {"T": 5, "O": 2}]}, {"k": "cards", "items": [["861", "Dalal's answer"]]}]]
    ],
    "see": [
     ["Look at Dalal's work. Dalal put the 5 under H and the 2 under T.", {"k": "own", "marks": [["ring", 44, 91, 100, 46]]}],

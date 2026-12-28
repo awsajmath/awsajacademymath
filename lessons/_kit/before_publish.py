@@ -4,10 +4,11 @@ published and the site keeps its last good version. It says in plain words which
 
   python3 lessons/_kit/before_publish.py               all of it (about 5 minutes; the last part needs Playwright)
   python3 lessons/_kit/before_publish.py --no-player   without the browser: run this before each merge
-  python3 lessons/_kit/before_publish.py --only homework,copies     some parts: files, homework, copies, publish, player
+  python3 lessons/_kit/before_publish.py --only homework,copies     some parts: files, homework, order, copies, publish, player
 
   files      every script can be read, every file that a page needs is there, the packed data opens      player_check.js --files
   homework   every homework, warm-up and Quick Facts answer that can be worked out is right               homework_answers.py
+  order      adding and subtracting start with the smallest place in every explanation (15 seconds)       ones_first.py
   copies     every copy of a problem (sheet, key, Steps, Guide, test help, Mastery) says what its slide says   check_copies.py --check
   publish    file count, size, packed files up to date, no marks of an unfinished join                    publish.py --check
   player     lessons of each grade, the home page, a sheet and a homework open, and Show answer works      player_check.js"""
@@ -17,7 +18,7 @@ B = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(B))
 sys.path.insert(0, B)
 PUSH = 'then push again. The site still shows the last good version.'
-PARTS = ('files', 'homework', 'copies', 'publish', 'player')
+PARTS = ('files', 'homework', 'order', 'copies', 'publish', 'player')
 SECTION = {'warm': 'Warm-up', 'pre': 'Check', 'ido': 'I Do', 'wedo': 'We Do', 'youdo': 'You Do', 'exit': 'Exit ticket', 'mastery': 'Mastery Practice'}
 COPY = {'slide': 'the answer on the slide', 'boxes': 'the answer boxes on the slide', 'sheet': 'the student sheet', 'extra': 'the Extra Practice page', 'key': 'the printed answer key', 'steps': 'Steps', 'guide': 'the Guide note', 'tools': 'a Best tool',
         'help': 'its Show me', 'mastery': 'Mastery Practice', 'reteach': 'the Exit ticket corrections', 'pdf': 'the printed PDF'}
@@ -52,6 +53,14 @@ def homework():
     print(f'homework: {n["all"]} answers looked at ({n["worked out"]} worked out), {len(L)} wrong')
     if not n['all']: return broke('homework answers', '', 'no homework was found in lessons/papers')
     return ['STOPPED. ' + HA.message(f) + f'. Mend the key (and its steps), run python3 lessons/_kit/publish.py --write, {PUSH}' for f in L]
+
+
+def order():
+    import ones_first as OF
+    L, n = OF.faults()
+    print(f'order: {n} explanations read, {len(L)} add or take away a bigger place first')
+    if not n: return broke('smallest place first', '', 'no explanation was found')
+    return [f'STOPPED. {f["file"]}, {f["at"]}: a bigger place comes before a smaller one: "{f["says"][:160]}". Turn it round, run python3 lessons/_kit/publish.py --write, {PUSH}' for f in L]
 
 
 def label(where, k):

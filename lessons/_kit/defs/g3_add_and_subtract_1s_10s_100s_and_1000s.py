@@ -270,7 +270,7 @@ _SUP = {
           "“Only the tens changed, so the missing number is tens.”", "Count back in tens: 6,941, 6,931, 6,921.", [PV(6951), NL(6900, 6960, [[6951, 6921, "−30"]])]),
         S(["Make 3,812 with counters.", "Add 1 thousand: 4,812.", "Add 4 hundreds: 12 hundreds. Exchange: 5,212."],
           ["Draw a number line from 3,812.", "Jump + 1,000 to 4,812.", "Jump + 400 to 5,212."],
-          "“1,400 is 1 thousand and 4 hundreds. Add the thousands first.”", "Do 3,812 + 1,000 first and stop.", [NL(3800, 5300, [[3812, 4812, "+1,000"], [4812, 5212, "+400"]], step=100), PV(3812)]),
+          "“1,400 is 1 thousand and 4 hundreds. Add the hundreds first.”", "Do 3,812 + 400 first and stop.", [NL(3800, 5300, [[3812, 4212, "+400"], [4212, 5212, "+1,000"]], step=100), PV(3812)]),
         S(["Make 4,958 with counters.", "Add 5 tens: 10 tens. Exchange for 1 hundred.", "Now 10 hundreds. Exchange for 1 thousand: 5,008."],
           ["Draw a number line from 4,958.", "Jump + 50 to 5,008. We pass 5,000.", "Ring the places that changed."],
           "“Each time we make 10, we exchange. 3 places change.”", "Do 58 + 50 = 108 first.", [PV(4958), NL(4950, 5010, [[4958, 5008, "+50"]])]),

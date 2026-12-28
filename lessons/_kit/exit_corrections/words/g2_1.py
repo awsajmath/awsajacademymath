@@ -468,7 +468,7 @@ D['g2-find-change-us-dollars-cents'] = [Q('QR 10 − QR 3 = QR 7', 'QR 7', [
         S('Then count the riyals', NL(1, 5, 1, t=[(i, f'QR {i}') for i in range(1, 6)], j=[(1.3, 2, '70 dh'), (2, 5, 'QR 3')]), '“QR 2 to QR 5 is 3 riyals. The change is **QR 3 and 70 dh**.”')], (_c35, 'QR 2 and 60 dh', 'QR 3 and 40 dh'), use=COINS),
     W('QR 4 and 70 dh', 'Forgot the opened riyal', 'Found 100 − 30 = 70 dirhams. Then forgot that 1 riyal was changed to coins.', '1 riyal is now coins. Only 4 riyals are left.', [
         S('Change 1 riyal to coins', MO('1r', '1r', '1r', '1r', '50d', '50d'), '“5 riyals are now **4** riyals and 100 dirhams.”'), S('Take away the price', TB(['riyals', 'dirhams'], [4, 100], ['− 1', '− 30'], h=1, hi=[(1, None)]), '“The price is 1 riyal and 30 dirhams. I start with **4** riyals.”'),
-        S('Write the change', TB(['riyals', 'dirhams'], [4, 100], ['− 1', '− 30'], [3, 70], h=1, hi=[(3, None)]), '“4 − 1 = 3 and 100 − 30 = 70. **QR 3 and 70 dh**”')], (_c35, 'QR 2 and 60 dh', 'QR 3 and 60 dh'), show=2, use=COINS)], short='A pencil for QR 1 and 30 dh')]
+        S('Write the change', TB(['riyals', 'dirhams'], [4, 100], ['− 1', '− 30'], [3, 70], h=1, hi=[(3, None)]), '“100 − 30 = 70 and 4 − 1 = 3. **QR 3 and 70 dh**”')], (_c35, 'QR 2 and 60 dh', 'QR 3 and 60 dh'), show=2, use=COINS)], short='A pencil for QR 1 and 30 dh')]
 
 
 # ---------------------------------------------------------------- time

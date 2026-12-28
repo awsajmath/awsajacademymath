@@ -235,7 +235,7 @@
    "fp": "1fgi6zi",
    "make": [
     ["Build 67 and 28 with rods and cubes. Each cube is 1 point.", {"k": "gk", "p": [["row", ["b10", 0, 6, 7, {"lab": "67"}], {"gap": 40}], ["row", ["b10", 0, 2, 8, {"lab": "28"}], {"gap": 40}]]}],
-    ["Put the rods together. Put the cubes together.", {"k": "gk", "p": [["b10", 0, 8, 15, {"lab": "8 rods, 15 cubes"}]]}],
+    ["Put the cubes together. Put the rods together.", {"k": "gk", "p": [["b10", 0, 8, 15, {"lab": "8 rods, 15 cubes"}]]}],
     ["Exchange 10 cubes for 1 rod. Then count the rods and the cubes.", [{"k": "gk", "p": [["b10", 0, 8, 15]]}, {"k": "eq", "rows": ["10 cubes = 1 rod"]}]]
    ],
    "see": [
