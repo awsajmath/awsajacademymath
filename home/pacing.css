@@ -91,7 +91,7 @@
 .pc-in>.pc-test:last-child{border-bottom:0}.pc-test.now{box-shadow:inset 5px 0 0 var(--pg)}
 .pc-tag{font:700 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;padding:5px 0 4px;text-align:center;border-radius:5px;border:1.5px solid #B3261E;background:#B3261E;color:#fff}.pc-tag.s{background:#fff;color:var(--p2);border-color:#6B6158}
 .pc-tt{min-width:0}.pc-tt b{font-size:16.5px}.pc-tt small{font-size:14.5px;color:var(--p2);margin-left:9px}.pc-tt small.nt{color:var(--p3)}
-.pc .ab3{margin:0;gap:10px;flex-wrap:nowrap}.pc .ab3-sw{flex:none;width:auto;min-height:0}.pc .ab3-sw.ab3-one,.pc .ab3-sw:empty{display:none}.pc .ab3-sw:not(:empty){border-width:1.5px}.pc-test .ab3{justify-content:flex-end}
+.pc .ab3{margin:0;gap:10px;flex-wrap:nowrap}.pc .ab3-sw{flex:none;width:auto;min-height:0}.pc .ab3-sw.ab3-one,.pc .ab3-sw:empty{display:none}.pc .ab3-sw:not(:empty){border-width:1.5px}
 .pc .ab3-f{min-height:44px;padding:2px 9px;font-size:13px;white-space:nowrap}.pc .ab3-f+.ab3-f{border-left-width:1.5px}
 .pc .ab3-in{flex-wrap:nowrap;gap:0}.pc .ab3-x,.pc .ab3-p small,.pc .ab3-p svg{display:none}
 .pc .ab3-blk{display:inline-flex;border-width:2px;border-radius:8px;box-shadow:none}.pc .ab3-p{min-height:45px;padding:0 13px}.pc .ab3-p b{font-size:14.5px;font-weight:700}
