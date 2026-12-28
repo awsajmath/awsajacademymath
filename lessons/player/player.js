@@ -2713,7 +2713,7 @@
     xpPage0 = X ? S.pages.length : -1;
     all.forEach(({ pg, R, xp, ms, hw }, i) => {
       const el = document.createElement('div'); el.className = 'spage hpage' + (xp ? ' xppage' : '');
-      el.innerHTML = hw ? `<span class="plabel">Homework · page ${i - hwPage0 + 1} of ${HW.pages.length}</span>` : ms ? `<span class="plabel">Mastery Practice · page ${i - msPage0 + 1} of ${MS.pages.length}</span>` : xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
+      el.innerHTML = hw ? `<span class="plabel">Homework · page ${i - hwPage0 + 1} of ${HW.pages.length}</span>` : ms ? `<span class="plabel">Advanced Practice · page ${i - msPage0 + 1} of ${MS.pages.length}</span>` : xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
       const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
       f.srcdoc = `<!doctype html><html${R.hAttr}><head><meta charset="utf-8"><base href="${R.base}">${R.css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${R.lvlAttr}${R.bAttr}>${R.wrapped(pg)}</body></html>`;
       const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');

@@ -57,16 +57,16 @@ async function lesson(b, l) {
   if (KS) return ctx.close();
   // the PDF view: the paper's pages follow the sheet's
   await p.evaluate(() => AwsajPlayer.nav.sheet ? document.querySelector('#stage') && AwsajPlayer.nav.go(0) : 0);
-  await p.evaluate(() => { location.hash = 'sheet'; }); await p.reload(); await p.waitForFunction(() => [...document.querySelectorAll('.spage .plabel')].some(x => /Mastery Practice/.test(x.textContent)), null, { timeout: 40000 }).then(yes, () => no(l, 'no Mastery Practice pages in the PDF view'));
-  const v = await p.evaluate(() => ({ n: [...document.querySelectorAll('.spage .plabel')].filter(x => /Mastery Practice/.test(x.textContent)).length, q: new Set((AwsajPlayer.sheetMap || []).filter(m => /^mastery-/.test(m.q)).map(m => m.q)).size }));
-  v.n === M.types.length * 2 + 1 + (SK.length ? 1 : 0) && v.q === P.length ? yes() : no(l, 'PDF view: ' + JSON.stringify(v));
-  // there: the Mastery part in the top bar opens on the first chart; Next goes through every chart and problem in order, the skill page, then the exit ticket,
+  await p.evaluate(() => { location.hash = 'sheet'; }); await p.reload(); await p.waitForFunction(() => [...document.querySelectorAll('.spage .plabel')].some(x => /Advanced Practice/.test(x.textContent)), null, { timeout: 40000 }).then(yes, () => no(l, 'no Advanced Practice pages in the PDF view'));
+  const v = await p.evaluate(() => ({ n: [...document.querySelectorAll('.spage .plabel')].filter(x => /Advanced Practice/.test(x.textContent)).length, q: new Set((AwsajPlayer.sheetMap || []).filter(m => /^mastery-/.test(m.q)).map(m => m.q)).size }));
+  v.n === M.types.length * 2 + 1 + (M.exit.length ? 1 : 0) && v.q === P.length ? yes() : no(l, 'PDF view: ' + JSON.stringify(v));
+  // there: the Advanced Practice part in the top bar opens on the first chart; Next goes through every chart and problem in order, then the skill page and its back (no exit ticket since 28 Dec),
   // each with its own teacher note; Show answer writes the answer in the problem
   const gaps = await p.evaluate(async M => {
     const sl = ms => new Promise(r => setTimeout(r, ms)), q = () => (AwsajPlayer.nav.sheetQ() || {}).q, bad = [];
-    const part = [...document.querySelectorAll('#partbar .pb-name')].find(x => /Mastery|On my own/.test(x.textContent)); if (!part) return ['no Mastery part in the top bar'];
-    part.click(); await sl(500); let n = 0, k = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).length; const s1 = (M.skill || []).flatMap(t => t.own.map(() => 'mastery-' + (++k)));
-    const want = M.types.flatMap((t, i) => ['mchart-' + (i + 1)].concat(t.finish.concat(t.own).map(() => 'mastery-' + (++n)))).concat(s1, M.exit.map(() => 'mastery-' + (++n)));
+    const part = [...document.querySelectorAll('#partbar .pb-name')].find(x => /Advanced Practice/.test(x.textContent)); if (!part) return ['no Advanced Practice part in the top bar'];
+    part.click(); await sl(500); let n = 0, x = [].concat(...M.types.map(t => t.finish.concat(t.own))).length, k = x + M.exit.length; const s1 = (M.skill || []).flatMap(t => t.own.map(() => 'mastery-' + (++k))).concat(M.exit.map(() => 'mastery-' + (++x)));      // the back of the skill page: its problems keep their old keys
+    const want = M.types.flatMap((t, i) => ['mchart-' + (i + 1)].concat(t.finish.concat(t.own).map(() => 'mastery-' + (++n)))).concat(s1);
     for (let i = 0; i < want.length; i++) {
       if (q() !== want[i]) { bad.push(`stop ${i + 1} is ${q()}, not ${want[i]}`); break; }
       if (!LESSON.guideProblems[want[i]]) bad.push(want[i] + ': no teacher note');
