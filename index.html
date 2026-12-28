@@ -1049,7 +1049,7 @@ function maCkBtn(key, items) {
 }
 const maStep = (num, kind, when, what, html) => '<div class="as-step as-' + kind + '"><div class="as-when"><span class="as-num">' + num + "</span>" + maEsc(when) + "</div>" +
   (what ? '<div class="as-what">' + maEsc(what) + "</div>" : "") + '<div class="as-btns">' + (html || '<span class="as-none">coming</span>') + "</div></div>";
-// a lesson row's buttons, in order. No Print button (Ana, 28 Dec): PDF, Slides, Group, HW, Extra Practice and Advanced Practice
+// a lesson row's buttons, in order. No Print button (28 Dec): PDF, Slides, Group, HW, Extra Practice and Advanced Practice
 // each ask Show or Print (home/grouppop.js), and Print opens the lesson's Print screen over this page. [key, label, icon, href(lesson), title, primary]
 const MA_ROW_BTNS = [
   ["sheet", "PDF", "play", cl => cl.path + "#sheet", "The student sheet, to show in the lesson or to print"],

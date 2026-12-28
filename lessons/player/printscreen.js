@@ -1,4 +1,4 @@
-/* The Print screen (Ana, 28 Dec 2026): one big screen in 3 steps, like the Number Fluency screen.
+/* The Print screen (28 Dec 2026): one big screen in 3 steps, like the Number Fluency screen.
      1 Choose      the parts of the lesson and its papers, one bold tile each; the part on screen is checked and marked
      2 See the pages   the real document, the same one that prints, with a small picture of every page
      3 Print       the answer key (after each part, or all at the end), the button, the settings

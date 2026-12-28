@@ -1,4 +1,4 @@
-// The Print screen (Ana, 28 Dec 2026; lessons/player/printscreen.js): one big screen in 3 steps, 1 Choose, 2 See the pages, 3 Print.
+// The Print screen (28 Dec 2026; lessons/player/printscreen.js): one big screen in 3 steps, 1 Choose, 2 See the pages, 3 Print.
 //   python3 -m http.server PORT   (from the repo root), then
 //   node lessons/_kit/handoff/team/tests/print_builder_test.js PORT [--shots DIR] [slug ...]
 // Default lessons: one PK, one G2, one G5, side by side. Per lesson: the part on screen is the one checked (highlight on), and

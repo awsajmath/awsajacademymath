@@ -1,4 +1,4 @@
-/* Show or Print (Ana, 28 Dec 2026: "when pressed have it come up as print/show"), and the Group button's 2 or 3 groups (Tim, 25 Dec).
+/* Show or Print (28 Dec 2026: "when pressed have it come up as print/show"), and the Group button's 2 or 3 groups (Tim, 25 Dec).
    A tap on a lesson button (PDF, Slides, Group, HW, Extra Practice, Advanced Practice, a support lesson, an MW4K sheet) opens this small
    pop-up under it. Show does what the button did. Print opens the lesson's Print screen over the page (home/printpop.js) with only
    that part checked. Group has both for 2 and for 3 groups. A button with a Print button of its own beside it opens right away.

@@ -1,4 +1,4 @@
-// Show or Print on the site (Ana, 28 Dec 2026; home/grouppop.js, home/printpop.js). A lesson row's buttons ask Show or Print; Print
+// Show or Print on the site (28 Dec 2026; home/grouppop.js, home/printpop.js). A lesson row's buttons ask Show or Print; Print
 // opens the lesson's Print screen over the page with only that part checked, and closing leaves the page where it was.
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/printpop_test.js PORT [--shots DIR]
 'use strict';
