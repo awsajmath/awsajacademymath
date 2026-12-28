@@ -240,7 +240,7 @@
    "Try 10 in the first box: 4,000 ÷ 10 = 400.",
    "The other side must be 400 too.",
    "40,000 ÷ 100 = 400.",
-   "So 4,000 ÷ 10 = 40,000 ÷ 100."
+   "So 4,000 ÷ 10 = 40,000 ÷ 100. Now find another way."
   ],
   "why": "40,000 is 10 times 4,000, so we divide by 10 times as much.",
   "say": [
@@ -360,7 +360,7 @@
    "The 3 must move 4 places right.",
    "÷ 10 moves it 1 place: 3,000.",
    "÷ 1,000 moves it 3 more places: 3.",
-   "So 30,000 ÷ 10 ÷ 1,000 = 3."
+   "So 30,000 ÷ 10 ÷ 1,000 = 3. Now find another way."
   ],
   "why": "1 place and 3 places make 4 places.",
   "say": [

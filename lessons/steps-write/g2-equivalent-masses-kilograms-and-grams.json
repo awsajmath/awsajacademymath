@@ -277,7 +277,7 @@
    "1 kg = 1,000 g. Start with 500 g.",
    "I need 500 g more with 4 weights.",
    "200 + 100 + 100 + 100 = 500.",
-   "So 500 + 200 + 100 + 100 + 100 = 1,000."
+   "So 500 + 200 + 100 + 100 + 100 = 1,000. Now find another way."
   ],
   "why": "The weights must add to 1,000 g.",
   "say": [
@@ -360,7 +360,7 @@
    "1 kg = 1,000 g.",
    "1,000 − 300 = 700.",
    "The 2 bags make 700 g: 200 + 500.",
-   "So 300 g + 200 g + 500 g = 1 kg."
+   "So 300 g + 200 g + 500 g = 1 kg. Now find another way."
   ],
   "why": "1,000 grams make 1 kilogram.",
   "say": [

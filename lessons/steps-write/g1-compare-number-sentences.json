@@ -245,7 +245,7 @@
    "Put 8 and 3 on the left: 11.",
    "Put 6 and 4 on the right: 10.",
    "11 is greater than 10.",
-   "So 8 + 3 > 6 + 4."
+   "So 8 + 3 > 6 + 4. Now find another way."
   ],
   "why": "> means the left side is greater.",
   "say": [

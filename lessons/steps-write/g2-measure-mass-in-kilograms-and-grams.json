@@ -400,7 +400,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many intervals make 300 g?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the masses that arrows A and B show.",
   "steps": [
    "1 interval is 100 g.",
    "Draw arrow A on the 2nd mark: 1 kg 200 g.",
@@ -472,7 +472,7 @@
    "1 kg is 1,000 g.",
    "Choose 5 intervals.",
    "1,000 ÷ 5 = 200.",
-   "So each interval is worth 200 g."
+   "So each interval is worth 200 g. Now find another way."
   ],
   "why": "All the intervals together make 1,000 g.",
   "say": [

@@ -484,302 +484,6 @@
 "why": "The first number tells how far across. The second number tells how far up."
 }
 },
-"82d869ea4846": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Classify two-dimensional figures in a hierarchy</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">Find the missing angle in the triangle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 260 170\" width=\"260\" height=\"170\"><polygon points=\"20,150 240,150 215.8,20.0\" fill=\"#fde7cf\" stroke=\"#222\" stroke-width=\"2.4\"></polygon><text x=\"54\" y=\"142\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\">35°</text><text x=\"206\" y=\"142\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\">80°</text><text x=\"201\" y=\"58\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"65\"><span class=\"jd\"><span class=\"kd ans\">65</span></span></span>°</div><div class=\"answer\" hidden=\"\">Answer: 65°</div></section>",
-"card": "<h4>Teaching point</h4><p>35 + 80 = 115. 180 − 115 = 65. The angle is 65°.</p><h4>How to do it</h4><ol><li>The 3 angles make 180°.</li><li>Add: 35 + 80 = 115.</li><li>Subtract: 180 − 115 = 65.</li></ol><h4>ELL access</h4><p>Students say: “The angles of a triangle / make *180°*. | 35 + 80 = 115. / 180 − 115 = [65].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut out a triangle. Tear off the 3 corners.</li><li>Put the 3 corners together. They make a straight line.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 180.</li><li>Draw parts for 35 and 80. Find the ? part.</li></ol><h5>Teacher words</h5><p>“Do not measure the picture. Use 180°.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 180, &quot;parts&quot;: [35, 80, &quot;?&quot;], &quot;answer&quot;: 65}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 180, &quot;parts&quot;: [35, 80, &quot;?&quot;], &quot;answer&quot;: 65}]\"></div>",
-"l": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-"q": "warm-2",
-"write": {
-"answer": "The missing angle is 65°.",
-"goal": "We find: the missing angle in the triangle.",
-"pic": {
-"make": [
-[
-"Cut out a triangle with angles 35° and 80°.",
-{
-"k": "shape",
-"shapes": [
-{
-"ang": [
-"35°",
-"80°",
-"?"
-],
-"p": [
-[
-0,
-0
-],
-[
-10,
-0
-],
-[
-8.9,
-6.23
-]
-]
-}
-]
-}
-],
-[
-"Tear off the 35° corner and the 80° corner. Put them on a straight line.",
-{
-"k": "angle",
-"parts": [
-[
-35,
-"35°"
-],
-[
-80,
-"80°"
-]
-],
-"turn": 180
-}
-],
-[
-"Put the last corner in the space. It fits. The 3 corners make a straight line.",
-{
-"k": "angle",
-"parts": [
-[
-35,
-"35°"
-],
-[
-80,
-"80°"
-],
-[
-65,
-"?"
-]
-],
-"turn": 180
-}
-]
-],
-"see": [
-[
-"Look at the triangle. We know 2 angles. The ? angle is missing.",
-{
-"k": "own",
-"marks": [
-[
-"ring",
-195.8,
-32,
-40,
-30
-]
-]
-}
-],
-[
-"The 3 angles make 180°. First put 35° and 80° together. 35 + 80 = ?",
-{
-"k": "own",
-"marks": [
-[
-"ring",
-50,
-120,
-38,
-30
-],
-[
-"ring",
-171,
-120,
-40,
-30
-]
-]
-}
-],
-[
-"35 + 80 = 115. The bar is 180. What is the ? part?",
-{
-"k": "bar",
-"rows": [
-{
-"parts": [
-[
-35,
-"35",
-"o"
-],
-[
-80,
-"80",
-"g"
-],
-[
-65,
-"?",
-"w",
-"d"
-]
-],
-"top": "180",
-"under": [
-[
-0,
-1,
-"115"
-]
-]
-}
-]
-}
-],
-[
-"Start at 180. Jump back 115. Where do you land?",
-{
-"at": [
-0,
-65,
-180
-],
-"jumps": [
-[
-2,
-1,
-"− 115",
-"b"
-]
-],
-"k": "open",
-"stops": [
-"0",
-"?",
-"180"
-]
-}
-]
-],
-"write": [
-{
-"k": "own",
-"marks": [
-[
-"ring",
-50,
-120,
-38,
-30
-],
-[
-"ring",
-171,
-120,
-40,
-30
-],
-[
-"ring",
-195.8,
-32,
-40,
-30
-]
-]
-},
-{
-"k": "own",
-"marks": [
-[
-"ring",
-50,
-120,
-38,
-30
-],
-[
-"ring",
-171,
-120,
-40,
-30
-]
-]
-},
-{
-"k": "bar",
-"rows": [
-{
-"parts": [
-[
-115,
-"115",
-"o"
-],
-[
-65,
-"65",
-"b"
-]
-],
-"top": "180"
-}
-]
-},
-{
-"k": "angle",
-"parts": [
-[
-35,
-"35°"
-],
-[
-80,
-"80°"
-],
-[
-65,
-"65°"
-]
-],
-"turn": 180
-},
-{
-"k": "angle",
-"parts": [
-[
-35,
-"35°"
-],
-[
-80,
-"80°"
-],
-[
-65,
-"65°"
-]
-],
-"turn": 180
-}
-]
-},
-"say": [
-"The 3 angles make 180°.",
-"35 + 80 = 115.",
-"The missing angle is 65°."
-],
-"steps": [
-"The 3 angles of a triangle make 180°.",
-"Add the angles we know: 35 + 80 = 115.",
-"Subtract from 180: 180 − 115 = 65.",
-"Check: 35 + 80 + 65 = 180.",
-"So the missing angle is 65°."
-],
-"why": "The 3 corners of a triangle fit on a straight line, and a straight line is 180°."
-}
-},
 "05ed7b0d4242": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Multiply decimals by integers</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Use the column method. Work out 6.3 × 6.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 246 154\" width=\"246\" height=\"154\"><rect x=\"8\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"8\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"8\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"54\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"100\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"146\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><rect x=\"192\" y=\"100\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"></rect><text x=\"215.0\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><circle cx=\"169.0\" cy=\"40.0\" r=\"4.5\" fill=\"#222\"></circle><text x=\"123.0\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"215.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6</text><text x=\"31.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><line x1=\"8\" y1=\"100\" x2=\"238\" y2=\"100\" stroke=\"#222\" stroke-width=\"3\"></line></svg></div><div class=\"frame\">6.3 × 6 = <span class=\"jbox\" data-an=\"37.8\"><span class=\"jd\"><span class=\"kd ans\">37.8</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 37.8</div></section>",
 "card": "<h4>Teaching point</h4><p>Column method, start with the tenths: 6.3 × 6 = 37.8.</p><h4>How to do it</h4><ol><li>1. Tenths: 3 × 6 = 18.</li><li>2. Ones: 6 × 6 + 1 = 37.</li><li>3. Put in the point: 37.8.</li></ol><h4>ELL access</h4><p>Students say: “The points are *in line*. / I exchange 10 for 1. | 6.3 × 6 = [37.8].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 6.3 with place value counters, 6 times.</li><li>18 tenths: exchange 10 for 1 one, 8 left.</li><li>37 ones. The answer is 37.8.</li></ol><h5>Visual</h5><ol><li>Use the column method on squared paper.</li><li>Draw an area model: 6 + 0.3 by 6. Add the parts.</li></ol><h5>Teacher words</h5><p>“Exchange 10 tenths for 1 one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;×&quot;, &quot;a&quot;: &quot;6.3&quot;, &quot;b&quot;: 6}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: &quot;6.3&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 6.3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 37.8}]\"></div>",
@@ -10882,60 +10586,6 @@
 "why": "The first number is across and the second is up. (4, 3) is a different point."
 }
 },
-"4ac29e740df9": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>The mean</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find the mean of 5, 9 and 7.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 214 368\" width=\"214\" height=\"368\"><rect x=\"16\" y=\"288\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"254\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"220\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"186\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"152\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"33.0\" y=\"360.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"90\" y=\"288\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"254\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"220\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"186\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"152\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"118\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"84\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"50\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"16\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"107.0\" y=\"360.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9</text><rect x=\"164\" y=\"288\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"254\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"220\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"186\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"152\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"118\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"84\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"181.0\" y=\"360.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"7\"><span class=\"jd\"><span class=\"kd ans\">7</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 7</div></section>",
-"card": "<h4>Teaching point</h4><p>5 + 9 + 7 = 21. 21 ÷ 3 = 7.</p><h4>How to do it</h4><ol><li>1. Add: 21.</li><li>2. Divide by 3: 7.</li></ol><h4>ELL access</h4><p>Students say: “I add *all the values*. / I divide by 3 numbers. | The total is [21]. / [21] ÷ 3 = [7].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build towers of 5, 9 and 7 cubes.</li><li>Move cubes until the 3 towers are the same height.</li><li>Each tower has 7 cubes.</li></ol><h5>Visual</h5><ol><li>Draw a bar for the total, 21.</li><li>Cut it into 3 equal parts.</li><li>Each part is 7.</li></ol><h5>Teacher words</h5><p>“Find the total first. Then share it equally.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [5, 9, 7]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Total&quot;, &quot;Mean&quot;], &quot;vals&quot;: [21, 7], &quot;step&quot;: 1, &quot;max&quot;: 21, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;Total&quot;, [[21, &quot;b&quot;, 1, &quot;21&quot;]]], [&quot;Mean&quot;, [[7, &quot;o&quot;, 2, &quot;7&quot;]]]], &quot;max&quot;: 21, &quot;say&quot;: [&quot;Find the mean of {5, 9 and 7}.&quot;, &quot;Add them all. The total is |21|.&quot;, &quot;Cut the total into 3 equal parts. 1 part is ~7~.&quot;, &quot;The mean is [7]. // 3 of these parts make 21. // *21 ÷ 3 = 7*.&quot;], &quot;eq&quot;: [&quot;Mean =&quot;, &quot;7&quot;], &quot;sq&quot;: 1}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Work&quot;], &quot;rows&quot;: [&quot;add&quot;, &quot;share&quot;], &quot;data&quot;: [[&quot;5 + 9 + 7 = 21&quot;], [&quot;21 ÷ 3 = 7&quot;]], &quot;corner&quot;: &quot;Step&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Step&quot;, &quot;Work&quot;], &quot;rows&quot;: [[&quot;add&quot;, &quot;5 + 9 + 7 = 21@1&quot;], [&quot;share&quot;, &quot;21 ÷ 3 = 7@2&quot;]], &quot;hl&quot;: [-1, 0, 1, -1], &quot;say&quot;: [&quot;Find the mean of {5, 9 and 7}.&quot;, &quot;Add them all: |21|.&quot;, &quot;Share into 3 equal parts: ~7~.&quot;, &quot;The mean is [7]. // 3 numbers, so divide by 3. // *Add, then divide*.&quot;], &quot;eq&quot;: [&quot;Mean =&quot;, &quot;7&quot;]}}]\"></div>",
-"l": "g5-the-mean",
-"q": "exit-0",
-"write": {
-"answer": "The mean is 7.",
-"goal": "We find: the mean of 5, 9 and 7.",
-"keep": [
-0,
-1,
-[
-{
-"k": "bar",
-"rows": [
-{
-"n": [
-3,
-7,
-"7",
-"b"
-],
-"top": "21"
-}
-]
-},
-{
-"k": "eq",
-"rows": [
-"21 ÷ 3 = [7]"
-]
-}
-],
-{
-"k": "eq",
-"rows": [
-"mean = [7]"
-]
-}
-],
-"say": [
-"The total is 21.",
-"21 ÷ 3 = 7.",
-"The mean is 7."
-],
-"steps": [
-"Add all the numbers: 5 + 9 + 7 = 21.",
-"There are 3 numbers. Share 21 equally into 3 parts.",
-"Divide the total by 3: 21 ÷ 3 = 7.",
-"So the mean is 7."
-],
-"why": "The mean is the size of each part when the total is shared equally."
-}
-},
 "4c270bde4719": {
 "ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Fractions as division</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Write each division as a fraction.</div><div class=\"frame\">3 ÷ 9 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span><br>6 ÷ 10 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3/9. 6/10.</div></section>",
 "card": "<h4>Teaching point</h4><p>The number we share is the numerator: 3 ÷ 9 = 3/9 and 6 ÷ 10 = 6/10.</p><h4>How to do it</h4><ol><li>1. The first number goes on top.</li><li>2. The second number goes on the bottom.</li></ol><h4>ELL access</h4><p>Students say: “The number shared / is the *numerator*. | 3 ÷ 9 = [3 ninths]. / 6 ÷ 10 = [6 tenths].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Take 3 paper circles. Share them into 9 equal shares: 3/9 each.</li><li>Take 6 paper circles. Share them into 10 equal shares: 6/10 each.</li></ol><h5>Visual</h5><ol><li>Draw 3 bars. Cut each bar into 9 parts. 1 share is 3 parts.</li><li>Draw 6 bars. Cut each bar into 10 parts. 1 share is 6 parts.</li></ol><h5>Teacher words</h5><p>“The numerator is shared. The denominator is how many shares.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 9], &quot;shade&quot;: {&quot;9&quot;: 3}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Top&quot;, &quot;Bottom&quot;], &quot;rows&quot;: [&quot;3 ÷ 9&quot;, &quot;6 ÷ 10&quot;], &quot;data&quot;: [[&quot;3&quot;, &quot;9&quot;], [&quot;6&quot;, &quot;10&quot;]], &quot;corner&quot;: &quot;Division&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Division&quot;, &quot;Top&quot;, &quot;Bottom&quot;], &quot;rows&quot;: [[&quot;3 ÷ 9&quot;, &quot;3@1&quot;, &quot;9@2&quot;], [&quot;6 ÷ 10&quot;, &quot;6@3&quot;, &quot;10@3&quot;]], &quot;hl&quot;: [0, 0, 0, 1, -1], &quot;say&quot;: [&quot;Which number is shared? That is the first number.&quot;, &quot;3 is shared. It goes on top: |3|.&quot;, &quot;9 is the number of shares. It goes on the bottom: ~9~.&quot;, &quot;6 ÷ 10: |6| on top, ~10~ on the bottom.&quot;, &quot;So we get [3/9 and 6/10]. // A division is the same as a fraction. // Shared on top, *shares on the bottom*.&quot;], &quot;eq&quot;: [&quot;3 ÷ 9 and 6 ÷ 10 =&quot;, &quot;3/9 and 6/10&quot;]}}]\"></div>",
@@ -15808,302 +15458,6 @@
 "So 1,000 times the size of 65 is 65,000. Circle c)."
 ],
 "why": "Each × 10 moves every digit 1 place left. × 1,000 moves them 3 places."
-}
-},
-"d8398cad76c0": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Classify two-dimensional figures in a hierarchy</small></div><b class=\"badge pb\">3</b><div class=\"prompt\">Find the missing angle in the triangle.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 260 170\" width=\"260\" height=\"170\"><polygon points=\"50,150 209.3,150 167.1,20\" fill=\"#fde7cf\" stroke=\"#222\" stroke-width=\"2.4\"></polygon><text x=\"75\" y=\"143\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\">48°</text><text x=\"197\" y=\"143\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" text-anchor=\"end\">72°</text><text x=\"160\" y=\"56\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#d12f2f\" text-anchor=\"middle\">?</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"60\"><span class=\"jd\"><span class=\"kd ans\">60</span></span></span>°</div><div class=\"answer\" hidden=\"\">Answer: 60°</div></section>",
-"card": "<h4>Teaching point</h4><p>48 + 72 = 120. 180 − 120 = 60. The angle is 60°.</p><h4>How to do it</h4><ol><li>The 3 angles make 180°.</li><li>Add: 48 + 72 = 120.</li><li>Subtract: 180 − 120 = 60.</li></ol><h4>ELL access</h4><p>Students say: “The angles of a triangle / make *180°*. | 48 + 72 = 120. / 180 − 120 = [60].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Cut out a triangle. Tear off the 3 corners.</li><li>Put the 3 corners together. They make a straight line.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 180.</li><li>Draw parts for 48 and 72. Find the ? part.</li></ol><h5>Teacher words</h5><p>“Do not measure the picture. Use 180°.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 180, &quot;parts&quot;: [48, 72, &quot;?&quot;], &quot;answer&quot;: 60}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 180, &quot;parts&quot;: [48, 72, &quot;?&quot;], &quot;answer&quot;: 60}]\"></div>",
-"l": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-"q": "warm-2",
-"write": {
-"answer": "The missing angle is 60°.",
-"goal": "We find: the missing angle in the triangle.",
-"pic": {
-"make": [
-[
-"Cut out a triangle with angles 48° and 72°.",
-{
-"k": "shape",
-"shapes": [
-{
-"ang": [
-"48°",
-"72°",
-"?"
-],
-"p": [
-[
-0,
-0
-],
-[
-10,
-0
-],
-[
-7.35,
-8.16
-]
-]
-}
-]
-}
-],
-[
-"Tear off the 48° corner and the 72° corner. Put them on a straight line.",
-{
-"k": "angle",
-"parts": [
-[
-48,
-"48°"
-],
-[
-72,
-"72°"
-]
-],
-"turn": 180
-}
-],
-[
-"Put the last corner in the space. It fits. The 3 corners make a straight line.",
-{
-"k": "angle",
-"parts": [
-[
-48,
-"48°"
-],
-[
-72,
-"72°"
-],
-[
-60,
-"?"
-]
-],
-"turn": 180
-}
-]
-],
-"see": [
-[
-"Look at the triangle. We know 2 angles. The ? angle is missing.",
-{
-"k": "own",
-"marks": [
-[
-"ring",
-161.7,
-32,
-40,
-30
-]
-]
-}
-],
-[
-"The 3 angles make 180°. First put 48° and 72° together. 48 + 72 = ?",
-{
-"k": "own",
-"marks": [
-[
-"ring",
-50,
-120,
-38,
-30
-],
-[
-"ring",
-171,
-120,
-40,
-30
-]
-]
-}
-],
-[
-"48 + 72 = 120. The bar is 180. What is the ? part?",
-{
-"k": "bar",
-"rows": [
-{
-"parts": [
-[
-48,
-"48",
-"o"
-],
-[
-72,
-"72",
-"g"
-],
-[
-60,
-"?",
-"w",
-"d"
-]
-],
-"top": "180",
-"under": [
-[
-0,
-1,
-"120"
-]
-]
-}
-]
-}
-],
-[
-"Start at 180. Jump back 120. Where do you land?",
-{
-"at": [
-0,
-60,
-180
-],
-"jumps": [
-[
-2,
-1,
-"− 120",
-"b"
-]
-],
-"k": "open",
-"stops": [
-"0",
-"?",
-"180"
-]
-}
-]
-],
-"write": [
-{
-"k": "own",
-"marks": [
-[
-"ring",
-50,
-120,
-38,
-30
-],
-[
-"ring",
-171,
-120,
-40,
-30
-],
-[
-"ring",
-161.7,
-32,
-40,
-30
-]
-]
-},
-{
-"k": "own",
-"marks": [
-[
-"ring",
-50,
-120,
-38,
-30
-],
-[
-"ring",
-171,
-120,
-40,
-30
-]
-]
-},
-{
-"k": "bar",
-"rows": [
-{
-"parts": [
-[
-120,
-"120",
-"o"
-],
-[
-60,
-"60",
-"b"
-]
-],
-"top": "180"
-}
-]
-},
-{
-"k": "angle",
-"parts": [
-[
-48,
-"48°"
-],
-[
-72,
-"72°"
-],
-[
-60,
-"60°"
-]
-],
-"turn": 180
-},
-{
-"k": "angle",
-"parts": [
-[
-48,
-"48°"
-],
-[
-72,
-"72°"
-],
-[
-60,
-"60°"
-]
-],
-"turn": 180
-}
-]
-},
-"say": [
-"The 3 angles make 180°.",
-"48 + 72 = 120.",
-"The missing angle is 60°."
-],
-"steps": [
-"The 3 angles of a triangle make 180°.",
-"Add the angles we know: 48 + 72 = 120.",
-"Subtract from 180: 180 − 120 = 60.",
-"Check: 48 + 72 + 60 = 180.",
-"So the missing angle is 60°."
-],
-"why": "The 3 corners of a triangle fit on a straight line, and a straight line is 180°."
 }
 },
 "5f032df51c92": {
@@ -24990,60 +24344,6 @@
 "So circle 2,700,001 and 3,000,000."
 ],
 "why": "On a number line, the greater number is always to the right."
-}
-},
-"7c648d8397d5": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>The mean</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Find the mean of 8, 3 and 7.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 214 334\" width=\"214\" height=\"334\"><rect x=\"16\" y=\"254\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"220\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"186\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"152\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"118\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"84\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"50\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"16\" y=\"16\" width=\"34\" height=\"34\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"33.0\" y=\"326.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"90\" y=\"254\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"220\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"90\" y=\"186\" width=\"34\" height=\"34\" fill=\"#f6a04d\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"107.0\" y=\"326.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><rect x=\"164\" y=\"254\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"220\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"186\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"152\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"118\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"84\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><rect x=\"164\" y=\"50\" width=\"34\" height=\"34\" fill=\"#8fd18a\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"></rect><text x=\"181.0\" y=\"326.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"6\"><span class=\"jd\"><span class=\"kd ans\">6</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 6</div></section>",
-"card": "<h4>Teaching point</h4><p>8 + 3 + 7 = 18. 18 ÷ 3 = 6.</p><h4>How to do it</h4><ol><li>1. Add: 18.</li><li>2. Divide by 3: 6.</li></ol><h4>ELL access</h4><p>Students say: “I add *all the values*. / I divide by 3 numbers. | The total is [18]. / [18] ÷ 3 = [6].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build towers of 8, 3 and 7 cubes.</li><li>Move cubes until the 3 towers are the same height.</li><li>Each tower has 6 cubes.</li></ol><h5>Visual</h5><ol><li>Draw a bar for the total, 18.</li><li>Cut it into 3 equal parts.</li><li>Each part is 6.</li></ol><h5>Teacher words</h5><p>“Find the total first. Then share it equally.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [8, 3, 7]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Total&quot;, &quot;Mean&quot;], &quot;vals&quot;: [18, 6], &quot;step&quot;: 1, &quot;max&quot;: 18, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;Total&quot;, [[18, &quot;b&quot;, 1, &quot;18&quot;]]], [&quot;Mean&quot;, [[6, &quot;o&quot;, 2, &quot;6&quot;]]]], &quot;max&quot;: 18, &quot;say&quot;: [&quot;Find the mean of {8, 3 and 7}.&quot;, &quot;Add them all. The total is |18|.&quot;, &quot;Cut the total into 3 equal parts. 1 part is ~6~.&quot;, &quot;The mean is [6]. // 3 of these parts make 18. // *18 ÷ 3 = 6*.&quot;], &quot;eq&quot;: [&quot;Mean =&quot;, &quot;6&quot;], &quot;sq&quot;: 1}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Work&quot;], &quot;rows&quot;: [&quot;add&quot;, &quot;share&quot;], &quot;data&quot;: [[&quot;8 + 3 + 7 = 18&quot;], [&quot;18 ÷ 3 = 6&quot;]], &quot;corner&quot;: &quot;Step&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Step&quot;, &quot;Work&quot;], &quot;rows&quot;: [[&quot;add&quot;, &quot;8 + 3 + 7 = 18@1&quot;], [&quot;share&quot;, &quot;18 ÷ 3 = 6@2&quot;]], &quot;hl&quot;: [-1, 0, 1, -1], &quot;say&quot;: [&quot;Find the mean of {8, 3 and 7}.&quot;, &quot;Add them all: |18|.&quot;, &quot;Share into 3 equal parts: ~6~.&quot;, &quot;The mean is [6]. // 3 numbers, so divide by 3. // *Add, then divide*.&quot;], &quot;eq&quot;: [&quot;Mean =&quot;, &quot;6&quot;]}}]\"></div>",
-"l": "g5-the-mean",
-"q": "exit-0",
-"write": {
-"answer": "The mean is 6.",
-"goal": "We find: the mean of 8, 3 and 7.",
-"keep": [
-0,
-1,
-[
-{
-"k": "bar",
-"rows": [
-{
-"n": [
-3,
-6,
-"6",
-"b"
-],
-"top": "18"
-}
-]
-},
-{
-"k": "eq",
-"rows": [
-"18 ÷ 3 = [6]"
-]
-}
-],
-{
-"k": "eq",
-"rows": [
-"mean = [6]"
-]
-}
-],
-"say": [
-"The total is 18.",
-"18 ÷ 3 = 6.",
-"The mean is 6."
-],
-"steps": [
-"Add all the numbers: 8 + 3 + 7 = 18.",
-"There are 3 numbers. Share 18 equally into 3 parts.",
-"Divide the total by 3: 18 ÷ 3 = 6.",
-"So the mean is 6."
-],
-"why": "The mean is the size of each part when the total is shared equally."
 }
 },
 "7df66b3fae86": {
@@ -61574,5 +60874,1564 @@ null,
 ],
 "why": "We share each place in turn. What is left becomes 10 times as many of the next place."
 }
+},
+"1cccf9914865": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Classify two-dimensional figures in a hierarchy</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">What do all rhombuses have?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 180 156\" width=\"180\" height=\"156\"><polygon points=\"90.0,20.0 160.0,78.0 90.0,136.0 20.0,78.0\" fill=\"#cfe3f5\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg></div><div class=\"frame\"><span class=\"spick\">4 equal sides</span>  <span class=\"spick\">4 right angles</span></div><div class=\"answer\" hidden=\"\">Answer: 4 equal sides</div></section>",
+"l": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+"q": "youdo-10",
+"write": {
+"goal": "We find: the property that all rhombuses have.",
+"steps": [
+"4 equal sides: every rhombus has them. Yes.",
+"4 right angles: a slanted rhombus has none. No.",
+"So choose 4 equal sides."
+],
+"why": "Every rhombus has 4 equal sides, but not all have right angles.",
+"say": [
+"All 4 sides are equal.",
+"I choose 4 equal sides."
+],
+"answer": "All rhombuses have 4 equal sides.",
+"pic": {
+"first": true,
+"make": [
+[
+"Take 4 strips of the same length. Join the ends to make a rhombus.",
+{
+"k": "shape",
+"shapes": [
+{
+"p": [
+[
+2.2,
+0
+],
+[
+4.4,
+1.2
+],
+[
+2.2,
+2.4
+],
+[
+0,
+1.2
+]
+],
+"c": "b",
+"ticks": [
+1,
+1,
+1,
+1
+]
+}
+]
+}
+],
+[
+"Push the corners. You can make other rhombuses. Do the strips change length?",
+{
+"k": "shape",
+"shapes": [
+{
+"p": [
+[
+2.2,
+0
+],
+[
+4.4,
+1.2
+],
+[
+2.2,
+2.4
+],
+[
+0,
+1.2
+]
+],
+"c": "b",
+"ticks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"p": [
+[
+1.77,
+0
+],
+[
+3.54,
+1.77
+],
+[
+1.77,
+3.54
+],
+[
+0,
+1.77
+]
+],
+"c": "g",
+"ticks": [
+1,
+1,
+1,
+1
+],
+"right": [
+0,
+1,
+2,
+3
+]
+}
+]
+}
+],
+[
+"Fold a paper corner. This is a right angle. Try it in the corners of the slanted rhombus. Does it fit?",
+{
+"k": "shape",
+"shapes": [
+{
+"p": [
+[
+2.2,
+0
+],
+[
+4.4,
+1.2
+],
+[
+2.2,
+2.4
+],
+[
+0,
+1.2
+]
+],
+"c": "b",
+"ticks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"p": [
+[
+0,
+0
+],
+[
+2,
+0
+],
+[
+2,
+2
+],
+[
+0,
+2
+]
+],
+"c": "y",
+"right": [
+0
+],
+"t": "paper corner"
+}
+]
+}
+]
+],
+"see": [
+[
+"Look at the rhombus. Trace the 4 sides. Are they all the same length?",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M90 20 L160 78 L90 136 L20 78 Z",
+"b"
+]
+]
+}
+],
+[
+"Look at the 4 corners. Is each corner a right angle?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+74,
+8,
+32,
+30
+],
+[
+"ring",
+74,
+118,
+32,
+30
+],
+[
+"ring",
+8,
+63,
+32,
+30
+],
+[
+"ring",
+140,
+63,
+32,
+30
+]
+]
+}
+],
+[
+"So choose the property that every rhombus has.",
+{
+"k": "own",
+"marks": []
+}
+]
+],
+"write": [
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M90 20 L160 78 L90 136 L20 78 Z",
+"b"
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+74,
+8,
+32,
+30
+],
+[
+"ring",
+74,
+118,
+32,
+30
+],
+[
+"ring",
+8,
+63,
+32,
+30
+],
+[
+"ring",
+140,
+63,
+32,
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M90 20 L160 78 L90 136 L20 78 Z",
+"b"
+]
+]
+}
+]
+}
+},
+"card": "<h4>Teaching point</h4><p>Every rhombus has 4 equal sides. A slanted rhombus has no right angles.</p><h4>How to do it</h4><ol><li>Look at the 4 sides. They are equal.</li><li>Look at the 4 corners. They are not right angles.</li><li>Choose 4 equal sides.</li></ol><h4>ELL access</h4><p>Students say: “A *rhombus* has / 4 equal sides. | I choose / [4 equal sides].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Join 4 straws of the same length to make a rhombus.</li><li>Push the corners. The corners change. The sides stay equal.</li></ol><h5>Visual</h5><ol><li>Draw 3 different rhombuses. Measure the 4 sides of each one.</li></ol><h5>Teacher words</h5><p>“A property for ALL must be true for every one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Shape&quot;, &quot;cols&quot;: [&quot;4 equal sides&quot;, &quot;4 right angles&quot;], &quot;rows&quot;: [&quot;slanted rhombus&quot;, &quot;square&quot;], &quot;data&quot;: [[&quot;yes&quot;, &quot;no&quot;], [&quot;yes&quot;, &quot;yes&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Shape&quot;, &quot;4 equal sides&quot;, &quot;4 right angles&quot;], &quot;rows&quot;: [[&quot;slanted rhombus&quot;, &quot;yes@0&quot;, &quot;no@1&quot;], [&quot;square&quot;, &quot;yes@0&quot;, &quot;yes@1&quot;]], &quot;hl&quot;: [-1, -1, -1], &quot;say&quot;: [&quot;Look at 2 rhombuses. Both have {4 equal sides}.&quot;, &quot;The slanted rhombus has |no right angles|.&quot;, &quot;Choose [4 equal sides]. // It is true for every rhombus. // A *rhombus* has 4 equal sides.&quot;], &quot;eq&quot;: [&quot;All rhombuses have&quot;, &quot;4 equal sides&quot;], &quot;ans&quot;: &quot;4 equal sides&quot;}}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 7, &quot;shapes&quot;: [[[3, 0], [6, 2], [3, 4], [0, 2]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div>"
+},
+"41677d195d85": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Classify two-dimensional figures in a hierarchy</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">What do all rectangles have?</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 136\" width=\"210\" height=\"136\"><polygon points=\"20.0,20.0 190.0,20.0 190.0,116.0 20.0,116.0\" fill=\"#cfe3f5\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></svg></div><div class=\"frame\"><span class=\"spick\">4 equal sides</span>  <span class=\"spick\">4 right angles</span></div><div class=\"answer\" hidden=\"\">Answer: 4 right angles</div></section>",
+"l": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+"q": "youdo-10",
+"write": {
+"goal": "We find: the property that all rectangles have.",
+"steps": [
+"4 equal sides: this rectangle has long sides and short sides. No.",
+"4 right angles: every rectangle has them. Yes.",
+"So choose 4 right angles."
+],
+"why": "Every rectangle has 4 right angles, but not all have 4 equal sides.",
+"say": [
+"All 4 corners are right angles.",
+"I choose 4 right angles."
+],
+"answer": "All rectangles have 4 right angles.",
+"pic": {
+"first": true,
+"make": [
+[
+"Take 2 long strips and 2 short strips. Join them to make a rectangle.",
+{
+"k": "shape",
+"shapes": [
+{
+"p": [
+[
+0,
+0
+],
+[
+4.4,
+0
+],
+[
+4.4,
+2.4
+],
+[
+0,
+2.4
+]
+],
+"c": "b",
+"ticks": [
+1,
+2,
+1,
+2
+]
+}
+]
+}
+],
+[
+"Fold a paper corner. This is a right angle. Try it in each corner of the rectangle. Does it fit?",
+{
+"k": "shape",
+"shapes": [
+{
+"p": [
+[
+0,
+0
+],
+[
+4.4,
+0
+],
+[
+4.4,
+2.4
+],
+[
+0,
+2.4
+]
+],
+"c": "b",
+"right": [
+0,
+1,
+2,
+3
+]
+},
+{
+"p": [
+[
+0,
+0
+],
+[
+2,
+0
+],
+[
+2,
+2
+],
+[
+0,
+2
+]
+],
+"c": "y",
+"right": [
+0
+],
+"t": "paper corner"
+}
+]
+}
+]
+],
+"see": [
+[
+"Look at the rectangle. Trace the 4 sides. Are they all the same length?",
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M20 20 L190 20 L190 116 L20 116 Z",
+"b"
+]
+]
+}
+],
+[
+"Look at the 4 corners. Is each corner a right angle?",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+6,
+6,
+30,
+30
+],
+[
+"ring",
+174,
+6,
+30,
+30
+],
+[
+"ring",
+6,
+100,
+30,
+30
+],
+[
+"ring",
+174,
+100,
+30,
+30
+]
+]
+}
+],
+[
+"So choose the property that every rectangle has.",
+{
+"k": "own",
+"marks": []
+}
+]
+],
+"write": [
+{
+"k": "own",
+"marks": [
+[
+"path",
+"M20 20 L190 20 L190 116 L20 116 Z",
+"b"
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+6,
+6,
+30,
+30
+],
+[
+"ring",
+174,
+6,
+30,
+30
+],
+[
+"ring",
+6,
+100,
+30,
+30
+],
+[
+"ring",
+174,
+100,
+30,
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"ring",
+6,
+6,
+30,
+30
+],
+[
+"ring",
+174,
+6,
+30,
+30
+],
+[
+"ring",
+6,
+100,
+30,
+30
+],
+[
+"ring",
+174,
+100,
+30,
+30
+]
+]
+}
+]
+}
+},
+"card": "<h4>Teaching point</h4><p>Every rectangle has 4 right angles. This one has 2 long sides and 2 short sides.</p><h4>How to do it</h4><ol><li>Look at the 4 sides. They are not all equal.</li><li>Look at the 4 corners. They are right angles.</li><li>Choose 4 right angles.</li></ol><h4>ELL access</h4><p>Students say: “A *rectangle* has / 4 right angles. | I choose / [4 right angles].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Fold a paper corner. It is a right angle.</li><li>Put it in each corner of the rectangle. It fits all 4.</li></ol><h5>Visual</h5><ol><li>Draw 3 different rectangles. Mark the 4 right angles on each one.</li></ol><h5>Teacher words</h5><p>“A property for ALL must be true for every one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Shape&quot;, &quot;cols&quot;: [&quot;4 equal sides&quot;, &quot;4 right angles&quot;], &quot;rows&quot;: [&quot;long rectangle&quot;, &quot;square&quot;], &quot;data&quot;: [[&quot;no&quot;, &quot;yes&quot;], [&quot;yes&quot;, &quot;yes&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Shape&quot;, &quot;4 equal sides&quot;, &quot;4 right angles&quot;], &quot;rows&quot;: [[&quot;long rectangle&quot;, &quot;no@0&quot;, &quot;yes@1&quot;], [&quot;square&quot;, &quot;yes@0&quot;, &quot;yes@1&quot;]], &quot;hl&quot;: [-1, -1, -1], &quot;say&quot;: [&quot;Look at 2 rectangles. The long rectangle has |2 long sides and 2 short sides|.&quot;, &quot;Both have {4 right angles}.&quot;, &quot;Choose [4 right angles]. // It is true for every rectangle. // A *rectangle* has 4 right angles.&quot;], &quot;eq&quot;: [&quot;All rectangles have&quot;, &quot;4 right angles&quot;], &quot;ans&quot;: &quot;4 right angles&quot;}}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 7, &quot;shapes&quot;: [[[1, 1], [6, 1], [6, 4], [1, 4]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div>"
+},
+"7634968912bf": {
+"ask": "<section data-sec=\"You Do\"><style>.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}</style><div class=\"bar\"><span>You Do</span><small>Fraction line plots</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">Find the total water in the <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>-liter cups.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 250\" width=\"392\" height=\"250\"><line x1=\"18\" y1=\"170\" x2=\"374\" y2=\"170\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"36.0\" y1=\"160\" x2=\"36.0\" y2=\"180\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"36.0\" y=\"211.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"116.0\" y1=\"163\" x2=\"116.0\" y2=\"177\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"116.0\" y=\"201.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"109.0\" y1=\"205.0\" x2=\"123.0\" y2=\"205.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"116.0\" y=\"220.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"196.0\" y1=\"163\" x2=\"196.0\" y2=\"177\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"196.0\" y=\"201.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"189.0\" y1=\"205.0\" x2=\"203.0\" y2=\"205.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"220.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"276.0\" y1=\"163\" x2=\"276.0\" y2=\"177\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"276.0\" y=\"201.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"269.0\" y1=\"205.0\" x2=\"283.0\" y2=\"205.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"276.0\" y=\"220.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"356.0\" y1=\"160\" x2=\"356.0\" y2=\"180\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"356.0\" y=\"211.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"116.0\" y=\"159.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"116.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"159.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"84.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"59.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"34.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"276.0\" y=\"159.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"276.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"276.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"356.0\" y=\"159.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196\" y=\"242\" font-family=\"Andika, sans-serif\" font-size=\"21\" text-anchor=\"middle\">Water in cups (liters)</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"3\"><span class=\"jd\"><span class=\"kd ans\">3</span></span></span> liters</div><div class=\"answer\" hidden=\"\">Answer: 3 liters</div></section>",
+"card": "<h4>Teaching point</h4><p>Each X is one cup of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> liter, so 6 cups are 6 × <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> = 6 halves = 3 liters.</p><h4>How to do it</h4><ol><li>Count the X's above <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>: 6.</li><li>Multiply: 6 × <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.</li><li>6 halves = 3 liters.</li></ol><h4>ELL access</h4><p>Students say: “Each X is *1 half* liter. / 2 halves make 1 whole. | 6 × 1 half = [6] halves. / 6 halves = [3] liters.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 6 half-liter cups together.</li><li>2 halves make 1 liter: 3 liters in all.</li></ol><h5>Visual</h5><ol><li>Shade 6 halves: 3 wholes.</li></ol><h5>Teacher words</h5><p>“Each cup is <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> liter, not 1 liter.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;lineplot&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 4, &quot;data&quot;: [&quot;1/4&quot;, &quot;1/4&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;3/4&quot;, &quot;3/4&quot;, &quot;3/4&quot;, 1], &quot;title&quot;: &quot;Water in cups (liters)&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 3, &quot;den&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;6/2&quot;, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;6/2&quot;}]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 6, &quot;label&quot;: &quot;6 halves&quot;}]\"></div>",
+"l": "g5-fraction-line-plots",
+"q": "youdo-4",
+"write": {
+"goal": "We find: the total water in the 1/2-liter cups.",
+"steps": [
+"There are 6 X's above 1/2. That is 6 cups of 1/2 liter.",
+"6 × 1/2 is 6 halves.",
+"2 halves make 1 liter. Make groups of 2 halves.",
+"So 6 × 1/2 = 6/2 = 3 liters."
+],
+"why": "Two halves make 1 whole, and 6 halves are 3 groups of 2 halves.",
+"say": [
+"6 cups of 1 half liter.",
+"6 halves in all.",
+"That is 3 liters of water."
+],
+"answer": "There are 3 liters in the 1/2-liter cups.",
+"pic": {
+"make": [
+[
+"Put 6 cups on the table. Each cup has 1/2 liter of water.",
+{
+"k": "grp",
+"n": 6,
+"each": 1,
+"as": "txt",
+"t": "1/2 L"
+}
+],
+[
+"Put 2 cups together. 1/2 liter and 1/2 liter make 1 liter.",
+{
+"+": 1,
+"ring": [
+0,
+1
+]
+}
+],
+[
+"Put 2 more cups together.",
+{
+"+": 1,
+"ring": [
+2,
+3
+]
+}
+],
+[
+"Now look at the last 2 cups. How many liters are there in all?",
+{
+"+": 1,
+"ring": [
+4,
+5
+]
+}
+]
+],
+"see": [
+[
+"Look at 1/2 on the line. Count the X's above it.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+],
+[
+"ring",
+178,
+184,
+36,
+40
+]
+]
+}
+],
+[
+"Each X is one cup of 1/2 liter. Jump 1/2 on a number line.",
+[
+{
+"k": "own",
+"h": 200,
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+]
+],
+"crop": [
+0,
+0,
+392,
+250
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 4,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.5,
+4.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+]
+]
+}
+]
+],
+[
+"Make one jump for each X. 2 jumps make 1 liter.",
+[
+{
+"k": "own",
+"h": 200,
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+]
+],
+"crop": [
+0,
+0,
+392,
+250
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 4,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.5,
+4.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+],
+[
+2.0,
+2.5,
+"1/2"
+],
+[
+2.5,
+3.0,
+"1/2"
+]
+],
+"ask": [
+3
+]
+}
+]
+],
+[
+"So write the number where the last jump lands.",
+[
+{
+"k": "own",
+"h": 200,
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+]
+],
+"crop": [
+0,
+0,
+392,
+250
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 4,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.5,
+4.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+],
+[
+2.0,
+2.5,
+"1/2"
+],
+[
+2.5,
+3.0,
+"1/2"
+]
+],
+"ask": [
+3
+]
+}
+]
+]
+],
+"write": [
+{
+"k": "own",
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+],
+[
+"ring",
+178,
+184,
+36,
+40
+]
+]
+},
+[
+{
+"k": "own",
+"h": 200,
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+]
+],
+"crop": [
+0,
+0,
+392,
+250
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 4,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.5,
+4.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+],
+[
+2.0,
+2.5,
+"1/2"
+],
+[
+2.5,
+3.0,
+"1/2"
+]
+],
+"ask": [
+3
+]
+}
+],
+[
+{
+"k": "own",
+"h": 200,
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+]
+],
+"crop": [
+0,
+0,
+392,
+250
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 4,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.5,
+4.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+],
+[
+2.0,
+2.5,
+"1/2"
+],
+[
+2.5,
+3.0,
+"1/2"
+]
+],
+"ask": [
+3
+]
+}
+],
+[
+{
+"k": "own",
+"h": 200,
+"marks": [
+[
+"ring",
+176,
+9,
+40,
+156
+]
+],
+"crop": [
+0,
+0,
+392,
+250
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 4,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.0,
+3.5,
+4.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+],
+[
+2.0,
+2.5,
+"1/2"
+],
+[
+2.5,
+3.0,
+"1/2"
+]
+],
+"pts": [
+[
+3,
+"3 liters",
+"b"
+]
+]
+}
+]
+]
+}
+}
+},
+"d3adeb9b1d20": {
+"ask": "<section data-sec=\"You Do\"><style>.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}</style><div class=\"bar\"><span>You Do</span><small>Fraction line plots</small></div><b class=\"badge pb\">4</b><div class=\"prompt\">Find the total milk in the <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>-liter bottles.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 225\" width=\"392\" height=\"225\"><line x1=\"18\" y1=\"145\" x2=\"374\" y2=\"145\" stroke=\"#222\" stroke-width=\"2.4\"/><line x1=\"36.0\" y1=\"135\" x2=\"36.0\" y2=\"155\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"36.0\" y=\"186.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"116.0\" y1=\"138\" x2=\"116.0\" y2=\"152\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"116.0\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"109.0\" y1=\"180.0\" x2=\"123.0\" y2=\"180.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"116.0\" y=\"195.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"196.0\" y1=\"138\" x2=\"196.0\" y2=\"152\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"196.0\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"189.0\" y1=\"180.0\" x2=\"203.0\" y2=\"180.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"195.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">2</text><line x1=\"276.0\" y1=\"138\" x2=\"276.0\" y2=\"152\" stroke=\"#222\" stroke-width=\"1.8\"/><text x=\"276.0\" y=\"176.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"269.0\" y1=\"180.0\" x2=\"283.0\" y2=\"180.0\" stroke=\"#222\" stroke-width=\"1.4\"/><text x=\"276.0\" y=\"195.0\" font-family=\"Andika, sans-serif\" font-size=\"19\" fill=\"#222\" text-anchor=\"middle\">4</text><line x1=\"356.0\" y1=\"135\" x2=\"356.0\" y2=\"155\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"356.0\" y=\"186.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"116.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"116.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"116.0\" y=\"84.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"84.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196.0\" y=\"59.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"276.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"356.0\" y=\"134.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"356.0\" y=\"109.0\" font-family=\"Andika, sans-serif\" font-size=\"25\" font-weight=\"700\" fill=\"#2a5db0\" text-anchor=\"middle\">X</text><text x=\"196\" y=\"217\" font-family=\"Andika, sans-serif\" font-size=\"21\" text-anchor=\"middle\">Milk in bottles (liters)</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"2\"><span class=\"jd\"><span class=\"kd ans\">2</span></span></span> liters</div><div class=\"answer\" hidden=\"\">Answer: 2 liters</div></section>",
+"card": "<h4>Teaching point</h4><p>Each X is one bottle of <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> liter, so 4 bottles are 4 × <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> = 4 halves = 2 liters.</p><h4>How to do it</h4><ol><li>Count the X's above <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>: 4.</li><li>Multiply: 4 × <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.</li><li>4 halves = 2 liters.</li></ol><h4>ELL access</h4><p>Students say: “Each X is *1 half* liter. / 2 halves make 1 whole. | 4 × 1 half = [4] halves. / 4 halves = [2] liters.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Put 4 half-liter bottles together.</li><li>2 halves make 1 liter: 2 liters in all.</li></ol><h5>Visual</h5><ol><li>Shade 4 halves: 2 wholes.</li></ol><h5>Teacher words</h5><p>“Each bottle is <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> liter, not 1 liter.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;lineplot&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 4, &quot;data&quot;: [&quot;1/4&quot;, &quot;1/4&quot;, &quot;1/4&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;1/2&quot;, &quot;3/4&quot;, 1, 1], &quot;title&quot;: &quot;Milk in bottles (liters)&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 2, &quot;den&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;4/2&quot;, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;4/2&quot;}]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 4, &quot;label&quot;: &quot;4 halves&quot;}]\"></div>",
+"l": "g5-fraction-line-plots",
+"q": "youdo-4",
+"write": {
+"goal": "We find: the total milk in the 1/2-liter bottles.",
+"steps": [
+"There are 4 X's above 1/2. That is 4 bottles of 1/2 liter.",
+"4 × 1/2 is 4 halves.",
+"2 halves make 1 liter. Make groups of 2 halves.",
+"So 4 × 1/2 = 4/2 = 2 liters."
+],
+"why": "Two halves make 1 whole, and 4 halves are 2 groups of 2 halves.",
+"say": [
+"4 bottles of 1 half liter.",
+"4 halves in all.",
+"That is 2 liters of milk."
+],
+"answer": "There are 2 liters in the 1/2-liter bottles.",
+"pic": {
+"make": [
+[
+"Put 4 bottles on the table. Each bottle has 1/2 liter of milk.",
+{
+"k": "grp",
+"n": 4,
+"each": 1,
+"as": "txt",
+"t": "1/2 L"
+}
+],
+[
+"Put 2 bottles together. 1/2 liter and 1/2 liter make 1 liter.",
+{
+"+": 1,
+"ring": [
+0,
+1
+]
+}
+],
+[
+"Now look at the other 2 bottles. How many liters are there in all?",
+{
+"+": 1,
+"ring": [
+2,
+3
+]
+}
+]
+],
+"see": [
+[
+"Look at 1/2 on the line. Count the X's above it.",
+{
+"k": "own",
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+],
+[
+"ring",
+178,
+159,
+36,
+40
+]
+]
+}
+],
+[
+"Each X is one bottle of 1/2 liter. Jump 1/2 on a number line.",
+[
+{
+"k": "own",
+"h": 170,
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+]
+],
+"crop": [
+0,
+28,
+392,
+197
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 3,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.5,
+3.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+]
+]
+}
+]
+],
+[
+"Make one jump for each X. 2 jumps make 1 liter.",
+[
+{
+"k": "own",
+"h": 170,
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+]
+],
+"crop": [
+0,
+28,
+392,
+197
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 3,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.5,
+3.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+]
+],
+"ask": [
+2
+]
+}
+]
+],
+[
+"So write the number where the last jump lands.",
+[
+{
+"k": "own",
+"h": 170,
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+]
+],
+"crop": [
+0,
+28,
+392,
+197
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 3,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.5,
+3.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+]
+],
+"ask": [
+2
+]
+}
+]
+]
+],
+"write": [
+{
+"k": "own",
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+],
+[
+"ring",
+178,
+159,
+36,
+40
+]
+]
+},
+[
+{
+"k": "own",
+"h": 170,
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+]
+],
+"crop": [
+0,
+28,
+392,
+197
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 3,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.5,
+3.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+]
+],
+"ask": [
+2
+]
+}
+],
+[
+{
+"k": "own",
+"h": 170,
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+]
+],
+"crop": [
+0,
+28,
+392,
+197
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 3,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.5,
+3.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+]
+],
+"ask": [
+2
+]
+}
+],
+[
+{
+"k": "own",
+"h": 170,
+"marks": [
+[
+"ring",
+176,
+34,
+40,
+106
+]
+],
+"crop": [
+0,
+28,
+392,
+197
+]
+},
+{
+"k": "line",
+"lo": 0,
+"hi": 3,
+"step": 0.5,
+"fmt": "f2",
+"lab": [
+0.0,
+0.5,
+1.0,
+1.5,
+2.0,
+2.5,
+3.0
+],
+"jumps": [
+[
+0.0,
+0.5,
+"1/2"
+],
+[
+0.5,
+1.0,
+"1/2"
+],
+[
+1.0,
+1.5,
+"1/2"
+],
+[
+1.5,
+2.0,
+"1/2"
+]
+],
+"pts": [
+[
+2,
+"2 liters",
+"b"
+]
+]
+}
+]
+]
+}
+}
+},
+"3d5d33bddf82": {
+"l": "g5-consolidation-of-arithmetic",
+"q": "youdo-5"
 }
 }

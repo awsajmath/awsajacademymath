@@ -33,7 +33,7 @@
   "answer": "40 + 30 = 70."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 amounts of water between 40 mL and 60 mL.",
   "steps": [
    "Find 40 and 60 on the beaker.",
    "The mark in the middle is 50.",
@@ -268,6 +268,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"a": [0, 0, 0], "lab": "40"}], ["b10", 0, 0, 0, {"a": [0, 0, 5], "lab": "5"}], {"gap": 80}]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 5]}], ["eq", "40 + 5 = [?]", 38]]}, {"k": "gk", "p": [["nl", 38, 47, 1, {"j": [[40, 45, "+5", 0]], "m": {"40": "r", "45": "b"}, "l": 1}], ["eq", "40 + 5 = {b:45}", 38]]}]
  },
  "wedo-3": {
+  "asks": {"n": 4, "3": "How much do 3 spoons hold in all?"},
   "goal": "We find: how much 3 spoons hold.",
   "steps": [
    "1 spoon is 5 mL.",
@@ -505,7 +506,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "A is 20 mL. C is 80 mL. What can B be?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the amount of water in A, B and C.",
   "steps": [
    "A has the least. Pick 20 mL.",
    "C has the most. Pick 80 mL.",

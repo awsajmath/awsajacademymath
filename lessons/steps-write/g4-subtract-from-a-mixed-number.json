@@ -400,7 +400,7 @@
    "4 and 5 eighths − 3 = 1 and 5 eighths.",
    "Now take away 2 eighths.",
    "5 eighths − 2 eighths = 3 eighths.",
-   "So 1 and 3 eighths is left."
+   "So 1 and 3 eighths is left. Now find another way."
   ],
   "why": "We can subtract the whole and the fraction one at a time.",
   "say": [
@@ -418,7 +418,7 @@
    "Pick 1 half. It is 3 sixths.",
    "5 sixths − 3 sixths = 2 sixths.",
    "The 3 stays the same.",
-   "So 3 and 5 sixths − 1 half = 3 and 2 sixths."
+   "So 3 and 5 sixths − 1 half = 3 and 2 sixths. Now find another way."
   ],
   "why": "The fraction part is big enough, so the whole stays.",
   "say": [

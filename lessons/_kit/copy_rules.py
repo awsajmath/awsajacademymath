@@ -108,3 +108,39 @@ def same_picture(shapes_a, drawn_a, shapes_b, drawn_b, words_b):
     if numbers(drawn_a) - numbers(drawn_b) - numbers(words_b): return False
     a, b = collections.Counter(shapes_a), collections.Counter(shapes_b)
     return not a or not b or sum((a & b).values()) >= .5 * sum((a | b).values())
+
+
+# ---- one wrong number or word beside many right ones (27 Dec 2026, audit 3 D33): each rule names a number that stands nowhere else
+SWAPS = [set(x.split()) for x in ('left right', 'more fewer', 'more less', 'greater less', 'greater smaller', 'greatest smallest', 'greatest least', 'longer shorter', 'longest shortest', 'taller shorter', 'tallest shortest', 'heavier lighter', 'heaviest lightest',
+                                  'ones tens', 'tens hundreds', 'hundreds thousands', 'tenths hundredths', 'above below', 'before after', 'first last', 'add subtract', 'multiply divide', 'even odd', 'true false', 'equal unequal', 'full empty', 'row column', 'rows columns',
+                                  'area perimeter', 'most fewest', 'most least', 'inside outside', 'top bottom', 'numerator denominator', 'clockwise counterclockwise', 'vertical horizontal', 'parallel perpendicular', 'acute obtuse', 'biggest smallest', 'bigger smaller')]
+
+
+def swapped_word(a, b):
+    """("more", "fewer") when two texts are the same but for one word and its opposite."""
+    x, y = (re.findall(r'[a-z]+', re.sub(r'\d', ' ', t.lower())) for t in (a, b))
+    d = [(p, q) for p, q in zip(x, y) if p != q] if len(x) == len(y) else []
+    return d[0] if len(d) == 1 and set(d[0]) in SWAPS else None
+
+
+def other_numbers(a, drawn_a, b, drawn_b, answer):
+    """a paper asks the slide's question with another number: [its number, the slide's number], or None."""
+    if re.sub(r'\D', '', a) == re.sub(r'\D', '', b): return None
+    x, y = numbers(a) - numbers(b + ' ' + drawn_b + ' ' + answer), numbers(b) - numbers(a + ' ' + drawn_a)
+    m, n = (re.findall(r'\d+(?:[.,]\d+)*', t) for t in (a, b))
+    if m != n and len(m) == len(n) and KS.words(re.sub(r'\d', '', a)) == KS.words(re.sub(r'\d', '', b)): return [p for p, q in zip(m, n) if p != q], [q for p, q in zip(m, n) if p != q]      # word for word the same, one number is not
+    same = difflib.SequenceMatcher(None, re.sub(r'[\d\W_]+', '', a.lower()), re.sub(r'[\d\W_]+', '', b.lower()), autojunk=False).ratio()
+    return (sorted(x), sorted(y)) if x and y and same > .8 else None
+
+
+def other_picture(a, b):
+    """a number that stands in one copy's picture, where the other has another one: (its, the slide's), or None."""
+    if not a or not b: return None
+    x, y = (collections.Counter(re.findall(r'\d+(?:[.,]\d+)*', re.sub(r'(?<=\d) \. (?=\d)', '.', t))) for t in (a, b))
+    p, q = x - y, y - x
+    return (sorted(p), sorted(q)) if p and q and sum(p.values()) == sum(q.values()) <= 2 else None
+
+
+def stray(copy, answer, known):
+    """the numbers of a copy's answer that stand nowhere else, one or more."""
+    return sorted(numbers(copy) - known)

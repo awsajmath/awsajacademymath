@@ -456,7 +456,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "How many more make 8?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 parts that make the whole 8.",
   "steps": [
    "The whole is 8.",
    "Draw 5 counters in one part.",
@@ -481,7 +481,7 @@
    "Try 3 and 4 for the parts.",
    "Count on 4 from 3: 4, 5, 6, 7.",
    "There is a card 7.",
-   "So 3 and 4 are the parts. 7 is the whole."
+   "So 3 and 4 are the parts. 7 is the whole. Now find another way."
   ],
   "why": "The whole is greater than each part here.",
   "say": [

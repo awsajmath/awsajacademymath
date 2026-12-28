@@ -380,7 +380,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "3": "What is the new pattern?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different patterns to color with the beads.",
   "steps": [
    "Color the 3 white beads blue.",
    "The pattern is red, blue, blue.",
@@ -398,7 +398,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "What do we do after red, blue, blue?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a pattern to color with 2 colors.",
   "steps": [
    "Pick red and blue.",
    "Color 1 square red. Color 2 squares blue.",

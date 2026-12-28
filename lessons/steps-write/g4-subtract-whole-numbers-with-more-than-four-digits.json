@@ -423,7 +423,7 @@
    "Pick ones digits that need an exchange: 1 and 9.",
    "Write 2 numbers that end in 1 and 9: 62,541 and 21,329.",
    "Exchange 1 ten: 11 − 9 = 2.",
-   "So 62,541 − 21,329 = 41,212."
+   "So 62,541 − 21,329 = 41,212. Now find another way."
   ],
   "why": "When there are not enough ones, we use 1 ten.",
   "say": [
@@ -558,7 +558,7 @@
    "Pick more than 30,000 people: 35,000.",
    "Take the people away from the seats.",
    "50,000 − 35,000 = 15,000.",
-   "So 15,000 seats are empty."
+   "So 15,000 seats are empty. Now find another way."
   ],
   "why": "The people and the empty seats make all the seats.",
   "say": [

@@ -305,6 +305,7 @@
     const pr = $('#apHdrPrint'); if (!tools || !pr) return;
     ['#apNF', '#apRes', '#apNp'].forEach(s => { const b = $(s); if (b && b.parentElement !== tools) tools.insertBefore(b, pr); });
     const nf = $('#apNF'), rs = $('#apRes'); if (nf && rs && nf.nextElementSibling !== rs) tools.insertBefore(nf, rs);
+    const hl = $('#apHl'); if (hl && pr.nextElementSibling !== hl) pr.after(hl);   // the highlight button stays beside Print (nav.js)
     // the Stations timer chip: at the right end of the lesson-parts row, before the lesson clock
     const st = $('#stChip'), row = $('#coachRow'), ck = $('#coachChip'), ft = $('#coachTopT');
     if (st && row && st.parentElement !== row) row.insertBefore(st, ck && ck.parentElement === row ? ck : ft);
@@ -312,9 +313,9 @@
   // the parts row: its pieces get tighter until they fit (Paper words, then the dots' gaps, then the Homework count)
   function fitRow() {
     const pb = $('#coachRow #partbar'); if (!pb) return;
-    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6', 'ly-t7', 'ly-t8', 'ly-t9');
+    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6', 'ly-t7', 'ly-t8', 'ly-t9', 'ly-t10');
     const over = () => { const t = pb.querySelector('.pb-track'); return t && t.scrollWidth > t.clientWidth + 1 || pb.scrollWidth > pb.clientWidth + 1; };
-    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6', 'ly-t7', 'ly-t8', 'ly-t9'].forEach(c => { if (over()) pb.classList.add(c); });
+    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6', 'ly-t7', 'ly-t8', 'ly-t9', 'ly-t10'].forEach(c => { if (over()) pb.classList.add(c); });
   }
 
   window.AwsajFitParts = fitRow;      // partbar.js: after it draws the parts again (the "slide 9 of 14" chip moves to another part)

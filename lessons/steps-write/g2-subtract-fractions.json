@@ -235,7 +235,7 @@
    "Start with 9 tenths. Take away 3 tenths: 6 tenths.",
    "2 tenths must be left.",
    "Take away 4 tenths more.",
-   "So 9 tenths − 3 tenths − 4 tenths = 2 tenths."
+   "So 9 tenths − 3 tenths − 4 tenths = 2 tenths. Now find another way."
   ],
   "why": "The parts are the same size, so only the numerators change.",
   "say": [
@@ -376,7 +376,7 @@
    "The answer has 3 ninths.",
    "Pick 7 ninths.",
    "7 − 4 = 3, so take away 4 ninths.",
-   "So 7 ninths − 4 ninths = 3 ninths."
+   "So 7 ninths − 4 ninths = 3 ninths. Now find another way."
   ],
   "why": "The parts are the same size, so we subtract the numerators.",
   "say": [

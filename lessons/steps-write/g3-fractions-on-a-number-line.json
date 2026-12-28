@@ -431,7 +431,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many intervals is A from 0?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the fraction that A shows on each line.",
   "steps": [
    "Split the first line into 4 equal intervals.",
    "Each interval is 1 fourth.",

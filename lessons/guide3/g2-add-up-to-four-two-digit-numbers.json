@@ -210,11 +210,11 @@
   },
   {
    "n": 24,
-   "say": "Add the tens, then the ones, to check Ray's sum.",
-   "ask": "Is Ray right?",
+   "say": "Add the tens, then the ones, to check Hamad's sum.",
+   "ask": "Is Hamad right?",
    "look_for": {
-    "right": "No. 75. Ray forgot the ten made by the ones",
-    "mistake": "Says yes: keeps only the 5 from 15 ones, like Ray."
+    "right": "No. 75. Hamad forgot the ten made by the ones",
+    "mistake": "Says yes: keeps only the 5 from 15 ones, like Hamad."
    }
   },
   {

@@ -374,7 +374,7 @@
    "Start at (2, 1). Go 4 squares right: (6, 1).",
    "Start at (2, 5). Go 4 squares right: (6, 5).",
    "Join the 4 vertices.",
-   "So the other vertices are (6, 1) and (6, 5)."
+   "So the other vertices are (6, 1) and (6, 5). Now find another way."
   ],
   "why": "Sides across from each other in a rectangle are equal.",
   "say": [

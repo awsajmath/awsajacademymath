@@ -424,7 +424,7 @@
    "Start at −2. Jump up 5. We are at 3.",
    "We want to end at 1.",
    "From 3 to 1 is 2 down.",
-   "So −2 + 5 − 2 = 1."
+   "So −2 + 5 − 2 = 1. Now find another way."
   ],
   "why": "Up 3 more than down moves us from −2 to 1.",
   "say": [
@@ -493,7 +493,7 @@
    "Pick a day: 7 °C.",
    "From 7 down to 0 is 7 degrees.",
    "12 − 7 = 5, so go 5 more below 0.",
-   "So the night is −5 °C."
+   "So the night is −5 °C. Now find another way."
   ],
   "why": "The distance passes 0, so we add 2 parts.",
   "say": [

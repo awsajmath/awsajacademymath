@@ -157,6 +157,7 @@
   }
  },
  "ido-0": {
+  "asks": {"n": 5, "2": "Which shape is the odd one out?"},
   "goal": "We find: the 2 groups and the rule.",
   "steps": [
    "A, B and C have a curved surface. Write A, B, C.",
@@ -596,7 +597,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Which shape is a different color?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different answers for the odd one out.",
   "steps": [
    "Look at the shapes. A and C are spheres.",
    "B is a cube. B can be the odd one out.",
@@ -664,6 +665,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which shapes have a curved surface?"},
   "goal": "We find: the 2 groups and the rule.",
   "steps": [
    "A and D have only flat faces. Write A, D.",
@@ -701,7 +703,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Is a ball flat or curved?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a thing from home that fits each hoop.",
   "steps": [
    "A box has only flat faces.",
    "Draw the box in the first hoop.",

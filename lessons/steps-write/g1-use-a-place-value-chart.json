@@ -738,7 +738,7 @@
  },
  "youdo-13": {
   "asks": {"n": 4, "3": "What number is 2 tens and 5 ones?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a number with more ones than tens.",
   "steps": [
    "Draw 2 rods in Tens.",
    "Draw more than 2 cubes in Ones: 5.",
@@ -757,12 +757,12 @@
  },
  "youdo-14": {
   "asks": {"n": 4, "3": "Put 5 in Tens and 3 in Ones. What number is it?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a number more than 50 to make with cards.",
   "steps": [
    "More than 50 needs 5 or more tens.",
    "Put 8 in Tens and 3 in Ones: 83.",
    "Put 5 in Tens and 8 in Ones: 58.",
-   "So 53 works too: 5 tens and 3 ones."
+   "So 53 works too: 5 tens and 3 ones. Now find another way."
   ],
   "why": "The Tens digit tells how many tens, so it matters most.",
   "say": [

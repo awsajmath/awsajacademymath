@@ -593,7 +593,7 @@
    "Choose scale factor 2.",
    "24 ÷ 2 = 12.",
    "12 ÷ 2 = 6.",
-   "So the original could be 12 cm by 6 cm."
+   "So the original could be 12 cm by 6 cm. Now find another way."
   ],
   "why": "Enlarging multiplies, so we divide to go back.",
   "say": [
@@ -605,12 +605,12 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["scale factor 2: ? cm by ? cm"]}]], "write": [{"k": "eq", "rows": ["scale factor 2: ? cm by ? cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by ? cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by 6 cm"]}, {"k": "eq", "rows": ["scale factor 2: 12 cm by 6 cm", "scale factor 3: 8 cm by 4 cm", "scale factor 4: 6 cm by 3 cm"]}]}
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 rectangles that could be the original.",
   "steps": [
    "Half of 36 is 18. The new length and width add to 18.",
    "Choose 12 and 6.",
    "12 ÷ 3 = 4 and 6 ÷ 3 = 2.",
-   "So the original is 4 cm by 2 cm."
+   "So the original is 4 cm by 2 cm. Now find another way."
   ],
   "why": "Every side is 3 times as long.",
   "say": [

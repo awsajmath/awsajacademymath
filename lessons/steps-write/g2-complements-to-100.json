@@ -484,7 +484,7 @@
    "Pick the ones: 5 + 5 = 10.",
    "10 ones make 1 ten.",
    "The tens must add to 9: 3 and 6.",
-   "So 35 + 65 = 100."
+   "So 35 + 65 = 100. Now find another way."
   ],
   "why": "The ones must make 0 or 10.",
   "say": [
@@ -501,7 +501,7 @@
    "The ones must make 10: 1 and 9.",
    "The tens must make 9: 2 and 7.",
    "Write 21 and 79.",
-   "So 21 + 79 = 100."
+   "So 21 + 79 = 100. Now find another way."
   ],
   "why": "9 tens and 10 ones make 100.",
   "say": [

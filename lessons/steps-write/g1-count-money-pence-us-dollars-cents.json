@@ -339,7 +339,7 @@
    "Pick the 25 dh coin.",
    "Count: 25, 50.",
    "That is 2 coins.",
-   "So 2 coins of 25 dh make 50 dh."
+   "So 2 coins of 25 dh make 50 dh. Now find another way."
   ],
   "why": "Coins worth less need more coins.",
   "say": [
@@ -461,7 +461,7 @@
    "Start with 50 dh.",
    "50 + 25 = 75.",
    "75 + 10 = 85.",
-   "So the coins make 85 dh. That is more than 60 dh."
+   "So the coins make 85 dh. That is more than 60 dh. Now find another way."
   ],
   "why": "Start with the coin worth the most and count on.",
   "say": [

@@ -12,12 +12,20 @@
 .asg-g label:has(:checked){border-color:#1A1614;background:#FFF4DC}.asg-g label:has(:checked)>i{background:#1A1614}.asg-g label:has(:checked)>i:after{content:"";width:8px;height:15px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:rotate(45deg) translate(-1px,-2px)}
 .asg-g span b,.asg-all b{display:block;font-size:17px;line-height:1.2}.asg small{display:block;font-size:14px;color:#3B322A}.asg-all{padding:10px 14px;border:2px solid #1A1614;border-radius:12px;background:#FFF4DC}
 .asg-go{display:block;border:0;border-radius:12px;color:#fff;padding:12px 14px;min-height:64px;text-align:center;font:inherit;text-decoration:none;cursor:pointer}.asg-go b{display:block;font-size:19px}.asg-go small{color:#fff}
-.asg-go.see{background:#1F4E8C}.asg-go.goo{background:#2E7D32}.asg-go.frm{background:#5B2A86;grid-column:1/-1}.asg-go:hover{filter:brightness(1.12)}.asg-go:disabled,.asg-go:not([href]):not(button){opacity:.45;cursor:default;filter:none}
+.asg-go.see{background:#1F4E8C}.asg-go.goo{background:#2E7D32}.asg-go.frm{background:#5B2A86}.asg-go.scr{background:#fff;color:#5B2A86;border:2px solid #5B2A86}.asg-go.scr small{color:#3B322A}.asg-go.scr:hover{background:#FFF4DC;filter:none}.asg-go:hover{filter:brightness(1.12)}.asg-go:disabled,.asg-go:not([href]):not(button){opacity:.45;cursor:default;filter:none}
 .asg-l{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:8px}.asg-l>*{min-height:44px;display:inline-flex;align-items:center;border:0;background:none;padding:0;font:600 16px Archivo,Arial,sans-serif;color:#1A1614;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.asg-l>:disabled,.asg-l>a:not([href]){opacity:.45;cursor:default}
 .asg :focus-visible,.asg label:has(:focus-visible){outline:3px solid #1565C0;outline-offset:2px}
 .asg-m>*{margin:8px 0 0}.asg-m p{font-size:17px}.asg-m ol{margin:8px 0;padding-left:26px;font-size:17px}.asg-m li{margin:5px 0}.asg-m .bad{color:#B3261E;font-weight:700}
 .asg-open{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;background:#1A1614;color:#FBF7EF;font-weight:700;font-size:17px;text-decoration:none}.asg-os{display:flex;flex-wrap:wrap;gap:8px}.asg-open.lt{background:#fff;color:#1A1614;border:2px solid #1A1614}.asg-u{width:100%;min-height:46px;border:1px solid #D6CDBD;border-radius:10px;padding:0 12px;font:inherit}
 .asg-m .asg-s3{margin:18px 0 10px}.asg-two{gap:8px 14px;align-items:start}.asg-two ol{font-size:16px}
+.asg-after{display:block;font-size:17px;margin:10px 0 0}
+/* Get scores (form-scores.js): the Forms to choose from, then the table on the whole panel */
+.asg-fl{display:grid;gap:8px}.asg-fl button{min-height:52px;padding:6px 14px;text-align:left;border:2px solid #D6CDBD;border-radius:12px;background:#fff;color:#1A1614;font:inherit;cursor:pointer}.asg-fl button:hover{border-color:#1A1614;background:#FFF4DC}.asg-fl b{display:block;font-size:17px;line-height:1.25}
+.asg-b.wide{width:min(1240px,100%)}.asg-c.scores>:not(.asg-m){display:none}.asg-c.scores .asg-m>*{margin:0 0 10px}.asg-m .asg-ru{font-size:15px;color:#3B322A}.asg-m .asg-no{font-size:16px}
+.asg-tb{overflow:auto;border:2px solid #1A1614;border-radius:12px;background:#fff}.sc{border-collapse:collapse;width:100%;font-size:15px;color:#1A1614}.sc th,.sc td{border:1px solid #D6CDBD;padding:6px 8px;text-align:center;white-space:nowrap}.sc thead th{background:#1A1614;color:#fff;font-weight:700;border-color:#1A1614}
+.sc tbody th{text-align:left;font-weight:700;background:#FBF7EF;position:sticky;left:0;white-space:normal;overflow-wrap:anywhere;min-width:120px}.sc small{display:block;font-size:14px;font-weight:400;color:#3B322A}.sc .tot{background:#FFF4DC;border-right:2px solid #1A1614}.sc.q td{font-weight:700;font-size:17px;min-width:36px}.sc.q .tot{font-size:15px}.sc i{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sc .lv{display:block;font-size:15px}.sc .at,.sc .y{color:#1E6B2E}.sc .ap{color:#8A5200}.sc .em,.sc .x{color:#B3261E}
+.asg-pr .sc{font-size:9pt}.asg-pr .sc small,.asg-pr .sc .lv{font-size:9pt}.asg-pr .sc th,.asg-pr .sc td{padding:3px 4px;white-space:normal}.asg-pr .sc tr{break-inside:avoid}.asg-pr .sc.q td{min-width:0;font-size:10pt}.asg-pr .sc tbody th{min-width:0;position:static}
 @media (max-width:560px){.asg-g{grid-template-columns:1fr}}
 /* Number Fluency (assign-nf.js): the choices as chips */
 .asg-cs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.asg-nf .asg-s:not(:first-child),.asg-nf+.asg-s{margin-top:16px}.asg-nf .asg-s{margin-bottom:8px}
@@ -31,3 +39,6 @@
 button.ab3-p.ab3-assign{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:52px;padding:5px 12px;background:#1F4E8C;color:#fff;border-left:2px solid #1A1614}
 button.ab3-p.ab3-assign:hover{filter:brightness(1.15)}button.ab3-p.ab3-assign:focus-visible{outline:3px solid #F6C96A;outline-offset:-5px}.pc button.ab3-p.ab3-assign{min-height:45px;padding:0 13px}
 .ab3-blk.ab3-4{grid-template-columns:repeat(4,130px)}@media (max-width:700px){.ab3-blk.ab3-4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Assign beside a minimal help paper and its key */
+.asg-mb{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 14px;border:2px solid #1F4E8C;border-radius:8px;background:#1F4E8C;color:#fff;font:700 15px/1 Archivo,"Helvetica Neue",Arial,sans-serif;cursor:pointer}.asg-mb:hover{filter:brightness(1.15)}.asg-mb:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
+.hm-amin .asg-mb{min-height:32px;padding:0 10px;font-size:14px}

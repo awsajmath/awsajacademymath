@@ -11,8 +11,8 @@
   "Teacher read aloud"
  ],
  "bands": {
-  "secure": 0.8,
-  "developing": 0.5
+  "target": 0.8,
+  "approaching": 0.6
  },
  "normalize": [
   "strip",

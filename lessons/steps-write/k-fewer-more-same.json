@@ -8723,6 +8723,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "How many extra cubes does Khalid have?"},
   "goal": "We decide: does Khalid have fewer or more?",
   "steps": [
    "Match each cube with a partner.",
@@ -23079,6 +23080,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "How many extra cubes does Jassim have?"},
   "goal": "We decide: does Jassim have fewer, more or the same?",
   "steps": [
    "Match each cube with a partner.",
@@ -26676,7 +26678,7 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "2": "Who has dots left over?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many dots to draw so Sara has fewer.",
   "steps": [
    "Draw 6 dots for Ali.",
    "Draw 3 dots for Sara.",

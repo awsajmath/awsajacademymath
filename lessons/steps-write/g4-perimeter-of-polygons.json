@@ -420,7 +420,7 @@
    "Find a number in the 4s and the 6s: 24.",
    "Square: 24 ÷ 4 = 6 cm.",
    "Hexagon: 24 ÷ 6 = 4 cm.",
-   "So the sides are 6 cm and 4 cm."
+   "So the sides are 6 cm and 4 cm. Now find another way."
   ],
   "why": "Perimeter is 1 side × the number of sides.",
   "say": [
@@ -438,7 +438,7 @@
    "The number of sides × 1 side = 30.",
    "5 × 6 = 30.",
    "A regular pentagon has 5 equal sides.",
-   "So it can have 5 sides of 6 cm."
+   "So it can have 5 sides of 6 cm. Now find another way."
   ],
   "why": "Equal sides mean we can multiply.",
   "say": [

@@ -221,6 +221,45 @@
      "b": 2
     }
    ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [], &quot;bills&quot;: [5]}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [], &quot;bills&quot;: [2]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 5, &quot;b&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare riyals and d",
+   "row": [
+    {
+     "k": "coins"
+    },
+    {
+     "k": "compare"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [], &quot;bills&quot;: [5]}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [], &quot;bills&quot;: [10]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 5, &quot;b&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the amount that",
+   "row": [
+    {
+     "k": "coins"
+    },
+    {
+     "k": "numbertrack"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 35, &quot;b&quot;: 53}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare dirhams.</p>",
+   "row": [
+    {
+     "k": "base10"
+    },
+    {
+     "k": "coins"
+    }
+   ]
   }
  ],
  "g1-interpret-pictograms-2-5-and-10": [
@@ -701,6 +740,58 @@
      }
     }
    ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;parallelogram&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Fatima is righ",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "grid"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;, &quot;circle&quot;, &quot;right triangle&quot;, &quot;square&quot;, &quot;isosceles triangle&quot;, {&quot;name&quot;: &quot;pentagon&quot;, &quot;rotate&quot;: 90}], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find shapes with a v",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;isosceles triangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a shape fro",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;pentagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a shape fro",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
   }
  ],
  "g1-make-the-same-amount-us-dollars-cents": [
@@ -775,6 +866,19 @@
        "False"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [], &quot;coins&quot;: [10, 10, 10, 10, 10, 10]}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [], &quot;coins&quot;: [50, 10]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 sets.</p><",
+   "row": [
+    {
+     "k": "coins"
+    },
+    {
+     "k": "barmodel"
     }
    ]
   }
@@ -1820,6 +1924,32 @@
      }
     }
    ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 3, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 2, &quot;show&quot;: &quot;?&quot;}]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the height of a",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "ruler"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 4, &quot;show&quot;: &quot;?&quot;}]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the height of a",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "ruler"
+    }
+   ]
   }
  ],
  "g1-quarter-past-and-quarter-to": [
@@ -2159,6 +2289,19 @@
      }
     }
    ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:50&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[60, 50, &quot;10 minutes to&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw the hands.</p><",
+   "row": [
+    {
+     "k": "clock"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
   }
  ],
  "g1-use-lines-of-symmetry-to-complete-shapes": [
@@ -2249,6 +2392,123 @@
      }
     }
    ]
+  },
+  {
+   "q": "pre-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we say if the line is v",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "grid"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Ebtisam's shap",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "paperfold"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw a line of symmetry on each shape.</p><h4>Teaching point",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a triangle.",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw a line of symmetry on 4 shapes.</p><h4>Teaching point</",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a house sha",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw a line of symmetry on each shape.</p><h4>Teaching point",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a trapezoid",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;parallelogram&quot;, &quot;pentagon&quot;, &quot;right triangle&quot;, &quot;circle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle the shapes th",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
   }
  ],
  "g2-add-and-subtract-capacity-and-volume": [
@@ -2277,6 +2537,58 @@
       ]
      ],
      "labels": "all"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we test Reem's answer.<",
+   "row": [
+    {
+     "k": "partwhole"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 700, &quot;max&quot;: 1000, &quot;step&quot;: 100, &quot;unit&quot;: &quot;ml&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we add milliliters.</p>",
+   "row": [
+    {
+     "k": "jug"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we subtract mixed units",
+   "row": [
+    {
+     "k": "partwhole"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find what is left in",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
     }
    ]
   }
@@ -2952,6 +3264,97 @@
      "v": "B, D, A, C"
     }
    ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 45, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name an acute angle.",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 70, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name an angle.</p><h",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 45, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 130, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw 2 angles.</p><h",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 150, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name an angle.</p><h",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 100, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 145, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the obtus",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 140, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name an obtuse angle",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we compare acute and ob",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "compare"
+    }
+   ]
   }
  ],
  "g2-compare-capacity-and-volume": [
@@ -2974,6 +3377,19 @@
       5
      ],
      "answer": 500
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 600, &quot;max&quot;: 1000, &quot;step&quot;: 100, &quot;unit&quot;: &quot;ml&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find capacity and vo",
+   "row": [
+    {
+     "k": "jug"
+    },
+    {
+     "k": "datatable"
     }
    ]
   }
@@ -3314,6 +3730,19 @@
      }
     }
    ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [250, 250, 250, 250], &quot;unit&quot;: &quot;mL&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a fourth (quart",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "doublenumberline"
+    }
+   ]
   }
  ],
  "g2-equivalent-masses-kilograms-and-grams": [
@@ -3377,6 +3806,71 @@
       "why": "50 more is 800. 200 more is 1,000.",
       "echo": "<b>750</b> and <b>250</b> make <b>1,000</b>."
      }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [250, 250, 250, 250], &quot;unit&quot;: &quot;g&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a fourth (quart",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "doublenumberline"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find the missing part.</p><h4>Teaching point</h4><p>400 + 60",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [200, 200, 200, 200, 200], &quot;unit&quot;: &quot;g&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a fifth of a ki",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "doublenumberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [250, 250, 250, 250], &quot;unit&quot;: &quot;g&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a fourth of a k",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "doublenumberline"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find half and a four",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
     }
    ]
   }
@@ -4599,6 +5093,32 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;dial&quot;, &quot;value&quot;: 3, &quot;max&quot;: 5, &quot;step&quot;: 1, &quot;minor&quot;: 10, &quot;unit&quot;: &quot;kg&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read whole kilograms",
+   "row": [
+    {
+     "k": "scale"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;dial&quot;, &quot;value&quot;: 2, &quot;max&quot;: 5, &quot;step&quot;: 1, &quot;minor&quot;: 10, &quot;unit&quot;: &quot;kg&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read whole kilograms",
+   "row": [
+    {
+     "k": "scale"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
   }
  ],
  "g2-measure-perimeter": [
@@ -5065,6 +5585,32 @@
        "B"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find the perimeter o",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we explain why an open ",
+   "row": [
+    {
+     "k": "walkedge"
+    },
+    {
+     "k": "shapes2d"
     }
    ]
   }
@@ -5799,6 +6345,45 @@
      "v": "Yes: greater, less"
     }
    ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 30, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 60, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw an angle.</p><h",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 100, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 170, &quot;hideDeg&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the angle",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
   }
  ],
  "g3-complete-a-symmetric-figure": [
@@ -6006,6 +6591,97 @@
      "k": "grid",
      "cols": 7,
      "rows": 6
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect vertices.</p",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the line is horizontal.",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;trapezoid&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect a trapezoid.",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Talal.</p><h4>",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 4}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect a rectangle.",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we reflect a triangle.<",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that appl",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
     }
    ]
   }
@@ -6669,6 +7345,54 @@
        ]
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;items&quot;: [[4, 1, &quot;triangle&quot;]], &quot;start&quot;: [0, 0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>We find the coordinates of the triangle",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 4, &quot;rows&quot;: 4, &quot;items&quot;: [[2, 0, &quot;triangle&quot;]], &quot;start&quot;: [0, 0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>We find a point on the x-axis.</p><h4>T",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;items&quot;: [[3, 5, &quot;circle&quot;]], &quot;start&quot;: [0, 0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Write the coordinates of the circle.</p",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
     }
    ]
   }
@@ -7373,6 +8097,214 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 4, &quot;A&quot;], [4, 4, &quot;B&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves one way",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[4, 4, &quot;B&quot;], [1, 2, &quot;C&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves 2 ways.",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 1, &quot;A&quot;], [5, 3, &quot;B&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem a shape moves.</p><h4>T",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[2, 1, &quot;P&quot;], [2, 5, &quot;Q&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Fatima is righ",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 5, &quot;D&quot;], [4, 2, &quot;E&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves 2 ways.",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 1, &quot;X&quot;], [5, 3, &quot;Y&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the descripti",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[2, 3, &quot;A&quot;], [6, 3, &quot;B&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves right.<",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[5, 5, &quot;C&quot;], [5, 2, &quot;D&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves down.</",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 1, &quot;E&quot;], [3, 4, &quot;F&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves 2 ways.",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[6, 5, &quot;G&quot;], [2, 3, &quot;H&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves left an",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 5, &quot;X&quot;], [6, 2, &quot;Y&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the descripti",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 7, &quot;points&quot;: [[2, 1, &quot;X&quot;], [4, 6, &quot;Y&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the point moves 2 ways.",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[5, 4, &quot;A&quot;], [1, 1, &quot;B&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem a rectangle moves.</p><",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
   }
  ],
  "g3-draw-2-d-shapes-on-a-grid": [
@@ -7523,6 +8455,19 @@
        "12:10"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 1, &quot;A&quot;], [4, 1, &quot;B&quot;], [1, 4, &quot;C&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read the vertices.</",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
     }
    ]
   }
@@ -8122,6 +9067,84 @@
      "lb": "Angle B is",
      "v": "acute. False",
      "why": "The angle is the turn, not the length of the lines."
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 40}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the angle is small.</p>",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 125}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the angle is wide.</p><",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 60}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 30}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Nasser is righ",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 70}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name an angle.</p><h",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 150}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name an angle.</p><h",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "turns"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 100}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 160}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all obtuse an",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "sorter"
     }
    ]
   }
@@ -9306,6 +10329,19 @@
        "c) km"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose a unit.</p><h4>Teaching point</h4><p>A football field",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "sorter"
     }
    ]
   }
@@ -10636,6 +11672,228 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 8, &quot;rows&quot;: 8, &quot;toPlot&quot;: [[3, 7, &quot;A&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>We plot (3, 7).</p><h4>Teaching point</",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 8, &quot;rows&quot;: 8, &quot;toPlot&quot;: [[0, 6, &quot;G&quot;], [7, 0, &quot;H&quot;], [5, 3, &quot;J&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot G, H and J.</p><h4>Teaching point<",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 8, &quot;rows&quot;: 8, &quot;toPlot&quot;: [[1, 8, &quot;D&quot;], [3, 6, &quot;E&quot;], [5, 4, &quot;F&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>We plot 3 points and join them.</p><h4>",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;toPlot&quot;: [[0, 5, &quot;G&quot;], [5, 0, &quot;H&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Lulwa is right",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;toPlot&quot;: [[3, 4, &quot;&quot;], [4, 3, &quot;&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>We plot (3, 4) and (4, 3).</p><h4>Teach",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;toPlot&quot;: [[4, 2, &quot;A&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot (4, 2). Label it A.</p><h4>Teachin",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;toPlot&quot;: [[3, 1, &quot;B&quot;], [1, 3, &quot;C&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot B and C.</p><h4>Teaching point</h4",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 8, &quot;rows&quot;: 8, &quot;toPlot&quot;: [[4, 4, &quot;D&quot;], [2, 3, &quot;E&quot;], [6, 5, &quot;F&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot D, E and F.</p><h4>Teaching point<",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 10, &quot;rows&quot;: 10, &quot;toPlot&quot;: [[0, 5, &quot;G&quot;], [9, 0, &quot;H&quot;], [7, 8, &quot;J&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot G, H and J.</p><h4>Teaching point<",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 8, &quot;rows&quot;: 8, &quot;toPlot&quot;: [[1, 3, &quot;X&quot;], [2, 5, &quot;Y&quot;], [3, 7, &quot;Z&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot X, Y and Z. Join them.</p><h4>Teac",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;items&quot;: [[3, 4, &quot;cross&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Find Tariq's mistake.</p><h4>Teaching p",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;toPlot&quot;: [[5, 2, &quot;P&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot (5, 2).</p><h4>Teaching point</h4>",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;toPlot&quot;: [[2, 5, &quot;A&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot (2, 5). Label it A.</p><h4>Teachin",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 6, &quot;rows&quot;: 6, &quot;toPlot&quot;: [[1, 4, &quot;B&quot;], [5, 3, &quot;C&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot B and C.</p><h4>Teaching point</h4",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-11",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;coords&quot;: true, &quot;cols&quot;: 8, &quot;rows&quot;: 8, &quot;toPlot&quot;: [[1, 1, &quot;X&quot;], [3, 2, &quot;Y&quot;], [5, 3, &quot;Z&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Plot X, Y and Z. Join them.</p><h4>Teac",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
   }
  ],
  "g3-translate-on-a-grid": [
@@ -11186,6 +12444,109 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 10, &quot;start&quot;: [6, 5], &quot;coords&quot;: true, &quot;mode&quot;: &quot;arrows&quot;, &quot;route&quot;: &quot;4 left, 4 down&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a move.</p>",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 7, &quot;points&quot;: [[1, 1], [4, 1], [4, 3], [1, 3]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we slide a shape.</p><h",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 10, &quot;start&quot;: [2, 4], &quot;coords&quot;: true, &quot;mode&quot;: &quot;arrows&quot;, &quot;route&quot;: &quot;2 right, 3 down&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Talal is right",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 5, &quot;points&quot;: [[1, 1], [3, 1], [1, 4]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we slide a triangle.</p",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 10, &quot;start&quot;: [1, 2], &quot;coords&quot;: true, &quot;mode&quot;: &quot;arrows&quot;, &quot;route&quot;: &quot;5 right, 3 up&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a move.</p>",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 10, &quot;start&quot;: [1, 2], &quot;coords&quot;: true, &quot;mode&quot;: &quot;arrows&quot;, &quot;route&quot;: &quot;5 right, 2 up&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the move has 2 parts.</",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 3], [3, 3], [3, 5], [1, 5]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we slide a square.</p><",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
   }
  ],
  "g3-understand-angles-as-turns": [
@@ -11278,114 +12639,14 @@
   },
   {
    "q": "youdo-6",
-   "pre": "",
-   "post": "<h4>Introduce</h4><p>In this problem we find a volume between 2 volumes.</p><h4>Teaching p",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 ways that wor",
    "row": [
     {
-     "k": "datatable",
-     "cols": [
-      "More than 12",
-      "Less than 18"
-     ],
-     "rows": [
-      "12",
-      "13",
-      "15",
-      "17",
-      "18"
-     ],
-     "data": [
-      [
-       "no",
-       "yes"
-      ],
-      [
-       "yes",
-       "yes"
-      ],
-      [
-       "yes",
-       "yes"
-      ],
-      [
-       "yes",
-       "yes"
-      ],
-      [
-       "yes",
-       "no"
-      ]
-     ],
-     "corner": "Volume",
-     "work": {
-      "do": "table",
-      "head": [
-       "Volume (cm³)",
-       "More than 12?",
-       "Less than 18?"
-      ],
-      "rows": [
-       [
-        "12",
-        "no@1",
-        "yes@1"
-       ],
-       [
-        "13",
-        "yes@2",
-        "yes@2"
-       ],
-       [
-        "15",
-        "yes@2",
-        "yes@2"
-       ],
-       [
-        "17",
-        "yes@2",
-        "yes@2"
-       ],
-       [
-        "18",
-        "yes@1",
-        "no@1"
-       ]
-      ],
-      "hl": [
-       -1,
-       [
-        0,
-        4
-       ],
-       [
-        1,
-        2,
-        3
-       ],
-       [
-        1,
-        2,
-        3
-       ]
-      ],
-      "say": [
-       "B is {12}. A is {18}. Tariq's volume is between them.",
-       "It cannot be 12. It cannot be 18. Those are |B and A|.",
-       "Try 13, 15 and 17. They are ~more than 12~ and ~less than 18~. So are 14 and 16.",
-       "It could be [13, 14, 15, 16 or 17 cm³]. // Between means not 12 and not 18. // *More* than 12, *less* than 18."
-      ],
-      "eq": [
-       "Tariq's shape:",
-       "13 to 17 cm³"
-      ]
-     }
+     "k": "datatable"
     },
     {
-     "k": "numberline",
-     "from": 12,
-     "to": 18,
-     "step": 1,
-     "labels": "all"
+     "k": "array"
     }
    ]
   }
@@ -14807,6 +16068,32 @@
      ]
     }
    ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we read a point.</p><h4>Teaching point</h4><p>★ Up from April, ",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "linegraph"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find the lowest poin",
+   "row": [
+    {
+     "k": "linegraph"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
   }
  ],
  "g4-read-and-plot-coordinates": [
@@ -16465,6 +17752,125 @@
        3
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>We read the coordinates of A.</p><h4>Te",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>We find (4, 9) and read the other point",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>We read points on a vertical line.</p><",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>We check Khawla's reading.</p><h4>Teach",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Plot D, E and F.</p><h4>Teaching point<",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Plot, join and find the next point.</p>",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Plot (0, 7).</p><h4>Teaching point</h4>",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Plot points where x and y are the same.",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
     }
    ]
   }
@@ -22316,6 +23722,102 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [1, 6], &quot;route&quot;: &quot;4 right, 2 down&quot;, &quot;showRoute&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a translati",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "geoboard"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [7, 4], &quot;route&quot;: &quot;3 left, 1 up&quot;, &quot;showRoute&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a translati",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "geoboard"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [6, 6], &quot;route&quot;: &quot;2 left, 3 down&quot;, &quot;showRoute&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a translati",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "geoboard"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [4, 3], &quot;route&quot;: &quot;3 left, 2 up&quot;, &quot;showRoute&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we go back.</p><h4>Teac",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "geoboard"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [7, 4], &quot;route&quot;: &quot;4 left, 2 up&quot;, &quot;showRoute&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a translati",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "geoboard"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [1, 6], &quot;route&quot;: &quot;3 right, 4 down&quot;, &quot;showRoute&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we describe a translati",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "geoboard"
+    }
+   ]
   }
  ],
  "g5-angles-in-a-triangle-missing-angles": [
@@ -24173,6 +25675,71 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;cube&quot;, &quot;show&quot;: [&quot;net&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Fatima.</p><h4",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;cuboid&quot;, &quot;show&quot;: [&quot;net&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count faces.</p><h4>",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "shapes2d"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;cube&quot;, &quot;show&quot;: [&quot;net&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count the faces.</p>",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "counters"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;square pyramid&quot;, &quot;show&quot;: [&quot;net&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Dhiyab.</p><h4",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "shapes2d"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cube&quot;, &quot;square pyramid&quot;, &quot;triangular prism&quot;], &quot;show&quot;: [&quot;faces2d&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we go from faces to the",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "shapes2d"
+    }
+   ]
   }
  ],
  "g5-pie-charts-with-percentages": [
@@ -24348,6 +25915,48 @@
      }
     }
    ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "doublenumberline"
+    },
+    {
+     "k": "partwhole"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 50%.</p><h4>Teaching point</h4><p>50% is half: 60 ÷ 2 =",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we explain Nasser's mis",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "decimalgrid"
+    }
+   ]
   }
  ],
  "g5-ratio-and-fractions": [
@@ -24394,6 +26003,19 @@
        "+8"
       ]
      ]
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we explain.</p><h4>Teac",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "fractioncircles"
     }
    ]
   }
@@ -25346,6 +26968,112 @@
        "(−2, 4)"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4], &quot;label&quot;: &quot;x: across 4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-1], &quot;label&quot;: &quot;y: up or down -1&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Lulwa is right",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4], &quot;label&quot;: &quot;x: across -4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;label&quot;: &quot;y: up or down 2&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem x is negative.</p><h4>T",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-1], &quot;label&quot;: &quot;x: across -1&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3], &quot;label&quot;: &quot;y: up or down 3&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a point.</p><h4",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;label&quot;: &quot;x: across 2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-5], &quot;label&quot;: &quot;y: up or down -5&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a point.</p><h4",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-5, 4], &quot;label&quot;: &quot;x: across -5, 4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, 4], &quot;label&quot;: &quot;y: up or down -2, 4&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read 2 points.</p><h",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "coordgrid"
     }
    ]
   }
@@ -26851,6 +28579,32 @@
      }
     }
    ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 ways that wor",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
   }
  ],
  "g5-scale-drawing": [
@@ -27040,6 +28794,32 @@
      }
     }
    ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we check Talal's answer",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we fix Nouf's mistake.<",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
   }
  ],
  "g5-solve-2-step-equations": [
@@ -27170,6 +28950,58 @@
        1
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 31, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, &quot;x&quot;, &quot;x&quot;, &quot;x&quot;, 1], &quot;answer&quot;: 6, &quot;fits&quot;: &quot;Solve 5x + 1 = 31.&quot;}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: &quot;?&quot;, &quot;rules&quot;: [&quot;× 5&quot;, &quot;+ 1&quot;], &quot;output&quot;: 31, &quot;answer&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the solution.",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "functionmachine"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 14, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, &quot;x&quot;, 2]}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: &quot;?&quot;, &quot;rules&quot;: [&quot;\\u00d7 3&quot;, &quot;+ 2&quot;], &quot;output&quot;: 14, &quot;answer&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we solve 3x + 2 = 14.</",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "functionmachine"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 4, &quot;rules&quot;: [&quot;\\u00d7 2&quot;, &quot;+ 1&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 9}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 4, &quot;rules&quot;: [&quot;\\u00d7 5&quot;, &quot;+ 4&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 24}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that are ",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 26, &quot;parts&quot;: [&quot;b&quot;, &quot;b&quot;, &quot;b&quot;, &quot;b&quot;, 2]}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: &quot;?&quot;, &quot;rules&quot;: [&quot;\\u00d7 4&quot;, &quot;+ 2&quot;], &quot;output&quot;: 26, &quot;answer&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we solve and check.</p>",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "functionmachine"
     }
    ]
   }
@@ -28219,6 +30051,99 @@
      }
     }
    ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 1, 4], &quot;label&quot;: &quot;x: \\u22124, 1, 4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3], &quot;label&quot;: &quot;y: 3&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we use a horizontal lin",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3], &quot;label&quot;: &quot;x: 3&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2], &quot;label&quot;: &quot;y: \\u22122&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem 2 lines cross.</p><h4>T",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;label&quot;: &quot;x: 2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 1, 4], &quot;label&quot;: &quot;y: \\u22123, 1, 4&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Reem is right ",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, 4], &quot;label&quot;: &quot;x: \\u22122, 4&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4, 3], &quot;label&quot;: &quot;y: \\u22124, 3&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 vertices.</p>",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3, 3], &quot;label&quot;: &quot;x: \\u22123, 3&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2], &quot;label&quot;: &quot;y: \\u22122&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we use a horizontal lin",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;label&quot;: &quot;x: 2&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-1], &quot;label&quot;: &quot;y: \\u22121&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem 2 lines cross.</p><h4>T",
+   "row": [
+    {
+     "k": "coordgrid"
+    },
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
   }
  ],
  "g5-square-and-cube-numbers": [
@@ -28294,6 +30219,19 @@
        "a) 1 and c) 27"
       ]
      }
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 1, &quot;w&quot;: 1, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cubes&quot;, &quot;layers&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle 1 answer.</p>",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "cube"
     }
    ]
   }
@@ -29334,6 +31272,19 @@
      }
     }
    ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we name the scale facto",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "grid"
+    }
+   ]
   }
  ],
  "g5-vertically-opposite-angles": [
@@ -29483,6 +31434,110 @@
      "words": "Circle *A only*."
     }
    ]
+  },
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 62}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the facing angl",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 35}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 180, &quot;split&quot;: 35}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Sara is right ",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 110}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 180, &quot;split&quot;: 110}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the facing angl",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 48}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 180, &quot;split&quot;: 48}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the facing angl",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 105}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 180, &quot;split&quot;: 105}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the facing angl",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 140}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 180, &quot;split&quot;: 140}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find an opposite ang",
+   "row": [
+    {
+     "k": "angle"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
   }
  ],
  "g4-translation-with-coordinates": [
@@ -29612,6 +31667,3313 @@
       "A translation is",
       "a slide"
      ]
+    }
+   ]
+  }
+ ],
+ "g1-choose-notes-and-coins": [
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 10], &quot;price&quot;: &quot;60 dh&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 25, 10], &quot;price&quot;: &quot;60 dh&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10], &quot;price&quot;: &quot;60 dh&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the sets.",
+   "row": [
+    {
+     "k": "coins"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 25], &quot;price&quot;: &quot;75 dh&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 25, 25], &quot;price&quot;: &quot;75 dh&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 10, 10], &quot;price&quot;: &quot;75 dh&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the sets.",
+   "row": [
+    {
+     "k": "coins"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-compare-volume-and-capacity": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ The glasses are the same size, so high",
+   "row": [
+    {
+     "k": "pour"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Capacity is how much something holds.<",
+   "row": [
+    {
+     "k": "pourfill"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g1-count-money-pounds-notes-and-coins-us-dollars-cents": [
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 5, 1, 1]}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [10, 1]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;A&quot;, &quot;value&quot;: 12}, {&quot;label&quot;: &quot;B&quot;, &quot;value&quot;: 11}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;riyals&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 sets.</p><",
+   "row": [
+    {
+     "k": "coins"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g1-describe-turns": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that work.</p><h4>Teaching point</h4><p>★★★ 2 ha",
+   "row": [
+    {
+     "k": "turns"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that work.</p><h4>Teaching point</h4><p>★★★ Cloc",
+   "row": [
+    {
+     "k": "turns"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-divide-by-10": [
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 50, &quot;each&quot;: 10, &quot;groups&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 50, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;10&quot;], [10, 20, &quot;10&quot;], [20, 30, &quot;10&quot;], [30, 40, &quot;10&quot;], [40, 50, &quot;10&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 50 ÷ 10 with te",
+   "row": [
+    {
+     "k": "base10"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g1-draw-pictograms-2-5-and-10": [
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pictogram&quot;, &quot;mode&quot;: &quot;picture&quot;, &quot;cats&quot;: [&quot;dog&quot;, &quot;cat&quot;, &quot;fish&quot;], &quot;vals&quot;: [4, 7, 2], &quot;key&quot;: 2, &quot;unit&quot;: &quot;pets&quot;, &quot;icon&quot;: &quot;circle&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 2, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 2, &quot;+2&quot;], [2, 4, &quot;+2&quot;], [4, 6, &quot;+2&quot;], [6, 7, &quot;+1&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the key is 2.</p><h4>Te",
+   "row": [
+    {
+     "k": "picturegraph"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-find-a-third": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 3, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 6, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 7, &quot;item&quot;: &quot;counters&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a table of ",
+   "row": [
+    {
+     "k": "fracamount"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  }
+ ],
+ "g1-find-the-whole": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 ways that wor",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-find-three-quarters": [
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "fracamount"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-four-operations-with-volume-and-capacity": [
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 5, &quot;total&quot;: 20, &quot;item&quot;: &quot;liters&quot;}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 2, &quot;total&quot;: 20, &quot;item&quot;: &quot;liters&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 5, &quot;marks&quot;: [20, 25]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that are ",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g1-introduction-to-parts-and-whole": [
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "cube"
+    },
+    {
+     "k": "partwhole"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "objects"
+    },
+    {
+     "k": "partwhole"
+    }
+   ]
+  }
+ ],
+ "g1-make-equal-groups": [
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [4, 4, 3]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 11}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Lulwa.</p><h4>",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "g1-measure-in-kilograms": [
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 1, &quot;b&quot;: 1000}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check Jassim.</p><h4",
+   "row": [
+    {
+     "k": "balance"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g1-multiplication-sentences": [
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 15}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 5, &quot;total&quot;: 15}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a multiplicatio",
+   "row": [
+    {
+     "k": "array"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 5, &quot;total&quot;: 10}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 2, &quot;total&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find multiplications",
+   "row": [
+    {
+     "k": "array"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  }
+ ],
+ "g1-non-unit-fractions": [
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find non-unit fracti",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find non-unit fracti",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g1-recognise-a-quarter": [
+  {
+   "q": "youdo-10",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "partition"
+    }
+   ]
+  }
+ ],
+ "g1-recognise-the-equivalence-of-a-half-and-two-quarters": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 4], &quot;marks&quot;: [&quot;1/2&quot;, &quot;2/4&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare <span class=",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 4}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 2}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 8}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find <span class=\"sf",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "fracamount"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 4], &quot;marks&quot;: [&quot;1/2&quot;, &quot;2/4&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we decide if Dana is ri",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the shapes that",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 2], &quot;marks&quot;: [&quot;2/4&quot;, &quot;1/2&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we decide if Lulwa is r",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 4], &quot;marks&quot;: [&quot;1/2&quot;, &quot;2/4&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write how many fourt",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  }
+ ],
+ "g1-recognise-three-quarters": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 4 ways that wor",
+   "row": [
+    {
+     "k": "cube"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "partition"
+    }
+   ]
+  }
+ ],
+ "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10": [
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we work out 36 − 8.</p>",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "base10"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we choose a method.</p>",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "base10"
+    }
+   ]
+  }
+ ],
+ "g1-subtract-from-a-10": [
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[50, 44, &quot;\\u22126&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we work out 50 − 6.</p>",
+   "row": [
+    {
+     "k": "tenframe"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g1-tell-time-to-the-hour": [
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;, &quot;digital&quot;: false, &quot;hands&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw o'clock.</p><h4",
+   "row": [
+    {
+     "k": "clock"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-the-10-times-table": [
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 0, &quot;each&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check 10 × 0.</p><h4",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g1-the-2-times-table": [
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 2, &quot;total&quot;: 12}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;labels&quot;: [0, 2, 4, 6, 8, 10, 12], &quot;jumps&quot;: [[0, 2, &quot;+2&quot;], [2, 4, &quot;+2&quot;], [4, 6, &quot;+2&quot;], [6, 8, &quot;+2&quot;], [8, 10, &quot;+2&quot;], [10, 12, &quot;+2&quot;]]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 2, &quot;hit&quot;: [6, 2]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 6 × 2.</p><h4>T",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g1-two-step-problems-us-dollars-cents": [
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 83, &quot;parts&quot;: [22, 37, &quot;?&quot;], &quot;unit&quot;: &quot;QR&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem 2 people take money.</p",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "column"
+    }
+   ]
+  }
+ ],
+ "g2-compare-and-order-non-unit-fractions": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 4}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: &quot;4/7&quot;, &quot;b&quot;: &quot;2/7&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 4 sevenths a",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractionlines"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 8]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we shade 3 fourths and ",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractionlines"
+    }
+   ]
+  }
+ ],
+ "g2-compare-and-order-unit-fractions": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [5, 6]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 1 sixth and ",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractionlines"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [3, 4]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 1 fourth and",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractionlines"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we shade 1 part of each",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractionlines"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 9]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 1 ninth and ",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractionlines"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 3, 4, 6, 10]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the fract",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g2-count-in-fractions-on-a-number-line": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 4, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [0.25, 0.5, 0.75]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count on in fourths.",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we decide true or false.</p><h4>Teaching point</h4><p>On a line in fourths, every jump is the same size: 1 fourth.</p><h4>H",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Count on in eighths.</p><h4>Teaching po",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we decide true or false.</p><h4>Teaching point</h4><p>On a line in sixths, every jump is the same size: 1 sixth.</p><h4>How",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 11, &quot;total&quot;: 22}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 11, &quot;total&quot;: 55}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 8, &quot;each&quot;: 11, &quot;total&quot;: 88}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the answe",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "base10"
+    }
+   ]
+  }
+ ],
+ "g2-divide-by-4": [
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we divide 44 both ways.",
+   "row": [
+    {
+     "k": "base10"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we halve twice.</p><h4>",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "functionmachine"
+    }
+   ]
+  }
+ ],
+ "g2-equivalent-fractions-as-bar-models": [
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0, &quot;bars&quot;: 1, &quot;labelParts&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Jassim is righ",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0, &quot;bars&quot;: 1, &quot;labelParts&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Shade the bottom bar to show <span clas",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Compare <span class=\"sfrac\"><span class",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractioncircles"
+    }
+   ]
+  }
+ ],
+ "g2-equivalent-fractions-on-a-number-line": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 4], &quot;marks&quot;: [&quot;1/2&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the fourth in l",
+   "row": [
+    {
+     "k": "fractionlines"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 8], &quot;marks&quot;: [&quot;1/4&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Jassim is righ",
+   "row": [
+    {
+     "k": "fractionlines"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Complete with the 4 number lines.</p><h",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "fractionlines"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 8], &quot;marks&quot;: [&quot;3/4&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Find the eighths in line with <span cla",
+   "row": [
+    {
+     "k": "fractionlines"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Say why the lines must be the same leng",
+   "row": [
+    {
+     "k": "fractionlines"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g2-fractions-on-a-number-line": [
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>Count the intervals.</p><h4>Teaching point</h4><p>4 equal parts, each 1 fourth.",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g2-hours-and-minutes-use-start-and-end-times": [
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;2:50&quot;, &quot;to&quot;: &quot;4:35&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find hours and minut",
+   "row": [
+    {
+     "k": "clock"
+    },
+    {
+     "k": "timeline"
+    }
+   ]
+  }
+ ],
+ "g2-measure-capacity-and-volume-in-litres-and-millilitres": [
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem the water is above 1 L.</p><h4>Teaching point</h4><p>1 mark of ",
+   "row": [
+    {
+     "k": "jug"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g2-measure-capacity-and-volume-in-millilitres": [
+  {
+   "q": "youdo-2",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find 1 interval.</p><h4>Teaching point</h4><p>5 equal parts ",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "jug"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the interval.",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "jug"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we read a 200 mL scale.",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "jug"
+    }
+   ]
+  }
+ ],
+ "g2-measure-mass-in-grams": [
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;dial&quot;, &quot;value&quot;: 650, &quot;max&quot;: 1000, &quot;step&quot;: 100, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;g&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [650]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read halfway.</p><h4",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "scale"
+    }
+   ]
+  }
+ ],
+ "g2-non-unit-fractions-of-a-set-of-objects": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 12, &quot;groups&quot;: 4, &quot;each&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 12, &quot;rows&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 fourths of 12",
+   "row": [
+    {
+     "k": "fracamount"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 8, &quot;groups&quot;: 4, &quot;each&quot;: 2}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 fourths of 8.",
+   "row": [
+    {
+     "k": "fracamount"
+    },
+    {
+     "k": "equalgroups"
+    }
+   ]
+  }
+ ],
+ "g2-partition-the-whole": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 8}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the fract",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g2-roman-numerals-to-12": [
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;3:00&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a Roman clock.<",
+   "row": [
+    {
+     "k": "clock"
+    },
+    {
+     "k": "roman"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12, &quot;hide&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write numbers in Rom",
+   "row": [
+    {
+     "k": "roman"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 12, &quot;hide&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read II, V and X.</p",
+   "row": [
+    {
+     "k": "roman"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;9:00&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read o’clock on a Ro",
+   "row": [
+    {
+     "k": "clock"
+    },
+    {
+     "k": "roman"
+    }
+   ]
+  }
+ ],
+ "g2-understand-the-denominators-of-unit-fractions": [
+  {
+   "q": "wedo-3",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we check Wafa's answer.",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we check Maryam's answe",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g2-understand-the-numerators-of-non-unit-fractions": [
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 4}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we sort unit and non-un",
+   "row": [
+    {
+     "k": "sorter"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 4}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Circle all the non-unit fractions.</p><",
+   "row": [
+    {
+     "k": "sorter"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g2-understand-the-whole": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 ways that wor",
+   "row": [
+    {
+     "k": "fractioncircles"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g2-unit-fractions-of-a-set-of-objects": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 24, &quot;groups&quot;: 3, &quot;each&quot;: 8}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 24, &quot;groups&quot;: 4, &quot;each&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 1 third and ",
+   "row": [
+    {
+     "k": "fracamount"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-compare-and-order-mixed-numbers": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 5, &quot;den&quot;: 5, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find a number betwee",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-convert-mixed-numbers-to-improper-fractions": [
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 12}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 4, &quot;den&quot;: 4, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write whole numbers ",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 4, &quot;den&quot;: 6, &quot;show&quot;: &quot;mixed&quot;}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 1, &quot;den&quot;: 3, &quot;show&quot;: &quot;mixed&quot;}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 3, &quot;num&quot;: 1, &quot;den&quot;: 5, &quot;show&quot;: &quot;mixed&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we decide if it is true",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 1, &quot;den&quot;: 4, &quot;show&quot;: &quot;mixed&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we use the stem for 2 a",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 2, &quot;num&quot;: 4, &quot;den&quot;: 5, &quot;show&quot;: &quot;mixed&quot;}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 2, &quot;den&quot;: 3, &quot;show&quot;: &quot;mixed&quot;}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 3, &quot;num&quot;: 2, &quot;den&quot;: 4, &quot;show&quot;: &quot;mixed&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we decide if it is true",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g3-count-beyond-1": [
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 2, &quot;den&quot;: 4, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [1.25, 1.5, 1.75]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count on past 1.</p>",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 2, &quot;den&quot;: 4, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count back in fourth",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  }
+ ],
+ "g3-divide-a-2-digit-number-by-a-1-digit-number-2": [
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 73, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 24, &quot;total&quot;: 73, &quot;remainder&quot;: 1}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;a&quot;: &quot;73&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we share 73 into 3 rows",
+   "row": [
+    {
+     "k": "base10"
+    },
+    {
+     "k": "pvchart"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 4, &quot;total&quot;: 11, &quot;remainder&quot;: 3}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the greatest re",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-divide-a-3-digit-number-by-a-1-digit-number": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 862, &quot;parts&quot;: [800, 60, 2]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 369, &quot;parts&quot;: [300, 60, 9]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 408, &quot;parts&quot;: [400, 8]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check 3 facts.</p><h",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "partwhole"
+    }
+   ]
+  }
+ ],
+ "g3-equivalent-lengths-kilometres-and-metres": [
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;km-m&quot;, &quot;rows&quot;: [1, 2, 3, 4]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Omar is right ",
+   "row": [
+    {
+     "k": "convert"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g3-estimate-answers": [
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000, &quot;to&quot;: 6000, &quot;step&quot;: 100, &quot;marks&quot;: [5000, 5845, 5900], &quot;labels&quot;: [5000, 5500, 6000]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 estimates.",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g3-estimate-on-a-number-line-to-10000": [
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: [0, 5000, 10000], &quot;marks&quot;: [1000, 7000, 9900]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we estimate A, B and C.",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10000, &quot;step&quot;: 1000, &quot;labels&quot;: [0, 5000, 10000], &quot;marks&quot;: [6000]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we estimate the arrow.<",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "zoomline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6000, &quot;to&quot;: 7000, &quot;step&quot;: 100, &quot;labels&quot;: [6000, 6500, 7000], &quot;marks&quot;: [6250, 6800]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we estimate on a 6,000 ",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-find-1-10-100-1000-more-or-less": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  }
+ ],
+ "g3-lines-of-symmetry": [
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;equilateral&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the lines.<",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;, &quot;trapezoid&quot;, &quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we draw lines.</p><h4>T",
+   "row": [
+    {
+     "k": "shapes2d"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we shade squares.</p><h",
+   "row": [
+    {
+     "k": "grid"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-number-line-to-10000": [
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2000, &quot;to&quot;: 3000, &quot;step&quot;: 200, &quot;labels&quot;: [2000, 2200, 3000]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we fill the boxes in 20",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2200, &quot;to&quot;: 2600, &quot;step&quot;: 100, &quot;labels&quot;: [2400]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the missing end",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-number-lines-with-mixed-numbers": [
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3, &quot;to&quot;: 5, &quot;den&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count on in fourths ",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6, &quot;to&quot;: 8, &quot;den&quot;: 4, &quot;marks&quot;: [&quot;6 2/4&quot;, &quot;7 2/4&quot;, &quot;7 3/4&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find which letter sh",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-order-numbers-to-10000": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 3150}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2400}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 3105}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order 3 numbers from",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2600}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2595}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2540}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order 3 numbers from",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 1230}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2130}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 3020}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order 3 numbers with",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 3525}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write missing digits",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 1025}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 1250}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 1520}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order masses from li",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g3-partition-a-mixed-number": [
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;3 1/4&quot;, &quot;parts&quot;: [3, &quot;1/4&quot;]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 13, &quot;bars&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we split 3 and 1 fourth",
+   "row": [
+    {
+     "k": "partwhole"
+    },
+    {
+     "k": "fractionbar"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 3, &quot;den&quot;: 4}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 19, &quot;bars&quot;: 5}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 16, &quot;bars&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem the missing part is a m",
+   "row": [
+    {
+     "k": "partwhole"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g3-represent-numbers-to-10000": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2053}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 5320}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make 4-digit numbers",
+   "row": [
+    {
+     "k": "numcards"
+    },
+    {
+     "k": "pvchart"
+    }
+   ]
+  }
+ ],
+ "g3-roman-numerals": [
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 1, 5, 10, 50, 100]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Amna is right ",
+   "row": [
+    {
+     "k": "roman"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g3-subtract-from-mixed-numbers": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 3, &quot;num&quot;: 3, &quot;den&quot;: 4}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 15, &quot;bars&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we take 2 wholes from 3",
+   "row": [
+    {
+     "k": "fractionbar"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g4-compare-and-order-negative-numbers": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -8, &quot;to&quot;: 2}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: -7, &quot;b&quot;: -4, &quot;towers&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 negative n",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order numbers.</p><h",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -8, &quot;to&quot;: 7}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order descending.</p",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -9, &quot;to&quot;: 5}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order ascending.</p>",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -7, &quot;to&quot;: 1, &quot;marks&quot;: [-6, -2]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: -6, &quot;b&quot;: -2, &quot;towers&quot;: false}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 negatives.",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -10, &quot;to&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order descending.</p",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -10, &quot;to&quot;: 4}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle 1 answer.</p>",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find numbers between",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  }
+ ],
+ "g4-cube-numbers": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 2, &quot;w&quot;: 2, &quot;h&quot;: 2, &quot;unit&quot;: &quot;cubes&quot;, &quot;layers&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we build cubes.</p><h4>",
+   "row": [
+    {
+     "k": "base10"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g4-find-the-difference": [
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Dana is right ",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count jumps.</p><h4>",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -12, &quot;to&quot;: -6, &quot;jumps&quot;: [[-11, -7, &quot;?&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count jumps below 0.",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -15, &quot;to&quot;: -7, &quot;jumps&quot;: [[-14, -8, &quot;?&quot;]]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the differenc",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  }
+ ],
+ "g4-multiply-a-3-digit-number-by-a-2-digit-number": [
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we use the column metho",
+   "row": [
+    {
+     "k": "column"
+    },
+    {
+     "k": "areamodel"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we multiply on grid paper.</p><h4>Teaching point</h4><p>214 + 4",
+   "row": [
+    {
+     "k": "column"
+    },
+    {
+     "k": "areamodel"
+    }
+   ]
+  }
+ ],
+ "g4-multiply-a-4-digit-number-by-a-2-digit-number": [
+  {
+   "q": "wedo-2",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we estimate.</p><h4>Teaching point</h4><p>4,958 is about 5,000.",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we multiply by 2 tens.<",
+   "row": [
+    {
+     "k": "pvchart"
+    },
+    {
+     "k": "column"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all products ",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find the mistake.</p",
+   "row": [
+    {
+     "k": "column"
+    },
+    {
+     "k": "pvchart"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we check Khadija's tens",
+   "row": [
+    {
+     "k": "column"
+    },
+    {
+     "k": "pvchart"
+    }
+   ]
+  }
+ ],
+ "g4-square-numbers": [
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 4, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the squar",
+   "row": [
+    {
+     "k": "array"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 10, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 9, &quot;showTotal&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check 3 facts.</p><h",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "array"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we test 30.</p><h4>Teac",
+   "row": [
+    {
+     "k": "array"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g4-thousandths-as-fractions": [
+  {
+   "q": "youdo-10",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 ways that wor",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g4-understand-negative-numbers": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a temperature b",
+   "row": [
+    {
+     "k": "thermometer"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 3, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we complete a number li",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "ido-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 4, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-2, -5]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 temperatur",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -10, &quot;to&quot;: 4, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-7]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Nasser is righ",
+   "row": [
+    {
+     "k": "thermometer"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -10, &quot;to&quot;: 5, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-1, 4, -8, 0]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the coldest.</p",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-4]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a temperature.<",
+   "row": [
+    {
+     "k": "thermometer"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 4, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3, -5, -1]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order temperatures.<",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -6, &quot;to&quot;: 6, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-5]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a temperature b",
+   "row": [
+    {
+     "k": "thermometer"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-3]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a number line.<",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -10, &quot;to&quot;: 0, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-10, -1]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we test Saad's idea.</p",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  }
+ ],
+ "g5-angles-in-a-triangle": [
+  {
+   "q": "wedo-3",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the triangle ",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we find x with a reason",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "column"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem one angle is a right angle.</p><h4>Teaching point</h4><p>90 + 3",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "column"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the sets.",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we check Amna.</p><h4>T",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "column"
+    }
+   ]
+  }
+ ],
+ "g5-angles-in-polygons": [
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;octagon&quot;]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 180, &quot;b&quot;: 5}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;x&quot;, &quot;a&quot;: 180, &quot;b&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Reem is right ",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g5-area-of-a-right-angled-triangle": [
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 8, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 12, &quot;showTotal&quot;: true}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that fit.",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "grid"
+    }
+   ]
+  }
+ ],
+ "g5-draw-pie-charts": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 360, &quot;parts&quot;: [100, 50, 30, 170, &quot;?&quot;], &quot;answer&quot;: 10}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain the mistake.",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "column"
+    }
+   ]
+  }
+ ],
+ "g5-form-equations": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 11, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, 3]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write an equation fr",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equationbalance"
+    }
+   ]
+  },
+  {
+   "q": "ido-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 21, &quot;parts&quot;: [&quot;a&quot;, &quot;a&quot;, &quot;a&quot;]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: &quot;a&quot;, &quot;total&quot;: 21}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write an equation fr",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equationbalance"
+    }
+   ]
+  },
+  {
+   "q": "wedo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 18, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, &quot;x&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>Talk first. Listen for: “Majid is right",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equationbalance"
+    }
+   ]
+  },
+  {
+   "q": "wedo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 20, &quot;parts&quot;: [&quot;y&quot;, &quot;y&quot;, 4]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a bar model.</p",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equationbalance"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [&quot;x&quot;, 3]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, &quot;x&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we test Dana's idea.</p",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [&quot;b&quot;, &quot;b&quot;, 9]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find the equation.</",
+   "row": [
+    {
+     "k": "sorter"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 12, &quot;parts&quot;: [&quot;c&quot;, &quot;c&quot;, &quot;c&quot;, &quot;c&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write an equation fr",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equationbalance"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 32, &quot;parts&quot;: [&quot;p&quot;, &quot;p&quot;, &quot;p&quot;, &quot;p&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we read a bar model.</p",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "equationbalance"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 15, &quot;parts&quot;: [&quot;a&quot;, &quot;a&quot;, &quot;a&quot;]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 20, &quot;parts&quot;: [&quot;b&quot;, 4]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the equat",
+   "row": [
+    {
+     "k": "sorter"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 30, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, 6]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we write 2 equations.</",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "partwhole"
+    }
+   ]
+  }
+ ],
+ "g5-form-expressions": [
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: &quot;x&quot;, &quot;rules&quot;: [&quot;\\u00d7 2&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;2x&quot;}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: &quot;x&quot;, &quot;rules&quot;: [&quot;+ 2&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;x + 2&quot;}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 2, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 2, &quot;color&quot;: &quot;red&quot;, &quot;size&quot;: &quot;small&quot;}]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare × 2 and + 2.",
+   "row": [
+    {
+     "k": "functionmachine"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;green&quot;}]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [&quot;n&quot;, 4], &quot;whole&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 2, &quot;each&quot;: &quot;n&quot;, &quot;total&quot;: &quot;?&quot;}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we turn words into expr",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g5-generate-two-sequences-using-two-different-rules": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 3 ways that wor",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  },
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "numberline"
+    }
+   ]
+  }
+ ],
+ "g5-introduction-to-the-ratio-symbol": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g5-negative-numbers": [
+  {
+   "q": "wedo-3",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -8, &quot;to&quot;: 4, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [-7, -4, -2, 0, 3], &quot;jumps&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we order numbers.</p><h",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-1",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [], &quot;jumps&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count across 0.</p><h4>Teaching point</h4><p>★ 3 − 5 = −2; −",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -10, &quot;to&quot;: 0, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [], &quot;jumps&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the warmer te",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -8, &quot;to&quot;: 8, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [], &quot;jumps&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we check 3 sentences.</",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: -5, &quot;to&quot;: 5, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [], &quot;jumps&quot;: []}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we count across 0.</p><h4>Teaching point</h4><p>★★ −1 − 3 = −4;",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "thermometer"
+    }
+   ]
+  }
+ ],
+ "g5-ratio-problems": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 2&quot;, &quot;inputs&quot;: [1, 4], &quot;outputs&quot;: [&quot;?&quot;, &quot;?&quot;]}, {&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 5&quot;, &quot;inputs&quot;: [1, 4], &quot;outputs&quot;: [&quot;?&quot;, &quot;?&quot;]}, {&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 10&quot;, &quot;inputs&quot;: [1, 4], &quot;outputs&quot;: [&quot;?&quot;, &quot;?&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all the same ",
+   "row": [
+    {
+     "k": "ruletable"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "g5-read-and-interpret-pie-charts": [
+  {
+   "q": "ido-0",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare sectors with",
+   "row": [
+    {
+     "k": "fractioncircles"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "wedo-2",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Children&quot;, &quot;Football&quot;], &quot;rows&quot;: [&quot;School A&quot;, &quot;School B&quot;], &quot;data&quot;: [[&quot;64&quot;, &quot;?&quot;], [&quot;96&quot;, &quot;?&quot;]], &quot;answers&quot;: [&quot;24&quot;, &quot;36&quot;]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 64, &quot;groups&quot;: 8, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 8}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 96, &quot;groups&quot;: 8, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 12}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we compare 2 charts.</p",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 40, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 10}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 80, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;, &quot;answer&quot;: 20}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain Mona's mista",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "g5-solve-problems-with-two-unknowns": [
+  {
+   "q": "wedo-2",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the value of y.</p><h4>Teaching point</h4><p>x is 3 parts, y is 1 part: 4 equal parts make 16. 16 ÷ 4 = 4.</p><h4",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-0",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we use a sum and a difference.</p><h4>Teaching point</h4><p>13 ",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "exit-1",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we use a sum and a multiple.</p><h4>Teaching point</h4><p>3 equ",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we choose the value of y.</p><h4>Teaching point</h4><p>x is 3 parts, y is 1 part: 4 equal parts make 48. 48 ÷ 4 = 12.</p><h",
+   "row": [
+    {
+     "k": "barmodel"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "",
+   "post": "<h4>Introduce</h4><p>In this problem we circle all that fit.",
+   "row": [
+    {
+     "k": "datatable"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words": [
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "numberline"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  }
+ ],
+ "k-compare-capacity": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "pourfill"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "k-compare-lengths-and-heights": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "cube"
+    },
+    {
+     "k": "position"
+    }
+   ]
+  }
+ ],
+ "k-compare-volume": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "pour"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "k-describe-position-above-and-below": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Above means higher up.</p><h4>How to d",
+   "row": [
+    {
+     "k": "placescene"
+    },
+    {
+     "k": "position"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Above means higher up in the tower.</p",
+   "row": [
+    {
+     "k": "cube"
+    },
+    {
+     "k": "datatable"
+    }
+   ]
+  }
+ ],
+ "k-full-and-empty": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "pour"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "pourfill"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "k-heavier-and-lighter": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "balance"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "balance"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "k-recognise-a-quarter-of-a-quantity": [
+  {
+   "q": "youdo-9",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "barmodel"
+    }
+   ]
+  },
+  {
+   "q": "youdo-10",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "equalgroups"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-compare-capacity": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ A bigger cup has more space inside.</p",
+   "row": [
+    {
+     "k": "objects"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ A bigger cup has more room inside.</p>",
+   "row": [
+    {
+     "k": "pourfill"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-compare-length": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "numrods",
+     "rods": [
+      7
+     ],
+     "trains": [
+      [
+       5,
+       2
+      ]
+     ]
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-compare-mass": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "balance"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "pk-compare-mass-spring": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "balance"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "pk-compare-size": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "objects"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "objects"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-copy-and-continue-simple-patterns": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "actionpattern"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "patternmaker"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-create-own-maps-and-plans-from-story-situations": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "sequencecards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "sequencecards"
+    }
+   ]
+  }
+ ],
+ "pk-describe-position": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "placescene"
+    },
+    {
+     "k": "position"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "placescene"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "pk-describe-positions": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Between means one thing on each side.<",
+   "row": [
+    {
+     "k": "position"
+    },
+    {
+     "k": "placescene"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Above means higher up.</p><h4>How to d",
+   "row": [
+    {
+     "k": "placescene"
+    },
+    {
+     "k": "position"
+    }
+   ]
+  }
+ ],
+ "pk-double-to-8-find-a-double": [
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "dotcards"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "dotcards"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-explore-length": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "numrods",
+     "rods": [
+      9
+     ],
+     "trains": [
+      [
+       2,
+       2,
+       2,
+       2,
+       1
+      ]
+     ]
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "pk-explore-mapping": [
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ A map shows how to go from place to pl",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "sequencecards"
+    }
+   ]
+  },
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Next to means at the side.</p><h4>How ",
+   "row": [
+    {
+     "k": "gridmap"
+    },
+    {
+     "k": "position"
+    }
+   ]
+  }
+ ],
+ "pk-find-a-balance": [
+  {
+   "q": "youdo-8",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find all the answers",
+   "row": [
+    {
+     "k": "cube"
+    },
+    {
+     "k": "balance"
+    }
+   ]
+  }
+ ],
+ "pk-give-instructions-to-build": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Place words tell a builder where to pu",
+   "row": [
+    {
+     "k": "placescene"
+    },
+    {
+     "k": "gridmap"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ There can be more than 1 place next to",
+   "row": [
+    {
+     "k": "placescene"
+    },
+    {
+     "k": "gridmap"
+    }
+   ]
+  }
+ ],
+ "pk-identify-a-set": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make our own.</p><h4",
+   "row": [
+    {
+     "k": "objects"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "objects"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-identify-more-complex-patterns": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "patternmaker"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we find 2 ways that wor",
+   "row": [
+    {
+     "k": "patternmaker"
+    },
+    {
+     "k": "numcards"
+    }
+   ]
+  }
+ ],
+ "pk-identify-units-of-repeating-patterns": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make our own.</p><h4",
+   "row": [
+    {
+     "k": "patternmaker"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "patternmaker"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-match-objects": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Things match when they are the same.</",
+   "row": [
+    {
+     "k": "matchline"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Balls match when the color is the same",
+   "row": [
+    {
+     "k": "objects"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  }
+ ],
+ "pk-match-pictures-and-objects": [
+  {
+   "q": "youdo-7",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer works.</p><h4>Teaching point</h4><p>★★★ A ",
+   "row": [
+    {
+     "k": "matchline"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  },
+  {
+   "q": "youdo-6",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer works.</p><h4>Teaching point</h4><p>★★★ Ca",
+   "row": [
+    {
+     "k": "matchline"
+    },
+    {
+     "k": "sorter"
+    }
+   ]
+  }
+ ],
+ "pk-patterns-in-the-environment": [
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works.",
+   "row": [
+    {
+     "k": "patternmaker"
+    },
+    {
+     "k": "cube"
+    }
+   ]
+  },
+  {
+   "q": "youdo-3",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem more than one answer wo",
+   "row": [
+    {
+     "k": "patternmaker"
+    },
+    {
+     "k": "grid"
+    }
+   ]
+  }
+ ],
+ "pk-sort-objects-to-a-type": [
+  {
+   "q": "youdo-5",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Things of one type go together.</p><h4>How to do it</h4><ol><li>Draw a green leaf and a red leaf.</li><li>In the next box, draw ",
+   "row": [
+    {
+     "k": "sorter"
+    },
+    {
+     "k": "countmat"
+    }
+   ]
+  },
+  {
+   "q": "youdo-4",
+   "pre": "<div class=\"gtools\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we make one that works. There is more than one way.</p><h4>Teaching point</h4><p>★★★ Things of one type go together.</p><h4>How to do it</h4><ol><li>Find a leaf. Color it.</li><li>Find 2 more leaves.</li><li>So th",
+   "row": [
+    {
+     "k": "countmat"
+    },
+    {
+     "k": "sorter"
     }
    ]
   }

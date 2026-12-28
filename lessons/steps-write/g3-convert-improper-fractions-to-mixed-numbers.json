@@ -501,12 +501,12 @@
   "note": "c) 1 3/8 = 11/8. This is less than 19/8. It has 1 whole, but 19/8 has 2 wholes."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different fractions that equal 3.",
   "steps": [
    "Pick a denominator: 4.",
    "1 whole is 4 fourths.",
    "3 wholes are 3 × 4 = 12 fourths.",
-   "So 12 fourths = 3."
+   "So 12 fourths = 3. Now find another way."
   ],
   "why": "12 ÷ 4 = 3 with nothing left over.",
   "say": [

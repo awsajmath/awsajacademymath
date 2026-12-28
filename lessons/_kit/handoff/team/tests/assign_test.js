@@ -22,7 +22,7 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     const cnt = await p.evaluate(() => [document.querySelectorAll('[data-assign-lesson]').length, document.querySelectorAll('.ll-g-practice .ll-b:first-child').length]); ok(cnt[0] > 5 && cnt[0] === cnt[1], 'every lesson row has Assign: ' + cnt);
     await p.evaluate(S => { const e = document.querySelector(`[data-assign-lesson*="${S}"]`); window.scrollBy(0, e.getBoundingClientRect().top - 140); }, S); await p.waitForTimeout(300);
     const row = await B.evaluate(e => { const g = e.parentElement, r = g.getBoundingClientRect(), x = e.getBoundingClientRect(); return { names: [...g.children].map(c => c.innerText.trim()), inside: x.right <= r.right + 1 && g.scrollWidth <= g.clientWidth + 1 }; });
-    ok(row.names.join() === 'Print,HW,Extra,Mastery,Assign' && row.inside, 'the row fits: ' + JSON.stringify(row)); await shot(p, 'row');
+    ok(row.names.join() === 'HW,Extra,Advanced,Assign' && row.inside, 'the row fits: ' + JSON.stringify(row)); await shot(p, 'row');
     await B.click(); await p.waitForSelector('.asg-g label'); await p.waitForTimeout(200);
     const P = await p.evaluate(() => ({ t: document.querySelector('#asgT').textContent, l: [...document.querySelectorAll('.asg-g label')].map(l => l.innerText.replace(/\n/g, ': ') + (l.querySelector('input').checked ? ' ✓' : '')), k: document.querySelector('.asg-k').textContent, g: document.querySelector('[data-go=google]').href, s: document.querySelector('[data-go=page]').href }));
     ok(P.t === 'Assign · Multiply fractions by integers' && P.l.length === 8 && P.k === '2 parts · 6 problems', 'panel: ' + JSON.stringify(P));

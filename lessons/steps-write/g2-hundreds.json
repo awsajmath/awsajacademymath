@@ -475,7 +475,7 @@
    "1 group of 100 is 10 tens.",
    "2 groups of 100 are 20 tens.",
    "Pick 3 tens left: 20 + 3 = 23.",
-   "So Amir could have 23 tens."
+   "So Amir could have 23 tens. Now find another way."
   ],
   "why": "10 tens make 1 hundred.",
   "say": [
@@ -530,7 +530,7 @@
    "500 is 5 hundreds.",
    "Exchange 1 hundred for 10 tens.",
    "Now there are 4 hundreds and 10 tens.",
-   "So 4 hundreds and 10 tens = 500."
+   "So 4 hundreds and 10 tens = 500. Now find another way."
   ],
   "why": "10 tens make 1 hundred.",
   "say": [

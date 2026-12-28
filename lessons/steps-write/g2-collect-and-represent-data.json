@@ -319,7 +319,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many tally marks to draw for each pet.",
   "steps": [
    "Dog gets the most votes. Draw 5 for Dog.",
    "10 − 5 = 5 votes are left.",
@@ -412,7 +412,7 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many pictures to draw for each color.",
   "steps": [
    "Green has 4 votes. Draw 4 circles.",
    "Pick a number for Blue: 2 circles.",

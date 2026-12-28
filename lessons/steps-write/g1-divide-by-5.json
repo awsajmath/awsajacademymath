@@ -354,7 +354,7 @@
    "Pick 15. It has 5 ones.",
    "Count in 5s: 5, 10, 15.",
    "That is 3 groups of 5.",
-   "So 15 ÷ 5 = 3."
+   "So 15 ÷ 5 = 3. Now find another way."
   ],
   "why": "Numbers with 5 ones are in the 5s count.",
   "say": [
@@ -371,7 +371,7 @@
    "Pick B: 20 ÷ 5 = 4.",
    "A has 1 more group: 5 groups.",
    "5 groups of 5 are 25.",
-   "So A is 25 ÷ 5 = 5."
+   "So A is 25 ÷ 5 = 5. Now find another way."
   ],
   "why": "1 more group is 5 more.",
   "say": [

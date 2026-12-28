@@ -247,7 +247,7 @@
    "Each interval is 1 tenth.",
    "Draw an arrow to 4.2.",
    "Count 3 intervals: 4.3, 4.4, 4.5.",
-   "So the arrows point to 4.2 and 4.5."
+   "So the arrows point to 4.2 and 4.5. Now find another way."
   ],
   "why": "3 intervals of 0.1 make 0.3.",
   "say": [
@@ -442,7 +442,7 @@
    "From 3 to 4 is 1, or 10 tenths.",
    "Pick 5 intervals.",
    "10 tenths ÷ 5 = 2 tenths.",
-   "So 5 intervals are 0.2 each."
+   "So 5 intervals are 0.2 each. Now find another way."
   ],
   "why": "All the intervals together make 1.",
   "say": [

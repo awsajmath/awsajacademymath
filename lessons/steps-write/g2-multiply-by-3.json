@@ -508,7 +508,7 @@
    "There are 9 groups of 3.",
    "Draw a line after 5 groups. 4 groups are left.",
    "5 × 3 = 15, and 4 × 3 = 12.",
-   "So 15 + 12 = 27."
+   "So 15 + 12 = 27. Now find another way."
   ],
   "why": "The 2 parts still have 9 groups of 3.",
   "say": [
@@ -639,7 +639,7 @@
    "Count in 3s: 3, 6, 9, 12.",
    "12 is more than 10 and less than 20.",
    "12 is 4 groups of 3.",
-   "So 4 × 3 = 12 works."
+   "So 4 × 3 = 12 works. Now find another way."
   ],
   "why": "Each new group adds 3 to the total.",
   "say": [

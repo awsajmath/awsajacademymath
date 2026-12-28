@@ -387,6 +387,7 @@
   }
  },
  "youdo-3": {
+  "asks": {"n": 3, "2": "How many ways are there to the house?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Start at the child. Go over the trees to the house.",
@@ -404,7 +405,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "What do I pass first, next, last?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 things to draw on the path for our story.",
   "steps": [
    "Draw a tree first.",
    "Draw a duck next.",

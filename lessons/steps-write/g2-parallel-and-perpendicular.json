@@ -317,7 +317,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "0": "How can we use 2 parallel lines to draw a shape?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes to draw with parallel sides.",
   "steps": [
    "Draw 2 parallel lines the same length. Join the ends. It is a rectangle.",
    "Draw a long line and a short line that are parallel.",
@@ -446,7 +446,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "What kind of angles are at the corners?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 parallel lines and 1 perpendicular line to draw.",
   "steps": [
    "Draw 2 lines that go across. Keep them the same distance apart.",
    "Draw 1 line straight up and down through both.",

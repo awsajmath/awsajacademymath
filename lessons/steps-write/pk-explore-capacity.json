@@ -377,7 +377,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Which are more: big or small stones?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how to fill a jar with big or small stones.",
   "steps": [
    "Draw big stones up to the top: 4.",
    "Draw small stones up to the top: 9.",
@@ -395,7 +395,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "How can a pitcher hold more?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many shells to draw in my pitcher.",
   "steps": [
    "Count the shells in this pitcher: 3.",
    "Draw a pitcher that is taller and wider.",

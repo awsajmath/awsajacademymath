@@ -168,6 +168,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many jumps is it from 3 to 8?"},
   "goal": "We find: how long the ribbon is in cm.",
   "steps": [
    "The ribbon starts at 3, not at 0.",
@@ -365,6 +366,7 @@
   "fill": ["9"]
  },
  "wedo-3": {
+  "asks": {"n": 3, "1": "Where does the line stop?"},
   "goal": "We draw: a line 7 cm long.",
   "steps": [
    "Start at 0.",
@@ -468,7 +470,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "Must line B stop before or after 7?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 lines to draw, with A longer than B.",
   "steps": [
    "Start line A at 0. Stop at 7.",
    "Start line B at 0. Stop before 7, at 4.",
@@ -487,12 +489,12 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Which number is the other end near?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 things that are shorter than 15 cm.",
   "steps": [
    "Find an eraser. Draw it.",
    "Put one end at 0.",
    "The other end is near 4.",
-   "So the eraser is about 4 cm long."
+   "So the eraser is about 4 cm long. Now find another way."
   ],
   "why": "A ruler tells how long in centimeters.",
   "say": [

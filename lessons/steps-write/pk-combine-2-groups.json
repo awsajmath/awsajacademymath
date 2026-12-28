@@ -502,7 +502,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "4 and how many more make 6?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many fish go in each bowl to make 6.",
   "steps": [
    "Draw 4 fish in Bowl 1.",
    "Count on to 6: 5, 6.",

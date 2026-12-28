@@ -512,7 +512,7 @@
  },
  "youdo-6": {
   "asks": {"n": 5, "3": "How many arrows does a line segment have?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a line, a ray and a line segment to draw.",
   "steps": [
    "Draw 3 points that are not in a row.",
    "Draw a line through A and B. It has 2 arrows.",
@@ -646,7 +646,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "What other ray can start at Q?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different rays on the same line.",
   "steps": [
    "Start at P. Go through Q. That is ray PQ.",
    "Start at Q. Go through R. That is ray QR.",

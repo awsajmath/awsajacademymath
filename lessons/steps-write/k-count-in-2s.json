@@ -409,7 +409,7 @@
  },
  "youdo-6": {
   "asks": {"n": 3, "1": "Count 4 groups in 2s. How many?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many there are in all.",
   "steps": [
    "Draw 4 groups of 2.",
    "Count in 2s: 2, 4, 6, 8.",
@@ -593,7 +593,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "What is 2 less than 10?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the numbers when we count back in 2s.",
   "steps": [
    "Write 10 in box 3.",
    "Count back 2 from 10: 8.",

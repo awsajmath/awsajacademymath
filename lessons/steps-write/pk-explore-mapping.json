@@ -381,7 +381,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "Where can we go next?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 places to go from the school.",
   "steps": [
    "Put your finger on the school.",
    "Draw a line to the playground.",
@@ -530,7 +530,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "What is next to the shop?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: what the new shop is next to.",
   "steps": [
    "Find an empty place on the map.",
    "Draw a small shop there.",

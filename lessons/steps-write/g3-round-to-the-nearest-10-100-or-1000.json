@@ -544,12 +544,12 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "1": "What does 3,997 round to, to the nearest 100?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 whole numbers that round to 4,000 each time.",
   "steps": [
    "Try 3,997. To the nearest 10, it rounds to 4,000.",
    "To the nearest 100, it rounds to 4,000.",
    "To the nearest 1,000, it rounds to 4,000.",
-   "So 3,997 works."
+   "So 3,997 works. Now find another way."
   ],
   "why": "A number this close to 4,000 rounds to it each time.",
   "say": [

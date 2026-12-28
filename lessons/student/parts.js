@@ -127,6 +127,7 @@
       const u = ROOT + 'lessons/tests/' + req.t, quiz = /^quiz-/.test(req.t); if (quiz) await script(ROOT + 'lessons/player/databundles.js');   // the weekly quizzes' pages are packed on the site
       const res = await fetch(u + '.html'), h = res.ok ? await res.text() : '', cut = /data-q=/.test(h);
       title = titleOf(h) || 'Assessment';
+      if (/^minimal\//.test(req.t)) { const M = await fetch(ROOT + 'lessons/tests/minimal/forms.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})); title = (((M.forms || {})[req.t.split('/')[1]]) || {}).title || title; }   // these papers are only PDFs
       const part = { key: 'test', name: 'Assessment', color: '#1F4E8C' };
       items.push(...await cards(cut ? u + '.html' : '', u + '.pdf', () => part, quiz ? h : ''));
     } else {

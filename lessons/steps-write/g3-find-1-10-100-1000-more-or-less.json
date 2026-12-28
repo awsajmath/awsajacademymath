@@ -460,7 +460,7 @@
   "keep": [0, 1, {"k": "gk", "p": [["row", ["b10", 0, 10, 0, {"lab": "10 tens"}], ["eq", "=", 50], ["b10", 1, 0, 0, {"lab": "1 hundred"}], {"gap": 40}], ["eq", "10 tens = {b:1 hundred} = 100", 32]]}]
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: numbers where 10 more or less changes the hundreds digit.",
   "steps": [
    "10 more: start with 9 tens, like 2,495.",
    "9 tens and 1 ten make 1 hundred: 2,505.",

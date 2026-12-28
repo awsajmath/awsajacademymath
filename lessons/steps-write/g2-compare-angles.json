@@ -486,7 +486,7 @@
  },
  "youdo-7": {
   "asks": {"n": 5, "2": "Where can the short hand point to make a smaller angle?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to draw the short hand for acute angles.",
   "steps": [
    "Draw the long hand to 12 on both clocks.",
    "A short hand at 3 makes a right angle.",

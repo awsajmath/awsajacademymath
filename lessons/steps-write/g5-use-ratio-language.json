@@ -229,7 +229,7 @@
    "24 ÷ 4 = 6, so there are 6 groups.",
    "Choose 1 blue in each group.",
    "6 × 1 = 6.",
-   "So there are 6 blue beads."
+   "So there are 6 blue beads. Now find another way."
   ],
   "why": "Every group has the same number of blue beads.",
   "say": [
@@ -579,7 +579,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "We have 2 groups. How many red and how many yellow?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many are red and how many are yellow.",
   "steps": [
    "Draw 1 group: 2 red and 3 yellow.",
    "Draw 1 more group: 2 red and 3 yellow.",

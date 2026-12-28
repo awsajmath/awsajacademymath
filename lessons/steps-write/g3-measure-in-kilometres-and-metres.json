@@ -216,7 +216,7 @@
    "Pick card 4 for the kilometers. 4 km = 4,000 m.",
    "Pick card 3 for the hundreds: 300 m.",
    "4,000 + 300 = 4,300.",
-   "So 4 km 300 m = 4,300 m. It is longer than 4,000 m."
+   "So 4 km 300 m = 4,300 m. It is longer than 4,000 m. Now find another way."
   ],
   "why": "1 km is 1,000 m.",
   "say": [
@@ -369,7 +369,7 @@
    "1 km = 1,000 m, so 1 km 900 m = 1,900 m.",
    "The road is between 1,900 m and 2,100 m.",
    "1,950 is between 1,900 and 2,100.",
-   "So the road could be 1,950 m long."
+   "So the road could be 1,950 m long. Now find another way."
   ],
   "why": "Meters are easy to compare when all numbers use meters.",
   "say": [

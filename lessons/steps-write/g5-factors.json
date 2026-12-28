@@ -244,6 +244,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "Which number works after 2?"},
   "goal": "We find: all the factors of 32.",
   "steps": [
    "Go in order. Start at 1: 1 × 32 = 32.",
@@ -536,6 +537,7 @@
   }
  },
  "youdo-8": {
+  "asks": {"n": 4, "2": "How many jumps of 7 land on 28?"},
   "goal": "We decide: is 7 a factor of 28?",
   "steps": [
    "A factor divides with no remainder.",
@@ -571,12 +573,12 @@
   "answer": "The factors of 18 are 1, 2, 3, 6, 9 and 18."
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers less than 20 with exactly 4 factors.",
   "steps": [
    "Try 6.",
    "1 × 6 = 6 and 2 × 3 = 6.",
    "The factors are 1, 2, 3 and 6.",
-   "So 6 has exactly 4 factors."
+   "So 6 has exactly 4 factors. Now find another way."
   ],
   "why": "Factors come in pairs.",
   "say": [

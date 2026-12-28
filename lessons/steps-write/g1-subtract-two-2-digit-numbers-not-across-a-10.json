@@ -219,7 +219,7 @@
    "Put big digits in the first number: 85.",
    "Use 3 and 2 for the second number: 32.",
    "5 ones − 2 ones = 3. 8 tens − 3 tens = 5 tens.",
-   "So 85 − 32 = 53."
+   "So 85 − 32 = 53. Now find another way."
   ],
   "why": "There are enough ones, so we do not exchange.",
   "say": [

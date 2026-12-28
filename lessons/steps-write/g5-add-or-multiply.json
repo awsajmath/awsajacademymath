@@ -616,7 +616,7 @@
    "Try × 3. Work backward from 36.",
    "36 ÷ 3 = 12.",
    "12 ÷ 3 = 4.",
-   "So the numbers are 4, 12, 36."
+   "So the numbers are 4, 12, 36. Now find another way."
   ],
   "why": "Dividing takes us back to the number before.",
   "say": [
@@ -633,7 +633,7 @@
    "Pick a start number: 6.",
    "24 − 6 = 18, so 6 + 18 = 24.",
    "24 ÷ 6 = 4, so 6 × 4 = 24.",
-   "So 6 links to 24 in 2 ways."
+   "So 6 links to 24 in 2 ways. Now find another way."
   ],
   "why": "We can link 2 numbers by adding or by multiplying.",
   "say": [

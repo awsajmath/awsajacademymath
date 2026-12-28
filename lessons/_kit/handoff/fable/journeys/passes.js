@@ -59,7 +59,7 @@ async function youDoAndExit(t, J = {}) {
   if (hasSec(t, 'Exit')) {
     await t.step(I(J, 'exit', 'Exit ticket: students answer on their own; I read the guide for what to look for.'), async () => { await t.nextUntil('Exit'); await t.readGuide(); });
   }
-  await t.step('Print the lesson sheet for tomorrow (Print ▸ Lesson only ▸ Open in new tab), then come back to the lesson.', () => t.printMenu('lesson'));
+  await t.step('Print the lesson sheet for tomorrow (Print ▸ Lesson PDF), then come back to the lesson.', () => t.printMenu('lesson'));
   await t.step('Extra Practice for early finishers.', async () => { if (!(await t.page.locator('#xpBtn').isVisible())) return { skip: 'no Extra Practice' }; await t.extraPractice(); });
 }
 
@@ -78,7 +78,7 @@ async function sheetFirst(t, J) {
   await t.step('Next slide, then back to the sheet: my sheet ink must be on the same page and problem.', async () => { await t.next(); await t.sheet(); await t.page.waitForTimeout(600); });
   await t.step('Contents: jump to the You Do part on the sheet.', () => t.contents('You Do'));
   await t.step('Feedback 💬 on this page.', () => t.slideFeedback());
-  await t.step('Print the sheet with my writing (Print ▸ Everything ▸ Cards).', () => t.printMenu('all', 'cards'));
+  await t.step('Print the lesson with Extra Practice and Homework.', () => t.printMenu('all'));
 }
 
 async function mixedHeavy(t, J) {

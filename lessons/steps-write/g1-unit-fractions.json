@@ -395,12 +395,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "What do we call 1 of 3 equal parts?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different unit fractions to draw and write.",
   "steps": [
    "Draw a bar. Make 3 equal parts. Shade 1.",
    "That is 1 third.",
    "Draw a bar. Make 6 equal parts. Shade 1.",
-   "So the fractions are 1 third and 1 sixth."
+   "So the fractions are 1 third and 1 sixth. Now find another way."
   ],
   "why": "A unit fraction is 1 equal part of the whole.",
   "say": [
@@ -576,7 +576,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "There are 12 counters in 3 rows. How many in each row?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: what fraction 1 equal group is.",
   "steps": [
    "There are 12 counters in 3 rows.",
    "Each row has 4. That is 3 equal groups.",

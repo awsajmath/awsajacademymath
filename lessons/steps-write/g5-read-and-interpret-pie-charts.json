@@ -556,7 +556,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "The pie has 8 parts. How many parts can be red?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many parts to color red, blue and green.",
   "steps": [
    "The pie has 8 equal parts.",
    "Red is less than 4 parts. Color 3 parts red.",

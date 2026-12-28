@@ -418,7 +418,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "When do we stop drawing dots?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many dots to draw for our number.",
   "steps": [
    "Circle 4.",
    "Draw dots and count: 1, 2, 3, 4.",

@@ -3743,7 +3743,7 @@
   }
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: a fact family with 7 and a number over 50.",
   "steps": [
    "Pick a multiple of 7 greater than 50: 63.",
    "9 × 7 = 63 and 7 × 9 = 63.",

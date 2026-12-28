@@ -354,7 +354,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "What shape is the top?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the top view of my thing.",
   "steps": [
    "Draw a box from the front.",
    "Now look down from the top.",
@@ -372,7 +372,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Where can only Ali see the ball?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a place where Ali sees the ball and Sara cannot.",
   "steps": [
    "Ali is on this side of the box.",
    "The box is in front of Sara.",

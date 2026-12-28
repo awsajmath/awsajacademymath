@@ -463,7 +463,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "There are 5 equal intervals. What fraction is each one?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a mixed number between 2 and 3 to show.",
   "steps": [
    "Draw 4 marks. They make 5 equal intervals.",
    "Each interval is 1 fifth.",

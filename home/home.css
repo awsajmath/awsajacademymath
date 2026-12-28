@@ -595,7 +595,8 @@ html.hm2-lock{overflow:hidden}
 .hm2-rl{container-type:inline-size}
 @container (max-width:470px){.hm2-rnxw{display:none}}
 .hm2-rl .hm2-rnx.one{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.hm2-rl .hm2-rnx.one b{display:inline;font-size:14px;font-weight:800}
-@container (max-width:330px){.hm2-rnxp,.hm2-rnx .hm2-rnxs{display:none}.hm2-rnx{flex-wrap:wrap;row-gap:1px}.hm2-rnx .hm2-rnxt{flex:1 1 100%;flex-wrap:wrap}.hm2-rl .hm2-rnx .hm2-rnxt>b{flex:1 1 100%}}
+/* three groups on a laptop: Paper sits beside the tag, the assessment's name on the line under them */
+@container (max-width:330px){.hm2-rnx .hm2-rnxs{display:none}.hm2-rnx{flex-wrap:wrap;row-gap:2px}.hm2-rnxp{margin-left:auto;min-height:28px}.hm2-rnx .hm2-rnxt{order:3;flex:1 1 100%;flex-wrap:wrap}.hm2-rl .hm2-rnx .hm2-rnxt>b{flex:1 1 100%}}
 /* S07 A: an Intervention group's strand on the strand colour: a black short-name chip + "from Grade 2" */
 .hm2-rn .hm2-rstr{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;white-space:nowrap}
 .hm2-rstr i{font-style:normal;background:#1A1614;color:#fff;border-radius:4px;padding:1px 6px 2px;font-size:12.5px;font-weight:800;letter-spacing:.02em}

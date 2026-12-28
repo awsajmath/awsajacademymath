@@ -425,7 +425,8 @@
   "pic": {"fp": "136agj6", "first": true, "see": [], "write": [{"k": "own", "crop": [4, 8, 648, 150]}, {"k": "own", "crop": [4, 8, 648, 150], "marks": [["ring", 108, 20, 81, 60]]}, {"k": "own", "crop": [4, 8, 648, 150], "marks": [["path", "M122 20h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M32 85h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"], ["path", "M231 87h53a14 14 0 0 1 14 14v32a14 14 0 0 1 -14 14h-53a14 14 0 0 1 -14 -14v-32a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-4": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 3, "2": "How many leaves go together?"},
+  "goal": "We find: 3 things that go together, and why.",
   "steps": [
    "Find a leaf. Color it.",
    "Find 2 more leaves.",
@@ -441,7 +442,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "What is not a leaf?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 leaves and 2 other things to draw.",
   "steps": [
    "Draw a green leaf and a red leaf.",
    "In the next box, draw a stone.",

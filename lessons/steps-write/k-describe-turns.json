@@ -70,6 +70,7 @@
   "answer": "10 and 4 more is 14."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How many quarter turns does the arrow make?"},
   "goal": "We decide: what turn is it.",
   "steps": [
    "The gray arrow is the start: left.",
@@ -121,6 +122,7 @@
   "answer": "Quarter turn."
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many quarter turns go all the way around?"},
   "goal": "We find: how many quarter turns are in each turn.",
   "steps": [
    "Start at the top. Follow the blue arrow: 1, 2. A half turn.",
@@ -453,7 +455,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "3": "Where does the arrow point now?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the turn we pick and where the arrow ends.",
   "steps": [
    "Pick a half turn.",
    "Start: the arrow points up.",
@@ -471,7 +473,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "How much of the circle is left?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 turns that make a full turn together.",
   "steps": [
    "Pick a half turn.",
    "Half of the circle is left.",

@@ -412,7 +412,7 @@
    "Pick the rope: 30 inches.",
    "The string is 12 inches shorter.",
    "30 − 12 = 18.",
-   "So the string is 18 inches."
+   "So the string is 18 inches. Now find another way."
   ],
   "why": "Shorter means the number is smaller.",
   "say": [
@@ -497,7 +497,7 @@
    "Pick a crayon length: 11 cm.",
    "Subtract from the pencil: 19 − 11.",
    "19 − 11 = 8.",
-   "So the crayon is 8 cm shorter."
+   "So the crayon is 8 cm shorter. Now find another way."
   ],
   "why": "Subtract to find how much shorter.",
   "say": [

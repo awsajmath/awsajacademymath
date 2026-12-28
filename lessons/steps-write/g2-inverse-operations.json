@@ -117,7 +117,7 @@
    "Try 2 cards: 28 + 35 = 63.",
    "63 is a card. It is the whole.",
    "Take away one part: 63 − 28 = 35.",
-   "So 63 − 28 = 35. Check: 35 + 28 = 63."
+   "So 63 − 28 = 35. Check: 35 + 28 = 63. Now find another way."
   ],
   "why": "Addition and subtraction undo each other.",
   "say": [
@@ -485,7 +485,7 @@
    "Pick one part: 40.",
    "64 − 40 = 24. The other part is 24.",
    "Add to check: 40 + 24 = 64.",
-   "So 40 + 24 = 64 and 64 − 24 = 40."
+   "So 40 + 24 = 64 and 64 − 24 = 40. Now find another way."
   ],
   "why": "Subtraction undoes addition.",
   "say": [

@@ -103,7 +103,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "The tree is the whole. What are 2 of its parts?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a whole thing to draw and 2 of its parts.",
   "steps": [
    "Pick a whole thing: a tree.",
    "Draw the tree.",
@@ -588,7 +588,7 @@
    "The whole tower is 8 cubes.",
    "Color 5 cubes red.",
    "Color the other 3 cubes blue.",
-   "So the parts are 5 and 3."
+   "So the parts are 5 and 3. Now find another way."
   ],
   "why": "The parts together make the whole.",
   "say": [

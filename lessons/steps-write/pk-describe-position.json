@@ -173,6 +173,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "Where is teddy in the last picture?"},
   "goal": "We find: where teddy is in each picture.",
   "steps": [
    "Teddy is inside. Teddy is in the box.",
@@ -410,7 +411,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "Where else can a ball go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different places to draw a ball.",
   "steps": [
    "Draw a ball on top of the table.",
    "Draw a ball under the table.",

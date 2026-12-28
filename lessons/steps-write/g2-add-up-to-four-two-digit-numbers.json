@@ -206,7 +206,7 @@
    "4 ones and 6 ones make 10.",
    "14 + 16 = 30.",
    "30 + 30 = 60.",
-   "So 14 + 16 + 30 = 60."
+   "So 14 + 16 + 30 = 60. Now find another way."
   ],
   "why": "Making a 10 in the ones helps us add.",
   "say": [
@@ -218,13 +218,13 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + ? = 60"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["10 + ? + ? = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + 30 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + ? + 30 = 60"]}], [{"k": "own"}, {"k": "eq", "rows": ["10 + 20 + 30 = 60", "14 + 16 + 30 = 60", "16 + 20 + 24 = 60"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: 26 + 14 + 35, and why Ray is wrong.",
+  "goal": "We find: 26 + 14 + 35, and why Hamad is wrong.",
   "steps": [
    "Tens: 20 + 10 + 30 = 60.",
    "Ones: 6 + 4 + 5 = 15. That is 1 new ten and 5 ones.",
    "60 + 15 = 75.",
    "65 has only 6 tens. The new ten is missing.",
-   "So 26 + 14 + 35 = 75. Ray forgot the new ten."
+   "So 26 + 14 + 35 = 75. Hamad forgot the new ten."
   ],
   "why": "The ones make 15, and 15 has a ten in it.",
   "say": [
@@ -232,7 +232,7 @@
    "The ones make 15.",
    "60 + 15 = 75."
   ],
-  "answer": "No. 26 + 14 + 35 = 75. Ray forgot the ten made by the ones."
+  "answer": "No. 26 + 14 + 35 = 75. Hamad forgot the ten made by the ones."
  },
  "pre-1": {
   "goal": "We find: 40 + 30 + 20.",

@@ -250,6 +250,7 @@
   "pic": {"fp": "1pqjb3h", "make": [["Line up 5 counters. All are red: 5 + 0.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]]]]}], ["Turn over 1 counter. What is the bond?", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}], ["4 red and 1 yellow: 4 + 1.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]]]]}], ["Turn over 1 more. Count the red. Count the yellow.", {"k": "gk", "p": [["col", ["row", ["cu", [[5, "r"]], {"per": 11, "d": 34}], ["eq", "{r:5} + {o:0} = 5", 36]], ["row", ["cu", [[4, "r"], [1, "y"]], {"per": 11, "d": 34}], ["eq", "{r:4} + {o:1} = 5", 36]], ["row", ["cu", [[3, "r"], [2, "y"]], {"per": 11, "d": 34}], ["eq", "[?] + [?] = 5", 36]]]]}]], "see": [["Read the bonds: 5 + 0, then 4 + 1.", {"k": "own"}], ["Look at row 1. Look at row 2. What changes?", {"k": "own", "marks": [["path", "M1,5 h213 v98 h-213 Z", "b"]]}], ["1 more counter is yellow.", {"k": "own", "marks": [["path", "M1,5 h213 v98 h-213 Z", "b"], ["path", "M171,58 h40 v42 h-40 Z", "g"]]}], ["Look at row 3. Count the red. Count the yellow.", {"k": "own", "marks": [["path", "M1,106 h213 v47 h-213 Z", "b"]]}], ["So write the bond in the boxes.", {"k": "own", "marks": [["t", 260, 129, "?", "r", 30], ["t", 330, 129, "?", "r", 30], ["t", 400, 129, "?", "r", 30]]}]]}
  },
  "youdo-0": {
+  "asks": {"n": 3, "1": "How many counters are yellow?"},
   "goal": "We find: the bond when all are yellow.",
   "steps": [
    "Count the red: 0.",
@@ -312,6 +313,7 @@
   "fill": ["1", "1", "2", "0", "2", "2"]
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What happens to the second number?"},
   "goal": "We find: the missing bond to 9.",
   "steps": [
    "Read the list in order. Stop at the gap after 5 + 4.",
@@ -423,6 +425,7 @@
     ["So write the last 2 bonds. Each bond makes 5.", {"k": "own", "marks": [["t", 210, 70, "?", "r", 30], ["t", 280, 70, "?", "r", 30], ["t", 350, 70, "?", "r", 30], ["t", 210, 114, "?", "r", 30], ["t", 280, 114, "?", "r", 30], ["t", 350, 114, "?", "r", 30]]}]]}
  },
  "exit-1": {
+  "asks": {"n": 4, "2": "Which bond is missing at the end?"},
   "goal": "We decide: has Badr found all the bonds to 6?",
   "steps": [
    "Start with all red: 6 + 0. Badr does not have it.",

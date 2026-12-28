@@ -162,7 +162,7 @@
    "60 ÷ 2 = 30, so use 6 or 8 for the tens.",
    "Make 68.",
    "60 ÷ 2 = 30 and 8 ÷ 2 = 4.",
-   "So 68 ÷ 2 = 34."
+   "So 68 ÷ 2 = 34. Now find another way."
   ],
   "why": "We can divide the tens, then the ones.",
   "say": [
@@ -373,7 +373,7 @@
    "Make 2 equal groups of 21.",
    "2 groups of 20 are 40. 2 groups of 1 are 2.",
    "40 + 2 = 42.",
-   "So 42 ÷ 2 = 21."
+   "So 42 ÷ 2 = 21. Now find another way."
   ],
   "why": "Equal groups of 21 make the first number.",
   "say": [

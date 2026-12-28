@@ -595,7 +595,7 @@
    "Pick cards 2 and 5.",
    "2 is less than 5.",
    "Write 2 first.",
-   "So 2 < 5."
+   "So 2 < 5. Now find another way."
   ],
   "why": "The sign < means is less than.",
   "say": [

@@ -355,7 +355,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Which other shapes have 2 pairs of parallel sides?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 names for the shape that I could be.",
   "steps": [
    "Think of the shapes with 4 sides.",
    "A rectangle has 2 pairs of parallel sides.",

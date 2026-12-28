@@ -385,7 +385,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "How many counters match 6 pencils?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many things there are.",
   "steps": [
    "Take 6 pencils.",
    "Draw 1 counter for each pencil.",
@@ -468,6 +468,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many more counters do I draw below?"},
   "goal": "We find: how many counters we need.",
   "steps": [
    "Count the frogs: 1, 2, 3, 4, 5, 6, 7, 8.",
@@ -674,7 +675,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "How many counters did we draw?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many counters I need.",
   "steps": [
    "Pick the cars.",
    "Touch each car. Draw 1 counter each time.",

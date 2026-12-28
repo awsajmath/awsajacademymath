@@ -138,6 +138,7 @@
   "answer": "square"
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many pieces are there?"},
   "goal": "We find: where to draw the line, and how many pieces.",
   "steps": [
    "Find the middle of the top side and the bottom side.",
@@ -485,7 +486,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "What 2 shapes does the line make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: different ways to cut a square into smaller shapes.",
   "steps": [
    "Draw a line across the first square.",
    "It makes 2 rectangles.",

@@ -424,7 +424,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "3": "Is 1 and 4 a double?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 1 double and 1 that is not a double.",
   "steps": [
    "Draw 2 spots and 2 spots.",
    "The sides are the same. It is a double.",

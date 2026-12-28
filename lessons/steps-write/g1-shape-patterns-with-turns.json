@@ -239,7 +239,7 @@
   "answer": "an arrow"
  },
  "exit-1": {
-  "asks": {"n": 6, "3": "Start up. Where does a three-quarter turn clockwise point?"},
+  "asks": {"n": 5, "2": "Start up. Where does a three-quarter turn clockwise point?"},
   "goal": "We find: the turn that matches a quarter turn counterclockwise.",
   "steps": [
    "Start up. A quarter turn counterclockwise points left.",
@@ -256,7 +256,7 @@
   "answer": "b) a three-quarter turn clockwise."
  },
  "youdo-5": {
-  "asks": {"n": 6, "3": "Start up. Where does a quarter turn counterclockwise point?"},
+  "asks": {"n": 5, "2": "Start up. Where does a quarter turn counterclockwise point?"},
   "goal": "We find: the turn that matches a three-quarter turn clockwise.",
   "steps": [
    "Start up. A three-quarter turn clockwise points left.",

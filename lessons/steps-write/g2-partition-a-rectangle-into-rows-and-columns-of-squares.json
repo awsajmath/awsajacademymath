@@ -449,12 +449,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "There are 2 rows of 8. How many squares is that?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different rectangles with 16 squares.",
   "steps": [
    "Draw 1 row of 8 squares.",
    "Draw 1 more row of 8 under it.",
    "8 + 8 = 16.",
-   "So 2 rows of 8 is 16 squares."
+   "So 2 rows of 8 is 16 squares. Now find another way."
   ],
   "why": "Equal rows add to the total.",
   "say": [
@@ -660,7 +660,7 @@
    "Try 4 squares in each row.",
    "4 + 4 + 4 = 12.",
    "12 is more than 8 and less than 16.",
-   "So 3 rows of 4 works."
+   "So 3 rows of 4 works. Now find another way."
   ],
   "why": "All 3 rows have the same number of squares.",
   "say": [

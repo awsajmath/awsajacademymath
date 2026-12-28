@@ -530,7 +530,7 @@
   "note": "Other answers are right too: any 2 parts that make 8, such as 5 and 3 or 6 and 2."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the whole that the two parts make.",
   "steps": [
    "Circle the plate with 2 and the plate with 3.",
    "Count all the dots on them: 1, 2, 3, 4, 5.",

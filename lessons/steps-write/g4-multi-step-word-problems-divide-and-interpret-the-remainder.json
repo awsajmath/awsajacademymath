@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 3, "1": "How many jumps of 7 land on 42?"},
   "goal": "We decide: is 7 a factor of 42?",
   "steps": [
    "Count in 7s: 7, 14, 21, 28, 35, 42.",
@@ -659,7 +660,7 @@
    "Try 1 pack: 1 × 10 = 10 pencils.",
    "10 ÷ 4 = 2 r 2.",
    "2 pencils are left over.",
-   "So 1 pack works."
+   "So 1 pack works. Now find another way."
   ],
   "why": "The remainder is the pencils left over.",
   "say": [
@@ -3650,7 +3651,7 @@
    "4 full boxes hold 4 × 6 = 24 eggs.",
    "Some eggs are left over. Pick 1.",
    "24 + 1 = 25.",
-   "So there can be 25 eggs."
+   "So there can be 25 eggs. Now find another way."
   ],
   "why": "The remainder is always less than 6.",
   "say": [

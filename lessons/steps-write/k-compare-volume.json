@@ -129,6 +129,7 @@
   "answer": "B has the least water."
  },
  "youdo-4": {
+  "asks": {"n": 4, "1": "Where is the water when a glass is half full?"},
   "goal": "We decide: which glass is half full?",
   "steps": [
    "Find the middle of each glass.",
@@ -262,6 +263,7 @@
   "answer": "Pitcher B has less water than pitcher A."
  },
  "exit-0": {
+  "asks": {"n": 4, "0": "Which glass has higher water, A or B?"},
   "goal": "We find: more water in A or B, less water in C or D.",
   "steps": [
    "Look at A and B. The water in B is higher.",
@@ -532,7 +534,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Does C need more or less than B?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how much water to draw in each glass.",
   "steps": [
    "Draw a little water in A.",
    "Draw more water in B.",

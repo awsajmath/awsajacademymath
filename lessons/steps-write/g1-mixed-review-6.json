@@ -1,5 +1,6 @@
 {
  "wedo-0": {
+  "asks": {"n": 3, "2": "What number comes after 99?"},
   "goal": "We find: the 2 missing numbers.",
   "steps": [
    "Start at 97. Count on in 1s.",
@@ -250,6 +251,7 @@
   ]
  },
  "youdo-1": {
+  "asks": {"n": 3, "1": "What number comes just after 113?"},
   "goal": "We find: the 2 missing numbers.",
   "steps": [
    "Start at 113. Count on in 1s.",

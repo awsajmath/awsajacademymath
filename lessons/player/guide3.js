@@ -216,8 +216,11 @@
   function lines(h, made) {           // made: the lines made from the lesson's data only (no guide3 file), for the coverage counts
     const D = noteParts(h.host), S = slideBits(h.multi ? h.k : -1);
     const L = { say: '', ask: '', askFrom: '', ok: '', ok2: '', okFrom: '', no: '' };
+    // an assessment's words: Say: "Complete." Point to the picture. Read the answer line: "3/4 is blank groups of 1/4". What is read
+    // aloud is all of the question and its answer line; the rest is for the teacher
+    let read = false; D.say = D.say.map(x => { const m = /^\s*Say:\s*["“](.*?)["”](?=\s+(?:Point|Read|Do not|The child|Record)\b|\.?\s*$)(.*)$/.exec(x); if (!m) return x; read = true; const l = /\bRead the answer line: ["“]([^"“”]*)["”]/.exec(m[2]); return m[1] + (l ? ' ' + (/[.?!]$/.test(m[1]) ? '' : '. ') + l[1].replace(/\s+([.,])/g, '$1').replace(/[.\s]*$/, '.').replace(/^[a-z]/, c => c.toUpperCase()) : ''); });
     // SAY: the teacher words (a sentence that is not a question), else The Essential Point, first sentence
-    const sayS = D.say.flatMap(sentences).filter(s => !isQ(s));
+    const sayS = D.say.flatMap(sentences).filter(s => !isQ(s)); if (read && sayS.length) sayS[0] = sayS.join(' ');
     // no teacher words: what the note tells students; on a problem they do alone never the Point ("15 groups of 0 = 0." is the answer)
     const sl0 = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, alone = !!sl0 && /^(You Do|Exit|Extra|Homework)/.test(sl0.dataset.sec || '') && !answersSlide(sl0);
     L.say = sayS[0] || D.tell.filter(s => s.length < 110)[0] || D.tell.flatMap(sentences)[0] || (alone ? 'Now try this one on your own.' : sentences(D.point)[0]) || '';

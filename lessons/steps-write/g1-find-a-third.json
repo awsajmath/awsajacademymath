@@ -341,12 +341,13 @@
   "fill": ["4", "3", "4"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How many balls are there in all?"},
   "goal": "We find: 2 ways that work.",
   "steps": [
    "Draw 2 red balls in the first box.",
    "Draw 2 blue balls in each of the other boxes.",
    "Count all the balls: 6.",
-   "So 1 third of 6 is 2."
+   "So 1 third of 6 is 2. Now find another way."
   ],
   "why": "3 equal groups make the whole. 1 group is a third.",
   "say": [
@@ -459,7 +460,7 @@
    "Pick 15.",
    "Share 15 into 3 equal groups.",
    "5 + 5 + 5 = 15.",
-   "So a third of 15 is 5."
+   "So a third of 15 is 5. Now find another way."
   ],
   "why": "A third is 1 of 3 equal groups.",
   "say": [

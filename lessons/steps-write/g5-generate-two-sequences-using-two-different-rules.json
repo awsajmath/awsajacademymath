@@ -359,7 +359,7 @@
    "Pick A: Add 2. The terms are 0, 2, 4, 6.",
    "3 times each term: 0, 6, 12, 18.",
    "That is Add 6.",
-   "So A is Add 2 and B is Add 6."
+   "So A is Add 2 and B is Add 6. Now find another way."
   ],
   "why": "Both patterns grow the same number of times.",
   "say": [
@@ -446,7 +446,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Add 6 each time from 0. What is the 5th term?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 adding rules with a 5th term that fits.",
   "steps": [
    "The 1st term is 0. The 5th term is 4 jumps later.",
    "Try Add 6: 0, 6, 12, 18, 24.",

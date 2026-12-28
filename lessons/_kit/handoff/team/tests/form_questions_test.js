@@ -6,6 +6,7 @@ const F = require(path.join(R, 'lessons/student/form-questions.js')), own = JSON
 let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; if (fail < 40) console.log('  FAIL ' + m); } };
 const all = [], walk = (o, d) => { if (!o || typeof o !== 'object') return; if (o.prompt && o.id) { all.push([d, o]); return; } Object.values(o).forEach(v => walk(v, d)); };
 fs.readdirSync(T).filter(d => fs.existsSync(path.join(T, d, 'items.json'))).forEach(d => walk(JSON.parse(fs.readFileSync(path.join(T, d, 'items.json'))), d));
+const MIN = JSON.parse(fs.readFileSync(path.join(T, 'minimal/forms.json'))); walk(MIN, 'minimal');   // the minimal help papers
 const used = new Set(), paper = {}, quiz = { all: 0, on: 0, n: 0 }; let on = 0, n = 0, pics = 0;
 for (const [d, it] of all) {
   const isQ = d.startsWith('quiz-'), img = F.picOf(it, qp), b = F.boxes(it, own, qp), at = d + ' ' + it.id; if (own['#' + it.id]) used.add('#' + it.id); used.add(it.prompt + ' | ' + (it.answer_full || it.paper_answer));
@@ -24,6 +25,7 @@ for (const [d, it] of all) {
   if (b.length > 1) ok(new Set(b.map(x => x.q + x.image)).size === b.length, at + ' two boxes ask the same: ' + b[0].q);
 }
 fs.readdirSync(T).filter(d => fs.existsSync(path.join(T, d, 'items.json'))).forEach(d => Object.entries(F.papers(JSON.parse(fs.readFileSync(path.join(T, d, 'items.json'))))).forEach(([k, v]) => ok(v.length && fs.existsSync(path.join(T, d, k + '.pdf')), `${d}/${k}: no such paper, or no questions`)));
+Object.entries(F.papers(MIN)).forEach(([k, v]) => ok(v.length && fs.existsSync(path.join(T, 'minimal', k + '.pdf')), `minimal/${k}: no such paper, or no questions`));
 const ids = new Set(all.map(x => x[1].id)), files = new Set(Object.values(qp)); ok(Object.keys(qp).every(i => ids.has(i.split('/')[0])), 'pictures.json has a question no paper has now: run form_question_pictures.py again');
 fs.readdirSync(path.join(T, 'form-pictures/img')).forEach(f => ok(files.has(f.slice(0, -4)), 'a picture no question uses: ' + f));
 Object.keys(own).filter(k => k !== 'about').forEach(k => ok(used.has(k), 'form-own.json has a question no assessment has now: ' + k));

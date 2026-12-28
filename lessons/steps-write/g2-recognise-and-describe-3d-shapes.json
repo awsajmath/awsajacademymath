@@ -160,7 +160,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "A can is curved. What 3D shape is it?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 shapes that have a curved part.",
   "steps": [
    "A cube has only flat faces. It does not fit.",
    "A ball is curved. It is a sphere.",
@@ -632,7 +632,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Which other shape has the same numbers as a cube?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 shapes that I could be.",
   "steps": [
    "Think of a cube.",
    "Count: 6 faces, 12 edges, 8 vertices.",

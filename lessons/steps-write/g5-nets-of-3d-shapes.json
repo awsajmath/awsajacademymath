@@ -666,7 +666,7 @@
    "4 squares in a row fold around the cube.",
    "The square on top makes the top face.",
    "The bottom face is missing.",
-   "So draw the new square under any square in the row."
+   "So draw the new square under any square in the row. Now find another way."
   ],
   "why": "The top and the bottom are on opposite sides of the row.",
   "say": [

@@ -244,7 +244,7 @@
    "From −3 to 1 is 4 squares. All sides are 4.",
    "Go up 4 from B: (1, 5).",
    "Go up 4 from A: (−3, 5).",
-   "So the other vertices are (1, 5) and (−3, 5)."
+   "So the other vertices are (1, 5) and (−3, 5). Now find another way."
   ],
   "why": "A square has 4 equal sides.",
   "say": [
@@ -680,7 +680,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "On the vertical line, which number is always the same?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 more points on each of the 2 lines.",
   "steps": [
    "The horizontal line goes across. y is always −2.",
    "Pick x: 0 and −4. We get (0, −2) and (−4, −2).",

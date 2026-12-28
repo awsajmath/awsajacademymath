@@ -487,6 +487,14 @@
     });
   }
   yqWrap(document);
+  // You Do rows with 2 or more sums, each with its own True and False: a sum and its choices stay together on one line (.ywr), so
+  // a choice never stands beside the wrong sum when the row is too long for one line
+  document.querySelectorAll('.ylist .yw').forEach(y => {
+    const pick = n => n.nodeType === 1 && n.matches('.spick, .sch'), runs = []; let on = null, seen = false;
+    [...y.childNodes].forEach(n => { const gap = n.nodeType === 3 && !n.data.replace(/\u00a0/g, ' ').trim(); if (!on || (seen && !pick(n) && !gap)) { runs.push(on = []); seen = false; } on.push(n); if (pick(n)) seen = true; });
+    if (runs.length < 2 || !runs.every(r => r.filter(pick).length > 1 && !pick(r[0]))) return;
+    runs.forEach(r => { const w = document.createElement('span'); w.className = 'ywr'; y.insertBefore(w, r[0]); w.append(...r); const t = w.firstChild; if (t.nodeType === 3) t.data = t.data.replace(/^[\s\u00a0]+/, ''); y.insertBefore(document.createTextNode(' '), w); });
+  });
   // a drawing made of smaller drawings: the list's own size for a drawing is for the outer one only, the small ones keep theirs
   document.querySelectorAll('.ylist .ymini svg svg').forEach(v => { ['width', 'height'].forEach(a => { const n = parseFloat(v.getAttribute(a)); if (n) v.style[a] = n + 'px'; }); v.style.maxWidth = v.style.maxHeight = 'none'; });
   const stage = $('stage'), ink = $('ink'), ctx = ink.getContext('2d');
@@ -3689,6 +3697,13 @@
   window.AwsajPlayer.skip = (fn, step) => { skipSlide = typeof fn === 'function' ? fn : null; stepFrom = skipSlide && typeof step === 'function' ? step : null; $('count').textContent = countText(); };
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ,
     sheetGoing: () => mode === 'sheet' && sheetQ && performance.now() < goHold ? sheetQ.p : -1,   /* the page the sheet is still scrolling to, or -1 */ toast, fit,
+    // a slide as it fills the screen, for the Print screen: shown, fitted and copied in one go, so nothing is seen, moved or saved
+    copyOf: i => {
+      const s = slides[i], w = $('wrap'), was = w ? w.getAttribute('style') : null; if (!s) return null;
+      slides.forEach(x => x.classList.toggle('on', x === s));
+      if (w && getComputedStyle(w).display === 'none') w.style.setProperty('display', 'block', 'important');
+      try { if (!s.dataset.unclip) { s.dataset.unclip = '1'; unclipSvgs(s); fitSvgs(s); } fitSlide(s); fitSlide(s); return s.cloneNode(true); }
+      finally { slides.forEach((x, k) => x.classList.toggle('on', k === cur)); if (w) { if (was === null) w.removeAttribute('style'); else w.setAttribute('style', was); } } },
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };

@@ -171,7 +171,7 @@
    "Ali faces north.",
    "A quarter turn clockwise. Now he faces east.",
    "Another quarter turn clockwise. Now he faces south.",
-   "So 2 quarter turns clockwise work."
+   "So 2 quarter turns clockwise work. Now find another way."
   ],
   "why": "2 quarter turns make a half turn.",
   "say": [
@@ -483,7 +483,7 @@
    "The arrow starts pointing up.",
    "It turns to the left.",
    "That is a quarter turn, against the clock.",
-   "So it is a quarter turn counterclockwise."
+   "So it is a quarter turn counterclockwise. Now find another way."
   ],
   "why": "The same end can come from different turns.",
   "say": [

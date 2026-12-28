@@ -535,7 +535,7 @@
    "Put 1 and 2 in the tens places: 13 and 24.",
    "13 × 24 = 260 + 52.",
    "260 + 52 = 312.",
-   "So 312 is less than 500. 13 × 24 works."
+   "So 312 is less than 500. 13 × 24 works. Now find another way."
   ],
   "why": "The tens digits change the product the most.",
   "say": [
@@ -551,7 +551,7 @@
    "Pick the last number: 5.",
    "8 × 5 = 40, so the parentheses must make 8.",
    "6 + 2 = 8.",
-   "So (6 + 2) × 5 = 40."
+   "So (6 + 2) × 5 = 40. Now find another way."
   ],
   "why": "The parentheses tell us what to do first.",
   "say": [

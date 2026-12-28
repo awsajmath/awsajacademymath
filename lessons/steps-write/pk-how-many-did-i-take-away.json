@@ -363,7 +363,7 @@
    "Try First 5.",
    "Take away 3: 2 are left.",
    "There is a card 2.",
-   "So First 5, Now 2 works."
+   "So First 5, Now 2 works. Now find another way."
   ],
   "why": "Taking away 3 leaves 3 fewer.",
   "say": [
@@ -428,7 +428,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "What is 8 take away 3?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many we take away from 8.",
   "steps": [
    "There are 8 counters first.",
    "Draw an X on 3 counters.",

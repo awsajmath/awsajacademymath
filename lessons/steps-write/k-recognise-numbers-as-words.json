@@ -12559,7 +12559,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "Which numeral do we write for four?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the word and the numeral for 2 cards.",
   "steps": [
    "Pick the word four.",
    "Say it. Count: 1, 2, 3, 4.",

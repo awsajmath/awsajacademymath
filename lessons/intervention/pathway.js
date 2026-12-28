@@ -199,7 +199,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const hwOf = root => getJson(root + 'home/hw_index.json').then(d => (d && d.hw) || {});
   const supOf = root => getJson(root + 'home/support_chains.json').then(d => d || {});
   // lessons with no Number Fluency level: no Fluency chip on their row (lessons/_kit/build_number_fluency.py writes the list)
-  const msOf = root => getJson(root + 'lessons/mastery/list.json').then(d => { const o = {}; (d || []).forEach(k => { o[k] = 1; }); return o; });   // lessons with Mastery Practice
+  const msOf = root => getJson(root + 'lessons/mastery/list.json').then(d => { const o = {}; (d || []).forEach(k => { o[k] = 1; }); return o; });   // lessons with Advanced Practice
   const nfOf = root => getJson(root + 'home/nf_index.json').then(d => { const o = {}; ((d && d.none) || []).forEach(k => { o[k] = 1; }); return o; });
   const NF_ZAP = 'M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z';
   // Extra Practice (S03 A, Tim 23 Dec): home/xp_index.json is made from the lesson folders (lessons/_kit/build_xp_index.py);
@@ -363,32 +363,31 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const supChips = k => { const ch = (ctx.sup || {})[k] || []; if (!ch.length) return '';
       return `<span class="ll-sup" data-support-chain="${esc(k)}"><small>Support</small>${ch.map(([g, s2, t]) => { const c = SUP_COL[g] || ['#EDE8DE', '#1A1614'];
         return `<button type="button" class="ll-sc" data-sup-grade="${g}" data-sup-lesson="${esc(s2)}" data-sup-title="${esc(t || s2)}" aria-haspopup="dialog" aria-expanded="false" style="background:${c[0]};color:${c[1]}" title="${esc('Support lesson, ' + (SUP_NM[g] || g) + ': ' + (t || s2) + ' (opens its lesson row)')}">${g === 'PK' ? 'P' : g.replace('G', '')}</button>`; }).join('')}</span>`; };
-    // a lesson's buttons: PDF, Slides, Print, Fluency, Group, HW, Extra Practice, Mastery Practice, More resources
+    // a lesson's buttons: PDF, Slides, Fluency, Group, HW, Extra Practice, Advanced Practice, More resources
     const SOON = '<small class="ll-soon"> · coming</small>';
     const btns = (l, grade, pw, id, sup) => {
       const p = root + l.path, k = slugOf(l.path), asg = !!(window.AwsajAssign && window.AwsajAssign.on(k)), hw = ctx.hw[k], xp = (ctx.xp || {})[k];     // the lesson's sequence timeline follows this strand (lessons/player/seqbar.js)
-      // the grade level row (Tim 16 Dec): green PDF, Slides, Print, Group, HW (print view), Extra Practice (its slides), More resources
-      const PDF = (l.sheet ? lb(p + '#sheet' + pw, 'play', 'PDF', 'The student sheet PDF, in the lesson', 'll-pdf', ` data-sheet-lesson="${esc(l.path)}"`) : ''),
-        SLIDES = lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`),
-        PRINT = lb(p + '#print', 'print', 'Print', 'Print: check off the parts you want, then print or save as PDF', '', ` data-print-lesson="${esc(l.path)}"`),
+      // the grade level row (Tim 16 Dec): green PDF, Slides, Group, HW, Extra Practice (its slides), More resources
+      const PDF = (l.sheet ? lb(p + '#sheet' + pw, 'play', 'PDF', 'The student sheet, to show in the lesson or to print', 'll-pdf', ` data-sheet-lesson="${esc(l.path)}"`) : ''),
+        SLIDES = lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, to show with pens and tools or to print', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`),
         NF = (ctx.nf && ctx.nf[k] ? '' : `<a class="ll-b ll-nf" href="${esc(p + '?nf=1#slides' + pw)}" target="_blank" rel="noreferrer" title="Number Fluency: a 2 minute class round of this lesson's facts (This lesson's mix)" data-nf-lesson="${esc(l.path)}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="${NF_ZAP}"/></svg>Fluency</a>`),
-        GROUP = lb(p + '#slides&group' + pw, 'group', 'Group', 'Group lesson: opens the short lesson for small groups (2 or 3 groups)', 'll-grp', ` data-group-view="${esc(l.path)}"`),
-        HW = (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw) + '&print=sheet.html', 'sheet', 'HW', "Homework: this lesson's homework paper, ready to print or save as PDF", '', ` data-hw-lesson="${esc(l.path)}"`)
+        GROUP = lb(p + '#slides&group' + pw, 'group', 'Group', 'Group lesson: the short lesson for 2 or 3 groups, to show or to print', 'll-grp', ` data-group-view="${esc(l.path)}"`),
+        HW = (hw ? lb(root + 'lessons/paper/?src=' + encodeURIComponent(hw) + '&print=sheet.html', 'sheet', 'HW', "Homework: this lesson's homework paper, to show or to print", '', ` data-hw-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW${SOON}</span>`),
         // Extra Practice (S03 A): opens the lesson at its first Extra Practice slide (lessons/<slug>/#extra, lessons/player/nav.js)
-        XPA = lb(p + '#extra' + pw, 'sheet', asg ? 'Extra' : 'Extra Practice', 'Extra Practice: opens the lesson at its Extra Practice slides (for early finishers or another day)', '', ` data-xp-lesson="${esc(l.path)}"`),
+        XPA = lb(p + '#extra' + pw, 'sheet', asg ? 'Extra' : 'Extra Practice', "Extra Practice: more problems like today's. For students who need more practice.", '', ` data-xp-lesson="${esc(l.path)}"`),
         XP = (xp ? XPA : ((ctx.xp || {}).$ready && setTimeout(() => xpLate(p, XPA), 0),
           `<span class="ll-b ll-off" data-xp-lesson="${esc(l.path)}" data-xp-dir="${esc(p)}" aria-disabled="true" title="Extra Practice: coming">${ic('sheet', 18)}Extra Practice${SOON}</span>`)),
-        // Mastery Practice where Answer key was (Tim, 23 Dec): the lesson at its Mastery Practice part; the answer keys are on the
+        // Advanced Practice where Answer key was (Tim, 23 Dec): the lesson at that part; the answer keys are on the
         // Key button in the lesson's PDF view (lessons/player/simplebar.js). lessons/mastery/list.json lists the lessons that have it
-        MS = ((ctx.ms || {})[k] ? lb(p + '#mastery' + pw, 'sheet', asg ? 'Mastery' : 'Mastery Practice', 'Mastery Practice: charts, practice front and back, and an exit ticket', '', ` data-mastery-lesson="${esc(l.path)}"`)
-          : `<span class="ll-b ll-off" data-mastery-lesson="${esc(l.path)}" aria-disabled="true" title="Mastery Practice: coming">${ic('sheet', 18)}Mastery<small class="ll-soon keep"> · coming</small></span>`),
+        MS = ((ctx.ms || {})[k] ? lb(p + '#mastery' + pw, 'sheet', asg ? 'Advanced' : 'Advanced Practice', 'Advanced Practice: advanced independent practice. For students who are ready to work alone.', '', ` data-mastery-lesson="${esc(l.path)}"`)
+          : `<span class="ll-b ll-off" data-mastery-lesson="${esc(l.path)}" aria-disabled="true" title="Advanced Practice: coming">${ic('sheet', 18)}Advanced<small class="ll-soon keep"> · coming</small></span>`),
         MR = `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" data-mr-grade="${esc(grade)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
       // the standard lesson row in three labeled groups (Tim, 19 Dec, mockup 07 B; the same as index.html maRowGroups):
-      // TEACH (PDF, Slides, Group, Fluency) · PRACTICE (Print, HW, Extra Practice, Mastery Practice) · HELP (More resources, support chips)
+      // TEACH (PDF, Slides, Group, Fluency) · PRACTICE (HW, Extra Practice, Advanced Practice) · HELP (More resources, support chips)
       const G = (k, label, html) => `<span class="ll-g ll-g-${k}" role="group" aria-label="${label}"><small class="ll-gl" aria-hidden="true">${label.toUpperCase()}</small><span class="ll-gb">${html}</span></span>`;
       const teach = PDF + SLIDES + GROUP + NF, ASG = asg ? `<button type="button" class="ll-b ll-asg" data-assign-lesson="${esc(l.path)}" title="Assign: check off the parts, then send them to Seesaw or Google Classroom">Assign</button>` : '',
-        practice = PRINT + HW + XP + MS + ASG, help = MR + (sup || '');
+        practice = HW + XP + MS + ASG, help = MR + (sup || '');
       return G('teach', 'Teach', teach) + G('practice', 'Practice', practice) + G('help', 'Help', help);
     };
     ctx.supRow = (s2, g, t) => { const l = Object.values(by).find(x => slugOf(x.path) === s2);
@@ -551,7 +550,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         return { cls: 'pwl pwl-g' + r.grade, label: (GNAME[r.grade] || r.grade) + ' rung',
           html: head(`Grade rung ${i + 1} of ${nR} · ${view === 'crit' ? 'Short path' : 'Full path'} · ${plural(L.length, 'lesson')}`, (GNAME[r.grade] || r.grade) + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '')) +
             `<div class="pwl-pb"><h3>Lessons</h3><ol class="gl-ls" data-glance-rung-lessons="${r.grade}">${L.map((x, n) => `<li><button type="button" class="gl-lt" data-glance-go="lesson" data-id="${esc(x.id)}" data-step="${esc(x.st.step)}" data-grade="${r.grade}"><small>${n + 1}${view === 'full' && x.st.critical ? ' · Critical' : ''}</small>${esc(lt(x))}</button>` +
-              (by[x.id] ? lb(root + by[x.id].path + '#slides&pw=' + encodeURIComponent(s.id), 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-open-lesson="${esc(by[x.id].path)}"`) : '<span class="ll-none">Not built yet</span>') + '</li>').join('') || '<li class="ll-none">No Short path lessons at this grade</li>'}</ol>` +
+              (by[x.id] ? lb(root + by[x.id].path + '#slides&pw=' + encodeURIComponent(s.id), 'play', 'Slides', 'The lesson slides, to show with pens and tools or to print', 'pri', ` data-open-lesson="${esc(by[x.id].path)}"`) : '<span class="ll-none">Not built yet</span>') + '</li>').join('') || '<li class="ll-none">No Short path lessons at this grade</li>'}</ol>` +
             `<h3>Assessments</h3><div class="as-strip">${rungAs(r, 'pre')}${rungAs(r, 'post')}${rungAs(r, 'postb')}</div>` +
             `<button type="button" class="gl-go" data-glance-go="rung-open" data-grade="${r.grade}">Show these lessons in the chart above</button></div>` };
       }
@@ -577,7 +576,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // re-audit 20 Dec (R07): the grades this strand's ladder really covers (from its rungs), e.g. "PK4 to Grade 4", "K to Grade 5"
     const spanNm = g => (g === 'PK' ? 'PK4' : g === 'K' ? 'K' : GNAME[g] || g), rg = (s.rungs || []).map(r => r.grade).filter(Boolean);
     const span = rg.length ? (rg.length === 1 ? spanNm(rg[0]) : spanNm(rg[0]) + ' to ' + spanNm(rg[rg.length - 1])) : 'PK4 to Grade 5';
-    const views = `<div class="pw-views" role="group" aria-label="Which lessons">${nCU ? `<button type="button" data-view="catch" aria-pressed="${cuOn}"><b>Catch-up path</b><span>${plural(nCU, 'short lesson')}</span></button>` : ''}<button type="button" data-view="crit" aria-pressed="${!full && !cuOn}"><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
+    const views = `<div class="pw-views" role="group" aria-label="Which lessons">${nCU ? `<button type="button" data-view="catch" aria-pressed="${cuOn}" title="Short version of each lesson, about 15 minutes. For 1 or 2 grades behind."><b>Catch-up path</b><span>${plural(nCU, 'short lesson')}</span></button>` : ''}<button type="button" data-view="crit" aria-pressed="${!full && !cuOn}" title="Whole lessons, key ones only. For 3 or more grades behind."><b>Short path</b><span>${plural(nLP, 'key lesson')}</span></button><button type="button" data-view="full" aria-pressed="${full}" title="Every lesson. After a step check that is not passed yet."><b>Full path</b><span>all ${plural(nLA, 'lesson')}</span></button></div>`;
     const poster = `<header class="pwp" data-pw-poster="${esc(s.id)}" style="--sc:${COLP[0]};--sc-ink:${COLP[1]}"><div class="pwp-l">` +
       `<div class="pwp-k mono" data-pw-span>Intervention pathway · ${esc(span)}</div><h2 class="pwp-t" data-strand-name="${esc(s.id)}"><b>${esc(nm[0])}</b>${nm.length > 1 ? `<i>${esc(nm.slice(1).join(' ').toLowerCase())}.</i>` : ''}</h2>` +
       (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
@@ -881,10 +880,14 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     if (!Array.isArray(gs) || !gs.some(g => g && g.path === 'iv')) return;
     const key = el.__nsKey;
     nsLoad(ctx.root).then(() => window.AwsajNext && window.AwsajNext.load(ctx.root)).then(X => { const N = window.AwsajNext; if (!N || !X || !X.cal || el.__nsKey !== key) return;
-      const mine = g => { if (g.strand === ctx.s.id) return true; const r = N.now(g, X); return !!r && r.strand === ctx.s.id; };
-      N.groupsOn('').filter(mine).reverse().forEach(g => { const box = document.createElement('div'); el.prepend(box);
+      const mine = g => { if (g.path !== 'iv') return N.stillOf(g).some(x => x.s === ctx.s.id); if (g.strand === ctx.s.id) return true; const r = N.now(g, X); return !!r && r.strand === ctx.s.id; };
+      // a group that moved to the grade level pathway shows here too while its retest or domain assessment is still to give
+      const all = (N.groupsOn('').concat(gs.filter(g => g && g.name && N.note(g)))).filter(mine), top = (all.find(g => g.path === 'iv' && g.strand === ctx.s.id) || {}).id;
+      all.reverse().forEach(g => { const box = document.createElement('div'); el.prepend(box);
         // the lessons under it open on the group's own path (Catch-up, Short or Full)
-        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.way && g1.strand === ctx.s.id && !/^#catch/.test(location.hash) ? N.wayOf(g1) : ''; if (!w || w === way) return; way = w; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
+        // (with 2 or more groups: the top one's, then the one whose path changes). After a step check that is not passed yet: the Full path
+        // a group saved with no path yet: the view the teacher picked here stays
+        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.strand === ctx.s.id && !/^#catch/.test(location.hash) ? (r.extra ? 'full' : g1.way || way ? N.wayOf(g1) : '') : ''; if (!w || w === way) return; const first = !way; way = w; if (first && g.id !== top) return; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
         el.__nsStop.push(N.mount(box, g.id, { root: ctx.root, onStep })); }); });
   }
   // mount a strand's ladder in el (the home app); returns a promise

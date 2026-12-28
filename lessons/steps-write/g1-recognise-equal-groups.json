@@ -663,7 +663,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Count in 4s for 3 groups. Where do we stop?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many to draw in 3 equal groups.",
   "steps": [
    "Pick 4 for each group.",
    "Draw 4 dots in each box.",
@@ -680,7 +680,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "Move 1 dot to another group. What are the groups now?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 equal groups and 3 unequal groups of 9 dots.",
   "steps": [
    "Share 9 dots into 3 groups: 3, 3, 3.",
    "They are all the same: equal.",

@@ -414,12 +414,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "The minute hand is on 8. How many minutes to 5?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 times between half past 4 and 5 o'clock.",
   "steps": [
    "After half past, we say minutes to the next hour.",
    "The next hour is 5 o'clock.",
    "Put the minute hand on 8. Count in 5s to 12: 20.",
-   "So it is 20 minutes to 5."
+   "So it is 20 minutes to 5. Now find another way."
   ],
   "why": "After half past, we count the minutes to the next hour.",
   "say": [
@@ -476,7 +476,7 @@
    "The minute hand is on 10.",
    "Count in 5s to 12: 5, 10. That is 10 minutes to.",
    "We do not know the hour, so pick one: 4.",
-   "So it could be 10 minutes to 4."
+   "So it could be 10 minutes to 4. Now find another way."
   ],
   "why": "The minute hand tells the minutes and the hour hand tells the hour.",
   "say": [

@@ -168,12 +168,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "1 minute is 60 seconds. How many seconds are 3 minutes?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times in seconds between 3 and 4 minutes.",
   "steps": [
    "1 minute = 60 seconds.",
    "3 minutes = 180 seconds.",
    "4 minutes = 240 seconds.",
-   "So 190, 200 and 225 seconds work."
+   "So 190, 200 and 225 seconds work. Now find another way."
   ],
   "why": "The number must be between 180 and 240.",
   "say": [
@@ -449,7 +449,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "1 hour is 60 minutes. How many minutes are 3 hours?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: times that are equal in different units.",
   "steps": [
    "1 day = 24 hours, so 2 days = 48 hours.",
    "1 hour = 60 minutes, so 3 hours = 180 minutes.",

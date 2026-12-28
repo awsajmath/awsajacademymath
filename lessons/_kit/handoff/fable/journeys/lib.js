@@ -653,22 +653,23 @@ class Teacher {
   }
 
   /* ----- print, PDFs, extra practice ----- */
-  async printMenu(preset = 'lesson', layout) {
-    await this.tapSel('#navPrint'); await this.page.waitForTimeout(200);
-    await this.tapSel(`#navPrintBox [data-pre="${preset}"]`);
-    if (layout) await this.tapSel(`#navPrintBox [data-l="${layout}"]`);
-    const [pg] = await Promise.all([this.ctx.waitForEvent('page', { timeout: 20000 }), this.tapSel('#navPrintBox .pp-go')]);
-    this.bind(pg);
-    // time until the print document has its pages (what the teacher waits for)
+  // the Print screen (lessons/player/printscreen.js): 'lesson' = the whole student sheet, 'all' = with Extra Practice and Homework
+  async printMenu(preset = 'lesson') {
+    await this.tapSel('#navPrint');
+    const on = () => this.page.evaluate(() => [...document.querySelectorAll('#navPrintBox .pz [data-pick].on')].map(b => b.dataset.pick));
+    const want = preset === 'all' ? ['extra', 'hw'] : [];
+    if (await this.page.locator('#navPrintBox .pz-a[aria-checked=true]').count() === 0) await this.tapSel('#navPrintBox [data-pick=sheet]');
+    for (const k of ['slides', 'extra', 'ms', 'hw']) if ((await on()).includes(k) !== want.includes(k) && await this.page.locator(`#navPrintBox .t-${k}:not([disabled])`).count()) await this.tapSel(`#navPrintBox .t-${k}`);
+    // time until the preview has its pages (what the teacher waits for)
     const t0 = Date.now(); let info = {};
-    for (let i = 0; i < 120; i++) { info = await pg.evaluate(() => ({ pages: document.querySelectorAll('.page').length, text: document.body ? document.body.innerText.length : 0, title: document.title })).catch(() => ({}));
-      if (info.pages > 0) break; await pg.waitForTimeout(500); }
-    info.readyMs = Date.now() - t0; await pg.waitForTimeout(600);
-    if (info.readyMs > 5000) this.cur.checks.push({ id: 'print-slow', ok: false, level: 'warn', msg: `the print document took ${Math.round(info.readyMs / 1000)} s to show its pages` });
-    try { const f = `${this.rec.journey}_${this.rec.pass}_${this.cfg.name}_print_${this.n}.jpg`.replace(/[^\w.-]/g, '_'); await pg.screenshot({ path: path.join(this.run.out, 'shots', f), type: 'jpeg', quality: 60, timeout: 8000 }); this.cur.extraShot = 'shots/' + f; } catch (e) { }
-    await pg.close(); await this.page.bringToFront();
-    if (!info.pages && !(info.text > 200)) this.cur.checks.push({ id: 'print-doc', ok: false, level: 'fail', msg: 'print document opened empty' });
-    return { note: `print "${preset}" opened a tab: ${info.pages || 0} pages, ${info.text || 0} chars, ready after ${Math.round(info.readyMs / 100) / 10} s` };
+    for (let i = 0; i < 120; i++) { info = await this.page.evaluate(() => { const f = document.querySelector('.pz-doc'), d = f && f.contentDocument, b = document.querySelector('.pz-print'); return b && !b.disabled && d ? { pages: d.querySelectorAll('.pzp').length, text: d.body.innerText.length } : {}; });
+      if (info.pages > 0) break; await this.page.waitForTimeout(500); }
+    info.readyMs = Date.now() - t0;
+    if (info.readyMs > 5000) this.cur.checks.push({ id: 'print-slow', ok: false, level: 'warn', msg: `the Print screen took ${Math.round(info.readyMs / 1000)} s to show its pages` });
+    try { const f = `${this.rec.journey}_${this.rec.pass}_${this.cfg.name}_print_${this.n}.jpg`.replace(/[^\w.-]/g, '_'); await this.page.screenshot({ path: path.join(this.run.out, 'shots', f), type: 'jpeg', quality: 60, timeout: 8000 }); this.cur.extraShot = 'shots/' + f; } catch (e) { }
+    await this.page.keyboard.press('Escape');
+    if (!info.pages) this.cur.checks.push({ id: 'print-doc', ok: false, level: 'fail', msg: 'the Print screen has no pages' });
+    return { note: `print "${preset}": ${info.pages || 0} pages in the preview, ready after ${Math.round(info.readyMs / 100) / 10} s` };
   }
   /** the PDFs a teacher opens from the player (sheet.pdf, extra.pdf): they must exist; then come back to the lesson */
   async openPdf(which = 'sheet') {

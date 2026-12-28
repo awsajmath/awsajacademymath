@@ -371,12 +371,12 @@
   "box": ["5", "3"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 subtractions with an answer of 4.",
   "steps": [
    "One part is 4.",
    "Pick 2 for the other part.",
    "4 and 2 make 6. The whole is 6.",
-   "So 6 − 2 = 4."
+   "So 6 − 2 = 4. Now find another way."
   ],
   "why": "The same part can be in many wholes.",
   "say": [
@@ -475,7 +475,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many cars are not blue.", "k", 26]}, {"k": "story", "nums": ["7", "2"], "q": "Find how many cars are not blue."}, {"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}]]
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many balloons are not red.",
   "steps": [
    "The whole is 7 balloons.",
    "Color 3 red.",
