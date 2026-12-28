@@ -48,6 +48,17 @@ others are spread between them; a step with no change of its own keeps the last 
 part (double number line), the result carried down ("carry 277 down"), part tabs across the top (done ✓ light, the
 current part filled in its color, "Check" when the parts are compared), "Part 2 of 2 · Step 3 of 3".
 
+## The problem at the top (28 Dec 2026)
+The top of the window shows the whole problem at every step: its words, and beside them its own number sentence, story, table or
+picture, copied from the slide (`headPics`, `headCopy` and `headSync` in probsteps.js). `textOf` reads words only, and many slides draw
+the number sentence as a picture, so the words alone are often not the whole problem.
+- A drawn **number sentence or story** always shows, unless the words say it already.
+- A **picture or a table** shows as soon as a step does not have the same one large, and then it stays.
+- Never at the top: the finished picture (`.ms-kp`), the marks of Show answer (`[data-mg]`), the first step that "finish it" problems
+  give (`.ms-aid`).
+- The check: `node lessons/_kit/steps_head_check.js <lesson> ...` (`--open` presses through every step and looks at the fit too). Run it
+  after a new lesson, a new kind of slide picture, or a change to the problem line.
+
 ## Color key (one color per role, everywhere: problem line, picture, notes)
 | Role | Color | Never color alone: also |
 |---|---|---|
