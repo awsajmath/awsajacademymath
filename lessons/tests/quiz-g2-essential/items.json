@@ -5286,7 +5286,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -5305,6 +5305,12 @@
         "where": "quiz-g2-essential W19 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-essential W19 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -5479,22 +5485,22 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
-       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is. 54 + / − 19 = ? ? = ___ cm",
+       "prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.",
+       "form_prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug. 70 + / − 16 = ? ? = ___ in",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "35",
+       "answer": "86",
        "accept": [
-        "35"
+        "86"
        ],
-       "paper_answer": "54 − 19 = ?",
-       "answer_full": "54 − 19 = ? · ? = 35 cm",
+       "paper_answer": "70 + 16 = ?",
+       "answer_full": "70 + 16 = ? · ? = 86 inches",
        "points": 1,
-       "help": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
-       "read_aloud": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
+       "help": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.",
+       "read_aloud": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.",
        "model_boxes": false,
-       "answer_line": "54 + / − 19 = ? ? = ___ cm",
+       "answer_line": "70 + / − 16 = ? ? = ___ in",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5508,14 +5514,15 @@
         "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
         "slug": "g2-solve-longer-by-problems-using-bar-models",
         "week": "W15",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "Exit ticket 2",
+        "helper": "cmp"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "29": "19",
-        "64": "54"
+        "26": "16",
+        "40": "70",
+        "66": "86"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7891,7 +7898,7 @@
      "key": "quiz-g2-essential/w33-key.pdf",
      "html": "quiz-g2-essential/w33.html",
      "key_html": "quiz-g2-essential/w33-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7910,7 +7917,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -7932,13 +7939,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g2-essential W33 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g2-essential W33 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 4
      },
      "items": [
       {
@@ -8063,22 +8076,27 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Draw 2 equal groups of 6.",
-       "form_prompt": "Draw 2 equal groups of 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle all the pictures that show 4 equal groups of 3.",
+       "form_prompt": "Circle all the pictures that show 4 equal groups of 3.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "2 plates with 6 counters on each",
-       "answer_full": "2 plates with 6 counters on each",
+       "answer": "A; C",
+       "accept": [
+        "A",
+        "C"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Draw 2 equal groups of 6.",
-       "read_aloud": "Draw 2 equal groups of 6.",
+       "help": "Circle all the pictures that show 4 equal groups of 3. Is it A, B or C?",
+       "read_aloud": "Circle all the pictures that show 4 equal groups of 3. Is it A, B or C?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8092,19 +8110,17 @@
         "url": "/lessons/g1-make-equal-groups/",
         "slug": "g1-make-equal-groups",
         "week": "W32",
-        "problem": "You Do 3",
-        "helper": "plates"
+        "problem": "You Do 5",
+        "helper": "labeled"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "2",
-        "4": "6"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g2-essential-w33-4",

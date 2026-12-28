@@ -10595,7 +10595,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -10629,13 +10629,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g3-standard W34 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g3-standard W34 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -10747,41 +10753,41 @@
        "ccss": [
         "3.MD.B.3"
        ],
-       "prompt": "1 circle = 10. How many circles show 40?",
-       "form_prompt": "1 circle = 10. How many circles show 40? ___ circles",
-       "form": "as on paper",
+       "prompt": "Draw 12 cars. 1 circle = 2 cars.",
+       "form_prompt": "Draw 12 cars. 1 circle = 2 cars. How many do you draw? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "6",
        "accept": [
-        "4"
+        "6"
        ],
-       "paper_answer": "4 circles",
-       "answer_full": "4 circles",
+       "paper_answer": "6 circles",
+       "answer_full": "6 circles",
        "points": 1,
-       "help": "1 circle = 10. How many circles show 40?",
-       "read_aloud": "1 circle = 10. How many circles show 40?",
+       "help": "Draw 12 cars. 1 circle = 2 cars.",
+       "read_aloud": "Draw 12 cars. 1 circle = 2 cars.",
        "model_boxes": false,
-       "answer_line": "___ circles",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g3-standard/w34.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G2_Draw_pictograms",
         "title": "Draw picture graphs",
         "url": "/lessons/g2-draw-pictograms/",
         "slug": "g2-draw-pictograms",
         "week": "W32",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "pictogram"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "30": "40",
-        "3": "4"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

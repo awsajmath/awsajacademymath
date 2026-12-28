@@ -4533,7 +4533,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -4596,22 +4596,24 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "1 part is circled. How many equal parts are there?",
-       "form_prompt": "1 part is circled. How many equal parts are there? ___ parts",
+       "prompt": "Count the equal parts. How many are shaded?",
+       "form_prompt": "Count the equal parts: (a) ___ parts How many are shaded? (b) ___ shaded Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "2; 1",
        "accept": [
-        "4"
+        "2; 1",
+        "2;1",
+        "2, 1"
        ],
-       "paper_answer": "4 equal parts",
-       "answer_full": "4 equal parts",
+       "paper_answer": "2 equal parts. 1 part shaded.",
+       "answer_full": "2 equal parts. 1 part shaded.",
        "points": 1,
-       "help": "1 part is circled. How many equal parts are there? How many parts? What number is missing in 1 box?",
-       "read_aloud": "1 part is circled. How many equal parts are there? How many parts? What number is missing in 1 box?",
+       "help": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
+       "read_aloud": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
        "model_boxes": false,
-       "answer_line": "___ parts",
+       "answer_line": "___ parts ___ shaded",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4625,8 +4627,8 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 2",
-        "helper": "ring_row"
+        "problem": "You Do 1",
+        "helper": "kite2"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as another assessment, as the lesson has it",
@@ -5122,13 +5124,25 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g1-standard W17",
         "rule": "count",
         "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W17 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W17 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -5156,7 +5170,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -5167,22 +5181,25 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "Find the length of the rope.",
-       "form_prompt": "Find the length of the rope. ___ m",
+       "prompt": "Circle the better unit to measure the classroom door.",
+       "form_prompt": "Circle the better unit to measure the classroom door.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
+       "kind": "choice",
+       "choices": [
+        "cm",
+        "m"
        ],
-       "paper_answer": "2 m",
-       "answer_full": "2 m",
+       "answer": "m",
+       "accept": [
+        "m"
+       ],
+       "paper_answer": "m",
+       "answer_full": "m",
        "points": 1,
-       "help": "Find the length of the rope. How many m?",
-       "read_aloud": "Find the length of the rope. How many m?",
+       "help": "Circle the better unit to measure the classroom door. Is it cm or m?",
+       "read_aloud": "Circle the better unit to measure the classroom door. Is it cm or m?",
        "model_boxes": false,
-       "answer_line": "___ m",
+       "answer_line": "cm m",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5196,14 +5213,12 @@
         "url": "/lessons/g1-measure-in-metres/",
         "slug": "g1-measure-in-metres",
         "week": "W17",
-        "problem": "Exit ticket 1",
-        "helper": "sticks_pic"
+        "problem": "Exit ticket 2",
+        "helper": "door_pic"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "2"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5217,41 +5232,41 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Double 8 cm.",
-       "form_prompt": "Double 8 cm. Double 8 cm = ___ cm",
+       "prompt": "A rope is 20 cm and 40 cm. Find the length altogether.",
+       "form_prompt": "A rope is 20 cm and 40 cm. Find the length altogether. 20 + 40 = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "16",
+       "answer": "60",
        "accept": [
-        "16"
+        "60"
        ],
-       "paper_answer": "16 cm",
-       "answer_full": "16 cm",
+       "paper_answer": "60 cm",
+       "answer_full": "60 cm",
        "points": 1,
-       "help": "Double 8 cm.",
-       "read_aloud": "Double 8 cm.",
+       "help": "A rope is 20 cm and 40 cm. Find the length altogether.",
+       "read_aloud": "A rope is 20 cm and 40 cm. Find the length altogether.",
        "model_boxes": false,
-       "answer_line": "Double 8 cm = ___ cm",
+       "answer_line": "20 + 40 = ___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w17.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "G1_Four_operations_with_lengths_and_heights",
         "title": "Four operations with lengths and heights",
         "url": "/lessons/g1-four-operations-with-lengths-and-heights/",
         "slug": "g1-four-operations-with-lengths-and-heights",
         "week": "W17",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "bar_model"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7": "8",
-        "14": "16"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6180,7 +6195,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -6209,6 +6224,12 @@
        {
         "level": "WARN",
         "where": "quiz-g1-standard W21 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W21 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -6339,41 +6360,41 @@
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Double 9 cm.",
-       "form_prompt": "Double 9 cm. Double 9 cm = ___ cm",
+       "prompt": "Pencil A is 15 cm. Pencil B is 9 cm. Find the difference.",
+       "form_prompt": "Pencil A is 15 cm. Pencil B is 9 cm. Find the difference. 15 − 9 = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "18",
+       "answer": "6",
        "accept": [
-        "18"
+        "6"
        ],
-       "paper_answer": "18 cm",
-       "answer_full": "18 cm",
+       "paper_answer": "6 cm",
+       "answer_full": "6 cm",
        "points": 1,
-       "help": "Double 9 cm.",
-       "read_aloud": "Double 9 cm.",
+       "help": "Pencil A is 15 cm. Pencil B is 9 cm. Find the difference.",
+       "read_aloud": "Pencil A is 15 cm. Pencil B is 9 cm. Find the difference.",
        "model_boxes": false,
-       "answer_line": "Double 9 cm = ___ cm",
+       "answer_line": "15 − 9 = ___ cm",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w21.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G1_Four_operations_with_lengths_and_heights",
         "title": "Four operations with lengths and heights",
         "url": "/lessons/g1-four-operations-with-lengths-and-heights/",
         "slug": "g1-four-operations-with-lengths-and-heights",
         "week": "W17",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "cmp"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7": "9",
-        "14": "18"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9036,7 +9057,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -9055,6 +9076,12 @@
         "where": "quiz-g1-standard W32",
         "rule": "count",
         "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W32 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -9123,29 +9150,30 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 2,
-        "lesson": "G1_Find_the_missing_number_within_20"
+        "week": 29,
+        "gap": 3,
+        "lesson": "G1_Subtract_from_a_10"
        },
        "ccss": [
-        "1.OA.D.8"
+        "1.OA.C.6"
        ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 14 − ___ = 6",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Use the ten frames.",
+       "form_prompt": "Use the ten frames. 20 − 2 = (a) ___ 20 − 8 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "18; 12",
        "accept": [
-        "8"
+        "18; 12",
+        "18, 12"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 (14 − 8 = 6)",
+       "paper_answer": "12",
+       "answer_full": "18 · 12",
        "points": 1,
-       "help": "Find the missing number. What number is missing in 14 minus box equals 6?",
-       "read_aloud": "Find the missing number. What number is missing in 14 minus box equals 6?",
+       "help": "Use the ten frames. What is 20 minus 2? What is 20 minus 8?",
+       "read_aloud": "Use the ten frames. What is 20 minus 2? What is 20 minus 8?",
        "model_boxes": false,
-       "answer_line": "14 − ___ = 6",
+       "answer_line": "20 − 2 = ___ 20 − 8 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -9154,20 +9182,17 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G1_Find_the_missing_number_within_20",
-        "title": "Find the missing number within 20",
-        "url": "/lessons/g1-find-the-missing-number-within-20/",
-        "slug": "g1-find-the-missing-number-within-20",
-        "week": "W30",
-        "problem": "You Do 2",
-        "helper": ""
+        "id": "G1_Subtract_from_a_10",
+        "title": "Subtract from a 10",
+        "url": "/lessons/g1-subtract-from-a-10/",
+        "slug": "g1-subtract-from-a-10",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "tf_take"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "11": "14",
-        "9": "6"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9526,7 +9551,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -9549,6 +9574,12 @@
        {
         "level": "WARN",
         "where": "quiz-g1-standard W34 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W34 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -9612,50 +9643,50 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 32,
-        "gap": 2,
-        "lesson": "G1_Word_problems_put_together_and_take_apart"
+        "week": 31,
+        "gap": 3,
+        "lesson": "G1_Compare_number_sentences"
        },
        "ccss": [
-        "1.OA.A.1"
+        "1.OA.D.7"
        ],
-       "prompt": "There are 14 balls. 5 balls are big. The rest are small. Find how many balls are small.",
-       "form_prompt": "There are 14 balls. 5 balls are big. The rest are small. Find how many balls are small. ? = ___",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 20 + 2 ___ 19 + 3",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "=",
        "accept": [
-        "9"
+        "="
        ],
-       "paper_answer": "9 small balls",
-       "answer_full": "9 small balls (5 + 9 = 14)",
+       "paper_answer": "20 + 2 = 19 + 3",
+       "answer_full": "20 + 2 = 19 + 3 (22 = 22)",
        "points": 1,
-       "help": "There are 14 balls. 5 balls are big. The rest are small. Find how many balls are small.",
-       "read_aloud": "There are 14 balls. 5 balls are big. The rest are small. Find how many balls are small.",
+       "help": "Write <, > or =. What number is missing in 20 plus 2 box 19 plus 3?",
+       "read_aloud": "Write <, > or =. What number is missing in 20 plus 2 box 19 plus 3?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "20 + 2 ___ 19 + 3",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-standard/w34.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Word_problems_put_together_and_take_apart",
-        "title": "Word problems: put together and take apart",
-        "url": "/lessons/g1-word-problems-put-together-and-take-apart/",
-        "slug": "g1-word-problems-put-together-and-take-apart",
-        "week": "W32",
-        "problem": "You Do 2",
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "W31",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "12": "14",
-        "3": "5"
+        "4": "2",
+        "5": "3",
+        "29": "19",
+        "34": "22",
+        "30": "20"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -9667,29 +9698,30 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 4,
-        "lesson": "G1_Find_the_missing_number_within_20"
+        "week": 29,
+        "gap": 5,
+        "lesson": "G1_Subtract_from_a_10"
        },
        "ccss": [
-        "1.OA.D.8"
+        "1.OA.C.6"
        ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 4 + ___ = 13",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 40 − 1 = (a) ___ 40 − 4 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "39; 36",
        "accept": [
-        "9"
+        "39; 36",
+        "39, 36"
        ],
-       "paper_answer": "9",
-       "answer_full": "9 (4 + 9 = 13)",
+       "paper_answer": "36",
+       "answer_full": "39 · 36",
        "points": 1,
-       "help": "Find the missing number. What number is missing in 4 plus box equals 13?",
-       "read_aloud": "Find the missing number. What number is missing in 4 plus box equals 13?",
+       "help": "Use the number line. What is 40 minus 1? What is 40 minus 4?",
+       "read_aloud": "Use the number line. What is 40 minus 1? What is 40 minus 4?",
        "model_boxes": false,
-       "answer_line": "4 + ___ = 13",
+       "answer_line": "40 − 1 = ___ 40 − 4 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -9698,20 +9730,17 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Find_the_missing_number_within_20",
-        "title": "Find the missing number within 20",
-        "url": "/lessons/g1-find-the-missing-number-within-20/",
-        "slug": "g1-find-the-missing-number-within-20",
-        "week": "W30",
-        "problem": "You Do 5",
-        "helper": ""
+        "id": "G1_Subtract_from_a_10",
+        "title": "Subtract from a 10",
+        "url": "/lessons/g1-subtract-from-a-10/",
+        "slug": "g1-subtract-from-a-10",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "bridge_line"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "16": "13",
-        "10": "4"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9760,7 +9789,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -9782,13 +9811,25 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g1-standard W36 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g1-standard W36 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W36 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -9849,43 +9890,41 @@
         "1.NBT.B.2",
         "1.NBT.B.3"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count. Write <, > or =.",
+       "form_prompt": "Count. Write <, > or =. 32 ___ 35",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "<",
        "accept": [
-        "1"
+        "<"
        ],
-       "paper_answer": "65 < 67",
-       "answer_full": "65 < 67 · 89 > 81",
+       "paper_answer": "32 < 35",
+       "answer_full": "32 < 35",
        "points": 1,
-       "help": "Write <, > or =. Which sign goes between 65 and 67: greater than, less than or equal to? Which sign goes between 89 and 81: greater than, less than or equal to?",
-       "read_aloud": "Write <, > or =. Which sign goes between 65 and 67: greater than, less than or equal to? Which sign goes between 89 and 81: greater than, less than or equal to?",
+       "help": "Count. Write <, > or =. Which sign goes between 32 and 35: greater than, less than or equal to?",
+       "read_aloud": "Count. Write <, > or =. Which sign goes between 32 and 35: greater than, less than or equal to?",
        "model_boxes": false,
-       "answer_line": "65 ___ 67 89 ___ 81",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": "32 ___ 35",
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-standard/w36.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "K_Compare_numbers_with_the_same_number_of_tens",
         "title": "Compare numbers with the same number of tens",
         "url": "/lessons/k-compare-numbers-with-the-same-number-of-tens/",
         "slug": "k-compare-numbers-with-the-same-number-of-tens",
         "week": "W36",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pair"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "85": "65",
-        "87": "67",
-        "91": "81",
-        "99": "89"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9950,29 +9989,29 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 32,
-        "gap": 4,
-        "lesson": "G1_Word_problems_put_together_and_take_apart"
+        "week": 31,
+        "gap": 5,
+        "lesson": "G1_Compare_number_sentences"
        },
        "ccss": [
-        "1.OA.A.1"
+        "1.OA.D.7"
        ],
-       "prompt": "There are 8 hats and 8 scarves in a shop. Find how many hats and scarves there are in all.",
-       "form_prompt": "There are 8 hats and 8 scarves in a shop. Find how many hats and scarves there are in all. ? = ___",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 5 + 4 ___ 5 + 6",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "13",
+       "answer": "<",
        "accept": [
-        "13"
+        "<"
        ],
-       "paper_answer": "5 + 8 = 13 things",
-       "answer_full": "5 + 8 = 13 things",
+       "paper_answer": "5 + 4 < 5 + 6",
+       "answer_full": "5 + 4 < 5 + 6",
        "points": 1,
-       "help": "There are 8 hats and 8 scarves in a shop. Find how many hats and scarves there are in all.",
-       "read_aloud": "There are 8 hats and 8 scarves in a shop. Find how many hats and scarves there are in all.",
+       "help": "Compare. Use the bar models. What number is missing in 5 plus 4 box 5 plus 6?",
+       "read_aloud": "Compare. Use the bar models. What number is missing in 5 plus 4 box 5 plus 6?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "5 + 4 ___ 5 + 6",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -9981,18 +10020,20 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Word_problems_put_together_and_take_apart",
-        "title": "Word problems: put together and take apart",
-        "url": "/lessons/g1-word-problems-put-together-and-take-apart/",
-        "slug": "g1-word-problems-put-together-and-take-apart",
-        "week": "W32",
-        "problem": "You Do 5",
-        "helper": ""
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "two_bars"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "9": "8"
+        "3": "4",
+        "4": "5",
+        "5": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -10359,7 +10400,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -10390,6 +10431,12 @@
         "where": "quiz-g1-standard W38 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-standard W38 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -10565,25 +10612,25 @@
        "review_of": {
         "week": 33,
         "gap": 5,
-        "lesson": "G1_Word_problems_how_many_more_how_many_fewer"
+        "lesson": "G1_Word_problems_within_20_bar_models"
        },
        "ccss": [
         "1.OA.A.1"
        ],
-       "prompt": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
-       "form_prompt": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has. ? = ___",
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "11",
+       "answer": "12",
        "accept": [
-        "11"
+        "12"
        ],
-       "paper_answer": "5 + 6 = 11 beads",
-       "answer_full": "5 + 6 = 11 beads",
+       "paper_answer": "8 + 4 = 12 apples",
+       "answer_full": "8 + 4 = 12 apples",
        "points": 1,
-       "help": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
-       "read_aloud": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
+       "help": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "read_aloud": "There are 8 green apples and 4 red apples. Find how many apples in all.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -10594,19 +10641,20 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Word_problems_how_many_more_how_many_fewer",
-        "title": "Word problems: how many more, how many fewer",
-        "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
-        "slug": "g1-word-problems-how-many-more-how-many-fewer",
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
         "week": "W33",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "bm"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "8": "5",
-        "4": "6"
+        "6": "4",
+        "7": "8",
+        "13": "12"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

@@ -8411,7 +8411,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -8428,6 +8428,12 @@
        {
         "level": "WARN",
         "where": "quiz-k-standard W29 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-standard W29 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -8604,20 +8610,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Find the parts and the whole.",
-       "form_prompt": "Find the parts and the whole.",
+       "prompt": "Birds in the sky and in the tree. Find the parts and the whole.",
+       "form_prompt": "Birds in the sky and in the tree. Find the parts and the whole.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 is a part",
+       "answer": "2 in the sky, 4 in the tree",
        "accept": [
-        "4 is a part"
+        "2 in the sky, 4 in the tree"
        ],
-       "paper_answer": "4 is a part",
-       "answer_full": "4 is a part. 1 is a part. The whole is 5.",
+       "paper_answer": "2 in the sky, 4 in the tree",
+       "answer_full": "2 in the sky, 4 in the tree. 2 is a part. 4 is a part. The whole is 6.",
        "points": 1,
-       "help": "Find the parts and the whole.",
-       "read_aloud": "Find the parts and the whole.",
+       "help": "Birds in the sky and in the tree. Find the parts and the whole.",
+       "read_aloud": "Birds in the sky and in the tree. Find the parts and the whole.",
        "model_boxes": false,
        "answer_line": "<!--PF-->",
        "scoring": "auto",
@@ -8633,15 +8639,12 @@
         "url": "/lessons/k-introduce-parts-and-wholes/",
         "slug": "k-introduce-parts-and-wholes",
         "week": "W25",
-        "problem": "You Do 1",
-        "helper": "hoops"
+        "problem": "Exit ticket 1",
+        "helper": "who_has"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "6": "4",
-        "7": "5"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

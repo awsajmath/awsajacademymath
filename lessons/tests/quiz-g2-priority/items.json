@@ -7671,7 +7671,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -7706,6 +7706,12 @@
        {
         "level": "WARN",
         "where": "quiz-g2-priority W28 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-priority W28 4",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
@@ -7873,8 +7879,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
-       "form_prompt": "5 children chose football. Saad drew this. Is Saad right? Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "5 children chose red. Draw the circles.",
+       "form_prompt": "5 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -7882,13 +7888,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 5 children: 5 circles, not 4.",
+       "paper_answer": "5 circles",
+       "answer_full": "5 circles",
        "points": 1,
-       "help": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
-       "read_aloud": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
+       "help": "5 children chose red. Draw the circles.",
+       "read_aloud": "5 children chose red. Draw the circles.",
        "model_boxes": false,
-       "answer_line": "Yes No Saad needs ___ circles.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7902,14 +7908,13 @@
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W23",
-        "problem": "You Do 6",
-        "helper": "symrow"
+        "problem": "You Do 1",
+        "helper": "pictogram"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "7": "5",
-        "6": "4"
+        "4": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8799,7 +8804,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -8816,6 +8821,18 @@
        {
         "level": "WARN",
         "where": "quiz-g2-priority W33 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-priority W33 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-priority W33 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -8926,7 +8943,7 @@
         "helper": "arr"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8945,22 +8962,23 @@
        "ccss": [
         "2.OA.C.4"
        ],
-       "prompt": "Draw 2 equal groups of 6.",
-       "form_prompt": "Draw 2 equal groups of 6. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. There are (a) ___ equal groups of (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "2; 5",
        "accept": [
-        "1"
+        "2; 5",
+        "2, 5"
        ],
-       "paper_answer": "2 plates with 6 counters on each",
-       "answer_full": "2 plates with 6 counters on each",
+       "paper_answer": "2 equal groups of 5",
+       "answer_full": "2 equal groups of 5",
        "points": 1,
-       "help": "Draw 2 equal groups of 6.",
-       "read_aloud": "Draw 2 equal groups of 6.",
+       "help": "Complete the sentence.",
+       "read_aloud": "Complete the sentence.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "There are ___ equal groups of ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8974,15 +8992,12 @@
         "url": "/lessons/g1-make-equal-groups/",
         "slug": "g1-make-equal-groups",
         "week": "W32",
-        "problem": "You Do 3",
-        "helper": "plates"
+        "problem": "You Do 1",
+        "helper": "ring_rows"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "2",
-        "4": "6"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

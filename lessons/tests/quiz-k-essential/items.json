@@ -4297,7 +4297,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -4320,6 +4320,12 @@
        {
         "level": "WARN",
         "where": "quiz-k-essential W16 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-essential W16 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -4496,43 +4502,38 @@
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Circle groups of ten. Count.",
-       "form_prompt": "Circle groups of ten. Count. ___ in all",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 10 + ___ = 15",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "5",
        "accept": [
-        "12"
+        "5"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Circle groups of ten. Count. How many in all?",
-       "read_aloud": "Circle groups of ten. Count. How many in all?",
+       "help": "Find the missing number. What number is missing in 10 plus box equals 15?",
+       "read_aloud": "Find the missing number. What number is missing in 10 plus box equals 15?",
        "model_boxes": false,
-       "answer_line": "___ in all",
+       "answer_line": "10 + ___ = 15",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-k-essential/w16.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "W12",
-        "problem": "You Do 1",
-        "helper": "rows10"
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "slug": "k-understand-14-15-and-16",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "32": "12"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -5695,13 +5696,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-essential W22 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "where": "quiz-k-essential W22 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -5849,7 +5850,7 @@
         "helper": "track"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5868,43 +5869,38 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Count the cups. Write <, > or =.",
-       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 7 cups ___ 2 cups",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "=",
+       "answer": ">",
        "accept": [
-        "="
+        ">"
        ],
-       "paper_answer": "=",
-       "answer_full": "=",
+       "paper_answer": ">",
+       "answer_full": ">",
        "points": 1,
-       "help": "Count the cups. Write <, > or =. Which sign goes between 3 and 3: greater than, less than or equal to?",
-       "read_aloud": "Count the cups. Write <, > or =. Which sign goes between 3 and 3: greater than, less than or equal to?",
+       "help": "Write <, > or =.",
+       "read_aloud": "Write <, > or =.",
        "model_boxes": false,
-       "answer_line": "3 ___ 3",
+       "answer_line": "7 cups ___ 2 cups",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-k-essential/w22.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "K_Compare_capacity",
         "title": "Compare capacity",
         "url": "/lessons/k-compare-capacity/",
         "slug": "k-compare-capacity",
         "week": "W17",
-        "problem": "You Do 4",
-        "helper": "holds_row"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "3"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7114,7 +7110,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
@@ -7127,10 +7123,16 @@
         "where": "quiz-k-essential W29",
         "rule": "count",
         "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-essential W29 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -7312,20 +7314,20 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Find the parts and the whole.",
-       "form_prompt": "Find the parts and the whole.",
+       "prompt": "Birds in the sky and in the tree. Find the parts and the whole.",
+       "form_prompt": "Birds in the sky and in the tree. Find the parts and the whole.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4 is a part",
+       "answer": "2 in the sky, 4 in the tree",
        "accept": [
-        "4 is a part"
+        "2 in the sky, 4 in the tree"
        ],
-       "paper_answer": "4 is a part",
-       "answer_full": "4 is a part. 1 is a part. The whole is 5.",
+       "paper_answer": "2 in the sky, 4 in the tree",
+       "answer_full": "2 in the sky, 4 in the tree. 2 is a part. 4 is a part. The whole is 6.",
        "points": 1,
-       "help": "Find the parts and the whole.",
-       "read_aloud": "Find the parts and the whole.",
+       "help": "Birds in the sky and in the tree. Find the parts and the whole.",
+       "read_aloud": "Birds in the sky and in the tree. Find the parts and the whole.",
        "model_boxes": false,
        "answer_line": "<!--PF-->",
        "scoring": "auto",
@@ -7341,15 +7343,12 @@
         "url": "/lessons/k-introduce-parts-and-wholes/",
         "slug": "k-introduce-parts-and-wholes",
         "week": "W25",
-        "problem": "You Do 1",
-        "helper": "hoops"
+        "problem": "Exit ticket 1",
+        "helper": "who_has"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "6": "4",
-        "7": "5"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7886,7 +7885,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -7909,6 +7908,12 @@
        {
         "level": "WARN",
         "where": "quiz-k-essential W32 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-essential W32 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -8085,22 +8090,23 @@
        "ccss": [
         "K.OA.A.3"
        ],
-       "prompt": "Joud says 4 + 1 is a bond to 4. Is Joud right? Circle yes or no.",
-       "form_prompt": "Joud says 4 + 1 is a bond to 4. Is Joud right? Circle yes or no. Yes No 4 + 1 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the bond. Write the sentence.",
+       "form_prompt": "Find the bond. Write the sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "4; 2; 6",
        "accept": [
-        "5"
+        "4; 2; 6",
+        "4, 2, 6"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 4 + 1 = 5, not 4. A bond to 4 is e.g. 3 + 1",
+       "paper_answer": "4 + 2 = 6",
+       "answer_full": "4 + 2 = 6",
        "points": 1,
-       "help": "Joud says 4 + 1 is a bond to 4. Is Joud right? Circle yes or no. What is 4 plus 1?",
-       "read_aloud": "Joud says 4 + 1 is a bond to 4. Is Joud right? Circle yes or no. What is 4 plus 1?",
+       "help": "Find the bond. Write the sentence. What numbers are missing in the number sentence?",
+       "read_aloud": "Find the bond. Write the sentence. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "Yes No 4 + 1 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8114,16 +8120,12 @@
         "url": "/lessons/k-number-bonds-within-10/",
         "slug": "k-number-bonds-within-10",
         "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "crow"
+        "problem": "You Do 2",
+        "helper": "tower"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "5": "4",
-        "4": "3",
-        "6": "5"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8384,7 +8386,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -8413,6 +8415,12 @@
        {
         "level": "WARN",
         "where": "quiz-k-essential W34 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-essential W34 3",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
@@ -8539,23 +8547,22 @@
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "Jassim wrote 1 − 5 = 4. Is Jassim right?",
-       "form_prompt": "Jassim wrote 1 − 5 = 4. Is Jassim right? Yes No (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Finish the subtract facts.",
+       "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5; 1; 4",
+       "answer": "1",
        "accept": [
-        "5; 1; 4",
-        "5, 1, 4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "No. The whole comes first: 5 − 1 = 4",
+       "paper_answer": "7 − 4 = 3, 7 − 3 = 4",
+       "answer_full": "7 − 4 = 3, 7 − 3 = 4",
        "points": 1,
-       "help": "Jassim wrote 1 − 5 = 4. Is Jassim right? What numbers are missing in the number sentence?",
-       "read_aloud": "Jassim wrote 1 − 5 = 4. Is Jassim right? What numbers are missing in the number sentence?",
+       "help": "Finish the subtract facts. What is 7 minus 4? What is 7 minus 3?",
+       "read_aloud": "Finish the subtract facts. What is 7 minus 4? What is 7 minus 3?",
        "model_boxes": false,
-       "answer_line": "Yes No ___ − ___ = ___",
+       "answer_line": "7 − 4 = ___ 7 − 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8569,14 +8576,15 @@
         "url": "/lessons/k-fact-families-the-eight-facts/",
         "slug": "k-fact-families-the-eight-facts",
         "week": "W32",
-        "problem": "You Do 6",
+        "problem": "You Do 2",
         "helper": "labels_only"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "6": "5",
-        "5": "4"
+        "2": "3",
+        "6": "4",
+        "8": "7"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

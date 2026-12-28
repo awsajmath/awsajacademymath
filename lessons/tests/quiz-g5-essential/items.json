@@ -8488,7 +8488,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -8507,6 +8507,12 @@
         "where": "quiz-g5-essential W34",
         "rule": "count",
         "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g5-essential W34 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -8533,20 +8539,20 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 3.4 to the nearest whole number.",
-       "form_prompt": "Round 3.4 to the nearest whole number.",
+       "prompt": "Round 15.8 to the nearest whole number.",
+       "form_prompt": "Round 15.8 to the nearest whole number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "16",
        "accept": [
-        "3"
+        "16"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "16",
+       "answer_full": "16",
        "points": 1,
-       "help": "Round 3.4 to the nearest whole number. What number is missing in box?",
-       "read_aloud": "Round 3.4 to the nearest whole number. What number is missing in box?",
+       "help": "Round 15.8 to the nearest whole number. What number is missing in box?",
+       "read_aloud": "Round 15.8 to the nearest whole number. What number is missing in box?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -8562,15 +8568,12 @@
         "url": "/lessons/g4-round-to-the-nearest-whole-number/",
         "slug": "g4-round-to-the-nearest-whole-number",
         "week": "W34",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "rl"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2.4": "3.4",
-        "2": "3"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8708,7 +8711,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -8730,13 +8733,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g5-essential W35 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g5-essential W35 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -8806,28 +8815,23 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Circle all the numbers that round to 9.",
-       "form_prompt": "Circle all the numbers that round to 9.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 8.5",
-        "b) 9.4",
-        "c) 9.5",
-        "d) 8.49"
-       ],
-       "answer": "a) 8.5; b) 9.4",
+       "prompt": "Round to the nearest whole number.",
+       "form_prompt": "Round to the nearest whole number. 6.4: (a) ___ 6.85: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 7",
        "accept": [
-        "a) 8.5",
-        "b) 9.4"
+        "6; 7",
+        "6, 7"
        ],
-       "paper_answer": "a) 8.5 and b) 9.4",
-       "answer_full": "a) 8.5 and b) 9.4",
+       "paper_answer": "7",
+       "answer_full": "6; 7",
        "points": 1,
-       "help": "Circle all the numbers that round to 9. Is it a) 8.5, b) 9.4, c) 9.5 or d) 8.49?",
-       "read_aloud": "Circle all the numbers that round to 9. Is it a) 8.5, b) 9.4, c) 9.5 or d) 8.49?",
+       "help": "Round to the nearest whole number.",
+       "read_aloud": "Round to the nearest whole number.",
        "model_boxes": false,
-       "answer_line": "a) 8.5 b) 9.4 c) 9.5 d) 8.49",
+       "answer_line": "6.4: ___ 6.85: ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -8838,23 +8842,16 @@
         "url": "/lessons/g4-round-to-the-nearest-whole-number/",
         "slug": "g4-round-to-the-nearest-whole-number",
         "week": "W34",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7.49": "8.49",
-        "7.5": "8.5",
-        "8": "9",
-        "8.4": "9.4",
-        "8.5": "9.5"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       },
-       "multi": true
+       }
       },
       {
        "id": "quiz-g5-essential-w35-3",
@@ -8932,7 +8929,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -8954,13 +8951,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g5-essential W36 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g5-essential W36 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -9027,44 +9030,39 @@
        "ccss": [
         "5.NBT.A.4"
        ],
-       "prompt": "Round 4.4 to the nearest whole number.",
-       "form_prompt": "Round 4.4 to the nearest whole number.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Round 5.38 to the nearest whole number. Complete the sentence.",
+       "form_prompt": "Round 5.38 to the nearest whole number. Complete the sentence. 5.38: (a) ___ It is less than (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "5; 5.5",
        "accept": [
-        "4"
+        "5; 5.5",
+        "5, 5.5"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "5.5",
+       "answer_full": "5; 5.5",
        "points": 1,
-       "help": "Round 4.4 to the nearest whole number. What number is missing in box?",
-       "read_aloud": "Round 4.4 to the nearest whole number. What number is missing in box?",
+       "help": "Round 5.38 to the nearest whole number. Complete the sentence.",
+       "read_aloud": "Round 5.38 to the nearest whole number. Complete the sentence.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "5.38: ___ It is less than ___ .",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g5-essential/w36.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Round_to_the_nearest_whole_number",
         "title": "Round to the nearest whole number",
         "url": "/lessons/g4-round-to-the-nearest-whole-number/",
         "slug": "g4-round-to-the-nearest-whole-number",
         "week": "W34",
-        "problem": "You Do 1",
-        "helper": "rl"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2.4": "4.4",
-        "2": "4"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."

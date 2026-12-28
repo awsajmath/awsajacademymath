@@ -5022,7 +5022,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -5039,6 +5039,12 @@
        {
         "level": "WARN",
         "where": "quiz-g2-standard W15 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-standard W15 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -5204,25 +5210,24 @@
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "Subtract.",
-       "form_prompt": "Subtract.",
-       "form": "as on paper",
-       "kind": "measure",
+       "prompt": "Complete the column subtraction. The lengths are in cm.",
+       "form_prompt": "Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "72 cm",
+       "answer": "37",
        "accept": [
-        "72 cm",
-        "72"
+        "37"
        ],
-       "paper_answer": "72 cm",
-       "answer_full": "72 cm",
+       "paper_answer": "37 cm",
+       "answer_full": "37 cm",
        "points": 1,
-       "help": "Subtract.",
-       "read_aloud": "Subtract.",
+       "help": "Complete the column subtraction. The lengths are in cm.",
+       "read_aloud": "Complete the column subtraction. The lengths are in cm.",
        "model_boxes": false,
-       "answer_line": "85 cm − 13 cm =",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -5231,16 +5236,12 @@
         "url": "/lessons/g2-subtract-lengths/",
         "slug": "g2-subtract-lengths",
         "week": "W14",
-        "problem": "You Do 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "colc"
        },
-       "how": "numbers changed",
-       "reuse": "same lesson problem as another assessment, new numbers",
-       "numbers_changed": {
-        "23": "13",
-        "65": "85",
-        "42": "72"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -7237,7 +7238,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -7250,6 +7251,12 @@
         "where": "quiz-g2-standard W23",
         "rule": "count",
         "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-standard W23 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -7276,8 +7283,8 @@
        "ccss": [
         "2.MD.A.1"
        ],
-       "prompt": "How long is the line?",
-       "form_prompt": "How long is the line? ___ cm",
+       "prompt": "The line does not start at 0. How long is the line?",
+       "form_prompt": "The line does not start at 0. How long is the line? ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -7286,10 +7293,10 @@
         "4"
        ],
        "paper_answer": "4 cm",
-       "answer_full": "4 cm",
+       "answer_full": "4 cm (from 3 to 7)",
        "points": 1,
-       "help": "How long is the line? How many cm?",
-       "read_aloud": "How long is the line? How many cm?",
+       "help": "The line does not start at 0. How long is the line? How many cm?",
+       "read_aloud": "The line does not start at 0. How long is the line? How many cm?",
        "model_boxes": false,
        "answer_line": "___ cm",
        "scoring": "auto",
@@ -7305,15 +7312,12 @@
         "url": "/lessons/g2-measure-and-draw-accurately/",
         "slug": "g2-measure-and-draw-accurately",
         "week": "W23",
-        "problem": "You Do 2",
+        "problem": "You Do 5",
         "helper": "on_ruler"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "4",
-        "6": "8"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8480,7 +8484,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -8511,10 +8515,16 @@
         "where": "quiz-g2-standard W28 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g2-standard W28 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -8675,8 +8685,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
-       "form_prompt": "5 children chose football. Saad drew this. Is Saad right? Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "5 children chose red. Draw the circles.",
+       "form_prompt": "5 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -8684,13 +8694,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 5 children: 5 circles, not 4.",
+       "paper_answer": "5 circles",
+       "answer_full": "5 circles",
        "points": 1,
-       "help": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
-       "read_aloud": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
+       "help": "5 children chose red. Draw the circles.",
+       "read_aloud": "5 children chose red. Draw the circles.",
        "model_boxes": false,
-       "answer_line": "Yes No Saad needs ___ circles.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8704,14 +8714,13 @@
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W24",
-        "problem": "You Do 6",
-        "helper": "symrow"
+        "problem": "You Do 1",
+        "helper": "pictogram"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "7": "5",
-        "6": "4"
+        "4": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

@@ -4049,22 +4049,24 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "1 part is circled. How many equal parts are there?",
-       "form_prompt": "1 part is circled. How many equal parts are there? ___ parts",
+       "prompt": "Count the equal parts. How many are shaded?",
+       "form_prompt": "Count the equal parts: (a) ___ parts How many are shaded? (b) ___ shaded Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "2; 1",
        "accept": [
-        "4"
+        "2; 1",
+        "2;1",
+        "2, 1"
        ],
-       "paper_answer": "4 equal parts",
-       "answer_full": "4 equal parts",
+       "paper_answer": "2 equal parts. 1 part shaded.",
+       "answer_full": "2 equal parts. 1 part shaded.",
        "points": 1,
-       "help": "1 part is circled. How many equal parts are there? How many parts? What number is missing in 1 box?",
-       "read_aloud": "1 part is circled. How many equal parts are there? How many parts? What number is missing in 1 box?",
+       "help": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
+       "read_aloud": "Count the equal parts. How many are shaded? How many parts? How many shaded?",
        "model_boxes": false,
-       "answer_line": "___ parts",
+       "answer_line": "___ parts ___ shaded",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4078,8 +4080,8 @@
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
         "week": "W14",
-        "problem": "You Do 2",
-        "helper": "ring_row"
+        "problem": "You Do 1",
+        "helper": "kite2"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same lesson problem as another assessment, as the lesson has it",
@@ -6669,7 +6671,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -6694,10 +6696,16 @@
         "where": "quiz-g1-essential W27 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W27 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -6815,8 +6823,8 @@
        "ccss": [
         "1.MD.C.4"
        ],
-       "prompt": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
-       "form_prompt": "5 children chose football. Saad drew this. Is Saad right? Explain why. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "5 children chose red. Draw the circles.",
+       "form_prompt": "5 children chose red. Draw the circles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -6824,13 +6832,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. 5 children: 5 circles, not 4.",
+       "paper_answer": "5 circles",
+       "answer_full": "5 circles",
        "points": 1,
-       "help": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
-       "read_aloud": "5 children chose football. Saad drew this. Is Saad right? Explain why.",
+       "help": "5 children chose red. Draw the circles.",
+       "read_aloud": "5 children chose red. Draw the circles.",
        "model_boxes": false,
-       "answer_line": "Yes No Saad needs ___ circles.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6844,14 +6852,13 @@
         "url": "/lessons/g1-draw-pictograms-1-1/",
         "slug": "g1-draw-pictograms-1-1",
         "week": "W22",
-        "problem": "You Do 6",
-        "helper": "symrow"
+        "problem": "You Do 1",
+        "helper": "pictogram"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "7": "5",
-        "6": "4"
+        "4": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6890,7 +6897,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -6912,13 +6919,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g1-essential W28 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g1-essential W28 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 1
      },
      "items": [
       {
@@ -7033,8 +7046,8 @@
         "1.OA.B.3",
         "1.OA.B.4"
        ],
-       "prompt": "Cross out the wrong facts.",
-       "form_prompt": "Cross out the wrong facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -7042,31 +7055,34 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "Cross out 8 − 2 = 10 and 2 − 10 = 8",
-       "answer_full": "Cross out 8 − 2 = 10 and 2 − 10 = 8.",
+       "paper_answer": "11",
+       "answer_full": "11 · 4",
        "points": 1,
-       "help": "Cross out the wrong facts.",
-       "read_aloud": "Cross out the wrong facts.",
+       "help": "Complete the facts. What is 4 plus 7? What is 11 minus 7?",
+       "read_aloud": "Complete the facts. What is 4 plus 7? What is 11 minus 7?",
        "model_boxes": false,
-       "answer_line": "2 + 8 = 10 10 = 8 + 2 8 − 2 = 10 2 − 10 = 8",
-       "scoring": "auto",
-       "picture": false,
+       "answer_line": "4 + 7 = ___ 11 − 7 = ___",
+       "scoring": "teacher",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-essential/w28.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
         "week": "W26",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 2",
+        "helper": "PW"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "3": "2",
-        "7": "8"
+        "5": "4",
+        "6": "7"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7366,7 +7382,7 @@
      "key": "quiz-g1-essential/w30-key.pdf",
      "html": "quiz-g1-essential/w30.html",
      "key_html": "quiz-g1-essential/w30-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7380,7 +7396,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -7411,10 +7427,16 @@
         "where": "quiz-g1-essential W30 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W30 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -7533,22 +7555,23 @@
         "1.OA.B.3",
         "1.OA.B.4"
        ],
-       "prompt": "Use the bond to 10.",
-       "form_prompt": "Use the bond to 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Write the fact family for 8, 7 and 15.",
+       "form_prompt": "Write the fact family for 8, 7 and 15. 8 + (a) ___ = 15, 7 + (b) ___ = 15, 15 − 8 = (c) ___, 15 − 7 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "7; 8; 7; 8",
        "accept": [
-        "1"
+        "7; 8; 7; 8",
+        "7, 8, 7, 8"
        ],
-       "paper_answer": "12",
-       "answer_full": "20 · 12",
+       "paper_answer": "8 + 7 = 15",
+       "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
        "points": 1,
-       "help": "Use the bond to 10. What is 12 plus 8? What is 20 minus 8?",
-       "read_aloud": "Use the bond to 10. What is 12 plus 8? What is 20 minus 8?",
+       "help": "Write the fact family for 8, 7 and 15. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Write the fact family for 8, 7 and 15. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "2 + 8 = 10 12 + 8 = ___ 20 − 8 = ___",
+       "answer_line": "8 + ___ = 15 7 + ___ = 15 15 − 8 = ___ 15 − 7 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -7559,15 +7582,15 @@
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
         "week": "W26",
-        "problem": "You Do 6",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "3": "2",
-        "7": "8",
-        "13": "12"
+        "8": "7",
+        "9": "8",
+        "17": "15"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7860,7 +7883,7 @@
      "key": "quiz-g1-essential/w32-key.pdf",
      "html": "quiz-g1-essential/w32.html",
      "key_html": "quiz-g1-essential/w32-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7874,7 +7897,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -7896,13 +7919,25 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-g1-essential W32 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W32 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-g1-essential W32 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -7961,29 +7996,30 @@
        "n": 2,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 2,
-        "lesson": "G1_Find_the_missing_number_within_20"
+        "week": 29,
+        "gap": 3,
+        "lesson": "G1_Subtract_across_10"
        },
        "ccss": [
-        "1.OA.D.8"
+        "1.OA.C.6"
        ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 14 − ___ = 6",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find 15 − 7. Get to 10 first.",
+       "form_prompt": "Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "10; 8",
        "accept": [
-        "8"
+        "10; 8",
+        "10, 8"
        ],
        "paper_answer": "8",
-       "answer_full": "8 (14 − 8 = 6)",
+       "answer_full": "10; 8",
        "points": 1,
-       "help": "Find the missing number. What number is missing in 14 minus box equals 6?",
-       "read_aloud": "Find the missing number. What number is missing in 14 minus box equals 6?",
+       "help": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
+       "read_aloud": "Find 15 − 7. Get to 10 first. What is 15 minus 5? What is 10 minus 2?",
        "model_boxes": false,
-       "answer_line": "14 − ___ = 6",
+       "answer_line": "15 − 5 = ___ 10 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7992,20 +8028,17 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G1_Find_the_missing_number_within_20",
-        "title": "Find the missing number within 20",
-        "url": "/lessons/g1-find-the-missing-number-within-20/",
-        "slug": "g1-find-the-missing-number-within-20",
-        "week": "W30",
-        "problem": "You Do 2",
-        "helper": ""
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "slug": "g1-subtract-across-10",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "TF_"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "11": "14",
-        "9": "6"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8117,7 +8150,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 4
      },
      "items": [
       {
@@ -8227,50 +8260,48 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 32,
-        "gap": 1,
-        "lesson": "G1_Word_problems_join_and_take_away"
+        "week": 31,
+        "gap": 2,
+        "lesson": "G1_Compare_number_sentences"
        },
        "ccss": [
-        "1.OA.A.1"
+        "1.OA.D.7"
        ],
-       "prompt": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first.",
-       "form_prompt": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first. ? = ___",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 10 − 3 ___ 10 − 4",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": ">",
        "accept": [
-        "14"
+        ">"
        ],
-       "paper_answer": "14 cups",
-       "answer_full": "14 cups (14 − 6 = 8)",
+       "paper_answer": "10 − 3 > 10 − 4",
+       "answer_full": "10 − 3 > 10 − 4",
        "points": 1,
-       "help": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first.",
-       "read_aloud": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first.",
+       "help": "Write <, > or =. What number is missing in 10 minus 3 box 10 minus 4?",
+       "read_aloud": "Write <, > or =. What number is missing in 10 minus 3 box 10 minus 4?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "10 − 3 ___ 10 − 4",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-essential/w33.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Word_problems_join_and_take_away",
-        "title": "Word problems: join and take away",
-        "url": "/lessons/g1-word-problems-join-and-take-away/",
-        "slug": "g1-word-problems-join-and-take-away",
-        "week": "W32",
-        "problem": "Exit ticket 2",
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "W31",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "3": "6",
-        "9": "8"
+        "5": "3",
+        "6": "4",
+        "20": "10"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8366,7 +8397,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -8385,10 +8416,22 @@
         "where": "quiz-g1-essential W34",
         "rule": "count",
         "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W34 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W34 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -8503,29 +8546,30 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 30,
-        "gap": 4,
-        "lesson": "G1_Find_the_missing_number_within_20"
+        "week": 29,
+        "gap": 5,
+        "lesson": "G1_Subtract_across_10"
        },
        "ccss": [
-        "1.OA.D.8"
+        "1.OA.C.6"
        ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 4 + ___ = 13",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find 11 − 4. Break apart 4.",
+       "form_prompt": "Find 11 − 4. Break apart 4. 11 − 1 = (a) ___ 10 − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "10; 3; 7",
        "accept": [
-        "9"
+        "10; 3; 7",
+        "10, 3, 7"
        ],
-       "paper_answer": "9",
-       "answer_full": "9 (4 + 9 = 13)",
+       "paper_answer": "7",
+       "answer_full": "10; 10 − 3 = 7",
        "points": 1,
-       "help": "Find the missing number. What number is missing in 4 plus box equals 13?",
-       "read_aloud": "Find the missing number. What number is missing in 4 plus box equals 13?",
+       "help": "Find 11 − 4. Break apart 4. What is 11 minus 1? What numbers are missing in the number sentence?",
+       "read_aloud": "Find 11 − 4. Break apart 4. What is 11 minus 1? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "4 + ___ = 13",
+       "answer_line": "11 − 1 = ___ 10 − ___ = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8534,20 +8578,17 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Find_the_missing_number_within_20",
-        "title": "Find the missing number within 20",
-        "url": "/lessons/g1-find-the-missing-number-within-20/",
-        "slug": "g1-find-the-missing-number-within-20",
-        "week": "W30",
-        "problem": "You Do 5",
-        "helper": ""
+        "id": "G1_Subtract_across_10",
+        "title": "Subtract across 10",
+        "url": "/lessons/g1-subtract-across-10/",
+        "slug": "g1-subtract-across-10",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "pw_split"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "16": "13",
-        "10": "4"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8566,7 +8607,7 @@
      "key": "quiz-g1-essential/w36-key.pdf",
      "html": "quiz-g1-essential/w36.html",
      "key_html": "quiz-g1-essential/w36-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -8608,7 +8649,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -8719,50 +8760,50 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 32,
-        "gap": 4,
-        "lesson": "G1_Word_problems_join_and_take_away"
+        "week": 31,
+        "gap": 5,
+        "lesson": "G1_Compare_number_sentences"
        },
        "ccss": [
-        "1.OA.A.1"
+        "1.OA.D.7"
        ],
-       "prompt": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got.",
-       "form_prompt": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got. ? = ___",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 20 + 2 ___ 19 + 3",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "=",
        "accept": [
-        "9"
+        "="
        ],
-       "paper_answer": "9 stickers",
-       "answer_full": "9 stickers (8 + 9 = 17)",
+       "paper_answer": "20 + 2 = 19 + 3",
+       "answer_full": "20 + 2 = 19 + 3 (22 = 22)",
        "points": 1,
-       "help": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got.",
-       "read_aloud": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got.",
+       "help": "Write <, > or =. What number is missing in 20 plus 2 box 19 plus 3?",
+       "read_aloud": "Write <, > or =. What number is missing in 20 plus 2 box 19 plus 3?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "20 + 2 ___ 19 + 3",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-essential/w36.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Word_problems_join_and_take_away",
-        "title": "Word problems: join and take away",
-        "url": "/lessons/g1-word-problems-join-and-take-away/",
-        "slug": "g1-word-problems-join-and-take-away",
-        "week": "W32",
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "slug": "g1-compare-number-sentences",
+        "week": "W31",
         "problem": "You Do 3",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "9": "8",
-        "12": "17"
+        "4": "2",
+        "5": "3",
+        "29": "19",
+        "34": "22",
+        "30": "20"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8939,25 +8980,25 @@
        "review_of": {
         "week": 33,
         "gap": 4,
-        "lesson": "G1_Word_problems_how_many_more_how_many_fewer"
+        "lesson": "G1_Word_problems_put_together_and_take_apart"
        },
        "ccss": [
         "1.OA.A.1"
        ],
-       "prompt": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
-       "form_prompt": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has. ? = ___",
+       "prompt": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black.",
+       "form_prompt": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "11",
+       "answer": "5",
        "accept": [
-        "11"
+        "5"
        ],
-       "paper_answer": "5 + 6 = 11 beads",
-       "answer_full": "5 + 6 = 11 beads",
+       "paper_answer": "5 black chairs",
+       "answer_full": "5 black chairs (6 + 5 = 11)",
        "points": 1,
-       "help": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
-       "read_aloud": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
+       "help": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black.",
+       "read_aloud": "There are 11 chairs. 6 chairs are red. The rest are black. Find how many chairs are black.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -8968,10 +9009,10 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Word_problems_how_many_more_how_many_fewer",
-        "title": "Word problems: how many more, how many fewer",
-        "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
-        "slug": "g1-word-problems-how-many-more-how-many-fewer",
+        "id": "G1_Word_problems_put_together_and_take_apart",
+        "title": "Word problems: put together and take apart",
+        "url": "/lessons/g1-word-problems-put-together-and-take-apart/",
+        "slug": "g1-word-problems-put-together-and-take-apart",
         "week": "W33",
         "problem": "Exit ticket 2",
         "helper": ""
@@ -8979,8 +9020,8 @@
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "8": "5",
-        "4": "6"
+        "12": "11",
+        "5": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -9014,7 +9055,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -9045,6 +9086,12 @@
         "where": "quiz-g1-essential W38 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-essential W38 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -9167,20 +9214,20 @@
        "ccss": [
         "1.OA.A.1"
        ],
-       "prompt": "Rami has 6 red cubes and 7 blue cubes. Find how many cubes in all.",
-       "form_prompt": "Rami has 6 red cubes and 7 blue cubes. Find how many cubes in all. ? = ___",
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "13",
+       "answer": "12",
        "accept": [
-        "13"
+        "12"
        ],
-       "paper_answer": "6 + 7 = 13 cubes",
-       "answer_full": "6 + 7 = 13 cubes",
+       "paper_answer": "8 + 4 = 12 apples",
+       "answer_full": "8 + 4 = 12 apples",
        "points": 1,
-       "help": "Rami has 6 red cubes and 7 blue cubes. Find how many cubes in all.",
-       "read_aloud": "Rami has 6 red cubes and 7 blue cubes. Find how many cubes in all.",
+       "help": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "read_aloud": "There are 8 green apples and 4 red apples. Find how many apples in all.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -9196,15 +9243,15 @@
         "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
         "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
         "week": "W34",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "bm"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "5": "6",
-        "9": "7",
-        "14": "13"
+        "6": "4",
+        "7": "8",
+        "13": "12"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

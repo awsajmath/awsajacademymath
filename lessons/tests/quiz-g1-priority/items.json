@@ -8729,7 +8729,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -8742,10 +8742,22 @@
         "where": "quiz-g1-priority W33",
         "rule": "count",
         "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W33 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W33 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -8856,29 +8868,29 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 32,
-        "gap": 1,
-        "lesson": "G1_Word_problems_join_and_take_away"
+        "week": 31,
+        "gap": 2,
+        "lesson": "G1_Missing_number_problems"
        },
        "ccss": [
-        "1.OA.A.1"
+        "1.OA.D.8"
        ],
-       "prompt": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first.",
-       "form_prompt": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first. ? = ___",
+       "prompt": "Find the missing number. Make both sides the same.",
+       "form_prompt": "Find the missing number. Make both sides the same. 10 + 4 = 12 + ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "2",
        "accept": [
-        "14"
+        "2"
        ],
-       "paper_answer": "14 cups",
-       "answer_full": "14 cups (14 − 6 = 8)",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first.",
-       "read_aloud": "Some cups are on a table. Hamad takes 6 cups. Now 8 cups are on the table. Find how many cups there were at first.",
+       "help": "Find the missing number. Make both sides the same. What number is missing in 10 plus 4 equals 12 plus box?",
+       "read_aloud": "Find the missing number. Make both sides the same. What number is missing in 10 plus 4 equals 12 plus box?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "10 + 4 = 12 + ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8887,20 +8899,17 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Word_problems_join_and_take_away",
-        "title": "Word problems: join and take away",
-        "url": "/lessons/g1-word-problems-join-and-take-away/",
-        "slug": "g1-word-problems-join-and-take-away",
-        "week": "W32",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "slug": "g1-missing-number-problems",
+        "week": "W31",
+        "problem": "You Do 1",
+        "helper": "frames"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "3": "6",
-        "9": "8"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8999,7 +9008,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -9024,6 +9033,12 @@
         "where": "quiz-g1-priority W34 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W34 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -9147,41 +9162,44 @@
        "ccss": [
         "1.OA.D.7"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 10 − 4 ___ 10 − 8",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 5 + 4 ___ 5 + 6",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "<",
        "accept": [
-        ">"
+        "<"
        ],
-       "paper_answer": "10 − 4 > 10 − 8",
-       "answer_full": "10 − 4 > 10 − 8",
+       "paper_answer": "5 + 4 < 5 + 6",
+       "answer_full": "5 + 4 < 5 + 6",
        "points": 1,
-       "help": "Write <, > or =. What number is missing in 10 minus 4 box 10 minus 8?",
-       "read_aloud": "Write <, > or =. What number is missing in 10 minus 4 box 10 minus 8?",
+       "help": "Compare. Use the bar models. What number is missing in 5 plus 4 box 5 plus 6?",
+       "read_aloud": "Compare. Use the bar models. What number is missing in 5 plus 4 box 5 plus 6?",
        "model_boxes": false,
-       "answer_line": "10 − 4 ___ 10 − 8",
+       "answer_line": "5 + 4 ___ 5 + 6",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w34.html",
+        "cell": "youdo-2"
+       },
        "source_lesson": {
         "id": "G1_Compare_number_sentences",
         "title": "Compare number sentences",
         "url": "/lessons/g1-compare-number-sentences/",
         "slug": "g1-compare-number-sentences",
         "week": "W30",
-        "problem": "You Do 6",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "two_bars"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "5": "4",
-        "6": "8",
-        "20": "10"
+        "3": "4",
+        "4": "5",
+        "5": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -9231,7 +9249,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -9262,10 +9280,22 @@
         "where": "quiz-g1-priority W36 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W36 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -9423,51 +9453,45 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 32,
-        "gap": 4,
-        "lesson": "G1_Word_problems_join_and_take_away"
+        "week": 31,
+        "gap": 5,
+        "lesson": "G1_Missing_number_problems"
        },
        "ccss": [
-        "1.OA.A.1"
+        "1.OA.D.8"
        ],
-       "prompt": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got.",
-       "form_prompt": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got. ? = ___",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 20 + 9 = 25 + ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "9",
+       "answer": "4",
        "accept": [
-        "9"
+        "4"
        ],
-       "paper_answer": "9 stickers",
-       "answer_full": "9 stickers (8 + 9 = 17)",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got.",
-       "read_aloud": "Ali has 8 stickers. Ali gets some more. Now Ali has 17 stickers. Find how many stickers Ali got.",
+       "help": "Find the missing number. What number is missing in 20 plus 9 equals 25 plus box?",
+       "read_aloud": "Find the missing number. What number is missing in 20 plus 9 equals 25 plus box?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "20 + 9 = 25 + ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w36.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Word_problems_join_and_take_away",
-        "title": "Word problems: join and take away",
-        "url": "/lessons/g1-word-problems-join-and-take-away/",
-        "slug": "g1-word-problems-join-and-take-away",
-        "week": "W32",
-        "problem": "You Do 3",
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "slug": "g1-missing-number-problems",
+        "week": "W31",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "9": "8",
-        "12": "17"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9510,13 +9534,19 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g1-priority W37",
         "rule": "count",
         "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W37 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -9594,43 +9624,41 @@
         "1.NBT.B.2",
         "1.NBT.B.3"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Count. Write <, > or =.",
+       "form_prompt": "Count. Write <, > or =. 32 ___ 35",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "<",
        "accept": [
-        "1"
+        "<"
        ],
-       "paper_answer": "65 < 67",
-       "answer_full": "65 < 67 · 89 > 81",
+       "paper_answer": "32 < 35",
+       "answer_full": "32 < 35",
        "points": 1,
-       "help": "Write <, > or =. Which sign goes between 65 and 67: greater than, less than or equal to? Which sign goes between 89 and 81: greater than, less than or equal to?",
-       "read_aloud": "Write <, > or =. Which sign goes between 65 and 67: greater than, less than or equal to? Which sign goes between 89 and 81: greater than, less than or equal to?",
+       "help": "Count. Write <, > or =. Which sign goes between 32 and 35: greater than, less than or equal to?",
+       "read_aloud": "Count. Write <, > or =. Which sign goes between 32 and 35: greater than, less than or equal to?",
        "model_boxes": false,
-       "answer_line": "65 ___ 67 89 ___ 81",
-       "scoring": "teacher",
-       "picture": false,
+       "answer_line": "32 ___ 35",
+       "scoring": "auto",
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w37.html",
+        "cell": "youdo-1"
+       },
        "source_lesson": {
         "id": "K_Compare_numbers_with_the_same_number_of_tens",
         "title": "Compare numbers with the same number of tens",
         "url": "/lessons/k-compare-numbers-with-the-same-number-of-tens/",
         "slug": "k-compare-numbers-with-the-same-number-of-tens",
         "week": "W37",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "pair"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "85": "65",
-        "87": "67",
-        "91": "81",
-        "99": "89"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9821,7 +9849,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -9852,6 +9880,12 @@
         "where": "quiz-g1-priority W38 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W38 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -10020,25 +10054,25 @@
        "review_of": {
         "week": 33,
         "gap": 5,
-        "lesson": "G1_Word_problems_how_many_more_how_many_fewer"
+        "lesson": "G1_Word_problems_within_20_bar_models"
        },
        "ccss": [
         "1.OA.A.1"
        ],
-       "prompt": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
-       "form_prompt": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has. ? = ___",
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "11",
+       "answer": "12",
        "accept": [
-        "11"
+        "12"
        ],
-       "paper_answer": "5 + 6 = 11 beads",
-       "answer_full": "5 + 6 = 11 beads",
+       "paper_answer": "8 + 4 = 12 apples",
+       "answer_full": "8 + 4 = 12 apples",
        "points": 1,
-       "help": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
-       "read_aloud": "Dana has 5 beads. Omar has 6 more beads than Dana. Find how many beads Omar has.",
+       "help": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "read_aloud": "There are 8 green apples and 4 red apples. Find how many apples in all.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -10049,19 +10083,20 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Word_problems_how_many_more_how_many_fewer",
-        "title": "Word problems: how many more, how many fewer",
-        "url": "/lessons/g1-word-problems-how-many-more-how-many-fewer/",
-        "slug": "g1-word-problems-how-many-more-how-many-fewer",
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
         "week": "W33",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "bm"
        },
        "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {
-        "8": "5",
-        "4": "6"
+        "6": "4",
+        "7": "8",
+        "13": "12"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
