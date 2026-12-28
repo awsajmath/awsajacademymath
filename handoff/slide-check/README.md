@@ -90,6 +90,6 @@ an answer over the word "inches".
 - Never run two builders or two checks that write the same file at the same time.
 - `slide_check.json` conflicts often. In a merge: save `git show :2:`, `:3:` and `:1:lessons/_kit/slide_check.json` to three files, then
   `node handoff/slide-check/join_lists.js OURS THEIRS BASE`. It says which lessons both sides read (`both`): read those again.
-- The check only reports; it must not stop a publish. Tim has not said yes to that. Ask Tim with one question when the list is short.
+- The check only reports; it must not stop a publish. The owner has not said yes to that. Ask the owner with one question when the list is short.
 - `lessons/_kit/publish.py --write` before every merge: it rebuilds the packed lesson files that the site really serves. A lesson change
   without it is not on the site.
