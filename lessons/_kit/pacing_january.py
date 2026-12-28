@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The January plans: weeks 15 to 38 of this school year, every grade and pacing (Tim, 27 Dec 2026).
+"""The January plans: weeks 15 to 38 of this school year, every grade and pacing (the owner, 27 Dec 2026).
 
     python3 lessons/_kit/pacing_january.py            # patches index.html, pacing.json and schedule.json
     python3 lessons/_kit/pacing_january.py --dry      # the same, writes nothing
@@ -26,6 +26,8 @@ FIRST, MARK = 15, 'jan27'
 KIND = {'Strand assessment': 'strand', 'Unit pre-assessment': 'upre', 'Unit post-assessment': 'upost'}
 # the plan's name -> the lesson's name on the live site
 NAME = {'Tell time to the next hour': 'Tell time to the hour'}
+# lessons that join after their unit's last assessment (weeks 1 to 14): they keep their own place on the page (step key "lt")
+LATE = {('G5', 'Equivalent fractions and simplifying')}
 wn = lambda w: int(w[1:])
 squash = lambda s: re.sub(r'[^a-z0-9]+', '', L.us_sp(s.lower()))
 lesson = lambda s: not L.is_fixed(s)
@@ -75,7 +77,9 @@ def week_steps(F, g, tr, weeks, rows):
             else:
                 name = NAME.get(name, name)
                 if two and last and squash(last['n']) == squash(name) and not last.get('d2'): s = dict(copy.deepcopy(last), d2=1)
-                elif tag == 'added': s = F.new(g, name)
+                elif tag == 'added':
+                    s = F.new(g, name)
+                    if (g, name) in LATE: s['lt'] = 1
                 else: s = take(lambda s: lesson(s) and s['n'] == name, was, name)
                 if tag == 'moved': s.pop('rv', None); s.pop('e', None); s['mv'] = 1      # it is now a lesson of its domain
                 if name not in taught: s.pop('rv', None)
