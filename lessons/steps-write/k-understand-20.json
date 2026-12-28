@@ -2973,7 +2973,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "How many counters are yellow?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: two parts that make 20.",
   "steps": [
    "Color 13 counters red.",
    "Color the other spaces yellow.",

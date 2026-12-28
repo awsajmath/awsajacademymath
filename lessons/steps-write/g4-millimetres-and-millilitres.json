@@ -298,7 +298,7 @@
    "2 L is 2,000 mL.",
    "1 L 250 mL is 1,250 mL.",
    "2,000 + 1,250 = 3,250. That is more than 2,500.",
-   "So 2 L and 1 L 250 mL work."
+   "So 2 L and 1 L 250 mL work. Now find another way."
   ],
   "why": "1 L is 1,000 mL.",
   "say": [
@@ -474,12 +474,12 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 lengths that the rope could be.",
   "steps": [
    "Pick a length between 3 m and 4 m: 3.5 m.",
    "1 m is 1,000 mm.",
    "3.5 × 1,000 = 3,500.",
-   "So 3.5 m = 3,500 mm."
+   "So 3.5 m = 3,500 mm. Now find another way."
   ],
   "why": "Every meter is 1,000 millimeters.",
   "say": [

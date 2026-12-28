@@ -237,7 +237,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many are on each plate now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many cookies to draw on 3 equal plates.",
   "steps": [
    "Put 1 cookie on each plate.",
    "Put 1 more on each plate.",
@@ -471,7 +471,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "How many cookies are on 1 plate?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many cookies go on each plate.",
   "steps": [
    "Draw 3 plates.",
    "Give 1 cookie to each plate. Go again until 12 are used.",

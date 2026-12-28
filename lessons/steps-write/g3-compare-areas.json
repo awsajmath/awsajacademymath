@@ -339,7 +339,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many squares can go in each row of A?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 rectangles to draw, with a greater area for A.",
   "steps": [
    "Draw B with 3 rows of 3. The area is 9.",
    "A has 2 rows. It needs more than 9 squares.",

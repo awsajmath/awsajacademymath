@@ -256,7 +256,7 @@
    "Pick 4 cards for Mona.",
    "Count in 4s to 12: 4, 8, 12.",
    "That is 3 groups of 4.",
-   "So Omar has 3 times as many as Mona."
+   "So Omar has 3 times as many as Mona. Now find another way."
   ],
   "why": "Times as many means equal groups.",
   "say": [
@@ -273,7 +273,7 @@
    "Draw 2 red dots.",
    "Draw 3 groups of 2 blue dots.",
    "3 × 2 = 6.",
-   "So 2 red and 6 blue works."
+   "So 2 red and 6 blue works. Now find another way."
   ],
   "why": "3 times as many means 3 equal groups.",
   "say": [

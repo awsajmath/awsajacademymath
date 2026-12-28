@@ -277,7 +277,7 @@
   "fill": ["45"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to choose the percents Ali could pay.",
   "steps": [
    "10% of 800 is 80. 5% is 40.",
    "200 is 80 + 80 + 40. That is 25%.",
@@ -579,7 +579,7 @@
    "Try 20.",
    "10% of 20 is 2. 5% of 20 is 1.",
    "2 + 1 = 3. This is a whole number.",
-   "So 15% of 20 = 3 works."
+   "So 15% of 20 = 3 works. Now find another way."
   ],
   "why": "15% is 10% and 5% together.",
   "say": [

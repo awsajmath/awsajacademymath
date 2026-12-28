@@ -652,7 +652,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "About how many grams is the water in a small bottle?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: about how long and how heavy our thing is.",
   "steps": [
    "Choose a thing: a water bottle.",
    "It is a little shorter than a ruler: about 20 cm.",
@@ -670,7 +670,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "1": "What thing is a little taller than an adult?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a real thing that matches each measure.",
   "steps": [
    "2 m is a little taller than an adult.",
    "A door is about that tall.",

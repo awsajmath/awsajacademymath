@@ -250,7 +250,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["t", 482, 27.7, "6", "k", 30], ["t", 219.2, 81, "1", "k", 30], ["t", 279.6, 132.5, "2", "k", 30], ["t", 425.2, 184, "5", "k", 30]]}, {"k": "own", "marks": [["t", 482, 27.7, "6", "k", 30], ["t", 219.2, 81, "1", "k", 30], ["t", 279.6, 132.5, "2", "k", 30], ["t", 425.2, 184, "5", "k", 30]]}, {"k": "own", "marks": [["ring", 118, 7, 325, 44, "r"], ["ring", 118, 59, 62, 44, "r"], ["ring", 118, 111, 125, 44, "b"], ["ring", 118, 163, 270, 44, "b"], ["t", 482, 27.7, "6", "k", 30], ["t", 219.2, 81, "1", "k", 30], ["t", 279.6, 132.5, "2", "k", 30], ["t", 425.2, 184, "5", "k", 30]]}, [{"k": "own", "marks": [["ring", 118, 7, 325, 44, "r"], ["ring", 118, 59, 62, 44, "r"], ["ring", 118, 111, 125, 44, "b"], ["ring", 118, 163, 270, 44, "b"]]}, {"k": "eq", "rows": ["yellow and green = 7 children", "purple and blue = 7 children"]}]]}
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many children chose red and blue.",
   "steps": [
    "Draw 3 faces for blue.",
    "Red is 2 more: 3 + 2 = 5.",

@@ -510,7 +510,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "2 and how many more make 5?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 groups that make 5 shells.",
   "steps": [
    "Draw 2 shells in one group.",
    "Count on: 3, 4, 5. Draw 3 in the other group.",

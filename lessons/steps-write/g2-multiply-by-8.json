@@ -366,7 +366,7 @@
    "Pick 3 bags.",
    "Count in 8s: 8, 16, 24.",
    "24 is less than 40.",
-   "So 3 bags have 24 dates."
+   "So 3 bags have 24 dates. Now find another way."
   ],
   "why": "Each new bag adds 8 dates.",
   "say": [
@@ -416,7 +416,7 @@
   "steps": [
    "Pick a 4s fact: 6 × 4 = 24.",
    "Double 24 is 48.",
-   "So 6 × 8 = 48."
+   "So 6 × 8 = 48. Now find another way."
   ],
   "why": "8 is double 4, so the answer doubles.",
   "say": [

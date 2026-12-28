@@ -534,7 +534,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "How else can we draw 9 dots?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different ways to draw 9 dots.",
   "steps": [
    "Draw 5 dots in a row, and 4 dots below.",
    "In the next box, draw 3 rows of 3 dots.",

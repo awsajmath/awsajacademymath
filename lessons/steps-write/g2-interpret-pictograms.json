@@ -158,7 +158,7 @@
    "Pick a key: 1 circle = 2 cars.",
    "Count in 2s, 4 times.",
    "2, 4, 6, 8.",
-   "So red has 8 cars."
+   "So red has 8 cars. Now find another way."
   ],
   "why": "The key tells how many each circle shows.",
   "say": [
@@ -431,7 +431,7 @@
    "Thursday: 2 circles = 20. Wednesday: 4 circles = 40.",
    "Friday is between 20 and 40.",
    "2 circles and a half circle are 20 + 5 = 25.",
-   "So Friday could be 25 ice creams."
+   "So Friday could be 25 ice creams. Now find another way."
   ],
   "why": "1 circle is 10, so half a circle is 5.",
   "say": [

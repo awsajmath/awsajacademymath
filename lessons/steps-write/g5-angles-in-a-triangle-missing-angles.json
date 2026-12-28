@@ -286,7 +286,7 @@
    "b and 120° are on a straight line.",
    "180 − 120 = 60, so b = 60°.",
    "a + c = 180 − 60 = 120. Pick a = 50°.",
-   "So c = 120 − 50 = 70°."
+   "So c = 120 − 50 = 70°. Now find another way."
   ],
   "why": "A straight line and a triangle both make 180°.",
   "say": [
@@ -622,7 +622,7 @@
    "Pick a = 70°.",
    "a and b are on a straight line: 180 − 70 = 110.",
    "c is across from a. d is across from b.",
-   "So b = 110°, c = 70° and d = 110°."
+   "So b = 110°, c = 70° and d = 110°. Now find another way."
   ],
   "why": "Vertical angles are equal.",
   "say": [

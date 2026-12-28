@@ -500,7 +500,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "3": "What is different on the T-shirts?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: different colors for the 2 striped T-shirts.",
   "steps": [
    "Color the first T-shirt red, white, red, white.",
    "Pick new colors: blue and yellow.",
@@ -543,7 +543,7 @@
  },
  "youdo-9": {
   "asks": {"n": 3, "1": "What different pattern can we draw?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a different pattern to draw on each T-shirt.",
   "steps": [
    "Pick stripes. Draw stripes on the first T-shirt.",
    "Pick spots. Draw spots on the second T-shirt.",

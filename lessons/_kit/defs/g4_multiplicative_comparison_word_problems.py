@@ -119,7 +119,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="A rope is 45 feet long. A string is 9 feet long. How many times as long is the rope?",
              work=S("45 = n × 9,  n = □") + ANS("□ times as long"), a="n = 45 ÷ 9 = 5. 5 times as long."),
-        dict(wide=True, prompt="Lily has QR 28. That is 4 times as much as Saad has. How much does Saad have?",
+        dict(wide=True, prompt="Huda has QR 28. That is 4 times as much as Saad has. How much does Saad have?",
              work=S("28 = 4 × s,  s = □") + ANS("Saad has QR □"), a="s = 28 ÷ 4 = 7. Saad has QR 7."),
     ],
 )
@@ -146,7 +146,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Times or more?” Then build with cubes.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Cubes and a times table square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: times as many (divide) vs more (subtract) with bars. Leave the ★★★ problems until that is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rope 45 ft, string 9 ft: 45 ÷ 9 = 5 times. Shows: divides to find the unknown multiplier.</li><li>Lily QR 28 is 4 times as much as Saad: 28 ÷ 4 = QR 7. Shows: finds the small amount.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Rope 45 ft, string 9 ft: 45 ÷ 9 = 5 times. Shows: divides to find the unknown multiplier.</li><li>Huda QR 28 is 4 times as much as Saad: 28 ÷ 4 = QR 7. Shows: finds the small amount.</li></ul>
 <h4>Show call</h4><p>Show a sample answer: “Nora has 30 beads. Sara has 5. Nora has 25 times as many.” Ask: “Is 25 the times or the more? How many 5s make 30?” (6 times as many.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ ÷ ___ = ___, so ___ is ___ times as many as ___.”</p><h4>Support</h4><p>Linking cubes, a times table square, a “Times? ÷ · More? −” card.</p>""",
@@ -380,7 +380,7 @@ _add_support(L, {
                    [BAR(("Al", 5), ("Ty", 15)), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Ty", "value": 15}, {"label": "Al", "value": 5}], "diff": "?", "answer": 10}]),
               _tm(8, 56, "the shirt", "the jacket"), _small(9, 90, "the helmet", "the bike"), _tm(6, 42, "Maha", "Tariq"),
               _tm(8, 32, "Ali", "Bilal", more=True), _tm(6, 48, "the cat", "the dog", more=True)],
-    "exit": [_tm(9, 45, "the string", "the rope"), _small(4, 28, "Saad", "Lily")],
+    "exit": [_tm(9, 45, "the string", "the rope"), _small(4, 28, "Saad", "Huda")],
 })
 
 L["warm4_guides"] = [
@@ -445,7 +445,7 @@ _sb(L, {
     ],
     "exit": [
         [{"k": "barmodel", "mode": "group", "total": 45, "each": 9, "groups": "?", "unit": "", "answer": 5}, {"k": "barbuilder", "story": "A rope is 45 feet long. A string is 9 feet long. How many times as long is the rope?", "target": {"mode": "group", "total": 45, "each": 9, "groups": "?", "unit": "", "answer": 5}}],
-        [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}, {"k": "barbuilder", "story": "Lily has QR 28. That is 4 times as much as Saad has. How much does Saad have?", "target": {"mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}}],
+        [{"k": "barmodel", "mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}, {"k": "barbuilder", "story": "Huda has QR 28. That is 4 times as much as Saad has. How much does Saad have?", "target": {"mode": "share", "total": 28, "groups": 4, "each": "?", "unit": "QR", "answer": 7}}],
     ],
 })
 _sst(L, {

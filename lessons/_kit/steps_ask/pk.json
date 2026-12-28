@@ -18,6 +18,9 @@
  "pk-add-more": {
   "youdo-4": {"k": 2, "ask": "5 and how many more make 8?", "n": 4, "step": "That is 3 more.", "w": "54466aca"}
  },
+ "pk-bonds-to-10-2-parts": {
+  "youdo-6": {"k": 1, "ask": "How many gaps are there?", "n": 4, "step": "Count the gaps: 3. Color 7 and 3 red.", "w": "a9a3fdbe"}
+ },
  "pk-bonds-to-10-3-parts": {
   "youdo-3": {"k": 3, "ask": "How many circles are still white?", "n": 4, "step": "So color 2 blue. All 10 are colored.", "w": "4665f2cb"},
   "youdo-5": {"k": 3, "ask": "Where do the last ducks go?", "n": 4, "step": "So draw up to 10 on the grass. Here is 1 way.", "w": "e4812f31"}
@@ -37,7 +40,8 @@
  "pk-combine-shapes-with-4-sides": {
   "ido-1": {"k": 3, "ask": "What shape did the square make?", "n": 4, "step": "So the square folds to make a rectangle.", "w": "16449c51"},
   "youdo-4": {"k": 1, "ask": "What shape do 2 squares make?", "n": 4, "step": "That makes a small rectangle.", "w": "2e61107f"},
-  "youdo-3": {"k": 1, "ask": "How else can we fold the square?", "n": 4, "step": "Open it. Fold it top to bottom. Draw the line across.", "w": "38cd7ffb"}
+  "youdo-3": {"k": 1, "ask": "How else can we fold the square?", "n": 4, "step": "Open it. Fold it top to bottom. Draw the line across.", "w": "38cd7ffb"},
+  "exit-0": {"k": 3, "ask": "What shape do the 2 rectangles make?", "n": 4, "step": "So they make a square. Match the square.", "w": "55c4b5d8"}
  },
  "pk-compare-amounts": {
   "youdo-6": {"k": 2, "ask": "How can we make red more?", "n": 4, "step": "Draw 2 more red dots.", "w": "fce4af81"},
@@ -45,7 +49,8 @@
   "youdo-5": {"k": 2, "ask": "Which other plates have fewer than 4?", "n": 4, "step": "The plates of 3 and 1 also have fewer.", "w": "6c47531c"}
  },
  "pk-compare-capacity": {
-  "youdo-4": {"k": 2, "ask": "How do we draw a bigger cup?", "n": 4, "step": "Draw a cup that is taller and wider.", "w": "f044f23b"}
+  "youdo-4": {"k": 2, "ask": "How do we draw a bigger cup?", "n": 4, "step": "Draw a cup that is taller and wider.", "w": "f044f23b"},
+  "youdo-3": {"k": 2, "ask": "Which cup holds more?", "n": 3, "step": "So the bigger cup holds more.", "w": "4ace23c9"}
  },
  "pk-compare-capacity-spring": {
   "youdo-4": {"k": 2, "ask": "Which number is more than 3?", "n": 4, "step": "Draw more than 3 cups. Draw 5.", "w": "cf550cf3"},
@@ -106,7 +111,7 @@
  },
  "pk-conceptual-subitising": {
   "warm-2": {"k": 2, "ask": "What is 1 less than 6?", "n": 3, "step": "So 5 are left. Circle 5.", "w": "95a2c074"},
-  "youdo-6": {"k": 2, "ask": "7 is 2 and how many more?", "n": 4, "step": "Loop 2 dots. Loop the other 5.", "w": "52de0622"},
+  "youdo-6": {"k": 2, "ask": "7 is 2 and how many more?", "n": 4, "step": "Loop 2 dots. Loop the other 5.", "w": "afa35228"},
   "youdo-3": {"k": 3, "ask": "How many dots are in the other part?", "n": 4, "step": "So 4 and 2 are the parts.", "w": "3d41c488"},
   "youdo-5": {"k": 1, "ask": "4 and what make 7?", "n": 4, "step": "4 and 3 make 7. Color it.", "w": "20291a12"}
  },
@@ -127,7 +132,8 @@
   "wedo-1": {"k": 2, "ask": "How can we make the triangles fit?", "n": 4, "step": "Put on the triangles. Turn them to fit.", "w": "903ba2c3"},
   "youdo-4": {"k": 3, "ask": "What is the same in both houses?", "n": 4, "step": "So both houses have the same shapes and places.", "w": "f1355b61"},
   "youdo-1": {"k": 3, "ask": "What color must the sail be?", "n": 4, "step": "So color the sail yellow. The boats match.", "w": "7cbbab5e"},
-  "youdo-5": {"k": 1, "ask": "How can we make a different picture?", "n": 3, "step": "Now move the shapes to new places.", "w": "2b5fffde"}
+  "youdo-5": {"k": 1, "ask": "How can we make a different picture?", "n": 3, "step": "Now move the shapes to new places.", "w": "2b5fffde"},
+  "youdo-3": {"k": 1, "ask": "Which shape do we copy first?", "n": 4, "step": "Copy the square, then the roof.", "w": "8e4b5ce0"}
  },
  "pk-copy-and-continue-patterns": {
   "ido-1": {"k": 1, "ask": "How can we check our colors?", "n": 3, "step": "Color the first 3. Look up. Match.", "w": "a9887a77"},
@@ -145,7 +151,8 @@
  "pk-create-own-maps-and-plans-from-story-situations": {
   "wedo-1": {"k": 1, "ask": "What is missing?", "n": 3, "step": "What is missing? It is the park.", "w": "5dc6e0f8"},
   "youdo-0": {"k": 1, "ask": "Where should we draw the line?", "n": 3, "step": "Draw on the path. Go around.", "w": "2ea3f5f7"},
-  "youdo-4": {"k": 3, "ask": "What do I pass first, next, last?", "n": 4, "step": "So I pass the tree, the duck and the river.", "w": "fa54f7e8"}
+  "youdo-4": {"k": 3, "ask": "What do I pass first, next, last?", "n": 4, "step": "So I pass the tree, the duck and the river.", "w": "fa54f7e8"},
+  "youdo-3": {"k": 2, "ask": "How many ways are there to the house?", "n": 3, "step": "So there are 2 ways to the house.", "w": "6c5f532e"}
  },
  "pk-create-own-maps-from-familiar-places": {
   "wedo-3": {"k": 1, "ask": "Where is there space for the shop?", "n": 3, "step": "Find the empty box near the park.", "w": "cfd9f11f"},
@@ -174,7 +181,8 @@
   "wedo-3": {"k": 3, "ask": "Where else can teddy go?", "n": 4, "step": "So now put teddy on the box.", "w": "ac4d7fa5"},
   "youdo-2": {"k": 1, "ask": "Which part of the table is \"on\"?", "n": 3, "step": "Point to the top. The ball goes there.", "w": "24ac32e1"},
   "youdo-4": {"k": 1, "ask": "Where else can a ball go?", "n": 4, "step": "Draw a ball under the table.", "w": "d8d2e245"},
-  "youdo-3": {"k": 3, "ask": "How many ducks are under something?", "n": 4, "step": "So 3 ducks are under something.", "w": "c9c346f9"}
+  "youdo-3": {"k": 3, "ask": "How many ducks are under something?", "n": 4, "step": "So 3 ducks are under something.", "w": "c9c346f9"},
+  "ido-1": {"k": 3, "ask": "Where is teddy in the last picture?", "n": 4, "step": "So here teddy is between the 2 cones.", "w": "7274c6d7"}
  },
  "pk-describe-positions": {
   "youdo-2": {"k": 1, "ask": "Where is the front of the school?", "n": 3, "step": "Find the door. The ball goes in front.", "w": "cea611a5"},
@@ -209,7 +217,7 @@
   "youdo-7": {"k": 1, "ask": "Which groups have one with no partner?", "n": 4, "step": "Look at 3, 7 and 5. One has no partner.", "w": "8bda7b86"}
  },
  "pk-explore-grouping": {
-  "youdo-4": {"k": 2, "ask": "How else can we make equal groups?", "n": 4, "step": "Draw loops around 4 sheep. That makes 2 groups.", "w": "60244ee5"},
+  "youdo-4": {"k": 2, "ask": "How else can we make equal groups?", "n": 4, "step": "Draw loops around 4 sheep. That makes 2 groups.", "w": "8c5f22ad"},
   "youdo-3": {"k": 2, "ask": "How many sheep go in Field 3?", "n": 4, "step": "Draw 2 sheep in Field 3.", "w": "e87760ed"}
  },
  "pk-explore-height": {
@@ -247,7 +255,9 @@
  },
  "pk-explore-sorting-techniques": {
   "youdo-5": {"k": 1, "ask": "Which buttons are the same color?", "n": 4, "step": "Circle the red buttons. There are 3.", "w": "69223339"},
-  "youdo-4": {"k": 2, "ask": "What size is the other button?", "n": 4, "step": "Draw a small blue button.", "w": "3082ae4d"}
+  "youdo-4": {"k": 2, "ask": "What size is the other button?", "n": 4, "step": "Draw a small blue button.", "w": "3082ae4d"},
+  "ido-1": {"k": 2, "ask": "How can we sort in a new way?", "n": 4, "step": "Row 2: I pick color. Find the green ones.", "w": "5cadfe46"},
+  "exit-0": {"k": 2, "ask": "How can we sort in a new way?", "n": 4, "step": "Row 2: I pick color. Find the red ones.", "w": "f0b44ebe"}
  },
  "pk-find-0-to-5": {
   "ido-1": {"k": 2, "ask": "What number does the fist show?", "n": 4, "step": "No fingers are up. Draw a line to 0.", "w": "7f30e354"},
@@ -300,7 +310,7 @@
  },
  "pk-how-many-did-i-take-away": {
   "youdo-4": {"k": 2, "ask": "What is 8 take away 3?", "n": 4, "step": "Count the X marks: 3. Count the rest: 5.", "w": "a1e48fed"},
-  "youdo-3": {"k": 1, "ask": "What is 5 take away 3?", "n": 4, "step": "Take away 3: 2 are left.", "w": "11441539"}
+  "youdo-3": {"k": 1, "ask": "What is 5 take away 3?", "n": 4, "step": "Take away 3: 2 are left.", "w": "eb582722"}
  },
  "pk-identify-a-set": {
   "youdo-7": {"k": 3, "ask": "Why do the 3 things belong together?", "n": 4, "step": "So all 3 things belong. It is a lunch set.", "w": "d137be5a"},
@@ -326,7 +336,8 @@
   "youdo-6": {"k": 3, "ask": "What is the same about all 3 shapes?", "n": 4, "step": "So I have 3 shapes. Each one has 4 sides.", "w": "c7b9f4ed"},
   "youdo-3": {"k": 1, "ask": "Which shapes have 4 sides?", "n": 4, "step": "Color each shape with 4 sides.", "w": "fdfd1a98"},
   "youdo-4": {"k": 2, "ask": "Which shape has 4 sides?", "n": 3, "step": "So A has 4 sides. It is the rectangle. Circle it.", "w": "cbc0ee05"},
-  "youdo-5": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So color B and C.", "w": "f12c1e35"}
+  "youdo-5": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So color B and C.", "w": "f12c1e35"},
+  "ido-1": {"k": 3, "ask": "How many sides in all?", "n": 4, "step": "So the rectangle has 4 sides.", "w": "779f857d"}
  },
  "pk-identify-more-complex-patterns": {
   "pre-1": {"k": 2, "ask": "Which part comes again and again?", "n": 3, "step": "So apple, banana repeats. Circle it.", "w": "b33cbb2b"},
@@ -336,7 +347,8 @@
   "wedo-1": {"k": 2, "ask": "Which actions are in the repeat?", "n": 3, "step": "So clap, clap, jump, jump repeats. Circle it.", "w": "92a21cf2"},
   "wedo-2": {"k": 2, "ask": "Which action ends the repeat?", "n": 3, "step": "So stamp, clap, clap, stamp repeats. Circle it.", "w": "4bf7f67d"},
   "youdo-4": {"k": 2, "ask": "Which colors come next?", "n": 4, "step": "Do it again: red, red, blue. And again.", "w": "ac3d5a58"},
-  "youdo-5": {"k": 2, "ask": "What else can fill both gaps?", "n": 4, "step": "In the next row, draw a flower in both.", "w": "ca7f03d5"}
+  "youdo-5": {"k": 2, "ask": "What else can fill both gaps?", "n": 4, "step": "In the next row, draw a flower in both.", "w": "ca7f03d5"},
+  "exit-0": {"k": 2, "ask": "Which part repeats again and again?", "n": 3, "step": "So jump, clap, clap repeats. Circle it.", "w": "46d3ad99"}
  },
  "pk-identify-units-of-repeating-patterns": {
   "warm-3": {"k": 2, "ask": "How many sides does the square have?", "n": 3, "step": "So the square has 4 sides. Circle it.", "w": "d85f86f4"},
@@ -382,7 +394,8 @@
   "wedo-0": {"k": 2, "ask": "How can we make the corners match?", "n": 4, "step": "Turn it until the 2 corners match.", "w": "f7c8c31f"},
   "wedo-3": {"k": 2, "ask": "How can the triangles move to fit?", "n": 4, "step": "Turn the 2 triangles. Put them on.", "w": "9bf286e8"},
   "youdo-6": {"k": 1, "ask": "What can a square and triangle make?", "n": 4, "step": "Put a triangle on top. It is a house.", "w": "8565f57d"},
-  "youdo-3": {"k": 2, "ask": "How can the other triangles fit?", "n": 4, "step": "The other 2 triangles fit when we turn them.", "w": "8c5dade6"}
+  "youdo-3": {"k": 2, "ask": "How can the other triangles fit?", "n": 4, "step": "The other 2 triangles fit when we turn them.", "w": "8c5dade6"},
+  "exit-0": {"k": 1, "ask": "How do we move the triangle?", "n": 4, "step": "The point is down. Turn the triangle.", "w": "918794a3"}
  },
  "pk-match-objects": {
   "youdo-7": {"k": 1, "ask": "What matches a red ball?", "n": 4, "step": "Draw another red ball.", "w": "f8a233da"},
@@ -393,7 +406,8 @@
   "youdo-6": {"k": 2, "ask": "Which cards have no match?", "n": 4, "step": "The mug and the fish have no match.", "w": "d3476c82"}
  },
  "pk-my-day-and-night": {
-  "youdo-4": {"k": 1, "ask": "What do you do at night?", "n": 3, "step": "Think of the night: I sleep. Draw it.", "w": "b6f3eb57"}
+  "youdo-4": {"k": 1, "ask": "What do you do at night?", "n": 3, "step": "Think of the night: I sleep. Draw it.", "w": "b6f3eb57"},
+  "youdo-3": {"k": 2, "ask": "What do I do first at night?", "n": 3, "step": "So first I brush my teeth, then I sleep.", "w": "953f2c7c"}
  },
  "pk-order-and-sequence-time": {
   "wedo-3": {"k": 2, "ask": "Which day is P.E.?", "n": 3, "step": "So the ball goes on Tuesday.", "w": "7f3aa88b"},
@@ -405,7 +419,7 @@
   "wedo-0": {"k": 2, "ask": "How many small rods match 1 green rod?", "n": 3, "step": "So 6 small rods match 1 green rod.", "w": "850817ff"},
   "wedo-2": {"k": 2, "ask": "How many red rods match 1 green rod?", "n": 3, "step": "So 3 red rods match 1 green rod.", "w": "3cdb39b7"},
   "youdo-0": {"k": 2, "ask": "How many small rods match the green rod?", "n": 3, "step": "So 3 small rods match. Circle 3.", "w": "6cd416ed"},
-  "youdo-6": {"k": 2, "ask": "How many red rods fit?", "n": 4, "step": "2 red rods fit.", "w": "4c2f9e5d"},
+  "youdo-6": {"k": 2, "ask": "How many red rods fit?", "n": 4, "step": "2 red rods fit.", "w": "68b62922"},
   "exit-0": {"k": 2, "ask": "How many red rods match 1 brown rod?", "n": 3, "step": "So 4 red rods match 1 brown rod.", "w": "ebd2eb4f"},
   "youdo-3": {"k": 2, "ask": "What is double 3?", "n": 4, "step": "Draw a rod 6 squares long.", "w": "71f560e1"},
   "youdo-4": {"k": 2, "ask": "How many small rods match the red rod?", "n": 3, "step": "So 2 small rods match. Circle 2.", "w": "fa7063b0"}
@@ -431,7 +445,10 @@
   "youdo-6": {"k": 2, "ask": "How many spoons go with 2 cups?", "n": 4, "step": "Count the spoons: 1, 2.", "w": "c58e6c48"},
   "youdo-3": {"k": 1, "ask": "Where does the candle go?", "n": 3, "step": "Find the top of the cake.", "w": "432320cd"},
   "youdo-4": {"k": 2, "ask": "When do we stop coloring?", "n": 3, "step": "So 3 cups are colored. Stop.", "w": "b3481181"},
-  "youdo-5": {"k": 2, "ask": "How many candles on the last cake?", "n": 4, "step": "Put 3 candles on the last cake.", "w": "0607e1f0"}
+  "youdo-5": {"k": 2, "ask": "How many candles on the last cake?", "n": 4, "step": "Put 3 candles on the last cake.", "w": "0607e1f0"},
+  "ido-1": {"k": 2, "ask": "How many apples do we draw?", "n": 4, "step": "Now draw 2 apples. Count: 1, 2.", "w": "4ce8bfee"},
+  "wedo-2": {"k": 2, "ask": "How many apples do we draw?", "n": 4, "step": "Now draw 1 apple. Count: 1.", "w": "16af0d39"},
+  "exit-0": {"k": 2, "ask": "How many apples do we draw?", "n": 4, "step": "Now draw 3 apples. Count: 1, 2, 3.", "w": "6b1a6d30"}
  },
  "pk-represent-4-and-5": {
   "wedo-2": {"k": 3, "ask": "What do 3 and 2 make?", "n": 4, "step": "So 5 is 1 hand, or 3 and 2.", "w": "74d89993"},
@@ -474,10 +491,12 @@
   "youdo-3": {"k": 3, "ask": "What do 3 and 3 and 1 make?", "n": 4, "step": "So 7 cookies make 3 each and 1 left over.", "w": "9e6b7963"}
  },
  "pk-sort-objects-to-a-type": {
-  "youdo-5": {"k": 1, "ask": "What is not a leaf?", "n": 4, "step": "In the next box, draw a stone.", "w": "bbd5dca7"}
+  "youdo-5": {"k": 1, "ask": "What is not a leaf?", "n": 4, "step": "In the next box, draw a stone.", "w": "bbd5dca7"},
+  "youdo-4": {"k": 2, "ask": "How many leaves go together?", "n": 3, "step": "So the 3 leaves go together.", "w": "368ffc5b"}
  },
  "pk-subitise-0-to-5": {
-  "youdo-5": {"k": 1, "ask": "How can we draw 4 dots?", "n": 4, "step": "Draw 4 dots like a dice.", "w": "dfc96203"}
+  "youdo-5": {"k": 1, "ask": "How can we draw 4 dots?", "n": 4, "step": "Draw 4 dots like a dice.", "w": "dfc96203"},
+  "youdo-4": {"k": 1, "ask": "How can we draw 4 dots in a new way?", "n": 3, "step": "Draw 4 dots in a row.", "w": "b9189d24"}
  },
  "pk-subitise-1-2-and-3": {
   "youdo-6": {"k": 1, "ask": "How else can we draw 3 dots?", "n": 4, "step": "In the next box, draw 1 dot on top and 2 below.", "w": "6dfc1c1f"},
@@ -512,7 +531,9 @@
   "wedo-0": {"k": 1, "ask": "How do we find how many claps?", "n": 3, "step": "Clap and count each clap.", "w": "ee522118"},
   "wedo-2": {"k": 2, "ask": "Which timer has all sand on top?", "n": 3, "step": "So circle the middle timer. It is just starting.", "w": "7e87372d"},
   "youdo-0": {"k": 2, "ask": "Which timer has no sand on top?", "n": 3, "step": "So circle the right timer. It has finished.", "w": "d77f1ebc"},
-  "youdo-4": {"k": 2, "ask": "Which day comes before Tuesday?", "n": 4, "step": "It is Monday. Circle it.", "w": "ec571141"}
+  "youdo-4": {"k": 2, "ask": "Which day comes before Tuesday?", "n": 4, "step": "It is Monday. Circle it.", "w": "ec571141"},
+  "wedo-3": {"k": 2, "ask": "What day was it yesterday?", "n": 3, "step": "So yesterday was Sunday and tomorrow is Tuesday.", "w": "c957d441"},
+  "exit-0": {"k": 2, "ask": "What day was it yesterday?", "n": 3, "step": "So yesterday was Wednesday and tomorrow is Friday.", "w": "e1ceae15"}
  },
  "pk-use-3-d-shapes-for-tasks": {
   "warm-0": {"k": 2, "ask": "How many fingers are up?", "n": 3, "step": "So 3 fingers are up.", "w": "6a224cff"},

@@ -120,7 +120,7 @@
   }
   // the Catch-up path from the starting grade (../../intervention/catchup.js reads #catch=<grade> and sets the GROUP's start; nothing about the student)
   const catchUp = g => `<h2>Little time? Use the Catch-up path</h2><div class="gs-row"><a class="gs-btn" data-catch target="_blank" rel="noreferrer" href="${strandHref}#catch=${g[0]}">Catch-up from ${esc(g[2])}</a></div>` +
-    `<p class="gs-sm">Only the most important lessons, about 15 minutes each. It sets your group to start at ${esc(g[2])}.</p>`;
+    `<p class="gs-sm">Short version of each lesson, about 15 minutes. For 1 or 2 grades behind. It sets your group to start at ${esc(g[2])}.</p>`;
   function lessonAt(g) {
     pathways = pathways || fetch('../../intervention/pathways.json').then(r => r.json());
     return pathways.then(p => {

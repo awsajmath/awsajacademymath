@@ -206,7 +206,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Is an obtuse angle bigger or smaller than a right angle?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the size of our acute angle and our obtuse angle.",
   "steps": [
    "Draw an angle smaller than a right angle.",
    "Put one arm on 0. Read that scale: 50°.",

@@ -236,7 +236,7 @@
    "Find a fact that makes 24: 4 × 6.",
    "Multiply 4 by 10: 40.",
    "Multiply 6 by 100: 600.",
-   "So 40 × 600 = 24,000."
+   "So 40 × 600 = 24,000. Now find another way."
   ],
   "why": "24 × 10 × 100 = 24,000.",
   "say": [
@@ -530,7 +530,7 @@
    "Pick a number to divide by last: 3.",
    "180 ÷ 3 = 60, so I need 180 after step 1.",
    "1,800 ÷ 10 = 180.",
-   "So 1,800 ÷ 10 ÷ 3 = 60."
+   "So 1,800 ÷ 10 ÷ 3 = 60. Now find another way."
   ],
   "why": "Dividing by 10 and then by 3 is dividing by 30.",
   "say": [

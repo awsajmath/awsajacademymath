@@ -422,7 +422,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How far from the line does each partner go?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: which squares to shade so both sides match.",
   "steps": [
    "Shade 4 squares on the left side.",
    "Count from each square to the mirror line.",
@@ -510,12 +510,12 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Where do the 2 new vertices go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 symmetrical shapes to draw with 4 sides.",
   "steps": [
    "Put 2 vertices on the left: 2 squares from the line.",
    "Reflect them: 2 squares on the right.",
    "Join the 4 vertices. It is a rectangle.",
-   "So the rectangle has 4 sides and is symmetrical."
+   "So the rectangle has 4 sides and is symmetrical. Now find another way."
   ],
   "why": "The 2 halves match when we fold on the mirror line.",
   "say": [

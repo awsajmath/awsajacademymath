@@ -143,12 +143,12 @@
   "fill": ["3", "3", "8", "8"]
  },
  "youdo-5": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers between 2.5 and 3, each in 2 ways.",
   "steps": [
    "2.5 is 2 and 5 tenths.",
    "1 tenth more is 2 and 6 tenths.",
    "2 and 6 tenths is less than 3.",
-   "So 2 and 6 tenths = 2.6 works."
+   "So 2 and 6 tenths = 2.6 works. Now find another way."
   ],
   "why": "The first place after the point is tenths.",
   "say": [
@@ -423,7 +423,7 @@
    "Use 2 for the wholes.",
    "Use 1 for the tenths: 2 and 1 tenth.",
    "Write 2, the decimal point, then 1.",
-   "So 2 1/10 = 2.1."
+   "So 2 1/10 = 2.1. Now find another way."
   ],
   "why": "Tenths go in the first place after the decimal point.",
   "say": [

@@ -318,7 +318,7 @@
    "Pick a fact: 42 + 36 = 78.",
    "42 hundredths + 36 hundredths = 78 hundredths.",
    "42 hundredths is 0.42. 36 hundredths is 0.36.",
-   "So 0.42 + 0.36 = 0.78."
+   "So 0.42 + 0.36 = 0.78. Now find another way."
   ],
   "why": "The same fact works for ones and for hundredths.",
   "say": [
@@ -466,7 +466,7 @@
    "Pick a fact that makes 35: 75 − 40 = 35.",
    "75 hundredths − 40 hundredths = 35 hundredths.",
    "40 hundredths is 0.4.",
-   "So 0.75 − 0.4 = 0.35."
+   "So 0.75 − 0.4 = 0.35. Now find another way."
   ],
   "why": "Hundredths subtract like whole numbers.",
   "say": [

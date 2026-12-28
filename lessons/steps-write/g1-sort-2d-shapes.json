@@ -466,7 +466,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "What other shape has 4 sides?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different shapes to draw in each group.",
   "steps": [
    "4 sides: draw a square.",
    "Draw a rectangle too. It has 4 sides.",

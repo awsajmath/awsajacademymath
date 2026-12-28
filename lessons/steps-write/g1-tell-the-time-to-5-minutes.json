@@ -426,7 +426,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Turn 5 and 10 around. What time do we get?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times to make with the cards.",
   "steps": [
    "Pick 5 for the minutes and 10 for the hour.",
    "Turn it around: 10 minutes past 5.",
@@ -444,7 +444,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "3": "Where is the minute hand at 10 minutes to 3?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 times that are 10 minutes away from 3 o'clock.",
   "steps": [
    "10 minutes after 3 o'clock is 10 minutes past 3.",
    "The minute hand is on 2.",

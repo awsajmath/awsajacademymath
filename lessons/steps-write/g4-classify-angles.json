@@ -531,7 +531,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Which angle between 90° and 180° can the cards make?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 1 acute, 1 obtuse and 1 reflex angle.",
   "steps": [
    "Acute is less than 90°: 25°.",
    "Obtuse is between 90° and 180°: 125°.",

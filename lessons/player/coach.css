@@ -174,6 +174,8 @@ html.coach.ly44 #coachRow #partbar.ly-t8 .pb-hwy{padding-left:4px;padding-right:
 html.coach.ly44 #coachRow #partbar.ly-t9 .pb-chip{padding:0 4px}
 html.coach.ly44 #coachRow #partbar.ly-t9 .pb-part{padding:0 3px}
 html.coach.ly44 #coachRow #partbar.ly-t9 .pb-chip>span+span{display:none}
+/* the timer shows too: only the part you are in keeps its dots */
+html.coach.ly44 #coachRow #partbar.ly-t10 .pb-part:not(.here) .pb-dots{display:none}
 /* the lesson clock, the Stations timer and the fold button at the right end */
 html.ly44 #coachRow #stChip{height:38px;margin:0;border:2px solid var(--ly-ink);background:#fff}
 html.ly44 #coachRow #stChip.off{width:40px}
@@ -349,6 +351,8 @@ html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab.on :is(.tx,.tpl):hover
 html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab.shadow{border-style:dashed}
 html.aplus.ly44 #apdeck:not(.collapsed) #apScroll .ap-tab:is(.new,.closing){padding:0;border-width:0}
 html.aplus.ly44 .ap-add{flex:none;display:flex;align-items:center;gap:4px;height:44px;padding:0 12px 0 8px;border:2px dashed var(--tb-soft);border-radius:10px;background:transparent;color:var(--tb-ink);font:800 16px/1 var(--ly-head);cursor:pointer}
+/* many tools open: the tabs scroll under Add, which stays at the edge */
+html.aplus.ly44 #apdeck.tb-row:not(.tb-one):not(.collapsed) #apScroll{-webkit-mask-image:none;mask-image:none}html.aplus.ly44 #apdeck.tb-row:not(.tb-one):not(.collapsed) .ap-add{position:sticky;right:0;z-index:2;background:var(--tb-row)}html.aplus.ly44 #apdeck.tb-row:not(.tb-one):not(.collapsed) .ap-add.on{background:var(--ly-gold)}
 html.aplus.ly44 .ap-add .ap-ic{width:20px;height:20px}
 html.aplus.ly44 .ap-add.on{background:var(--ly-gold);color:#1A1614;border:2px solid #1A1614}
 html.aplus.ly44 #apdeck.collapsed .ap-add{display:none}
@@ -369,13 +373,15 @@ html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) :is(#apPins,
 @media (max-height:780px) and (min-width:1200px){
 @container (max-width:520px){
 html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll{padding:0 0 0 6px}
-html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab{flex:none;padding:0}
-html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab .tn,html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .ap-tab[data-id=tools] .tbadge{display:none}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab.on{flex:none;padding:0}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab.on .tn,html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .ap-tab[data-id=tools]:not(.on) .tbadge{display:none}
+/* on the page of tools the open tool's tab keeps its name (it has no buttons then), and Tools its count: the way back to it stays in sight */
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab:not(.on){flex:0 1 auto;min-width:44px;padding:0 8px}
 html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .ap-tab{padding:0 5px}
 html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab :is(.tx,.tpl){width:38px}
 html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apScroll .ap-tab .tpl{border-left:0}}
 @container (max-width:410px){
-html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .tbadge{display:none}}}
+html.aplus.ly44:not(.ly-both) #apdeck.tb-row.tb-one:not(.collapsed) #apPins .ap-tab:not(.on) .tbadge{display:none}}}
 /* the page of tools to pick from */
 #apToolsHome .doc{color:var(--tb-ink,#1A1614);font-family:Lexend,sans-serif}
 #apToolsHome h3{margin:4px 0 0;font:700 26px/1.2 Lexend,sans-serif}

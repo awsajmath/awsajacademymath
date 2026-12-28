@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "What is 5 more than 25?"},
   "goal": "We find: the next number in 5s: 15, 20, 25, ?",
   "steps": [
    "Read 15, 20, 25.",
@@ -358,7 +359,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "A triangle has 3 sides. What is 2 more?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 shapes where one has 2 more sides.",
   "steps": [
    "Draw a triangle: 3 sides.",
    "2 more is 5 sides.",

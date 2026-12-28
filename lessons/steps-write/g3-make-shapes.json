@@ -599,7 +599,7 @@
   "note": "Many shapes are possible. Any 9 whole squares joined along full sides."
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 shapes to draw, with B 3 square units bigger.",
   "steps": [
    "Draw shape A with 5 squares.",
    "B needs 3 more: 5 + 3 = 8.",
@@ -618,7 +618,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "How can we change the row to make a new shape?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 different shapes with an area of 4 square units.",
   "steps": [
    "Draw 4 squares in a row.",
    "Move 1 square to make an L shape.",

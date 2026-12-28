@@ -196,6 +196,7 @@
   "answer": "7 tenths"
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How do we write 6 tenths with ×?"},
   "goal": "We find: 3.648 in expanded form with fractions.",
   "steps": [
    "Write 3.648 in a chart: 3 ones, 6 tenths, 4 hundredths, 8 thousandths.",
@@ -240,7 +241,7 @@
    "Put “six” before “and”: 6 ones.",
    "Put “forty-two thousandths” after “and”.",
    "42 thousandths is 0 tenths, 4 hundredths and 2 thousandths.",
-   "So six and forty-two thousandths is 6.042."
+   "So six and forty-two thousandths is 6.042. Now find another way."
   ],
   "why": "Thousandths need 3 decimal places.",
   "say": [
@@ -251,6 +252,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["? = ?"]}]]], "write": [[{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and ? = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.___"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h th", "rows": ["6.042"]}, {"k": "eq", "rows": ["six and forty-two thousandths = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["six and forty-two thousandths = 6.042", "forty-two and six thousandths = 42.006"]}]]}
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "What place is the last digit in?"},
   "goal": "We find: 5.093 in expanded form with fractions, then in words.",
   "steps": [
    "Write 5.093 in a place value chart.",
@@ -523,7 +525,7 @@
    "3 decimal places means the last digit is thousandths. Pick 6.",
    "Pick 1 more digit: 4 ones.",
    "Put 0 in the tenths and in the hundredths.",
-   "So 4.006 = 4 + 0.006."
+   "So 4.006 = 4 + 0.006. Now find another way."
   ],
   "why": "Expanded form has 1 part for each digit that is not 0.",
   "say": [

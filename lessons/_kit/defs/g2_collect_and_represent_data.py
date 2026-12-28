@@ -61,7 +61,7 @@ L = dict(
              work="", a="5, 3 and 6 circles"),
         dict(prompt="Use the picture graph. 1. How many children in all? 2. How many more chose Jump than Run?",
              svg=pic_graph(["Swim", "Run", "Jump"], [5, 3, 6], per=6), work=frs("1. {B} children", "2. {B} more"), a="14; 3", multistep=True),
-        dict(prompt="Dev says: “Each row needs a different key picture.” Circle True or False.", svg=pic_graph(["Bus", "Car"], [3, 5], per=6), work=TF,
+        dict(prompt="Majid says: “Each row needs a different key picture.” Circle True or False.", svg=pic_graph(["Bus", "Car"], [3, 5], per=6), work=TF,
              a="False. One key is for the whole graph."),
     ],
     youdo=[
@@ -112,7 +112,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep the intro tally chart on display.",
     skip="Protect: tally, total, draw a picture graph. Leave the in-all and how-many-more questions until it is secure.",
     exits=["2 groups of 5 and 3 more.", "5 circles."],
-    show="Show a picture graph with a different picture in each row. “Dev says each row needs its own key. True or false?” (False: one key.)",
+    show="Show a picture graph with a different picture in each row. “Majid says each row needs its own key. True or false?” (False: one key.)",
     stems="“I asked ___. ___ children chose ___.” “On my key, 1 circle means 1 child.”",
     support="Shape cards to tally, counters, grid paper, a class survey question with 3 choices.",
 )
@@ -148,7 +148,7 @@ attach(L, {
         N("In this problem there are 2 questions.", "In all: 5 + 3 + 6 = 14. How many more: 6 − 3 = 3.", ["1. Add all the rows: 14.", "2. Compare Jump and Run: 6 − 3 = 3."],
           "Frame: “14 children in all. 3 more chose Jump.”", "Match Jump and Run circles 1 to 1; count the extra.", "Adding 6 + 3 for how many more. Response: “Compare: match them.”",
           tools=[{"k": "barchart", "mode": "picture", "cats": ["Swim", "Run", "Jump"], "vals": [5, 3, 6], "key": 1, "unit": "child"}, NL(0, 15)]),
-        N("In this problem we check Dev's idea.", "A key tells what 1 picture means for the whole graph. One key is enough.", ["Read Dev's words.", "Look at the key.", "Circle False."],
+        N("In this problem we check Majid's idea.", "A key tells what 1 picture means for the whole graph. One key is enough.", ["Read Majid's words.", "Look at the key.", "Circle False."],
           "Frame: “One key is for the whole graph.”", "Point to the key, then each row.", "Circling True. Response: “Does a circle mean 1 child in every row?”", tools=[{"k": "barchart", "mode": "picture", "cats": ["Bus", "Car"], "vals": [3, 5], "key": 1, "unit": "child"}]),
     ],
     "youdo": [
@@ -349,7 +349,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'They are ___.', 'choices': [6, 7, 8], 'answer': 7, 'card': 'fingers'}, {'prompt': 'Show the 2nd missing number.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': 'Show the 3rd missing number.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says them (or points to them): 7, 5, 0, 3', tool={'k': 'tally', 'cats': ['Cat', 'Dog', 'Fish', 'Bird'], 'counts': [7, 5, 0, 3], 'hide': True}),
         dict(mode='build', prompt='Use the tool to make a picture graph.', correct_when='Builds it: 5, 3 and 6 circles', tool={'k': 'pictogram', 'cats': ['A', 'B', 'C'], 'vals': [5, 3, 6], 'key': 1}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [13, 14, 15], 'answer': 14, 'card': 'number'}, {'prompt': '14 and ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says them (or holds up the number cards): 14; 3', tool={'k': 'pictogram', 'cats': ['Swim', 'Run', 'Jump'], 'vals': [5, 3, 6], 'key': 1}),
-        dict(mode='hold_up', card='word', prompt='Dev says each row needs a different key picture: true or false?', choices=['true', 'false'], answer='false', correct_when='Shows false: False. One key is for the whole graph.', tool={'k': 'tally', 'cats': ['Bus', 'Car'], 'counts': [3, 5]}),
+        dict(mode='hold_up', card='word', prompt='Majid says each row needs a different key picture: true or false?', choices=['true', 'false'], answer='false', correct_when='Shows false: False. One key is for the whole graph.', tool={'k': 'tally', 'cats': ['Bus', 'Car'], 'counts': [3, 5]}),
     ],
     "youdo": [
         dict(mode='build', prompt='Use tally marks to show 8 with tally marks.', correct_when='Builds it: 1 group of 5 and 3 more', tool={'k': 'tally', 'n': 0}),

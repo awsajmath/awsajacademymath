@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "1": "What times 3 makes 51?"},
   "goal": "We decide: is 51 a prime number?",
   "steps": [
    "Try 2: 51 is odd. 2 does not work.",
@@ -478,7 +479,7 @@
    "Put the greater number on top: 9 halves.",
    "9 ÷ 2 = 4 r 1.",
    "4 is the whole. 1 half is left.",
-   "So 9 halves = 4 and 1 half."
+   "So 9 halves = 4 and 1 half. Now find another way."
   ],
   "why": "Dividing tells how many wholes we can make.",
   "say": [
@@ -532,7 +533,7 @@
    "1 whole is 4 fourths.",
    "2 wholes are 8 fourths.",
    "Add 1 more fourth: 9 fourths.",
-   "So 9 fourths = 2 and 1 fourth."
+   "So 9 fourths = 2 and 1 fourth. Now find another way."
   ],
   "why": "Every 4 fourths make 1 whole.",
   "say": [

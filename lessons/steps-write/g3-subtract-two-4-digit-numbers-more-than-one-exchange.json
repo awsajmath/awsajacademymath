@@ -463,7 +463,7 @@
    "Pick 2 digits: 4 and 5. The number is 345.",
    "600 has no tens and no ones. Exchange 1 hundred, then 1 ten.",
    "10 − 5 = 5, 9 − 4 = 5 and 5 − 3 = 2.",
-   "So 600 − 345 = 255."
+   "So 600 − 345 = 255. Now find another way."
   ],
   "why": "600 is 5 hundreds, 9 tens and 10 ones.",
   "say": [

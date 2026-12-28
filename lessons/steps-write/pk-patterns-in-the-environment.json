@@ -390,7 +390,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "What pattern is on the shirt?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a pattern in our room to draw.",
   "steps": [
    "Look at my friend's shirt.",
    "It goes blue, white, blue, white.",
@@ -408,7 +408,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "What do we do after red, white?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a repeating pattern to color on the scarf.",
   "steps": [
    "Pick red and white.",
    "Color red, white.",

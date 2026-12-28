@@ -16,6 +16,7 @@
   "answer": "1 ten = 10 ones."
  },
  "pre-2": {
+  "asks": {"n": 5, "2": "What can we exchange 1 ten for?"},
   "goal": "We find: 73 = 60 + ?",
   "steps": [
    "73 = 70 + 3.",
@@ -443,7 +444,7 @@
    "1 is left over, so 36 is shared equally.",
    "36 ÷ 4 = 9 with nothing left.",
    "37 is 1 more than 36.",
-   "So 37 ÷ 4 = 9 r 1."
+   "So 37 ÷ 4 = 9 r 1. Now find another way."
   ],
   "why": "The remainder is what is left after equal groups.",
   "say": [

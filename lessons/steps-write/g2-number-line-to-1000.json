@@ -346,7 +346,7 @@
    "There are 10 intervals of 50.",
    "10 intervals of 50 make 500.",
    "Pick a start: 200. Count on 500.",
-   "So the line goes from 200 to 700."
+   "So the line goes from 200 to 700. Now find another way."
   ],
   "why": "The intervals add to the length of the line.",
   "say": [
@@ -406,6 +406,7 @@
   "answer": "17 − 8 = 9."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 5 more than 15?"},
   "goal": "We find: the next number in 5s: 5, 10, 15, ?",
   "steps": [
    "Read 5, 10, 15.",
@@ -509,7 +510,7 @@
    "Start at 500.",
    "Go back 100: 400.",
    "Go forward 100: 600.",
-   "So 500 is halfway from 400 to 600."
+   "So 500 is halfway from 400 to 600. Now find another way."
   ],
   "why": "Halfway is the same distance from both ends.",
   "say": [

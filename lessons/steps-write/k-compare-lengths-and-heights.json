@@ -305,6 +305,7 @@
   "answer": "A is shorter than B."
  },
  "exit-0": {
+  "asks": {"n": 5, "1": "Which pencil goes further?"},
   "goal": "We find: the longer pencil and the taller child.",
   "steps": [
    "The pencils start at the same line.",
@@ -443,7 +444,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Where do we stop drawing?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how tall to draw a flower between A and B.",
   "steps": [
    "Start on the ground line.",
    "Draw up past the top of A.",

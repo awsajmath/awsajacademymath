@@ -411,7 +411,7 @@
    "Try 4 as the whole number.",
    "1 third × 4 = 4 thirds. That is more than 1.",
    "Add 1 half. It is still more than 1.",
-   "So 2, 3 and 4 in this order work."
+   "So 2, 3 and 4 in this order work. Now find another way."
   ],
   "why": "We multiply first, then we add.",
   "say": [
@@ -498,7 +498,7 @@
    "The perimeter is 2 lengths and 2 widths: 3 m.",
    "1 length and 1 width are half of 3: 6 fourths.",
    "Break 6 fourths into 5 fourths and 1 fourth.",
-   "So the length is 5 fourths m and the width is 1 fourth m."
+   "So the length is 5 fourths m and the width is 1 fourth m. Now find another way."
   ],
   "why": "The perimeter is 2 times the length and width together.",
   "say": [

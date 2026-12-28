@@ -435,7 +435,7 @@
    "Pick move 1: 5 right and 3 down.",
    "That is 2 too many right. Go 2 left.",
    "That is 1 too many down. Go 1 up.",
-   "So 5 right, 3 down, then 2 left, 1 up works."
+   "So 5 right, 3 down, then 2 left, 1 up works. Now find another way."
   ],
   "why": "2 moves can make 1 translation.",
   "say": [
@@ -518,7 +518,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "3": "Do some vertices move more than others?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how every vertex of the triangle moves.",
   "steps": [
    "Draw a triangle near the top left.",
    "Pick a translation: 6 right and 2 down.",

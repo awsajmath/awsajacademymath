@@ -166,6 +166,7 @@
   "answer": "Forty-one is 41."
  },
  "wedo-3": {
+  "asks": {"n": 4, "1": "What number comes just before 19?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Find the numbers we know: 19, 20, 21.",
@@ -222,6 +223,7 @@
   ]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "What number comes after 48?"},
   "goal": "We find: the missing numbers on both tracks.",
   "steps": [
    "Read the first track: 47, 48. It is 1 more each time.",
@@ -239,6 +241,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-1": {
+  "asks": {"n": 5, "2": "What number comes after 46?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 45, 46.",
@@ -255,6 +258,7 @@
   "answer": "The missing numbers are 47, 48 and 49."
  },
  "youdo-2": {
+  "asks": {"n": 4, "2": "What number comes after 34?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 33, 34.",
@@ -270,6 +274,7 @@
   "answer": "The missing numbers are 35, 36, 37 and 38."
  },
  "youdo-3": {
+  "asks": {"n": 5, "3": "What number comes after 29?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read the track: 26, 27.",
@@ -375,7 +380,7 @@
    "Start with 41.",
    "Before 41 is 40.",
    "Before 40 is 39.",
-   "So I count 41, 40, 39."
+   "So I count 41, 40, 39. Now find another way."
   ],
   "why": "Counting backward is 1 less each time.",
   "say": [
@@ -542,7 +547,7 @@
    "Write 30 in box 3.",
    "Just before 30 is 29. Before 29 is 28.",
    "After 30 is 31.",
-   "So the track is 28, 29, 30, 31."
+   "So the track is 28, 29, 30, 31. Now find another way."
   ],
   "why": "Counting forward is 1 more each time.",
   "say": [

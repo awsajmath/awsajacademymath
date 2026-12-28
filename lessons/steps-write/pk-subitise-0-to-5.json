@@ -417,7 +417,8 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: one that works.",
+  "asks": {"n": 3, "1": "How can we draw 4 dots in a new way?"},
+  "goal": "We find: 2 different ways to draw 4 dots.",
   "steps": [
    "Draw 4 dots in a square.",
    "Draw 4 dots in a row.",
@@ -434,7 +435,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "How can we draw 4 dots?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many dots a friend can see.",
   "steps": [
    "Pick 4.",
    "Draw 4 dots like a dice.",

@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "3": "What shape do the 2 rectangles make?"},
   "goal": "We find: the shape we make when we fold, and when we join.",
   "steps": [
    "Fold the square on the line.",
@@ -258,7 +259,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "How else can we fold the square?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 ways to make rectangles from a square.",
   "steps": [
    "Fold a paper square side to side. Draw the line down.",
    "Open it. Fold it top to bottom. Draw the line across.",
@@ -425,7 +426,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What shape do 2 squares make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different rectangles to make from small squares.",
   "steps": [
    "Color 2 squares side by side.",
    "That makes a small rectangle.",

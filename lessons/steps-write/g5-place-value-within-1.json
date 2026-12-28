@@ -434,12 +434,12 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 decimals that my number could be.",
   "steps": [
    "Between 0.2 and 0.3, there are 2 tenths.",
    "Pick 1 thousandth.",
    "Double 1 is 2, so there are 2 hundredths.",
-   "So the number could be 0.221."
+   "So the number could be 0.221. Now find another way."
   ],
   "why": "Each digit is in a different place.",
   "say": [

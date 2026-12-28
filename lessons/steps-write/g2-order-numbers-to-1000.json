@@ -438,7 +438,7 @@
    "Pick a number greater than 405: 412.",
    "Pick a number greater than 412: 420.",
    "420 is less than 429.",
-   "So the order is 405, 412, 420, 429."
+   "So the order is 405, 412, 420, 429. Now find another way."
   ],
   "why": "In order, each number is greater than the last.",
   "say": [
@@ -484,7 +484,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Which is the smallest: 8, 2 or 5 hundreds?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: numbers to make with 3 cards, smallest to greatest.",
   "steps": [
    "Make 3 numbers: 852, 258 and 528.",
    "Look at the hundreds: 8, 2 and 5.",

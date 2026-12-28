@@ -101,6 +101,7 @@
   "fill": ["6", "7"]
  },
  "wedo-1": {
+  "asks": {"n": 4, "2": "What number comes after 5?"},
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Read 3, 4, 5.",
@@ -332,7 +333,7 @@
    "Write 8 in box 3.",
    "Before 8 is 7. Before 7 is 6.",
    "After 8 is 9.",
-   "So the track is 6, 7, 8, 9."
+   "So the track is 6, 7, 8, 9. Now find another way."
   ],
   "why": "Each number is 1 more.",
   "say": [
@@ -581,7 +582,7 @@
    "Start at 6.",
    "Count on: 7, 8, 9.",
    "That is 3 jumps.",
-   "So start at 6 and count on 3."
+   "So start at 6 and count on 3. Now find another way."
   ],
   "why": "A start closer to 9 needs fewer jumps.",
   "say": [

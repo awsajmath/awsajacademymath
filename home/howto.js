@@ -79,7 +79,7 @@
     ['.mt-pastb', () => 'Past assessments: the ones already given or with a past date.'],
     ['.mt-fold', e => lab(e) + ': show or hide the rest of the week.'], ['.mt-allb', e => lab(e).replace(/\s*\(\d+\)$/, '') + ': the whole list, in order.'],
     // strand page
-    ['.pw-views [data-view=catch]', () => 'Catch-up path: the most important lessons only, about 15 minutes each.'], ['.pw-views [data-view=crit]', () => 'Short path: the key lessons only.'], ['.pw-views [data-view=full]', () => 'Full path: every lesson in the strand.'],
+    ['.pw-views [data-view=catch]', () => 'Catch-up path: short version of each lesson, about 15 minutes. For 1 or 2 grades behind.'], ['.pw-views [data-view=crit]', () => 'Short path: whole lessons, key ones only. For 3 or more grades behind.'], ['.pw-views [data-view=full]', () => 'Full path: every lesson. After a step check that is not passed yet.'],
     ['.pwp-pace', () => 'Pacing with: what sets the stop day for the countdown. Saved on this device.'],
     ['[data-pw-step]', e => lab(e) ? (e.dataset.pwStep ? lab(e) + ': show this grade\u2019s step only.' : lab(e) + ': show every grade.') : ''],
     ['.as-more > summary', () => 'More assessments: the grade level rung assessments for this step, if you want them.'],

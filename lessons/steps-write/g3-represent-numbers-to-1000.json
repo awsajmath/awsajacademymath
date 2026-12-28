@@ -594,7 +594,7 @@
    "Put 2 counters in the hundreds.",
    "Put 1 in the tens and 1 in the ones.",
    "That is 4 counters.",
-   "So the number is 211."
+   "So the number is 211. Now find another way."
   ],
   "why": "The same counters make a new number in a new place.",
   "say": [
@@ -607,12 +607,12 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "The ones digit is 1. What is the tens digit?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers with 4 hundreds and 2 more tens than ones.",
   "steps": [
    "Write 4 in the hundreds.",
    "Pick the ones: 1.",
    "2 more than 1 is 3, so write 3 in the tens.",
-   "So one number is 431."
+   "So one number is 431. Now find another way."
   ],
   "why": "Each digit tells how many hundreds, tens and ones.",
   "say": [

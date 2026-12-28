@@ -503,7 +503,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "A is 1 row of 6. What must B be like?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 shapes: A is longer, B has the greater area.",
   "steps": [
    "Draw A: 1 row of 6 squares.",
    "B must be shorter, but have more squares.",

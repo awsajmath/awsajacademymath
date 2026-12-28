@@ -18,6 +18,7 @@ import glob, gzip, html as H, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); B = os.path.dirname(HERE); LES = os.path.dirname(B)
 for p in (B, HERE):
     if p not in sys.path: sys.path.append(p)          # at the end: mastery/ and challenge/ have files of the same names
+from first_step import first_step
 
 APPLIED = os.path.join(HERE, 'applied.json')
 SIGNS = ('+', '−', '×', '÷', '<', '>', '=')
@@ -238,7 +239,7 @@ def guide(d, q, grade, mat, tools, words=()):
     a = lambda v: H.escape(json.dumps(v, ensure_ascii=False))
     noun = re.sub(r'^\d+ (?:bag of |set of |sheet of )?', '', mat.split(', ')[0]).replace(' per group', '')
     noun = ('the ' if not noun.startswith('paper') else '') + noun
-    stuck = f'Start with this one: {esc(one)}. Ask, what could you change?'; hands = [f'Use {noun} to make 1 answer.', 'Check it. Does it fit the question?', 'Change it to make a different answer.']
+    stuck = f'Start with this one: {esc(one)}. Ask, what could you change?'; hands = [first_step(noun, one, d.get('slug', '')) or f'Use {noun} to make 1 answer.', 'Check it. Does it fit the question?', 'Change it to make a different answer.']
     if d.get('closed'): stuck, hands = f'Do step 1 together: {esc(d["steps"][0])}', [f'Use {noun} to show the problem.', 'Find the part that is wrong.', 'Fix it. Say the right answer.']      # one right answer: find the mistake
     ask = d['ask']; g = f'<div class="gtools" data-tools="{a(tools[:2])}"></div>' if tools else '<div class="gtools"></div>'
     g += f'<h4>Introduce</h4><p>{intro(d)}</p><h4>Teaching point</h4><p>{star}{esc(d["why"])}</p><h4>How to do it</h4>' + li(d['steps'])

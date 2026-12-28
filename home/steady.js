@@ -7,16 +7,21 @@
 //    MaSteady.popOpen() says if a pop-up was open when Escape was pressed.
 (function () {
   if (window.MaSteady) return;
+  // The home page lost this file's script tag for a while, so only part 2 (Escape) is on again. Part 1 (keep the tapped
+  // button still) starts only with <script src="home/steady.js" data-hold>: look at it on a real screen first.
+  var HOLD = !!(document.currentScript && document.currentScript.hasAttribute('data-hold')) || !!window.__maSteadyTest;
   var SKIP = '#maTop,#pvbar,[role=dialog],[role=menu],[aria-modal],#sfbM,#sfbBtn,.pwl-pop,.gl-pop';
   var TAP = 'button,[role=button],summary,[aria-expanded],a[href^="#"],label';
   var sIV = Element.prototype.scrollIntoView, sTo = window.scrollTo, sBy = window.scrollBy;
   var job = null;
   function cancel() { if (job) { cancelAnimationFrame(job.raf); job = null; } }
   // a scroll the page's own code asks for wins
+  if (HOLD) {
   Element.prototype.scrollIntoView = function () { cancel(); return sIV.apply(this, arguments); };
   window.scrollTo = function () { cancel(); return sTo.apply(window, arguments); };
   window.scrollBy = function () { cancel(); return sBy.apply(window, arguments); };
   ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(function (t) { addEventListener(t, cancel, { capture: true, passive: true }); });
+  }
   function pinned(el) {   // in a fixed or sticky box: it does not move with the page
     for (var a = el; a && a !== document.body; a = a.parentElement) { var p = getComputedStyle(a).position; if (p === 'fixed' || p === 'sticky') return true; }
     return false;
@@ -50,7 +55,7 @@
     };
     j.raf = requestAnimationFrame(step);
   }
-  document.addEventListener('click', function (e) {
+  if (HOLD) document.addEventListener('click', function (e) {
     if (!e.isTrusted && !window.__maSteadyTest) return;
     var el = e.target && e.target.closest && e.target.closest(TAP);
     if (!el || el.closest(SKIP) || pinned(el)) return;

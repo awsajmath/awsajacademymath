@@ -350,7 +350,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which decimal is smallest? Which is greatest?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 decimals to make with the cards, smallest first.",
   "steps": [
    "Make 3 decimals: 5.82, 2.58 and 8.25.",
    "Compare the ones: 2, 5 and 8.",

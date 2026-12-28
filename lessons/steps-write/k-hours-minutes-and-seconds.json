@@ -55,6 +55,7 @@
   "answer": "The time is 3 o’clock."
  },
  "ido-1": {
+  "asks": {"n": 3, "1": "Which one takes a long time?"},
   "goal": "We decide: which one takes hours?",
   "steps": [
    "Draw a picture. This is short. It takes minutes.",
@@ -2210,12 +2211,12 @@
    "n": 4,
    "1": "Does faster mean more or less time?"
   },
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 times that Sara could take.",
   "steps": [
    "Ali takes 10 seconds.",
    "Faster means less time.",
    "8 is less than 10.",
-   "So Sara could take 8 seconds."
+   "So Sara could take 8 seconds. Now find another way."
   ],
   "why": "The faster person uses fewer seconds.",
   "say": [
@@ -2701,7 +2702,7 @@
    "n": 3,
    "1": "Is lunch longer than a clap?"
   },
-  "goal": "We find: one that works.",
+  "goal": "We find: a thing that takes seconds and one that takes minutes.",
   "steps": [
    "A clap is very fast. It takes seconds.",
    "Lunch is longer. It takes minutes.",

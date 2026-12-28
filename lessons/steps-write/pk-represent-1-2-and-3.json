@@ -176,6 +176,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How many apples do we draw?"},
   "goal": "We find: 2 ways to show 2.",
   "steps": [
    "Look at the five frame and the plate.",
@@ -243,6 +244,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "2": "How many apples do we draw?"},
   "goal": "We find: 2 ways to show 1.",
   "steps": [
    "Look at the five frame and the plate.",
@@ -376,6 +378,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How many apples do we draw?"},
   "goal": "We find: 2 ways to show 3.",
   "steps": [
    "Look at the five frame and the plate.",
@@ -447,7 +450,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "How many candles on the last cake?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many candles go on each cake.",
   "steps": [
    "Pick a cake for 1 candle.",
    "Pick a cake for 2 candles.",
@@ -464,7 +467,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How many spoons go with 2 cups?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many cups and how many spoons.",
   "steps": [
    "Pick 2. Draw 2 cups.",
    "Draw 1 spoon for each cup.",

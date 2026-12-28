@@ -444,7 +444,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "What do 3 and 1 make?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many dots are in our 2 groups.",
   "steps": [
    "Draw a group of 3 dots.",
    "Draw a group of 1 dot.",
@@ -463,7 +463,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "1 and how many more make 5?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many red and how many yellow.",
   "steps": [
    "Draw 1 red dot.",
    "Count on to 5: 2, 3, 4, 5.",

@@ -455,7 +455,7 @@
    "Both numbers have 4 tens.",
    "Pick 2 ones and 6 ones.",
    "2 is less than 6.",
-   "So 42 < 46."
+   "So 42 < 46. Now find another way."
   ],
   "why": "When the tens are the same, compare the ones.",
   "say": [

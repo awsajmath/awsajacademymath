@@ -249,7 +249,7 @@
   "keep": [1, 2, 4, 6, 7, {"k": "angle", "parts": [[145, "145°"]], "from": 0}]
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 angles to draw that are 30° apart.",
   "steps": [
    "Pick the first angle: 50°. Draw it.",
    "50 + 30 = 80.",
@@ -290,7 +290,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "How can we make the 2 lines meet?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 acute angles that make the lines meet.",
   "steps": [
    "Draw a line 6 cm long.",
    "At the left end, draw a 50° angle.",

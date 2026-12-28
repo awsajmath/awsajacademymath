@@ -590,7 +590,7 @@
    "Plot A and B. The side is flat.",
    "C must be straight up or down from B. Pick (7, 8).",
    "D is straight above A, at the same height: (3, 8).",
-   "So C is (7, 8) and D is (3, 8)."
+   "So C is (7, 8) and D is (3, 8). Now find another way."
   ],
   "why": "Opposite sides of a rectangle are equal.",
   "say": [

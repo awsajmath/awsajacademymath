@@ -400,7 +400,7 @@
    "1 third is 3 ninths.",
    "The total is 8 ninths.",
    "8 − 3 = 5, so I need 5 ninths.",
-   "So 1 third + 5 ninths = 8 ninths."
+   "So 1 third + 5 ninths = 8 ninths. Now find another way."
   ],
   "why": "Each third is 3 ninths.",
   "say": [
@@ -447,7 +447,7 @@
    "Pick 1 fourth and 3 eighths.",
    "1 fourth is 2 eighths.",
    "2 eighths + 3 eighths = 5 eighths. That is less than 1.",
-   "So the total is 5 eighths."
+   "So the total is 5 eighths. Now find another way."
   ],
   "why": "We can add when the denominators are the same.",
   "say": [

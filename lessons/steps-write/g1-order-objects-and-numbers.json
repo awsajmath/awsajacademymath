@@ -690,7 +690,7 @@
  },
  "youdo-14": {
   "asks": {"n": 4, "2": "Look at the ones: 4, 1, 8. Which is the smallest?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers between 60 and 70, in order.",
   "steps": [
    "Pick 3 numbers: 64, 61, 68.",
    "They all have 6 tens. Look at the ones: 4, 1, 8.",

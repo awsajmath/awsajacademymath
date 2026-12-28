@@ -324,7 +324,7 @@
    "Choose 6 groups.",
    "12 ÷ 6 = 2 red in each group.",
    "18 ÷ 6 = 3 blue in each group.",
-   "So for every 2 red, there are 3 blue."
+   "So for every 2 red, there are 3 blue. Now find another way."
   ],
   "why": "Each group has the same red and the same blue.",
   "say": [
@@ -342,7 +342,7 @@
    "Multiply both numbers by 3.",
    "2 × 3 = 6 boys and 3 × 3 = 9 girls.",
    "6 + 9 = 15 children. 15 is between 10 and 35.",
-   "So there could be 6 boys and 9 girls."
+   "So there could be 6 boys and 9 girls. Now find another way."
   ],
   "why": "Both rows of the table × the same number.",
   "say": [

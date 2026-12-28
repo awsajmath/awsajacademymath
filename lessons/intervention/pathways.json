@@ -213,7 +213,7 @@
       {
        "step": "pk-subitise-1-2-and-3",
        "kind": "core",
-       "title": "Subitise 1, 2 and 3",
+       "title": "Subitize 1, 2 and 3",
        "critical": false,
        "ccss": "K.CC.B.5",
        "unit": "PK.CC.2",
@@ -286,7 +286,7 @@
       {
        "step": "pk-subitise-4-and-5",
        "kind": "core",
-       "title": "Subitise 4 and 5",
+       "title": "Subitize 4 and 5",
        "critical": false,
        "ccss": "K.CC.B.5",
        "unit": "PK.CC.3",
@@ -527,7 +527,7 @@
       {
        "step": "pk-subitise-0-to-5",
        "kind": "core",
-       "title": "Subitise 0 to 5",
+       "title": "Subitize 0 to 5",
        "critical": false,
        "ccss": "K.CC.B.5",
        "unit": "PK.CC.4",
@@ -601,7 +601,7 @@
       {
        "step": "pk-conceptual-subitising-to-5",
        "kind": "core",
-       "title": "Conceptual subitising to 5",
+       "title": "Conceptual subitizing to 5",
        "critical": false,
        "ccss": "K.CC.B.5, K.OA.A.3",
        "unit": "PK.CC.4",
@@ -792,7 +792,7 @@
       {
        "step": "pk-conceptual-subitising",
        "kind": "optional",
-       "title": "Conceptual subitising",
+       "title": "Conceptual subitizing",
        "critical": false,
        "ccss": "K.CC.B.5, K.OA.A.3",
        "unit": "PK.CC.5",
@@ -871,7 +871,7 @@
       {
        "step": "pk-conceptual-subitising-to-10",
        "kind": "core",
-       "title": "Conceptual subitising to 10",
+       "title": "Conceptual subitizing to 10",
        "critical": false,
        "ccss": "K.CC.B.5, K.OA.A.3",
        "unit": "PK.CC.6",
@@ -14392,7 +14392,7 @@
       {
        "step": "g1-recognise-a-third",
        "kind": "core",
-       "title": "Recognise a third",
+       "title": "Recognize a third",
        "critical": false,
        "ccss": "",
        "unit": null,
@@ -22143,7 +22143,7 @@
       {
        "step": "g2-equivalent-lengths-metres-and-centimetres",
        "kind": "core",
-       "title": "Equivalent lengths (metres and centimetres)",
+       "title": "Equivalent lengths (meters and centimeters)",
        "critical": false,
        "ccss": "2.MD.A.1, 4.MD.A.1",
        "unit": null,
@@ -23886,7 +23886,7 @@
       {
        "step": "g1-measure-in-millilitres",
        "kind": "core",
-       "title": "Measure in millilitres",
+       "title": "Measure in milliliters",
        "critical": false,
        "ccss": "K.MD.A.2, 3.MD.A.2 (readiness)",
        "unit": null,
@@ -23940,7 +23940,7 @@
       {
        "step": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
        "kind": "core",
-       "title": "Measure capacity and volume in litres and millilitres",
+       "title": "Measure capacity and volume in liters and milliliters",
        "critical": false,
        "ccss": "2.MD.B.6, 3.MD.A.2",
        "unit": null,
@@ -26187,7 +26187,7 @@
       {
        "step": "g4-cubic-centimetres",
        "kind": "core",
-       "title": "Cubic centimetres",
+       "title": "Cubic centimeters",
        "critical": false,
        "ccss": "5.MD.C.3, 5.MD.C.4",
        "unit": null,
@@ -26939,7 +26939,7 @@
       {
        "step": "pk-visualise-from-different-positions",
        "kind": "optional",
-       "title": "Visualise from different positions",
+       "title": "Visualize from different positions",
        "critical": false,
        "ccss": "K.G.A.1",
        "unit": "PK.G.6",

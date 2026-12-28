@@ -576,7 +576,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "Which is the smallest: 4, 2 or 7?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 numbers of cubes in order, smallest first.",
   "steps": [
    "Draw trains with 4, 2 and 7 cubes.",
    "2 is the smallest.",

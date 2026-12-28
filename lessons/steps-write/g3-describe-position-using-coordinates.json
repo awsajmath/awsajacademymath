@@ -175,7 +175,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "When y is 1 more, how does x change?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the 5 points that fit the rule on this grid.",
   "steps": [
    "Start with y = 0. Then x is 2: (2, 0).",
    "Go up 1 each time. Go across 1 more too.",
@@ -483,7 +483,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "What must be the same for all 3 points?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 points that have the same y-coordinate.",
   "steps": [
    "The y-coordinate is the second number.",
    "Pick 4 up for every point.",

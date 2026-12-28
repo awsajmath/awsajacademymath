@@ -487,7 +487,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "Look at 14. Is 4 more than 5?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 numbers with 10 and more than 5.",
   "steps": [
    "17 has 10 and 7. 7 is more than 5.",
    "18 has 10 and 8. 8 is more than 5.",
@@ -504,7 +504,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "17", "k", 36]]}, {"k": "own", "marks": [["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "17", "k", 36], ["paint", "M247 3h66v82h-66z", "y"], ["t", 280.0, 44, "18", "k", 36]]}, {"k": "own", "marks": [["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "17", "k", 36], ["paint", "M247 3h66v82h-66z", "y"], ["t", 280.0, 44, "18", "k", 36], ["ring", 161.5, 0, 74.6, 88.8]]}, {"k": "own", "marks": [["paint", "M87 3h66v82h-66z", "y"], ["t", 120.0, 44, "17", "k", 36], ["paint", "M247 3h66v82h-66z", "y"], ["t", 280.0, 44, "18", "k", 36]]}]}
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many cubes to color for our card.",
   "steps": [
    "Pick card 6.",
    "Color 10 cubes yellow.",

@@ -368,7 +368,7 @@
  },
  "youdo-6": {
   "asks": {"n": 3, "1": "Which 3 different balls can we circle?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: different ways to circle 3 balls.",
   "steps": [
    "Box 1: circle red, blue and green. Count 3.",
    "Box 2: circle yellow, orange and purple. Count 3.",
@@ -577,7 +577,7 @@
  },
  "youdo-10": {
   "asks": {"n": 3, "1": "How many apples are outside the ring?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many are circled and how many are not.",
   "steps": [
    "Circle 5 apples.",
    "Count the apples outside: 1, 2, 3.",

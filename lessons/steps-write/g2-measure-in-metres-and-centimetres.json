@@ -210,7 +210,7 @@
    "Pick a start: 2 cm.",
    "Count on 9 cm: 2 + 9 = 11.",
    "11 is on the ruler.",
-   "So the straw goes from 2 cm to 11 cm."
+   "So the straw goes from 2 cm to 11 cm. Now find another way."
   ],
   "why": "The length is the end minus the start.",
   "say": [
@@ -474,7 +474,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "What thing in class is longer than 1 m?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a short thing and a long thing to measure.",
   "steps": [
    "Find a small thing: an eraser.",
    "Use a ruler: 5 cm. That is less than 10 cm.",

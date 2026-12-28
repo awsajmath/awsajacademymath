@@ -271,10 +271,10 @@ RENDER = {
     'GEOG4B2': dict(svg="angle_split([50, 85], unknown=1, whole='135°', R=190)", work="frame(B('85'), '°')"),
     'GEOG4B3': dict(svg="sshape('trapezoid', s=110)"),
     'GEOG5A1': dict(svg="quads_row(['rhombus', 'trapezoid'], marks=['arrows'], gap=14)"),
-    'GEOG5A2': dict(svg="triangle_angles(48, 72)", work="frame(B('60'), '°')"),
+    'GEOG5A2': dict(svg="quad('rhombus', marks=[])"),
     'GEOG5A3': dict(svg="RG([(1, 1, ''), (5, 1, ''), (5, 4, '')], lines=[([(1, 1), (5, 1), (5, 4)], False, '#888')], write=True)", work="frame('(', B('1'), ', ', B('4'), ')')"),
     'GEOG5B1': dict(svg="quads_row(['kite', 'rectangle'], marks=['arrows'], gap=14)", wide=True),
-    'GEOG5B2': dict(svg="triangle_angles(35, 80)", work="frame(B('65'), '°')"),
+    'GEOG5B2': dict(svg="quad('rectangle', marks=[])"),
     'GEOG5B3': dict(svg="RG([(2, 2, ''), (6, 2, ''), (6, 5, '')], lines=[([(2, 2), (6, 2), (6, 5)], False, '#888')], write=True)", work="frame('(', B('2'), ', ', B('5'), ')')"),
     # ------------------------------------------------------------ Statistics and Data
     'STAPKA1': dict(svg="side(target('apple', 120, RED), choose(['ball', 'apple', 'apple'], s=110, col=[RED, RED, '#9ccc4a'], write=False), gap=60)"),
@@ -315,8 +315,8 @@ RENDER = {
     'STAG4B3': dict(svg="tab(None, [['Al Bahar', '09:20', '09:50', '10:20', '10:40'], ['Souq Road', '09:49', '–', '10:51', '11:12'], ['Park', '10:11', '10:34', '11:14', '11:35'], ['Museum', '10:27', '–', '–', '11:52'], ['City Center', '10:48', '11:15', '12:06', '12:10']], cw=[100] * 5, rh=54, fs=36, pad=24)", pre="from defs._yb59_tab import tab", work="frame(B('1'), ' hour ', B('25'), ' minutes')", minh=60),
     'STAG5A1': dict(svg="qgrid1(6, cell=40, pts={'P': (4, 3)}, fs=26)", work="frame('(', B('4'), ', ', B('3'), ')')", minh=60),
     'STAG5A2': dict(svg="lgraph(H6, [([3, 5, 6, 10, 13, 15], '#3f9b3a')], 16, 4, 'Time (weeks)', 'Height (cm)', title='A bean plant', minor=1, ph=200, fs=30, cw=80)", work="frame(B('9'), ' cm')", minh=60, wide=True),
-    'STAG5A3': dict(svg="towers([8, 3, 7], s=34)"),
+    'STAG5A3': dict(svg="fplot(0, 1, 4, ['1/4'] * 2 + ['1/2'] * 6 + ['3/4'] * 3 + [1], rows=6, what='Water in cups', unit='liters')", work="frame(B('3'), ' liters')", mod='g5_fraction_line_plots'),
     'STAG5B1': dict(svg="qgrid1(6, cell=40, pts={'P': (5, 4)}, fs=26)", work="frame('(', B('5'), ', ', B('4'), ')')", minh=60),
     'STAG5B2': dict(svg="lgraph(H6, [([2, 3, 5, 8, 10, 13], '#3f9b3a')], 16, 4, 'Time (weeks)', 'Height (cm)', title='A bean plant', minor=1, ph=200, fs=30, cw=80)", work="frame(B('7'), ' cm')", minh=60, wide=True),
-    'STAG5B3': dict(svg="towers([5, 9, 7], s=34)"),
+    'STAG5B3': dict(svg="fplot(0, 1, 4, ['1/4'] * 3 + ['1/2'] * 4 + ['3/4'] + [1] * 2, what='Milk in bottles', unit='liters')", work="frame(B('2'), ' liters')", mod='g5_fraction_line_plots'),
 }

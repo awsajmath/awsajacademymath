@@ -1180,7 +1180,8 @@
       h("span", { className: "hm-alinks" }, e.links.length ? e.links.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-alink": l.label }, l.label); })
         : h("small", null, "not built yet"),
         // a domain assessment's second choice (Tim, 25 Dec): the minimal help paper, on its own line
-        e.min ? h("span", { className: "hm-amin" }, h("small", null, "Minimal help"), e.min.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-amin": l.label }, l.label); })) : null),
+        e.min ? h("span", { className: "hm-amin" }, h("small", null, "Minimal help"), e.min.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-amin": l.label }, l.label); }),
+          window.AwsajAssign ? e.min.filter(function (l) { return AwsajAssign.testOf(l.href) && !/key/i.test(l.label); }).map(function (l) { return h("button", { key: "a" + l.label, type: "button", className: "asg-mb", "data-assign-test": AwsajAssign.testOf(l.href), title: "Assign the minimal help paper: Seesaw, Google Classroom or a Google Form with scores" }, l.label.replace("Version", "Assign")); }) : null) : null),
       h("span", { className: "hm-agive" }, h(GiveBox, { e: e, group: props.group })));
   }
   function useYear(c) {
@@ -1498,6 +1499,7 @@
       h("div", { className: "hm2-ah" }, h("b", null, g.name), h("small", null, sub.filter(Boolean).join(" \u00b7 "))),
       // audit #42: a group with the one next step shows only that card (home/nextstep.js), the same as My Teaching and its strand page
       ns ? h(window.AwsajNext.Card, { id: g.id, flat: true }) : h(React.Fragment, null,
+      !cls && !v.iv && window.AwsajNext && window.AwsajNext.note(g) ? h("div", { style: { borderBottom: "2px solid #D6CDBD" }, "data-hm2-still": g.id }, h(window.AwsajNext.Card, { id: g.id, flat: true })) : null,   // it came from Intervention: the tests still to give
       h("div", { className: "hm2-ap" }, window.AwsajPath.Card(h, I, { after: mk ? h("div", { className: "hm2-mkw" }, mk) : null })),
       window.AwsajPath.Todo(h, I),
       I.ended ? h("div", { className: "hm2-asec" }, h("p", { className: "mono hm2-ak" }, "Unit finished" + (v.C ? ": " + v.C.name : "")),
@@ -1752,7 +1754,7 @@
       [h("span", { className: "mono" }, "How to read the results"), h("div", { className: "hm2-big" }, h("b", null, "2"), h("em", { className: "serif" }, "missed grades in a row? Stop.")), h("p", null, "Missed = 0 or 1 right. Start at the first of the two. Give it before you make groups.")],
       [h("span", { className: "mono" }, "The guide"), h("div", { className: "hm2-big" }, h("b", null, "1"), h("em", { className: "serif" }, "to"), h("b", null, "3"), h("em", { className: "serif" }, "groups.")), h("p", null, "Recommended. You can change the number of groups and their pathways at any time.")]][step];
     var titles = [["Who you are", "your name and grades."], ["Where we are", "in the year."], ["Give the assessment", "before you make groups."], ["Make 1 to 3 groups", "from what you see in your class."]][step];
-    var subs = [who, "Week " + wN + " of " + nW, ss.a === "given" ? "Given" : ss.a === "later" ? "Later \u00b7 To do" : "", ""];
+    var subs = [who, "Week " + wN + " of " + nW, ss.a === "given" ? "Given" : ss.a === "later" ? "Later \u00b7 To do" : "To do", ""];
     var check = props.mode === "check";
     // --- the step bodies
     var body;
@@ -1806,7 +1808,7 @@
               h("button", { type: "button", className: "hm2-white big" + (ss.a === "later" ? " on" : ""), "data-hm2-later": 1, onClick: function () { sSet({ a: "later" }); setStep(3); } }, "I will give it later")))),
         h("div", { className: "hm2-card soft" }, h("div", { className: "hm2-ch" }, h("i", null, 4), "Make 1 to 3 groups"),
           h("div", { className: "hm2-cb" }, h("div", { className: "hm2-rec" }, h("b", null, "\u2713 Recommended: give the strand assessment first, then make 1 to 3 groups."), " Already know your groups? You can make them now. You can change the number of groups and their pathways at any time."),
-            h("button", { type: "button", className: "hm2-white", "data-hm2-to4": 1, onClick: function () { setStep(3); } }, "Make my groups now \u203a"))));
+            h("button", { type: "button", className: "hm2-white", "data-hm2-to4": 1, onClick: function () { if (ss.a !== "given") sSet({ a: "later" }); setStep(3); } }, "Make my groups now \u203a"))));
     } else {
       var SL = ((D && D.pw && D.pw.strands) || []);
       // Tim, 21 Dec: an Intervention group's strand follows the grade calendar it paces with: the unit that calendar teaches
@@ -1833,7 +1835,7 @@
         syncClass(f.name, f.grades, groups);
         var s = mtGet(), chk = Object.assign({}, sGet().chk || {});
         if (D && t) s.groups.forEach(function (g) { try { var v = t.view(g, D); chk[g.id + "|" + (v.cal ? v.cal.id : "") + "|" + (v.C ? v.C.id : "")] = 1;
-          if (v.next && !g.ok[v.next.id]) { var okk = Object.assign({}, g.ok); okk[v.next.id] = 1; t.store.patch(g.id, { ok: okk }); } } catch (e) { } });
+          if (v.next && !g.ok[v.next.id]) { var okk = Object.assign({}, g.ok); okk[v.next.id] = 1; if (g.path === "iv") okk["pop:" + v.next.id] = 1; t.store.patch(g.id, { ok: okk }); } } catch (e) { } });
         sSet({ s1: 1, s2: 1, s4: 1, sched: f.sched, chk: chk });
         props.onClose(true);
       };
@@ -1876,7 +1878,7 @@
         // S04 A: a bracket over steps 1 to 4 (the set-up); steps 5 and 6 come after set-up (dashed)
         h("div", { className: "hm2-pbw" }, h("div", { className: "hm2-pbr", "aria-hidden": "true" }, h("span", { className: "su", "data-hm2-bracket": "setup" }, h("em", { className: "mono" }, "Set-up: steps 1 to 4")),
           h("span", { className: "af", "data-hm2-bracket": "after" }, h("em", { className: "mono" }, "After set-up"))),
-        h("ol", null, STEPS.map(function (n, k) { var cls = (k < step ? (k === 2 && ss.a === "later" ? "todo" : "done") : k === step ? "now" : "") + (k >= 4 ? " after" : "");   // R04: "later" is not done
+        h("ol", null, STEPS.map(function (n, k) { var cls = (k < step ? (k === 2 && ss.a !== "given" ? "todo" : "done") : k === step ? "now" : "") + (k >= 4 ? " after" : "");   // R04: "later" is not done; nor is a step 3 that was passed over
           return h("li", { key: k, className: cls.trim(), title: k >= 4 ? "After set-up" : null }, k < 4 ? h("button", { type: "button", "data-hm2-goto": k + 1, onClick: function () { if (k <= 1 || f.grades.length) go(k); } }, h("i", null, cls === "done" ? "\u2713" : k + 1), h("b", null, k === 0 && check ? "Check my groups" : n), subs[k] && k < step ? h("small", null, subs[k]) : null)
             : h("span", null, h("i", null, k + 1), h("b", null, n))); }))),
         h("p", { className: "hm2-loopn" }, "\u21bb New domain: back to step 2. Assess again, check the groups.")),

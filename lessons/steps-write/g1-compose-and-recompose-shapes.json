@@ -467,7 +467,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "How can 4 squares make a large square?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different shapes to make with 4 squares.",
   "steps": [
    "Color 4 squares in a row. That is a rectangle.",
    "Color 2 squares and 2 squares under them. That is a large square.",

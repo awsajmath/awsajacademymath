@@ -300,7 +300,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 expressions for how many stickers each friend gets.",
   "steps": [
    "Choose how many more: 5.",
    "10 + 5 = 15. This goes in the parentheses.",
