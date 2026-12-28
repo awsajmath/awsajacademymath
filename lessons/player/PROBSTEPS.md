@@ -36,6 +36,11 @@ Chosen from the problem's words, its answer and its steps' equations:
   (flats, rods, cubes) under one number below 1,000;
 - **equal groups** circled one by one with the count under each (times and divide facts up to 60);
 - **x 10 / 100 / 1,000**: the digits move left, the new 0 in red;
+- **fraction bars** (`fracModel`, `drawFrac`): a problem shown with a fraction whose picture would be number boxes, counters or groups of its
+  loose numbers (1/5 × 6 read as "1 5 × 6" drew 5 groups of 6). It is read again as shown, with its fraction lines: a fraction × a whole
+  number puts its pieces on bars one at a time until they pass 1 whole; + and − on bars of one size; ÷ as shares or pieces counted; a
+  fraction × a fraction on a square; two bars to compare; a fraction of an amount; else the numbers in boxes, each fraction whole.
+  Test: `lessons/_kit/handoff/team/tests/frac_bars_test.js`;
 - **bar model** (fractions, a fraction of an amount); **rounding** (M14, mockup D, full screen: the number big with its place circled and the decider underlined, the rule card "5 or more: Up. 4 or less: Rest." (no rhyme, Tim 18 Dec), the Rounding mountain, You decide: Rest or Up, the place value chart where it rolls up or rests and every digit after it turns to 0, and the number line as the second check; 5 steps a number, 3 for each next number);
 - **counters** in rows of 10; **clock** (hour hand, then minute hand); **coins** lit one by one with the running total
   hopping along a number line (mockup C);
