@@ -5570,7 +5570,8 @@
   // every card stays in view: the words get smaller only as far as they can still be read from the back, then the cards scroll
   function shortFit(st) {
     const L = st.box && st.box.querySelector('.ps-cards'); if (!L || !L.firstChild) return;
-    L.classList.remove('ps-ctight'); st.box.classList.remove('ps-shlow'); L.style.fontSize = L.style.paddingBottom = ''; const over = () => L.scrollHeight > L.clientHeight + 1; if (!over()) return;
+    L.classList.remove('ps-ctight'); st.box.classList.remove('ps-shlow', 'ps-qlow'); L.style.fontSize = L.style.paddingBottom = ''; const over = () => L.scrollHeight > L.clientHeight + 1; if (!over()) return;
+    if ((st.head || []).some(p => p.kind === 'pic' && !p.node.hidden)) { st.box.classList.add('ps-qlow'); if (!over()) return; }   // the picture at the top gives way before the words of the steps
     L.classList.add('ps-ctight'); for (let f = .95; f > .76 && over(); f -= .05) L.style.fontSize = f.toFixed(2) + 'em';
     if (over()) st.box.classList.add('ps-shlow');   // many steps: the empty place and the Why line give way (the Why is in the Guide too)
     if (over()) { const n = L.querySelector('.ps-cnow'); L.scrollTop = n ? n.offsetTop + n.offsetHeight - L.clientHeight + 6 : L.scrollHeight; shortSnap(L); }

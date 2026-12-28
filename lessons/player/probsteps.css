@@ -30,9 +30,12 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-qpics{display:flex;flex-wrap:wrap;gap:.3em .9em;align-items:center;min-width:0;max-width:100%}
 .ps-qh{display:block;min-width:0;max-width:100%}
 .ps-qh[hidden]{display:none}
+.ps-qlow .ps-qh-pic{font-size:.68em}
 .ps-qh svg.ps-hp{display:block;max-width:100%;height:auto;overflow:visible}
 .ps-qh img.ps-hp{display:block;max-width:100%;width:auto;height:auto;max-height:5.2em}
 .ps-qh table.ps-hp{border-collapse:collapse;font-size:.62em;line-height:1.2;margin:0;width:auto}
+.ps-qh table.ps-hp :is(.sbox,.jbox){display:inline-block!important;width:2em!important;height:1em!important;min-width:0!important;min-height:0!important;box-sizing:border-box;border:2px solid #555!important;border-radius:3px;margin:0!important;padding:0!important;vertical-align:middle;background:#fff}
+.ps-qh table.ps-hp .jbox>*{display:none!important}
 .ps-qh table.ps-hp :is(td,th){border:2px solid #555;padding:.12em .55em;text-align:center;font-weight:600}
 .ps-q .ps-qpic{flex:none;max-height:calc(var(--psf) * 4);max-width:30%;width:auto;height:auto}
 .ps-r-given{color:var(--given);text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.15em}

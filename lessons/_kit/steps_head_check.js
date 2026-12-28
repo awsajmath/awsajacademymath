@@ -8,6 +8,7 @@
 //   python3 -m http.server 8977                          in the repo root first
 //   node lessons/_kit/steps_head_check.js                every lesson: words, picture, answer, without opening the Steps
 //   node lessons/_kit/steps_head_check.js g5-multiply-fractions-by-integers ...    these lessons (after a change in them or in probsteps.js)
+//   node lessons/_kit/steps_head_check.js g4-two-way-tables:ido-0,wedo-1 ...            these problems of a lesson
 //   ... --open           press through every step too, and look at the fit (slow: name the lessons)
 //   ... --port N  --workers N  --size 1024x768  --out FILE (one line for each lesson; a second run goes on where it stopped)
 // Exit 1 when there is a fault.
@@ -20,7 +21,9 @@ const PORT = opt('port', 8977), W = +opt('workers', 4), [VW, VH] = opt('size', '
 const DIR = path.resolve(__dirname, '..');
 const all = fs.readdirSync(DIR).filter(s => /^(pk|k|g[1-5])-/.test(s) && fs.existsSync(path.join(DIR, s, 'index.html'))).sort();
 const REC = []; if (OUT && fs.existsSync(OUT)) fs.readFileSync(OUT, 'utf8').split('\n').filter(Boolean).forEach(l => REC.push(JSON.parse(l)));
-const had = new Set(REC.map(r => r.slug)), bad = A.filter(s => !all.includes(s)); if (bad.length) { console.error('No such lesson: ' + bad.join(', ')); process.exit(2); }
+const had = new Set(REC.map(r => r.slug));
+const ONLY = {}; A.forEach((a, i) => { const [s, q] = a.split(':'); A[i] = s; if (q) ONLY[s] = q.split(','); });
+const bad = A.filter(s => !all.includes(s)); if (bad.length) { console.error('No such lesson: ' + bad.join(', ')); process.exit(2); }
 const Q = (A.length ? A : all).filter(s => !had.has(s));
 
 const READ = async ([qs, OPEN]) => {
@@ -68,7 +71,7 @@ const READ = async ([qs, OPEN]) => {
       try { p = await c.newPage();
         await p.goto(`http://127.0.0.1:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple`, { waitUntil: 'domcontentloaded' });
         await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready && window.AwsajSteps && AwsajSteps.ready && window.AwsajCPATypes, null, { timeout: 60000 });
-        rec = { slug, qs: await p.evaluate(READ, await p.evaluate(() => AwsajSteps.list().map(x => x.q)).then(l => [l, OPEN])) };
+        rec = { slug, qs: await p.evaluate(READ, await p.evaluate(() => AwsajSteps.list().map(x => x.q)).then(l => [l.filter(q => !ONLY[slug] || ONLY[slug].includes(q)), OPEN])) };
       } catch (e) { if (go) rec = { slug, err: String(e).slice(0, 200), qs: [] }; await c.close(); c = await ctx(); p = null; } if (p) await p.close(); }
     REC.push(rec); if (OUT) fs.appendFileSync(OUT, JSON.stringify(rec) + '\n'); if (++n % 25 === 0) console.error(n, 'lessons', Math.round((Date.now() - t0) / 1000) + ' s'); } }));
   await b.close(); let f = 0, k = 0; const say = (s, q, t) => { f++; console.log(`FAULT ${s} ${q}: ${t}`); };
