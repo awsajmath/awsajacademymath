@@ -1032,6 +1032,11 @@ function maUnitColors(pg, LU, UN) {
 // [color, short name, strand number of 8] (Tim: always say "strand", e.g. "Strand 1/8 · Place Value"; strand 8, Operations and Algebra, 4 Dec)
 // the domain tiles on the Lessons tab: the Intervention pathway's strand colors and icons (Tim 15 Dec, design B)
 const MA_TILE_COL = { NBT: "#7A9AC2", OA: "#8B7FC0", NF: "#F6C96A", MD: "#9AB88B", G: "#E86A5C", CC: "#F2C8A0", E: "#7FBFB4" };
+// PK4's 18 blocks are topics, not domains, so each one takes the color of its kind of math, in the same colors as Grades K to 5
+// (Ana, 28 Dec: big number tiles). The names are the color key on the PK4 page (home/pacing.js).
+const MA_PK_KIND = { 1: "CC", 2: "MD", 3: "CC", 4: "G", 5: "CC", 6: "G", 7: "CC", 8: "MD", 9: "CC", 10: "MD", 11: "CC", 12: "G", 13: "CC", 14: "OA", 15: "G", 16: "OA", 17: "G", 18: "E" };
+const MA_PK_KEY = [["CC", "Numbers and counting"], ["G", "Shapes and position"], ["MD", "Measure"], ["OA", "Adding and sharing"], ["E", "Connections"]];
+const maBlockCol = (gid, c, key) => MA_TILE_COL[(gid === "PK" && MA_PK_KIND[c]) || key];
 const MA_TILE_P = { NBT: "M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01", OA: "M5 5l6 6M11 5l-6 6M14 15h7M17.5 12v.01M17.5 18v.01", NF: "M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z", MD: "M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2", G: "M12 3l9 16H3z", CC: "M7 7h.01M12 7h.01M17 7h.01M7 12h.01M12 12h.01M4 18h16", E: "M4 20V10M10 20V4M16 20v-7M2 20h20" };
 function maTileIcon(k) { return '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + (MA_TILE_P[k] || MA_TILE_P.E) + '"/></svg>'; }
 const MA_DOM_COL = { CC: "#F6C96A", OA: "#F2A99F", NBT: "#B9D2AE", NF: "#DDB9D6", MD: "#AFC4E0", G: "#C4BCE6" };
@@ -1379,7 +1384,7 @@ function MaGradeLessons({ grade, tab, setTab }) {
   // ---------- the poster: the grade, this week, the countdown and the pacing, then the tabs. Week ranges are the weeks that have
   // lessons (audit, 20 Dec: the pacing data ends a block on the week of its domain exam)
   const gpKey = x => (x.kind === "enrich" ? "E" : x.dom);
-  const gpCol = MA_TILE_COL[gpKey(u)] || grade.color;
+  const gpCol = maBlockCol(grade.id, b, gpKey(u)) || grade.color;
   const lw = c => { const R = plan.blocks[c].rows, x = plan.blocks[c].u; return R.length ? [R[0].wk, R[R.length - 1].wk] : [x.a, x.z]; };
   const wr2 = w => (w[0] === w[1] ? w[0] : w[0] + "\u2013" + w[1]);
   const GP_SHORT = { "Number & Operations in Base Ten": "Base Ten", "Number & Operations: Fractions": "Fractions", "Number & Operations \u2014 Fractions": "Fractions", "Enrichment lessons": "Enrichment", "Counting & Cardinality": "Counting" };

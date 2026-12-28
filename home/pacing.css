@@ -30,10 +30,24 @@
 .pc-bar{display:flex;flex-wrap:wrap;align-items:center;margin:0 2px 10px;gap:6px 12px;color:var(--ink,#1A1614)}.pc-bar h2{font-size:22px;font-weight:800;margin:0;letter-spacing:-.01em}.pc-bar span{font-size:15.5px;color:var(--ink-2,#3B322A)}
 .pc-now{margin-left:auto;min-height:44px;padding:0 16px;background:var(--pg);color:var(--pk);border:1.5px solid var(--pk);border-radius:10px;font-weight:700;font-size:15px;cursor:pointer}.pc-now.w{background:#fff}
 /* ---- the chart */
-/* PK4 has 18 short blocks: two lines of nine */
-.pc-cells.many{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));margin:0 -2px -2px 0}.pc-rw:has(>.many){overflow:hidden}.pc-cells.many .pc-cell{border-right:2px solid var(--pk);border-bottom:2px solid var(--pk);min-height:0!important;padding:0 11px 10px!important}
-.pc-cells.many .pc-cell .k{margin:0 -11px 8px!important;padding:5px 11px!important;font-size:21px!important;border-bottom:2px solid var(--pk)!important}.pc-cells.many .pc-cell em:not(.now){display:none}.pc-cells.many .pc-cell b{font-size:15.5px!important;hyphens:auto}.pc-cells.many .pc-cell::before,.pc-cells.many .pc-cell::after{display:none}
-.pc-cells.many .pc-cell .k em.now{font-size:0;width:12px;height:12px;border-radius:50%;padding:0;background:var(--pk)}
+/* PK4 has 18 short blocks: big number tiles, three lines of six (Ana, 28 Dec). The tile is the kind of math's color, the name is
+   the strongest text, then the dates, then the weeks. Taught: paler. This week: a gold frame. Open: the full color, a black frame. */
+.pc-rw:has(>.many){overflow:hidden;container-type:inline-size}
+.pc-cells.many{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:0 -2px -2px 0}
+.pc-cells.many .pc-cell{display:grid;grid-template-columns:66px minmax(0,1fr);grid-template-rows:auto 1fr;min-height:118px!important;padding:0!important;border:0;border-right:2px solid var(--pk);border-bottom:2px solid var(--pk);background:color-mix(in srgb,var(--c) 26%,#fff)}
+.pc-cells.many .pc-cell .k{grid-row:1/3;margin:0!important;padding:10px 2px!important;flex-direction:column;flex-wrap:nowrap!important;justify-content:center;gap:6px;border-bottom:0!important;border-right:2px solid var(--pk);background:var(--c);font-size:26px!important}
+.pc-cells.many .pc-cell .k em{padding:0;background:none;color:var(--pk)}.pc-cells.many .st-later .k em{display:none}
+.pc-cells.many .pc-cell .k em.now{padding:4px 6px;background:var(--pk);color:var(--pg);font-weight:800;line-height:1.05;text-align:center;white-space:normal}
+.pc-cells.many .pc-cell b{padding:12px 10px 0 12px;font-size:20px!important;font-weight:900;letter-spacing:-.015em;line-height:1.14}
+.pc-cells.many .pc-cell small{align-self:end;margin:0;padding:6px 10px 11px 12px;font-size:14.5px;font-weight:500;line-height:1.35}.pc-cells.many .pc-cell small strong{font-size:16px;font-weight:700}
+.pc-cells.many .st-done{background:color-mix(in srgb,var(--c) 12%,#fff)}.pc-cells.many .st-done .k{background:color-mix(in srgb,var(--c) 55%,#fff)}
+.pc-cells.many .pc-cell.on{background:var(--c)}.pc-cells.many .pc-cell.on small{color:var(--pk)}
+.pc-cells.many .pc-cell::before{display:none}
+.pc-cells.many .pc-cell::after{content:none}.pc-cells.many .pc-cell:is(.on,.st-now)::after{content:"";display:block!important;position:absolute;inset:0;margin:0;border:0!important;z-index:2;pointer-events:none}
+.pc-cells.many .pc-cell.on::after{box-shadow:inset 0 0 0 4px var(--pk)}.pc-cells.many .pc-cell.st-now::after{box-shadow:inset 0 0 0 5px var(--pg),inset 0 0 0 7px var(--pk)}
+.pc-cells.many .pc-cell.st-now.on::after{box-shadow:inset 0 0 0 3px var(--pk),inset 0 0 0 8px var(--pg),inset 0 0 0 10px var(--pk)}
+/* the color key above it */
+.pc-kinds{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 2px 12px;padding:0;list-style:none;font-weight:700;font-size:15.5px;color:var(--ink,#1A1614)}.pc-kinds li{display:inline-flex;align-items:center;gap:8px}.pc-kinds i{width:22px;height:22px;border:2px solid var(--pk);border-radius:6px}
 .pc-one{--pt:color-mix(in srgb,var(--c,#E9E2D3) 24%,#fff);border:2.5px solid var(--pk);border-radius:16px;overflow:hidden;background:#fff;box-shadow:5px 6px 0 var(--pk)}
 .pc-rw{display:grid;grid-template-columns:84px minmax(0,1fr)}.pc-rw+.pc-rw{border-top:2.5px solid var(--pk)}
 .pc-rl{background:var(--pk);color:#fff;padding:16px 4px;text-align:center;font-weight:800;font-size:14.5px;line-height:1.2}.pc-rw+.pc-rw .pc-rl{border-top:1px solid #5b524a}
@@ -157,7 +171,9 @@
 .pc-nar .pc-th{flex-wrap:wrap}.pc-nar .pc-th .tx{flex-basis:100%}.pc-nar .pc-th .rq{order:-1}.pc-nar .pc-ag{grid-template-columns:minmax(0,1fr);gap:8px}.pc-nar .pc-ag.h{display:none}.pc-nar .pc-ag>*{grid-row:auto!important}.pc-nar .pc-ac{display:block;border-top:1px solid var(--pl);padding-top:8px}.pc-nar .pc-ac>.pn{display:block;font-weight:700;font-size:14px;color:var(--p2);margin-bottom:2px}.pc-nar .pc-ac .mt{display:block}
 .pc-nar .pc-qs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pc-nar .pc-test{grid-template-columns:100px minmax(0,1fr) auto;gap:8px 10px;padding-left:12px;padding-right:12px}.pc-nar .pc-tag{font-size:12px}.pc-nar .pc-test .pc-tt b{margin-right:9px}.pc-nar .pc-test .pc-tt small{margin-left:0;margin-right:8px;display:inline-block}.pc-nar .ab3{flex-wrap:wrap;justify-content:flex-end;gap:5px}
-.pc-mid .pc-cells.many{grid-template-columns:repeat(6,minmax(0,1fr))}.pc-nar .pc-cells.many{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+@container (max-width:1400px){.pc .pc-cells.many{grid-template-columns:repeat(3,minmax(0,1fr))}.pc .pc-cells.many .pc-cell{min-height:96px!important}}
+@container (max-width:760px){.pc .pc-cells.many{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:480px){.pc .pc-cells.many{grid-template-columns:minmax(0,1fr)}.pc .pc-cells.many .pc-cell{min-height:84px!important}}
 .pc-nar .pc-uh>b{font-size:26px}
 @media (max-width:1150px){.pc-poster{grid-template-columns:1fr}.pc-pl{border-right:2.5px solid var(--pk);border-radius:14px 14px 0 0}.pc-pr{border-radius:0}}
 @media (max-width:640px){#maUnits.ll.pcp{padding:12px 10px 30px!important}.pc-nar .pc-rw{grid-template-columns:1fr}.pc-rl{display:flex;align-items:center;gap:8px;padding:6px 12px;text-align:left}.pc-rl i{width:28px;height:28px;font-size:16px;margin:0}
