@@ -38,7 +38,7 @@ await fits(p, slug, 'We Do');
     await p.keyboard.press('Escape'); t('Esc closes it', !(await at(p)).open);
     await go(p, a.we); await next(p); await p.click('#lyBot [data-sb="back"], #lyBot [data-sb="prev"]').catch(() => { }); await p.waitForTimeout(600); 
     await go(p, a.we); await next(p); await Promise.all([p.waitForNavigation({ timeout: 8000 }).catch(() => { }), p.click('[data-ts="end"]')]); t('Finish day 1 leaves the lesson', !/g4-add-whole/.test(p.url()), p.url()); await p.context().close(); }
-  { const p = await lesson('g4-add-whole-numbers-with-more-than-four-digits'); let a = await at(p); await p.click('[data-groups="2"]'); await p.waitForTimeout(1200);
+  { const p = await lesson('g4-add-whole-numbers-with-more-than-four-digits'); let a = await at(p); await p.click('[data-groups="2"]'); await p.click('#gpPop .gp-s'); await p.waitForTimeout(1200);
     const y = await p.evaluate(() => AwsajShort.on()); a = await at(p); t('2 groups: no flag', y && a.flags === 0, { y, a });
     await go(p, a.we); await next(p); t('2 groups: no card', !(await at(p)).open); await p.context().close(); }
   { const cx = await br.newContext({ viewport: { width: 1440, height: 810 }, serviceWorkers: 'block' }), p = await cx.newPage(); await p.goto(`${B}/lessons/g4-round-to-check-answers/?layout=aplus&bar=simple`); await p.waitForTimeout(5000);

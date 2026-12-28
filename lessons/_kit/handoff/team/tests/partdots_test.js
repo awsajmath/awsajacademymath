@@ -100,6 +100,7 @@ const cam = p => p.evaluate(() => { const c = document.querySelector('#sheet .ap
       for (const [k, how] of [[parts.length - 1, 'space'], [0, 'name'], [Math.floor(parts.length / 2), 'space']]) {
         if (how === 'space') { const q = await spaceOf(p, k); if (!q) { ok(false, `${tag}: part ${k} has empty space to click`); continue; } await p.mouse.click(q.x, q.y); }
         else await p.locator('#partbar .pb-part').nth(k).locator('.pb-name').click();
+        const show = await p.$('#gpPop .gp-s'); if (show) await show.click();   // Show or Print: Show
         await p.waitForTimeout(500);
         const c = await p.evaluate(() => window.AwsajPlayer.nav.cur());
         ok(c === parts[k][0], `${tag} slides: a click on part ${k}'s ${how} goes to its first slide (${c}, want ${parts[k][0]})`);
