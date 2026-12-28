@@ -199,6 +199,10 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .tabs .tb.on{background:#36302B;color:#F6EEDC;box-shadow:inset 0 3px 0 #8FB8F0}
 :host([data-look=dark]) .nf .tabs .tb small{color:#D2C7B4}
 :host([data-look=dark]) .nf .tabpanel{background:#36302B}
+:host([data-look=dark]) .nf .fold{border-left:6px solid var(--fc,#8FB8F0);background:#242A35}
+:host([data-look=dark]) .nf .fold.sc{background:#242A35}
+:host([data-look=dark]) .nf .fold>.fh{color:#F6EEDC}
+:host([data-look=dark]) .nf .fold>.fh small{color:#D2C7B4}
 :host([data-look=dark]) .nf .row{background:#242A35;border:2px solid #5A5048;color:#F6EEDC}
 :host([data-look=dark]) .nf .row.on{background:#18301E}
 :host([data-look=dark]) .nf .row small{color:#D2C7B4}

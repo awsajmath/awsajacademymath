@@ -58,7 +58,7 @@ ok(!bad.length, 'G3: Extra facts are right (' + bad.slice(0, 3).map(f => f.t + '
   const click = async sel => { const n = await S('const e = r.querySelector(a); if (e) e.click(); return !!e;', sel); await p.waitForTimeout(400); return n; };
   await p.goto(`${B}/lessons/g3-round-to-the-nearest-10/?layout=aplus&bar=simple&nf=1`, { waitUntil: 'networkidle' });
   await p.waitForFunction(() => { const r = document.querySelector('#nfRoot'); return r && r.shadowRoot && r.shadowRoot.querySelector('[data-tab=pick]'); }, null, { timeout: 20000 }).catch(() => {});
-  await click('[data-tab=pick]'); await click('[data-ptab=ladder]');
+  await click('[data-tab=pick]'); await click('[data-ptab=ladder]'); await click('[data-fold="ladder:G3"]');
   await p.waitForFunction(() => document.querySelector('#nfRoot').shadowRoot.querySelector('.xgrp'), null, { timeout: 10000 }).catch(() => {});
   const g = await S("const x = r.querySelector('.xgrp'); return x ? { h: x.querySelector('.h2').innerText, n: x.querySelectorAll('.row').length, tip: x.querySelector('.h2').title, rowTip: x.querySelector('.row').title, txt: x.innerText } : null");
   ok(g && /Extra skills/.test(g.h) && g.n === 8, 'Pick skills, Skill ladders: an Extra skills group with 8 skills (' + (g && g.n) + ')');
@@ -78,7 +78,7 @@ ok(!bad.length, 'G3: Extra facts are right (' + bad.slice(0, 3).map(f => f.t + '
   await click('[data-tab=pick]');
   ok(/Consolidate facts/.test(await S("return r.querySelector('.side').innerText")), 'the print code reads back to the Extra skill');
   // By grade: the Extra tag
-  await click('[data-ptab=grade]'); await p.waitForTimeout(600);
+  await click('[data-ptab=grade]'); await click('[data-fold="grade:G3"]'); await p.waitForTimeout(600);
   const bg = await S("return [...r.querySelectorAll('.row')].filter(x => x.querySelector('.xtag')).map(x => x.innerText.split('\\n')[0])");
   ok(bg.length === 8, 'By grade tags the 8 Extras (' + bg.length + ')');
   // print: an Extra skill's sheet builds (nfprint)

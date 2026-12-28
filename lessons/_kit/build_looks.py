@@ -25,7 +25,7 @@ def grp(m):
 BG = grp([
     ('#fff #ffffff', CARD),
     ('#f3f1ec #fbf7ef #f7f5f1 #f4f2ee #eceae4 #e6e2d9 #e9e6df #f4efe4 #fffdf8 #efe8d8 #f6eedc var(--rdcream) var(--cream) var(--bg)', PANEL),
-    ('#f3f6fb #f4f8ff #f5f9fe #e8f0fb #e6eef8 #eef2f7 #f4f7fb var(--soft)', BLUESOFT),
+    ('#f3f6fb #f4f8ff #f5f9fe #e8f0fb #e6eef8 #eef2f7 #f4f7fb var(--soft) var(--fb)', BLUESOFT),
     ('#e6f4e8 #e6f4ea #e9f5ec #f1f8f1 var(--oksoft)', GREENSOFT),
     ('#fff4dc #fff3d6 #fff9ea #fff1c9 #fff1de', GOLDSOFT),
     ('#fdecec', REDSOFT),
