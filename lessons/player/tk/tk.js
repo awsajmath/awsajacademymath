@@ -398,24 +398,25 @@
   function side(ctx, aw, ah) {
     // Tim, 4 Dec (base-ten layout C): in a Guide-panel tab the column is used at normal size too, whenever it draws the
     // picture bigger; elsewhere (a window, a band) only with A+
-    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool'));
+    const r = ctx.root, on = r.classList.contains('wy-side'), z = ctx.z || 1, tab = !!(r.closest && r.closest('.appane-tool')) || !!(ctx.def.blocksMode && ctx.def.blocksMode.on(ctx));      // Move blocks: beside the mat in the larger window too
     // def.ctrlAt (Tim, 4 Dec: best fit by model type): 'side' = a tall model (rods, an upright line): in a tab the controls
     // always go beside it; 'under' = a wide model (a number line, bar model, strips): the controls always go under it;
     // none = a grid or array (square fit): beside whenever that draws it bigger
     const L = typeof ctx.def.ctrlAt === 'function' ? ctx.def.ctrlAt(ctx) : ctx.def.ctrlAt,   // or by problem type: a function of ctx
     tall = L === 'side' && tab;
     if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || r.classList.contains('wy-dmon') || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
-    const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
+    const wide = !!(ctx.def.blocksMode && ctx.def.blocksMode.on(ctx)) && r.clientWidth > 1000, sw = wide ? Math.round(360 * Math.max(1, z)) : Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
     // a slim tab: a column would leave the picture less room than the controls, and the picture ran over the buttons (22 Dec)
     if (tab && r.clientWidth && r.clientWidth < 520) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
+    if (on && wide) r.style.setProperty('--wy-sw', sw + 'px');
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
     // (the switch row is in the column too when it shows: Try it of a tool with Show me, or the sister tool's button)
     const row = v0(ctx.v.mrow) ? ctx.v.mrow.offsetHeight : 0;
-    if (on && (ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx) || (r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
-      ctx._sideNo = z + ':' + nCtl(ctx); r.classList.remove('wy-side'); return true;
+    if (on && (ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx) || (!wide /* the old picture is still there while the window grows */ && r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
+      ctx._sideNo = z + ':' + nCtl(ctx) + (wide ? 'w' + Math.round(r.clientHeight / 20) : ''); r.classList.remove('wy-side'); return true;
     }
-    if (!on && ctx._sideNo === z + ':' + nCtl(ctx)) return false;   // tried at this size with these controls: they did not fit
+    if (!on && ctx._sideNo === z + ':' + nCtl(ctx) + (wide ? 'w' + Math.round(r.clientHeight / 20) : '')) return false;   // tried at this size with these controls: they did not fit
     // (the switch row goes in the column with the controls: left out of this height, the Scale and the Calendar went back
     // and forth between the two layouts at every frame, 23 Dec)
     if (!on) ctx._topH = ctrlH(ctx) + row;
@@ -1317,12 +1318,18 @@
     if (h.stop) { try { h.stop(); } catch (e) { /* */ } } ctx.hop = null; ctx._anim = f;
   }
   function stopAnim(ctx) { ctx._anim = null; if (ctx.hop && ctx.hop.stop) { try { ctx.hop.stop(); } catch (e) { /* */ } } ctx.hop = null; }
+  // def.blocksMode (Move blocks in base10_move.js): one more way to use the tool, with its own button beside the switch. It is not kept as
+  // the tool's usual mode, and Undo stays inside it
   function setMode(ctx, m) {
-    if (!ctx.dplan) m = 'try';
-    LS.set(K_PREF + 'mode', m);
+    const mv = m === 'move' && ctx.def.blocksMode, off = ctx.def.blocksMode && ctx.def.blocksMode.on(ctx);
+    if (!ctx.dplan || mv) m = 'try';
+    if (!mv) LS.set(K_PREF + 'mode', m);
     stopAnim(ctx);
     if (ctx.stp) stopLoop(ctx);
     if (ctx.tr) { const st = ctx.stp; ctx.tr = null; ctx.stp = null; restore(ctx, JSON.parse(st.base)); }
+    if (mv || off) ctx.hist = [];
+    if (off) ctx.def.blocksMode.stop(ctx);
+    if (mv) { if (ctx.dplan) restore(ctx, JSON.parse(ctx.start)); ctx.stp = null; ctx.allOn = false; ctx.mode = 'try'; ctx.s.all = false; mv.start(ctx); return ctx.draw(); }
     if (m === 'show') { ctx.mode = 'show'; ctx.stp = null; ctx.allOn = false; restore(ctx, JSON.parse(ctx.start)); startDemo(ctx, 1); return; }
     if (guided(ctx)) { ctx.stp = null; restore(ctx, JSON.parse(ctx.start)); return startTry(ctx, 0); }
     ctx.mode = 'try'; leaveSteps(ctx, true); ctx.s.all = false; ctx.draw();
@@ -1334,7 +1341,7 @@
     const show = !!p && (ctx.mode === 'show' || !!ctx.tr), st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
     ctx.root.classList.toggle('wy-dmon', show);
     ctx.root.classList.toggle('wy-hasdm', !!p);
-    const sw = swapHTML(swapOf(ctx));
+    const sw = swapHTML(swapOf(ctx)) + moveHTML(ctx);      // (with Show me: the third button of its switch)
     v.mrow.hidden = !p && !sw; v.dm.hidden = !show;
     v.mrow.classList.toggle('wy-mrow-sw', !p && !!sw);
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
@@ -1344,7 +1351,7 @@
     if (askH && (st.ask ? i + 1 : i) >= n) eq = String(eq).replace(/(<span class="eq-box"[^>]*>)(<\/span>)/, '$1<b class="dm-q">?</b>$2');
     v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
-      `<button type="button" data-mode="try" aria-pressed="${!show || !!ctx.tr}"><span>Try it</span></button></div>` + sw +
+      `<button type="button" data-mode="try" aria-pressed="${(!show || !!ctx.tr) && !(ctx.def.blocksMode && ctx.def.blocksMode.on(ctx))}"><span>Try it</span></button>${moveHTML(ctx, true)}</div>` + swapHTML(swapOf(ctx)) +
       (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
         `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '') +
       // plan.hint: one short line on what to try (Try it only), e.g. "Drag counters into the two parts."
@@ -1455,6 +1462,7 @@
     counters: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" aria-hidden="true"><circle cx="7" cy="7.5" r="4"/><circle cx="17" cy="7.5" r="4"/><circle cx="12" cy="17" r="4"/></svg>',
     blocks: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="5" height="18"/><path d="M3 9h5M3 15h5"/><rect x="12" y="11" width="9" height="10"/></svg>' };
   const swapHTML = w => w ? `<button type="button" class="wy-swap" data-swap="${esc(w.k)}" title="${esc(w.title || w.label)}" aria-label="${esc(w.title || w.label)}">${SWAP_IC[w.ic] || icon(w.ic || 'grid-3x3')}<span>${esc(w.label)}</span></button>` : '';
+  const moveHTML = (ctx, seg) => { const d = ctx.def.blocksMode; return d ? `<button type="button" class="${seg ? '' : 'wy-swap '}wy-mv" data-mv="1" aria-pressed="${!!d.on(ctx)}" title="${esc(d.title)}" aria-label="${esc(d.title)}">${icon('hand')}<span>${esc(d.label.split(' ')[0])}<span class="mv-w"> ${esc(d.label.split(' ').slice(1).join(' '))}</span></span></button>` : ''; };
   function doSwap(ctx) {
     const w = swapOf(ctx); if (!w) return;
     const cfg = Object.assign({ k: w.k }, w.cfg || {}, { _as: 1 }), A = window.AwsajAplus;
@@ -1465,6 +1473,7 @@
   function demoClick(ctx, e) {
     const b = e.target.closest && e.target.closest('button'); if (!b) return;
     if (b.dataset.swap) return doSwap(ctx);
+    if (b.dataset.mv) return setMode(ctx, ctx.def.blocksMode.on(ctx) ? 'try' : 'move');
     if (b.dataset.mode) return setMode(ctx, b.dataset.mode);
     if (b.dataset.dm === 'part' && ctx.parts) { setPart(ctx, +b.dataset.i, true); return ctx.draw(); }
     const t = b.dataset.dm, st = ctx.stp; if (!t) return;
