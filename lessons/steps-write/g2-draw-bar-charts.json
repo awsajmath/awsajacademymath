@@ -310,7 +310,7 @@
   "answer": "The missing numbers are 6 and 8."
  },
  "wedo-2": {
-  "asks": {"n": 5, "3": "The scale stops at 5. Does a bar for 9 fit?"},
+  "asks": {"n": 4, "2": "The scale stops at 5. Does a bar for 9 fit?"},
   "goal": "We decide: does all the data fit on a scale from 0 to 5?",
   "steps": [
    "The greatest total is 9.",

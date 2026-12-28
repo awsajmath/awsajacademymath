@@ -280,15 +280,15 @@
   "ido-0": {"k": 1, "ask": "Which side is down: the melon or the apple?", "n": 4, "step": "The melon side is down.", "w": "f35a2467"},
   "wedo-0": {"k": 1, "ask": "Which side is up: the pencil or the apple?", "n": 4, "step": "The pencil side is up.", "w": "8631ed4c"},
   "wedo-2": {"k": 1, "ask": "Which side is down: the can or the cubes?", "n": 4, "step": "The cubes side is down.", "w": "434098d9"},
-  "wedo-3": {"k": 3, "ask": "Which is fewer: 3 cubes or 5 cubes?", "n": 5, "step": "3 is fewer than 5.", "w": "81fe41c0"},
+  "wedo-3": {"k": 2, "ask": "Which is fewer: 3 cubes or 5 cubes?", "n": 4, "step": "3 is fewer than 5.", "w": "81fe41c0"},
   "youdo-0": {"k": 1, "ask": "Which side is down: the melon or the spoon?", "n": 4, "step": "The melon side is down.", "w": "bf0a6f99"},
   "youdo-6": {"k": 1, "ask": "Lighter than 7 cubes: how many cubes can it be?", "n": 3, "step": "Lighter than 7 cubes: 6 or less.", "w": "dbbfbfd6"},
   "youdo-1": {"k": 1, "ask": "Which side is up: the book or the pencil?", "n": 4, "step": "The pencil side is up.", "w": "32123805"},
-  "youdo-4": {"k": 3, "ask": "Which is fewer: 6 cubes or 2 cubes?", "n": 5, "step": "2 is fewer than 6.", "w": "010c6388"},
+  "youdo-4": {"k": 2, "ask": "Which is fewer: 6 cubes or 2 cubes?", "n": 4, "step": "2 is fewer than 6.", "w": "010c6388"},
   "youdo-5": {"k": 3, "ask": "The pencil side is up. Is the pencil heavier?", "n": 5, "step": "The pencil is heavier: false.", "w": "169a376b"},
   "youdo-7": {"k": 2, "ask": "Which side goes down: the heavier or the lighter?", "n": 4, "step": "The heavier side goes down.", "w": "06953462"},
   "youdo-8": {"k": 2, "ask": "Must the object on the right be heavy or light?", "n": 4, "step": "Draw a light object on the right: a spoon.", "w": "e0b31b67"},
-  "exit-1": {"k": 3, "ask": "Which is more: 3 cubes or 5 cubes?", "n": 5, "step": "5 is more than 3.", "w": "baf322c4"},
+  "exit-1": {"k": 2, "ask": "Which is more: 3 cubes or 5 cubes?", "n": 4, "step": "5 is more than 3.", "w": "baf322c4"},
   "ido-2": {"k": 1, "ask": "The can side is down. What does that tell us?", "n": 4, "step": "Down is heavier, so the can is heavier.", "w": "36acb192"},
   "exit-0": {"k": 1, "ask": "The cup side is up. What does that tell us?", "n": 4, "step": "Up is lighter, so the cup is lighter.", "w": "fce853ee"}
  },
@@ -299,7 +299,7 @@
   "wedo-2": {"k": 2, "ask": "When we take away more, is more or less left?", "n": 4, "step": "Take away more, and less is left.", "w": "14a72f3b"},
   "youdo-1": {"k": 1, "ask": "22 is on both sides. What do we compare?", "n": 4, "step": "Compare the other parts: 7 and 4.", "w": "13e21952"},
   "youdo-3": {"k": 1, "ask": "What is 12 + 6?", "n": 4, "step": "Work out the right side: 12 + 6 = 18.", "w": "62dea45e"},
-  "youdo-8": {"k": 2, "ask": "Which is greater: 11 or 10?", "n": 4, "step": "11 is greater than 10.", "w": "cc263b88"},
+  "youdo-8": {"k": 2, "ask": "Which is greater: 11 or 10?", "n": 4, "step": "11 is greater than 10.", "w": "9ec057ee"},
   "exit-0": {"k": 2, "ask": "9 is more than 5. Which side is more?", "n": 3, "step": "So the right side is more. 13 + 5 < 13 + 9.", "w": "220adfcc"},
   "youdo-4": {"k": 2, "ask": "Cross out 4 from 9. How many are left?", "n": 3, "step": "So 9 − 4 = 5 too. Write =. 10 − 5 = 9 − 4.", "w": "823edb09"},
   "youdo-6": {"k": 1, "ask": "What is 10 + 5?", "n": 4, "step": "Work out the right side: 10 + 5 = 15.", "w": "5113bc9e"},
@@ -434,7 +434,7 @@
   "youdo-6": {"k": 3, "ask": "Which shape are all the faces of E? How many?", "n": 5, "step": "E has 4 triangles: 4 faces.", "w": "f2172736"},
   "exit-0": {"k": 2, "ask": "Is the curved surface of the cylinder a face?", "n": 4, "step": "The cylinder: count the 2 flat faces. The curved surface is not a face.", "w": "93c95e5b"},
   "youdo-5": {"k": 2, "ask": "Which shape has 1 circle face and a point?", "n": 4, "step": "C has 1 circle face and a point.", "w": "126ed50f"},
-  "youdo-7": {"k": 2, "ask": "Which shape has 5 faces?", "n": 4, "step": "A square-based pyramid has 5 faces.", "w": "32e60ed2"},
+  "youdo-7": {"k": 2, "ask": "Which shape has 5 faces?", "n": 4, "step": "A square-based pyramid has 5 faces.", "w": "00849bc4"},
   "exit-1": {"k": 2, "ask": "How many faces are 1 square and 4 triangles?", "n": 3, "step": "So 1 + 4 = 5 faces, not 4. Circle False.", "w": "33b84761"},
   "youdo-8": {"k": 1, "ask": "Are all the faces of B squares?", "n": 3, "step": "B is a rectangular prism. It has 6 faces, but some are long rectangles.", "w": "ba802bef"},
   "youdo-9": {"k": 1, "ask": "Is the side flat or curved?", "n": 3, "step": "The side bends. It is curved.", "w": "e34bfb06"}
@@ -675,7 +675,7 @@
   "youdo-2": {"k": 3, "ask": "Where does the counter stop?", "n": 4, "step": "So draw a dot 2 squares to the left of the counter.", "w": "8307cc43"},
   "youdo-3": {"k": 3, "ask": "Where do we draw the dot after 3 squares?", "n": 4, "step": "So draw a dot 3 squares to the right of the counter.", "w": "59f8bd1a"},
   "youdo-6": {"k": 3, "ask": "Are up and forward the same way here?", "n": 5, "step": "Up and forward are the same way here.", "w": "0d872432"},
-  "youdo-9": {"k": 1, "ask": "We moved right. What move takes us to the star?", "n": 4, "step": "Move 1 square up.", "w": "160c8db4"},
+  "youdo-9": {"k": 1, "ask": "We moved right. What move takes us to the star?", "n": 4, "step": "Move 1 square up.", "w": "064733d7"},
   "exit-0": {"k": 3, "ask": "We made both moves. Where do we draw the dot?", "n": 4, "step": "So draw a dot 2 squares left and 1 square up.", "w": "6384b80f"},
   "youdo-4": {"k": 0, "ask": "The counter faces left. Which way is backward?", "n": 4, "step": "The counter faces left. Backward is the other way: right.", "w": "c6a2615d"},
   "youdo-5": {"k": 2, "ask": "We moved up. How many squares right is the star now?", "n": 4, "step": "Then move right: 1, 2.", "w": "cee776c0"},
@@ -697,7 +697,7 @@
   "wedo-3": {"k": 1, "ask": "Start right. Turn left 2 times. Which way does it point?", "n": 4, "step": "Start right. Turn left 2 times. It points left.", "w": "57deb6a3"},
   "youdo-0": {"k": 2, "ask": "Start up. Turn right. Which way does it point?", "n": 4, "step": "It points right again.", "w": "7c438151"},
   "youdo-3": {"k": 1, "ask": "At the corner, does the route turn left or right?", "n": 4, "step": "At the corner, turn right. Now face right.", "w": "d09c33bd"},
-  "youdo-6": {"k": 1, "ask": "Which way must the token turn to face the house?", "n": 4, "step": "Turn right. Now it faces right.", "w": "e352f1ab"},
+  "youdo-6": {"k": 1, "ask": "Which way must the token turn to face the house?", "n": 4, "step": "Turn right. Now it faces right.", "w": "0d0a8882"},
   "youdo-1": {"k": 2, "ask": "Start up. Turn right. Which way does the token face?", "n": 4, "step": "Move 1 quarter clockwise: up turns to right.", "w": "f0112a14"},
   "youdo-2": {"k": 1, "ask": "Forward is left. Which way is backward?", "n": 4, "step": "Backward is the other way: right.", "w": "572f4f40"},
   "youdo-4": {"k": 3, "ask": "We made all the moves. Where does the route stop?", "n": 4, "step": "So draw 2 squares up, then 3 squares right. It stops at the star.", "w": "1ef8a661"},
@@ -798,7 +798,7 @@
   "youdo-2": {"k": 9, "ask": "Are the numbers of sides and vertices the same?", "n": 10, "step": "So the triangle has 3 sides and 3 vertices.", "w": "ea5ebf32"},
   "youdo-6": {"k": 3, "ask": "Each hexagon has 6 sides. How many vertices does it have?", "n": 5, "step": "Count the vertices of each: 6.", "w": "31283911"},
   "youdo-5": {"k": 3, "ask": "How many sides does a triangle have? Is it 4?", "n": 5, "step": "A triangle has 3 sides. 4 is not 3.", "w": "6561551d"},
-  "youdo-7": {"k": 3, "ask": "What can we call a shape like this?", "n": 4, "step": "So a kite is one answer.", "w": "ceaeaa80"},
+  "youdo-7": {"k": 3, "ask": "What can we call a shape like this?", "n": 4, "step": "So a kite is one answer.", "w": "76f09835"},
   "exit-1": {"k": 2, "ask": "The side lengths are the same. Are the rectangles the same?", "n": 4, "step": "Check: the 2 rectangles are the same.", "w": "9678e6fd"},
   "youdo-8": {"k": 3, "ask": "How many sides can you see? Is it more than 4?", "n": 4, "step": "So I can see 5 sides. That is more than 4. Circle No.", "w": "9f9eb5a8"},
   "exit-0": {"k": 3, "ask": "How many vertices do you count?", "n": 4, "step": "So count the vertices: 1, 2, 3, 4, 5. It has 5 vertices.", "w": "a7d5024b"}
@@ -830,7 +830,7 @@
   "wedo-3": {"k": 2, "ask": "1 circle = 5 votes. How many circles for 40 votes?", "n": 5, "step": "1 circle = 5 votes: 40 votes need 8 circles.", "w": "b1a8cace"},
   "youdo-1": {"k": 3, "ask": "How many 2s do we count to get to 8?", "n": 4, "step": "So 2, 4, 6, 8. That is 4 counts. 4 circles show 8.", "w": "15c944f5"},
   "youdo-3": {"k": 1, "ask": "3 circles show 6 cats. How do we show 1 more?", "n": 4, "step": "Cat: count 2, 4, 6. That is 3 circles. 1 more is half a circle.", "w": "66f8ea9f"},
-  "youdo-6": {"k": 2, "ask": "We counted in 5s to 20. How many circles is that?", "n": 4, "step": "That is 4 circles.", "w": "3a8c8611"},
+  "youdo-6": {"k": 2, "ask": "We counted in 5s to 20. How many circles is that?", "n": 4, "step": "That is 4 circles.", "w": "7c5074ef"},
   "exit-0": {"k": 3, "ask": "How many circles does each sport need?", "n": 4, "step": "So tennis has 2 circles. Football has 5 circles.", "w": "14e0e29f"},
   "youdo-4": {"k": 2, "ask": "1 circle is 10. How much of 10 is 5?", "n": 4, "step": "5 is half of 10.", "w": "4b325c5d"},
   "youdo-5": {"k": 3, "ask": "1 circle = 10 votes. How many circles for 40 votes?", "n": 5, "step": "4 jumps of 10 is only 4 circles.", "w": "fca1ff78"},
@@ -1032,7 +1032,7 @@
  "g1-four-operations-with-lengths-and-heights": {
   "warm-1": {"k": 1, "ask": "Which line stops first?", "n": 3, "step": "B stops first.", "w": "09ed28dc"},
   "youdo-5": {"k": 2, "ask": "There are 4 cubes of 5 cm. How do we count them?", "n": 5, "step": "Count in 5s, 4 times: 5, 10, 15, 20.", "w": "461fec6e"},
-  "youdo-7": {"k": 2, "ask": "How many cubes of 5 cm make 20 cm?", "n": 4, "step": "That is 4 cubes.", "w": "0c8cdbf7"},
+  "youdo-7": {"k": 2, "ask": "How many cubes of 5 cm make 20 cm?", "n": 4, "step": "That is 4 cubes.", "w": "8b5ae555"},
   "warm-2": {"k": 2, "ask": "What is 5 more than 15?", "n": 4, "step": "Jump +5 from 15: 20.", "w": "696fe8c4"}
  },
  "g1-four-operations-with-mass": {
@@ -1045,7 +1045,7 @@
  "g1-four-operations-with-volume-and-capacity": {
   "wedo-3": {"k": 2, "ask": "1 ten is left. How do we share it into 2 cups?", "n": 4, "step": "Share the last ten: 5 and 5. Each cup has 10 + 5.", "w": "071b6e78"},
   "youdo-9": {"k": 1, "ask": "50 is 5 tens. How many tens can each cup get?", "n": 4, "step": "50 is 5 tens. Give each cup 2 tens.", "w": "0831bbe4"},
-  "youdo-10": {"k": 1, "ask": "How many 2s make 10?", "n": 4, "step": "Count in 2s to 10: 2, 4, 6, 8, 10.", "w": "2055620f"},
+  "youdo-10": {"k": 1, "ask": "How many 2s make 10?", "n": 4, "step": "Count in 2s to 10: 2, 4, 6, 8, 10.", "w": "28e046fc"},
   "ido-2": {"k": 3, "ask": "How many tens does each tank get?", "n": 4, "step": "So each tank has 2 tens. That is 20 L.", "w": "5d0af8d4"},
   "exit-1": {"k": 3, "ask": "How many tens does each tank get?", "n": 4, "step": "So each tank has 3 tens. That is 30 L.", "w": "1b549fd7"}
  },
@@ -1148,7 +1148,7 @@
   "youdo-2": {"k": 2, "ask": "Which animal is in the middle?", "n": 4, "step": "Look at the animal in the middle: the bird.", "w": "481cab2b"},
   "youdo-4": {"k": 2, "ask": "Is the cat lower down, or at the back?", "n": 4, "step": "Look at the cat. It is lower down, under the table.", "w": "579dbf32"},
   "youdo-5": {"k": 2, "ask": "Which way do we move from the car?", "n": 4, "step": "Move 1 box right from the car.", "w": "4cd67ee3"},
-  "youdo-7": {"k": 2, "ask": "What is on the right side of the ball?", "n": 4, "step": "Look right of the ball: the car.", "w": "7b4e6e28"},
+  "youdo-7": {"k": 2, "ask": "What is on the right side of the ball?", "n": 4, "step": "Look right of the ball: the car.", "w": "e1093317"},
   "exit-1": {"k": 3, "ask": "The book is on one side. What is on the other side?", "n": 5, "step": "Look right of the ball: the can.", "w": "64f14718"},
   "exit-0": {"k": 1, "ask": "Which picture is on the left of the ball?", "n": 4, "step": "Left is the side of your L hand. Go left: the car, B.", "w": "bc3fb4a3"},
   "warm-1": {"k": 2, "ask": "What is 5 more than 15?", "n": 4, "step": "Jump +5 from 15: 20.", "w": "696fe8c4"}
@@ -1367,7 +1367,7 @@
   "wedo-3": {"k": 2, "ask": "Count in 5s all around the clock. Where do we stop?", "n": 5, "step": "Count in 5s around the clock: 5, 10 ... 60.", "w": "401d3f16"},
   "youdo-0": {"k": 1, "ask": "Count in 5s once around the clock. How many minutes?", "n": 3, "step": "Count in 5s around the clock: 5, 10, 15 ... 60.", "w": "249d67e9"},
   "youdo-1": {"k": 1, "ask": "Count in 5s to the 6. How many minutes?", "n": 3, "step": "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.", "w": "448ef954"},
-  "youdo-2": {"k": 2, "ask": "How many minutes are in the shaded quarter?", "n": 5, "step": "Count the 5s: 5, 10, 15.", "w": "27082f0e"},
+  "youdo-2": {"k": 1, "ask": "How many minutes are in the shaded quarter?", "n": 4, "step": "Count the 5s: 5, 10, 15.", "w": "27082f0e"},
   "youdo-5": {"k": 2, "ask": "How many minutes are in 1 hour?", "n": 4, "step": "Same unit: 60 minutes and 50 minutes.", "w": "b485771a"},
   "exit-0": {"k": 1, "ask": "Count in 5s from the 12 to the 3. How many minutes?", "n": 3, "step": "A quarter of an hour: count in 5s to the 3: 5, 10, 15.", "w": "25289a84"},
   "youdo-4": {"k": 2, "ask": "Which is less: 30 minutes or 40 minutes?", "n": 4, "step": "30 is less than 40.", "w": "abe8bce4"},
@@ -1971,9 +1971,9 @@
   "youdo-1": {"k": 3, "ask": "The round side is down. Where does it go next?", "n": 4, "step": "So the round side goes to the left. Circle A.", "w": "bfdf872b"},
   "youdo-2": {"k": 2, "ask": "House 2 is upside down. How many quarter turns is that?", "n": 4, "step": "That is 2 quarter turns: a half turn.", "w": "93adc829"},
   "youdo-4": {"k": 3, "ask": "The flag points left now. Where does it point next?", "n": 5, "step": "Turn it 1 more quarter turn: left to up.", "w": "e8066a5d"},
-  "youdo-5": {"k": 3, "ask": "Start up. Where does a quarter turn counterclockwise point?", "n": 6, "step": "A quarter turn counterclockwise points left.", "w": "53db46f6"},
+  "youdo-5": {"k": 2, "ask": "Start up. Where does a quarter turn counterclockwise point?", "n": 5, "step": "A quarter turn counterclockwise points left.", "w": "53db46f6"},
   "youdo-7": {"k": 2, "ask": "The arrow points up. Where does a half turn point it?", "n": 4, "step": "Make a half turn. It points down.", "w": "d5d372e7"},
-  "exit-1": {"k": 3, "ask": "Start up. Where does a three-quarter turn clockwise point?", "n": 6, "step": "A three-quarter turn clockwise points left.", "w": "13a215e9"},
+  "exit-1": {"k": 2, "ask": "Start up. Where does a three-quarter turn clockwise point?", "n": 5, "step": "A three-quarter turn clockwise points left.", "w": "13a215e9"},
   "youdo-8": {"k": 3, "ask": "The last arrow points down. Where does the next arrow point?", "n": 6, "step": "Next arrow: down turns to left.", "w": "7c1f5da6"},
   "ido-1": {"k": 1, "ask": "How big is the turn from right to up?", "n": 5, "step": "Right to up is 1 quarter turn.", "w": "a05d09b7"}
  },
@@ -2140,7 +2140,7 @@
   "youdo-5": {"k": 3, "ask": "Which number is the long hand on at 10 minutes to 6?", "n": 4, "step": "So draw both hands: the long hand points to 10, and the short hand is nearly at 6.", "w": "8d6ffb1c"},
   "youdo-7": {"k": 1, "ask": "Does \"to 4\" mean minutes gone or minutes still to go?", "n": 4, "step": "“To 4” means the minutes still to go.", "w": "14e53709"},
   "exit-1": {"k": 2, "ask": "Which number is the long hand on at quarter to 5?", "n": 3, "step": "So draw both hands: the long hand points to 9, and the short hand is nearly at 5.", "w": "91c9321d"},
-  "youdo-8": {"k": 1, "ask": "The minute hand is on 10. How many minutes to the hour?", "n": 4, "step": "Count in 5s to 12: 5, 10. That is 10 minutes to.", "w": "8e174de0"}
+  "youdo-8": {"k": 1, "ask": "The minute hand is on 10. How many minutes to the hour?", "n": 4, "step": "Count in 5s to 12: 5, 10. That is 10 minutes to.", "w": "490083ea"}
  },
  "g1-temperature": {
   "warm-2": {"k": 1, "ask": "We said 10. What is one more ten?", "n": 3, "step": "20. 2 tens.", "w": "138aaaa3"},
@@ -2260,9 +2260,9 @@
   "youdo-2": {"k": 2, "ask": "Does the bottom left vertex have the same count?", "n": 5, "step": "Do the same for the bottom left vertex. It has its own count.", "w": "3b48a9c2"},
   "youdo-4": {"k": 1, "ask": "Fold the parallelogram. Do the halves match?", "n": 6, "step": "B, the parallelogram: the halves do not match.", "w": "6df28d95"},
   "youdo-5": {"k": 2, "ask": "We counted to the line. Where does the new vertex go?", "n": 5, "step": "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.", "w": "79a26f38"},
-  "youdo-7": {"k": 3, "ask": "The halves match. How far from the line is the other dot?", "n": 5, "step": "The dot on the other side is 2 squares from the line too.", "w": "249b11f7"},
+  "youdo-7": {"k": 2, "ask": "The halves match. How far from the line is the other dot?", "n": 4, "step": "The dot on the other side is 2 squares from the line too.", "w": "249b11f7"},
   "youdo-8": {"k": 3, "ask": "Which fold fits every shape?", "n": 5, "step": "Now fold each shape left over right. The halves fit every time.", "w": "ba1331ea"},
-  "youdo-9": {"k": 0, "ask": "How far does the top side go on each side?", "n": 4, "step": "Look at the top side. It goes 2 squares out on each side.", "w": "1b719a9a"},
+  "youdo-9": {"k": 0, "ask": "How far does the top side go on each side?", "n": 4, "step": "Look at the top side. It goes 2 squares out on each side.", "w": "ec970a8b"},
   "wedo-2": {"k": 2, "ask": "How far is each new vertex from the line?", "n": 4, "step": "Count the same on the other side. Mark each vertex.", "w": "64b68424"},
   "warm-3": {"k": 2, "ask": "What is 2 more than 6?", "n": 4, "step": "Jump +2 from 6: 8.", "w": "cf6d5222"}
  },

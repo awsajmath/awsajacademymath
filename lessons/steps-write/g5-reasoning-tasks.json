@@ -19,7 +19,7 @@
   "answer": "A rhombus is always a parallelogram."
  },
  "wedo-1": {
-  "asks": {"n": 5, "2": "Think of a long rectangle. Are all its sides equal?"},
+  "asks": {"n": 4, "1": "Think of a long rectangle. Are all its sides equal?"},
   "goal": "We decide: is a rectangle always, sometimes or never a square?",
   "steps": [
    "A square is a rectangle with 4 equal sides.",

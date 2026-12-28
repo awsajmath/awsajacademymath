@@ -598,7 +598,7 @@
    "Pick a number close to 300: 298.",
    "Nearest 10: 298 is closer to 300 than to 290.",
    "Nearest 100: 298 is closer to 300 than to 200.",
-   "So both answers are 300."
+   "So both answers are 300. Now find another way."
   ],
   "why": "Every hundred is also a ten.",
   "say": [

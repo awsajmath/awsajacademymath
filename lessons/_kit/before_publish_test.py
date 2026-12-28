@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Does before_publish.py stop a broken version, with the right words? Faults are put in a copy of the site (links to the real files in
 a temporary folder; the real files are never changed): a broken script, a missing file, a cut page, 5 wrong homework answers, a wrong
-printed key, a wrong sum in Steps, a wrong Mastery answer and a packed file that is not made again.
+printed key, another number on a student sheet, a wrong sum in Steps, a wrong Mastery answer, the marks of an unfinished git join, a list that can not be
+read, a cut packed file and a packed file that is not made again. Then a script that reads fine and breaks when it runs, in the browser.
 
-  python3 lessons/_kit/before_publish_test.py            the faults, then the site as it is (about 3 minutes)
-  python3 lessons/_kit/before_publish_test.py --faults   only the faults"""
+  python3 lessons/_kit/before_publish_test.py            the faults, then the site as it is (about 6 minutes; needs Playwright)
+  python3 lessons/_kit/before_publish_test.py --faults   only the faults
+  ... --no-player   without the browser"""
 import json, os, re, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -14,7 +16,7 @@ def main():
     T = os.path.join(tempfile.mkdtemp(prefix='awsaj-publish-'), 'site'); os.makedirs(T)
     env = dict(os.environ, GIT_DIR=os.path.join(ROOT, '.git'), GIT_WORK_TREE=T, GIT_OPTIONAL_LOCKS='0'); env.pop('GITHUB_ACTIONS', None)
     for f in os.listdir(ROOT):
-        if f not in ('.git', 'node_modules', '_site'): subprocess.run(['cp', '-rs', os.path.join(ROOT, f), T], check=True)
+        if f not in ('.git', 'node_modules', '_site'): subprocess.run(['cp', '-rs', os.path.join(ROOT, f), T])      # (a file that goes away meanwhile is no fault)
     def edit(f, change):
         p = os.path.join(T, f); s = open(p, encoding='utf-8').read(); n = change(s)
         if n == s: sys.exit(f'the test could not put its fault in {f}: the file is another one now, mend the test')
@@ -45,10 +47,22 @@ def main():
         return s
     edit('lessons/steps-write/g1-add-by-making-10.json', sums); want.append(['Lesson g1-add-by-making-10', 'Steps', 'is not true', 'lessons/steps-write/g1-add-by-making-10.json'])
     edit('lessons/g3-divide-by-100/mastery.js', lambda s: s.replace('"atext":"79"', '"atext":"97"').replace('"atext": "79"', '"atext": "97"')); want.append(['Mastery Practice', 'It should be 79', 'lessons/g3-divide-by-100/mastery.js'])
+    edit('lessons/g3-divide-by-100/sheet.html', lambda s: s.replace('>500 ÷ 100 =<', '>700 ÷ 100 =<', 1)); want.append(['Lesson g3-divide-by-100', 'the student sheet', 'the paper says 700, the slide says 500'])
+    edit('lessons/g3-lines-of-symmetry/index.html', lambda s: s.replace('</section>', '</section>\n<<<<<<< HEAD\n=======\n>>>>>>> main\n', 1)); want.append(['conflict marks', 'LEFT IN', 'lessons/g3-lines-of-symmetry/index.html'])
+    edit('home/sequence.json', lambda s: s[:len(s) // 2]); want.append(['home/sequence.json', 'can not be read'])
+    z = os.path.join(T, 'lessons/bundles/g3-divide-by-100.z'); b = open(z, 'rb').read(); os.remove(z); open(z, 'wb').write(b[:len(b) // 2]); want.append(['lessons/bundles/g3-divide-by-100.z', 'can not be opened'])
     want.append(['lessons/bundles', 'OUT OF DATE', 'publish.py --write'])
     r = subprocess.run([sys.executable, os.path.join(T, 'lessons/_kit/before_publish.py'), '--no-player'], cwd=T, env=env, capture_output=True, text=True)
     L = [x for x in r.stdout.split('\n') if x.startswith('STOPPED.')]; bad = 0
     if '-v' in sys.argv: print(r.stdout, r.stderr[-2000:])
+    if '--no-player' not in sys.argv:
+        for f in ('partbar.js', 'nav.css'):                          # these two back: the page must open as far as the next fault
+            q = os.path.join(T, 'lessons/player', f)
+            if os.path.lexists(q): os.remove(q)
+            os.symlink(os.path.join(ROOT, 'lessons/player', f), q)
+        edit('lessons/player/homework.js', lambda s: s + '\n;window.awsajNoSuchThing.go();\n'); want.append(['The lesson "', 'a script stopped with the error', 'lessons/player/homework.js, line'])
+        q = subprocess.run([sys.executable, os.path.join(T, 'lessons/_kit/before_publish.py'), '--only', 'player'], cwd=T, env=env, capture_output=True, text=True)
+        L += [x for x in q.stdout.split('\n') if x.startswith('STOPPED.')]; bad += q.returncode == 0
     for w in want:
         hit = next((x for x in L if all(p in x for p in w)), None); bad += not hit
         print(('found    ' if hit else 'MISSED   ') + (hit[:330] if hit else ' | '.join(w)))

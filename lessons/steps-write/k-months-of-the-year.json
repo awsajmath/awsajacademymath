@@ -64,7 +64,7 @@
   "answer": "There are 7 days in a week."
  },
  "youdo-1": {
-  "asks": {"n": 5, "2": "Step back 1 from October. Which month?"},
+  "asks": {"n": 4, "1": "Step back 1 from October. Which month?"},
   "goal": "We find: the month before October.",
   "steps": [
    "Say: August, September, October, November.",

@@ -454,7 +454,7 @@
    "Draw 1 row of 8 squares.",
    "Draw 1 more row of 8 under it.",
    "8 + 8 = 16.",
-   "So 2 rows of 8 is 16 squares."
+   "So 2 rows of 8 is 16 squares. Now find another way."
   ],
   "why": "Equal rows add to the total.",
   "say": [

@@ -388,7 +388,7 @@
    "Choose a fact for 18: 6 × 3.",
    "The parentheses must make 6.",
    "8 − 2 = 6.",
-   "So (8 − 2) × 3 = 18."
+   "So (8 − 2) × 3 = 18. Now find another way."
   ],
   "why": "We do the parentheses first, then ×.",
   "say": [

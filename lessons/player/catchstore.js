@@ -43,7 +43,7 @@
   function find(L, strand, i) {
     const g = group(strand), e = end(strand), s = ORDER.indexOf(start(strand)), M = part((g || {}).marks), done = x => state(strand, x.slug) === 'p' || !!M[x.slug];
     const T = L.filter(x => ORDER.indexOf(x.grade) >= s && (!e || ORDER.indexOf(x.grade) <= ORDER.indexOf(e))), k = T.findIndex(x => L.indexOf(x) >= i && !done(x)), x = T[k], p = x ? T[k - 1] : T[T.length - 1];
-    if (e && p && (!x || p.grade !== x.grade) && ORDER.indexOf(g.follow) - Math.max(0, s) >= 3 && !part(g.given)['post:' + strand + ':' + p.grade] && done(p)) return { stop: 'check', grade: p.grade };
+    if (e && p && (!x || p.grade !== x.grade) && ORDER.indexOf(g.follow) - Math.max(0, s) >= 3 && !part(g.given)['post:' + strand + ':' + p.grade] && done(p)) return { stop: 'check', grade: p.grade, no: Array.isArray(part(g.chk)['post:' + strand + ':' + p.grade]) };
     return x ? { x } : { stop: 'end', grade: e };
   }
   const now = (data, strand) => find(list(data, strand), strand, 0).x || null;
@@ -52,6 +52,7 @@
   const GN = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
   function after(data, strand, slug) {
     const L = list(data, strand), r = find(L, strand, slug ? L.findIndex(x => x.slug === slug) + 1 : 0);
+    if (r.no) return `The ${GN[r.grade]} step check is not passed yet. The next step card says what to do now.`;
     if (r.stop === 'check') return `The ${GN[r.grade]} lessons are done. Give the ${GN[r.grade]} step check next.`;
     return group(strand) ? `Every lesson${r.grade ? ' up to ' + GN[r.grade] : ''} is passed. The next step card says what to do now.` : 'Every lesson is passed. Practice until the strand retest.';
   }

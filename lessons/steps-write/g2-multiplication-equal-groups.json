@@ -497,7 +497,7 @@
    "The groups have 5, 3 and 4 counters.",
    "Draw 2 more in the second group.",
    "Draw 1 more in the third group.",
-   "So there are 3 equal groups of 5."
+   "So there are 3 equal groups of 5. Now find another way."
   ],
   "why": "Groups are equal when they have the same number.",
   "say": [

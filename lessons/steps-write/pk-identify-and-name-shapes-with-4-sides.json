@@ -43,6 +43,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "3": "How many sides in all?"},
   "goal": "We find: how many sides the rectangle has.",
   "steps": [
    "Look at the rectangle.",

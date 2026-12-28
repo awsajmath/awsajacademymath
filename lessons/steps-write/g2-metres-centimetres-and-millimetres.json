@@ -303,7 +303,7 @@
    "6 cm = 60 mm.",
    "7 cm = 70 mm.",
    "Pick a number between 60 and 70: 65.",
-   "So 65 mm is longer than 6 cm and shorter than 7 cm."
+   "So 65 mm is longer than 6 cm and shorter than 7 cm. Now find another way."
   ],
   "why": "1 cm is 10 mm.",
   "say": [
@@ -494,7 +494,7 @@
    "The number is 8 on both sides.",
    "The bigger unit goes first.",
    "1 cm is longer than 1 mm.",
-   "So 8 cm > 8 mm."
+   "So 8 cm > 8 mm. Now find another way."
   ],
   "why": "The same number of a bigger unit is longer.",
   "say": [

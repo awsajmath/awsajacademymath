@@ -336,7 +336,8 @@
   "youdo-6": {"k": 3, "ask": "What is the same about all 3 shapes?", "n": 4, "step": "So I have 3 shapes. Each one has 4 sides.", "w": "c7b9f4ed"},
   "youdo-3": {"k": 1, "ask": "Which shapes have 4 sides?", "n": 4, "step": "Color each shape with 4 sides.", "w": "fdfd1a98"},
   "youdo-4": {"k": 2, "ask": "Which shape has 4 sides?", "n": 3, "step": "So A has 4 sides. It is the rectangle. Circle it.", "w": "cbc0ee05"},
-  "youdo-5": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So color B and C.", "w": "f12c1e35"}
+  "youdo-5": {"k": 2, "ask": "Which shapes have 4 sides?", "n": 3, "step": "So color B and C.", "w": "f12c1e35"},
+  "ido-1": {"k": 3, "ask": "How many sides in all?", "n": 4, "step": "So the rectangle has 4 sides.", "w": "779f857d"}
  },
  "pk-identify-more-complex-patterns": {
   "pre-1": {"k": 2, "ask": "Which part comes again and again?", "n": 3, "step": "So apple, banana repeats. Circle it.", "w": "b33cbb2b"},

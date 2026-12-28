@@ -320,7 +320,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"], ["dot", 437.6, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["path", "M320 70L436 186L436 302L320 302", "g"]]}]}
  },
  "youdo-7": {
-  "asks": {"n": 5, "3": "The halves match. How far from the line is the other dot?"},
+  "asks": {"n": 4, "2": "The halves match. How far from the line is the other dot?"},
   "goal": "We decide: is the sentence true or false?",
   "steps": [
    "The dot is 2 squares from the line.",
@@ -477,7 +477,7 @@
    "Look at the top side. It goes 2 squares out on each side.",
    "Go down 3 squares from each end.",
    "Join the 2 ends at the bottom.",
-   "So the rectangle has 4 sides, and both sides match."
+   "So the rectangle has 4 sides, and both sides match. Now find another way."
   ],
   "why": "Each corner has a partner the same distance from the line.",
   "say": [

@@ -84,7 +84,7 @@
   "answer": "The pencil is lighter than the apple."
  },
  "wedo-3": {
-  "asks": {"n": 5, "3": "Which is fewer: 3 cubes or 5 cubes?"},
+  "asks": {"n": 4, "2": "Which is fewer: 3 cubes or 5 cubes?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "The apple balances 3 cubes.",
@@ -148,7 +148,7 @@
   "answer": "The pencil is lighter."
  },
  "youdo-4": {
-  "asks": {"n": 5, "3": "Which is fewer: 6 cubes or 2 cubes?"},
+  "asks": {"n": 4, "2": "Which is fewer: 6 cubes or 2 cubes?"},
   "goal": "We decide: which is lighter?",
   "steps": [
    "The bag balances 6 cubes.",
@@ -164,7 +164,7 @@
   "answer": "The cup is lighter."
  },
  "exit-1": {
-  "asks": {"n": 5, "3": "Which is more: 3 cubes or 5 cubes?"},
+  "asks": {"n": 4, "2": "Which is more: 3 cubes or 5 cubes?"},
   "goal": "We decide: which is heavier?",
   "steps": [
    "The apple balances 3 cubes.",

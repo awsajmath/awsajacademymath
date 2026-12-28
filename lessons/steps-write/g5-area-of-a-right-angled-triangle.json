@@ -601,7 +601,7 @@
    "The triangle is half of a rectangle.",
    "The rectangle is 2 × 6 = 12 squares.",
    "4 × 3 = 12, so draw sides 4 and 3 at the right angle.",
-   "So the area is 12 ÷ 2 = 6 squares."
+   "So the area is 12 ÷ 2 = 6 squares. Now find another way."
   ],
   "why": "2 equal right triangles make a rectangle.",
   "say": [

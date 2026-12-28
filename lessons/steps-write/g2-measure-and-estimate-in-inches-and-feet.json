@@ -273,7 +273,7 @@
   "keep": [0, 0, {"k": "gk", "p": [["ruler", 6, {"o": [0, 3, "3 inches"], "u": "in"}], ["eq", "Start at {b:0}.", 38]]}]
  },
  "wedo-2": {
-  "asks": {"n": 6, "3": "Is 7 meters too short or too long for a door?"},
+  "asks": {"n": 5, "2": "Is 7 meters too short or too long for a door?"},
   "goal": "We find: about how long is a classroom door?",
   "steps": [
    "7 cm is like a finger. Too short.",
@@ -291,7 +291,7 @@
   "answer": "A classroom door is about 7 feet long."
  },
  "youdo-2": {
-  "asks": {"n": 5, "2": "Which is shorter: a pencil or 1 foot?"},
+  "asks": {"n": 4, "1": "Which is shorter: a pencil or 1 foot?"},
   "goal": "We decide: inches or feet for a pencil?",
   "steps": [
    "1 inch is about 1 paper clip. 1 foot is a long ruler.",
@@ -307,7 +307,7 @@
   "answer": "Inches is the better unit for a pencil."
  },
  "youdo-4": {
-  "asks": {"n": 4, "1": "Can a teacher's desk be 4 inches long?"},
+  "asks": {"n": 3, "0": "Can a teacher's desk be 4 inches long?"},
   "goal": "We find: about how long is a teacher’s desk?",
   "steps": [
    "4 inches is about 4 paper clips. Too short.",
@@ -322,7 +322,7 @@
   "answer": "A teacher’s desk is about 4 feet long."
  },
  "youdo-5": {
-  "asks": {"n": 5, "2": "Is a pencil longer or shorter than 1 ruler?"},
+  "asks": {"n": 4, "1": "Is a pencil longer or shorter than 1 ruler?"},
   "goal": "We find: about how long is a pencil?",
   "steps": [
    "6 feet is 6 long rulers. That is taller than most people.",
@@ -338,7 +338,7 @@
   "answer": "A pencil is about 6 inches long."
  },
  "youdo-6": {
-  "asks": {"n": 5, "2": "Can a guitar be 3 meters long?"},
+  "asks": {"n": 4, "1": "Can a guitar be 3 meters long?"},
   "goal": "We find: about how long is a guitar?",
   "steps": [
    "3 cm and 3 inches fit in your hand. Too short.",

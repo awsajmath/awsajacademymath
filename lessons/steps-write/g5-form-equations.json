@@ -711,7 +711,7 @@
    "Draw a long bar. Write 25 for the whole.",
    "Cut it into x, x and 5.",
    "2 x parts are 2x.",
-   "So the equation is 2x + 5 = 25."
+   "So the equation is 2x + 5 = 25. Now find another way."
   ],
   "why": "The parts of the bar are equal to the whole.",
   "say": [

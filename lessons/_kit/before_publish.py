@@ -2,7 +2,7 @@
 """The last check before the site goes live (27 Dec 2026). Both publish workflows run it BEFORE they publish: when it stops, nothing is
 published and the site keeps its last good version. It says in plain words which page, which question and what is wrong.
 
-  python3 lessons/_kit/before_publish.py               all of it (about 3 minutes; the last part needs Playwright)
+  python3 lessons/_kit/before_publish.py               all of it (about 5 minutes; the last part needs Playwright)
   python3 lessons/_kit/before_publish.py --no-player   without the browser: run this before each merge
   python3 lessons/_kit/before_publish.py --only homework,copies     some parts: files, homework, copies, publish, player
 
@@ -38,7 +38,8 @@ def node(*a):
     code, out, err = run('node', os.path.join(B, 'player_check.js'), '--root', ROOT, *a)
     L = [x for x in out.split('\n') if x.startswith('STOPPED.')]
     print('\n'.join(x for x in out.split('\n') if x and not x.startswith('STOPPED.')))
-    return L if L or not code else broke('does the site open', out, err)
+    # nothing wrong counts only when the check came to its end: "files: ..." or "opened: ..." is its last line
+    return L if L or not code and re.search(r'^(?:files|opened): [1-9]', out, re.M) else broke('does the site open', out, err)
 
 
 def files(): return node('--files')
@@ -49,6 +50,7 @@ def homework():
     import homework_answers as HA
     L, n = HA.faults()
     print(f'homework: {n["all"]} answers looked at ({n["worked out"]} worked out), {len(L)} wrong')
+    if not n['all']: return broke('homework answers', '', 'no homework was found in lessons/papers')
     return ['STOPPED. ' + HA.message(f) + f'. Mend the key (and its steps), run python3 lessons/_kit/publish.py --write, {PUSH}' for f in L]
 
 
@@ -69,9 +71,11 @@ def copies():
     L = []; one = lambda s, n: ' '.join(re.sub(r'<[^>]+>', ' ', s).split())[:n]
     for where, k, copy, why, slide, text in list(csv.reader(open(t, encoding='utf-8-sig')))[1:]:
         test = copy == 'help'; f = FILE.get(copy, 'lessons/{0}/').format(where)
+        if k == 'page': L.append(f'STOPPED. Lesson {where}, {COPY.get(copy, copy)}: {one(why, 160)}. File: {f}. Mend it, {PUSH}'); continue
         L.append(f'STOPPED. {"Assessment" if test else "Lesson"} {where}, {k if test else label(where, k)}: {one(slide, 140)}. In {COPY.get(copy, copy)}: {one(why, 160)}.' + (f' It reads: "{one(text, 120)}".' if text else '')
                  + f' File: {f}. Mend it{"" if "not true" in why or copy in ("slide", "mastery", "reteach") else " so that it matches the slide"}{" and print its PDF again" if copy in ("sheet", "extra", "pdf") else ""}, run python3 lessons/_kit/check_copies.py, commit its copies.json too, {PUSH}')
-    return L
+    if L or not code and re.search(r'^copies: .* problems in [1-9]', out, re.M): return L
+    return broke('do the copies match', out, err)                    # it stopped half way, or read no lesson
 
 
 def publish():
@@ -84,12 +88,13 @@ def publish():
 
 def main(A):
     only = A[A.index('--only') + 1].split(',') if '--only' in A else [p for p in PARTS if not (p == 'player' and '--no-player' in A)]
+    if not only or set(only) - set(PARTS): sys.exit(f'there is no part {", ".join(sorted(set(only) - set(PARTS)))}: choose from {", ".join(PARTS)}')
     faults, git = [], 'GITHUB_ACTIONS' in os.environ
     for p in PARTS:
         if p not in only: continue
         t = time.time()
         try: L = globals()[p]()
-        except Exception as e:                                       # a check that breaks is a stop, never a pass
+        except (Exception, SystemExit) as e:                              # a check that breaks is a stop, never a pass
             import traceback; traceback.print_exc(); L = broke(p, '', f'{type(e).__name__}: {e}')
         print(f'{p}: {"OK" if not L else str(len(L)) + " to mend"} ({time.time() - t:.0f} seconds)', flush=True); faults += L
     print()

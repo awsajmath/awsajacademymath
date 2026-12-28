@@ -395,7 +395,7 @@
    "If the price is QR 7, the change is QR 3.",
    "If the price is QR 8, the change is QR 2.",
    "Pick a price between them: QR 7 and 50 dh.",
-   "So the change is QR 2 and 50 dh."
+   "So the change is QR 2 and 50 dh. Now find another way."
   ],
   "why": "The price and the change make QR 10.",
   "say": [

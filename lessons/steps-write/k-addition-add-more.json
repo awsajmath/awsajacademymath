@@ -428,7 +428,7 @@
    "Start on 5.",
    "Jump: 6, 7, 8, 9.",
    "That is 4 jumps.",
-   "So 5 + 4 = 9."
+   "So 5 + 4 = 9. Now find another way."
   ],
   "why": "Each jump adds 1 more.",
   "say": [

@@ -22,7 +22,7 @@
    "Try add 5.",
    "4, 9, 14, 19, 24.",
    "24 is in the pattern.",
-   "So add 5 works."
+   "So add 5 works. Now find another way."
   ],
   "why": "From 4 to 24 is 20, and jumps of 5 fit in 20.",
   "say": [

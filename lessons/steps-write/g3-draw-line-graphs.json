@@ -162,7 +162,7 @@
   "keep": [-1, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 1s", ["b) 2s", "now"], "c) 10s", "d) 100s"]], ["nl", 0, 12, 2, {"m": {"2": "r", "6": "r", "8": "r", "12": "r"}}]]}]
  },
  "wedo-3": {
-  "asks": {"n": 5, "3": "Did the distance change from hour 3 to hour 4?"},
+  "asks": {"n": 4, "2": "Did the distance change from hour 3 to hour 4?"},
   "goal": "We find: what the cyclist did from hour 3 to hour 4.",
   "steps": [
    "At hour 3 the distance is 30 km.",

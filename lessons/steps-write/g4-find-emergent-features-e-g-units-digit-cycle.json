@@ -722,7 +722,7 @@
    "The first units digit is 5, so start at 5.",
    "The next units digit is 0. 5 + 5 = 10.",
    "5, 10, 15, 20: the units go 5, 0, 5, 0.",
-   "So start at 5 and add 5 works."
+   "So start at 5 and add 5 works. Now find another way."
   ],
   "why": "The number we add must have the units digit 5.",
   "say": [

@@ -1230,7 +1230,7 @@
   "youdo-7": {"k": 2, "ask": "Which number is between 5 and 9?", "n": 4, "step": "7 is taller than 5 and shorter than 9.", "w": "c453f19a"},
   "exit-1": {"k": 2, "ask": "Which is greater: 5 or 8?", "n": 4, "step": "8 is greater than 5.", "w": "70a71f3c"},
   "youdo-8": {"k": 2, "ask": "Which number is between 8 and 11?", "n": 4, "step": "9 is longer than 8 and shorter than 11.", "w": "080d15e5"},
-  "youdo-10": {"k": 2, "ask": "Which number is the other end near?", "n": 4, "step": "The other end is near 4.", "w": "b7e0831d"},
+  "youdo-10": {"k": 2, "ask": "Which number is the other end near?", "n": 4, "step": "The other end is near 4.", "w": "dc200e74"},
   "wedo-2": {"k": 2, "ask": "How many jumps is it from 3 to 8?", "n": 4, "step": "Count the jumps: 1, 2, 3, 4, 5.", "w": "45650a83"},
   "wedo-3": {"k": 1, "ask": "Where does the line stop?", "n": 3, "step": "Find 7. Stop there.", "w": "b8b63623"}
  },
@@ -1434,7 +1434,7 @@
   "youdo-2": {"k": 3, "ask": "Which month comes next after March?", "n": 4, "step": "So the month after March is April. Circle April.", "w": "a3c66f24"},
   "youdo-3": {"k": 3, "ask": "Which month is between May and July?", "n": 4, "step": "So the missing month is June. Circle June.", "w": "e8ee2afe"},
   "youdo-10": {"k": 2, "ask": "Which month comes after April?", "n": 4, "step": "May comes after April.", "w": "c5eab7f8"},
-  "youdo-1": {"k": 2, "ask": "Step back 1 from October. Which month?", "n": 5, "step": "Step back 1 from October. It is September.", "w": "9f01c6ad"},
+  "youdo-1": {"k": 1, "ask": "Step back 1 from October. Which month?", "n": 4, "step": "Step back 1 from October. It is September.", "w": "9f01c6ad"},
   "youdo-6": {"k": 2, "ask": "Which numbers are under April 3?", "n": 4, "step": "Keep going down: 10, 17, 24.", "w": "54faabf9"},
   "youdo-7": {"k": 2, "ask": "Which day is above the 3?", "n": 4, "step": "The top of the column says Tue.", "w": "b6362971"},
   "exit-1": {"k": 3, "ask": "Which month is between October and December?", "n": 4, "step": "So the missing month is November. Circle November.", "w": "342d2e5c"},
@@ -1591,7 +1591,8 @@
   "wedo-4": {"k": 2, "ask": "How many ones are in 50?", "n": 4, "step": "There are no cubes. The other part is 0.", "w": "7e8f2d7f"},
   "youdo-9": {"k": 1, "ask": "How many tens are in 34?", "n": 4, "step": "34 has 3 tens. That is 30.", "w": "c08d4a6f"},
   "youdo-3": {"k": 3, "ask": "What number do the blocks make?", "n": 4, "step": "So there is 1 ten and 4 ones: 14.", "w": "eceef08c"},
-  "youdo-8": {"k": 2, "ask": "How many ones are in 40?", "n": 4, "step": "There are no cubes. The other part is 0.", "w": "212904cf"}
+  "youdo-8": {"k": 2, "ask": "How many ones are in 40?", "n": 4, "step": "There are no cubes. The other part is 0.", "w": "212904cf"},
+  "exit-0": {"k": 3, "ask": "What number is in each part?", "n": 4, "step": "So the parts are 30 and 7: 3 tens and 7 ones.", "w": "49423a53"}
  },
  "k-patterns-with-2d-and-3d-shapes": {
   "warm-0": {"k": 1, "ask": "What numbers do we say?", "n": 3, "step": "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.", "w": "7e9fba06"},
@@ -2095,7 +2096,7 @@
   "youdo-1": {"k": 1, "ask": "Which number has the short hand gone past?", "n": 3, "step": "The short hand is halfway between 10 and 11. It has gone past 10.", "w": "eae8c8c6"},
   "youdo-2": {"k": 2, "ask": "Can it be 6 o’clock? Why?", "n": 5, "step": "6 o’clock: no. The long hand is not on 12.", "w": "f6b77584"},
   "youdo-3": {"k": 2, "ask": "Where do both hands point?", "n": 3, "step": "So draw both hands: the long hand points to 6, and the short hand is halfway between 5 and 6.", "w": "50527bd9"},
-  "youdo-9": {"k": 2, "ask": "Where does the hour hand go?", "n": 4, "step": "Draw the hour hand halfway between 3 and 4.", "w": "f324e7f8"},
+  "youdo-9": {"k": 2, "ask": "Where does the hour hand go?", "n": 4, "step": "Draw the hour hand halfway between 3 and 4.", "w": "65f34d1b"},
   "exit-0": {"k": 1, "ask": "Which number has the short hand gone past?", "n": 3, "step": "The short hand is halfway between 8 and 9. It has gone past 8.", "w": "65bbd679"},
   "youdo-4": {"k": 2, "ask": "Half past 8: where is the short hand?", "n": 4, "step": "At half past 8, the short hand is between 8 and 9.", "w": "bb89af5d"},
   "youdo-5": {"k": 3, "ask": "Which number is half way around from 12?", "n": 6, "step": "6: yes. It is half way around.", "w": "4eec6080"},
@@ -2119,7 +2120,7 @@
   "youdo-0": {"k": 1, "ask": "Which number tells the hour?", "n": 3, "step": "The short hand points to 2. That is the hour.", "w": "efded92d"},
   "youdo-1": {"k": 1, "ask": "Which number does the short hand point to?", "n": 3, "step": "The short hand points to 6. That is the hour.", "w": "e9b4bb21"},
   "youdo-3": {"k": 2, "ask": "Where do both hands point?", "n": 3, "step": "So draw both hands: the long hand points to 12, and the short hand points to 1.", "w": "53128267"},
-  "youdo-9": {"k": 2, "ask": "Where does the hour hand go?", "n": 4, "step": "Draw the hour hand to 9.", "w": "631193df"},
+  "youdo-9": {"k": 2, "ask": "Where does the hour hand go?", "n": 4, "step": "Draw the hour hand to 9.", "w": "01818b3b"},
   "youdo-2": {"k": 1, "ask": "Which number does the short hand point to?", "n": 5, "step": "The short hand points to 11. That is the hour.", "w": "ccfd1764"},
   "youdo-5": {"k": 2, "ask": "When do we eat lunch?", "n": 4, "step": "We eat lunch in the middle of the day.", "w": "8b3d79bc"},
   "youdo-6": {"k": 1, "ask": "Where can the hour hand point?", "n": 4, "step": "The hour hand can point to any number.", "w": "63569ea5"},
@@ -2291,7 +2292,8 @@
   "youdo-6": {"k": 3, "ask": "How many dots did you draw?", "n": 4, "step": "So draw 2 counters in the next frame. 12 has 1 ten and 2 ones.", "w": "c9a99c1e"},
   "youdo-7": {"k": 1, "ask": "How many beads come after the ten?", "n": 3, "step": "Count on the ones. 11. 1 one.", "w": "b1368fee"},
   "youdo-8": {"k": 2, "ask": "Can we use 4 more? Why?", "n": 4, "step": "3 more is 13. 4 more is 14. Stop.", "w": "cf156219"},
-  "youdo-10": {"k": 1, "ask": "Is 102 too big? Why?", "n": 4, "step": "102 is 1 hundred and 2 ones. It is too big.", "w": "c6d54651"}
+  "youdo-10": {"k": 1, "ask": "Is 102 too big? Why?", "n": 4, "step": "102 is 1 hundred and 2 ones. It is too big.", "w": "c6d54651"},
+  "youdo-9": {"k": 2, "ask": "Does C show 13?", "n": 4, "step": "C: 10 and 2 is 12. No.", "w": "774c705f"}
  },
  "k-understand-14-15-and-16": {
   "warm-0": {"k": 2, "ask": "What numbers come after 6?", "n": 4, "step": "Keep going: 7, 8, 9.", "w": "30802854"},
@@ -2367,7 +2369,7 @@
   "youdo-2": {"k": 2, "ask": "Count in 1s. Where do you stop?", "n": 3, "step": "So 1, 2, 3. The total is 3.", "w": "7b5f4f0f"},
   "youdo-4": {"k": 2, "ask": "How much are 3 fives?", "n": 4, "step": "Count in 5s: 5, 10, 15.", "w": "8baf3361"},
   "youdo-5": {"k": 3, "ask": "How many dots did you count?", "n": 4, "step": "So the counter has 5 dots. Circle the 5 dh coin.", "w": "02324bfe"},
-  "youdo-6": {"k": 1, "ask": "How many 5s make 10?", "n": 4, "step": "Count in 5s: 5, 10.", "w": "e8019eec"},
+  "youdo-6": {"k": 1, "ask": "How many 5s make 10?", "n": 4, "step": "Count in 5s: 5, 10.", "w": "15ef7d45"},
   "youdo-7": {"k": 1, "ask": "How much is set B worth?", "n": 3, "step": "B: each counter is worth 2. Count in 2s: 2, 4, 6.", "w": "3d6c47b5"},
   "exit-1": {"k": 1, "ask": "What do the dots tell us?", "n": 4, "step": "The number of dots is the value.", "w": "10f7cc34"},
   "youdo-8": {"k": 1, "ask": "How much is each counter worth?", "n": 4, "step": "Each counter is worth 2.", "w": "24241954"}
@@ -2404,7 +2406,7 @@
   "youdo-3": {"k": 2, "ask": "Does adding 0 change the whole?", "n": 4, "step": "The whole stays the same.", "w": "ec944460"},
   "youdo-4": {"k": 1, "ask": "What whole do 2 and 5 make?", "n": 4, "step": "Count them all. The whole is 7.", "w": "0ffeb473"},
   "exit-1": {"k": 2, "ask": "How many more from 2 to 9?", "n": 4, "step": "Count on from 2 to 9: 3, 4, 5, 6, 7, 8, 9. That is 7.", "w": "3c3d8fbe"},
-  "youdo-7": {"k": 2, "ask": "Is 3 more or less than 5?", "n": 4, "step": "3 is less than 5.", "w": "1822826b"},
+  "youdo-7": {"k": 2, "ask": "Is 3 more or less than 5?", "n": 4, "step": "3 is less than 5.", "w": "d0d30254"},
   "wedo-2": {"k": 1, "ask": "How many are red and how many are yellow?", "n": 4, "step": "Count: 1 red and 3 yellow.", "w": "ec1dcfda"},
   "youdo-5": {"k": 1, "ask": "How many are red and how many are yellow?", "n": 4, "step": "Count: 1 red and 5 yellow.", "w": "5fa1bbda"}
  }

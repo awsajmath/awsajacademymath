@@ -325,7 +325,7 @@
    "Draw a rectangle with 8 squares: 4 by 2.",
    "Add 2 squares on one side.",
    "Count all the squares: 8 + 2 = 10.",
-   "So the shape has an area of 10 cm² and is not a rectangle."
+   "So the shape has an area of 10 cm² and is not a rectangle. Now find another way."
   ],
   "why": "Area counts the squares inside, not the shape.",
   "say": [

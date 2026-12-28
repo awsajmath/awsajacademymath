@@ -899,7 +899,7 @@ def notes_html(Q, n, its):
                 + f'. Give it on the last day of the week. About {round(len(its) * 1.5)} minutes. No timer, no calculator.</p>')
     lead += ('<ul class="rules"><li>Read every question aloud (the read-aloud line below). Point to the picture; do not read out numbers '
              'that are only in the picture. The student may point, say or write the answer.</li>'
-             '<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. <b>Levels:</b> <b>Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li></ul>')
+             '<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. <b>Levels:</b> <b>At Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li></ul>')
     title = (f'Week {n} quiz · {H.escape(strand_label(Q["strand"], g))} pathway · {gname(g)} step · Key' if Q['kind'] == 'path'
              else f'{qname(Q, n)} · {gname(g)} · {PNAME[Q["tr"]]} · Key')
     return (f'<style>{NX_CSS}</style><h1>{title}<small>answers, accepted forms, CCSS, source lessons, read-aloud</small></h1>'

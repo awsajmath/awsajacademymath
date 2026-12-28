@@ -507,7 +507,7 @@
    "Start below 0: −3.",
    "Count on in 1s: −2, −1, 0, 1.",
    "0 is not first and not last.",
-   "So the count is −3, −2, −1, 0, 1."
+   "So the count is −3, −2, −1, 0, 1. Now find another way."
   ],
   "why": "Counting on moves right, through 0.",
   "say": [

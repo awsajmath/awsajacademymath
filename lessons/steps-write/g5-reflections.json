@@ -560,7 +560,7 @@
    "The 2 points are 8 squares apart.",
    "The y-axis is in the middle. Each point is 4 squares from it.",
    "Pick (4, 2). Only x changes sign.",
-   "So (4, 2) goes to (−4, 2)."
+   "So (4, 2) goes to (−4, 2). Now find another way."
   ],
   "why": "The 2 points are the same distance from the y-axis.",
   "say": [

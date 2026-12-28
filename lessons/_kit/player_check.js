@@ -12,7 +12,7 @@ const A = process.argv.slice(2), at = A.indexOf('--root'), ROOT = path.resolve(a
 const SOURCE = fs.existsSync(path.join(ROOT, 'lessons', 'steps-write'));      // the repo itself, not the packed copy
 const FILES = A.includes('--files'), names = A.filter(a => !a.startsWith('--')), LESSONS = path.join(ROOT, 'lessons');
 const read = f => fs.readFileSync(f, 'utf8'), rel = f => path.relative(ROOT, f).split(path.sep).join('/');
-const faults = [], stop = (where, what, mend) => { const m = `STOPPED. ${where}: ${what}. ${mend}`; if (!faults.includes(m)) { faults.push(m); console.log(m); } };
+const faults = [], stop = (where, what, mend) => { const m = `STOPPED. ${where}: ${what}. ${mend}`.replace(/\s+/g, ' '); if (!faults.includes(m)) { faults.push(m); console.log(m); } };
 const PUSH = 'Then push again. The site still shows the last good version.';
 const isLesson = d => /^(?:pk|k|g[1-5])-/.test(d) && fs.existsSync(path.join(LESSONS, d, 'index.html'));
 const lessons = fs.existsSync(LESSONS) ? fs.readdirSync(LESSONS).filter(isLesson).sort() : [];
@@ -23,7 +23,7 @@ function parse(src, name, shift) {
   try { new vm.Script(src, { filename: name, lineOffset: shift || 0 }); return ''; }
   catch (e) {
     if (/import|export|await/.test(e.message)) {                      // a module: node reads it as a file
-      const f = path.join(require('os').tmpdir(), 'awsaj-parse.mjs'); fs.writeFileSync(f, src); const r = spawnSync(process.execPath, ['--check', f], { encoding: 'utf8' }); if (!r.status) return '';
+      const f = path.join(require('os').tmpdir(), `awsaj-parse-${process.pid}.mjs`); fs.writeFileSync(f, src); const r = spawnSync(process.execPath, ['--check', f], { encoding: 'utf8' }); fs.unlinkSync(f); if (!r.status) return '';
     }
     const n = (String(e.stack).match(new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ':(\\d+)')) || [])[1];
     return `${e.message}${n ? ' (line ' + n + ')' : ''}`;
@@ -31,6 +31,14 @@ function parse(src, name, shift) {
 }
 const walk = (d, out = []) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { if (/^[._]|^node_modules$/.test(e.name)) continue; const f = path.join(d, e.name); if (fs.statSync(f).isDirectory()) walk(f, out); else out.push(f); } return out; };
 const missing = {};
+// the data that compress_lessons.py packed into a page or a mastery.js of the live copy: "" when all of it opens, else what is wrong
+function awz(t, count) {
+  for (const m of t.matchAll(/__awzw?\("([^"]*)"\)/g)) {
+    count.packed++;
+    try { const b = Buffer.from(m[1], 'base64'), r = zlib.inflateRawSync(b.subarray(4)); if (r.length !== b.readUInt32LE(0)) throw new Error('its length is wrong'); JSON.parse(r.toString('utf8')); } catch (e) { return e.message; }
+  }
+  return '';
+}
 const there = {}, exists = f => (there[f] === undefined ? (there[f] = fs.existsSync(f)) : there[f]);
 
 function checkFiles() {
@@ -39,7 +47,11 @@ function checkFiles() {
     .filter(d => fs.existsSync(d)).flatMap(d => walk(d)).filter(f => f.endsWith('.js') && !/_test\.js$|[\\/]test[\\/]/.test(f));
   if (exists(path.join(ROOT, 'sw.js'))) js.push(path.join(ROOT, 'sw.js'));
   lessons.forEach(s => { const f = path.join(LESSONS, s, 'mastery.js'); if (exists(f)) js.push(f); });
-  for (const f of js) { count.scripts++; const e = parse(read(f), rel(f)); if (e) stop(`The script ${rel(f)} is broken, so pages that use it do not open`, e, 'Mend that line. ' + PUSH); }
+  for (const f of js) {
+    count.scripts++; const t = read(f), e = parse(t, rel(f)), z = e || SOURCE || !/mastery\.js$/.test(f) ? '' : awz(t, count);
+    if (e) stop(`The script ${rel(f)} is broken, so pages that use it do not open`, e, 'Mend that line. ' + PUSH);
+    if (z) stop(`The script ${rel(f)}`, `its packed data can not be opened: ${z}`, 'Look at lessons/_kit/compress_lessons.py. ' + PUSH);
+  }
   // files that the player's own scripts ask for by name
   for (const f of js.filter(f => /[\\/]player[\\/][^\\/]+\.js$/.test(f))) for (const m of read(f).matchAll(/(?:PLAYER_DIR|\bDIR|\bPLAYER) ?\+ ?'((?:\.\.\/)?[\w./-]+\.(?:js|css))(?:\?[^']*)?'/g)) {
     const t = path.join(path.dirname(f), m[1]), u = path.join(LESSONS, 'player', m[1]);
@@ -65,6 +77,7 @@ function checkFiles() {
         count.packed++; try { JSON.parse(zlib.gunzipSync(Buffer.from(m[2].trim(), 'base64')).toString('utf8')); } catch (e) { stop(`The page ${page}`, `its packed data (${id || 'data'}) can not be opened: ${e.message}`, 'Pack it again. ' + PUSH); }
       } else if (/json/.test(type)) { try { JSON.parse(m[2]); } catch (e) { stop(`The page ${page}`, `its data (${id}) can not be read: ${e.message}`, 'Mend it. ' + PUSH); } }
     }
+    const z = lesson && !SOURCE ? awz(t, count) : ''; if (z) stop(`The lesson ${page}`, `its packed data can not be opened: ${z}`, 'Look at lessons/_kit/compress_lessons.py. ' + PUSH);
     if (lesson && SOURCE && (!sections || !data)) stop(`The lesson ${page}`, !sections ? 'it has no slides' : 'its data is missing', 'Take the last good copy of the file (git log). ' + PUSH);
   }
   for (const [f, P] of Object.entries(missing)) stop(P.length > 1 ? `${P.length} pages (for example ${P[0]})` : `The page ${P[0]}`, `${P.length > 1 ? 'they need' : 'it needs'} the file ${f}, which is not there`, 'Put the file back (or commit it). ' + PUSH);
@@ -74,8 +87,9 @@ function checkFiles() {
     try { if (b.toString('latin1', 0, 4) !== 'AWZ1') throw new Error('it is not a packed file'); const r = zlib.inflateRawSync(b.subarray(8)); if (r.length !== b.readUInt32LE(4)) throw new Error('its length is wrong'); JSON.parse(r.toString('utf8')); }
     catch (e) { stop(`The packed file lessons/bundles/${f} can not be opened`, e.message, 'Run python3 lessons/_kit/publish.py --write and commit lessons/bundles. ' + PUSH); }
   }
-  // the lists that the home page reads
-  for (const f of [path.join(ROOT, 'home'), path.join(LESSONS, 'player'), path.join(LESSONS, 'intervention'), path.join(LESSONS, 'exit-corrections')].filter(d => fs.existsSync(d)).flatMap(d => fs.readdirSync(d).filter(x => x.endsWith('.json')).map(x => path.join(d, x))))
+  // the lists that the home page reads, and the papers, Steps and test help that go into the packed files
+  const papers = path.join(LESSONS, 'papers');
+  for (const f of [path.join(ROOT, 'home'), ...['player', 'intervention', 'exit-corrections', 'steps-write', 'guide3', 'player/res', 'player/paper_matches', 'tests/help'].map(d => path.join(LESSONS, d)), ...(fs.existsSync(papers) ? fs.readdirSync(papers).map(d => path.join(papers, d)) : [])].filter(d => fs.existsSync(d) && fs.statSync(d).isDirectory()).flatMap(d => fs.readdirSync(d).filter(x => x.endsWith('.json')).map(x => path.join(d, x))))
     try { JSON.parse(read(f)); } catch (e) { stop(`The list ${rel(f)} can not be read`, e.message, 'Mend it. ' + PUSH); }
   console.log(`files: ${count.scripts} scripts, ${count.pages} pages and ${count.packed} packed files read, ${faults.length} broken`);
 }
@@ -111,9 +125,16 @@ async function lookAt(sections) {
   return bad;
 }
 
+// a page that hangs (a script that never ends) must be a fault, not a check that waits for ever
+const inTime = (s, job) => { let t; return Promise.race([job, new Promise((_, no) => { t = setTimeout(() => no(new Error(`it hangs: nothing for ${s} seconds`)), s * 1000); })]).finally(() => clearTimeout(t)); };
+
+// has the lesson a homework in its packed file? (a packed file that does not open is named by --files)
+const homework = s => { try { return /papers\/homework-core/.test(zlib.inflateRawSync(fs.readFileSync(path.join(LESSONS, 'bundles', s + '.z')).subarray(8)).toString('utf8')); } catch (e) { return false; } };
+
 async function checkBrowser() {
   let chromium; try { ({ chromium } = require('playwright')); } catch (e) { console.log('STOPPED. The lessons could not be opened to check them: the browser is not installed. Run the publish again (Actions, "Re-run all jobs"). The site still shows the last good version.'); process.exit(1); }
-  const srv = await serve(), b = await chromium.launch(), site = `http://127.0.0.1:${srv.port}/`, t0 = Date.now(), L = names.length ? names : some(), jobs = [];
+  let b; try { b = await chromium.launch(); } catch (e) { return stop('The lessons could not be opened to check them', 'the browser does not start: ' + String(e.message || e).replace(/[╔╗╚╝═║]/g, ' ').trim().slice(0, 200), 'Run the publish again (Actions, "Re-run all jobs"). The site still shows the last good version.'); }
+  const srv = await serve(), site = `http://127.0.0.1:${srv.port}/`, t0 = Date.now(), L = names.length ? names : some(), jobs = [];
   const mend = f => `Open it on your computer to see it${f ? '' : ' (node lessons/_kit/player_check.js opens it too)'}, and mend what your change did. ` + PUSH;
   // one page: errors in its scripts and missing files are faults; then test() says what else is wrong. A fault counts when it is there twice.
   const open = (what, url, ready, test, arg) => jobs.push(async () => {
@@ -126,24 +147,29 @@ async function checkBrowser() {
       p.on('response', r => { const u = r.url(); if (r.status() === 404 && u.startsWith(site) && /\.(?:js|css|z)(?:\?|$)/.test(u)) bad.push('the file ' + u.slice(site.length).split('?')[0] + ' is not there'); });
       try {
         await p.route(/^https?:\/\/(?!127\.0\.0\.1|localhost)/, r => r.abort());
-        await p.goto(site + url, { waitUntil: 'load' });
-        const ok = await p.waitForFunction(ready, null, { timeout: go ? 40000 : 20000 }).then(() => 1, () => 0);
-        if (!ok) bad.unshift('it does not open: it stays empty or never gets ready'); else { await p.waitForTimeout(300); bad.push(...await p.evaluate(test, arg)); }
+        await inTime(90, (async () => {
+          await p.goto(site + url, { waitUntil: 'load' });
+          const ok = await p.waitForFunction(ready, null, { timeout: go ? 40000 : 20000 }).then(() => 1, () => 0);
+          if (!ok) bad.unshift('it does not open: it stays empty or never gets ready'); else { await p.waitForTimeout(300); bad.push(...await p.evaluate(test, arg)); }
+        })());
       } catch (e) { bad.push('it does not open: ' + String(e).split('\n')[0].slice(0, 160)); }
-      await x.close(); if (!bad.length) break;
+      await inTime(20, x.close()).catch(() => 0); if (!bad.length) break;
     }
     [...new Set(bad)].slice(0, 4).forEach(w => stop(what, w, mend(what.startsWith('The home'))));
   });
   for (const s of L) {
     const t = read(path.join(LESSONS, s, 'index.html')), n = (t.match(/<section\b[^>]*data-sec=/g) || []).length;
-    const title = (/<title>([^<]*)/.exec(t) || [])[1] || s, hw = fs.existsSync(path.join(LESSONS, 'bundles', s + '.z')) && /papers\/homework-core/.test(zlib.inflateRawSync(fs.readFileSync(path.join(LESSONS, 'bundles', s + '.z')).subarray(8)).toString('utf8'));
+    const title = (/<title>([^<]*)/.exec(t) || [])[1] || s, hw = homework(s);
     open(`The lesson "${title}" (lessons/${s}/)`, `lessons/${s}/index.html`, () => window.AwsajPlayer && AwsajPlayer.slides && AwsajPlayer.slides.length && AwsajPlayer.nav && AwsajPlayer.answer && window.AwsajMagic && document.readyState === 'complete',
       `(${lookAt})(${n})`.replace('window.__wantsHomework', String(hw)));
   }
   if (!names.length) {
     const s = lessons.find(x => /^g3-/.test(x) && fs.existsSync(path.join(LESSONS, x, 'sheet.html')));
-    open('The home page (index.html)', 'index.html', () => document.readyState === 'complete' && document.querySelectorAll('a[href*="lessons/"]').length > 5, () => []);
-    open('The home page (index.html)', 'index.html', () => document.readyState === 'complete' && document.body.innerText.trim().length > 200, () => []);
+    open('The home page (index.html)', 'index.html', () => document.readyState === 'complete' && document.querySelectorAll('button[data-tile]').length > 6, async () => {
+      const wait = f => new Promise(ok => { let n = 0; const t = setInterval(() => { if (f() || ++n > 100) { clearInterval(t); ok(f()); } }, 50); });
+      document.querySelector('button[data-tile="G3"]').click();
+      return await wait(() => /Grade 3/.test((document.querySelector('h1') || {}).textContent) && document.querySelectorAll('a[href*="lessons/g3-"]').length > 5) ? [] : ['Grade 3 does not open: it shows no lessons'];
+    });
     open(`The student sheet of ${s} (lessons/${s}/sheet.html)`, `lessons/${s}/sheet.html`, () => document.readyState === 'complete', () => (document.querySelectorAll('[data-q]').length ? [] : ['it shows no problems']));
     const h = ['lessons/papers/' + s + '/homework-core.json'];
     h.forEach(f => open(`The homework of ${s} (${f})`, 'lessons/paper/index.html?src=' + f, () => document.readyState === 'complete' && (document.querySelector('.pp-fail') || document.querySelectorAll('.badge, .pp-no, .pp-pr').length > 3), () => (document.querySelector('.pp-fail') ? ['it says "' + document.querySelector('.pp-fail').innerText.replace(/\s+/g, ' ').slice(0, 120) + '"'] : [])));
@@ -153,4 +179,10 @@ async function checkBrowser() {
   console.log(`opened: ${L.length} lessons${names.length ? '' : ', the home page, a sheet and a homework'} in ${Math.round((Date.now() - t0) / 1000)} seconds, ${faults.length} faults`);
 }
 
-(async () => { if (FILES) checkFiles(); else await checkBrowser(); process.exit(faults.length ? 1 : 0); })().catch(e => { console.error(e); process.exit(1); });
+(async () => {
+  const grades = new Set(lessons.map(s => s.split('-')[0]));                 // a folder without lessons is not "nothing wrong"
+  for (const s of names) if (!lessons.includes(s)) stop(`The lesson ${s}`, 'there is no lesson with this name', 'Look at the name.');
+  if (grades.size < 7) stop('The lessons', `only ${grades.size} of the 7 grades have lessons in ${path.join(ROOT, 'lessons')}`, 'Put the folders back (or commit them). ' + PUSH);
+  if (faults.length) return process.exit(1);
+  if (FILES) checkFiles(); else await checkBrowser(); process.exit(faults.length ? 1 : 0);
+})().catch(e => { console.error(e); stop('The check "does the site open" could not finish', String(e.message || e).slice(0, 200), 'Look at the log above and mend it. ' + PUSH); process.exit(1); });

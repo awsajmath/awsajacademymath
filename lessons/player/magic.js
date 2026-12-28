@@ -1782,7 +1782,10 @@
     if (T.length > 1 || !SP.pics(c).length) T = T.filter(s => ask(s) === q || ask(s).includes(q) || q.includes(ask(s)));
     if (T.length !== 1) return false;
     const s = T[0], key = slideKey(s), d = SHOWN[key]; let did = false;
-    if (d && slotsIn(s).length === slotsIn(c).length && (!d.at || shapesIn(s).length === shapesIn(c).length)) { putList(c, d); did = !!c.querySelector('[data-mg-on], .mg-pick'); }
+    // the slide is out of sight now, so its spaces cannot be counted: the pictures are the same, so the row's own count tells. The
+    // slide's extra pictures (aw-more, last in the list) are not in the row
+    const v = d && (Array.isArray(d) ? d : d.v || []), n = slotsIn(c).length, m = shapesIn(c).length, more = s.querySelector('aw-more') && !c.querySelector('aw-more');
+    if (v && (n === v.length || (more && n < v.length)) && (!d.at || more || m === shapesIn(s).length)) { putList(c, { ...(Array.isArray(d) ? {} : d), v: v.slice(0, n), at: Object.fromEntries(Object.entries(d.at || {}).filter(([i]) => +i < m)) }); did = !!c.querySelector('[data-mg-on], .mg-pick'); }
     if (SP.drawAs(c, s, key)) { c.setAttribute('data-mg-red', '1'); c.setAttribute('data-mg-rev', '1'); did = true; }
     return did;
   }

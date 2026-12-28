@@ -194,6 +194,7 @@
   "fill": ["1/4", "1", "4"]
  },
  "ido-2": {
+  "asks": {"n": 5, "3": "We take 3 wholes. What is left?"},
   "goal": "We find: 2 ways to break apart 4 2/5.",
   "steps": [
    "4 2/5 is 4 wholes and 2 fifths.",

@@ -18,7 +18,7 @@ sys.path.insert(0, HERE)
 AT = '<div class="nxa">'
 CSS = ('.nxa table { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 2mm; } '
        '.nxa th { background: #2e7d4f; color: #fff; font: 700 8.5pt Lexend, sans-serif; text-align: left; padding: 1.2mm 1.5mm; } '
-       '.nxa td { border-bottom: 0.8px solid #c9d3de; padding: 1.2mm 1.5mm; vertical-align: top; } .nxa tr { break-inside: avoid; } '
+       '.nxa tr:first-child { break-after: avoid; } .nxa td { border-bottom: 0.8px solid #c9d3de; padding: 1.2mm 1.5mm; vertical-align: top; } .nxa tr { break-inside: avoid; } '
        '.nxa h2 { font: 700 11pt Lexend, sans-serif; color: #2e7d4f; margin: 4mm 0 0; break-after: avoid; } '
        '.nxa p { margin: 1mm 0 0; break-after: avoid; } .nxa p.end { margin-top: 2mm; break-after: auto; break-before: avoid; }')
 SOFT = 'These are suggestions, not requirements. Use what fits your class.'
@@ -67,7 +67,7 @@ def strand(sid):
                  ('More than 2 grades below, and <b>can</b> access grade level work', 'Stay on the grade level pathway with the supports.'),
                  ('More than 2 grades below, and <b>cannot</b> access grade level work', 'Use the Intervention pathway. Begin at the lesson below.')):
         b += f'<tr><td>{a}</td><td>{c}</td></tr>'
-    b += '</table><table class="nx"><tr><th style="width:34mm">Start at</th><th>First lesson on the Intervention pathway</th></tr>'
+    b += '</table><table class="nx" style="break-inside: avoid"><tr><th style="width:34mm">Start at</th><th>First lesson on the Intervention pathway</th></tr>'
     for g, name in (('PK', 'PK4'), ('K', 'Kindergarten'), *((f'G{i}', f'Grade {i}') for i in range(1, 6))):
         l = first.get(g)
         to = f'<a href="../../../{l[0]}">{H.escape(l[1])}</a>' if l else f'No Intervention lessons at {name}. Use the {name} lessons.'

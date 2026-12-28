@@ -449,7 +449,7 @@
    "Put ( ) around 8 − 2.",
    "8 − 2 = 6.",
    "3 × 6 = 18, then 18 + 4 = 22.",
-   "So 3 × (8 − 2) + 4 = 22."
+   "So 3 × (8 − 2) + 4 = 22. Now find another way."
   ],
   "why": "The ( ) change what we do first.",
   "say": [

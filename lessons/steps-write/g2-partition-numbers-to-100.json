@@ -478,7 +478,7 @@
    "Pick some tens: 30.",
    "15 is 10 and 5.",
    "30 + 10 = 40, and 40 + 5 = 45.",
-   "So 45 = 30 + 15."
+   "So 45 = 30 + 15. Now find another way."
   ],
   "why": "15 has 1 ten hiding in it.",
   "say": [

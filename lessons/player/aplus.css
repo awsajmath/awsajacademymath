@@ -691,6 +691,7 @@ html.aplus.ap-tw .wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card .dm-t{font-size:
 html.aplus.ap-tw .wyt.wy-dmon .wy-dm .dm-card{padding-top:8px;padding-bottom:8px}
 html.aplus.ap-tw .wyt.wy-dmon .wy-dm :is(.dm-back,.dm-next,.dm-play,.dm-allb){height:48px;min-height:48px;white-space:nowrap}
 html.aplus.ap-tw .wyt.wy-dmon .wy-dm .dm-next{flex:1 1 auto;padding:0 8px;justify-content:center}
+@media (max-width:1500px){html.aplus.ap-tw .wyt.wy-dmon .wy-dm .dm-next :is(svg,.ic){display:none}}      /* a laptop: the words need the room */
 html.aplus.ap-tw .wyt.wy-dmon .wy-dm > :is(.dm-play,.dm-allb){width:auto;padding:0 10px;font-size:14px}
 html.aplus.ap-tw .wyt.wy-dmon .tr-pad:not(.tr-pick) button{min-height:44px}
 }

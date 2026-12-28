@@ -577,7 +577,7 @@
    "A is at (1, 1).",
    "Go 4 right: 1 + 4 = 5.",
    "Go 2 up: 1 + 2 = 3.",
-   "So A is at (5, 3)."
+   "So A is at (5, 3). Now find another way."
   ],
   "why": "Every vertex moves the same distance the same way.",
   "say": [

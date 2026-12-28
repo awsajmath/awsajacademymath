@@ -429,7 +429,7 @@
    "Pick wholes that make 4: 1 and 3.",
    "The fractions must make 1 half.",
    "1 third + 1 sixth = 2 sixths + 1 sixth = 3 sixths.",
-   "So 3 sixths is 1 half. Both numbers work."
+   "So 3 sixths is 1 half. Both numbers work. Now find another way."
   ],
   "why": "We add the wholes and the fractions in 2 steps.",
   "say": [

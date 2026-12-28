@@ -343,7 +343,7 @@
    "Try 1 : 2. There are 1 + 2 = 3 parts.",
    "Share 24 beads into 3 parts: 24 ÷ 3 = 8.",
    "1 part is red.",
-   "So 8 beads are red."
+   "So 8 beads are red. Now find another way."
   ],
   "why": "The number of parts must divide 24 with nothing left over.",
   "say": [

@@ -2008,7 +2008,7 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
             f'name and enter their answers. <b>Teacher read aloud</b>: read each question from the script below and enter the student\'s answer.</li>'
             f'<li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. Score out of '
-            f'{len(its)}. <b>Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li>'
+            f'{len(its)}. <b>At Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li>'
             f'<li>Every question is a problem from the lesson named in the table, drawn the same way, with new numbers. When a question is '
             f'wrong, that lesson teaches the skill.</li></ul>')
     if u.get('kind') == 'rung':
@@ -2020,7 +2020,7 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
     title = f'{u.get("kind_title", "Unit assessment")}: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
     cols = ''.join(f'<th>{k0 + n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
-    rec = (f'<div class="pg"><h1>{title}: {"Part 2 " if p1 else ""}class record<small>1 point per question. Target 80% or more, Approaching 60 to 79%, '
+    rec = (f'<div class="pg"><h1>{title}: {"Part 2 " if p1 else ""}class record<small>1 point per question. At Target 80% or more, Approaching 60 to 79%, '
            f'Emerging 59% or less. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}'
            f'<th>Score<br>/ {len(its)}</th><th>Level</th></tr>{body}</table></div>')
     if form == 'pre' and not p1 and (part1 or {}).get('none_why'):

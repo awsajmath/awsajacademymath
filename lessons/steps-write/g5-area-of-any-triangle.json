@@ -497,7 +497,7 @@
    "6 × height ÷ 2 = 12, so 6 × height = 24.",
    "6 × 4 = 24, so the height is 4.",
    "Draw a base of 6. Put the top point 4 squares up.",
-   "So any top point 4 squares up works."
+   "So any top point 4 squares up works. Now find another way."
   ],
   "why": "The area depends only on the base and the height.",
   "say": [

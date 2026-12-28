@@ -887,7 +887,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       all.reverse().forEach(g => { const box = document.createElement('div'); el.prepend(box);
         // the lessons under it open on the group's own path (Catch-up, Short or Full)
         // (with 2 or more groups: the top one's, then the one whose path changes). After a step check that is not passed yet: the Full path
-        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.strand === ctx.s.id && !/^#catch/.test(location.hash) ? (r.extra ? 'full' : N.wayOf(g1)) : ''; if (!w || w === way) return; const first = !way; way = w; if (first && g.id !== top) return; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
+        // a group saved with no path yet: the view the teacher picked here stays
+        let way = ''; const onStep = (r, g1) => { const w = r && g1 && g1.strand === ctx.s.id && !/^#catch/.test(location.hash) ? (r.extra ? 'full' : g1.way || way ? N.wayOf(g1) : '') : ''; if (!w || w === way) return; const first = !way; way = w; if (first && g.id !== top) return; const b = el.querySelector(`.pw-views [data-view=${VIEW_OF[w]}]`); if (b && el.dataset.view !== VIEW_OF[w]) b.click(); };
         el.__nsStop.push(N.mount(box, g.id, { root: ctx.root, onStep })); }); });
   }
   // mount a strand's ladder in el (the home app); returns a promise

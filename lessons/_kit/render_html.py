@@ -782,7 +782,7 @@ def build(L, youdo=None, extra=None, exits=None):
     ys = [L["youdo"][i] for i in yk]
     # title
     S.append(slide("Title", f'<div class="titlebox{" xlong" if len(T) > 60 else " long" if len(T) > 32 else ""}" style="background:{SEC["Title"]}">{esc(T)}</div>'
-                   f'<div class="ican">{L["ican"]}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], L.get("wrm", ""), L.get("ccss", "")) if x)}</div>'
+                   f'<div class="ican">{L["ican"]}</div><div class="meta">{" · ".join(esc(x) for x in (L["grade"], "" if L.get("wrm", "").startswith("WRM ") else L.get("wrm", ""), L.get("ccss", "")) if x)}</div>'
                    + enrich_badge(L),
                    notes_text(L.get("student_intro") or "In this lesson we will " + L["ican"][6:].rstrip(".") + "." if L["ican"].startswith("I can ") else L.get("student_intro", ""),
                               say=f'"Today we will learn: {L["ican"]}"', do="Students repeat it (choral, then partner).")))

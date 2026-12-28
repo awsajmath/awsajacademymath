@@ -515,7 +515,7 @@
    "Put 2 vertices on the left: 2 squares from the line.",
    "Reflect them: 2 squares on the right.",
    "Join the 4 vertices. It is a rectangle.",
-   "So the rectangle has 4 sides and is symmetrical."
+   "So the rectangle has 4 sides and is symmetrical. Now find another way."
   ],
   "why": "The 2 halves match when we fold on the mirror line.",
   "say": [

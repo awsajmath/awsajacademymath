@@ -216,7 +216,7 @@
   "answer": "There are 30 minutes in half an hour."
  },
  "youdo-2": {
-  "asks": {"n": 5, "2": "How many minutes are in the shaded quarter?"},
+  "asks": {"n": 4, "1": "How many minutes are in the shaded quarter?"},
   "goal": "We decide: which time is a quarter of an hour.",
   "steps": [
    "Shade a quarter of a clock: 12 around to the 3.",

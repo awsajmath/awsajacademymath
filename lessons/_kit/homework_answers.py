@@ -350,7 +350,9 @@ def look(i):
 
 
 def questions(f):
-    d = json.load(open(f, encoding='utf-8'))
+    try:
+        with open(f, encoding='utf-8') as h: d = json.load(h)
+    except ValueError as e: raise ValueError(f'{os.path.relpath(f, os.path.dirname(SITE))} can not be read: {e}') from None
     if 'levels' in d: return [(f'level {l["level"]}', i) for l in d['levels'] for i in l['items']]
     return [('', i) for s in d.get('sections', [{'items': d.get('items', [])}]) for i in s['items']]
 

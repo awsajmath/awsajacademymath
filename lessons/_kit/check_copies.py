@@ -135,7 +135,10 @@ def lesson(slug):
 def whole(slug):
     """(slug, {key: the problem and the marks of its copies}, [(key, copy, what is wrong, the slide, the copy)])"""
     t = read(slug, 'index.html'); L = lesson_data(t); GP = L.get('guideProblems') or {}
-    at, bad = slides(t, GP); W = json.loads(read('steps-write', slug + '.json')) if os.path.exists(os.path.join(SITE, 'steps-write', slug + '.json')) else {}
+    at, bad = slides(t, GP); W = {}
+    if os.path.exists(os.path.join(SITE, 'steps-write', slug + '.json')):
+        try: W = json.loads(read('steps-write', slug + '.json'))
+        except ValueError as e: return slug, at, [('page', 'steps', f'the file can not be read ({str(e)[:80]})', '', '')]
     out = [(k, 'steps', why, '', '') for k, why in bad]
     P = {}
     for f, name in (('sheet.html', 'sheet'), ('extra.html', 'extra')):

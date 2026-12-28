@@ -518,7 +518,7 @@
    "Draw a horizontal side: straight across.",
    "Draw a vertical side: straight down from one end.",
    "Join the 2 ends with a slanted side.",
-   "So the triangle has 1 horizontal and 1 vertical side."
+   "So the triangle has 1 horizontal and 1 vertical side. Now find another way."
   ],
   "why": "Slanted sides are not horizontal and not vertical.",
   "say": [

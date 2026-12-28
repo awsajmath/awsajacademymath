@@ -359,6 +359,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-9": {
+  "asks": {"n": 4, "2": "Does C show 13?"},
   "goal": "We decide: which pictures show 13?",
   "steps": [
    "A: a full frame and 3. 10 and 3 is 13. Yes.",

@@ -462,7 +462,7 @@
    "Try × 100: 4.6 × 100 = 460.",
    "I need 46.",
    "460 ÷ 10 = 46.",
-   "So 4.6 × 100 ÷ 10 = 46."
+   "So 4.6 × 100 ÷ 10 = 46. Now find another way."
   ],
   "why": "The digits move left, then move right.",
   "say": [

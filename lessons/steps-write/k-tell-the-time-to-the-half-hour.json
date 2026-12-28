@@ -499,7 +499,7 @@
    "Pick half past 3.",
    "Draw the minute hand to 6.",
    "Draw the hour hand halfway between 3 and 4.",
-   "So it is half past 3."
+   "So it is half past 3. Now find another way."
   ],
   "why": "At half past, the hour hand is halfway to the next number.",
   "say": [

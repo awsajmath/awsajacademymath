@@ -238,7 +238,7 @@
    "Draw a corner: 6 cm across and 4 cm up.",
    "Finish the L: 2, 2, 4 and 2.",
    "Add all 6 sides: 6 + 4 + 2 + 2 + 4 + 2 = 20.",
-   "So the perimeter is 20 cm."
+   "So the perimeter is 20 cm. Now find another way."
   ],
   "why": "The perimeter is all the sides added together.",
   "say": [

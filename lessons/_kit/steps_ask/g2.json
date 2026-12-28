@@ -35,14 +35,14 @@
  },
  "g2-add-and-subtract-capacity-and-volume": {
   "pre-0": {"k": 1, "ask": "5 equal steps make 500 mL. How much is each step?", "n": 4, "step": "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.", "w": "7b4e363e"},
-  "wedo-2": {"k": 1, "ask": "Is 2 L the same as 2 mL?", "n": 5, "step": "2 L is 2 liters, not 2 mL.", "w": "b085ffca"},
+  "wedo-2": {"k": 0, "ask": "Is 2 L the same as 2 mL?", "n": 4, "step": "2 L is 2 liters, not 2 mL.", "w": "b085ffca"},
   "youdo-6": {"k": 1, "ask": "Which 2 amounts of milliliters can add to 900?", "n": 4, "step": "Pick milliliters that add to 900: 500 and 400.", "w": "974b1619"}
  },
  "g2-add-and-subtract-mass": {
   "warm-1": {"k": 1, "ask": "How many grams more is each number?", "n": 3, "step": "Each number is 100 g more: 100, 200, 300, 400, 500.", "w": "0aabdb07"},
   "warm-2": {"k": 1, "ask": "Count in 5s all around the clock. Where do we stop?", "n": 3, "step": "Count in 5s around the clock: 5, 10, 15 ... 60.", "w": "d467cf84"},
   "wedo-2": {"k": 2, "ask": "How many kilograms is 1,000 g?", "n": 5, "step": "1,000 g has the same mass as 1 kg.", "w": "33b2dd15"},
-  "youdo-5": {"k": 3, "ask": "We have 4 kg. What is 200 g + 600 g?", "n": 4, "step": "So the total is 4 kg 800 g. Circle it.", "w": "7b2d34da"}
+  "youdo-5": {"k": 2, "ask": "We have 4 kg. What is 200 g + 600 g?", "n": 3, "step": "So the total is 4 kg 800 g. Circle it.", "w": "7b2d34da"}
  },
  "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones": {
   "warm-1": {"k": 3, "ask": "Where is the long hand at half past 9?", "n": 5, "step": "Half past 9: no. The long hand is not on 6.", "w": "cb890545"},
@@ -440,7 +440,7 @@
   "ido-1": {"k": 3, "ask": "Where on the scale does the Pear bar stop?", "n": 6, "step": "Pear: find 2 on the scale.", "w": "d4aee6c1"},
   "ido-2": {"k": 3, "ask": "7 is not on the scale. Which 2 numbers is it between?", "n": 5, "step": "7 is between 6 and 8.", "w": "45ebaad2"},
   "wedo-0": {"k": 3, "ask": "Where on the scale does the Rain bar stop?", "n": 6, "step": "Rain: find 5 on the scale.", "w": "d7f35d65"},
-  "wedo-2": {"k": 3, "ask": "The scale stops at 5. Does a bar for 9 fit?", "n": 5, "step": "9 is greater than 5. The bar for 9 does not fit.", "w": "3405050a"},
+  "wedo-2": {"k": 2, "ask": "The scale stops at 5. Does a bar for 9 fit?", "n": 4, "step": "9 is greater than 5. The bar for 9 does not fit.", "w": "3405050a"},
   "wedo-3": {"k": 1, "ask": "If a bar is wider, does its number change?", "n": 4, "step": "A wide bar looks bigger, but the number does not change.", "w": "7ffdf390"},
   "youdo-0": {"k": 3, "ask": "Where does the top of the Fish bar go?", "n": 5, "step": "Go across from 4 to the Fish bar. The top of the bar goes there.", "w": "848c0985"},
   "youdo-1": {"k": 3, "ask": "Where must the top of the Blue bar be?", "n": 5, "step": "Go across from 2 to the Blue bar. The top of the bar goes there.", "w": "d280c6dd"},
@@ -457,7 +457,7 @@
   "wedo-2": {"k": 3, "ask": "How many circles does each color need?", "n": 4, "step": "So draw blue 6, yellow 7, green 5 and red 2 circles.", "w": "7d33a029"},
   "youdo-2": {"k": 3, "ask": "How many groups of 2 are in 12?", "n": 4, "step": "So 12 is 6 groups of 2. Draw 6 circles.", "w": "f610e51c"},
   "youdo-3": {"k": 2, "ask": "How many tens does each day have?", "n": 4, "step": "60 is 6 tens. 20 is 2 tens. 50 is 5 tens. 80 is 8 tens.", "w": "1bcb7f60"},
-  "youdo-6": {"k": 2, "ask": "How many circles show 20 children?", "n": 4, "step": "That is 4 circles.", "w": "6f040e6a"},
+  "youdo-6": {"k": 2, "ask": "How many circles show 20 children?", "n": 4, "step": "That is 4 circles.", "w": "dc3e47d9"},
   "youdo-1": {"k": 3, "ask": "With key 5, how many circles show 45?", "n": 5, "step": "Key 5: 10 is 2 circles, 20 is 4 circles, 45 is 9 circles.", "w": "0119c6e4"},
   "youdo-5": {"k": 3, "ask": "How many squares does each fruit need?", "n": 4, "step": "So draw apple 8, banana 4, grapes 6 and melon 3 squares.", "w": "5195b182"},
   "youdo-7": {"k": 1, "ask": "There are 4 cats. How many dogs is twice as many?", "n": 4, "step": "Twice as many dogs: 8 dogs. Draw 4 circles.", "w": "326b8f58"},
@@ -479,7 +479,7 @@
   "youdo-0": {"k": 3, "ask": "How can we check that it is a triangle?", "n": 5, "step": "Check: 3 straight sides, and the shape is closed.", "w": "6e82324a"},
   "youdo-1": {"k": 3, "ask": "Can this shape be a square? Why?", "n": 5, "step": "The sides are not all equal. It is not a square.", "w": "7d9fcb9f"},
   "youdo-3": {"k": 4, "ask": "How can we check that it is a square?", "n": 6, "step": "Check: 4 sides, each 2 squares long.", "w": "6281b162"},
-  "youdo-6": {"k": 1, "ask": "Must the top side be the same or different?", "n": 4, "step": "Draw a shorter side above it.", "w": "20865b61"},
+  "youdo-6": {"k": 1, "ask": "Must the top side be the same or different?", "n": 4, "step": "Draw a shorter side above it.", "w": "5487ed48"},
   "exit-0": {"k": 4, "ask": "How can we check that it is a rectangle?", "n": 5, "step": "So check: 4 sides, 4 right angles, 5 long and 2 wide.", "w": "e0159bb1"},
   "youdo-2": {"k": 3, "ask": "Which 2 dots do we join to close the shape?", "n": 6, "step": "Join dot 3 back to dot 1.", "w": "ef50f2ef"},
   "youdo-4": {"k": 2, "ask": "How do we close the shape?", "n": 5, "step": "Join the last dot back to the first.", "w": "eb72f13e"},
@@ -541,7 +541,7 @@
   "warm-2": {"k": 2, "ask": "Which is less: 325 or 352?", "n": 4, "step": "2 tens are less than 5 tens. 325 is less than 352.", "w": "121be81e"},
   "pre-1": {"k": 2, "ask": "Which hundred has the shorter jump from 599?", "n": 3, "step": "So circle 600. 599 is closer to 600.", "w": "20a319ff"},
   "youdo-1": {"k": 2, "ask": "Is 651 before or past halfway?", "n": 4, "step": "Halfway from 600 to 700 is 650. 651 is past it: 700.", "w": "4d9d2024"},
-  "youdo-6": {"k": 1, "ask": "Which number could you pick that is closest to 200?", "n": 4, "step": "Pick a number closest to 200: 195.", "w": "7b904d2c"}
+  "youdo-6": {"k": 1, "ask": "Which number could you pick that is closest to 200?", "n": 4, "step": "Pick a number closest to 200: 195.", "w": "f16ac54c"}
  },
  "g2-estimate-on-a-number-line-to-1000": {
   "wedo-2": {"k": 3, "ask": "How far is 289 from 275 and from 300?", "n": 5, "step": "289 is 14 from 275. It is 11 from 300.", "w": "ba381996"},
@@ -570,7 +570,7 @@
   "youdo-1": {"k": 2, "ask": "How many jumps of 10 dh get us to QR 1?", "n": 3, "step": "So 3 jumps of 10 dh make 30 dh. The change is 30 dh.", "w": "b5c0b4cd"},
   "youdo-3": {"k": 1, "ask": "How many more dh take us to QR 9?", "n": 4, "step": "Jump from QR 8 and 75 dh to QR 9: 25 dh.", "w": "dc03b492"},
   "youdo-4": {"k": 2, "ask": "How far is the first jump to QR 4?", "n": 5, "step": "Jump from QR 3 and 60 dh to QR 4: 40 dh.", "w": "b7412493"},
-  "youdo-6": {"k": 3, "ask": "You pay QR 10. What is the change for this price?", "n": 4, "step": "So the change is QR 2 and 50 dh.", "w": "9d42fad8"},
+  "youdo-6": {"k": 3, "ask": "You pay QR 10. What is the change for this price?", "n": 4, "step": "So the change is QR 2 and 50 dh.", "w": "a43ad4b0"},
   "exit-0": {"k": 2, "ask": "How long is the jump from QR 3 to QR 10?", "n": 3, "step": "So the jump is QR 7. 10 − 3 = 7. The change is QR 7.", "w": "21b63dde"},
   "exit-1": {"k": 3, "ask": "What do the 2 jumps make together?", "n": 4, "step": "So the jumps make QR 3 and 70 dh. That is the change.", "w": "65aa2e5f"},
   "youdo-5": {"k": 3, "ask": "How far is it from QR 3 to QR 5?", "n": 5, "step": "Jump QR 2 to QR 5.", "w": "7edbd58d"}
@@ -634,7 +634,7 @@
   "youdo-2": {"k": 1, "ask": "Which way does a vertical line go?", "n": 4, "step": "Go straight down along a grid line.", "w": "c0cf30e9"},
   "youdo-4": {"k": 1, "ask": "Are both ends of the slanted line at the same height?", "n": 4, "step": "The slanted line has one low end and one high end.", "w": "019a1391"},
   "youdo-5": {"k": 2, "ask": "Which way do the sides of B go?", "n": 4, "step": "B: 2 sides are horizontal. 2 sides are vertical.", "w": "afd862e7"},
-  "youdo-7": {"k": 2, "ask": "What kind of side can close this shape?", "n": 4, "step": "Join the 2 ends with a slanted side.", "w": "a20a9af0"},
+  "youdo-7": {"k": 2, "ask": "What kind of side can close this shape?", "n": 4, "step": "Join the 2 ends with a slanted side.", "w": "b7ced0a2"},
   "exit-1": {"k": 1, "ask": "Horizontal means straight across. What does vertical mean?", "n": 4, "step": "Vertical means straight up and down.", "w": "c37c924d"},
   "ido-1": {"k": 1, "ask": "Which lines go straight up and down?", "n": 4, "step": "A and C go straight up and down. Yes.", "w": "5f5d2d8b"},
   "exit-0": {"k": 1, "ask": "Which line goes straight up and down?", "n": 4, "step": "C goes up and down. C is vertical.", "w": "cc2b2beb"}
@@ -642,7 +642,7 @@
  "g2-hours-and-minutes-use-durations": {
   "warm-3": {"k": 1, "ask": "How many grams are in 2 kg?", "n": 4, "step": "2 kg is 2 groups of 1,000 g: 2,000 g.", "w": "cd136e7f"},
   "pre-1": {"k": 2, "ask": "How many jumps of 5 minutes go all the way around?", "n": 4, "step": "Count in 5s all the way around, 12 times: 5, 10, 15 ...", "w": "e6f45a9d"},
-  "youdo-6": {"k": 2, "ask": "What time is 15 minutes before 5:00?", "n": 4, "step": "Count back 15 minutes more: 4:45.", "w": "e7a93ea3"},
+  "youdo-6": {"k": 2, "ask": "What time is 15 minutes before 5:00?", "n": 4, "step": "Count back 15 minutes more: 4:45.", "w": "219b6706"},
   "exit-0": {"k": 2, "ask": "We used 20 minutes. How many more make 45?", "n": 4, "step": "45 is 20 and 25. Jump on 25 more minutes.", "w": "6cb43f98"},
   "exit-1": {"k": 1, "ask": "What time is 1 hour before 5:50 p.m.?", "n": 4, "step": "Jump back 1 hour to 4:50 p.m.", "w": "23c26f3b"},
   "youdo-2": {"k": 2, "ask": "How long is it from 12:00 to 1:40?", "n": 4, "step": "a) 12:04 is 4 minutes. c) 1:40 is 1 hour 40. d) 4:00: no.", "w": "9c75fd5c"},
@@ -777,11 +777,11 @@
   "pre-1": {"k": 1, "ask": "Is any space counted at the first mark?", "n": 3, "step": "No space is counted there yet.", "w": "47f3ec50"},
   "pre-2": {"k": 1, "ask": "Which is greater: 100 cm or 1 cm?", "n": 3, "step": "100 has more digits than 1, so 100 is greater.", "w": "918ed980"},
   "ido-1": {"k": 2, "ask": "Is 5 meters too short or too tall?", "n": 4, "step": "5 meters is taller than the room. Too tall.", "w": "45a4fc6f"},
-  "wedo-2": {"k": 3, "ask": "Is 7 meters too short or too long for a door?", "n": 6, "step": "7 meters is taller than the classroom. Too long.", "w": "53f5d19b"},
-  "youdo-2": {"k": 2, "ask": "Which is shorter: a pencil or 1 foot?", "n": 5, "step": "A pencil is shorter than 1 foot.", "w": "bf9cbf96"},
-  "youdo-4": {"k": 1, "ask": "Can a teacher's desk be 4 inches long?", "n": 4, "step": "4 inches is about 4 paper clips. Too short.", "w": "47c531fe"},
-  "youdo-5": {"k": 2, "ask": "Is a pencil longer or shorter than 1 ruler?", "n": 5, "step": "A pencil is shorter than 1 ruler. 6 feet is too long.", "w": "7fe721e8"},
-  "youdo-6": {"k": 2, "ask": "Can a guitar be 3 meters long?", "n": 5, "step": "3 meters is longer than a bed. Too long.", "w": "154460ed"},
+  "wedo-2": {"k": 2, "ask": "Is 7 meters too short or too long for a door?", "n": 5, "step": "7 meters is taller than the classroom. Too long.", "w": "53f5d19b"},
+  "youdo-2": {"k": 1, "ask": "Which is shorter: a pencil or 1 foot?", "n": 4, "step": "A pencil is shorter than 1 foot.", "w": "bf9cbf96"},
+  "youdo-4": {"k": 0, "ask": "Can a teacher's desk be 4 inches long?", "n": 3, "step": "4 inches is about 4 paper clips. Too short.", "w": "47c531fe"},
+  "youdo-5": {"k": 1, "ask": "Is a pencil longer or shorter than 1 ruler?", "n": 4, "step": "A pencil is shorter than 1 ruler. 6 feet is too long.", "w": "7fe721e8"},
+  "youdo-6": {"k": 1, "ask": "Can a guitar be 3 meters long?", "n": 4, "step": "3 meters is longer than a bed. Too long.", "w": "154460ed"},
   "youdo-7": {"k": 1, "ask": "What mistake did Fatima make?", "n": 4, "step": "Fatima read only the end number.", "w": "cb0fb5d0"},
   "youdo-9": {"k": 2, "ask": "How many rulers in a line make 6 feet?", "n": 4, "step": "6 feet is 6 rulers in a line.", "w": "d4c640f6"},
   "exit-0": {"k": 1, "ask": "Can a bed be 6 cm or 6 inches long?", "n": 4, "step": "6 cm and 6 inches are as short as a finger and a hand. Too short.", "w": "1c1d7dee"}
@@ -792,7 +792,7 @@
   "ido-2": {"k": 1, "ask": "5 steps make 1,000 mL. How much is each step?", "n": 4, "step": "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.", "w": "a4f12678"},
   "wedo-1": {"k": 2, "ask": "How many steps past 1 L is the water?", "n": 4, "step": "Start at 1 L. Count on 3 steps of 200 mL.", "w": "765f798d"},
   "youdo-0": {"k": 1, "ask": "5 steps make 500 mL. How much is each step?", "n": 4, "step": "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.", "w": "7c46224d"},
-  "youdo-6": {"k": 2, "ask": "How much more than 400 mL is halfway?", "n": 4, "step": "Halfway is 100 mL more than 400.", "w": "c7c7b5cd"},
+  "youdo-6": {"k": 2, "ask": "How much more than 400 mL is halfway?", "n": 4, "step": "Halfway is 100 mL more than 400.", "w": "ebc9feac"},
   "youdo-3": {"k": 3, "ask": "How many mL do 4 steps of 200 mL make?", "n": 4, "step": "So 4 steps of 200 mL make 800 mL past 1 L. The volume is 1 L 800 mL.", "w": "e521fe05"},
   "youdo-7": {"k": 2, "ask": "Which is less: 700 mL or 1 L?", "n": 4, "step": "700 mL is less than 1 L.", "w": "a0fac6df"},
   "exit-1": {"k": 1, "ask": "How many mL is each small step?", "n": 4, "step": "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.", "w": "bd0149ca"},
@@ -894,10 +894,10 @@
   "youdo-0": {"k": 1, "ask": "Is a real door taller or shorter than a meter stick?", "n": 3, "step": "It is taller than a meter stick.", "w": "151ab10e"},
   "youdo-1": {"k": 1, "ask": "1 cm is 10 mm. How many mm are in 6 cm?", "n": 4, "step": "1 cm = 10 mm, so 6 cm = 60 mm.", "w": "05e9b7cc"},
   "youdo-2": {"k": 2, "ask": "How can we write both lengths in mm?", "n": 4, "step": "Same unit: 10 mm and 1 mm.", "w": "629c5e48"},
-  "youdo-6": {"k": 2, "ask": "Which number is between 60 and 70?", "n": 4, "step": "Pick a number between 60 and 70: 65.", "w": "2bae1b3c"},
+  "youdo-6": {"k": 2, "ask": "Which number is between 60 and 70?", "n": 4, "step": "Pick a number between 60 and 70: 65.", "w": "80854754"},
   "exit-1": {"k": 2, "ask": "Which is longer: 94 mm or 80 mm?", "n": 3, "step": "So 8 cm = 80 mm. Circle 94 mm. It is longer.", "w": "9c8980dd"},
   "youdo-5": {"k": 3, "ask": "mm is too small and m is too long. Which unit fits?", "n": 4, "step": "So circle cm. An eraser is a few cm long.", "w": "f7a5faa6"},
-  "youdo-8": {"k": 2, "ask": "Which is longer: 1 cm or 1 mm?", "n": 4, "step": "1 cm is longer than 1 mm.", "w": "f000959f"},
+  "youdo-8": {"k": 2, "ask": "Which is longer: 1 cm or 1 mm?", "n": 4, "step": "1 cm is longer than 1 mm.", "w": "835af623"},
   "exit-0": {"k": 1, "ask": "Are 1 mm and 1 cm big enough to measure a bus?", "n": 4, "step": "1 mm and 1 cm are too small for a bus.", "w": "3b7bc2ee"}
  },
  "g2-minutes-and-seconds": {
@@ -1117,7 +1117,7 @@
   "exit-0": {"k": 3, "ask": "Keep counting in 3s for 4 circles. How many dots altogether?", "n": 4, "step": "So 3, 6, 9, 12. There are 12 altogether.", "w": "f8906941"},
   "youdo-2": {"k": 2, "ask": "Look at B. Are the numbers in the groups the same?", "n": 4, "step": "B: 2, 4 and 3. The numbers are not the same.", "w": "3e4ab5c9"},
   "youdo-4": {"k": 2, "ask": "Middle picture: how many groups? How many dots in each?", "n": 5, "step": "Middle picture: 3 groups with 4 in each.", "w": "51439f3d"},
-  "youdo-7": {"k": 1, "ask": "How can we make the second group the same as the first?", "n": 4, "step": "Draw 2 more in the second group.", "w": "c129361c"},
+  "youdo-7": {"k": 1, "ask": "How can we make the second group the same as the first?", "n": 4, "step": "Draw 2 more in the second group.", "w": "b6144d05"},
   "exit-1": {"k": 2, "ask": "Look at B. Are the numbers in the groups the same?", "n": 4, "step": "B: 4, 5 and 4. The numbers are not the same.", "w": "05979c6f"}
  },
  "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange": {
@@ -1261,7 +1261,7 @@
   "warm-1": {"k": 0, "ask": "How many tally marks are in a gate?", "n": 4, "step": "A gate is 5.", "w": "828e9a87"},
   "pre-2": {"k": 2, "ask": "Which is wider: part 1 or part 3?", "n": 4, "step": "Part 3 is wider than part 1.", "w": "70c5f534"},
   "wedo-2": {"k": 2, "ask": "Which part is the widest?", "n": 4, "step": "Part 3 is the widest.", "w": "a1d8f2b3"},
-  "youdo-6": {"k": 2, "ask": "There are 2 rows of 8. How many squares is that?", "n": 4, "step": "8 + 8 = 16.", "w": "9a47483a"},
+  "youdo-6": {"k": 2, "ask": "There are 2 rows of 8. How many squares is that?", "n": 4, "step": "8 + 8 = 16.", "w": "87ff0428"},
   "youdo-4": {"k": 2, "ask": "Put one part on the others. Does it fit exactly?", "n": 4, "step": "It fits exactly each time.", "w": "d206a5c9"}
  },
  "g2-partition-numbers-to-100": {
@@ -1681,7 +1681,7 @@
  "g2-the-2-4-and-8-times-tables": {
   "warm-1": {"k": 1, "ask": "How many jumps of 10 did we make to 30?", "n": 3, "step": "That is 3 jumps.", "w": "3ddc8edf"},
   "warm-2": {"k": 1, "ask": "What kind of angle is each corner of the square?", "n": 4, "step": "Each corner is a square corner. That is a right angle.", "w": "21dd5cc8"},
-  "wedo-2": {"k": 3, "ask": "We count in 8s. Do we say 20?", "n": 7, "step": "b) 20 is between 16 and 24. No.", "w": "30178105"},
+  "wedo-2": {"k": 2, "ask": "We count in 8s. Do we say 20?", "n": 6, "step": "b) 20 is between 16 and 24. No.", "w": "30178105"},
   "youdo-5": {"k": 1, "ask": "7 × 2 = 14. How can we use it for 7 × 4?", "n": 4, "step": "Check 7 × 4. 7 × 2 = 14. Double is 28. False.", "w": "8fbcb89d"},
   "youdo-3": {"k": 2, "ask": "Keep the 6. What is double 4?", "n": 6, "step": "b) 6 × 8? Yes. 8 is double 4.", "w": "7ab06d8d"}
  },
@@ -1815,14 +1815,14 @@
   "warm-1": {"k": 1, "ask": "Which hour has the short hand gone past?", "n": 3, "step": "The short hand is between 4 and 5. It has gone past 4. That is the hour.", "w": "8370ca53"},
   "pre-0": {"k": 1, "ask": "The second hand goes around once. How many seconds is that?", "n": 3, "step": "Count in 5s around the clock: 5, 10, 15 ... 60.", "w": "a12a5bbe"},
   "pre-2": {"k": 2, "ask": "How far does the long hand go in 1 hour?", "n": 5, "step": "In 1 hour, it goes all the way around: 60 minutes.", "w": "6eca3358"},
-  "ido-0": {"k": 1, "ask": "Is writing your name a quick job or a long job?", "n": 5, "step": "Writing your name is quick.", "w": "0c5b61e8"},
+  "ido-0": {"k": 0, "ask": "Is writing your name a quick job or a long job?", "n": 4, "step": "Writing your name is quick.", "w": "0c5b61e8"},
   "ido-1": {"k": 2, "ask": "Which is greater: 60 minutes or 24 minutes?", "n": 4, "step": "Compare 60 and 24. 60 is greater.", "w": "7e854af4"},
   "ido-2": {"k": 2, "ask": "Put 60, 90 and 45 in order. Which is the least?", "n": 4, "step": "45 is the least, then 60, then 90.", "w": "bfdf5b5d"},
-  "wedo-0": {"k": 3, "ask": "Sleep at night is long. Which unit is for long times?", "n": 5, "step": "Long times are in hours. Yes.", "w": "4f360686"},
+  "wedo-0": {"k": 2, "ask": "Sleep at night is long. Which unit is for long times?", "n": 4, "step": "Long times are in hours. Yes.", "w": "4f360686"},
   "wedo-1": {"k": 2, "ask": "Which is greater: 100 minutes or 60 minutes?", "n": 4, "step": "Compare 100 and 60. 100 is greater.", "w": "b6bae9e1"},
   "wedo-2": {"k": 2, "ask": "Which is shorter: 59 seconds or 60 seconds?", "n": 4, "step": "Compare 59 and 60. 59 is shorter.", "w": "ec8406dc"},
   "wedo-3": {"k": 2, "ask": "Which is the least: 60 or 100 or 120?", "n": 4, "step": "60 is the least, then 100, then 120.", "w": "0b79a195"},
-  "youdo-0": {"k": 2, "ask": "Which units do not fit a shower? Why?", "n": 5, "step": "Seconds are too short. Hours are too long.", "w": "f8074a2e"},
+  "youdo-0": {"k": 1, "ask": "Which units do not fit a shower? Why?", "n": 4, "step": "Seconds are too short. Hours are too long.", "w": "f8074a2e"},
   "youdo-1": {"k": 1, "ask": "How many hours are in 1 day?", "n": 4, "step": "1 day is 24 hours.", "w": "da0fe739"},
   "youdo-2": {"k": 2, "ask": "Which is longer: an hour or a few seconds?", "n": 4, "step": "An hour is longer than a few seconds.", "w": "534f0d75"},
   "youdo-4": {"k": 2, "ask": "1 hour is 60 minutes. Is 50 minutes more or less?", "n": 5, "step": "50 minutes is less than 60.", "w": "f7928b34"},
@@ -1891,6 +1891,6 @@
   "youdo-3": {"k": 1, "ask": "April has 30 days. How many days does May have?", "n": 5, "step": "May has 31 days.", "w": "e98e0398"},
   "exit-0": {"k": 2, "ask": "How is a leap year different from other years?", "n": 4, "step": "A leap year has 1 more day. February has 29 days, not 28.", "w": "6b3da8f3"},
   "youdo-4": {"k": 1, "ask": "We found 15. Where do we look for the day name?", "n": 4, "step": "Go up the column to the top.", "w": "9ab33eb2"},
-  "youdo-9": {"k": 2, "ask": "July has 31 days. Does the next month have 31 too?", "n": 4, "step": "July has 31 days. August is next. It has 31 days too.", "w": "a91ef945"}
+  "youdo-9": {"k": 2, "ask": "July has 31 days. Does the next month have 31 too?", "n": 4, "step": "July has 31 days. August is next. It has 31 days too.", "w": "a88db876"}
  }
 }

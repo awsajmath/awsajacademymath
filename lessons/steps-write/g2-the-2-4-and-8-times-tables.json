@@ -179,7 +179,7 @@
   "pic": {"first": true, "see": []}
  },
  "wedo-2": {
-  "asks": {"n": 7, "3": "We count in 8s. Do we say 20?"},
+  "asks": {"n": 6, "2": "We count in 8s. Do we say 20?"},
   "goal": "We decide: which numbers are multiples of 8? We circle all of them.",
   "steps": [
    "Count in 8s: 8, 16, 24, 32, 40.",

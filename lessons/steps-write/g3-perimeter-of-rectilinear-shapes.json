@@ -2270,7 +2270,7 @@
    "Go back 3 cm. Go up 2 cm.",
    "Go back 2 cm. Go down 3 cm to the start.",
    "Add: 5 + 1 + 3 + 2 + 2 + 3 = 16.",
-   "So the L shape has 6 sides and a perimeter of 16 cm."
+   "So the L shape has 6 sides and a perimeter of 16 cm. Now find another way."
   ],
   "why": "The perimeter is all the sides added together.",
   "say": [

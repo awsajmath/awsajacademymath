@@ -353,7 +353,7 @@ def notes_html(E, form, its, P):
             f'About {round(len(its) * MIN_PER[g])} minutes. {when} No timer, no calculator.</p>'
             f'<ul class="rules"><li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. '
-            f'<b>Per standard:</b> Target 80% or more, Approaching 60 to 79%, Emerging 59% or less.</li>'
+            f'<b>Per standard:</b> At Target 80% or more, Approaching 60 to 79%, Emerging 59% or less.</li>'
             f'<li><b>Standards on this assessment:</b> {", ".join(st["covered"])}.</li>'
             + (f'<li><b>Taught in the block but not on this assessment:</b><ul>{miss}</ul></li>' if miss else '') + '</ul>')
     title = f'Domain assessment: {H.escape(DNAME[E["domain"]])} · {fname} · Key'

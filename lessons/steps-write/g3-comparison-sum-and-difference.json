@@ -486,7 +486,7 @@
    "Read the bars: Monday 7, Tuesday 4, Wednesday 5, Thursday 0, Friday 3.",
    "Look for 2 numbers with a difference of 1.",
    "5 − 4 = 1. That is Wednesday and Tuesday.",
-   "So Wednesday has 1 more hour than Tuesday."
+   "So Wednesday has 1 more hour than Tuesday. Now find another way."
   ],
   "why": "The difference is how many more.",
   "say": [

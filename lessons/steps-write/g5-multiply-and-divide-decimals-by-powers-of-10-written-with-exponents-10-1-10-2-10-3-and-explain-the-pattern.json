@@ -305,7 +305,7 @@
    "2.5 to 25 is 1 place left in all.",
    "Try × 10²: 2 places left. We get 250.",
    "Then ÷ 10¹: 1 place right. We get 25.",
-   "So 2.5 × 10² ÷ 10¹ = 25."
+   "So 2.5 × 10² ÷ 10¹ = 25. Now find another way."
   ],
   "why": "2 places left and 1 place right is 1 place left.",
   "say": [

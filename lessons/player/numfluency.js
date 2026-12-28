@@ -255,6 +255,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .nf .adj .go{width:auto;min-width:150px;font-size:24px;align-self:stretch}
 @media (max-width:1500px){.nf .adj{gap:14px;padding:10px 12px 12px}.nf .adj .ar{gap:5px}.nf .adj .ar .b{min-width:46px;padding:0 7px;font-size:19px}.nf .adj .ar .b[data-act=lvstep]{font-size:16px;padding:0 9px}.nf .adj .go{min-width:112px;padding:0 10px;font-size:20px}.nf .adj .now b{font-size:16px;line-height:1.15;white-space:normal}.nf .adj .now{padding:4px 6px}}
 /* the last bar of a round in a lesson also has "Back to the lesson": on a laptop the level buttons and the hint make room, so Done stays in sight */
+@media (max-width:1100px){.nf .tstrip>span.meta{display:none}}
 @media (max-width:1500px){.nf .tstrip:has([data-nfback]){flex-wrap:wrap;gap:8px 10px}.nf .tstrip:has([data-nfback]) :is(.lvb,.meta){display:none}.nf .tstrip:has([data-nfback]) .left{flex:none}.nf .tstrip:has([data-nfback]) .tbar{min-width:80px}.nf .tstrip .nfback{flex:none!important;width:auto;min-height:56px;padding:4px 14px;font-size:18px;white-space:nowrap}.nf .tstrip .nfback svg{width:20px!important;height:20px!important}}
 .nf .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
 .nf .rec{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:96px}

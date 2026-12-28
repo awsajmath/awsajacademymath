@@ -5095,8 +5095,10 @@
     const flat = x => String(x || '').replace(/ /g, ' ').replace(/⁄/g, '/'), L = askOf(last.text, { said: S.slice(0, M - 1).map(x => x.text).join(' '), prompt: src.prompt, ans: ansCore(src.answer), known: false, last: true });
     if (!L || L.res == null) return null;
     const r = String(L.res), e = r.replace(/[.\/]/g, '\\$&'), re = new RegExp(`(?<![\\d.,/])${e}(?!\\d|[.,/]\\d)`); if (re.test(flat(src.prompt))) return null;
-    const k = S.findIndex(x => re.test(flat(x.text))); if (k < 0 || k >= M - 1) return null;
-    const t = flat(S[k].text), m = new RegExp(`(?:: ?(?:(?:\\d[\\d,]*(?:[./]\\d+)?, )+(?:and )?)?|(?:^|[ (])(?:\\d[\\d,]*(?:[./]\\d+)?, ){2,}(?:and )?|(?:^|\\. )(?=${e} [a-z]))${e}(?=[.;]|$| [a-z])`).exec(t); if (!m || re.test(t.slice(0, m.index + m[0].length - r.length))) return null;
+    const past = t => /\bcount\b/i.test(t) ? t.replace(/(?:\d[\d,]*, ){2,}(?=\d)/g, '') : t;   // "Count in 3s to 27: 3, 6, 9, 12 ... 27." goes past the 9: "Count the jumps: ?" still asks for it
+    const k = S.findIndex(x => re.test(past(flat(x.text)))); if (k < 0 || k >= M - 1) return null;
+    const t = flat(S[k].text), m = new RegExp(`(?:: (?:(?:\\d[\\d,]*(?:[./]\\d+)?, )+(?:and )?)?|(?:^|[ (])(?:\\d[\\d,]*(?:[./]\\d+)?, ){2,}(?:and )?|(?:^|\\. )(?=${e} in each\\b))${e}(?=[.;]|$| (?!left over)[a-z])`).exec(t); if (!m || re.test(t.slice(0, m.index + m[0].length - r.length))) return null;
+    if (/\b(?:pick|choose|try|check|look for|start at|first pair)\b[^.]*$/i.test(t.slice(0, m.index + m[0].length - r.length))) return null;   // a number the class chooses, or was given, is not found
     const at = m.index + m[0].length, u = /^ [a-z]+(?: [a-z]+){0,3}(?=[.;,]|$)/.exec(t.slice(at));
     return { k, ask: { text: t.slice(0, at - r.length) + '?' + (u ? u[0] : ''), res: r, more: [], at, early: true } };
   }

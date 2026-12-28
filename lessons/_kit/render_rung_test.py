@@ -588,7 +588,7 @@ def rung_notes(P, form):
             f'another problem of the same lesson when it has no number to change). {when} '
             f'About {round(n * RU.MIN_PER_ITEM[g])} minutes, no timer, no calculator.</p>'
             f'<ul class="rules"><li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
-            f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. <b>Levels:</b> <b>Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li></ul>')
+            f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. <b>Levels:</b> <b>At Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li></ul>')
     title = f'Step check: {H.escape(R["name"])} · {RU.GNAME[g]} step · {fname} · Key'
     scols = ''.join(f'<th>S{k}<br>/ 2</th>' for k in range(1, len(P['skills']) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(P["skills"]) + 2)}</tr>' for _ in range(16))

@@ -50,7 +50,7 @@
   "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 6, 0], "lab": "6 tens + 6 tens = ? tens"}]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 seconds"}]}]
  },
  "ido-0": {
-  "asks": {"n": 5, "1": "Is writing your name a quick job or a long job?"},
+  "asks": {"n": 4, "0": "Is writing your name a quick job or a long job?"},
   "goal": "We decide: the unit for writing your name.",
   "steps": [
    "Writing your name is quick.",
@@ -134,7 +134,7 @@
   "fill": ["C", "A", "B"]
  },
  "wedo-0": {
-  "asks": {"n": 5, "3": "Sleep at night is long. Which unit is for long times?"},
+  "asks": {"n": 4, "2": "Sleep at night is long. Which unit is for long times?"},
   "goal": "We decide: the unit for a night of sleep.",
   "steps": [
    "Sleep at night is long.",
@@ -253,7 +253,7 @@
   "fill": ["C", "B", "A"]
  },
  "youdo-0": {
-  "asks": {"n": 5, "2": "Which units do not fit a shower? Why?"},
+  "asks": {"n": 4, "1": "Which units do not fit a shower? Why?"},
   "goal": "We decide: the unit for a shower.",
   "steps": [
    "A shower is not very quick, and not very long.",

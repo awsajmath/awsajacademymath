@@ -175,6 +175,7 @@
   "answer": "The parts are 20 and 8."
  },
  "exit-0": {
+  "asks": {"n": 4, "3": "What number is in each part?"},
   "goal": "We find: the parts of 37, in tens and ones.",
   "steps": [
    "37 is the whole.",
@@ -363,7 +364,7 @@
    "One part is 20. That is 2 tens.",
    "Pick 6 ones.",
    "2 tens and 6 ones is 26.",
-   "So 20 and 6 make 26."
+   "So 20 and 6 make 26. Now find another way."
   ],
   "why": "The tens stay the same. Only the ones change.",
   "say": [

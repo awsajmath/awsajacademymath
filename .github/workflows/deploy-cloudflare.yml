@@ -21,7 +21,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,15 +51,16 @@ jobs:
       # The last check (Tim, 27 Dec 2026: "Stop it" and "And the fix"): a publish stops when a page does not open, a homework answer
       # is wrong, a copy of a problem says something else than its slide, or a packed file is old. Nothing is published then and the
       # site keeps its last good version. The errors of this run name the page, the question and what is wrong, in plain words.
+      # When the browser can not be put on the machine in 3 tries, or a check breaks, it stops too: "not checked" is never "right".
       # The same check on a computer: python3 lessons/_kit/before_publish.py
       - name: Check before publishing
         env:
           NODE_PATH: ${{ runner.temp }}/pw/node_modules
         run: |
           pw="$RUNNER_TEMP/pw/node_modules/.bin/playwright"
-          for i in 1 2; do
+          for i in 1 2 3; do
             [ -x "$pw" ] || npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 || true
-            "$pw" install --with-deps --only-shell chromium && break || sleep 10
+            "$pw" install --with-deps --only-shell chromium && break || sleep 15
           done
           python3 lessons/_kit/before_publish.py
       - name: Deploy to Cloudflare (Worker awsaj-math)

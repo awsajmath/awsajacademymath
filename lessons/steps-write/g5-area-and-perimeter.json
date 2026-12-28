@@ -204,7 +204,7 @@
    "Break 10 into 2 rectangles: 8 and 2.",
    "Draw a 4 by 2 rectangle.",
    "Put 2 squares side by side on top, at the left end. Count around it.",
-   "So the perimeter is 14."
+   "So the perimeter is 14. Now find another way."
   ],
   "why": "Shapes with the same area can have different perimeters.",
   "say": [

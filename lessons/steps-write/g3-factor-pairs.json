@@ -463,7 +463,7 @@
    "Try 10.",
    "1 × 10 = 10 and 2 × 5 = 10.",
    "3 and 4 are not factors of 10.",
-   "So 10 has exactly 2 factor pairs."
+   "So 10 has exactly 2 factor pairs. Now find another way."
   ],
   "why": "Going in order finds every factor pair.",
   "say": [

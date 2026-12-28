@@ -550,7 +550,7 @@
    "a + b + a + b = 360, so a + b = 180.",
    "Pick a multiple of 20: a = 60°.",
    "180 − 60 = 120, so b = 120°.",
-   "So a = 60° and b = 120° works."
+   "So a = 60° and b = 120° works. Now find another way."
   ],
   "why": "Half of 360° is 180°.",
   "say": [

@@ -315,7 +315,7 @@
    "6 cm is 60 mm.",
    "Pick some more mm, less than 10: 4 mm.",
    "60 + 4 = 64.",
-   "So 6 cm 4 mm = 64 mm."
+   "So 6 cm 4 mm = 64 mm. Now find another way."
   ],
   "why": "Each cm is 10 mm.",
   "say": [
@@ -501,7 +501,7 @@
    "4,000 mm is 4 m. That is 400 cm.",
    "5 m is 500 cm.",
    "The length is between 400 cm and 500 cm.",
-   "So 450 cm works."
+   "So 450 cm works. Now find another way."
   ],
   "why": "We can compare lengths in the same unit.",
   "say": [
