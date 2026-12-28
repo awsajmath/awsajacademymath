@@ -209,6 +209,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-0": {
+  "asks": {"n": 4, "3": "How many children have a rabbit?"},
   "goal": "We find: how many children have a rabbit.",
   "steps": [
    "Find the rabbit bar.",
@@ -285,12 +286,12 @@
   "seePics": [{"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0]]}, {"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0], ["arrow", 211.9, 90.0, 93.4, 90.0], ["arrow", 413.4, 222.0, 93.4, 222.0], ["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25]]}, [{"k": "own", "h": 290, "marks": [["ring", 209.9, 86.0, 70.5, 228.0], ["ring", 411.4, 218.0, 70.5, 96.0], ["arrow", 211.9, 90.0, 93.4, 90.0], ["arrow", 413.4, 222.0, 93.4, 222.0], ["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25]]}, {"k": "eq", "rows": ["10 − 4"]}], [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = ?"]}], [{"k": "own", "h": 290, "marks": [["t", 245.2, 111.1, "10", "k", 25], ["t", 446.6, 243.1, "4", "k", 25], ["line", 213.9, 222.0, 477.9, 222.0, "b"], ["ring", 210.9, 87.0, 68.5, 138.0], ["t", 313.6, 156.0, "?", "r", 30]]}, {"k": "eq", "rows": ["10 − 4 = ?"]}]]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 pairs of children who have 12 points in all.",
   "steps": [
    "Read the bars: Noor 4, Hamad 8, Sara 7, Ali 5.",
    "Look for 2 numbers that add to 12.",
    "4 + 8 = 12.",
-   "So Noor and Hamad have 12 points."
+   "So Noor and Hamad have 12 points. Now find another way."
   ],
   "why": "The top of each bar shows the number.",
   "say": [
@@ -450,12 +451,12 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 true sentences about who or what has more.",
   "steps": [
    "Read 2 bars: dog 7 and fish 3.",
    "Dog is the taller bar.",
    "Subtract: 7 − 3 = 4.",
-   "So dog has 4 more than fish."
+   "So dog has 4 more than fish. Now find another way."
   ],
   "why": "How many more is the difference between 2 bars.",
   "say": [

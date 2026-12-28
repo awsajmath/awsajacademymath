@@ -238,7 +238,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which other coins make 50 dh?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 ways to make QR 6 and 50 dh.",
   "steps": [
    "Make QR 6 with a QR 5 note and a QR 1 note.",
    "Draw a 50 dh coin.",

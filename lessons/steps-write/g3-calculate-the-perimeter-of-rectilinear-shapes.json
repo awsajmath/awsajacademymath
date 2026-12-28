@@ -158,7 +158,7 @@
   "answer": "The perimeter is 40 cm."
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape with 6 sides and a perimeter of 20 units.",
   "steps": [
    "Start with a rectangle: 6 long and 4 high. Its perimeter is 20.",
    "Cut a small rectangle out of 1 corner.",
@@ -264,7 +264,7 @@
    "A rectangle has 2 long sides and 2 short sides.",
    "1 long side and 1 short side make 12.",
    "10 + 2 = 12.",
-   "So 10 + 2 + 10 + 2 = 24."
+   "So 10 + 2 + 10 + 2 = 24. Now find another way."
   ],
   "why": "The 4 sides add to the perimeter.",
   "say": [

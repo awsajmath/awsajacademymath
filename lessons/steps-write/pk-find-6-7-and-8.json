@@ -520,7 +520,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "5 on top. How many below?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many counters to draw for our number.",
   "steps": [
    "Circle 7.",
    "Draw counters and count to 7.",

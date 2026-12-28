@@ -533,12 +533,12 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "1": "How big must it be to round up to 400,000?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that round to 400,000.",
   "steps": [
    "The number starts with 3, so it must round up.",
    "350,000 is halfway. It rounds up.",
    "Pick 360,000.",
-   "So 360,000 rounds to 400,000."
+   "So 360,000 rounds to 400,000. Now find another way."
   ],
   "why": "Halfway or more rounds up.",
   "say": [

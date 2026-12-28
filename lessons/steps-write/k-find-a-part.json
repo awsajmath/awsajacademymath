@@ -263,7 +263,7 @@
    "The whole is 9.",
    "Pick 6 coins out.",
    "Count on to 9: 7, 8, 9. That is 3.",
-   "So 3 coins are under the cup."
+   "So 3 coins are under the cup. Now find another way."
   ],
   "why": "The 2 parts make the whole.",
   "say": [
@@ -331,7 +331,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "How many more from 4 to 9?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the whole and the other part.",
   "steps": [
    "Pick 9 for the whole.",
    "One part is 4.",

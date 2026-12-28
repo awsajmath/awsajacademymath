@@ -484,7 +484,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How can we make 4 equal parts another way?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different flags with 1 fourth red.",
   "steps": [
    "Flag 1: draw 3 lines down. Make 4 equal strips.",
    "Color 1 strip red.",

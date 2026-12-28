@@ -9,7 +9,7 @@ let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
 const G = o => Object.assign({ since: '2026-12-20', pace: 'Standard' }, o);
 const MT = { v: 1, name: 'Ms Noor', grades: ['G2', 'G3'], groups: [G({ id: 'gT', name: 'Tigers', path: 'grade', grade: 'G3' }), G({ id: 'gE', name: 'Eagles', path: 'grade', grade: 'G2' }),
-  G({ id: 'gF', name: 'Falcons', path: 'iv', strand: 'multiplication-division-operations', start: 'G2', follow: 'G3', given: { 'strand:multiplication-division-operations:d:1': 'g' } })] };   // Form A is given, so the next step is a lesson (audit #42)
+  G({ id: 'gF', name: 'Falcons', path: 'iv', strand: 'multiplication-division-operations', start: 'G2', follow: 'G3', way: 'short', ok: { 'd:1': 1 }, given: { 'strand:multiplication-division-operations:d:1': 'g' } })] };   // Form A is given and its start grade is chosen (ok), so the next step is a lesson (audit #42)
 async function open(b, w, h, ls, day) {
   const ctx = await b.newContext({ viewport: { width: w, height: h } });
   await ctx.addInitScript(([ls, day]) => { window.AWSAJ_TODAY = day; if (!sessionStorage.getItem('ri')) { localStorage.clear(); for (const k in ls) localStorage.setItem(k, JSON.stringify(ls[k])); sessionStorage.setItem('ri', '1'); } }, [ls, day || '2027-01-05']);

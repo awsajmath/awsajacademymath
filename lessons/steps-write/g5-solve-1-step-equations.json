@@ -389,7 +389,7 @@
   "makePics": [-1, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": "n"}]]}, {"k": "gk", "p": [["grp", 6, 7, {"k": "ring", "lab": ["?", "", "", "", "", ""]}]]}]
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 equations with the answer x = 6.",
   "steps": [
    "Put 6 in place of x.",
    "Choose + 5: 6 + 5 = 11.",

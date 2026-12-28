@@ -452,7 +452,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "The cone was last and in the middle. Where can it go now?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different repeating parts with cubes and a cone.",
   "steps": [
    "There are 3 places in the repeating part.",
    "Put the cone last: cube, cube, cone.",
@@ -470,7 +470,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "Which shape is in box 5?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a pattern of 6 shapes with a square in 5th place.",
   "steps": [
    "Pick a repeating part: square, circle.",
    "Draw it again and again: 6 shapes.",

@@ -280,7 +280,7 @@
    "Draw 2 groups.",
    "Put 6 dots in each group.",
    "Count all: 12 dots.",
-   "So 6 + 6 = 12."
+   "So 6 + 6 = 12. Now find another way."
   ],
   "why": "Equal groups have the same number in each.",
   "say": [
@@ -493,7 +493,7 @@
   "pic": {"fp": "1wjc371", "make": [["Make 3 towers of 5 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [5, 10], "top": "5 + 5 + 5"}], ["Make 5 towers of 3 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [3, 6, 9, 12], "top": "3 + 3 + 3 + 3 + 3"}], ["Put 1 counter for each cube. Is one line longer?", {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"], [5, "r"]], {"per": 16}], ["cu", [[3, "r"], [3, "b"], [3, "r"], [3, "b"], [3, "r"]], {"per": 16}]]}]], "see": [["Look at the 2 pictures: groups of 5 and groups of 3.", {"k": "own"}], ["Draw a bar with 3 parts of 5.", [{"k": "own", "marks": [["ring", 2, 2, 240, 72]], "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}]}]], ["Draw a bar with 5 parts of 3 under it.", [{"k": "own", "marks": [["ring", 0, 80, 372, 76]], "h": 140, "crop": [-4, 0, 380, 160]}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["Look at the ends of the bars. Count each bar.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["So circle True or False. Write what both make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-10": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many dots make 3 equal groups, and the total.",
   "steps": [
    "Find the group with the most dots: 5.",
    "Draw 3 more dots with the 2 dots.",

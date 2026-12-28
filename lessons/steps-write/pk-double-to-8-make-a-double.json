@@ -402,7 +402,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "Put 2 in. How many come out?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: all the numbers the doubling pot can make.",
   "steps": [
    "Put 1 in. 2 comes out.",
    "Put 2 in. 4 comes out.",
@@ -419,7 +419,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M210 3h64v82h-64z", "y"], ["t", 242.0, 44, "2", "k", 36]]}, {"k": "own", "marks": [["paint", "M210 3h64v82h-64z", "y"], ["t", 242.0, 44, "2", "k", 36], ["paint", "M132 3h64v82h-64z", "y"], ["t", 164.0, 44, "4", "k", 36]]}, {"k": "own", "marks": [["paint", "M210 3h64v82h-64z", "y"], ["t", 242.0, 44, "2", "k", 36], ["paint", "M132 3h64v82h-64z", "y"], ["t", 164.0, 44, "4", "k", 36], ["paint", "M522 3h64v82h-64z", "y"], ["t", 554.0, 44, "6", "k", 36], ["paint", "M366 3h64v82h-64z", "y"], ["t", 398.0, 44, "8", "k", 36]]}, {"k": "own", "marks": [["paint", "M210 3h64v82h-64z", "y"], ["t", 242.0, 44, "2", "k", 36], ["paint", "M132 3h64v82h-64z", "y"], ["t", 164.0, 44, "4", "k", 36], ["paint", "M522 3h64v82h-64z", "y"], ["t", 554.0, 44, "6", "k", 36], ["paint", "M366 3h64v82h-64z", "y"], ["t", 398.0, 44, "8", "k", 36]]}]}
  },
  "youdo-5": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the double of the number we pick.",
   "steps": [
    "Pick 3. Draw 3 dots.",
    "Draw the same again: 3 dots.",

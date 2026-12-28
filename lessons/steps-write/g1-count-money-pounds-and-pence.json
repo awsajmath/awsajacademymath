@@ -369,7 +369,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Is 25 dh more or less than QR 1?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: an amount of money between QR 6 and QR 7.",
   "steps": [
    "Draw QR 5 and QR 1: QR 6.",
    "Draw a 25 dh coin.",
@@ -476,12 +476,12 @@
   "ask": "Noor says: “QR 10 and 25 dh is 35 dh.” True or false? Explain. {True|*False} // I know because [riyals and dirhams are not the same]."
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 amounts we can make with 1 note and 2 coins.",
   "steps": [
    "Pick QR 5.",
    "Pick 25 dh and 10 dh.",
    "25 + 10 = 35.",
-   "So I have QR 5 and 35 dh."
+   "So I have QR 5 and 35 dh. Now find another way."
   ],
   "why": "Count riyals and dirhams apart.",
   "say": [

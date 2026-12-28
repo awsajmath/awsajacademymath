@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 5 more than 30?"},
   "goal": "We find: the next number in 5s: 20, 25, 30, ?",
   "steps": [
    "Read 20, 25, 30.",
@@ -215,7 +216,7 @@
   "answer": "There are 30 minutes in half an hour."
  },
  "youdo-2": {
-  "asks": {"n": 5, "2": "How many minutes are in the shaded quarter?"},
+  "asks": {"n": 4, "1": "How many minutes are in the shaded quarter?"},
   "goal": "We decide: which time is a quarter of an hour.",
   "steps": [
    "Shade a quarter of a clock: 12 around to the 3.",
@@ -283,7 +284,7 @@
   "answer": "1 hour > 50 minutes."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many minutes Omar reads and how many he draws.",
   "steps": [
    "1 hour is 60 minutes.",
    "Pick 40 minutes to read.",
@@ -485,12 +486,12 @@
   ]
  },
  "youdo-10": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times between 1 hour and 90 minutes.",
   "steps": [
    "1 hour is 60 minutes.",
    "Add some minutes: 60 + 10 = 70.",
    "70 is more than 60 and less than 90.",
-   "So 1 hour and 10 minutes works."
+   "So 1 hour and 10 minutes works. Now find another way."
   ],
   "why": "1 hour is 60 minutes, so we add the extra minutes to 60.",
   "say": [

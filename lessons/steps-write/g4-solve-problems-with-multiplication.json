@@ -303,12 +303,12 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 new facts from 35 × 20 = 700.",
   "steps": [
    "Start with 20 groups: 700.",
    "Add 1 more group of 35.",
    "700 + 35 = 735.",
-   "So 35 × 21 = 735."
+   "So 35 × 21 = 735. Now find another way."
   ],
   "why": "1 more group adds 35.",
   "say": [
@@ -699,7 +699,7 @@
    "Pick a factor pair: 24 = 4 × 6.",
    "125 × 4 = 500.",
    "500 × 6 = 3,000.",
-   "So 125 × 24 = 3,000."
+   "So 125 × 24 = 3,000. Now find another way."
   ],
   "why": "× 4 and then × 6 is the same as × 24.",
   "say": [

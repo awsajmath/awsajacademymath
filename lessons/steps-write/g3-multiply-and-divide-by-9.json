@@ -414,7 +414,7 @@
    "Pick a number: 5.",
    "5 × 10 = 50.",
    "Each group has 1 too many. Take away 5.",
-   "So 5 × 9 = 50 − 5 = 45."
+   "So 5 × 9 = 50 − 5 = 45. Now find another way."
   ],
   "why": "9 is 1 less than 10 in every group.",
   "say": [

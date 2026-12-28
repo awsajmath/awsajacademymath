@@ -552,20 +552,27 @@
        "ccss": [
         "5.MD.B.2"
        ],
-       "prompt": "Find the mean of 8, 3 and 7.",
-       "form_prompt": "Find the mean of 8, 3 and 7.",
-       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
-       "kind": "number",
+       "prompt": "Find the total water in the 1/2-liter cups.",
+       "form_prompt": "Find the total water in the 1/2-liter cups.",
+       "help": "Look at the line plot. Each X is 1 cup. Find the X's above one half. How many liters of water are in all the one-half-liter cups?",
+       "kind": "measure",
        "choices": [],
-       "answer": "6",
+       "answer": "3 liters",
        "accept": [
-        "6",
-        "six"
+        "3 liters",
+        "3",
+        "3 L",
+        "3L",
+        "3 l",
+        "3l",
+        "3 liter",
+        "three",
+        "three liters"
        ],
-       "read_aloud": "Look at the cube towers. Level the towers, or add and share. What is the mean of 8, 3 and 7?",
-       "picture": "3 cube towers side by side, each its own color, 8, 3 and 7 cubes tall, with the number under each",
+       "read_aloud": "Look at the line plot. Each X is 1 cup. Find the X's above one half. How many liters of water are in all the one-half-liter cups?",
+       "picture": "A line plot from 0 to 1 in fourths, Water in cups (liters): 2 X's above 1/4, 6 above 1/2, 3 above 3/4, 1 above 1 (the lesson's fplot)",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-A3.png",
-       "source_lesson": "g5-the-mean"
+       "source_lesson": "g5-fraction-line-plots"
       }
      ]
     }
@@ -1095,20 +1102,27 @@
        "ccss": [
         "5.MD.B.2"
        ],
-       "prompt": "Find the mean of 5, 9 and 7.",
-       "form_prompt": "Find the mean of 5, 9 and 7.",
-       "help": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
-       "kind": "number",
+       "prompt": "Find the total milk in the 1/2-liter bottles.",
+       "form_prompt": "Find the total milk in the 1/2-liter bottles.",
+       "help": "Look at the line plot. Each X is 1 bottle. Find the X's above one half. How many liters of milk are in all the one-half-liter bottles?",
+       "kind": "measure",
        "choices": [],
-       "answer": "7",
+       "answer": "2 liters",
        "accept": [
-        "7",
-        "seven"
+        "2 liters",
+        "2",
+        "2 L",
+        "2L",
+        "2 l",
+        "2l",
+        "2 liter",
+        "two",
+        "two liters"
        ],
-       "read_aloud": "Look at the cube towers. Level the towers, or add and share. What is the mean of 5, 9 and 7?",
-       "picture": "3 cube towers side by side, each its own color, 5, 9 and 7 cubes tall, with the number under each",
+       "read_aloud": "Look at the line plot. Each X is 1 bottle. Find the X's above one half. How many liters of milk are in all the one-half-liter bottles?",
+       "picture": "A line plot from 0 to 1 in fourths, Milk in bottles (liters): 3 X's above 1/4, 4 above 1/2, 1 above 3/4, 2 above 1 (the lesson's fplot)",
        "image": "/lessons/tests/strand-statistics-data/paper/STA-G5-B3.png",
-       "source_lesson": "g5-the-mean"
+       "source_lesson": "g5-fraction-line-plots"
       }
      ]
     }

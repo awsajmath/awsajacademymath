@@ -452,7 +452,7 @@
    "Pick boxes of 10.",
    "How many tens are in 4,000? 400 tens.",
    "400 × 10 = 4,000.",
-   "So the school can buy 400 boxes of 10."
+   "So the school can buy 400 boxes of 10. Now find another way."
   ],
   "why": "When the box is 10 times bigger, we need 10 times fewer.",
   "say": [
@@ -610,7 +610,7 @@
    "3,000 has 30 hundreds.",
    "I need more than 30. Pick 35.",
    "35 × 100 = 3,500.",
-   "So there are 35 hundreds in 3,500."
+   "So there are 35 hundreds in 3,500. Now find another way."
   ],
   "why": "× 100 moves every digit 2 places left.",
   "say": [

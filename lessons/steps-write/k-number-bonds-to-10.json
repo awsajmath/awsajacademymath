@@ -162,6 +162,7 @@
   "answer": "4 more cubes make 10."
  },
  "wedo-0": {
+  "asks": {"n": 4, "1": "How many counters are yellow?"},
   "goal": "We find: the bond to 10 on the frame",
   "steps": [
    "Count the red: 1.",
@@ -271,6 +272,7 @@
   }
  },
  "youdo-0": {
+  "asks": {"n": 4, "1": "How many counters are yellow?"},
   "goal": "We find: the bond to 10 on the frame",
   "steps": [
    "Count the red: 9.",
@@ -302,6 +304,7 @@
   }
  },
  "youdo-1": {
+  "asks": {"n": 4, "1": "How many counters are yellow?"},
   "goal": "We find: the bond to 10 on the frame",
   "steps": [
    "Count the red: 0.",
@@ -365,6 +368,7 @@
   "answer": "The missing part is 3."
  },
  "youdo-4": {
+  "asks": {"n": 5, "3": "How can we see the other fact?"},
   "goal": "We find: 2 facts for the ten frame",
   "steps": [
    "Count the red: 7.",
@@ -462,6 +466,7 @@
   "fill": ["5"]
  },
  "youdo-7": {
+  "asks": {"n": 4, "2": "How can we color a different bond?"},
   "goal": "We find: 2 ways to make 10",
   "steps": [
    "Color 3 squares red.",
@@ -593,7 +598,7 @@
    "Give Sara 6.",
    "Count on to 10: 7, 8, 9, 10. That is 4 for Ali.",
    "6 is more than 4.",
-   "So 6 + 4 = 10."
+   "So 6 + 4 = 10. Now find another way."
   ],
   "why": "There are many bonds to 10.",
   "say": [

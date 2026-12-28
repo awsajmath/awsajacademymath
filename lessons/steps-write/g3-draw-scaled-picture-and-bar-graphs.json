@@ -239,7 +239,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Do 25, 15 and 10 make the right total?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 bars to draw that show 50 votes in all.",
   "steps": [
    "Pick 3 different numbers from the scale: 25, 15, 10.",
    "25 + 15 + 10 = 50.",
@@ -407,7 +407,7 @@
    "Choose a key: 1 circle = 10 riyals.",
    "Count in 10s to 40: 10, 20, 30, 40.",
    "That is 4 circles.",
-   "So 4 circles show QR 40."
+   "So 4 circles show QR 40. Now find another way."
   ],
   "why": "The key tells how much each circle is worth.",
   "say": [

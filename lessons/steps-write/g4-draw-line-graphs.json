@@ -336,7 +336,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "How many jumps of 10 make 80?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 4 numbers that fit a scale of 10s.",
   "steps": [
    "The scale goes 0, 10, 20, 30 and more.",
    "Pick numbers less than 100: 15, 40, 55, 80.",

@@ -233,12 +233,12 @@
   "answer": "a = 7 cm."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different L shapes with a perimeter of 20 cm.",
   "steps": [
    "Draw a corner: 6 cm across and 4 cm up.",
    "Finish the L: 2, 2, 4 and 2.",
    "Add all 6 sides: 6 + 4 + 2 + 2 + 4 + 2 = 20.",
-   "So the perimeter is 20 cm."
+   "So the perimeter is 20 cm. Now find another way."
   ],
   "why": "The perimeter is all the sides added together.",
   "say": [
@@ -463,7 +463,7 @@
    "Pick 3 and 5.",
    "The 2 sides across the top add to 6, like the bottom.",
    "8 + 8 + 6 + 6 = 28.",
-   "So a = 3, b = 5 and the perimeter is 28 cm."
+   "So a = 3, b = 5 and the perimeter is 28 cm. Now find another way."
   ],
   "why": "Opposite sides add to the same length.",
   "say": [

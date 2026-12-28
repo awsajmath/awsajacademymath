@@ -406,7 +406,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "Which color can go first now?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to color a repeat of red and blue.",
   "steps": [
    "Color red, red, blue. Do it again.",
    "In the next row, put blue first.",

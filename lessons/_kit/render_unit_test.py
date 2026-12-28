@@ -2008,7 +2008,7 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
             f'name and enter their answers. <b>Teacher read aloud</b>: read each question from the script below and enter the student\'s answer.</li>'
             f'<li>{ra}Point to the pictures; do not read out numbers that are only in a picture.</li>'
             f'<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right. Score out of '
-            f'{len(its)}. <b>Secure</b> 80% or more, <b>Developing</b> 50% or more, else <b>Beginning</b>.</li>'
+            f'{len(its)}. <b>At Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li>'
             f'<li>Every question is a problem from the lesson named in the table, drawn the same way, with new numbers. When a question is '
             f'wrong, that lesson teaches the skill.</li></ul>')
     if u.get('kind') == 'rung':
@@ -2020,9 +2020,9 @@ def notes_html(uid, tr, form, its, by, tw, untested, part1=None):
     title = f'{u.get("kind_title", "Unit assessment")}: {H.escape(u["name"])} · {VNAME[tr]} · {fname} · Key'
     cols = ''.join(f'<th>{k0 + n}</th>' for n in range(1, len(its) + 1))
     body = ''.join(f'<tr><td class="nm"></td>{"<td></td>" * (len(its) + 2)}</tr>' for _ in range(18))
-    rec = (f'<div class="pg"><h1>{title}: {"Part 2 " if p1 else ""}class record<small>1 point per question. Secure 80% or more, Developing 50% or more, '
-           f'else Beginning. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}'
-           f'<th>Score<br>/ {len(its)}</th><th>Band</th></tr>{body}</table></div>')
+    rec = (f'<div class="pg"><h1>{title}: {"Part 2 " if p1 else ""}class record<small>1 point per question. At Target 80% or more, Approaching 60 to 79%, '
+           f'Emerging 59% or less. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student (first name or number)</th>{cols}'
+           f'<th>Score<br>/ {len(its)}</th><th>Level</th></tr>{body}</table></div>')
     if form == 'pre' and not p1 and (part1 or {}).get('none_why'):
         lead = lead.replace('</p>', f' <b>No Part 1 on this pre-assessment:</b> {H.escape(part1["none_why"])}. Give it as one part.</p>', 1)
     if p1:
@@ -2184,7 +2184,7 @@ def forms_json(uid, plans, part1=None):
                      'copy, Teacher read aloud). Each version covers only the lessons that pacing taught in the unit.',
                unit=uid, name=u['name'], grade=u['grade'], strand=u['strand'], slug=slug(uid),
                ways=['Student online', 'Teacher entered paper copy', 'Teacher read aloud'],
-               bands=dict(secure=0.8, developing=0.5),
+               bands=dict(target=0.8, approaching=0.6),
                normalize=['strip', 'lowercase', 'collapse_spaces', 'remove_commas_in_numbers', 'unicode_fractions',
                           'units_long_or_short', 'money_QR_either_side'], versions={})
     for tr, P in plans.items():

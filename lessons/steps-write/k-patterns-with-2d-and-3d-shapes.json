@@ -56,6 +56,7 @@
   "answer": "A is longer."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which part of the pattern repeats?"},
   "goal": "We find: the part that repeats and the next 2 shapes.",
   "steps": [
    "Touch each shape. Say its name.",
@@ -297,6 +298,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which part of the pattern repeats?"},
   "goal": "We find: the part that repeats and the next 2 shapes.",
   "steps": [
    "Touch each shape. Say its name.",
@@ -552,7 +554,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What different part can row 2 repeat?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different repeating patterns that start the same.",
   "steps": [
    "Row 1: repeat circle, square.",
    "Draw circle, square, circle, square.",

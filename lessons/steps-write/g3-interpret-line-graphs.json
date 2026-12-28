@@ -287,7 +287,7 @@
    "At 8 o'clock it is 20 °C.",
    "Add 10: look for 30 °C.",
    "It is 30 °C at 10 o'clock.",
-   "So 8 o'clock and 10 o'clock have a difference of 10 °C."
+   "So 8 o'clock and 10 o'clock have a difference of 10 °C. Now find another way."
   ],
   "why": "Go up to the line, then across to read the temperature.",
   "say": [

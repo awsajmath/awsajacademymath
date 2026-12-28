@@ -308,7 +308,7 @@
    "Each tower has 5 cubes.",
    "Think of 3 towers. Count in 5s: 5, 10, 15.",
    "That is 15 cubes and none are left.",
-   "So 15 ÷ 5 = 3 towers."
+   "So 15 ÷ 5 = 3 towers. Now find another way."
   ],
   "why": "The cubes are made of equal groups of 5.",
   "say": [

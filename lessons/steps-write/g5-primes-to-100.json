@@ -118,6 +118,7 @@
   "fill": ["=not prime", "=prime"]
  },
  "ido-2": {
+  "asks": {"n": 4, "3": "How many factors does 53 have?"},
   "goal": "We decide: is 53 prime?",
   "steps": [
    "Go in order. Start at 1: 1 × 53 = 53.",
@@ -660,12 +661,12 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Is 31 prime? What are its factors?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 pairs of primes with their digits turned around.",
   "steps": [
    "Pick a prime: 13.",
    "Turn the digits around: 31.",
    "31 has only 2 factors: 1 and 31.",
-   "So 13 and 31 are both prime."
+   "So 13 and 31 are both prime. Now find another way."
   ],
   "why": "A prime number has exactly 2 factors.",
   "say": [

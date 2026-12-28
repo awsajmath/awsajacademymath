@@ -7173,7 +7173,7 @@
 },
 {
 "slug": "g1-tell-time-to-the-hour",
-"name": "Tell time to the hour",
+"name": "Tell time to the next hour",
 "ccss": [
 "1.MD.B.3",
 "2.MD.C.7"
@@ -7242,7 +7242,7 @@
 "standard": [
 {
 "slug": "g1-tell-time-to-the-hour",
-"name": "Tell time to the hour",
+"name": "Tell time to the next hour",
 "ccss": [
 "1.MD.B.3",
 "2.MD.C.7"
@@ -21604,7 +21604,7 @@
 },
 {
 "slug": "pk-subitise-1-2-and-3",
-"title": "Subitise 1, 2 and 3",
+"title": "Subitize 1, 2 and 3",
 "kind": "core",
 "critical": false,
 "short": false,
@@ -21628,7 +21628,7 @@
 },
 {
 "slug": "pk-subitise-4-and-5",
-"title": "Subitise 4 and 5",
+"title": "Subitize 4 and 5",
 "kind": "core",
 "critical": false,
 "short": false,
@@ -21700,7 +21700,7 @@
 },
 {
 "slug": "pk-subitise-0-to-5",
-"title": "Subitise 0 to 5",
+"title": "Subitize 0 to 5",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -21724,7 +21724,7 @@
 },
 {
 "slug": "pk-conceptual-subitising-to-5",
-"title": "Conceptual subitising to 5",
+"title": "Conceptual subitizing to 5",
 "kind": "core",
 "critical": false,
 "short": false,
@@ -21788,7 +21788,7 @@
 },
 {
 "slug": "pk-conceptual-subitising",
-"title": "Conceptual subitising",
+"title": "Conceptual subitizing",
 "kind": "optional",
 "critical": false,
 "short": false,
@@ -21812,7 +21812,7 @@
 },
 {
 "slug": "pk-conceptual-subitising-to-10",
-"title": "Conceptual subitising to 10",
+"title": "Conceptual subitizing to 10",
 "kind": "core",
 "critical": false,
 "short": false,
@@ -24649,7 +24649,7 @@
 },
 {
 "slug": "g1-recognise-a-third",
-"title": "Recognise a third",
+"title": "Recognize a third",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -26082,7 +26082,7 @@
 },
 {
 "slug": "g2-equivalent-lengths-metres-and-centimetres",
-"title": "Equivalent lengths (metres and centimetres)",
+"title": "Equivalent lengths (meters and centimeters)",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -26447,7 +26447,7 @@
 },
 {
 "slug": "g1-measure-in-millilitres",
-"title": "Measure in millilitres",
+"title": "Measure in milliliters",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -26471,7 +26471,7 @@
 },
 {
 "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
-"title": "Measure capacity and volume in litres and millilitres",
+"title": "Measure capacity and volume in liters and milliliters",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -26865,7 +26865,7 @@
 },
 {
 "slug": "g4-cubic-centimetres",
-"title": "Cubic centimetres",
+"title": "Cubic centimeters",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -27060,7 +27060,7 @@
 },
 {
 "slug": "pk-visualise-from-different-positions",
-"title": "Visualise from different positions",
+"title": "Visualize from different positions",
 "kind": "optional",
 "critical": false,
 "short": false,

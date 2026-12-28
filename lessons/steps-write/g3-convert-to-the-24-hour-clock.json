@@ -453,7 +453,7 @@
   "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"3": "r", "15": "b"}, "j": [[3, 15, "+12", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "3 + 12 = {b:15}", 36]]}, {"k": "gk", "p": [["row", ["t", "3:45 p.m.", "k", 32], ["dig", "15:45"], {"gap": 40}]]}, {"k": "gk", "p": [["dig", "03:45"], ["nl", 0, 24, 1, {"m": {"3": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["row", ["col", ["dig", "03:45"], ["t", "3:45 a.m.", "k", 24]], ["col", ["dig", "15:45"], ["t", "3:45 p.m.", "k", 24]], {"gap": 70}], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-12": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times in my day, written in both ways.",
   "steps": [
    "Breakfast is at 7:15 a.m. a.m. hours stay the same: 07:15.",
    "Homework is at 4:30 p.m. 4 + 12 = 16.",

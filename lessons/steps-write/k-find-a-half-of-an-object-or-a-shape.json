@@ -212,6 +212,7 @@
   "answer": "Draw a line up and down (or across) the middle of the plus shape."
  },
  "wedo-3": {
+  "asks": {"n": 4, "2": "Which circle has 2 equal parts?"},
   "goal": "We find: the circle that is split in half.",
   "steps": [
    "Look at A. 1 part is big and 1 part is small. Not equal.",

@@ -405,7 +405,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "At 7:35, where is the short hand?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 times between 7:30 and 8:00 to draw.",
   "steps": [
    "Pick 7:35. The long hand points to 7.",
    "The short hand is just past halfway from 7 to 8.",
@@ -427,7 +427,7 @@
    "Pick 40 minutes past 3.",
    "Count in 5s from 40 to 60: 20 minutes.",
    "The next hour is 4.",
-   "So it is 20 minutes to 4."
+   "So it is 20 minutes to 4. Now find another way."
   ],
   "why": "There are 60 minutes in an hour.",
   "say": [

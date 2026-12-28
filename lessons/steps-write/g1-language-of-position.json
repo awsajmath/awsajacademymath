@@ -1,5 +1,6 @@
 {
  "warm-1": {
+  "asks": {"n": 4, "2": "What is 5 more than 15?"},
   "goal": "We find: the next number in 5s: 5, 10, 15, ?",
   "steps": [
    "Read 5, 10, 15.",
@@ -270,7 +271,7 @@
    "Pick a thing that is not at the end: the ball.",
    "Look left of the ball: the cat.",
    "Look right of the ball: the car.",
-   "So the ball is between the cat and the car."
+   "So the ball is between the cat and the car. Now find another way."
   ],
   "why": "A thing is between when there is one on its left and one on its right.",
   "say": [

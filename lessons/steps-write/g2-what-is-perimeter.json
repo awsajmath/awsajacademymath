@@ -108,7 +108,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which other shape can 4 squares make? What is its perimeter?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 shapes from 4 squares with different perimeters.",
   "steps": [
    "Draw 2 rows of 2 squares.",
    "Count the sides on the edge: 8 cm.",

@@ -541,7 +541,7 @@
    "Pick cards 3 and 5.",
    "5 is more than 3.",
    "The can is heavier, so it gets 5.",
-   "So the apple is 3 cubes and the can is 5 cubes."
+   "So the apple is 3 cubes and the can is 5 cubes. Now find another way."
   ],
   "why": "More cubes means heavier.",
   "say": [
@@ -658,7 +658,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Do we need more or fewer than 6?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many cubes to draw so the ball stays down.",
   "steps": [
    "The mass of the ball is 6 cubes.",
    "6 cubes make the scale level.",

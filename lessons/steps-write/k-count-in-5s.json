@@ -283,7 +283,7 @@
    "Start with 15.",
    "Count on 5: 20.",
    "Count on 5: 25.",
-   "So I count 15, 20, 25."
+   "So I count 15, 20, 25. Now find another way."
   ],
   "why": "The 5s end in 5 or 0.",
   "say": [
@@ -438,7 +438,7 @@
  },
  "youdo-9": {
   "asks": {"n": 3, "1": "How many fingers are on 3 hands?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many fingers the hands have.",
   "steps": [
    "Draw 3 hands.",
    "Count in 5s: 5, 10, 15.",

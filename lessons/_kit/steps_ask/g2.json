@@ -7,7 +7,8 @@
  "g2-add-1s-across-a-10": {
   "warm-3": {"k": 1, "ask": "Count on 10 and then 5. What numbers do we say?", "n": 3, "step": "Count on: 35, 40 dh.", "w": "c4986032"},
   "pre-1": {"k": 2, "ask": "How many jumps from 3 to 8?", "n": 3, "step": "So 8 = 3 + 5.", "w": "86642e97"},
-  "exit-1": {"k": 1, "ask": "What is 254 + 6? Is it 250?", "n": 3, "step": "254 + 6 = 260. It is not 250. That is False.", "w": "36b4fbc9"}
+  "exit-1": {"k": 1, "ask": "What is 254 + 6? Is it 250?", "n": 3, "step": "254 + 6 = 260. It is not 250. That is False.", "w": "36b4fbc9"},
+  "pre-0": {"k": 1, "ask": "How many jumps is it from 27 to 30?", "n": 3, "step": "27, 28, 29, 30. That is 3 jumps.", "w": "65a91f0f"}
  },
  "g2-add-2-digit-and-3-digit-numbers": {
   "warm-2": {"k": 1, "ask": "The hundreds are the same. Which digits do we compare next?", "n": 3, "step": "Look at the tens: 7 and 6. 7 is more.", "w": "be41b553"},
@@ -16,7 +17,8 @@
  "g2-add-and-subtract-100s": {
   "warm-1": {"k": 1, "ask": "How many sides do you count around the shape?", "n": 4, "step": "Count each side once: 1, 2, 3, 4, 5.", "w": "4f37d2f5"},
   "warm-2": {"k": 1, "ask": "Start at 25. What do we say for each 10 dh?", "n": 3, "step": "Count on: 35, 45 dh.", "w": "ddc8bed8"},
-  "pre-2": {"k": 5, "ask": "We have 500. What do we say for one more ten?", "n": 8, "step": "Count on the tens. 510.", "w": "3b9290ac"}
+  "pre-2": {"k": 5, "ask": "We have 500. What do we say for one more ten?", "n": 8, "step": "Count on the tens. 510.", "w": "3b9290ac"},
+  "wedo-2": {"k": 3, "ask": "What mistake did Ahmed make?", "n": 5, "step": "Ahmed took away the 4 tens too.", "w": "d00d9a97"}
  },
  "g2-add-and-subtract-10s": {
   "warm-1": {"k": 1, "ask": "Count on from 10. What do we say for the other coins?", "n": 3, "step": "Count on: 20, 25, 26 dh.", "w": "cba6f6ac"},
@@ -28,18 +30,19 @@
   "pre-2": {"k": 7, "ask": "We have 520. What do we say when we add a one?", "n": 11, "step": "Count on the ones. 521.", "w": "db0a8a12"},
   "wedo-1": {"k": 2, "ask": "Look at 475 to 479. Which digits change?", "n": 4, "step": "Only the ones change.", "w": "0fa5b94d"},
   "youdo-4": {"k": 2, "ask": "Look at 486 to 481. Which digits change?", "n": 4, "step": "Only the ones change.", "w": "e0bcec31"},
-  "youdo-5": {"k": 1, "ask": "Look at 253 and 283. Which digit changed?", "n": 5, "step": "b) 253 + 3 = 283 changed the tens. False.", "w": "56affa0f"}
+  "youdo-5": {"k": 1, "ask": "Look at 253 and 283. Which digit changed?", "n": 5, "step": "b) 253 + 3 = 283 changed the tens. False.", "w": "56affa0f"},
+  "youdo-8": {"k": 1, "ask": "How far do we jump back from 759 to 753?", "n": 4, "step": "Jump back 6 from 759. You land on 753.", "w": "d99b9351"}
  },
  "g2-add-and-subtract-capacity-and-volume": {
   "pre-0": {"k": 1, "ask": "5 equal steps make 500 mL. How much is each step?", "n": 4, "step": "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.", "w": "7b4e363e"},
-  "wedo-2": {"k": 1, "ask": "Is 2 L the same as 2 mL?", "n": 5, "step": "2 L is 2 liters, not 2 mL.", "w": "b085ffca"},
-  "youdo-6": {"k": 1, "ask": "Which 2 amounts of milliliters can add to 900?", "n": 4, "step": "Pick milliliters that add to 900: 500 and 400.", "w": "39f09a20"}
+  "wedo-2": {"k": 0, "ask": "Is 2 L the same as 2 mL?", "n": 4, "step": "2 L is 2 liters, not 2 mL.", "w": "b085ffca"},
+  "youdo-6": {"k": 1, "ask": "Which 2 amounts of milliliters can add to 900?", "n": 4, "step": "Pick milliliters that add to 900: 500 and 400.", "w": "974b1619"}
  },
  "g2-add-and-subtract-mass": {
   "warm-1": {"k": 1, "ask": "How many grams more is each number?", "n": 3, "step": "Each number is 100 g more: 100, 200, 300, 400, 500.", "w": "0aabdb07"},
   "warm-2": {"k": 1, "ask": "Count in 5s all around the clock. Where do we stop?", "n": 3, "step": "Count in 5s around the clock: 5, 10, 15 ... 60.", "w": "d467cf84"},
   "wedo-2": {"k": 2, "ask": "How many kilograms is 1,000 g?", "n": 5, "step": "1,000 g has the same mass as 1 kg.", "w": "33b2dd15"},
-  "youdo-5": {"k": 3, "ask": "We have 4 kg. What is 200 g + 600 g?", "n": 4, "step": "So the total is 4 kg 800 g. Circle it.", "w": "7b2d34da"}
+  "youdo-5": {"k": 2, "ask": "We have 4 kg. What is 200 g + 600 g?", "n": 3, "step": "So the total is 4 kg 800 g. Circle it.", "w": "7b2d34da"}
  },
  "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones": {
   "warm-1": {"k": 3, "ask": "Where is the long hand at half past 9?", "n": 5, "step": "Half past 9: no. The long hand is not on 6.", "w": "cb890545"},
@@ -54,7 +57,7 @@
  },
  "g2-add-lengths": {
   "warm-3": {"k": 1, "ask": "Which number is greater: 90 or 100? How do you know?", "n": 3, "step": "100 has more digits than 90, so 100 is greater.", "w": "babd47ac"},
-  "youdo-7": {"k": 2, "ask": "How many millimeters is 3 cm?", "n": 4, "step": "3 cm = 30 mm.", "w": "ac3467b4"}
+  "youdo-7": {"k": 2, "ask": "How many millimeters is 3 cm?", "n": 4, "step": "3 cm = 30 mm.", "w": "b5c52a28"}
  },
  "g2-add-money-us-dollars-cents": {
   "warm-1": {"k": 1, "ask": "The hundreds are the same. Which number has more tens?", "n": 3, "step": "Look at the tens: 8 and 4. 8 is more.", "w": "33dad489"},
@@ -63,7 +66,7 @@
   "youdo-0": {"k": 1, "ask": "The notes make QR 2. How much do the coins make?", "n": 3, "step": "Then count on the coins in dirhams: 25, 50, 60, 65, 66 dh.", "w": "4066f7f5"},
   "youdo-5": {"k": 2, "ask": "Is 90 dh enough to make a new riyal?", "n": 4, "step": "90 dh is less than 100 dh. There is no new riyal.", "w": "a6d9a6b4"},
   "exit-1": {"k": 1, "ask": "The note is QR 5. How much do the coins make?", "n": 3, "step": "Then count on the coins in dirhams: 50, 75, 85 dh.", "w": "b4ae0dcd"},
-  "youdo-8": {"k": 1, "ask": "Which 2 amounts of dirhams can make 80?", "n": 4, "step": "Pick dirhams that make 80: 50 and 30.", "w": "f187a244"}
+  "youdo-8": {"k": 1, "ask": "Which 2 amounts of dirhams can make 80?", "n": 4, "step": "Pick dirhams that make 80: 50 and 30.", "w": "1f466ad9"}
  },
  "g2-add-two-numbers-across-a-10": {
   "warm-1": {"k": 1, "ask": "Count in 5s from 12 to 6. What do we say?", "n": 3, "step": "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.", "w": "bf0d849d"},
@@ -75,13 +78,15 @@
   "warm-3": {"k": 1, "ask": "Start at 25. What is 10 more? Then 5 more?", "n": 3, "step": "Count on: 35, 40 dh.", "w": "c4986032"},
   "pre-1": {"k": 2, "ask": "We ring 10 of the 13 tens. How many tens are left?", "n": 3, "step": "So 13 tens = 1 hundred + 3 tens.", "w": "6c353b09"},
   "wedo-1": {"k": 1, "ask": "438 + 245: which column has 10 or more?", "n": 5, "step": "438 + 245: 13 ones, 7 tens. Across a 10.", "w": "b15924e1"},
-  "youdo-5": {"k": 3, "ask": "794 + 114: which column has 10 or more?", "n": 5, "step": "794 + 114: 8 ones, 10 tens. Across a 100.", "w": "ad907e8b"}
+  "youdo-5": {"k": 3, "ask": "794 + 114: which column has 10 or more?", "n": 5, "step": "794 + 114: 8 ones, 10 tens. Across a 100.", "w": "ad907e8b"},
+  "pre-0": {"k": 2, "ask": "How many tens are there in all?", "n": 3, "step": "So 7 tens + 6 tens = 13 tens.", "w": "c22c079a"}
  },
  "g2-add-two-numbers-no-exchange": {
   "warm-1": {"k": 1, "ask": "Start at 10. What do we say as we add each coin?", "n": 3, "step": "Count on: 20, 25, 26 dh.", "w": "cba6f6ac"},
   "warm-2": {"k": 6, "ask": "We have 240. What do we say when we add a one?", "n": 10, "step": "Count on the ones. 241.", "w": "6f315e9c"},
   "pre-0": {"k": 1, "ask": "What does each digit in 345 stand for?", "n": 3, "step": "Read each column: 3 hundreds, 4 tens, 5 ones.", "w": "746f7c10"},
-  "youdo-3": {"k": 1, "ask": "624 + 53: how many ones, tens and hundreds?", "n": 4, "step": "624 + 53: ones 7, tens 7, hundreds 6. That is 677.", "w": "d4337014"}
+  "youdo-3": {"k": 1, "ask": "624 + 53: how many ones, tens and hundreds?", "n": 4, "step": "624 + 53: ones 7, tens 7, hundreds 6. That is 677.", "w": "d4337014"},
+  "pre-1": {"k": 1, "ask": "How many do we count from 4 to 9?", "n": 3, "step": "Count on from 4 to 9: 5, 6, 7, 8, 9. That is 5.", "w": "9e7c06b8"}
  },
  "g2-add-up-to-four-two-digit-numbers": {
   "warm-1": {"k": 1, "ask": "Count in 5s all around the clock. Where do we stop?", "n": 3, "step": "Count in 5s around the clock: 5, 10, 15 ... 60.", "w": "d467cf84"},
@@ -134,7 +139,7 @@
   "youdo-5": {"k": 1, "ask": "3⁄8 and 3⁄8: is one greater, or are they equal?", "n": 3, "step": "3/8 and 3/8: the same fraction. They are equal.", "w": "2e576649"},
   "youdo-3": {"k": 2, "ask": "Which parts are bigger: fourths or eighths?", "n": 4, "step": "Fourths are bigger parts than eighths.", "w": "1dde5455"},
   "youdo-4": {"k": 1, "ask": "Which parts are smaller: ninths or fifths?", "n": 4, "step": "2/9 and 2/5: ninths are smaller parts. 2/9 is less.", "w": "1b8fc9db"},
-  "youdo-6": {"k": 1, "ask": "Does a bigger denominator make bigger or smaller parts?", "n": 4, "step": "A bigger denominator makes smaller parts.", "w": "36997d49"},
+  "youdo-6": {"k": 1, "ask": "Does a bigger denominator make bigger or smaller parts?", "n": 4, "step": "A bigger denominator makes smaller parts.", "w": "9dd4787c"},
   "youdo-2": {"k": 2, "ask": "Is 1 part more or fewer than 3 parts?", "n": 6, "step": "1/8: 1 part, fewer than 3. Not greater.", "w": "d33e88bd"},
   "youdo-7": {"k": 2, "ask": "Which parts are bigger: sixths or ninths?", "n": 4, "step": "Sixths are bigger parts than ninths.", "w": "744cd1ba"},
   "exit-1": {"k": 1, "ask": "Which parts are bigger: fifths or sevenths?", "n": 4, "step": "Fifths are bigger parts than sevenths.", "w": "dc02e5be"},
@@ -160,7 +165,7 @@
   "youdo-5": {"k": 2, "ask": "Are sixths smaller or bigger parts than fourths?", "n": 6, "step": "1/6: 6 parts, smaller parts. Less.", "w": "93085a36"},
   "youdo-7": {"k": 2, "ask": "Which bar has smaller parts: 10 parts or 6 parts? Why?", "n": 4, "step": "More parts in the same bar means smaller parts.", "w": "0859a356"},
   "exit-1": {"k": 1, "ask": "Which part is smallest: with the most or fewest equal parts?", "n": 4, "step": "Most equal parts means smallest part.", "w": "dce78520"},
-  "youdo-8": {"k": 1, "ask": "Do smaller parts have a bigger or smaller denominator?", "n": 4, "step": "Smaller parts have a bigger denominator: 9.", "w": "c1759901"}
+  "youdo-8": {"k": 1, "ask": "Do smaller parts have a bigger or smaller denominator?", "n": 4, "step": "Smaller parts have a bigger denominator: 9.", "w": "a75a6592"}
  },
  "g2-compare-angles": {
   "warm-1": {"k": 1, "ask": "Does the other line fit along the paper corner?", "n": 3, "step": "The other line fits along the paper corner.", "w": "4a669a37"},
@@ -215,14 +220,14 @@
   "youdo-0": {"k": 2, "ask": "Which is greater: 500 or 50? How do the digits help?", "n": 4, "step": "500 has more digits than 50, so 500 is greater.", "w": "d01e3c81"},
   "youdo-3": {"k": 1, "ask": "How many centimeters is 1 m 5 cm?", "n": 5, "step": "1 m 5 cm is 100 cm and 5 cm: 105 cm.", "w": "6ffc4fb2"},
   "youdo-6": {"k": 3, "ask": "What is wrong: the length Huda picks or the reason?", "n": 5, "step": "Huda picks the longer length, but the reason is wrong.", "w": "ea80f1ef"},
-  "youdo-8": {"k": 2, "ask": "Which number can we pick between 60 and 70?", "n": 4, "step": "Pick a number between 60 and 70: 64.", "w": "89fc8da4"},
+  "youdo-8": {"k": 2, "ask": "Which number can we pick between 60 and 70?", "n": 4, "step": "Pick a number between 60 and 70: 64.", "w": "1017c46b"},
   "exit-0": {"k": 2, "ask": "How many centimeters is 2 m?", "n": 4, "step": "Same unit: 170 cm and 200 cm.", "w": "eb462a3f"},
   "exit-1": {"k": 4, "ask": "What is the order of 60, 80 and 70, longest first?", "n": 6, "step": "Order the numbers, longest first: 80, 70, 60.", "w": "c4d92227"},
   "youdo-1": {"k": 2, "ask": "How many millimeters is 4 cm?", "n": 4, "step": "Same unit: 40 mm and 40 mm.", "w": "f4595af8"},
   "youdo-2": {"k": 3, "ask": "Which is longer: 200 cm or 150 cm?", "n": 4, "step": "So write >: 2 m > 150 cm.", "w": "89f33252"},
   "youdo-4": {"k": 2, "ask": "Which is greater: 390 or 1,000? How do you know?", "n": 4, "step": "1,000 has more digits, so it is greater than 390.", "w": "257e3326"},
   "youdo-5": {"k": 2, "ask": "How do we find the difference of two lengths?", "n": 4, "step": "Difference is the longer take away the shorter.", "w": "feefff8d"},
-  "youdo-7": {"k": 1, "ask": "How many centimeters is 90 mm?", "n": 4, "step": "90 mm = 9 cm.", "w": "e587b476"}
+  "youdo-7": {"k": 1, "ask": "How many centimeters is 90 mm?", "n": 4, "step": "90 mm = 9 cm.", "w": "6f12f699"}
  },
  "g2-compare-mass": {
   "pre-0": {"k": 1, "ask": "Down is heavier. Which side is down?", "n": 3, "step": "The melon side is down.", "w": "6a98a1fd"},
@@ -241,7 +246,7 @@
   "youdo-5": {"k": 3, "ask": "Which is lighter: 3 kg or 6 kg?", "n": 4, "step": "So write <: 3 kg < 6 kg.", "w": "eb054866"},
   "youdo-7": {"k": 2, "ask": "Is 750 g more or less than 1 kg?", "n": 5, "step": "750 g is less than 1 kg.", "w": "fad77e1f"},
   "youdo-8": {"k": 2, "ask": "Which bar is longer: 800 g or 1 kg?", "n": 4, "step": "Compare the bars. The 1 kg bar is longer.", "w": "e664cacc"},
-  "youdo-9": {"k": 1, "ask": "The bag has 2 kg. How many grams more must it have?", "n": 4, "step": "The grams must be more than 400.", "w": "c824c809"},
+  "youdo-9": {"k": 1, "ask": "The bag has 2 kg. How many grams more must it have?", "n": 4, "step": "The grams must be more than 400.", "w": "8df27213"},
   "ido-2": {"k": 2, "ask": "Which bar is shorter: 700 g or 1,000 g?", "n": 4, "step": "Draw 700 g and 1,000 g as bars. 700 g is shorter.", "w": "243460f7"},
   "exit-0": {"k": 2, "ask": "How many grams are in 1 kg?", "n": 4, "step": "Same unit: 1,000 g and 600 g.", "w": "6cbb801f"}
  },
@@ -281,7 +286,7 @@
   "youdo-0": {"k": 3, "ask": "Which cm mark is closest to the end of the eraser?", "n": 4, "step": "So the eraser is 2 inches long. It is about 5 cm long.", "w": "85b495e0"},
   "youdo-1": {"k": 1, "ask": "1 big cube is as long as how many small cubes?", "n": 4, "step": "1 big cube is as long as 2 small cubes.", "w": "ac9cbc30"},
   "youdo-3": {"k": 1, "ask": "Where does the glue stick end on the inch ruler?", "n": 4, "step": "Follow the end of the glue stick to the inch ruler: 3 inches.", "w": "1377980d"},
-  "youdo-6": {"k": 2, "ask": "Which is longer: a foot or an inch?", "n": 4, "step": "The foot is longer.", "w": "9af50baa"},
+  "youdo-6": {"k": 2, "ask": "Which is longer: a foot or an inch?", "n": 4, "step": "The foot is longer.", "w": "19848631"},
   "youdo-7": {"k": 3, "ask": "Which length is longer than 5 cm and shorter than 8 cm?", "n": 4, "step": "So a 6 cm line works.", "w": "c3312fa9"},
   "exit-1": {"k": 2, "ask": "Which is shorter: 1 centimeter or 1 inch?", "n": 5, "step": "1 centimeter is shorter than 1 inch.", "w": "1e17e7a3"},
   "exit-0": {"k": 3, "ask": "Which number is bigger: 5 or 13?", "n": 4, "step": "So 13 is bigger than 5. Circle centimeters.", "w": "8d53769c"}
@@ -301,7 +306,8 @@
   "youdo-4": {"k": 1, "ask": "400 dh is how many riyals?", "n": 3, "step": "400 dh is QR 4. 9 dh stays.", "w": "f49ed689"},
   "exit-1": {"k": 1, "ask": "How many riyals is 600 dh? How many dirhams stay?", "n": 3, "step": "600 dh is QR 6. 45 dh stays.", "w": "2ce09cb6"},
   "youdo-7": {"k": 2, "ask": "How many jumps of 50 did we make to 300?", "n": 4, "step": "That is 6 jumps of 50.", "w": "73d975a1"},
-  "youdo-9": {"k": 2, "ask": "300 of the 308 dh make QR 3. How many are left?", "n": 4, "step": "8 dh are left.", "w": "150efc9c"}
+  "youdo-9": {"k": 2, "ask": "300 of the 308 dh make QR 3. How many are left?", "n": 4, "step": "8 dh are left.", "w": "bf6ae22c"},
+  "warm-1": {"k": 2, "ask": "What is 100 more than 300?", "n": 5, "step": "Jump +100 from 300: 400.", "w": "88e2388b"}
  },
  "g2-count-in-50s": {
   "warm-1": {"k": 2, "ask": "Can it be 4 o’clock? Where must the long hand be?", "n": 5, "step": "4 o’clock: no. The long hand is not on 12.", "w": "405d6ea3"},
@@ -319,7 +325,9 @@
   "youdo-7": {"k": 3, "ask": "What do we say after 700 when we count in 50s?", "n": 6, "step": "Count on: 750, 800, 850.", "w": "8560e064"},
   "youdo-8": {"k": 3, "ask": "Which of these numbers have a 5 in the tens place?", "n": 4, "step": "So the numbers are 50, 150, 250, 350 and 450.", "w": "6bcecbb5"},
   "youdo-10": {"k": 1, "ask": "Count in 50s from 350. What do we say next?", "n": 6, "step": "Count in 50s: 350, 400, 450.", "w": "54b540f8"},
-  "youdo-11": {"k": 1, "ask": "What is 50 less than 700?", "n": 6, "step": "Jump −50 from 700: 650.", "w": "7fa1d2b7"}
+  "youdo-11": {"k": 1, "ask": "What is 50 less than 700?", "n": 6, "step": "Jump −50 from 700: 650.", "w": "7fa1d2b7"},
+  "wedo-0": {"k": 2, "ask": "What is 50 more than 200?", "n": 4, "step": "Jump +50 from 200: 250.", "w": "eca8d535"},
+  "wedo-1": {"k": 3, "ask": "What is 50 more than 300?", "n": 5, "step": "Jump +50 from 300: 350.", "w": "569a45c5"}
  },
  "g2-count-in-fractions-on-a-number-line": {
   "warm-2": {"k": 1, "ask": "Start at 50. What is 25 more? And 25 more again?", "n": 3, "step": "Count on: 75, 100 dh.", "w": "c34c1778"},
@@ -340,9 +348,10 @@
   "youdo-2": {"k": 2, "ask": "What fractions come when we count back from 6⁄8?", "n": 3, "step": "So 6/8, 5/8, 4/8, 3/8. The missing fractions are 5/8, 4/8 and 3/8.", "w": "2efd8d31"},
   "youdo-4": {"k": 2, "ask": "Count the ninths. How many jumps to the arrow?", "n": 3, "step": "So 1/9, 2/9, 3/9, 4/9, 5/9. The arrow points to 5/9.", "w": "f07c6f4f"},
   "youdo-5": {"k": 1, "ask": "What fraction is 1 jump from 0?", "n": 4, "step": "The first line is 1 jump from 0. Label it 1/3.", "w": "2e5ea2f5"},
-  "youdo-7": {"k": 1, "ask": "What is 1 ninth more than 4 ninths?", "n": 4, "step": "Jump 1 ninth: 5 ninths.", "w": "edf970c6"},
+  "youdo-7": {"k": 1, "ask": "What is 1 ninth more than 4 ninths?", "n": 4, "step": "Jump 1 ninth: 5 ninths.", "w": "d91c9079"},
   "exit-1": {"k": 2, "ask": "How many sixths do we count to the arrow?", "n": 3, "step": "So 1/6, 2/6, 3/6, 4/6. The arrow points to 4/6.", "w": "baa48c42"},
-  "youdo-8": {"k": 2, "ask": "Look at the 6 jumps. Are they all the same size?", "n": 4, "step": "All 6 jumps are the same size.", "w": "b1b40e32"}
+  "youdo-8": {"k": 2, "ask": "Look at the 6 jumps. Are they all the same size?", "n": 4, "step": "All 6 jumps are the same size.", "w": "b1b40e32"},
+  "pre-2": {"k": 2, "ask": "What is 2 more than 6?", "n": 4, "step": "Jump +2 from 6: 8.", "w": "9e691caa"}
  },
  "g2-days-and-hours": {
   "warm-1": {"k": 1, "ask": "Which hour has the short hand gone past?", "n": 4, "step": "The short hand is between 4 and 5. It has gone past 4. That is the hour.", "w": "bcebd7c3"},
@@ -357,7 +366,8 @@
   "youdo-8": {"k": 3, "ask": "Do we know if it is a.m. or p.m.?", "n": 5, "step": "The words do not say a.m. or p.m.", "w": "4a22911d"}
  },
  "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning": {
-  "pre-0": {"k": 3, "ask": "Do we say 20 when we count in 3s?", "n": 5, "step": "20 is between 18 and 21. No.", "w": "e39350c1"}
+  "pre-0": {"k": 3, "ask": "Do we say 20 when we count in 3s?", "n": 5, "step": "20 is between 18 and 21. No.", "w": "e39350c1"},
+  "warm-3": {"k": 2, "ask": "How many more than 60 is 86?", "n": 4, "step": "60 and 26 more make 86.", "w": "07f36fc7"}
  },
  "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange": {
   "warm-3": {"k": 3, "ask": "We have 300. What is one more ten?", "n": 11, "step": "Count on the tens. 310.", "w": "0299bd09"},
@@ -382,7 +392,7 @@
   "exit-0": {"k": 1, "ask": "How can we deal so each bag gets the same number?", "n": 5, "step": "Deal 1 balloon to each bag, around and around.", "w": "23548753"},
   "youdo-1": {"k": 1, "ask": "Each ring is a group. How many rings are there?", "n": 3, "step": "Count the rings: 1, 2, 3, 4.", "w": "6e832217"},
   "youdo-4": {"k": 2, "ask": "We counted in 3s to 24. How many jumps is that?", "n": 4, "step": "Count the jumps: 8.", "w": "b40975d1"},
-  "youdo-7": {"k": 2, "ask": "How many groups of 3 are in 12?", "n": 4, "step": "12 is 4 groups of 3.", "w": "3553a803"},
+  "youdo-7": {"k": 2, "ask": "How many groups of 3 are in 12?", "n": 4, "step": "12 is 4 groups of 3.", "w": "1bff45b9"},
   "pre-1": {"k": 1, "ask": "Do we say 14 when we count in 3s?", "n": 6, "step": "14? We do not say it. No.", "w": "1a52ef67"}
  },
  "g2-divide-by-4": {
@@ -430,14 +440,15 @@
   "ido-1": {"k": 3, "ask": "Where on the scale does the Pear bar stop?", "n": 6, "step": "Pear: find 2 on the scale.", "w": "d4aee6c1"},
   "ido-2": {"k": 3, "ask": "7 is not on the scale. Which 2 numbers is it between?", "n": 5, "step": "7 is between 6 and 8.", "w": "45ebaad2"},
   "wedo-0": {"k": 3, "ask": "Where on the scale does the Rain bar stop?", "n": 6, "step": "Rain: find 5 on the scale.", "w": "d7f35d65"},
-  "wedo-2": {"k": 3, "ask": "The scale stops at 5. Does a bar for 9 fit?", "n": 5, "step": "9 is greater than 5. The bar for 9 does not fit.", "w": "3405050a"},
+  "wedo-2": {"k": 2, "ask": "The scale stops at 5. Does a bar for 9 fit?", "n": 4, "step": "9 is greater than 5. The bar for 9 does not fit.", "w": "3405050a"},
   "wedo-3": {"k": 1, "ask": "If a bar is wider, does its number change?", "n": 4, "step": "A wide bar looks bigger, but the number does not change.", "w": "7ffdf390"},
   "youdo-0": {"k": 3, "ask": "Where does the top of the Fish bar go?", "n": 5, "step": "Go across from 4 to the Fish bar. The top of the bar goes there.", "w": "848c0985"},
   "youdo-1": {"k": 3, "ask": "Where must the top of the Blue bar be?", "n": 5, "step": "Go across from 2 to the Blue bar. The top of the bar goes there.", "w": "d280c6dd"},
   "youdo-3": {"k": 3, "ask": "How do you know where the top of each bar goes?", "n": 5, "step": "Go across from each number to its bar. The top of the bar goes there.", "w": "2408b599"},
   "youdo-4": {"k": 3, "ask": "Which 2 scale numbers is 5 between?", "n": 5, "step": "5 is between 4 and 6.", "w": "cab4c70c"},
   "youdo-5": {"k": 3, "ask": "Does the Walk bar match the table?", "n": 4, "step": "So the Walk bar is wrong. It shows 5, not 3. Circle Walk.", "w": "b72c9efe"},
-  "exit-0": {"k": 2, "ask": "How high does the Fish bar go?", "n": 4, "step": "Fish: find 3 on the scale. Draw the bar up to 3.", "w": "e30fbb05"}
+  "exit-0": {"k": 2, "ask": "How high does the Fish bar go?", "n": 4, "step": "Fish: find 3 on the scale. Draw the bar up to 3.", "w": "e30fbb05"},
+  "youdo-2": {"k": 3, "ask": "How many children chose Rabbit?", "n": 4, "step": "So 7 children chose Rabbit.", "w": "00d82554"}
  },
  "g2-draw-pictograms": {
   "warm-1": {"k": 2, "ask": "Where does the minute hand go in 30 minutes?", "n": 4, "step": "The minute hand goes from the 12 to the 6.", "w": "3ce8441e"},
@@ -446,11 +457,13 @@
   "wedo-2": {"k": 3, "ask": "How many circles does each color need?", "n": 4, "step": "So draw blue 6, yellow 7, green 5 and red 2 circles.", "w": "7d33a029"},
   "youdo-2": {"k": 3, "ask": "How many groups of 2 are in 12?", "n": 4, "step": "So 12 is 6 groups of 2. Draw 6 circles.", "w": "f610e51c"},
   "youdo-3": {"k": 2, "ask": "How many tens does each day have?", "n": 4, "step": "60 is 6 tens. 20 is 2 tens. 50 is 5 tens. 80 is 8 tens.", "w": "1bcb7f60"},
-  "youdo-6": {"k": 2, "ask": "How many circles show 20 children?", "n": 4, "step": "That is 4 circles.", "w": "6f040e6a"},
+  "youdo-6": {"k": 2, "ask": "How many circles show 20 children?", "n": 4, "step": "That is 4 circles.", "w": "dc3e47d9"},
   "youdo-1": {"k": 3, "ask": "With key 5, how many circles show 45?", "n": 5, "step": "Key 5: 10 is 2 circles, 20 is 4 circles, 45 is 9 circles.", "w": "0119c6e4"},
   "youdo-5": {"k": 3, "ask": "How many squares does each fruit need?", "n": 4, "step": "So draw apple 8, banana 4, grapes 6 and melon 3 squares.", "w": "5195b182"},
   "youdo-7": {"k": 1, "ask": "There are 4 cats. How many dogs is twice as many?", "n": 4, "step": "Twice as many dogs: 8 dogs. Draw 4 circles.", "w": "326b8f58"},
-  "exit-1": {"k": 2, "ask": "1 circle = 10. How many circles show 40?", "n": 4, "step": "Try 1 circle = 10. Count in 10s to 40: 4 circles.", "w": "413e81a2"}
+  "exit-1": {"k": 2, "ask": "1 circle = 10. How many circles show 40?", "n": 4, "step": "Try 1 circle = 10. Count in 10s to 40: 4 circles.", "w": "413e81a2"},
+  "pre-2": {"k": 2, "ask": "What is 10 more than 60?", "n": 4, "step": "Jump +10 from 60: 70.", "w": "8dca3161"},
+  "exit-0": {"k": 3, "ask": "How many circles do we draw for 7 fish?", "n": 5, "step": "7 fish. Count 2, 4, 6, then 1 more: draw 3 circles and half a circle.", "w": "76f4c315"}
  },
  "g2-draw-polygons": {
   "warm-1": {"k": 1, "ask": "Which hour has the short hand gone past?", "n": 4, "step": "The short hand is between 2 and 3. It has gone past 2. That is the hour.", "w": "a6c00031"},
@@ -466,7 +479,7 @@
   "youdo-0": {"k": 3, "ask": "How can we check that it is a triangle?", "n": 5, "step": "Check: 3 straight sides, and the shape is closed.", "w": "6e82324a"},
   "youdo-1": {"k": 3, "ask": "Can this shape be a square? Why?", "n": 5, "step": "The sides are not all equal. It is not a square.", "w": "7d9fcb9f"},
   "youdo-3": {"k": 4, "ask": "How can we check that it is a square?", "n": 6, "step": "Check: 4 sides, each 2 squares long.", "w": "6281b162"},
-  "youdo-6": {"k": 1, "ask": "Must the top side be the same or different?", "n": 4, "step": "Draw a shorter side above it.", "w": "20865b61"},
+  "youdo-6": {"k": 1, "ask": "Must the top side be the same or different?", "n": 4, "step": "Draw a shorter side above it.", "w": "5487ed48"},
   "exit-0": {"k": 4, "ask": "How can we check that it is a rectangle?", "n": 5, "step": "So check: 4 sides, 4 right angles, 5 long and 2 wide.", "w": "e0159bb1"},
   "youdo-2": {"k": 3, "ask": "Which 2 dots do we join to close the shape?", "n": 6, "step": "Join dot 3 back to dot 1.", "w": "ef50f2ef"},
   "youdo-4": {"k": 2, "ask": "How do we close the shape?", "n": 5, "step": "Join the last dot back to the first.", "w": "eb72f13e"},
@@ -489,7 +502,7 @@
   "wedo-0": {"k": 2, "ask": "Where does 2⁄4 end on the bar?", "n": 4, "step": "2/4 ends in the middle of the bar too.", "w": "bfdbc598"},
   "wedo-2": {"k": 2, "ask": "Which is more: 1⁄2 or 3⁄5?", "n": 4, "step": "3/5 ends to the right of 1/2. It is more.", "w": "398b1623"},
   "wedo-3": {"k": 1, "ask": "Which parts are smaller: fourths or fifths?", "n": 4, "step": "Fifths are smaller than fourths.", "w": "96286932"},
-  "youdo-6": {"k": 2, "ask": "How many parts are shaded now?", "n": 4, "step": "Now 2 of 6 parts are shaded.", "w": "09ca2842"},
+  "youdo-6": {"k": 2, "ask": "How many parts are shaded now?", "n": 4, "step": "Now 2 of 6 parts are shaded.", "w": "e6a92c7a"},
   "youdo-4": {"k": 2, "ask": "Which is less: 1⁄4 or 2⁄10?", "n": 4, "step": "2/10 ends to the left of 1/4. It is less.", "w": "b3a388cf"},
   "exit-1": {"k": 2, "ask": "Do 1⁄3 and 2⁄6 end at the same place?", "n": 4, "step": "1/3 and 2/6 end at the same place.", "w": "faec24c9"}
  },
@@ -500,7 +513,7 @@
   "youdo-6": {"k": 1, "ask": "The 0s line up. Do the 1s line up too?", "n": 4, "step": "Look at 1. The 1s do not line up.", "w": "dc8d665f"},
   "youdo-8": {"k": 2, "ask": "How many eighths are in line with 1 fourth?", "n": 4, "step": "1 fourth is in line with 2 eighths.", "w": "0266b4bc"},
   "exit-0": {"k": 2, "ask": "Which fractions are in line with 1⁄2?", "n": 4, "step": "1/2 is in line with 2/4, 3/6 and 4/8.", "w": "0f57343e"},
-  "youdo-7": {"k": 2, "ask": "How many fourths are in line with 1 half?", "n": 4, "step": "2 fourths is in line with 1 half.", "w": "81a382e6"},
+  "youdo-7": {"k": 2, "ask": "How many fourths are in line with 1 half?", "n": 4, "step": "2 fourths is in line with 1 half.", "w": "dbf93ef8"},
   "exit-1": {"k": 2, "ask": "How can we fix the lines?", "n": 4, "step": "Make the lines the same length. Now we can compare the fractions.", "w": "b2d9984c"}
  },
  "g2-equivalent-lengths-centimetres-and-millimetres": {
@@ -512,7 +525,7 @@
  },
  "g2-equivalent-lengths-metres-and-centimetres": {
   "ido-2": {"k": 1, "ask": "How many meters are in 300 cm?", "n": 3, "step": "300 cm = 3 m. 16 cm are left.", "w": "f64f3c5d"},
-  "youdo-6": {"k": 3, "ask": "3 m and how many cm make 4 m?", "n": 4, "step": "So 3 m 100 cm = 4 m.", "w": "f9a07a56"},
+  "youdo-6": {"k": 3, "ask": "3 m and how many cm make 4 m?", "n": 4, "step": "So 3 m 100 cm = 4 m.", "w": "493b6481"},
   "exit-1": {"k": 1, "ask": "200 cm is the same as how many meters?", "n": 3, "step": "200 cm = 2 m. 65 cm are left.", "w": "2162a12f"},
   "youdo-4": {"k": 1, "ask": "How many whole meters are in 380 cm?", "n": 3, "step": "300 cm = 3 m. 80 cm are left.", "w": "76b8f8ad"}
  },
@@ -528,7 +541,7 @@
   "warm-2": {"k": 2, "ask": "Which is less: 325 or 352?", "n": 4, "step": "2 tens are less than 5 tens. 325 is less than 352.", "w": "121be81e"},
   "pre-1": {"k": 2, "ask": "Which hundred has the shorter jump from 599?", "n": 3, "step": "So circle 600. 599 is closer to 600.", "w": "20a319ff"},
   "youdo-1": {"k": 2, "ask": "Is 651 before or past halfway?", "n": 4, "step": "Halfway from 600 to 700 is 650. 651 is past it: 700.", "w": "4d9d2024"},
-  "youdo-6": {"k": 1, "ask": "Which number could you pick that is closest to 200?", "n": 4, "step": "Pick a number closest to 200: 195.", "w": "7b904d2c"}
+  "youdo-6": {"k": 1, "ask": "Which number could you pick that is closest to 200?", "n": 4, "step": "Pick a number closest to 200: 195.", "w": "f16ac54c"}
  },
  "g2-estimate-on-a-number-line-to-1000": {
   "wedo-2": {"k": 3, "ask": "How far is 289 from 275 and from 300?", "n": 5, "step": "289 is 14 from 275. It is 11 from 300.", "w": "ba381996"},
@@ -536,7 +549,7 @@
   "youdo-2": {"k": 2, "ask": "Is the arrow before or past 350?", "n": 4, "step": "The arrow is before 350.", "w": "15f43609"},
   "youdo-4": {"k": 2, "ask": "Is 501 more or less than 500?", "n": 4, "step": "501 is more than 500.", "w": "3e3f5be2"},
   "youdo-7": {"k": 2, "ask": "Is 599 before or after halfway?", "n": 4, "step": "599 is between 500 and 600, after halfway.", "w": "637b7189"},
-  "youdo-9": {"k": 1, "ask": "How far is 400 from 500?", "n": 4, "step": "400 is 100 less than 500.", "w": "17dccc0c"},
+  "youdo-9": {"k": 1, "ask": "How far is 400 from 500?", "n": 4, "step": "400 is 100 less than 500.", "w": "6a7d293a"},
   "exit-1": {"k": 2, "ask": "Is 250 more or less than 500?", "n": 5, "step": "250 is less than 500.", "w": "c1fed0eb"},
   "youdo-10": {"k": 3, "ask": "Which number is to the right of halfway?", "n": 4, "step": "So 200 is to the left. 600 is to the right.", "w": "477290d5"},
   "youdo-12": {"k": 3, "ask": "How far is 690 from 675 and from 700?", "n": 5, "step": "690 is 15 from 675. It is 10 from 700.", "w": "dff0bcf3"}
@@ -557,7 +570,7 @@
   "youdo-1": {"k": 2, "ask": "How many jumps of 10 dh get us to QR 1?", "n": 3, "step": "So 3 jumps of 10 dh make 30 dh. The change is 30 dh.", "w": "b5c0b4cd"},
   "youdo-3": {"k": 1, "ask": "How many more dh take us to QR 9?", "n": 4, "step": "Jump from QR 8 and 75 dh to QR 9: 25 dh.", "w": "dc03b492"},
   "youdo-4": {"k": 2, "ask": "How far is the first jump to QR 4?", "n": 5, "step": "Jump from QR 3 and 60 dh to QR 4: 40 dh.", "w": "b7412493"},
-  "youdo-6": {"k": 3, "ask": "You pay QR 10. What is the change for this price?", "n": 4, "step": "So the change is QR 2 and 50 dh.", "w": "9d42fad8"},
+  "youdo-6": {"k": 3, "ask": "You pay QR 10. What is the change for this price?", "n": 4, "step": "So the change is QR 2 and 50 dh.", "w": "a43ad4b0"},
   "exit-0": {"k": 2, "ask": "How long is the jump from QR 3 to QR 10?", "n": 3, "step": "So the jump is QR 7. 10 − 3 = 7. The change is QR 7.", "w": "21b63dde"},
   "exit-1": {"k": 3, "ask": "What do the 2 jumps make together?", "n": 4, "step": "So the jumps make QR 3 and 70 dh. That is the change.", "w": "65aa2e5f"},
   "youdo-5": {"k": 3, "ask": "How far is it from QR 3 to QR 5?", "n": 5, "step": "Jump QR 2 to QR 5.", "w": "7edbd58d"}
@@ -621,7 +634,7 @@
   "youdo-2": {"k": 1, "ask": "Which way does a vertical line go?", "n": 4, "step": "Go straight down along a grid line.", "w": "c0cf30e9"},
   "youdo-4": {"k": 1, "ask": "Are both ends of the slanted line at the same height?", "n": 4, "step": "The slanted line has one low end and one high end.", "w": "019a1391"},
   "youdo-5": {"k": 2, "ask": "Which way do the sides of B go?", "n": 4, "step": "B: 2 sides are horizontal. 2 sides are vertical.", "w": "afd862e7"},
-  "youdo-7": {"k": 2, "ask": "What kind of side can close this shape?", "n": 4, "step": "Join the 2 ends with a slanted side.", "w": "a20a9af0"},
+  "youdo-7": {"k": 2, "ask": "What kind of side can close this shape?", "n": 4, "step": "Join the 2 ends with a slanted side.", "w": "b7ced0a2"},
   "exit-1": {"k": 1, "ask": "Horizontal means straight across. What does vertical mean?", "n": 4, "step": "Vertical means straight up and down.", "w": "c37c924d"},
   "ido-1": {"k": 1, "ask": "Which lines go straight up and down?", "n": 4, "step": "A and C go straight up and down. Yes.", "w": "5f5d2d8b"},
   "exit-0": {"k": 1, "ask": "Which line goes straight up and down?", "n": 4, "step": "C goes up and down. C is vertical.", "w": "cc2b2beb"}
@@ -629,11 +642,11 @@
  "g2-hours-and-minutes-use-durations": {
   "warm-3": {"k": 1, "ask": "How many grams are in 2 kg?", "n": 4, "step": "2 kg is 2 groups of 1,000 g: 2,000 g.", "w": "cd136e7f"},
   "pre-1": {"k": 2, "ask": "How many jumps of 5 minutes go all the way around?", "n": 4, "step": "Count in 5s all the way around, 12 times: 5, 10, 15 ...", "w": "e6f45a9d"},
-  "youdo-6": {"k": 2, "ask": "What time is 15 minutes before 5:00?", "n": 4, "step": "Count back 15 minutes more: 4:45.", "w": "e7a93ea3"},
+  "youdo-6": {"k": 2, "ask": "What time is 15 minutes before 5:00?", "n": 4, "step": "Count back 15 minutes more: 4:45.", "w": "219b6706"},
   "exit-0": {"k": 2, "ask": "We used 20 minutes. How many more make 45?", "n": 4, "step": "45 is 20 and 25. Jump on 25 more minutes.", "w": "6cb43f98"},
   "exit-1": {"k": 1, "ask": "What time is 1 hour before 5:50 p.m.?", "n": 4, "step": "Jump back 1 hour to 4:50 p.m.", "w": "23c26f3b"},
   "youdo-2": {"k": 2, "ask": "How long is it from 12:00 to 1:40?", "n": 4, "step": "a) 12:04 is 4 minutes. c) 1:40 is 1 hour 40. d) 4:00: no.", "w": "9c75fd5c"},
-  "youdo-10": {"k": 2, "ask": "How long is it from 4:30 to 5:00?", "n": 4, "step": "4:30 to 5:00 is 30 minutes.", "w": "0fb95a1a"}
+  "youdo-10": {"k": 2, "ask": "How long is it from 4:30 to 5:00?", "n": 4, "step": "4:30 to 5:00 is 30 minutes.", "w": "c4a418c6"}
  },
  "g2-hours-and-minutes-use-start-and-end-times": {
   "warm-1": {"k": 2, "ask": "After midday, do we say a.m. or p.m.?", "n": 4, "step": "After midday we say p.m.", "w": "50d45aa7"},
@@ -642,7 +655,7 @@
   "ido-0": {"k": 3, "ask": "How many minutes are 6 jumps of 5?", "n": 4, "step": "So from 2:10 to 2:40 is 30 minutes.", "w": "d2aa61e9"},
   "ido-2": {"k": 2, "ask": "How many minutes from 2:20 to 2:45?", "n": 5, "step": "Jump 25 minutes to 2:45.", "w": "e49c9075"},
   "youdo-0": {"k": 2, "ask": "How many 5-minute jumps did we make?", "n": 4, "step": "Count the jumps: 6 jumps of 5.", "w": "69106f45"},
-  "youdo-6": {"k": 2, "ask": "What time is 20 minutes after 6:45?", "n": 4, "step": "15 minutes later is 7:00. 5 more is 7:05.", "w": "2774638b"},
+  "youdo-6": {"k": 2, "ask": "What time is 20 minutes after 6:45?", "n": 4, "step": "15 minutes later is 7:00. 5 more is 7:05.", "w": "84eab71c"},
   "exit-1": {"k": 1, "ask": "How many minutes from 3:10 to 3:45?", "n": 4, "step": "B: 3:10 to 3:45. Jump to 3:40: 30. Jump to 3:45: 5. That is 35 minutes.", "w": "864e5a44"},
   "youdo-2": {"k": 2, "ask": "How many minutes is once around the clock?", "n": 5, "step": "Once around is 60 minutes.", "w": "597188bd"},
   "youdo-5": {"k": 2, "ask": "How many minutes from 3:50 to 4:35?", "n": 5, "step": "Jump 45 minutes to 4:35.", "w": "015c66ff"},
@@ -661,7 +674,7 @@
   "pre-2": {"k": 2, "ask": "What is one more hundred than 200?", "n": 4, "step": "300. 3 hundreds.", "w": "6c7d05b1"},
   "ido-0": {"k": 4, "ask": "How many hundreds are there in all?", "n": 6, "step": "500. 5 hundreds.", "w": "7dc4ddb9"},
   "wedo-1": {"k": 1, "ask": "How many rods does B have? Does it make 100?", "n": 4, "step": "B has 9 rods. 9 tens is 90.", "w": "dbcd9e58"},
-  "youdo-12": {"k": 2, "ask": "How many hundreds and tens are there now?", "n": 4, "step": "Now there are 4 hundreds and 10 tens.", "w": "961eed5f"},
+  "youdo-12": {"k": 2, "ask": "How many hundreds and tens are there now?", "n": 4, "step": "Now there are 4 hundreds and 10 tens.", "w": "41a4751f"},
   "youdo-2": {"k": 2, "ask": "How many hundreds are there in all?", "n": 4, "step": "Keep counting: 300, 400, 500, 600, 700. 7 hundreds.", "w": "ba506efd"},
   "youdo-4": {"k": 2, "ask": "What number comes next when we count in 100s?", "n": 4, "step": "300. 3 hundreds.", "w": "cfe2e81e"},
   "youdo-6": {"k": 1, "ask": "How many tens make a group of 100?", "n": 4, "step": "Ring a group of 10 tens. The ring is a group of 100.", "w": "11c0fc03"},
@@ -678,7 +691,7 @@
   "youdo-0": {"k": 4, "ask": "How many tens are there in all?", "n": 9, "step": "Keep counting: 230, 240, 250, 260. 6 tens.", "w": "71bf029e"},
   "youdo-1": {"k": 5, "ask": "How many tens are there in all?", "n": 11, "step": "Keep counting: 330, 340, 350, 360, 370. 7 tens.", "w": "030f955b"},
   "youdo-2": {"k": 8, "ask": "How many ones are there in all?", "n": 10, "step": "135. 5 ones.", "w": "74f308bb"},
-  "youdo-11": {"k": 1, "ask": "Which 2 digits add to 6?", "n": 4, "step": "Pick 2 digits that add to 6: 4 and 2.", "w": "54a2a18f"},
+  "youdo-11": {"k": 1, "ask": "Which 2 digits add to 6?", "n": 4, "step": "Pick 2 digits that add to 6: 4 and 2.", "w": "d2aa19df"},
   "exit-0": {"k": 4, "ask": "How many hundreds are there in all?", "n": 11, "step": "500. 5 hundreds.", "w": "f8a19eb0"},
   "youdo-3": {"k": 1, "ask": "How many hundreds, tens and ones does 476 have?", "n": 4, "step": "Hundreds: 4. Tens: 7. Ones: 6.", "w": "ef93ac06"},
   "youdo-6": {"k": 1, "ask": "Are the 100 counters in the right column?", "n": 4, "step": "They sit in the tens column: move them to the hundreds.", "w": "077503c6"},
@@ -696,7 +709,8 @@
   "youdo-1": {"k": 2, "ask": "How can we find the pet with the fewest children?", "n": 4, "step": "Look for the shortest bar. Go across to the numbers.", "w": "c48d24f2"},
   "youdo-6": {"k": 2, "ask": "Does the Tuesday bar stop at 25?", "n": 4, "step": "The Tuesday bar goes higher than 25.", "w": "651a8d00"},
   "youdo-5": {"k": 1, "ask": "Which bar is the tallest?", "n": 4, "step": "The Sara bar is the tallest, not Mona. False.", "w": "802a2f1e"},
-  "exit-0": {"k": 3, "ask": "What number is halfway between 10 and 12?", "n": 4, "step": "So Ali got 11 points.", "w": "c85245c9"}
+  "exit-0": {"k": 3, "ask": "What number is halfway between 10 and 12?", "n": 4, "step": "So Ali got 11 points.", "w": "c85245c9"},
+  "youdo-0": {"k": 3, "ask": "How many children have a rabbit?", "n": 4, "step": "So 7 children have a rabbit.", "w": "344dc19a"}
  },
  "g2-interpret-pictograms": {
   "warm-1": {"k": 2, "ask": "Do the minutes change when we go on 1 hour?", "n": 4, "step": "The minutes stay the same.", "w": "c6f2b82b"},
@@ -705,7 +719,7 @@
   "wedo-1": {"k": 3, "ask": "How do we find how many more?", "n": 5, "step": "Subtract to find how many more.", "w": "39d0deae"},
   "wedo-2": {"k": 1, "ask": "How do we find Monday and Tuesday together?", "n": 4, "step": "Together means add: 30 + 20.", "w": "3ef08979"},
   "youdo-1": {"k": 2, "ask": "How many white cars and red cars are there?", "n": 5, "step": "White is 12 and red is 10.", "w": "b08caa15"},
-  "youdo-3": {"k": 2, "ask": "Count in 2s, 4 times. What numbers do you say?", "n": 4, "step": "2, 4, 6, 8.", "w": "087940a3"},
+  "youdo-3": {"k": 2, "ask": "Count in 2s, 4 times. What numbers do you say?", "n": 4, "step": "2, 4, 6, 8.", "w": "7460ebb1"},
   "youdo-2": {"k": 1, "ask": "How many cars do the blue squares show?", "n": 5, "step": "Blue: 3 squares and a half, 7 cars. Not more than 8.", "w": "8ac703ad"}
  },
  "g2-inverse-operations": {
@@ -718,7 +732,7 @@
   "youdo-0": {"k": 3, "ask": "Share 20 into 4 columns. How many are in each?", "n": 5, "step": "20 shared into 4 columns: 5 in each. 20 ÷ 4 = 5.", "w": "fcd97236"},
   "youdo-5": {"k": 2, "ask": "Can 30 × 60 be 180 too?", "n": 5, "step": "c) 30 × 60: both numbers are 10 times bigger. 1,800, not 180. False.", "w": "fc48bc68"},
   "youdo-7": {"k": 1, "ask": "How many are in all the tens?", "n": 4, "step": "Each row is 30. Count all the tens: 60.", "w": "dec0190e"},
-  "youdo-8": {"k": 2, "ask": "12 ÷ 4 = 3. What is 12 tens ÷ 4?", "n": 4, "step": "12 tens ÷ 4 = 3 tens.", "w": "57b58e5b"},
+  "youdo-8": {"k": 2, "ask": "12 ÷ 4 = 3. What is 12 tens ÷ 4?", "n": 4, "step": "12 tens ÷ 4 = 3 tens.", "w": "407bb2d6"},
   "wedo-2": {"k": 1, "ask": "160 is 16 tens. What is 16 tens ÷ 4?", "n": 4, "step": "160 is 16 tens. 16 tens ÷ 4 = 4 tens.", "w": "a0d68b59"}
  },
  "g2-make-3d-shapes": {
@@ -743,7 +757,8 @@
   "pre-0": {"k": 2, "ask": "We know the parts. How do we find the whole?", "n": 4, "step": "We put parts together to find the whole.", "w": "8ef35936"},
   "pre-1": {"k": 2, "ask": "How do we find how big the gap is?", "n": 4, "step": "Take the smaller number from the bigger number.", "w": "663390f4"},
   "wedo-1": {"k": 1, "ask": "We spend money. Do we add or subtract?", "n": 4, "step": "B: 50 is the whole. Take away the 20 spent: subtract.", "w": "6643023a"},
-  "youdo-2": {"k": 2, "ask": "How do we find the gap between 2 numbers?", "n": 5, "step": "Take the smaller number from the bigger number.", "w": "9aecf411"}
+  "youdo-2": {"k": 2, "ask": "How do we find the gap between 2 numbers?", "n": 5, "step": "Take the smaller number from the bigger number.", "w": "9aecf411"},
+  "pre-2": {"k": 1, "ask": "How many jumps is it from 52 to 60?", "n": 3, "step": "52, 53, 54, 55, 56, 57, 58, 59, 60. That is 8 jumps.", "w": "7ca57849"}
  },
  "g2-measure-and-draw-accurately": {
   "warm-3": {"k": 2, "ask": "The minute hand starts at 6. Where does it stop?", "n": 4, "step": "The minute hand goes from the 6 to the 9.", "w": "060ae1f1"},
@@ -762,11 +777,11 @@
   "pre-1": {"k": 1, "ask": "Is any space counted at the first mark?", "n": 3, "step": "No space is counted there yet.", "w": "47f3ec50"},
   "pre-2": {"k": 1, "ask": "Which is greater: 100 cm or 1 cm?", "n": 3, "step": "100 has more digits than 1, so 100 is greater.", "w": "918ed980"},
   "ido-1": {"k": 2, "ask": "Is 5 meters too short or too tall?", "n": 4, "step": "5 meters is taller than the room. Too tall.", "w": "45a4fc6f"},
-  "wedo-2": {"k": 3, "ask": "Is 7 meters too short or too long for a door?", "n": 6, "step": "7 meters is taller than the classroom. Too long.", "w": "53f5d19b"},
-  "youdo-2": {"k": 2, "ask": "Which is shorter: a pencil or 1 foot?", "n": 5, "step": "A pencil is shorter than 1 foot.", "w": "bf9cbf96"},
-  "youdo-4": {"k": 1, "ask": "Can a teacher's desk be 4 inches long?", "n": 4, "step": "4 inches is about 4 paper clips. Too short.", "w": "47c531fe"},
-  "youdo-5": {"k": 2, "ask": "Is a pencil longer or shorter than 1 ruler?", "n": 5, "step": "A pencil is shorter than 1 ruler. 6 feet is too long.", "w": "7fe721e8"},
-  "youdo-6": {"k": 2, "ask": "Can a guitar be 3 meters long?", "n": 5, "step": "3 meters is longer than a bed. Too long.", "w": "154460ed"},
+  "wedo-2": {"k": 2, "ask": "Is 7 meters too short or too long for a door?", "n": 5, "step": "7 meters is taller than the classroom. Too long.", "w": "53f5d19b"},
+  "youdo-2": {"k": 1, "ask": "Which is shorter: a pencil or 1 foot?", "n": 4, "step": "A pencil is shorter than 1 foot.", "w": "bf9cbf96"},
+  "youdo-4": {"k": 0, "ask": "Can a teacher's desk be 4 inches long?", "n": 3, "step": "4 inches is about 4 paper clips. Too short.", "w": "47c531fe"},
+  "youdo-5": {"k": 1, "ask": "Is a pencil longer or shorter than 1 ruler?", "n": 4, "step": "A pencil is shorter than 1 ruler. 6 feet is too long.", "w": "7fe721e8"},
+  "youdo-6": {"k": 1, "ask": "Can a guitar be 3 meters long?", "n": 4, "step": "3 meters is longer than a bed. Too long.", "w": "154460ed"},
   "youdo-7": {"k": 1, "ask": "What mistake did Fatima make?", "n": 4, "step": "Fatima read only the end number.", "w": "cb0fb5d0"},
   "youdo-9": {"k": 2, "ask": "How many rulers in a line make 6 feet?", "n": 4, "step": "6 feet is 6 rulers in a line.", "w": "d4c640f6"},
   "exit-0": {"k": 1, "ask": "Can a bed be 6 cm or 6 inches long?", "n": 4, "step": "6 cm and 6 inches are as short as a finger and a hand. Too short.", "w": "1c1d7dee"}
@@ -777,7 +792,7 @@
   "ido-2": {"k": 1, "ask": "5 steps make 1,000 mL. How much is each step?", "n": 4, "step": "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.", "w": "a4f12678"},
   "wedo-1": {"k": 2, "ask": "How many steps past 1 L is the water?", "n": 4, "step": "Start at 1 L. Count on 3 steps of 200 mL.", "w": "765f798d"},
   "youdo-0": {"k": 1, "ask": "5 steps make 500 mL. How much is each step?", "n": 4, "step": "5 steps make 500 mL. Count in 100s up to 500. Each step is 100 mL.", "w": "7c46224d"},
-  "youdo-6": {"k": 2, "ask": "How much more than 400 mL is halfway?", "n": 4, "step": "Halfway is 100 mL more than 400.", "w": "c7c7b5cd"},
+  "youdo-6": {"k": 2, "ask": "How much more than 400 mL is halfway?", "n": 4, "step": "Halfway is 100 mL more than 400.", "w": "ebc9feac"},
   "youdo-3": {"k": 3, "ask": "How many mL do 4 steps of 200 mL make?", "n": 4, "step": "So 4 steps of 200 mL make 800 mL past 1 L. The volume is 1 L 800 mL.", "w": "e521fe05"},
   "youdo-7": {"k": 2, "ask": "Which is less: 700 mL or 1 L?", "n": 4, "step": "700 mL is less than 1 L.", "w": "a0fac6df"},
   "exit-1": {"k": 1, "ask": "How many mL is each small step?", "n": 4, "step": "From 1 L to 2 L is 1,000 mL. 5 steps make 1,000 mL. Count in 200s up to 1,000. Each step is 200 mL.", "w": "bd0149ca"},
@@ -786,7 +801,8 @@
  "g2-measure-capacity-and-volume-in-millilitres": {
   "warm-2": {"k": 1, "ask": "615 and 651 both have 6 hundreds. What do we compare next?", "n": 3, "step": "615 and 651 have the same hundreds. Compare the tens: 1 and 5.", "w": "be02ed0d"},
   "ido-0": {"k": 1, "ask": "How can we find how much 1 interval is?", "n": 4, "step": "Share 1,000 mL into 10 equal steps.", "w": "21858662"},
-  "youdo-7": {"k": 2, "ask": "What mark comes after 180? Do we stop there?", "n": 4, "step": "The next mark is 200. Stop.", "w": "fb5a2234"}
+  "youdo-7": {"k": 2, "ask": "What mark comes after 180? Do we stop there?", "n": 4, "step": "The next mark is 200. Stop.", "w": "fb5a2234"},
+  "youdo-6": {"k": 2, "ask": "How many milliliters is each interval?", "n": 4, "step": "Count in 200s: 200, 400, 600, 800, 1,000.", "w": "e3ee6842"}
  },
  "g2-measure-in-centimetres-and-millimetres": {
   "warm-1": {"k": 1, "ask": "Count on from 25 dh. What numbers do you say?", "n": 3, "step": "Count on: 35, 40, 41, 42 dh.", "w": "74f78fd0"},
@@ -796,7 +812,9 @@
   "youdo-3": {"k": 1, "ask": "How many small marks does A go past 6 cm?", "n": 5, "step": "Count the small marks after 6: 4 mm.", "w": "185400d0"},
   "youdo-10": {"k": 2, "ask": "How can we make it a little longer than 6 cm?", "n": 4, "step": "Go on 4 small marks. Each one is 1 mm.", "w": "19412fe1"},
   "exit-0": {"k": 4, "ask": "Which cm mark comes last before the end?", "n": 5, "step": "So the last cm mark is 3. Then 5 small marks. The straw is 3 cm and 5 mm long.", "w": "242e8bae"},
-  "youdo-5": {"k": 1, "ask": "How many cm are in 60 mm?", "n": 3, "step": "60 mm = 6 cm. 3 mm are left.", "w": "eb4af4b0"}
+  "youdo-5": {"k": 1, "ask": "How many cm are in 60 mm?", "n": 3, "step": "60 mm = 6 cm. 3 mm are left.", "w": "eb4af4b0"},
+  "exit-1": {"k": 1, "ask": "How many millimeters are in 8 cm?", "n": 4, "step": "8 cm is 8 tens: 80 mm.", "w": "d4221a9b"},
+  "youdo-6": {"k": 1, "ask": "How many centimeters is it from 1 to 6?", "n": 4, "step": "Count the centimeters from 1 to 6: 5 cm.", "w": "4814beef"}
  },
  "g2-measure-in-metres-and-centimetres": {
   "warm-0": {"k": 1, "ask": "Is the short hand on 9 or past 9?", "n": 5, "step": "The short hand is halfway between 9 and 10. It has gone past 9.", "w": "241a3292"},
@@ -816,7 +834,7 @@
   "warm-2": {"k": 6, "ask": "We counted 5 sides. How many sides in all?", "n": 8, "step": "6.", "w": "f39a4be5"},
   "pre-1": {"k": 1, "ask": "Is a pencil longer or shorter than 1 m?", "n": 3, "step": "A pencil fits in your hand. It is much shorter than 1 m.", "w": "863da0a4"},
   "wedo-0": {"k": 2, "ask": "Which labeled mark comes last before the end?", "n": 5, "step": "The last labeled mark before the end is 50 mm.", "w": "7dbad70d"},
-  "youdo-6": {"k": 2, "ask": "How many small marks after 20 do we go?", "n": 4, "step": "Go on 5 small marks.", "w": "a25b7ad2"},
+  "youdo-6": {"k": 2, "ask": "How many small marks after 20 do we go?", "n": 4, "step": "Go on 5 small marks.", "w": "12b2f0bc"},
   "exit-0": {"k": 2, "ask": "How many small spaces did we count in 1 cm?", "n": 3, "step": "So 1 centimeter = 10 millimeters.", "w": "d3f1e777"},
   "youdo-2": {"k": 2, "ask": "Which is less: 1 mm or 10 mm?", "n": 4, "step": "1 is less than 10.", "w": "9431cca0"}
  },
@@ -829,7 +847,7 @@
   "wedo-2": {"k": 2, "ask": "Does C end before or after halfway?", "n": 4, "step": "C is between 8 and 9, before halfway. It is closer to 8.", "w": "12921dc8"},
   "wedo-3": {"k": 2, "ask": "Is the tip before or after halfway?", "n": 4, "step": "It is before halfway, close to 5.", "w": "f8c1eb8b"},
   "youdo-3": {"k": 1, "ask": "Does B end before or after halfway?", "n": 4, "step": "B is between 5 and 6, before halfway. It is closer to 5.", "w": "d2db2dc4"},
-  "youdo-6": {"k": 1, "ask": "Start at 2. Count 4 inches. What numbers do you say?", "n": 4, "step": "Count 4 inches: 3, 4, 5, 6.", "w": "1e9bbbe4"},
+  "youdo-6": {"k": 1, "ask": "Start at 2. Count 4 inches. What numbers do you say?", "n": 4, "step": "Count 4 inches: 3, 4, 5, 6.", "w": "319e9cee"},
   "youdo-5": {"k": 2, "ask": "C is between 6 and 7. Which is closer?", "n": 4, "step": "C is between 6 and 7, after halfway. It is closer to 7.", "w": "6dc0c85c"},
   "youdo-7": {"k": 1, "ask": "Line 1 stops before 5. Where can line 2 stop?", "n": 4, "step": "Start line 2 at 0. Stop a little after 5.", "w": "bed833da"}
  },
@@ -876,10 +894,10 @@
   "youdo-0": {"k": 1, "ask": "Is a real door taller or shorter than a meter stick?", "n": 3, "step": "It is taller than a meter stick.", "w": "151ab10e"},
   "youdo-1": {"k": 1, "ask": "1 cm is 10 mm. How many mm are in 6 cm?", "n": 4, "step": "1 cm = 10 mm, so 6 cm = 60 mm.", "w": "05e9b7cc"},
   "youdo-2": {"k": 2, "ask": "How can we write both lengths in mm?", "n": 4, "step": "Same unit: 10 mm and 1 mm.", "w": "629c5e48"},
-  "youdo-6": {"k": 2, "ask": "Which number is between 60 and 70?", "n": 4, "step": "Pick a number between 60 and 70: 65.", "w": "2bae1b3c"},
+  "youdo-6": {"k": 2, "ask": "Which number is between 60 and 70?", "n": 4, "step": "Pick a number between 60 and 70: 65.", "w": "80854754"},
   "exit-1": {"k": 2, "ask": "Which is longer: 94 mm or 80 mm?", "n": 3, "step": "So 8 cm = 80 mm. Circle 94 mm. It is longer.", "w": "9c8980dd"},
   "youdo-5": {"k": 3, "ask": "mm is too small and m is too long. Which unit fits?", "n": 4, "step": "So circle cm. An eraser is a few cm long.", "w": "f7a5faa6"},
-  "youdo-8": {"k": 2, "ask": "Which is longer: 1 cm or 1 mm?", "n": 4, "step": "1 cm is longer than 1 mm.", "w": "f000959f"},
+  "youdo-8": {"k": 2, "ask": "Which is longer: 1 cm or 1 mm?", "n": 4, "step": "1 cm is longer than 1 mm.", "w": "835af623"},
   "exit-0": {"k": 1, "ask": "Are 1 mm and 1 cm big enough to measure a bus?", "n": 4, "step": "1 mm and 1 cm are too small for a bus.", "w": "3b7bc2ee"}
  },
  "g2-minutes-and-seconds": {
@@ -1048,7 +1066,7 @@
   "wedo-1": {"k": 1, "ask": "Count on in 10s. Which numbers come after 90?", "n": 3, "step": "Count on in 10s from 90: 100, 110, 120, 130.", "w": "6487c8b1"},
   "youdo-2": {"k": 1, "ask": "Which of these numbers have 0 in the ones place?", "n": 4, "step": "50, 700, 120 and 510 have 0 ones.", "w": "217c6da9"},
   "youdo-4": {"k": 0, "ask": "How much do the marks go up each time?", "n": 3, "step": "The marks go up in 10s.", "w": "f1ea7245"},
-  "youdo-7": {"k": 1, "ask": "Where must we put the 0 card?", "n": 4, "step": "Put the 0 card last.", "w": "e4950c66"},
+  "youdo-7": {"k": 1, "ask": "Where must we put the 0 card?", "n": 4, "step": "Put the 0 card last.", "w": "645870b4"},
   "exit-1": {"k": 2, "ask": "How many ones do 55 and 806 have?", "n": 4, "step": "55 has 5 ones. 806 has 6 ones.", "w": "67a60758"}
  },
  "g2-multiples-of-2": {
@@ -1062,7 +1080,8 @@
   "exit-1": {"k": 2, "ask": "Put 4 ones in pairs. Are any left over?", "n": 4, "step": "4 ones make 2 pairs. 0 are left over. 4 is even.", "w": "5529b0f1"},
   "youdo-9": {"k": 1, "ask": "Which numbers here end in 0, 2, 4, 6 or 8?", "n": 5, "step": "518 ends in 8. 34 ends in 4. 400 ends in 0.", "w": "3267d784"},
   "youdo-11": {"k": 2, "ask": "Which digits are even?", "n": 4, "step": "The even digits are 0, 2, 4, 6 and 8.", "w": "ca11650b"},
-  "ido-2": {"k": 2, "ask": "Make pairs with 4 ones. How many are left over?", "n": 4, "step": "Make pairs with 4 ones. 0 are left over.", "w": "bc27bc3d"}
+  "ido-2": {"k": 2, "ask": "Make pairs with 4 ones. How many are left over?", "n": 4, "step": "Make pairs with 4 ones. 0 are left over.", "w": "bc27bc3d"},
+  "youdo-8": {"k": 1, "ask": "How many groups of 2 are there?", "n": 4, "step": "Count the groups: 8. None are left over.", "w": "194e35fc"}
  },
  "g2-multiples-of-5-and-10": {
   "warm-1": {"k": 3, "ask": "When do we stop counting the vertices?", "n": 5, "step": "Stop when you get back to the dot.", "w": "fa6739ca"},
@@ -1077,7 +1096,7 @@
   "youdo-6": {"k": 2, "ask": "Which ones digits can a number in the “neither” box not have?", "n": 4, "step": "Neither: the ones digit is not 5 or 0. Pick 72.", "w": "9a214e45"},
   "exit-0": {"k": 3, "ask": "90 ends in 0. Which counts is it in: 5s, 10s or both?", "n": 4, "step": "So 90 is a multiple of 5 and of 10. The ones digit is 0.", "w": "259d8568"},
   "youdo-5": {"k": 1, "ask": "Start at 10. How do we count on with the other coins?", "n": 3, "step": "Count on: 20, 30, 35, 40 dh.", "w": "e4a38897"},
-  "youdo-7": {"k": 2, "ask": "What ones digit will the other part have?", "n": 4, "step": "Look at the ones. 65 has 5 ones. 60 and 50 have 0 ones. Each other part ends in 5.", "w": "338c8032"},
+  "youdo-7": {"k": 2, "ask": "What ones digit will the other part have?", "n": 4, "step": "Look at the ones. 65 has 5 ones. 60 and 50 have 0 ones. Each other part ends in 5.", "w": "39f0fc27"},
   "exit-1": {"k": 2, "ask": "Is 52 in the 5s count? How do you know?", "n": 6, "step": "52 is between 50 and 55. No.", "w": "a39c3d22"},
   "youdo-8": {"k": 1, "ask": "Is 35 in the 5s count, the 10s count or both?", "n": 4, "step": "35 is in the 5s count, but not in the 10s count. False.", "w": "d5005491"},
   "youdo-9": {"k": 1, "ask": "Start at 10. How do we count on with the other coins?", "n": 3, "step": "Count on: 20, 30, 40, 50, 55, 60, 65 dh.", "w": "5c387c02"}
@@ -1094,11 +1113,11 @@
   "wedo-2": {"k": 3, "ask": "All 12 dots are dealt. How many are in each group?", "n": 4, "step": "So there are 3 equal groups of 4.", "w": "7a2398e6"},
   "youdo-0": {"k": 2, "ask": "How can we check that the groups are equal?", "n": 4, "step": "Check: every plate has 3.", "w": "b445056a"},
   "youdo-1": {"k": 2, "ask": "Does every bag have the same number?", "n": 4, "step": "Check: every bag has 5.", "w": "ddec3d29"},
-  "youdo-6": {"k": 2, "ask": "When do we stop? How many counters are in each circle?", "n": 4, "step": "Stop at 12 counters. Each circle has 4.", "w": "9f97d08c"},
+  "youdo-6": {"k": 2, "ask": "When do we stop? How many counters are in each circle?", "n": 4, "step": "Stop at 12 counters. Each circle has 4.", "w": "fa1b7dc4"},
   "exit-0": {"k": 3, "ask": "Keep counting in 3s for 4 circles. How many dots altogether?", "n": 4, "step": "So 3, 6, 9, 12. There are 12 altogether.", "w": "f8906941"},
   "youdo-2": {"k": 2, "ask": "Look at B. Are the numbers in the groups the same?", "n": 4, "step": "B: 2, 4 and 3. The numbers are not the same.", "w": "3e4ab5c9"},
   "youdo-4": {"k": 2, "ask": "Middle picture: how many groups? How many dots in each?", "n": 5, "step": "Middle picture: 3 groups with 4 in each.", "w": "51439f3d"},
-  "youdo-7": {"k": 1, "ask": "How can we make the second group the same as the first?", "n": 4, "step": "Draw 2 more in the second group.", "w": "c129361c"},
+  "youdo-7": {"k": 1, "ask": "How can we make the second group the same as the first?", "n": 4, "step": "Draw 2 more in the second group.", "w": "b6144d05"},
   "exit-1": {"k": 2, "ask": "Look at B. Are the numbers in the groups the same?", "n": 4, "step": "B: 4, 5 and 4. The numbers are not the same.", "w": "05979c6f"}
  },
  "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange": {
@@ -1132,7 +1151,7 @@
   "youdo-1": {"k": 2, "ask": "There are 3 parts of 8. How do we find the whole?", "n": 4, "step": "Count in 8s, 3 times: 8, 16, 24.", "w": "368044c2"},
   "youdo-6": {"k": 2, "ask": "Count in 8s, 6 times. Do you get 42?", "n": 4, "step": "Check 6 × 8. Count in 8s: 8, 16, 24, 32, 40, 48. False.", "w": "4c56eb13"},
   "youdo-4": {"k": 1, "ask": "How can we write the legs of 3 spiders with ×?", "n": 4, "step": "3 spiders is 3 groups of 8: 3 × 8.", "w": "be4ae1df"},
-  "youdo-7": {"k": 2, "ask": "Do 24 dates fit the rule: fewer than 40?", "n": 4, "step": "24 is less than 40.", "w": "ed9ad68c"},
+  "youdo-7": {"k": 2, "ask": "Do 24 dates fit the rule: fewer than 40?", "n": 4, "step": "24 is less than 40.", "w": "6ea4f6a4"},
   "youdo-5": {"k": 1, "ask": "What happens when we turn the array around?", "n": 4, "step": "b) 8 × 7? Yes. Turn the array around.", "w": "32ed24b1"}
  },
  "g2-non-unit-fractions-of-a-set-of-objects": {
@@ -1162,9 +1181,10 @@
   "wedo-1": {"k": 1, "ask": "How far is it from 200 to 300?", "n": 6, "step": "200 to 300 is 100.", "w": "7a37a40e"},
   "youdo-0": {"k": 1, "ask": "10 equal intervals make 1,000. How much is each interval?", "n": 6, "step": "10 intervals share 1,000. Each interval is 100.", "w": "54aa0f26"},
   "youdo-1": {"k": 2, "ask": "10 equal intervals make 100. How much is each interval?", "n": 6, "step": "10 intervals share 100. Each interval is 10.", "w": "ee1b6a98"},
-  "youdo-12": {"k": 2, "ask": "We went back 100. What must we do on the other side?", "n": 4, "step": "Go forward 100: 600.", "w": "46fe8dcb"},
+  "youdo-12": {"k": 2, "ask": "We went back 100. What must we do on the other side?", "n": 4, "step": "Go forward 100: 600.", "w": "603e53ab"},
   "youdo-4": {"k": 2, "ask": "10 equal intervals make 1,000. How much is each interval?", "n": 6, "step": "10 intervals share 1,000. Each interval is 100.", "w": "fcee9fd9"},
-  "youdo-7": {"k": 1, "ask": "How much do 10 intervals of 50 make?", "n": 4, "step": "10 intervals of 50 make 500.", "w": "c9753dcb"}
+  "youdo-7": {"k": 1, "ask": "How much do 10 intervals of 50 make?", "n": 4, "step": "10 intervals of 50 make 500.", "w": "583c917b"},
+  "warm-2": {"k": 2, "ask": "What is 5 more than 15?", "n": 4, "step": "Jump +5 from 15: 20.", "w": "696fe8c4"}
  },
  "g2-odd-and-even-numbers": {
   "warm-2": {"k": 0, "ask": "What is a vertex? How many times do we count each one?", "n": 6, "step": "A vertex is a corner, where 2 sides meet. We count each vertex of the quadrilateral once.", "w": "35fdcde4"},
@@ -1182,7 +1202,7 @@
   "youdo-2": {"k": 1, "ask": "Make pairs with 9 dots. Is any dot left over?", "n": 4, "step": "Draw 9 dots in pairs. Loop each pair. 1 dot is left over: odd.", "w": "a6e4e517"},
   "youdo-4": {"k": 2, "ask": "Look at the ones digits. Are 20, 17 and 8 odd or even?", "n": 5, "step": "20 is even. 17 is odd. 8 is even.", "w": "59ec2695"},
   "youdo-5": {"k": 2, "ask": "How can we draw this story with dots?", "n": 5, "step": "Draw 2 lines. Draw the 10 dots, 1 in each line in turn.", "w": "7154e246"},
-  "youdo-7": {"k": 2, "ask": "Can 16 make 2 equal parts? What are they?", "n": 4, "step": "16 makes 2 equal parts: 8 and 8.", "w": "84fd6d9c"},
+  "youdo-7": {"k": 2, "ask": "Can 16 make 2 equal parts? What are they?", "n": 4, "step": "16 makes 2 equal parts: 8 and 8.", "w": "b0786677"},
   "exit-1": {"k": 3, "ask": "Each part has the same number. What is the doubles fact?", "n": 4, "step": "So 18 = 9 + 9.", "w": "1dfed272"},
   "youdo-8": {"k": 2, "ask": "Does every dot have a partner?", "n": 5, "step": "No dot is left over.", "w": "cd2756d0"},
   "exit-0": {"k": 1, "ask": "Is there a dot with no partner? What does that tell us?", "n": 4, "step": "1 dot has no partner. 15 is odd.", "w": "40cca6c4"}
@@ -1206,7 +1226,7 @@
   "youdo-0": {"k": 2, "ask": "Which two numbers have the same hundreds? What do we compare next?", "n": 4, "step": "384 and 348 have the same hundreds. Compare the tens: 8 and 4.", "w": "62586a70"},
   "youdo-4": {"k": 1, "ask": "250 and 205 have the same hundreds. What are their tens?", "n": 3, "step": "250 and 205: tens 5 and 0.", "w": "ff9e7ea8"},
   "youdo-5": {"k": 2, "ask": "Look at the tens. Is 499 greater or less than 450?", "n": 5, "step": "499: tens 9 and 5. Greater. 450: the same as 450. Equal.", "w": "b45676f5"},
-  "youdo-6": {"k": 2, "ask": "Does 420 fit before 429?", "n": 4, "step": "420 is less than 429.", "w": "a0380363"},
+  "youdo-6": {"k": 2, "ask": "Does 420 fit before 429?", "n": 4, "step": "420 is less than 429.", "w": "37cad0ad"},
   "youdo-7": {"k": 3, "ask": "909 and 900 have the same tens. What do we compare next?", "n": 5, "step": "909 and 900 have the same tens. Compare the ones: 9 and 0.", "w": "594e826d"},
   "exit-1": {"k": 2, "ask": "195 and 199 have the same tens. What do we compare next?", "n": 4, "step": "195 and 199: ones 5 and 9.", "w": "1773d235"},
   "exit-0": {"k": 2, "ask": "412 and 405 have the same hundreds. Which is smaller?", "n": 5, "step": "412 and 405 have the same hundreds. Compare the tens: 1 and 0. 405 is the smallest.", "w": "5e229f01"}
@@ -1241,7 +1261,7 @@
   "warm-1": {"k": 0, "ask": "How many tally marks are in a gate?", "n": 4, "step": "A gate is 5.", "w": "828e9a87"},
   "pre-2": {"k": 2, "ask": "Which is wider: part 1 or part 3?", "n": 4, "step": "Part 3 is wider than part 1.", "w": "70c5f534"},
   "wedo-2": {"k": 2, "ask": "Which part is the widest?", "n": 4, "step": "Part 3 is the widest.", "w": "a1d8f2b3"},
-  "youdo-6": {"k": 2, "ask": "There are 2 rows of 8. How many squares is that?", "n": 4, "step": "8 + 8 = 16.", "w": "9a47483a"},
+  "youdo-6": {"k": 2, "ask": "There are 2 rows of 8. How many squares is that?", "n": 4, "step": "8 + 8 = 16.", "w": "87ff0428"},
   "youdo-4": {"k": 2, "ask": "Put one part on the others. Does it fit exactly?", "n": 4, "step": "It fits exactly each time.", "w": "d206a5c9"}
  },
  "g2-partition-numbers-to-100": {
@@ -1320,12 +1340,12 @@
   "wedo-4": {"k": 1, "ask": "How many tens are in fifty? How many ones?", "n": 4, "step": "\"Fifty\" is 5 tens. No ones: write 0.", "w": "eb8d8d70"},
   "youdo-1": {"k": 3, "ask": "What are 6 hundreds, 8 tens and 4 ones each worth?", "n": 4, "step": "So 684 = 600 + 80 + 4.", "w": "7a9c755a"},
   "youdo-2": {"k": 3, "ask": "How do we say 560 in words?", "n": 4, "step": "So 560 is five hundred sixty.", "w": "6bb96b91"},
-  "youdo-15": {"k": 1, "ask": "How many hundreds, tens and ones do these 3 cards make?", "n": 4, "step": "2 hundreds, 3 tens and 4 ones.", "w": "7c48f415"},
+  "youdo-15": {"k": 1, "ask": "How many hundreds, tens and ones do these 3 cards make?", "n": 4, "step": "2 hundreds, 3 tens and 4 ones.", "w": "d060813a"},
   "exit-1": {"k": 4, "ask": "What are the 3 parts of 359? How do we say it?", "n": 5, "step": "So 359 = 300 + 50 + 9. In words: three hundred fifty-nine.", "w": "6082171c"},
   "youdo-3": {"k": 3, "ask": "What are 4 hundreds, 8 tens and 2 ones each worth?", "n": 4, "step": "So 482 = 400 + 80 + 2.", "w": "87d20c24"},
   "youdo-4": {"k": 2, "ask": "We have 200. What do we count on next: tens or ones?", "n": 9, "step": "Count on the tens. 210.", "w": "6cfce123"},
   "youdo-7": {"k": 2, "ask": "There are 0 tens. Do we write a tens part?", "n": 5, "step": "The tens digit is 0. There is no tens part.", "w": "fa327cc4"},
-  "youdo-9": {"k": 0, "ask": "Which digit makes 1 part go away?", "n": 4, "step": "Use a 0 so 1 part is gone.", "w": "69e7d22b"},
+  "youdo-9": {"k": 0, "ask": "Which digit makes 1 part go away?", "n": 4, "step": "Use a 0 so 1 part is gone.", "w": "81fab25d"},
   "youdo-11": {"k": 5, "ask": "We have 500. What do we count on next: tens or ones?", "n": 12, "step": "Count on the tens. 510.", "w": "7b824839"},
   "youdo-13": {"k": 1, "ask": "How many tens are in forty? How many ones?", "n": 4, "step": "\"Forty\" is 4 tens. No ones: write 0.", "w": "771d7741"},
   "ido-2": {"k": 1, "ask": "There is no word for tens. What do we write?", "n": 4, "step": "There is no word for tens. Write 0.", "w": "e474d485"},
@@ -1352,8 +1372,9 @@
   "youdo-8": {"k": 3, "ask": "Has the short hand gone less or more than half way?", "n": 5, "step": "The short hand has gone more than half way to the next number.", "w": "c01afd21"},
   "youdo-9": {"k": 2, "ask": "Look at 25:7. What did Hamad write first?", "n": 4, "step": "25:7 has the minutes first.", "w": "9dc08d27"},
   "youdo-10": {"k": 3, "ask": "Has the short hand gone less or more than half way?", "n": 5, "step": "The short hand has gone less than half way to the next number.", "w": "4588e5b5"},
-  "youdo-11": {"k": 0, "ask": "The minute hand is on 4. How do we count the minutes?", "n": 4, "step": "Count in 5s to the 4: 5, 10, 15, 20.", "w": "6e00e449"},
-  "exit-0": {"k": 2, "ask": "6:20 is 20 minutes past 6. Where does the long hand point?", "n": 4, "step": "Clock B: 6:20 is 20 minutes past 6. Count in 5s to 20. The long hand points to 4.", "w": "6d6e6bd6"}
+  "youdo-11": {"k": 0, "ask": "The minute hand is on 4. How do we count the minutes?", "n": 4, "step": "Count in 5s to the 4: 5, 10, 15, 20.", "w": "3e3e6927"},
+  "exit-0": {"k": 2, "ask": "6:20 is 20 minutes past 6. Where does the long hand point?", "n": 4, "step": "Clock B: 6:20 is 20 minutes past 6. Count in 5s to 20. The long hand points to 4.", "w": "6d6e6bd6"},
+  "ido-2": {"k": 4, "ask": "What number does the long hand point to?", "n": 5, "step": "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11.", "w": "766edd98"}
  },
  "g2-reasoning-about-multiplication": {
   "pre-0": {"k": 1, "ask": "How do we say 5 × 4 with the words “groups of”?", "n": 4, "step": "5 × 4 is 5 groups of 4.", "w": "968f937d"},
@@ -1415,7 +1436,8 @@
   "youdo-6": {"k": 1, "ask": "There are 5 children. Is 3 children more than half?", "n": 4, "step": "3 is more than half of 5.", "w": "e4f7408d"},
   "exit-0": {"k": 1, "ask": "Each object starts at 0. Where do we read its length?", "n": 4, "step": "Read the end of each object to the closer inch.", "w": "1c102ff8"},
   "youdo-4": {"k": 4, "ask": "How can we check that we counted all 5 lengths?", "n": 6, "step": "Check: 3 + 1 + 1 = 5 lengths.", "w": "7a432b79"},
-  "exit-1": {"k": 2, "ask": "Which is shorter: the key or the brush?", "n": 4, "step": "3 is less than 7. The key is shorter than the brush.", "w": "774f2f08"}
+  "exit-1": {"k": 2, "ask": "Which is shorter: the key or the brush?", "n": 4, "step": "3 is less than 7. The key is shorter than the brush.", "w": "774f2f08"},
+  "ido-0": {"k": 2, "ask": "How long is the crayon?", "n": 4, "step": "The crayon ends just before 3. Write 3 in row B.", "w": "72d3fa63"}
  },
  "g2-related-calculations": {
   "warm-2": {"k": 0, "ask": "How many hundreds do 10 tens make?", "n": 2, "step": "Count the hundreds. 100. 1 hundred.", "w": "5916a049"},
@@ -1486,7 +1508,8 @@
   "youdo-4": {"k": 2, "ask": "Where do we put I to take 1 away from V?", "n": 4, "step": "Put I before V to take 1 away. Put I after V to add 1.", "w": "9e522e16"},
   "youdo-5": {"k": 1, "ask": "Has the short hand gone past XI or past XII?", "n": 5, "step": "The short hand is halfway between XI (11) and XII (12). It has gone past XI (11).", "w": "ea9ed71b"},
   "exit-1": {"k": 1, "ask": "6 is 5 + 1. Does the smaller letter go first or after?", "n": 4, "step": "6 is 5 + 1. To add, write the smaller letter after.", "w": "7c1c45f4"},
-  "youdo-8": {"k": 2, "ask": "Can it be 10 o’clock? How do you know?", "n": 5, "step": "10 o’clock: no. The long hand is not on 12.", "w": "4135b2f8"}
+  "youdo-8": {"k": 2, "ask": "Can it be 10 o’clock? How do you know?", "n": 5, "step": "10 o’clock: no. The long hand is not on 12.", "w": "4135b2f8"},
+  "youdo-7": {"k": 2, "ask": "Which Roman numerals have 3 letters?", "n": 4, "step": "III, VII and XII have 3 letters.", "w": "cd3f23fc"}
  },
  "g2-scaling": {
   "pre-2": {"k": 1, "ask": "How many parts do you count in the bar?", "n": 3, "step": "Write a number in each part as you count: 1, 2, 3.", "w": "76e0e397"},
@@ -1494,11 +1517,11 @@
   "wedo-0": {"k": 3, "ask": "How many spotty ribbons fit along the plain ribbon?", "n": 4, "step": "So 4 spotty ribbons fit. The plain ribbon is 4 times as long.", "w": "5bb7c559"},
   "wedo-2": {"k": 2, "ask": "How many parts do the boys have in B?", "n": 4, "step": "B has 3 parts for the boys. That is 3 times as many.", "w": "06e6a222"},
   "youdo-0": {"k": 3, "ask": "How many groups of 2 are in 6?", "n": 4, "step": "So 6 = 3 × 2. There are 3 times as many dogs as cats.", "w": "74b4c9fe"},
-  "youdo-6": {"k": 2, "ask": "How many groups of 4 are in 12?", "n": 4, "step": "That is 3 groups of 4.", "w": "c60e7ebf"}
+  "youdo-6": {"k": 2, "ask": "How many groups of 4 are in 12?", "n": 4, "step": "That is 3 groups of 4.", "w": "435ea70b"}
  },
  "g2-sharing-and-grouping": {
   "pre-1": {"k": 2, "ask": "Which group is different from the others?", "n": 4, "step": "The last group has only 2 dots.", "w": "cac20166"},
-  "youdo-6": {"k": 1, "ask": "4 bags have 3 dates each. How many dates in all?", "n": 4, "step": "Count all: 3, 6, 9, 12.", "w": "4336e7d7"},
+  "youdo-6": {"k": 1, "ask": "4 bags have 3 dates each. How many dates in all?", "n": 4, "step": "Count all: 3, 6, 9, 12.", "w": "aeb5d61e"},
   "youdo-4": {"k": 2, "ask": "How can we count to 40 to find the boxes?", "n": 5, "step": "Count in 10s to 40: 10, 20, 30, 40.", "w": "97c30b7a"},
   "youdo-5": {"k": 1, "ask": "How can we check with adding?", "n": 3, "step": "Check: 3 + 3 + 3 + 3 = 12.", "w": "8de3377e"}
  },
@@ -1530,7 +1553,7 @@
   "warm-2": {"k": 1, "ask": "Start at 25. Where do 25 and 10 and 5 take us?", "n": 3, "step": "Count on: 50, 60, 65 dh.", "w": "365f2306"},
   "warm-3": {"k": 0, "ask": "What is a vertex?", "n": 7, "step": "A vertex is a corner, where 2 sides meet. We count each vertex of the pentagon once.", "w": "e66c4bbc"},
   "pre-0": {"k": 2, "ask": "How many numbers did we count from 6 to 10?", "n": 4, "step": "That is 4.", "w": "7269874f"},
-  "youdo-10": {"k": 2, "ask": "How do we find the difference between 25 and 40?", "n": 4, "step": "Subtract to find the difference: 40 − 25.", "w": "6d6f54f9"},
+  "youdo-10": {"k": 2, "ask": "How do we find the difference between 25 and 40?", "n": 4, "step": "Subtract to find the difference: 40 − 25.", "w": "5faec433"},
   "pre-1": {"k": 2, "ask": "We know the 2 parts. How do we find the whole?", "n": 4, "step": "Put the parts together.", "w": "d7c664d9"}
  },
  "g2-solve-problems-with-time": {
@@ -1541,7 +1564,7 @@
   "wedo-1": {"k": 2, "ask": "How many jumps of 5 minutes did we make?", "n": 4, "step": "Count the jumps: 7 jumps of 5.", "w": "021c4ccc"},
   "wedo-3": {"k": 2, "ask": "We added 10 minutes. How many more minutes do we need?", "n": 4, "step": "30 minutes is 10 and 20. We need 20 more minutes.", "w": "8c01fa78"},
   "youdo-2": {"k": 2, "ask": "How many days are in a week?", "n": 5, "step": "A week is 7 days.", "w": "d60d3459"},
-  "youdo-7": {"k": 0, "ask": "How many hours and minutes are in 75 minutes?", "n": 4, "step": "75 minutes is 1 hour and 15 minutes.", "w": "eda96e0b"},
+  "youdo-7": {"k": 0, "ask": "How many hours and minutes are in 75 minutes?", "n": 4, "step": "75 minutes is 1 hour and 15 minutes.", "w": "b5526167"},
   "ido-2": {"k": 3, "ask": "Jump back 15 minutes from 2:00. Where do we land?", "n": 4, "step": "So the class starts at 1:45.", "w": "2f9c4224"},
   "exit-0": {"k": 1, "ask": "It is 15 minutes after 10:00. What time is it?", "n": 4, "step": "The first lesson ends at 10:15.", "w": "040b6637"},
   "youdo-1": {"k": 3, "ask": "Jump back 10 minutes from 11:30. Where do we land?", "n": 4, "step": "So PE starts at 11:20.", "w": "f6745b40"},
@@ -1588,7 +1611,7 @@
  "g2-subtract-money-us-dollars-cents": {
   "pre-1": {"k": 1, "ask": "How much money are 2 coins of 50 dh?", "n": 3, "step": "Count the coins: 50, 100.", "w": "faf4cacc"},
   "ido-2": {"k": 1, "ask": "How many dirhams from QR 3 and 65 dh to QR 4?", "n": 4, "step": "Jump from QR 3 and 65 dh to QR 4: 35 dh.", "w": "250990bf"},
-  "youdo-8": {"k": 1, "ask": "How many dirhams from QR 3 and 65 dh to QR 4?", "n": 4, "step": "Count on 35 dh to QR 4.", "w": "ca92c0f5"}
+  "youdo-8": {"k": 1, "ask": "How many dirhams from QR 3 and 65 dh to QR 4?", "n": 4, "step": "Count on 35 dh to QR 4.", "w": "703db489"}
  },
  "g2-subtract-two-numbers-across-a-10": {
   "warm-1": {"k": 2, "ask": "How many equal parts does one half need? And one quarter?", "n": 4, "step": "One half is 1 of 2 equal parts. One quarter is 1 of 4.", "w": "56a5a7cc"},
@@ -1626,7 +1649,7 @@
   "youdo-2": {"k": 3, "ask": "35 minutes past: what number does the long hand point to?", "n": 4, "step": "So draw both hands: the long hand points to 7, and the short hand is between 7 and 8.", "w": "ac7d0406"},
   "youdo-4": {"k": 1, "ask": "How many minutes is each number on the clock?", "n": 4, "step": "Each number on the clock is 5 minutes.", "w": "a7f96ce7"},
   "youdo-5": {"k": 3, "ask": "20 minutes to: what number does the long hand point to?", "n": 4, "step": "So draw both hands: the long hand points to 8, and the short hand is nearly at 4.", "w": "1f517ed3"},
-  "youdo-8": {"k": 1, "ask": "How many minutes are there from 40 to 60?", "n": 4, "step": "Count in 5s from 40 to 60: 20 minutes.", "w": "661582ba"},
+  "youdo-8": {"k": 1, "ask": "How many minutes are there from 40 to 60?", "n": 4, "step": "Count in 5s from 40 to 60: 20 minutes.", "w": "a7a3edb3"},
   "youdo-7": {"k": 1, "ask": "At 7:35, where is the short hand?", "n": 4, "step": "The short hand is just past halfway from 7 to 8.", "w": "fed1c45d"},
   "exit-1": {"k": 1, "ask": "Which hour has the short hand gone past?", "n": 3, "step": "The short hand is between 5 and 6. It has gone past 5. That is the hour.", "w": "e190209d"},
   "youdo-3": {"k": 1, "ask": "How many minutes is it from the long hand to 12?", "n": 4, "step": "Count back in 5s from 12 to the long hand: 5, 10, 15.", "w": "ef539d44"},
@@ -1644,7 +1667,7 @@
   "youdo-0": {"k": 1, "ask": "The short hand is between 2 numbers. Which one is the hour?", "n": 3, "step": "The short hand is between 2 and 3. It has gone past 2. That is the hour.", "w": "d91bc2d3"},
   "youdo-3": {"k": 1, "ask": "How many small marks is the long hand before 12?", "n": 4, "step": "The long hand is just before 12. Count back the small marks from 12 in 1s: 1, 2, 3, 4.", "w": "ab61dc24"},
   "youdo-6": {"k": 3, "ask": "35 of 60 minutes have gone. How many minutes are left?", "n": 4, "step": "So 60 − 35 = 25. It is 25 minutes to 11. Circle True.", "w": "b86b39a4"},
-  "youdo-9": {"k": 1, "ask": "How many minutes are there from 52 to 60?", "n": 4, "step": "Count on from 52 to 60. That is 8 minutes.", "w": "064c937f"},
+  "youdo-9": {"k": 1, "ask": "How many minutes are there from 52 to 60?", "n": 4, "step": "Count on from 52 to 60. That is 8 minutes.", "w": "1ff5a316"},
   "youdo-1": {"k": 1, "ask": "It is 3 minutes past. Which hour is it?", "n": 3, "step": "The short hand has just gone past 7. That is the hour.", "w": "3cb02a46"},
   "youdo-2": {"k": 3, "ask": "Is the long hand on the “past” or the “to” side?", "n": 6, "step": "b) 28 minutes to 5: no. The long hand is on the right, the “past” side.", "w": "1a0efc95"},
   "youdo-4": {"k": 2, "ask": "The short hand has gone past 3. Where is it going?", "n": 4, "step": "The short hand has gone past 3. It is going to 4. That is the hour.", "w": "a61967b9"},
@@ -1658,7 +1681,7 @@
  "g2-the-2-4-and-8-times-tables": {
   "warm-1": {"k": 1, "ask": "How many jumps of 10 did we make to 30?", "n": 3, "step": "That is 3 jumps.", "w": "3ddc8edf"},
   "warm-2": {"k": 1, "ask": "What kind of angle is each corner of the square?", "n": 4, "step": "Each corner is a square corner. That is a right angle.", "w": "21dd5cc8"},
-  "wedo-2": {"k": 3, "ask": "We count in 8s. Do we say 20?", "n": 7, "step": "b) 20 is between 16 and 24. No.", "w": "30178105"},
+  "wedo-2": {"k": 2, "ask": "We count in 8s. Do we say 20?", "n": 6, "step": "b) 20 is between 16 and 24. No.", "w": "30178105"},
   "youdo-5": {"k": 1, "ask": "7 × 2 = 14. How can we use it for 7 × 4?", "n": 4, "step": "Check 7 × 4. 7 × 2 = 14. Double is 28. False.", "w": "8fbcb89d"},
   "youdo-3": {"k": 2, "ask": "Keep the 6. What is double 4?", "n": 6, "step": "b) 6 × 8? Yes. 8 is double 4.", "w": "7ab06d8d"}
  },
@@ -1667,7 +1690,8 @@
   "warm-1": {"k": 2, "ask": "We have 45. Where do 1 and 1 more take us?", "n": 4, "step": "Count on 1, 1: 46, 47.", "w": "724107fb"},
   "pre-2": {"k": 0, "ask": "How many counters are in each circle?", "n": 3, "step": "Each circle has 3 counters.", "w": "32ce3002"},
   "wedo-0": {"k": 2, "ask": "We are at 18. What comes next when we count in 3s?", "n": 5, "step": "Keep going: 21, 24, 27, 30, 33, 36.", "w": "c134f368"},
-  "wedo-2": {"k": 2, "ask": "We are at 15. What number do we shade next?", "n": 5, "step": "Keep going: 18, 21, 24, 27, 30.", "w": "2b999acd"}
+  "wedo-2": {"k": 2, "ask": "We are at 15. What number do we shade next?", "n": 5, "step": "Keep going: 18, 21, 24, 27, 30.", "w": "2b999acd"},
+  "ido-1": {"k": 2, "ask": "How many jumps of 3 make 24?", "n": 5, "step": "24 ÷ 3: count 1 more 3 to 24. That is 8 jumps of 3.", "w": "be4d5832"}
  },
  "g2-the-4-times-table": {
   "warm-1": {"k": 1, "ask": "Count each side once. How many sides?", "n": 3, "step": "Count each side once: 1, 2, 3, 4, 5.", "w": "1a79b4ac"}
@@ -1700,7 +1724,7 @@
   "youdo-2": {"k": 2, "ask": "Which letter comes after E when we go clockwise?", "n": 4, "step": "Move 1 letter clockwise: E to S.", "w": "e51ca4aa"},
   "youdo-4": {"k": 1, "ask": "How many quarters are there from 12 to 6?", "n": 4, "step": "Count the quarters: 12 to 3, 3 to 6. That is 2.", "w": "f863b300"},
   "youdo-5": {"k": 2, "ask": "What turn do 2 quarter turns make?", "n": 4, "step": "2 quarter turns make a half turn. Sentence 3 is false.", "w": "f43c3844"},
-  "youdo-7": {"k": 2, "ask": "It faces E. Which turn makes it face S?", "n": 4, "step": "Make a quarter turn clockwise again. It faces S.", "w": "2281427b"},
+  "youdo-7": {"k": 2, "ask": "It faces E. Which turn makes it face S?", "n": 4, "step": "Make a quarter turn clockwise again. It faces S.", "w": "13abe505"},
   "exit-1": {"k": 2, "ask": "How many quarters did we count from 12 to 9?", "n": 4, "step": "That is 3 quarters. Clock hands always turn clockwise.", "w": "0afc1821"},
   "exit-0": {"k": 2, "ask": "Do clock hands go this way?", "n": 4, "step": "It goes the other way from clock hands: counterclockwise.", "w": "88017d9a"}
  },
@@ -1761,7 +1785,7 @@
   "exit-0": {"k": 1, "ask": "Which number is the numerator: 7 or 5?", "n": 3, "step": "5 parts are shaded. The numerator (top number) is 5.", "w": "4338a7ea"},
   "exit-1": {"k": 2, "ask": "What does the numerator 5 tell us?", "n": 4, "step": "The numerator says how many groups of 1/6.", "w": "7d43a345"},
   "youdo-5": {"k": 1, "ask": "There are 9 squares. Is 9 the top or the bottom number?", "n": 5, "step": "Write 9 as the denominator (bottom number).", "w": "9e75d94e"},
-  "youdo-8": {"k": 2, "ask": "How many equal parts are there now? How many are shaded?", "n": 4, "step": "There are 5 equal parts and 2 are shaded.", "w": "3e7b080c"}
+  "youdo-8": {"k": 2, "ask": "How many equal parts are there now? How many are shaded?", "n": 4, "step": "There are 5 equal parts and 2 are shaded.", "w": "ba76f3d2"}
  },
  "g2-understand-the-whole": {
   "warm-0": {"k": 2, "ask": "Keep counting in 10s. What number is 7 tens?", "n": 4, "step": "Keep counting: 30, 40, 50, 60, 70. 7 tens.", "w": "b97cc0ae"},
@@ -1784,20 +1808,21 @@
   "youdo-8": {"k": 1, "ask": "1 square is 1 fourth. How many squares make the whole?", "n": 5, "step": "4 fourths make 1 whole, so I need 4 squares.", "w": "067dd054"}
  },
  "g2-unit-fractions-of-a-set-of-objects": {
-  "pre-2": {"k": 1, "ask": "What does the word “fourths” tell us?", "n": 3, "step": "Fourths means the whole has 4 equal parts.", "w": "83c5539c"}
+  "pre-2": {"k": 1, "ask": "What does the word “fourths” tell us?", "n": 3, "step": "Fourths means the whole has 4 equal parts.", "w": "83c5539c"},
+  "youdo-7": {"k": 1, "ask": "How many are in each of 4 equal groups?", "n": 4, "step": "Share it into 4 equal groups: 3.", "w": "5653d6c0"}
  },
  "g2-units-of-time": {
   "warm-1": {"k": 1, "ask": "Which hour has the short hand gone past?", "n": 3, "step": "The short hand is between 4 and 5. It has gone past 4. That is the hour.", "w": "8370ca53"},
   "pre-0": {"k": 1, "ask": "The second hand goes around once. How many seconds is that?", "n": 3, "step": "Count in 5s around the clock: 5, 10, 15 ... 60.", "w": "a12a5bbe"},
   "pre-2": {"k": 2, "ask": "How far does the long hand go in 1 hour?", "n": 5, "step": "In 1 hour, it goes all the way around: 60 minutes.", "w": "6eca3358"},
-  "ido-0": {"k": 1, "ask": "Is writing your name a quick job or a long job?", "n": 5, "step": "Writing your name is quick.", "w": "0c5b61e8"},
+  "ido-0": {"k": 0, "ask": "Is writing your name a quick job or a long job?", "n": 4, "step": "Writing your name is quick.", "w": "0c5b61e8"},
   "ido-1": {"k": 2, "ask": "Which is greater: 60 minutes or 24 minutes?", "n": 4, "step": "Compare 60 and 24. 60 is greater.", "w": "7e854af4"},
   "ido-2": {"k": 2, "ask": "Put 60, 90 and 45 in order. Which is the least?", "n": 4, "step": "45 is the least, then 60, then 90.", "w": "bfdf5b5d"},
-  "wedo-0": {"k": 3, "ask": "Sleep at night is long. Which unit is for long times?", "n": 5, "step": "Long times are in hours. Yes.", "w": "4f360686"},
+  "wedo-0": {"k": 2, "ask": "Sleep at night is long. Which unit is for long times?", "n": 4, "step": "Long times are in hours. Yes.", "w": "4f360686"},
   "wedo-1": {"k": 2, "ask": "Which is greater: 100 minutes or 60 minutes?", "n": 4, "step": "Compare 100 and 60. 100 is greater.", "w": "b6bae9e1"},
   "wedo-2": {"k": 2, "ask": "Which is shorter: 59 seconds or 60 seconds?", "n": 4, "step": "Compare 59 and 60. 59 is shorter.", "w": "ec8406dc"},
   "wedo-3": {"k": 2, "ask": "Which is the least: 60 or 100 or 120?", "n": 4, "step": "60 is the least, then 100, then 120.", "w": "0b79a195"},
-  "youdo-0": {"k": 2, "ask": "Which units do not fit a shower? Why?", "n": 5, "step": "Seconds are too short. Hours are too long.", "w": "f8074a2e"},
+  "youdo-0": {"k": 1, "ask": "Which units do not fit a shower? Why?", "n": 4, "step": "Seconds are too short. Hours are too long.", "w": "f8074a2e"},
   "youdo-1": {"k": 1, "ask": "How many hours are in 1 day?", "n": 4, "step": "1 day is 24 hours.", "w": "da0fe739"},
   "youdo-2": {"k": 2, "ask": "Which is longer: an hour or a few seconds?", "n": 4, "step": "An hour is longer than a few seconds.", "w": "534f0d75"},
   "youdo-4": {"k": 2, "ask": "1 hour is 60 minutes. Is 50 minutes more or less?", "n": 5, "step": "50 minutes is less than 60.", "w": "f7928b34"},
@@ -1821,7 +1846,7 @@
   "youdo-1": {"k": 1, "ask": "Is evening before or after 12 noon?", "n": 4, "step": "Evening is after 12 noon.", "w": "65949d75"},
   "youdo-2": {"k": 2, "ask": "Morning is before noon. Is that a.m. or p.m.?", "n": 4, "step": "Before noon is a.m.", "w": "692d20db"},
   "youdo-3": {"k": 2, "ask": "Which hour is the biggest: 9, 6, 10 or 7?", "n": 4, "step": "10 is the biggest hour.", "w": "25c42e38"},
-  "youdo-6": {"k": 2, "ask": "Is 11:00 in the morning a.m. or p.m.?", "n": 4, "step": "11:00 is before noon, so write a.m.", "w": "3114fae0"},
+  "youdo-6": {"k": 2, "ask": "Is 11:00 in the morning a.m. or p.m.?", "n": 4, "step": "11:00 is before noon, so write a.m.", "w": "b113434f"},
   "youdo-4": {"k": 1, "ask": "How long after midnight is 12:13 a.m.?", "n": 4, "step": "12:13 a.m. is 13 minutes after midnight.", "w": "52c7dceb"},
   "youdo-5": {"k": 3, "ask": "It is morning. Do we write a.m. or p.m.?", "n": 5, "step": "It is in the morning, so write a.m.", "w": "94d60020"},
   "youdo-7": {"k": 2, "ask": "Is the sky light or dark at 3:00 a.m.?", "n": 5, "step": "Look at the sky at 3:00 a.m. It is dark.", "w": "0a5e5766"},
@@ -1866,6 +1891,6 @@
   "youdo-3": {"k": 1, "ask": "April has 30 days. How many days does May have?", "n": 5, "step": "May has 31 days.", "w": "e98e0398"},
   "exit-0": {"k": 2, "ask": "How is a leap year different from other years?", "n": 4, "step": "A leap year has 1 more day. February has 29 days, not 28.", "w": "6b3da8f3"},
   "youdo-4": {"k": 1, "ask": "We found 15. Where do we look for the day name?", "n": 4, "step": "Go up the column to the top.", "w": "9ab33eb2"},
-  "youdo-9": {"k": 2, "ask": "July has 31 days. Does the next month have 31 too?", "n": 4, "step": "July has 31 days. August is next. It has 31 days too.", "w": "a91ef945"}
+  "youdo-9": {"k": 2, "ask": "July has 31 days. Does the next month have 31 too?", "n": 4, "step": "July has 31 days. August is next. It has 31 days too.", "w": "a88db876"}
  }
 }

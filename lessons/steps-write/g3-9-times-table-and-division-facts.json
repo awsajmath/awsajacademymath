@@ -412,7 +412,7 @@
    "Pick a number: 7.",
    "7 × 10 = 70.",
    "Take away 1 group of 7: 70 − 7 = 63.",
-   "So 7 × 9 = 63, and 63 is greater than 40."
+   "So 7 × 9 = 63, and 63 is greater than 40. Now find another way."
   ],
   "why": "9 groups are 10 groups take away 1 group.",
   "say": [
@@ -521,7 +521,7 @@
    "Pick a 9s fact: 9 × 2 = 18.",
    "Make 18 with 3s: 3 × 6 = 18.",
    "Both sides are 18.",
-   "So 3 × 6 = 9 × 2."
+   "So 3 × 6 = 9 × 2. Now find another way."
   ],
   "why": "1 group of 9 is 3 groups of 3.",
   "say": [

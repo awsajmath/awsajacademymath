@@ -429,7 +429,7 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 subtractions from 8 that land below 4.",
   "steps": [
    "Pick 3. It is less than 4.",
    "Jump back from 8: 7, 6, 5, 4, 3.",
@@ -534,7 +534,7 @@
    "Circle 8.",
    "Jump back 3: 7, 6, 5.",
    "I land on 5.",
-   "So 8 − 3 = 5."
+   "So 8 − 3 = 5. Now find another way."
   ],
   "why": "Each jump back takes away 1.",
   "say": [

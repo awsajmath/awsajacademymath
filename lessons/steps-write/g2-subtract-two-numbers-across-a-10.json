@@ -300,7 +300,7 @@
    "The answer has 8 ones.",
    "Try 345 − 217. Exchange a ten: 15 − 7 = 8.",
    "Tens: 3 − 1 = 2. Hundreds: 3 − 2 = 1.",
-   "So 345 − 217 = 128."
+   "So 345 − 217 = 128. Now find another way."
   ],
   "why": "We take the ones first, so the ones help us choose.",
   "say": [

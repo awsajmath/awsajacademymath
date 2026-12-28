@@ -5,7 +5,7 @@
    "Pick the equal angles: 80°, 80°, 80°.",
    "3 × 80 = 240.",
    "360 − 240 = 120.",
-   "So the angles are 80°, 80°, 80° and 120°."
+   "So the angles are 80°, 80°, 80° and 120°. Now find another way."
   ],
   "why": "The angles in a quadrilateral add to 360°.",
   "say": [
@@ -550,7 +550,7 @@
    "a + b + a + b = 360, so a + b = 180.",
    "Pick a multiple of 20: a = 60°.",
    "180 − 60 = 120, so b = 120°.",
-   "So a = 60° and b = 120° works."
+   "So a = 60° and b = 120° works. Now find another way."
   ],
   "why": "Half of 360° is 180°.",
   "say": [

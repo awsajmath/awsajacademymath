@@ -101,7 +101,8 @@ def us(t):
     import re
     t = re.sub(r'(centi|milli|kilo|)metre', r'\1meter', t); t = re.sub(r'(milli|)litre', r'\1liter', t)
     t = re.sub(r'(centi|milli|kilo|)Metre', r'\1Meter', t); t = re.sub(r'(Milli|)Litre', r'\1Liter', t)
-    for a, b in (('Recognise', 'Recognize'), ('recognise', 'recognize'), ('Colour', 'Color'), ('colour', 'color'), ('grey', 'gray')): t = t.replace(a, b)
+    for a, b in (('Recognise', 'Recognize'), ('recognise', 'recognize'), ('Colour', 'Color'), ('colour', 'color'), ('grey', 'gray'),
+                 ('ubitis', 'ubitiz'), ('isualise', 'isualize')): t = t.replace(a, b)
     return t
 
 

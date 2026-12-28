@@ -226,12 +226,12 @@
   "answer": "9 × 10 = 90."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways Ali and Sara can have the bags.",
   "steps": [
    "Count in 10s to 60: 6 bags.",
    "Break apart 6: 4 and 2.",
    "4 × 10 = 40 and 2 × 10 = 20. 40 + 20 = 60.",
-   "So Ali has 4 bags and Sara has 2 bags."
+   "So Ali has 4 bags and Sara has 2 bags. Now find another way."
   ],
   "why": "6 groups of 10 make 60.",
   "say": [
@@ -399,7 +399,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 facts with answers between 40 and 80.",
   "steps": [
    "4 × 10 = 40. That is too small.",
    "5 × 10 = 50, 6 × 10 = 60 and 7 × 10 = 70.",

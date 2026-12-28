@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 5 more than 35?"},
   "goal": "We find: the next number in 5s: 30, 35, ?",
   "steps": [
    "Read 30, 35.",
@@ -8052,7 +8053,7 @@
    "Look at the cube. It has 6 faces.",
    "The rectangular prism has 6 faces too.",
    "Look at the cone. It has a curved surface.",
-   "So the sphere goes with it. It has a curved surface too."
+   "So the sphere goes with it. It has a curved surface too. Now find another way."
   ],
   "why": "Shapes go in the same group when the rule is true for both.",
   "say": [

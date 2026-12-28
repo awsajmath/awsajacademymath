@@ -492,7 +492,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "We need 6 X marks. Where can the others go?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: where to draw 6 X marks on the line plot.",
   "steps": [
    "3 inches needs the most X marks.",
    "Draw 3 X marks above 3.",
@@ -541,7 +541,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Which length needs only 1 more X to have 3?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where to draw 2 more X marks on the plot.",
   "steps": [
    "4 and a half inches has the most: 3 X marks.",
    "5 inches has 2. Draw 1 X above 5 to make 3.",

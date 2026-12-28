@@ -1,5 +1,5 @@
 /* The Catch-up path on a strand page (Tim, 25 Dec 2026: "Yes, all strands"; mockup site-audit-25dec/mockups/04-catch-up-path):
-   a third view beside the Short path and the Full path. Only the most important lessons, about 15 minutes each: one Make it
+   a third view beside the Short path and the Full path. Short version of each lesson, about 15 minutes: one Make it
    and See it, 3 or 4 problems, a 2 question check. Pass: go on. Not yet: open the full lesson.
    Data: catchup.json (lessons and problems). Ticks: ../player/catchstore.js (the group's, on this computer only).
    The lesson: ../player/catchup.js (#catch=<strand> on the lesson's address). The paper: catchup-paper.html.
@@ -40,7 +40,9 @@
     // a starting grade with no lesson here (PK in a strand that opens in K): the next grade that has one
     const from = grades.find(g => S().ORDER.indexOf(g) >= S().ORDER.indexOf(st)) || grades[0], fi = S().ORDER.indexOf(from);
     const now = S().now(o.data, id), gs = S().groups(id), g = S().group(id);
-    const mine = L.filter(x => S().ORDER.indexOf(x.grade) >= fi), done = mine.filter(x => S().state(id, x.slug) === 'p').length;
+    // the count stops at the group's own grade, like the path
+    const end = S().ORDER.indexOf(S().end(id)), low = L.filter(x => S().ORDER.indexOf(x.grade) < fi).length;
+    const mine = L.filter(x => { const i = S().ORDER.indexOf(x.grade); return i >= fi && (end < fi || i <= end); }), done = mine.filter(x => S().state(id, x.slug) === 'p').length;
     const no = x => L.filter(y => y.grade === x.grade).indexOf(x) + 1;
     const sec = gr => { const X = L.filter(x => x.grade === gr), d = X.filter(x => S().state(id, x.slug) === 'p').length;
       return `<section class="cu-sec" data-cu-grade="${gr}"><h3><i style="background:${COL[gr][0]}"></i>${NAME[gr]}<small>${plural(X.length, 'lesson')}${d ? ' · ' + d + ' passed' : ''}</small></h3><ol class="cu-list">${X.map(x => card(o, x, no(x), now)).join('')}</ol></section>`; };
@@ -48,9 +50,9 @@
     const who = gs.length > 1 ? `<label>Group <select data-cu-group>${gs.map(x => `<option value="${esc(x.id)}"${g && x.id === g.id ? ' selected' : ''}>${esc(x.name)}</option>`).join('')}</select></label>` : g ? `<span class="cu-who">Group <b>${esc(g.name)}</b></span>` : '';
     box.innerHTML = `<div class="cu-rule"><p><b>Each lesson, about 15 minutes:</b> <span>Make it and See it</span><i>›</i><span>3 or 4 problems</span><i>›</i><span>2 question check</span></p><p><b class="y">Pass?</b> Go on. <b class="n">Not yet?</b> Open the full lesson.</p></div>` +
       `<div class="cu-bar">${who}<label>Start at <select data-cu-start-grade>${grades.map(x => `<option value="${x}"${x === from ? ' selected' : ''}>${NAME[x]}</option>`).join('')}</select></label>` +
-      `<span class="cu-pg"><b data-cu-done>${done} of ${mine.length}</b> passed<i class="cu-pb"><i style="width:${mine.length ? Math.round(100 * done / mine.length) : 0}%"></i></i></span>${now ? '' : '<b class="cu-all">Every lesson is passed. Give the strand retest.</b>'}</div>` +
+      `<span class="cu-pg"><b data-cu-done>${done} of ${mine.length}</b> passed<i class="cu-pb"><i style="width:${mine.length ? Math.round(100 * done / mine.length) : 0}%"></i></i></span>${now ? '' : `<b class="cu-all">${esc(S().after(o.data, id))}</b>`}</div>` +
       grades.filter(x => !before.includes(x)).map(sec).join('') +
-      (before.length ? `<details class="cu-below"${box.__cuBelow ? ' open' : ''}><summary>Before the start: ${before.map(x => NAME[x]).join(', ')} (${plural(L.length - mine.length, 'lesson')})</summary>${before.map(sec).join('')}</details>` : '') +
+      (before.length ? `<details class="cu-below"${box.__cuBelow ? ' open' : ''}><summary>Before the start: ${before.map(x => NAME[x]).join(', ')} (${plural(low, 'lesson')})</summary>${before.map(sec).join('')}</details>` : '') +
       `<p class="cu-note">Ticks are for the group, saved on this computer only. No student names. The 15 minutes is an estimate.<br>Pass: about 8 of every 10 students get both check questions right.</p>`;
     box.__cu = o; wire(box);
   }

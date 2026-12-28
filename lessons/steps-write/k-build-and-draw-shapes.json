@@ -1,5 +1,6 @@
 {
  "exit-0": {
+  "asks": {"n": 4, "0": "How many sides does the shape have?"},
   "goal": "We find: how many sides, and we draw the shape.",
   "steps": [
    "Each stick is 1 side. Count: 1, 2, 3, 4. Write 4.",

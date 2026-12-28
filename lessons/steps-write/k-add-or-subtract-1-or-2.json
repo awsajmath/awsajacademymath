@@ -229,7 +229,7 @@
   "steps": [
    "Pick 3 apples for Sara.",
    "Ali has 2 more. Jump 2: 4, 5.",
-   "So Ali has 5 apples."
+   "So Ali has 5 apples. Now find another way."
   ],
   "why": "2 more means add 2.",
   "say": [
@@ -420,7 +420,7 @@
   "ask": "Maryam says 10 − 2 = 9. True or false? {True|*False} // 10 − 2 = [8]"
  },
  "youdo-9": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: an addition and a subtraction that make 5.",
   "steps": [
    "Pick 1 to add. 1 before 5 is 4. 4 + 1 = 5.",
    "Pick 2 to take away.",

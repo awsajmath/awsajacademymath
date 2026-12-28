@@ -358,7 +358,7 @@
    "14 − 4 = 10, so the [ ] must make 14.",
    "7 × 2 = 14, so the ( ) must make 7.",
    "3 + 4 = 7.",
-   "So 3 and 4 work."
+   "So 3 and 4 work. Now find another way."
   ],
   "why": "We can undo each layer, from the outside in.",
   "say": [
@@ -444,12 +444,12 @@
   "mid": {"1": ["12", null, null, null]}
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 different values with 1 pair of parentheses.",
   "steps": [
    "Put ( ) around 8 − 2.",
    "8 − 2 = 6.",
    "3 × 6 = 18, then 18 + 4 = 22.",
-   "So 3 × (8 − 2) + 4 = 22."
+   "So 3 × (8 − 2) + 4 = 22. Now find another way."
   ],
   "why": "The ( ) change what we do first.",
   "say": [

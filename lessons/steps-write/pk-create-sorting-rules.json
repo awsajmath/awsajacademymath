@@ -426,7 +426,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Which button is the odd one out?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 4 buttons to draw with 1 odd one out.",
   "steps": [
    "Pick a rule: all are round.",
    "Draw 3 round buttons.",

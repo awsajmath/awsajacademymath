@@ -542,7 +542,7 @@
    "The first part is 500,000.",
    "Pick 2 more parts: 6,000 and 100.",
    "Write 0 in the empty places.",
-   "So 500,000 + 6,000 + 100 = 506,100."
+   "So 500,000 + 6,000 + 100 = 506,100. Now find another way."
   ],
   "why": "Each digit that is not 0 makes 1 part.",
   "say": [
@@ -560,7 +560,7 @@
    "Pick a word: five. That is 305 thousand.",
    "Pick a word for after the comma: forty.",
    "Forty needs 3 digits after the comma: 040.",
-   "So the number is 305,040."
+   "So the number is 305,040. Now find another way."
   ],
   "why": "There are always 3 digits after the comma.",
   "say": [

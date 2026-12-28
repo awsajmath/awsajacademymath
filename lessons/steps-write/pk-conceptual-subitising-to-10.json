@@ -471,7 +471,7 @@
   "pic": {"fp": "1phi65o", "first": true, "see": [], "write": [{"k": "own", "crop": [-46, -8, 400, 246]}, {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 34, 94, "6", "k", 30], ["t", 94, 94, "?", "k", 20]]}, {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 328, 94, "2", "k", 30], ["path", "M130 148h48a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-5": {
-  "goal": "We find: one that works.",
+  "goal": "We find: different parts that make the same number.",
   "steps": [
    "Color 6 dots red and 3 dots blue.",
    "On the next plate, color 5 dots red.",

@@ -372,7 +372,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Turn 3 rows of 4. What rows do we have now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 multiplications for the same array of 12 dots.",
   "steps": [
    "Draw 3 rows of 4 dots. That is 12.",
    "Turn the array. Now it has 4 rows of 3.",
@@ -395,7 +395,7 @@
    "Split 8 rows into 5 rows and 3 rows.",
    "5 × 6 = 30. 3 × 6 = 18.",
    "30 + 18 = 48.",
-   "So 8 × 6 = 48."
+   "So 8 × 6 = 48. Now find another way."
   ],
   "why": "Splitting the rows does not change the total.",
   "say": [

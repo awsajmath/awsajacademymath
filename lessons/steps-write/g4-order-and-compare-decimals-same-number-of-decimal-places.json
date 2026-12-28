@@ -15,6 +15,7 @@
   "answer": "1 third of 18 is 6."
  },
  "pre-0": {
+  "asks": {"n": 3, "1": "Which is less, 2 or 4?"},
   "goal": "We find: < or > for 26 and 41.",
   "steps": [
    "Compare the tens: 2 and 4.",
@@ -30,6 +31,7 @@
   "answer": "26 < 41."
  },
  "pre-2": {
+  "asks": {"n": 3, "0": "Which number has hundreds?"},
   "goal": "We find: 52, 25 and 205 in order, smallest first.",
   "steps": [
    "Only 205 has hundreds.",

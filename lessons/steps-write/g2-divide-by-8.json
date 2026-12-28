@@ -375,7 +375,7 @@
    "Pick the boxes: 3 boxes of 8.",
    "3 × 8 = 24 eggs.",
    "Add the 2 broken eggs: 24 + 2 = 26.",
-   "So 26 − 2 = 24 and 24 ÷ 8 = 3."
+   "So 26 − 2 = 24 and 24 ÷ 8 = 3. Now find another way."
   ],
   "why": "The eggs in full boxes are equal groups of 8.",
   "say": [

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "What is 2 more than 6?"},
   "goal": "We find: the next number in 2s: 2, 4, 6, ?",
   "steps": [
    "Read 2, 4, 6.",
@@ -302,7 +303,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "A vertex is 2 squares left. Where is its match?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape to draw where both sides match.",
   "steps": [
    "Draw half a house left of the line.",
    "Mark a vertex 2 squares left of the line.",
@@ -319,7 +320,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["dot", 205, 186.4, "r"], ["dot", 437.6, 186.4, "r"]]}, {"k": "own", "marks": [["path", "M320 70L204 186L204 302L320 302", "b"], ["path", "M320 70L436 186L436 302L320 302", "g"]]}]}
  },
  "youdo-7": {
-  "asks": {"n": 5, "3": "The halves match. How far from the line is the other dot?"},
+  "asks": {"n": 4, "2": "The halves match. How far from the line is the other dot?"},
   "goal": "We decide: is the sentence true or false?",
   "steps": [
    "The dot is 2 squares from the line.",
@@ -471,12 +472,12 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "0": "How far does the top side go on each side?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a shape with 4 sides and matching halves.",
   "steps": [
    "Look at the top side. It goes 2 squares out on each side.",
    "Go down 3 squares from each end.",
    "Join the 2 ends at the bottom.",
-   "So the rectangle has 4 sides, and both sides match."
+   "So the rectangle has 4 sides, and both sides match. Now find another way."
   ],
   "why": "Each corner has a partner the same distance from the line.",
   "say": [

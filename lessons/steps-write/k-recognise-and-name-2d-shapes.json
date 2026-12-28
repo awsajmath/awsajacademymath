@@ -15,6 +15,7 @@
   "answer": "The next number is 40."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which shape is the rectangle?"},
   "goal": "We find: the rectangle and the square.",
   "steps": [
    "Count the sides of each shape. B and C have 4 sides.",
@@ -424,7 +425,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "How many of each shape are there?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many of each shape are in our picture.",
   "steps": [
    "Draw a square for a house. Put a triangle on top.",
    "Draw a rectangle door and a rectangle window.",
@@ -552,7 +553,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "How do we make a triangle?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different triangles to draw.",
   "steps": [
    "Pick 3 dots that are not in a line.",
    "Join them with 3 straight sides.",

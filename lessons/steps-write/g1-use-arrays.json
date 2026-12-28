@@ -404,7 +404,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Put 4 in each row. How many rows make 12?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different arrays with 12 counters.",
   "steps": [
    "Draw 4 counters in a row.",
    "Count in 4s to 12: 4, 8, 12. That is 3 rows.",
@@ -514,7 +514,7 @@
    "Put 3 counters in each row.",
    "There are 4 rows: 3 + 3 + 3 + 3 = 12.",
    "12 is fewer than 20.",
-   "So 4 × 3 = 12 works."
+   "So 4 × 3 = 12 works. Now find another way."
   ],
   "why": "4 rows of a number is 4 equal groups.",
   "say": [

@@ -104,8 +104,8 @@ CALC = {
     'GEOG3B1': None, 'GEOG3B2': None, 'GEOG3B3': "'scalene' if len({9, 6, 4}) == len([9, 6, 4]) else 'isosceles'",
     'GEOG4A1': "'obtuse' if 115 > 90 else 'acute'", 'GEOG4A2': '120 - 45', 'GEOG4A3': None,
     'GEOG4B1': "'obtuse' if 65 > 90 else 'acute'", 'GEOG4B2': '135 - 50', 'GEOG4B3': None,
-    'GEOG5A1': None, 'GEOG5A2': '180 - 48 - 72', 'GEOG5A3': "f'({1}, {4})'",
-    'GEOG5B1': None, 'GEOG5B2': '180 - 35 - 80', 'GEOG5B3': "f'({2}, {5})'",
+    'GEOG5A1': None, 'GEOG5A2': None, 'GEOG5A3': "f'({1}, {4})'",
+    'GEOG5B1': None, 'GEOG5B2': None, 'GEOG5B3': "f'({2}, {5})'",
     # Statistics and Data
     'STAPKA1': None, 'STAPKA2': None, 'STAPKA3': "more(3, 5, 'balls', 'beanbags')",
     'STAPKB1': None, 'STAPKB2': None, 'STAPKB3': "more(5, 3, 'mugs', 'spoons')",
@@ -115,6 +115,6 @@ CALC = {
     'STAG3A1': '10', 'STAG3A2': '11', 'STAG3A3': '18 - 7', 'STAG3B1': '8', 'STAG3B2': '5', 'STAG3B3': '16 - 9',
     'STAG4A1': '13', 'STAG4A2': '3 * 8 + 2 * 5', 'STAG4A3': "hm(mins('09:20') - mins('07:45'))",
     'STAG4B1': '8', 'STAG4B2': '2 * 7 + 3 * 6', 'STAG4B3': "hm(mins('11:15') - mins('09:50'))",
-    'STAG5A1': "f'({4}, {3})'", 'STAG5A2': '15 - 6', 'STAG5A3': 'mean(8, 3, 7)',
-    'STAG5B1': "f'({5}, {4})'", 'STAG5B2': '10 - 3', 'STAG5B3': 'mean(5, 9, 7)',
+    'STAG5A1': "f'({4}, {3})'", 'STAG5A2': '15 - 6', 'STAG5A3': '6 * 1 / 2',
+    'STAG5B1': "f'({5}, {4})'", 'STAG5B2': '10 - 3', 'STAG5B3': '4 * 1 / 2',
 }

@@ -388,7 +388,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Is 7 even or odd?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We decide: if our number of counters is even or odd.",
   "steps": [
    "Take 7 counters.",
    "Draw 3 on each plate.",

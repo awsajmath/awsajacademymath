@@ -32,6 +32,7 @@
   "answer": "The bottom line is longer."
  },
  "warm-2": {
+  "asks": {"n": 4, "2": "What is 1 less than 6?"},
   "goal": "We find: 8, 7, 6, ?",
   "steps": [
    "Each number is 1 less.",
@@ -150,6 +151,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "How many squares are yellow?"},
   "goal": "We find: 2 ways to make 7.",
   "steps": [
    "Way 1. Color 5 red. Color the rest yellow.",
@@ -202,6 +204,7 @@
   }
  },
  "wedo-1": {
+  "asks": {"n": 4, "1": "How many counters are yellow?"},
   "goal": "We find: the bond to 9 on the frame",
   "steps": [
    "Count the red: 8.",
@@ -234,6 +237,7 @@
   }
  },
  "wedo-2": {
+  "asks": {"n": 4, "1": "How many circles are yellow?"},
   "goal": "We find: 2 ways to make 4",
   "steps": [
    "Way 1. Color 3 circles red.",
@@ -535,6 +539,7 @@
   "fill": ["0", "0"]
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "How many squares are yellow?"},
   "goal": "We find: 2 ways to make 8.",
   "steps": [
    "Way 1. Color 5 red. Color the rest yellow.",
@@ -608,12 +613,12 @@
   "ask": "Circle the bonds to 7."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 number bonds with 4 as a part.",
   "steps": [
    "One part is 4.",
    "Pick 2 for the other part.",
    "Count on 2 from 4: 5, 6.",
-   "So 4 + 2 = 6."
+   "So 4 + 2 = 6. Now find another way."
   ],
   "why": "4 can be a part of many wholes.",
   "say": [

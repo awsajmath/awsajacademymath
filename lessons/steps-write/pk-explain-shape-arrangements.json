@@ -219,7 +219,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "3": "Which shape is above the square?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where to draw the triangle and the circle.",
   "steps": [
    "Draw a triangle higher up than the square.",
    "Draw a circle at the side of the square.",
@@ -410,7 +410,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Where does the last shape go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 shapes to draw with the square in between.",
   "steps": [
    "Draw a circle.",
    "Draw a square next to it.",

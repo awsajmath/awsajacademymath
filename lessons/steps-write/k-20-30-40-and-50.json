@@ -328,6 +328,7 @@
   }
  },
  "wedo-4": {
+  "asks": {"n": 4, "3": "How many more tens make 40?"},
   "goal": "We find: how many more tens make 40.",
   "steps": [
    "Count the full frames: 2 tens. That is 20.",
@@ -535,12 +536,12 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "What number of tens is more than 2?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 answers for how many tens Noor has.",
   "steps": [
    "Ali has 2 tens.",
    "3 tens is more than 2 tens.",
    "Count in tens: 10, 20, 30.",
-   "So Noor could have 3 tens = 30."
+   "So Noor could have 3 tens = 30. Now find another way."
   ],
   "why": "More tens make a greater number.",
   "say": [
@@ -682,7 +683,7 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "2": "Count 3 tens. What numbers do you say?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the number that the tens make.",
   "steps": [
    "Pick 3 tens.",
    "Draw 3 full ten frames.",

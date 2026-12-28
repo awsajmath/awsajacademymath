@@ -206,7 +206,7 @@
   "answer": "2 more chose a dog than a cat."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many blocks to shade for cat and dog.",
   "steps": [
    "Shade 3 blocks for cat.",
    "Dog has 2 more: 3 + 2 = 5.",
@@ -524,7 +524,7 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many blocks to shade for each color.",
   "steps": [
    "Red has the most: 5 blocks.",
    "10 − 5 = 5 blocks for blue and green.",

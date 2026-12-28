@@ -339,7 +339,7 @@
    "Make a number: 639.",
    "600 ÷ 3 = 200.",
    "30 ÷ 3 = 10 and 9 ÷ 3 = 3.",
-   "So 639 ÷ 3 = 213."
+   "So 639 ÷ 3 = 213. Now find another way."
   ],
   "why": "We can divide each part and add the answers.",
   "say": [
@@ -372,7 +372,7 @@
    "400 ÷ 4 = 100.",
    "56 is left. Break it apart into 40 and 16.",
    "40 ÷ 4 = 10 and 16 ÷ 4 = 4.",
-   "So 456 ÷ 4 = 100 + 10 + 4 = 114."
+   "So 456 ÷ 4 = 100 + 10 + 4 = 114. Now find another way."
   ],
   "why": "The parts can change, but the answer stays the same.",
   "say": [

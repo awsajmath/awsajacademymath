@@ -43,10 +43,10 @@
   {
    "id": "G1_Two_step_problems-exit-2",
    "n": 2,
-   "prompt": "A book costs QR 8. A ruler costs QR 5. Ali pays with a QR 20 note. How much change does Ali get?",
+   "prompt": "A book costs QR 8. A ruler costs QR 5. Ali pays with 2 QR 10 notes. How much change does Ali get?",
    "kind": "text",
    "answer_line": "8 + 5 = ___\n20 − ___ = ___",
-   "read_aloud": "Say: \"A book costs QR 8. A ruler costs QR 5. Ali pays with a QR 20 note. How much change does Ali get?\"",
+   "read_aloud": "Say: \"A book costs QR 8. A ruler costs QR 5. Ali pays with 2 QR 10 notes. How much change does Ali get?\"",
    "ccss": "2.MD.C.8, 2.OA.A.1",
    "source_lesson": {
     "title": "Two-step problems (riyals and dirhams)",

@@ -487,6 +487,14 @@
     });
   }
   yqWrap(document);
+  // You Do rows with 2 or more sums, each with its own True and False: a sum and its choices stay together on one line (.ywr), so
+  // a choice never stands beside the wrong sum when the row is too long for one line
+  document.querySelectorAll('.ylist .yw').forEach(y => {
+    const pick = n => n.nodeType === 1 && n.matches('.spick, .sch'), runs = []; let on = null, seen = false;
+    [...y.childNodes].forEach(n => { const gap = n.nodeType === 3 && !n.data.replace(/\u00a0/g, ' ').trim(); if (!on || (seen && !pick(n) && !gap)) { runs.push(on = []); seen = false; } on.push(n); if (pick(n)) seen = true; });
+    if (runs.length < 2 || !runs.every(r => r.filter(pick).length > 1 && !pick(r[0]))) return;
+    runs.forEach(r => { const w = document.createElement('span'); w.className = 'ywr'; y.insertBefore(w, r[0]); w.append(...r); const t = w.firstChild; if (t.nodeType === 3) t.data = t.data.replace(/^[\s\u00a0]+/, ''); y.insertBefore(document.createTextNode(' '), w); });
+  });
   // a drawing made of smaller drawings: the list's own size for a drawing is for the outer one only, the small ones keep theirs
   document.querySelectorAll('.ylist .ymini svg svg').forEach(v => { ['width', 'height'].forEach(a => { const n = parseFloat(v.getAttribute(a)); if (n) v.style[a] = n + 'px'; }); v.style.maxWidth = v.style.maxHeight = 'none'; });
   const stage = $('stage'), ink = $('ink'), ctx = ink.getContext('2d');

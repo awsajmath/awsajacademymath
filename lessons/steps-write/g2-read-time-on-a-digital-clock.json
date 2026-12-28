@@ -98,6 +98,7 @@
   "answer": "The time is 8:07."
  },
  "ido-2": {
+  "asks": {"n": 5, "4": "What number does the long hand point to?"},
   "goal": "We find: where the hands go for 10:40.",
   "steps": [
    "Read the digital clock: 10:40. The hour is before the :. The minutes are after it.",
@@ -480,12 +481,12 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "0": "The minute hand is on 4. How do we count the minutes?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 times with the minute hand on 4.",
   "steps": [
    "Count in 5s to the 4: 5, 10, 15, 20.",
    "The minutes are 20.",
    "Pick any hour: 3.",
-   "So it could be 3:20."
+   "So it could be 3:20. Now find another way."
   ],
   "why": "Each number on the clock is 5 more minutes.",
   "say": [

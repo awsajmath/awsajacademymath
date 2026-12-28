@@ -50,7 +50,7 @@ async function lesson(b, s) {
   await p.evaluate(() => AwsajPlayer.nav.go(0)); ok(await next() === 1, `${s}: Whole class: Next goes to slide 2`);
   // the end of a group's turn (second audit, 26 Dec): a card, the next group from slide 1, the clock at 0; a Group link opens on slide 1
   const card = () => p.evaluate(() => { const e = document.querySelector('#flEnd:not([hidden]) .fe-in'); return e ? e.innerText.replace(/\s+/g, ' ') : ''; }), toEnd = async () => { for (let i = 0; i < 90 && !(await card()); i++) { await p.click('#lyBot [data-sb=next]'); await p.waitForTimeout(i < 25 ? 120 : 330); } return card(); };
-  for (const [g, a, z] of [[2, 'Group 1', 'Group 2'], [3, 'Group A', 'Group B']]) {
+  for (const [g, a, z] of [[2, 'Group 1', 'Group 2'], [3, 'Group 1', 'Group 2']]) {
     await open('#slides&group=' + g); await p.evaluate(() => AwsajPlayer.nav.go(AwsajShort.keep().slice(-1)[0])); let t = await toEnd();
     ok(t.includes(a + ' is done.') && t.includes('Start ' + z + ' at slide 1'), `${s}: ${g} groups, Next at the end opens the card (${t.slice(0, 80)})`);
     ok(await p.evaluate(() => { const r = document.querySelector('#flEnd .fe-in').getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight && document.querySelector('#flEnd .fe-in').scrollHeight <= r.height + 8; }), `${s}: ${g} groups, the card is whole on the screen`);

@@ -573,7 +573,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "B must be heavier. Where can its arrow go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 masses to show, with bag B heavier.",
   "steps": [
    "The scale has 4 equal parts. Each part is 1 fourth.",
    "Draw A at the first mark: 1 fourth kg.",

@@ -249,12 +249,12 @@
   "makePics": [-1, {"k": "open", "stops": ["QR 8 and 75 dh", "QR 10"], "jumps": []}, {"k": "gk", "p": [["mon", ["c25"], {}], ["t", "QR 8 and 75 dh → QR 9", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1"], {}], ["t", "QR 8 and 75 dh → QR 10", "b", 30]]}, {"k": "gk", "p": [["mon", ["c25", "n1"], {}], ["t", "?", "r", 40]]}]
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the cost and the change for 2 ways to buy.",
   "steps": [
    "Pick the pen and the cap.",
    "QR 1 and 30 dh + QR 3 = QR 4 and 30 dh.",
    "70 dh makes QR 5. Then QR 5 makes QR 10.",
-   "So the change is QR 5 and 70 dh."
+   "So the change is QR 5 and 70 dh. Now find another way."
   ],
   "why": "The cost and the change make QR 10.",
   "say": [
@@ -390,12 +390,12 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "You pay QR 10. What is the change for this price?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 prices that leave between QR 2 and QR 3 change.",
   "steps": [
    "If the price is QR 7, the change is QR 3.",
    "If the price is QR 8, the change is QR 2.",
    "Pick a price between them: QR 7 and 50 dh.",
-   "So the change is QR 2 and 50 dh."
+   "So the change is QR 2 and 50 dh. Now find another way."
   ],
   "why": "The price and the change make QR 10.",
   "say": [

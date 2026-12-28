@@ -550,7 +550,7 @@
   "box": [null, "8"]
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 5 X marks with a longest and shortest 4/8 apart.",
   "steps": [
    "Pick the shortest: 3 eighths.",
    "3 + 4 = 7, so the longest is 7 eighths.",
@@ -573,7 +573,7 @@
    "The total is 7 eighths.",
    "Pick 1 eighth and 2 eighths. That is 3 eighths.",
    "7 − 3 = 4, so the last bug is 4 eighths.",
-   "So the lengths are 1, 2 and 4 eighths."
+   "So the lengths are 1, 2 and 4 eighths. Now find another way."
   ],
   "why": "The denominator stays the same when we add eighths.",
   "say": [

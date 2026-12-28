@@ -199,12 +199,12 @@
   "keep": [0, [{"k": "line", "lo": 0, "hi": 36, "step": 9, "lab": 9, "jumps": [[0, 9, "+9"], [9, 18, "+9"], [18, 27, "+9"], [27, 36, "+9"]]}, {"k": "eq", "rows": ["9 × ? = 36"], "size": 36}], [{"k": "line", "lo": 0, "hi": 36, "step": 9, "lab": 9, "jumps": [[0, 9, "1"], [9, 18, "2"], [18, 27, "3"], [27, 36, "4"]]}, {"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 cm", "side": "4 cm"}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 4], [0, 4]], "sides": ["9 cm", "4 cm", "9 cm", "4 cm"], "trace": [0, 1, 2], "in": "36 square cm"}]}, {"k": "eq", "rows": ["9 + 4 = 13      13 + 9 = 22"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 4], [0, 4]], "sides": ["9 cm", "4 cm", "9 cm", "4 cm"], "trace": [0, 1, 2, 3], "in": "36 square cm"}]}, {"k": "eq", "rows": ["22 + 4 = 26      Perimeter = 26 cm"], "size": 30}]]
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 L shapes with an area of 10 squares.",
   "steps": [
    "Break 10 into 2 rectangles: 8 and 2.",
    "Draw a 4 by 2 rectangle.",
    "Put 2 squares side by side on top, at the left end. Count around it.",
-   "So the perimeter is 14."
+   "So the perimeter is 14. Now find another way."
   ],
   "why": "Shapes with the same area can have different perimeters.",
   "say": [

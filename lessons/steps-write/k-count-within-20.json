@@ -194,7 +194,7 @@
    "Write 15 in box 3.",
    "Count back: after 15 comes 14.",
    "Boxes 1 and 2 are 17 and 16.",
-   "So the track is 17, 16, 15, 14."
+   "So the track is 17, 16, 15, 14. Now find another way."
   ],
   "why": "Counting back is 1 less each time.",
   "say": [
@@ -359,7 +359,7 @@
   "ask": "Amir counts: 12, 13, 14, 15, 17, 18. What number is missing? Circle it. // {19|11|*16}"
  },
  "youdo-8": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many there are in all.",
   "steps": [
    "Fill 1 ten frame: 10.",
    "Draw 3 more dots.",

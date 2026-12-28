@@ -585,7 +585,7 @@
    "The millions digit must be 4.",
    "The next digit must be 5 or more: use 6.",
    "Put the other cards in any order: 4,612,589.",
-   "So 4,612,589 is between 4,500,000 and 5,000,000."
+   "So 4,612,589 is between 4,500,000 and 5,000,000. Now find another way."
   ],
   "why": "The greatest place decides which number is greater.",
   "say": [

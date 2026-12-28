@@ -182,7 +182,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "What thing is a triangle?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: things to make from the shapes.",
   "steps": [
    "Look at the circle. A clock is a circle.",
    "Draw clock hands on it.",
@@ -430,7 +430,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What round thing can you see?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a circle or triangle in the room to draw.",
   "steps": [
    "Look around the room.",
    "I see a clock. It is round.",

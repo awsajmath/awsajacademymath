@@ -536,7 +536,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "Start at 0 and add 3. What are the y terms?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a rule for y and 4 ordered pairs to plot.",
   "steps": [
    "Pick a rule for y: Add 3.",
    "The y terms are 0, 3, 6, 9.",
@@ -641,7 +641,7 @@
    "Try x: Add 2. The terms are 0, 2, 4, 6.",
    "6 is the 4th term. So 12 must be the 4th term of y.",
    "0, 4, 8, 12 is Add 4.",
-   "So the rules are Add 2 and Add 4."
+   "So the rules are Add 2 and Add 4. Now find another way."
   ],
   "why": "An ordered pair uses 2 terms from the same column.",
   "say": [

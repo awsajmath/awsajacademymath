@@ -402,7 +402,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "What long thing can you find?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 1 long thing and 1 short thing to draw.",
   "steps": [
    "Look around the room.",
    "A ruler is long. Draw it.",

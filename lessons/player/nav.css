@@ -158,5 +158,3 @@ html.printpop :is(#xbOv,#shBox){z-index:9100}html.printpop #toast{z-index:9300}
 .pm-nfm{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:38px;margin:8px 0 0;background:none;border:0;color:#1F4E8C;font:700 14px Lexend,sans-serif;cursor:pointer}
 .pm-nfm+.pm-nfg{margin-top:4px}
 
-/* the Print button stays in sight while the rows scroll */
-/* the part of the lesson on screen, in Print (bold look: ink edge, gold, hard shadow) */

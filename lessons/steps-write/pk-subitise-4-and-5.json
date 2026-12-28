@@ -503,7 +503,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "How else can we draw 4 dots?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: different ways to draw 4 dots.",
   "steps": [
    "Draw 4 dots in a square, like a dice.",
    "On the next plate, draw 4 dots in a line.",

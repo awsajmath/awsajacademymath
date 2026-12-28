@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     outputs:
       source: ${{ steps.source.outputs.build_type }}
     steps:
@@ -60,12 +60,21 @@ jobs:
           npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1
           "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
           node lessons/_kit/tool_check.js --publish
-      # The copy check (Tim, 26 and 27 Dec 2026): every copy of a problem (sheet, key, Steps, Guide, test help, tools) matches its
-      # slide. A copy that differs stops the publish: the rows say which. Mend the copy, or if it is only other wording, use --read.
-      - name: Copy check
+      # The last check (Tim, 27 Dec 2026: "Stop it" and "And the fix"): a publish stops when a page does not open, a homework answer
+      # is wrong, a copy of a problem says something else than its slide, or a packed file is old. Nothing is published then and the
+      # site keeps its last good version. The errors of this run name the page, the question and what is wrong, in plain words.
+      # When the browser can not be put on the machine in 3 tries, or a check breaks, it stops too: "not checked" is never "right".
+      # The same check on a computer: python3 lessons/_kit/before_publish.py
+      - name: Check before publishing
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
         run: |
-          if python3 lessons/_kit/check_copies.py --check > copies.txt; then ok=0; else ok=1; echo "::error::Not published: $(grep '^copies:' copies.txt). Run python3 lessons/_kit/check_copies.py, mend each row (this step's log says how), run it until it says 0 differ, then commit the fix with lessons/_kit/copies.json"; fi
-          cat copies.txt; (echo '```'; cat copies.txt; echo '```') >> "$GITHUB_STEP_SUMMARY"; rm copies.txt; exit $ok
+          pw="$RUNNER_TEMP/pw/node_modules/.bin/playwright"
+          for i in 1 2 3; do
+            [ -x "$pw" ] || npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 || true
+            "$pw" install --with-deps --only-shell chromium && break || sleep 15
+          done
+          python3 lessons/_kit/before_publish.py
       - name: Copy the published files and pack the lesson data
         run: python3 lessons/_kit/publish.py --stage _site --compress
       # the player's scripts without comments and spare spaces: a lesson opens about 2 seconds sooner on slow internet and the
@@ -79,6 +88,17 @@ jobs:
           find lessons/player lessons/paper home -name '*.js' -not -path '*/vendor/*' > "$RUNNER_TEMP/js.txt"
           npx -y esbuild@0.28.2 $(cat "$RUNNER_TEMP/js.txt") --minify-whitespace --charset=utf8 --outdir=. --outbase=. --allow-overwrite --log-level=error \
             || echo "::warning::The scripts were not squeezed: the plain files are published."
+      # the packed copy that goes live, opened once more in the browser: packing or squeezing must not have broken it.
+      # All its scripts and packed data are read too
+      - name: Open the packed site
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: |
+          ok=0
+          node lessons/_kit/player_check.js --files --root _site > open.txt || ok=1
+          node lessons/_kit/player_check.js --root _site >> open.txt || ok=1
+          cat open.txt; grep '^STOPPED' open.txt | head -10 | sed 's/^/::error title=Not published::/' || true
+          { echo '### The packed site'; cat open.txt; } >> "$GITHUB_STEP_SUMMARY"; rm open.txt; exit $ok
       - uses: actions/upload-pages-artifact@v3
         if: steps.source.outputs.build_type == 'workflow'
         with:
