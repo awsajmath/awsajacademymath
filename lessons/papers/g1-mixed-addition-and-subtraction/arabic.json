@@ -1,7 +1,19 @@
 {
+ "Mariam scored 23 goals. Omar scored 14 more than Mariam. How many goals did Omar score?": [
+  "سجلت مريم 23 هدفا. سجل عمر أكثر من مريم بـ 14 هدفا. كم هدفا سجل عمر؟",
+  0,
+  22579,
+  "be7e81bbdc"
+ ],
+ "Ali has 34 counters. 17 are blue. The rest are green. How many are green?": [
+  "لدى علي 34 قرصا. 17 قرصا لونها أزرق. الباقي لونه أخضر. كم قرصا لونه أخضر؟",
+  22579,
+  22635,
+  "fa19dd153b"
+ ],
  "Ali has 42 pens. Mona has 15 more or 15 fewer. Find both answers.": [
   "لدى علي 42 قلما. عدد أقلام منى أكثر من عدد أقلام علي بـ 15 قلما، أو أقل منه بـ 15 قلما. أوجد الإجابتين.",
-  0,
+  45214,
   38239,
   "38862b3cd5"
  ]

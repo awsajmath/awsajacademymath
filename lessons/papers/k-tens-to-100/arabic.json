@@ -4,5 +4,17 @@
   0,
   11656,
   "445b1710f8"
+ ],
+ "Each dart scores 10. Omar scores more than 60. Find 2 ways.": [
+  "كل سهم يساوي 10 نقاط. يسجل عمر أكثر من 60 نقطة. أوجد طريقتين.",
+  11656,
+  17058,
+  "185a8e635e"
+ ],
+ "Rami throws 9 darts. They all land in the middle. Each dart scores 10. What is Rami's score?": [
+  "يرمي رامي 9 سهام. تصيب كل السهام الوسط. كل سهم يساوي 10 نقاط. كم نقطة لدى رامي؟",
+  28714,
+  19498,
+  "ce1cd2863e"
  ]
 }

@@ -5,15 +5,21 @@
   14764,
   "6f9ffe854f"
  ],
+ "Ali has 8 packets of seeds. Each packet has 8 seeds. How many seeds?": [
+  "لدى علي 8 أكياس من البذور. في كل كيس 8 بذور. كم عدد البذور كلها؟",
+  14764,
+  17377,
+  "b2b37d78f2"
+ ],
  "A spider has 8 legs. How many legs do 3 spiders have?": [
   "للعنكبوت 8 أرجل. كم رجلا لـ 3 عناكب؟",
-  14764,
+  32141,
   9360,
   "86feb2729a"
  ],
  "Each bag has 8 dates. There are fewer than 40 dates. Find 3 ways.": [
   "في كل كيس 8 تمرات. عدد التمرات كلها أقل من 40. أوجد 3 طرق.",
-  24124,
+  41501,
   17420,
   "dbab527b67"
  ]

@@ -1,7 +1,13 @@
 {
+ "Find how much longer Mariam's ribbon is than Hamad's ribbon.": [
+  "بكم يزيد طول شريط مريم على طول شريط حمد؟",
+  0,
+  12382,
+  "dfe095e3f3"
+ ],
  "The brush is 3 inches longer than the key. Complete the table. Find 2 ways.": [
   "الفرشاة أطول من المفتاح بـ 3 بوصات. أكمل الجدول. أوجد طريقتين.",
-  0,
+  12382,
   16273,
   "5052a52288"
  ]

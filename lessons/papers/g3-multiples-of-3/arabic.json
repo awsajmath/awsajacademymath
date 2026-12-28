@@ -1,7 +1,13 @@
 {
+ "Eman rolls a number. She multiplies it by 3. She gets 33. Find her number.": [
+  "تحصل إيمان على عدد. تضرب إيمان العدد في 3. الناتج 33. أوجد عدد إيمان.",
+  0,
+  19801,
+  "8d0b556d7b"
+ ],
  "Hamad gets QR 3 each week. Find the total for 5 weeks.": [
   "يحصل حمد على 3 ريالات كل أسبوع. أوجد المجموع في 5 أسابيع.",
-  0,
+  19801,
   17003,
   "7077a16cd4"
  ]

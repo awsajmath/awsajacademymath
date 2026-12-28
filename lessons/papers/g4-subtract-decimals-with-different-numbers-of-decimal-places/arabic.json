@@ -1,13 +1,19 @@
 {
+ "A ribbon is 6 . 5 m long. Dana cuts off 2 . 24 m. How long is the ribbon now?": [
+  "طول الشريط 6.5 متر. تقطع دانة منه 2.24 متر. كم مترا طول الشريط الآن؟",
+  0,
+  25283,
+  "f28a5e6a36"
+ ],
  "A plank is 2 . 6 m long. A worker cuts off 0 . 52 m. How long is the plank now?": [
   "طول لوح الخشب 2.6 متر. يقطع العامل منه 0.52 متر. كم مترا طول اللوح الآن؟",
-  0,
+  25283,
   27987,
   "da9e28c1dd"
  ],
  "Cut a piece from a 4 . 5 m plank. The piece has 2 decimal places. Between 2 m and 3 m is left. Find 2 ways.": [
   "اقطع قطعة من لوح طوله 4.5 متر. طول القطعة عدد فيه منزلتان عشريتان. يبقى بين مترين و3 أمتار. أوجد طريقتين.",
-  27987,
+  53270,
   33658,
   "15c602e9e6"
  ]

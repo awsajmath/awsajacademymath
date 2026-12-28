@@ -1,7 +1,13 @@
 {
+ "At a match there are 53,640 home fans and 12,930 away fans. Find how many fans there are in total.": [
+  "في المباراة 53,640 مشجعا للفريق المضيف و12,930 مشجعا للفريق الضيف. كم عدد المشجعين كلهم؟",
+  0,
+  42717,
+  "b0574ca473"
+ ],
  "A school spends QR 23,450 on laptops. It spends QR 8,675 on tablets. Find how much the school spends in total.": [
   "تصرف المدرسة 23,450 ريالا على الحواسيب المحمولة. تصرف 8,675 ريالا على الأجهزة اللوحية. كم ريالا تصرف المدرسة في المجموع؟",
-  0,
+  42717,
   53258,
   "93c54eeb83"
  ]

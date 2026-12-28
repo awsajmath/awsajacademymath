@@ -17,40 +17,52 @@
   31898,
   "181762a9fd"
  ],
+ "A ball costs QR 3 and 60 dh. A bat costs QR 7 and 25 dh. How much more does the bat cost?": [
+  "ثمن الكرة 3 ريالات و60 درهما. ثمن المضرب 7 ريالات و25 درهما. بكم يزيد ثمن المضرب على ثمن الكرة؟",
+  69824,
+  33679,
+  "c342dacbe2"
+ ],
  "Huda has QR 10. She buys a bag for QR 6 and 75 dh. Which calculation finds her change? Circle it.": [
   "لدى هدى 10 ريالات. تشتري هدى حقيبة بـ 6 ريالات و75 درهما. أي عملية حسابية تعطي الباقي لها؟ ضع دائرة حولها.",
-  69824,
+  103503,
   30046,
   "ab43595aac"
  ],
  "A juice costs QR 2 and 25 dh. A bag costs QR 3 and 50 dh. Find the total.": [
   "ثمن العصير ريالان و25 درهما. ثمن الحقيبة 3 ريالات و50 درهما. أوجد المجموع.",
-  99870,
+  133549,
   25618,
   "1a838e1a5d"
  ],
  "You have QR 10. Buy 3 things. You can buy the same thing again. Find 2 ways.": [
   "لديك 10 ريالات. اشترِ 3 أشياء. يمكن أن تشتري الشيء نفسه مرة أخرى. أوجد طريقتين.",
-  125488,
+  159167,
   20475,
   "028fa55120"
  ],
  "Omar has QR 10. He spends QR 6 and 40 dh. How much is left?": [
   "لدى عمر 10 ريالات. يصرف عمر 6 ريالات و40 درهما. كم بقي؟",
-  145963,
+  179642,
   17540,
   "c5a6de7d35"
  ],
  "Pencils cost QR 1 and 25 dh each. Find the cost of 4 pencils.": [
   "ثمن كل قلم رصاص ريال واحد و25 درهما. أوجد ثمن 4 أقلام.",
-  163503,
+  197182,
   20347,
   "c47290abfe"
  ],
  "Lulwa has QR 10. She buys a ball for QR 3 and 85 dh. Which calculation finds her change? Circle it.": [
   "لدى لولوة 10 ريالات. تشتري لولوة كرة بـ 3 ريالات و85 درهما. أي عملية حسابية تعطي الباقي لها؟ ضع دائرة حولها.",
-  183850,
+  217529,
   31479,
   "8ae4550ade"
+ ],
+ "A book costs QR 1 and 50 dh more than a pen. Find 2 ways.": [
+  "ثمن الكتاب أكبر من ثمن القلم بريال واحد و50 درهما. أوجد طريقتين.",
+  249008,
+  21811,
+  "18d3342b68"
  ]
 }

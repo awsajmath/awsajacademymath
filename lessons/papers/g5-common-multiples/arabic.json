@@ -1,7 +1,13 @@
 {
+ "Dana builds two towers the same height: one of 5 cm bricks, one of 8 cm bricks. How tall could they be?": [
+  "تبني دانة برجين لهما الارتفاع نفسه. البرج الأول من قطع ارتفاعها 5 سنتيمترات. البرج الثاني من قطع ارتفاعها 8 سنتيمترات. كم يمكن أن يكون ارتفاع البرجين؟",
+  0,
+  47568,
+  "9aa22c6bc6"
+ ],
  "Scott uses 3 cm blocks. Dana uses 8 cm blocks. Their towers are the same height, taller than 50 cm and shorter than 100 cm. How tall?": [
   "يستخدم سكوت مكعبات ارتفاع كل منها 3 سنتيمترات. تستخدم دانة مكعبات ارتفاع كل منها 8 سنتيمترات. للبرجين الارتفاع نفسه. الارتفاع أكثر من 50 سنتيمترا وأقل من 100 سنتيمتر. كم يمكن أن يكون الارتفاع؟",
-  0,
+  47568,
   59882,
   "77fbf4ff89"
  ]

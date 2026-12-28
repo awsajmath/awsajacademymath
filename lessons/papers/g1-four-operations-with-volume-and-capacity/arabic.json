@@ -1,43 +1,49 @@
 {
+ "4 bottles hold 10 L each. Find the total. Then share it equally into 2 tanks.": [
+  "هناك 4 زجاجات. في كل زجاجة 10 لترات. أوجد مجموع اللترات. ثم وزّع المجموع بالتساوي على خزانين.",
+  0,
+  24798,
+  "daef0e3b4a"
+ ],
  "Rashid has 70 mL of water. He adds 15 mL of juice. He drinks 50 mL. How much is left?": [
   "لدى راشد 70 مليلترا من الماء. يضيف 15 مليلترا من العصير. يشرب 50 مليلترا. كم مليلترا بقي؟",
-  0,
+  24798,
   25312,
   "e986c9aeec"
  ],
  "30 mL of juice is shared equally into 2 cups. How much is in each cup? Circle it.": [
   "وزعنا 30 مليلترا من العصير بالتساوي على كوبين. كم مليلترا في كل كوب؟ ضع دائرة حول الإجابة.",
-  25312,
+  50110,
   24153,
   "7deb9e216e"
  ],
  "A and B have 70 mL in all. A has more. Draw the water.": [
   "في الوعاءين A وB في المجموع 70 مليلترا. في الوعاء A ماء أكثر. ارسم الماء.",
-  49465,
+  74263,
   21413,
   "bff23252dc"
  ],
  "Rashid has 60 mL of water. He adds 18 mL of juice. He drinks 40 mL. How much is left?": [
   "لدى راشد 60 مليلترا من الماء. يضيف 18 مليلترا من العصير. يشرب 40 مليلترا. كم مليلترا بقي؟",
-  70878,
+  95676,
   25463,
   "1e1ab30f34"
  ],
  "A pitcher has 45 mL. Ali adds 32 mL. Add in columns.": [
   "في الإبريق 45 مليلترا. يضيف علي 32 مليلترا. اجمع في أعمدة.",
-  96341,
+  121139,
   20951,
   "ca5fe737ba"
  ],
  "A spoon holds 5 mL. Amal pours 5 spoons into the beaker. Draw a line to show the juice.": [
   "في كل ملعقة 5 مليلترات من العصير. تصب أمل 5 ملاعق في الكأس. ارسم خطا يبين مستوى العصير.",
-  117292,
+  142090,
   24968,
   "3b9a2e06a0"
  ],
  "50 mL of juice is shared equally into 2 cups. How much is in each cup? Circle it.": [
   "وزعنا 50 مليلترا من العصير بالتساوي على كوبين. كم مليلترا في كل كوب؟ ضع دائرة حول الإجابة.",
-  142260,
+  167058,
   24611,
   "7aef411cf1"
  ]

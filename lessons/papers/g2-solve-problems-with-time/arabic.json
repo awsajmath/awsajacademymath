@@ -11,45 +11,57 @@
   26408,
   "08bb4ec046"
  ],
+ "A class lasts 25 minutes. It ends at 2:10. Find the start time.": [
+  "مدة الدرس 25 دقيقة. ينتهي الدرس الساعة 2:10. أوجد وقت البداية.",
+  56179,
+  21273,
+  "44ff41904c"
+ ],
  "Khadija's music lesson starts at 12:25 p.m. It lasts 25 minutes. Find the end time.": [
   "تبدأ حصة الموسيقى لخديجة الساعة 12:25 في الظهر. مدتها 25 دقيقة. أوجد وقت النهاية.",
-  56179,
+  77452,
   31943,
   "e205f208b9"
  ],
+ "The PE lesson starts at 10:20 a.m. It ends at 10:55 a.m. Find how long it lasts.": [
+  "يبدأ درس الرياضة الساعة 10:20 في الصباح. ينتهي الدرس الساعة 10:55 في الصباح. أوجد مدة الدرس.",
+  109395,
+  36331,
+  "19d986a699"
+ ],
  "Saad starts his homework at 3:45. It takes 50 minutes. Then he watches TV until 5:15. Find how long he watches TV.": [
   "يبدأ سعد واجبه الساعة 3:45. يحتاج إلى 50 دقيقة. ثم يشاهد التلفاز حتى الساعة 5:15. كم من الوقت يشاهد سعد التلفاز؟",
-  88122,
+  145726,
   41823,
   "35d14fc53c"
  ],
  "The cake goes in the oven at this time. It bakes for 30 minutes. Draw the hands for the end time.": [
   "ندخل الكعكة إلى الفرن في هذا الوقت. تبقى في الفرن 30 دقيقة. ارسم عقربي الساعة ليبينا وقت النهاية.",
-  129945,
+  187549,
   27005,
   "bb095a26d5"
  ],
  "A game starts at 2:15. It lasts 30 minutes. Find the end time.": [
   "تبدأ المباراة الساعة 2:15. مدتها 30 دقيقة. أوجد وقت النهاية.",
-  156950,
+  214554,
   17554,
   "a1e7db6023"
  ],
  "A TV show starts at 7:30 p.m. It lasts three-quarters of an hour. 1. Write the minutes. 2. Write the end time.": [
   "يبدأ برنامج التلفاز الساعة 7:30 مساء. مدته 3/4 ساعة. السؤال الأول: اكتب المدة بالدقائق. السؤال الثاني: اكتب وقت النهاية.",
-  174504,
+  232108,
   38597,
   "4ca6f161ef"
  ],
  "A show lasts 45 minutes. It starts before 4:00 and ends after 4:00. Find 3 ways.": [
   "مدة العرض 45 دقيقة. يبدأ قبل الساعة 4:00 وينتهي بعد الساعة 4:00. أوجد 3 طرق.",
-  213101,
+  270705,
   26127,
   "14198dc3dc"
  ],
  "Use 2 cards. The time between them is 75 minutes. Find 2 ways.": [
   "استخدم بطاقتين. الوقت بينهما 75 دقيقة. أوجد طريقتين.",
-  239228,
+  296832,
   17097,
   "90cbd59fc1"
  ]

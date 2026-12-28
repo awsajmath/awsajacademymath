@@ -1,19 +1,61 @@
 {
+ "150 children chose a flavor. Find how many chose strawberry.": [
+  "اختار 150 طفلا نكهة. كم طفلا اختار الفراولة؟",
+  0,
+  12271,
+  "6d43659eb4"
+ ],
+ "200 children chose an activity. Find how many more chose football than dancing.": [
+  "اختار 200 طفل نشاطا. بكم يزيد عدد الأطفال الذين اختاروا كرة القدم على عدد الذين اختاروا الرقص؟",
+  12271,
+  26610,
+  "86d19636d9"
+ ],
+ "40 children chose a fruit. Find how many chose each fruit.": [
+  "اختار 40 طفلا فاكهة. كم طفلا اختار كل فاكهة؟",
+  38881,
+  10080,
+  "6e0ea7ccde"
+ ],
  "300 people chose a color. Red is 20%. Circle how many chose red.": [
   "اختار 300 شخص لونا. اختار 20% من الأشخاص اللون الأحمر. كم شخصا اختار اللون الأحمر؟ ضع دائرة حول الإجابة.",
-  0,
+  48961,
   29202,
   "dcb049c6eb"
  ],
+ "100 children chose a game. Find how many chose chess.": [
+  "اختار 100 طفل لعبة. كم طفلا اختار الشطرنج؟",
+  78163,
+  9863,
+  "25447eff89"
+ ],
+ "80 people chose a sport. Find how many chose football and basketball.": [
+  "اختار 80 شخصا رياضة. كم شخصا اختار كرة القدم وكرة السلة؟",
+  88026,
+  15159,
+  "9017323753"
+ ],
+ "A pie chart shows 80 people. Football is 50%. What could the other 2 parts be? Find 2 ways.": [
+  "يبين الرسم الدائري 80 شخصا. كرة القدم 50%. ما النسبتان الممكنتان للجزأين الآخرين؟ أوجد طريقتين.",
+  103185,
+  29948,
+  "8085f0af0b"
+ ],
  "60 children chose a club. The games club is 50%. Find how many chose games.": [
   "اختار 60 طفلا ناديا. اختار 50% من الأطفال نادي الألعاب. كم طفلا اختار نادي الألعاب؟",
-  29202,
+  133133,
   24231,
   "0c6dd12513"
  ],
+ "200 children chose a snack. Circle all the snacks with more than 50 children.": [
+  "اختار 200 طفل وجبة خفيفة. ضع دائرة حول كل الوجبات التي اختارها أكثر من 50 طفلا.",
+  157364,
+  22546,
+  "35f8171c26"
+ ],
  "The 25% part is worth more than 10 children and fewer than 15 children. Find all the possible totals.": [
   "الجزء 25% يساوي أكثر من 10 أطفال وأقل من 15 طفلا. أوجد كل المجاميع الممكنة.",
-  53433,
+  179910,
   28941,
   "f15ef1689d"
  ]

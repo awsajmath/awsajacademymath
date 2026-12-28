@@ -1,7 +1,13 @@
 {
+ "1 4 of the people in a town voted. 125 people voted. Find how many people are in the town.": [
+  "صوّت 1/4 الناس في البلدة. صوّت 125 شخصا. كم عدد الناس في البلدة؟",
+  0,
+  16598,
+  "0a56fa5fb4"
+ ],
  "Omar spends 3 fifths of his money. He has between QR 10 and QR 20 left. Find 3 ways.": [
   "يصرف عمر 3/5 نقوده. يبقى لديه بين 10 ريالات و20 ريالا. أوجد 3 طرق.",
-  0,
+  16598,
   21471,
   "460aa56cf0"
  ]
