@@ -63,7 +63,7 @@
   const PART = { 2: 'half', 3: 'third', 4: 'fourth', 5: 'fifth', 6: 'sixth', 7: 'seventh', 8: 'eighth', 9: 'ninth', 10: 'tenth', 12: 'twelfth', 100: 'hundredth' };
   const SAY = [[/(\d) \. (\d)/g, '$1.$2'], [/([ap])\.m\.(?=\s+[A-Z]|\s*$)/g, (m, x) => x.toUpperCase() + 'M.'], [/([ap])\.m\./g, (m, x) => x.toUpperCase() + 'M'], [/\bMr\./g, 'Mister'], [/\bMrs\b\.?/g, 'Missus'], [/\bMs\b\.?/g, 'Miss'],
     [new RegExp('(?<![\\d.:,])(?:(\\d+) )?(\\d+) (\\d+)(?![\\d:]|[.,]\\d)(?: ' + U + '\\b)?', 'g'), (m, w, n, d, u) => (!PART[d] ? m : (w ? w + ' and ' : '') + n + ' ' + (n === '1' ? PART[d] : d === '2' ? 'halves' : PART[d] + 's') + (u ? w ? ' ' + UNIT[u] + 's' : ' of a ' + UNIT[u] : ''))],
-    [/\bin (?=tall|long|wide)/g, 'inches '], [/QR\s?(\d[\d,.]*\d|\d)(?= (?:note|coin))/g, '$1 riyal'], [/(\d)\s?dh(?= (?:note|coin))/g, '$1 dirham'],
+    [/\bin (?=tall|long|wide)/g, 'inches '], [/(\d) QR (\d+) notes\b/g, '$1 notes of $2 riyals'], [/QR\s?(\d[\d,.]*\d|\d)(?= (?:note|coin))/g, '$1 riyal'], [/(\d)\s?dh(?= (?:note|coin))/g, '$1 dirham'],
     [/QR\s?(\d[\d,.]*\d|\d)/g, (m, n) => n + (n === '1' ? ' riyal' : ' riyals')], [/\bQR\b/g, 'riyals'], [/[−-](?=\d)/g, 'negative '],
     [/(\d) ?cm([²³])/g, (m, n, k) => n + (k === '²' ? ' square' : ' cubic') + ' centimeters'], [/(\d) ?m([²³])/g, (m, n, k) => n + (k === '²' ? ' square' : ' cubic') + ' meters'],
     [new RegExp('\\b([Aa]|[Tt]he) (\\d[\\d,.]*) ?' + U + '(?= [a-z])(?! (?:of|and|in|is|for)\\b)', 'g'), (m, w, n, u) => w + ' ' + n + ' ' + UNIT[u]],
