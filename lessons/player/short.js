@@ -652,7 +652,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
         part.slides.map((s, k) => `<button type="button" class="shit" data-go="${s.idx}">${thumb(s.html, s.M.url, 150)}<b>${k + 1} · ${esc(s.name)}</b><span>${s.seg ? esc(s.seg.name) + ' · ' + s.seg.min + ' min' : ''}</span></button>`).join('') + '</div></div>';
     }
     const who = part.kind === 'review' ? 'The instructional assistant at a table (folded pages), or the teacher'
-      : pl.groups === 3 ? (part.blocks.some(b => !b.paper) ? 'On their own, after the teaching. A group not taught yet does yesterday\'s Mastery Practice.' : 'On their own: Get it, Answer, Check. Nothing new here.') : 'Today\'s practice, after the teaching';
+      : pl.groups === 3 ? (part.blocks.some(b => !b.paper) ? 'On their own, after the teaching. A group not taught yet does yesterday\'s Advanced Practice.' : 'On their own: Get it, Answer, Check. Nothing new here.') : 'Today\'s practice, after the teaching';
     let h = `<div class="shpart ${part.kind}" data-part="${part.kind}"><b>${esc(part.name)} · ${part.min} min</b><small>${who}</small>`;
     part.blocks.forEach(b => {
       h += `<div class="shblk">${esc(b.name)}${b.min ? ' · ' + b.min + ' min' : ''}${b.sub ? ' · <span style="font-weight:400">' + esc(b.sub) + '</span>' : ''}</div>`;
@@ -754,11 +754,11 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
     const body = g === 2
       ? `<tr><th></th><th>5 min</th><th>17 min</th><th>20 min</th></tr>` +
         row(1, 'needs more help', `<td class="w-all" rowspan="2"><b>All together</b>Warm-up</td>` + you(teach(T)) + own('On their own', `Exit ticket, ${youDo2 ? 'You Do 2, ' : ''}then ${more}`)) +
-        row(2, 'works well alone', own('On their own', 'Yesterday\'s Mastery Practice, back page') + you(teach(T) + ', then the exit ticket'))
+        row(2, 'works well alone', own('On their own', 'Yesterday\'s Advanced Practice, back page') + you(teach(T) + ', then the exit ticket'))
       : `<tr><th></th><th>13 min</th><th>13 min</th><th>13 min</th></tr>` +
         row(1, 'needs the most help', you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`) + own('Review', rev)) +
         row(2, '', own('Review', rev) + you(teach(T)) + own('Practice today', `You Do 1, exit ticket, then ${more}`)) +
-        row(3, 'works well alone', own('Review', rev) + own('Mastery', 'Yesterday\'s Mastery Practice, back page') + you(teach(T) + '. Exit ticket at the end'));
+        row(3, 'works well alone', own('Review', rev) + own('Advanced', 'Yesterday\'s Advanced Practice, back page') + you(teach(T) + '. Exit ticket at the end'));
     return `<div class="wh-h"><b>Who does what: ${g} groups</b><button type="button" class="wh-x" data-whx="1">Close</button></div><table>${body}</table>` +
       `<p><span class="wh-k"><i class="y"></i>With you</span><span class="wh-k"><i></i>On their own, or with the instructional assistant</span></p>` +
       `<p>${g === 2 ? 'Fits in 45 minutes, with 3 minutes for moving.' : 'Fits in 45 minutes, with 2 minutes for moving each time. No whole-class start. Group 3 does You Do 1 the next day.'} Minutes are a guide.</p>`;
@@ -791,7 +791,7 @@ html.aplus #apNav .sh-chip{margin-top:12px;margin-left:6px}
   let turn = 0;
   const atEnd = () => !!(S.on && KEEP.size > 1) && P.nav.cur() === Math.max(...KEEP);
   function turnInfo() {
-    const last = turn >= G() - 1, more = LIVE.xp.length ? 'More practice' : 'the practice sheet', me = GN(turn);
+    const last = turn >= G() - 1, more = LIVE.xp.length ? 'Extra Practice' : 'the practice sheet', me = GN(turn);
     return { name: me, next: last ? '' : GN(turn + 1), n: G(),
       say: last ? (G() === 2 ? 'Both groups are done.' : 'All 3 groups are done.') : (S.opt === 'D' || S.opt === 'M' ? '' : me + ' now works alone: ' + (G() === 3 ? 'You Do 1, the exit ticket, then ' + more : more) + '.\n') + GN(turn + 1) + ' comes to you.' };
   }

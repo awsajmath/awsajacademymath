@@ -57,7 +57,7 @@ body.msview{margin:0;background:#fff}
 .ms-pn{position:absolute;right:11mm;top:5mm;width:12mm;height:12mm;border-radius:50%;background:#2b6cb0;color:#fff;font:700 17pt/12mm Lexend,sans-serif;text-align:center}
 .ms-nd{display:flex;justify-content:space-between;font-size:10.5pt;padding-right:16mm;margin:3mm 0 1.5mm}.ms-nd span{display:inline-block;border-bottom:1px solid #111}
 .ms-tt{font:700 16pt/1.25 Lexend,sans-serif;text-align:center}.ms-tt small{display:block;font:400 9.5pt Andika,sans-serif;color:#555}
-.ms-bar{background:#14325C;color:#fff;font:700 13pt/1.3 Lexend,sans-serif;padding:1.6mm 3.5mm;margin:2mm 0}.ms-bar.x{background:#444}.ms-bar span{font:400 10pt Andika,sans-serif;margin-left:3mm}
+.ms-bar{background:#14325C;color:#fff;font:700 13pt/1.3 Lexend,sans-serif;padding:1.6mm 3.5mm;margin:2mm 0}.ms-bar span{font:400 10pt Andika,sans-serif;margin-left:3mm}
 .ms-sh{font:700 12.5pt Lexend,sans-serif;color:#14325C;margin:2.6mm 0 2mm}.ms-sh small{font:400 11pt Andika,sans-serif;color:#333;margin-left:2mm}
 .ms-pg{flex:1 1 0;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(0,1fr);border:1px solid #1f4e8c}
 .ms-c{position:relative;border:.5px solid #1f4e8c;padding:3.5mm;display:flex;gap:4mm;min-height:0;min-width:0}.ms-c.h{background:#FFFDF3}
@@ -69,9 +69,6 @@ body.msview{margin:0;background:#fff}
 .msp.g1 .ms-c .pr{font-size:27pt}.msp.g1 .ms-c .pr.q{font-size:16pt}.msp.g1 .ms-c.h .pr{font-size:19pt}.msp.g1 .ms-c.h .pr.q{font-size:14pt}.msp.g1 .ms-c .ms-ck{font-size:14pt}
 .ms-ft{font-size:7.5pt;color:#777;padding-top:1.5mm}
 .ms-cr{font-size:6pt;color:#666;text-align:center;line-height:1}
-.ms-cut{border-top:2px dashed #777;text-align:center;font-size:9pt;color:#777;margin:7mm 0 5mm}
-.ms-self{font-size:12pt;margin-top:2mm}.ms-self span{margin-right:10mm}.ms-self i{display:inline-block;width:5.5mm;height:5.5mm;border:1.2px solid #111;vertical-align:-1mm;margin-right:2mm}
-.ms-half{flex:1 1 0;min-height:0;display:flex;flex-direction:column}
 .ms-key{color:#B3261E;font:700 13pt/1.4 Andika,sans-serif;margin-top:3mm}.ms-key b{font-size:17pt}.ms-key ol{margin:1mm 0 0;padding-left:6mm;font-weight:400}.ms-key .sfrac{font-size:.9em}
 .ms-kt{position:absolute;left:11mm;top:3mm;font:700 9.5pt Lexend,sans-serif;color:#B3261E;letter-spacing:.04em}
 @media screen{body.msview{background:#888}body.msview .page.msp{margin:6mm auto;box-shadow:0 1px 6px rgba(0,0,0,.4)}}
@@ -84,15 +81,15 @@ body.msview{margin:0;background:#fff}
 
 .ms-art{text-align:center;margin:2.5mm 0 0 -11mm}.ms-c .ms-art svg{height:46mm;max-width:100%}.ms-c .ms-art.big svg{height:66mm}
 .ms-c.wk.tall{padding:1.5mm}.ms-c.wk.tall svg{height:98%;max-width:80%;margin:0 0 0 12mm}
-.ms-c.wk .ms-key{margin-top:1mm}.ms-c.wk:has(>.ms-key)>svg{height:66%}.ms-half .ms-c .ms-art svg{height:38mm}.ms-half .ms-c .ms-art.big svg{height:46mm}.msp.iskey .ms-c .ms-art svg,.msp.iskey .ms-c .ms-art.big svg{height:20mm}
+.ms-c.wk .ms-key{margin-top:1mm}.ms-c.wk:has(>.ms-key)>svg{height:66%}.msp.iskey .ms-c .ms-art svg,.msp.iskey .ms-c .ms-art.big svg{height:20mm}
 .msp.iskey.gk .ms-c .ms-key b{font-size:15pt}.msp.iskey.gk .ms-c .ms-key ol{font-size:12pt}
 
 /* Pre-K: 2 big problems on the back, one under the other; bigger words and pictures */
-.msp.pk .ms-pg.own,.msp.pk .ms-half .ms-pg{grid-template-columns:1fr}.msp.pk .ms-c .pr.q{font-size:22pt}.msp.pk .ms-c.h .pr.q{font-size:19pt}.msp.pk .ms-c .ms-ck{font-size:17pt}
-.msp.pk .ms-pg.own .ms-art svg,.msp.pk .ms-pg.own .ms-art.big svg{height:80mm}.msp.pk .ms-half .ms-c .ms-art svg,.msp.pk .ms-half .ms-c .ms-art.big svg{height:66mm}
-.msp.pk .ms-pg:not(.own):has(.wk):not(.ms-half *){grid-template-columns:2fr 3fr}
+.msp.pk .ms-pg.own{grid-template-columns:1fr}.msp.pk .ms-c .pr.q{font-size:22pt}.msp.pk .ms-c.h .pr.q{font-size:19pt}.msp.pk .ms-c .ms-ck{font-size:17pt}
+.msp.pk .ms-pg.own .ms-art svg,.msp.pk .ms-pg.own .ms-art.big svg{height:80mm}
+.msp.pk .ms-pg:not(.own):has(.wk){grid-template-columns:2fr 3fr}
 .msp.pk .ms-dg h4{font-size:17pt}.msp.pk .ms-dg p{font-size:15pt}
-.msp.pk.iskey .ms-pg.own .ms-art svg,.msp.pk.iskey .ms-pg.own .ms-art.big svg,.msp.pk.iskey .ms-half .ms-c .ms-art svg{height:52mm}
+.msp.pk.iskey .ms-pg.own .ms-art svg,.msp.pk.iskey .ms-pg.own .ms-art.big svg{height:52mm}
 
 /* the skill page (Tim, 25 Dec): just the problems of every type, no boxes; the rows share the height of the page */
 .msk .ms-nd{padding-right:0}.msk-h{font:700 12.5pt/1.2 Lexend,sans-serif;color:#14325C;margin:2.2mm 0 1mm}
@@ -108,4 +105,6 @@ body.msview{margin:0;background:#fff}
 .msk .ms-key{margin-top:.3mm;line-height:1.2}.msk .ms-key b,.msk.gk .ms-c .ms-key b{font-size:12pt}.msk.iskey .ms-c .pr{font-size:16pt;line-height:1.22}.msk.iskey .ms-c .pr.q{font-size:11.5pt;line-height:1.25}.msk.iskey.gk .ms-c .pr.q,.msk.iskey.g1 .ms-c .pr.q{font-size:13pt}.msk.iskey.pk .ms-c .pr.q{font-size:15pt}
 .msk.pk .msk-g{border:0;padding:0;gap:4mm 6mm}.msk.pk .msk-c{border:.5mm solid #1f4e8c;border-radius:3mm;padding:4mm}.msk.pk .ms-c .pr.q{font-size:17pt;font-weight:700;line-height:1.3}
 .msk.pk .ms-c .ms-art svg,.msk.pk .ms-c .ms-art.big svg{max-height:80mm}
-.ms-blank{display:none}@media print{.ms-blank{display:block;break-after:page;height:296mm}}
+
+/* the back of the skill page: the last 2 problems, one above the other, with room to work */
+.msl .ms-nd{padding-right:0}.msl .ms-pg.own{grid-template-columns:1fr}

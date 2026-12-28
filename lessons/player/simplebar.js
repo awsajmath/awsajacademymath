@@ -74,7 +74,7 @@
     const ms = L.masteryHtml ? L.masteryHtml + '&key' : '', c = (() => { try { return P().slides[P().nav.cur()]; } catch (e) { return null; } })();
     const first = c && c.dataset.ms != null && ms ? ms : c && c.dataset.sec === 'XP' && L.extraHtml ? 'extra.html?key' : 'sheet.html?key';
     const o = document.createElement('div'); o.id = 'sbKey'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Answer key');
-    o.innerHTML = '<div class="sbk"><header>' + KEYSVG + '<b>Answer key</b>' + (ms ? '<button type="button" data-k="sheet.html?key">Lesson</button><button type="button" data-k="' + esc(ms) + '">Mastery Practice</button>' : '') + '<button type="button" class="x" data-x="1">Close</button></header><iframe aria-label="Answer key"></iframe></div>';
+    o.innerHTML = '<div class="sbk"><header>' + KEYSVG + '<b>Answer key</b>' + (ms ? '<button type="button" data-k="sheet.html?key">Lesson</button><button type="button" data-k="' + esc(ms) + '">Advanced Practice</button>' : '') + '<button type="button" class="x" data-x="1">Close</button></header><iframe aria-label="Answer key"></iframe></div>';
     const f = o.querySelector('iframe'), show = u => { f.src = u; o.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.k === ms) === (u === ms)))); };
     const shut = () => { document.removeEventListener('keydown', esc1, true); o.remove(); if (back && back.isConnected) back.focus({ preventScroll: true }); };
     const esc1 = e => { e.stopPropagation(); if (e.key === 'Escape') { e.preventDefault(); shut(); } };      // the lesson's own keys rest while the key is open

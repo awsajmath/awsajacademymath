@@ -4,7 +4,7 @@
    and "by": the names each card goes by); the pictures in wordcards/flat.js (flat ones and the 2-D ones that print) and
    wordcards/solid.min.js (the 3D models, loaded when the first card with one opens). lessons/_kit/wordcards/build_cards.js builds them.
    The limit, so slides stay clear: only the lesson's own key words (3 at most), only the first time a word is on the slide, not
-   on Warm-up, Where we are, Check, Exit, Mastery, Homework or answers slides, and not in choices, answers or the title bar, and
+   on Warm-up, Where we are, Check, Exit, Advanced Practice, Homework or answers slides, and not in choices, answers or the title bar, and
    not a word whose card could give the slide's answer (heldOn).
    A slide's own words are NOT changed (Show answer, Steps and the tools find a problem by its words): the highlights are
    buttons in a layer of their own (#kwLayer), laid over the words.
@@ -91,8 +91,8 @@
   const NO_SEC = /^(Title|Warm-up|Where we are|Check|Exit|Homework)$/, NO_IN = 'svg,style,script,button,.bar,.answer,.badge,.choices,.choice,.opt,.sch,.spick,.jbox,.sbox,.pm,.talkf,[hidden]';
   const flat = s => s.replace(/\s+/g, ' ').trim();
   function off(sec) {
-    if (NO_SEC.test(sec.dataset.sec) || /^Mastery/.test(sec.dataset.sec)) return true;
-    const b = sec.querySelector('.bar'), t = b ? flat(b.textContent) : ''; return /answers\b/i.test((b && b.querySelector('span') || b || {}).textContent || '') || /^Mastery/i.test(t);
+    if (NO_SEC.test(sec.dataset.sec) || /^Advanced/.test(sec.dataset.sec)) return true;
+    const b = sec.querySelector('.bar'), t = b ? flat(b.textContent) : ''; return /answers\b/i.test((b && b.querySelector('span') || b || {}).textContent || '') || /^Advanced/i.test(t);
   }
   const rx = (id, f) => new RegExp('(?<![\\w-])(?:' + D.words[id].forms.slice().sort((a, b) => b.length - a.length).join('|') + ')(?![\\w-])', f);
   const nums = t => (t.replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || []).filter(n => +n >= 3);

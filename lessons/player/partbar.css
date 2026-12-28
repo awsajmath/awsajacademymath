@@ -75,6 +75,9 @@ html.ly44 #coachRow #partbar .pb-grp.out .pb-part:not(.here) .pb-name,html.ly44 
 #partbar.ly-t1 .pb-act,#partbar.ly-t1 .pb-hwy{white-space:normal;width:min-content;line-height:1.05;font-size:13px;padding:0 7px;min-height:38px;text-align:left;box-sizing:content-box}
 #partbar.ly-t1 .pb-hwy svg{display:none}#partbar.ly-t1 .pb-hwl{display:none}#partbar.ly-t1 .pb-hws{display:inline}
 #partbar.ly-t1 .pb-act,#partbar.ly-t1 .pb-hwy{box-sizing:border-box;min-width:0}
+/* Extra Practice and Advanced Practice: long names, on 2 lines (28 Dec) */
+html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t1 .pb-part:not(.here):is([data-name="Extra Practice"],[data-name="Advanced Practice"]) .pb-name{white-space:normal;width:min-content;line-height:1.05;text-align:left}
+#partbar.ly-t9 .g-pick:has([data-name="Advanced Practice"].here) .pb-chip{display:none}
 #partbar.ly-t2 .pb-gb{white-space:normal;width:min-content;box-sizing:content-box;line-height:1.05;font-size:14px;padding:0 8px}
 html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t3 .pb-track{gap:5px}
 html.coach:is(.ly44,.coach-thin) #coachRow #partbar.ly-t3 .pb-grp .pb-part{padding:0 6px}
