@@ -31,7 +31,7 @@
     {
      "id": "G4_Points_lines_line_segments_and_rays",
      "title": "Points, lines, line segments and rays",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "4.G.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Parallel_and_perpendicular",
      "title": "Parallel and perpendicular",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "4.G.A.1"
@@ -74,7 +74,7 @@
     {
      "id": "G4_Draw_lines_and_angles_accurately",
      "title": "Draw lines and angles accurately",
-     "week": "W22",
+     "week": "W23",
      "codes": [
       "4.G.A.1",
       "4.MD.C.6"
@@ -118,7 +118,7 @@
     {
      "id": "G4_Lines_of_symmetry",
      "title": "Lines of symmetry",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "4.G.A.3"
      ],
@@ -132,7 +132,7 @@
     {
      "id": "G4_Lengths_and_angles_in_shapes",
      "title": "Lengths and angles in shapes",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "4.G.A.2",
       "4.MD.C.7"
@@ -161,7 +161,7 @@
     {
      "id": "G3_Understand_angles_as_turns",
      "title": "Understand angles as turns",
-     "week": "W25",
+     "week": "W21",
      "codes": [
       "4.MD.C.5"
      ],
@@ -360,7 +360,7 @@
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "lettered",
         "slug": "g4-points-lines-line-segments-and-rays"
@@ -460,7 +460,7 @@
         "id": "G2_Parallel_and_perpendicular",
         "title": "Parallel and perpendicular",
         "url": "/lessons/g2-parallel-and-perpendicular/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "lettered",
         "slug": "g2-parallel-and-perpendicular"
@@ -511,7 +511,7 @@
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "SL",
         "slug": "g4-draw-lines-and-angles-accurately"
@@ -664,7 +664,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "sshape",
         "slug": "g4-lines-of-symmetry"
@@ -718,7 +718,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 2",
         "helper": "sshape",
         "slug": "g4-lines-of-symmetry"
@@ -769,7 +769,7 @@
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
         "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "week": "W24",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "rect_diag",
         "slug": "g4-lengths-and-angles-in-shapes"
@@ -829,7 +829,7 @@
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W22",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "dotpaper",
         "slug": "g4-points-lines-line-segments-and-rays"
@@ -929,7 +929,7 @@
         "id": "G2_Parallel_and_perpendicular",
         "title": "Parallel and perpendicular",
         "url": "/lessons/g2-parallel-and-perpendicular/",
-        "week": "W22",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "sqpaper",
         "slug": "g2-parallel-and-perpendicular"
@@ -980,7 +980,7 @@
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "SL",
         "slug": "g4-draw-lines-and-angles-accurately"
@@ -1133,7 +1133,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 1",
         "helper": "sshape",
         "slug": "g4-lines-of-symmetry"
@@ -1187,7 +1187,7 @@
         "id": "G4_Lines_of_symmetry",
         "title": "Lines of symmetry",
         "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 2",
         "helper": "sshape",
         "slug": "g4-lines-of-symmetry"
@@ -1238,7 +1238,7 @@
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
         "url": "/lessons/g4-lengths-and-angles-in-shapes/",
-        "week": "W24",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "rect_diag",
         "slug": "g4-lengths-and-angles-in-shapes"

@@ -80,7 +80,7 @@ function serve() {
             if (r.other || u.kind === 'enrich') { it.o = 1; if (r.why) it.y = r.why; }
             if (inUnit) delete it.o;
             if (st.g && st.g !== gid) it.og = st.g;
-            items.push(it);
+            if (!st.d2) items.push(it);      // the second day of a lesson: the timeline has the lesson once
             // a unit's last day: the post-assessment (STOP)
             if (I && I.end.b === bk && I.end.j === j) {
               const ut = A.unitTests(T, r.id, pace)[0], f = ut ? A.pick(ut.links) : {};

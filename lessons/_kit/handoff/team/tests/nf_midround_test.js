@@ -39,6 +39,17 @@ let fails = 0, passes = 0; const ok = (c, m) => { if (c) passes++; else { fails+
       const l1 = await p.lv(), at = await p.at(); await p.q('.tstrip [data-act=lvstep][data-d="-1"]').click(); ok(await p.lv() === l0 && l1 !== l0 && await p.at() === at && await p.q('.adj').count() === 0, 'Easier without a pause, on the same problem number');
       await p.q('[data-p=magic]').click(); await p.q('.pc').click({ position: { x: 300, y: 60 } }); ok(await p.q('.adj').count() === 0, 'Magic does not pause'); await p.close();
     },
+    async () => {   // the paused bar with a long skill name: nothing lies over anything else at any common width (28 Dec), in the Google Site too (its pencil takes 88 px)
+      const D = require('../../../../player/fluency/G5.json'), sk = D.skills.find(s => /^Divide with unit fractions \(/.test(s.name));
+      const p = await start({}, [{ g: 'G5', k: 'S', id: sk.id }]); await p.q('button.left').click();
+      for (const infr of [false, true]) for (const [w, h] of [[1024, 700], [1180, 720], [1280, 720], [1366, 768], [1528, 880], [1707, 960], [1920, 1080]]) { await p.setViewportSize({ width: w, height: h });
+        const bad = await p.evaluate(v => { const s = document.getElementById('nfRoot').shadowRoot, a = s.querySelector('.adj'), A = a.getBoundingClientRect(), out = []; s.querySelector('.nf').classList.toggle('infr', v);
+          const E = [...a.querySelectorAll('.b,.now,.al,.go')].filter(e => e.getClientRects().length).map(e => [e.innerText, e.getBoundingClientRect()]);
+          E.forEach(([t, r], i) => { if (r.right > A.right || r.bottom > A.bottom || r.left < A.left || r.top < A.top) out.push(t + ' is outside'); E.slice(i + 1).forEach(([u, z]) => { if (r.left < z.right - 1 && z.left < r.right - 1 && r.top < z.bottom - 1 && z.top < r.bottom - 1) out.push(t + ' over ' + u); }); });
+          const n = a.querySelector('.now'); if (n.getClientRects().length && n.scrollWidth > n.clientWidth + 1) out.push('the name leaves its box'); return out; }, infr);
+        ok(!bad.length, `${w} wide${infr ? ' in the Google Site' : ''}: ` + bad.slice(0, 3).join(', ')); }
+      ok(await p.q('.note').isHidden(), 'the beep note does not peek out from under the bar'); await p.close();
+    },
     async () => {   // the pen
       const p = await start({ sec: 'tap' }), ink = () => p.evaluate(() => window.AwsajNFPens.state().ink);
       const line = async () => { await p.mouse.move(500, 350); await p.mouse.down(); await p.mouse.move(700, 380, { steps: 4 }); await p.mouse.up(); await p.waitForTimeout(80); };

@@ -42,3 +42,15 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
 - "Pick skills" is now **Practice a skill**: print it (four sheets, packets of 1 to 10 days, Eight-up, Ladder of 20, Number of the Day, All styles) or run it as a drill (opens at Ready).
 - Every drill and every style of paper has a round **?**: what it is, why use it, when to use it. The words are in `GUIDE` in `numfluency.js`. A new paper type needs a line there (`nf_drillsheets_test.js` checks it).
 - Sheets printed beside a drill are kept in My sheets, Recently printed.
+
+## One screen, and big answer boxes (28 Dec: design A, box size 1)
+- Practice a skill is the one place to choose, see, print and run: `pickView` (the list) and `seeView` (the page and the right side).
+  The tabs Run a drill and Print > Practice sheets are gone; `open('run')` and `open('print')` with `psub: 'sheets'` still lead there.
+  "Time and how many" opens the old step by step screen. Print is now Other papers (recording paper, Number of the Day, written methods, My sheets).
+- A page that does not work for the chosen skill is not shown, and "Why not the others?" gives the reason. Never gray one out.
+- Runs, Timed sprint, Four-box work page and Step practice are not offered for new sheets. Their old codes still print.
+- `lessons/player/nfbig.js` draws the big pages. The size for each grade is one table at its top (`F`, times 6.3 x 9.6 mm; `MAX`, problems on a page).
+  The size follows the grade of the SKILL, never the open lesson; several grades on one page use the youngest.
+- The sheet code has one more bit (big), so a sheet printed before is made again just as it was.
+- Tests: `node lessons/_kit/check_nfbig.js` (every level and skill, layout and keys), `nf_drillsheets_test.js`, `nf_groups_test.js`, `nf_oldcodes_test.js`.
+- Not changed: the online student version (`lessons/student/fluency.js`).

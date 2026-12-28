@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W26",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "K_Introduce_parts_and_wholes",
      "title": "Introduce parts and wholes",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W21",
+     "week": "W26",
      "codes": [
       "K.OA.A.3"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "K_Fact_families_addition_facts",
      "title": "Fact families - addition facts",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.1",
       "K.OA.A.3",
@@ -70,7 +70,7 @@
     {
      "id": "K_Number_bonds_within_10",
      "title": "Number bonds within 10",
-     "week": "W22",
+     "week": "W27",
      "codes": [
       "K.OA.A.3"
      ],
@@ -79,7 +79,7 @@
     {
      "id": "K_Systematic_number_bonds_within_10",
      "title": "Systematic number bonds within 10",
-     "week": "W22",
+     "week": "W27",
      "codes": [
       "K.OA.A.3"
      ],
@@ -88,7 +88,7 @@
     {
      "id": "K_Number_bonds_to_10",
      "title": "Number bonds to 10",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "K.OA.A.4"
      ],
@@ -97,7 +97,7 @@
     {
      "id": "K_Addition_add_together",
      "title": "Addition - add together",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.1"
      ],
@@ -106,7 +106,7 @@
     {
      "id": "K_Addition_add_more",
      "title": "Addition - add more",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.2"
      ],
@@ -115,7 +115,7 @@
     {
      "id": "K_Addition_problems",
      "title": "Addition problems",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.2"
      ],
@@ -124,7 +124,7 @@
     {
      "id": "K_Find_a_part",
      "title": "Find a part",
-     "week": "W24",
+     "week": "W29",
      "codes": [
       "K.OA.A.3"
      ],
@@ -133,7 +133,7 @@
     {
      "id": "K_Fact_families_the_eight_facts",
      "title": "Fact families - the eight facts",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "K.OA.A.1",
       "1.OA.B.3",
@@ -144,7 +144,7 @@
     {
      "id": "K_Subtraction_find_a_part",
      "title": "Subtraction - find a part",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "K.OA.A.1"
      ],
@@ -153,7 +153,7 @@
     {
      "id": "K_Subtraction_take_away_cross_out",
      "title": "Subtraction - take away cross out (How many left)",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "K.OA.A.1"
      ],
@@ -162,7 +162,7 @@
     {
      "id": "K_Subtraction_take_away_How_many_left",
      "title": "Subtraction - take away (How many left)",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.2"
      ],
@@ -171,7 +171,7 @@
     {
      "id": "K_Subtraction_on_a_number_line",
      "title": "Subtraction on a number line",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.1"
      ],
@@ -180,7 +180,7 @@
     {
      "id": "K_Add_or_subtract_1_or_2",
      "title": "Add or subtract 1 or 2",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.5"
      ],
@@ -303,7 +303,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W22",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -345,7 +345,7 @@
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
         "url": "/lessons/k-fact-families-addition-facts/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "pw"
        },
@@ -383,7 +383,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W22",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -424,7 +424,7 @@
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -466,7 +466,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -507,7 +507,7 @@
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
         "url": "/lessons/k-fact-families-the-eight-facts/",
-        "week": "W25",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "labels_only"
        },
@@ -550,7 +550,7 @@
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "tfx"
        },
@@ -592,7 +592,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "nlj"
        },
@@ -647,7 +647,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W22",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -693,7 +693,7 @@
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
         "url": "/lessons/k-fact-families-addition-facts/",
-        "week": "W22",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -731,7 +731,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W22",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -772,7 +772,7 @@
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -814,7 +814,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -856,7 +856,7 @@
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
         "url": "/lessons/k-fact-families-the-eight-facts/",
-        "week": "W25",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "labels_only"
        },
@@ -898,7 +898,7 @@
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "tfx"
        },
@@ -939,7 +939,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "nlj"
        },
@@ -956,12 +956,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W26",
+   "test_week": "W31",
    "lessons": [
     {
      "id": "K_Introduce_parts_and_wholes",
      "title": "Introduce parts and wholes",
-     "week": "W19",
+     "week": "W22",
      "codes": [
       "K.OA.A.1"
      ],
@@ -970,7 +970,7 @@
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W20",
+     "week": "W23",
      "codes": [
       "K.OA.A.3"
      ],
@@ -979,7 +979,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
@@ -988,7 +988,7 @@
     {
      "id": "K_Fact_families_addition_facts",
      "title": "Fact families - addition facts",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.1",
       "K.OA.A.3",
@@ -999,7 +999,7 @@
     {
      "id": "K_Number_bonds_within_10",
      "title": "Number bonds within 10",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.3"
      ],
@@ -1008,7 +1008,7 @@
     {
      "id": "K_Systematic_number_bonds_within_10",
      "title": "Systematic number bonds within 10",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.3"
      ],
@@ -1017,7 +1017,7 @@
     {
      "id": "K_Number_bonds_to_10",
      "title": "Number bonds to 10",
-     "week": "W23",
+     "week": "W27",
      "codes": [
       "K.OA.A.4"
      ],
@@ -1026,7 +1026,7 @@
     {
      "id": "K_Addition_add_together",
      "title": "Addition - add together",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1035,7 +1035,7 @@
     {
      "id": "K_Addition_add_more",
      "title": "Addition - add more",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.2"
      ],
@@ -1044,7 +1044,7 @@
     {
      "id": "K_Addition_problems",
      "title": "Addition problems",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.2"
      ],
@@ -1053,7 +1053,7 @@
     {
      "id": "K_Find_a_part",
      "title": "Find a part",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "K.OA.A.3"
      ],
@@ -1062,7 +1062,7 @@
     {
      "id": "K_Fact_families_the_eight_facts",
      "title": "Fact families - the eight facts",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "K.OA.A.1",
       "1.OA.B.3",
@@ -1073,7 +1073,7 @@
     {
      "id": "K_Subtraction_find_a_part",
      "title": "Subtraction - find a part",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1082,7 +1082,7 @@
     {
      "id": "K_Subtraction_take_away_cross_out",
      "title": "Subtraction - take away cross out (How many left)",
-     "week": "W26",
+     "week": "W30",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1091,7 +1091,7 @@
     {
      "id": "K_Subtraction_take_away_How_many_left",
      "title": "Subtraction - take away (How many left)",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.2"
      ],
@@ -1100,7 +1100,7 @@
     {
      "id": "K_Subtraction_on_a_number_line",
      "title": "Subtraction on a number line",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1109,7 +1109,7 @@
     {
      "id": "K_Add_or_subtract_1_or_2",
      "title": "Add or subtract 1 or 2",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.5"
      ],
@@ -1232,7 +1232,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W21",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -1274,7 +1274,7 @@
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
         "url": "/lessons/k-fact-families-addition-facts/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "pw"
        },
@@ -1312,7 +1312,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W23",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -1353,7 +1353,7 @@
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -1395,7 +1395,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -1436,7 +1436,7 @@
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
         "url": "/lessons/k-fact-families-the-eight-facts/",
-        "week": "W25",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "labels_only"
        },
@@ -1479,7 +1479,7 @@
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "tfx"
        },
@@ -1521,7 +1521,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "nlj"
        },
@@ -1576,7 +1576,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W21",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -1622,7 +1622,7 @@
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
         "url": "/lessons/k-fact-families-addition-facts/",
-        "week": "W22",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1660,7 +1660,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W23",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -1701,7 +1701,7 @@
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -1743,7 +1743,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -1785,7 +1785,7 @@
         "id": "K_Fact_families_the_eight_facts",
         "title": "Fact families - the eight facts",
         "url": "/lessons/k-fact-families-the-eight-facts/",
-        "week": "W25",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "labels_only"
        },
@@ -1827,7 +1827,7 @@
         "id": "K_Subtraction_take_away_How_many_left",
         "title": "Subtraction - take away (How many left)",
         "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "tfx"
        },
@@ -1868,7 +1868,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 2",
         "helper": "nlj"
        },
@@ -1885,12 +1885,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W27",
+   "test_week": "W32",
    "lessons": [
     {
      "id": "K_Introduce_parts_and_wholes",
      "title": "Introduce parts and wholes",
-     "week": "W21",
+     "week": "W25",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1899,7 +1899,7 @@
     {
      "id": "K_Part_whole_model",
      "title": "Part-whole model",
-     "week": "W21",
+     "week": "W26",
      "codes": [
       "K.OA.A.3"
      ],
@@ -1908,7 +1908,7 @@
     {
      "id": "K_Write_number_sentences",
      "title": "Write number sentences",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1917,7 +1917,7 @@
     {
      "id": "K_Fact_families_addition_facts",
      "title": "Fact families - addition facts",
-     "week": "W22",
+     "week": "W26",
      "codes": [
       "K.OA.A.1",
       "K.OA.A.3",
@@ -1928,7 +1928,7 @@
     {
      "id": "K_Number_bonds_within_10",
      "title": "Number bonds within 10",
-     "week": "W22",
+     "week": "W28",
      "codes": [
       "K.OA.A.3"
      ],
@@ -1937,7 +1937,7 @@
     {
      "id": "K_Number_bonds_to_10",
      "title": "Number bonds to 10",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.4"
      ],
@@ -1946,7 +1946,7 @@
     {
      "id": "K_Addition_add_together",
      "title": "Addition - add together",
-     "week": "W23",
+     "week": "W28",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1955,7 +1955,7 @@
     {
      "id": "K_Addition_add_more",
      "title": "Addition - add more",
-     "week": "W24",
+     "week": "W29",
      "codes": [
       "K.OA.A.2"
      ],
@@ -1964,7 +1964,7 @@
     {
      "id": "K_Addition_problems",
      "title": "Addition problems",
-     "week": "W25",
+     "week": "W29",
      "codes": [
       "K.OA.A.2"
      ],
@@ -1973,7 +1973,7 @@
     {
      "id": "K_Find_a_part",
      "title": "Find a part",
-     "week": "W25",
+     "week": "W30",
      "codes": [
       "K.OA.A.3"
      ],
@@ -1982,7 +1982,7 @@
     {
      "id": "K_Subtraction_find_a_part",
      "title": "Subtraction - find a part",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.1"
      ],
@@ -1991,7 +1991,7 @@
     {
      "id": "K_Subtraction_take_away_cross_out",
      "title": "Subtraction - take away cross out (How many left)",
-     "week": "W26",
+     "week": "W31",
      "codes": [
       "K.OA.A.1"
      ],
@@ -2000,7 +2000,7 @@
     {
      "id": "K_Fact_families_the_eight_facts",
      "title": "Fact families - the eight facts",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "K.OA.A.1",
       "1.OA.B.3",
@@ -2011,7 +2011,7 @@
     {
      "id": "K_Add_or_subtract_1_or_2",
      "title": "Add or subtract 1 or 2",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "K.OA.A.5"
      ],
@@ -2116,7 +2116,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W22",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -2158,7 +2158,7 @@
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
         "url": "/lessons/k-fact-families-addition-facts/",
-        "week": "W22",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "pw"
        },
@@ -2196,7 +2196,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -2237,7 +2237,7 @@
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -2279,7 +2279,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W24",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -2320,7 +2320,7 @@
         "id": "K_Find_a_part",
         "title": "Find a part",
         "url": "/lessons/k-find-a-part/",
-        "week": "W25",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "pw_side"
        },
@@ -2361,7 +2361,7 @@
         "id": "K_Subtraction_take_away_cross_out",
         "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "take_row"
        },
@@ -2402,7 +2402,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "nlj"
        },
@@ -2457,7 +2457,7 @@
         "id": "K_Write_number_sentences",
         "title": "Write number sentences",
         "url": "/lessons/k-write-number-sentences/",
-        "week": "W22",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -2503,7 +2503,7 @@
         "id": "K_Fact_families_addition_facts",
         "title": "Fact families - addition facts",
         "url": "/lessons/k-fact-families-addition-facts/",
-        "week": "W22",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2541,7 +2541,7 @@
         "id": "K_Number_bonds_to_10",
         "title": "Number bonds to 10",
         "url": "/lessons/k-number-bonds-to-10/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "pw"
        },
@@ -2582,7 +2582,7 @@
         "id": "K_Addition_add_together",
         "title": "Addition - add together",
         "url": "/lessons/k-addition-add-together/",
-        "week": "W23",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -2624,7 +2624,7 @@
         "id": "K_Addition_add_more",
         "title": "Addition - add more",
         "url": "/lessons/k-addition-add-more/",
-        "week": "W24",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "tfs"
        },
@@ -2666,7 +2666,7 @@
         "id": "K_Find_a_part",
         "title": "Find a part",
         "url": "/lessons/k-find-a-part/",
-        "week": "W25",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "pw_side"
        },
@@ -2707,7 +2707,7 @@
         "id": "K_Subtraction_take_away_cross_out",
         "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "week": "W26",
+        "week": "W31",
         "problem": "You Do 1",
         "helper": "take_row"
        },
@@ -2748,7 +2748,7 @@
         "id": "K_Add_or_subtract_1_or_2",
         "title": "Add or subtract 1 or 2",
         "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 2",
         "helper": "nlj"
        },

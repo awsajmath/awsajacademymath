@@ -2788,27 +2788,27 @@
 "name": "Measurement & Data",
 "domain": "MD",
 "from": "W13",
-"to": "W16"
+"to": "W18"
 },
 {
 "id": "5",
 "name": "Geometry",
 "domain": "G",
-"from": "W17",
-"to": "W20"
+"from": "W19",
+"to": "W25"
 },
 {
 "id": "2",
 "name": "Operations & Algebraic Thinking",
 "domain": "OA",
-"from": "W21",
-"to": "W30"
+"from": "W25",
+"to": "W35"
 },
 {
 "id": "E",
 "name": "Enrichment lessons",
 "domain": "E",
-"from": "W31",
+"from": "W36",
 "to": "W38"
 }
 ],
@@ -4094,14 +4094,6 @@
 "K.MD.A.2"
 ],
 "review": false
-},
-{
-"slug": "k-full-and-empty",
-"name": "Full and empty",
-"ccss": [
-"K.MD.A.1"
-],
-"review": false
 }
 ],
 "priority": [
@@ -4142,6 +4134,15 @@
 "review": false
 },
 {
+"slug": "k-measure-mass",
+"name": "Measure mass",
+"ccss": [
+"K.MD.A.1",
+"K.MD.A.2"
+],
+"review": false
+},
+{
 "slug": "k-compare-mass",
 "name": "Compare mass",
 "ccss": [
@@ -4156,6 +4157,22 @@
 "block": "4",
 "standard": [
 {
+"slug": "k-compare-mass",
+"name": "Compare mass",
+"ccss": [
+"K.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "k-full-and-empty",
+"name": "Full and empty",
+"ccss": [
+"K.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "k-compare-volume",
 "name": "Compare volume",
 "ccss": [
@@ -4164,28 +4181,24 @@
 "review": false
 },
 {
-"slug": "k-measure-capacity",
-"name": "Measure capacity",
-"ccss": [
-"K.MD.A.1",
-"K.MD.A.2"
-],
-"review": false
-},
-{
-"slug": "k-compare-capacity",
-"name": "Compare capacity",
+"slug": "k-compare-volume",
+"name": "Compare volume",
 "ccss": [
 "K.MD.A.2"
 ],
 "review": false
-},
-{
-"event": "Domain exam \u00b7 Measurement & Data"
 }
 ],
 "priority": [
 {
+"slug": "k-compare-mass",
+"name": "Compare mass",
+"ccss": [
+"K.MD.A.2"
+],
+"review": false
+},
+{
 "slug": "k-full-and-empty",
 "name": "Full and empty",
 "ccss": [
@@ -4201,21 +4214,18 @@
 "K.MD.A.2"
 ],
 "review": false
-},
-{
-"slug": "k-compare-capacity",
-"name": "Compare capacity",
-"ccss": [
-"K.MD.A.2"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Measurement & Data"
 }
 ],
 "essential": [
 {
+"slug": "k-compare-mass",
+"name": "Compare mass",
+"ccss": [
+"K.MD.A.2"
+],
+"review": false
+},
+{
 "slug": "k-full-and-empty",
 "name": "Full and empty",
 "ccss": [
@@ -4233,84 +4243,94 @@
 "review": false
 },
 {
-"slug": "k-compare-capacity",
-"name": "Compare capacity",
+"slug": "k-measure-capacity",
+"name": "Measure capacity",
 "ccss": [
+"K.MD.A.1",
 "K.MD.A.2"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Mass and Volume"
 }
 ]
 },
 {
 "wk": "W17",
-"block": "5",
+"block": "4",
 "standard": [
 {
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"event": "Unit pre-assessment \u00b7 Position and Direction"
-},
-{
-"slug": "k-describe-turns",
-"name": "Describe turns",
+"slug": "k-measure-capacity",
+"name": "Measure capacity",
 "ccss": [
-"K.G.A.1"
+"K.MD.A.1",
+"K.MD.A.2"
 ],
 "review": false
 },
 {
-"slug": "k-describe-position-left-and-right",
-"name": "Describe position - left and right",
+"slug": "k-compare-capacity",
+"name": "Compare capacity",
 "ccss": [
-"K.G.A.1"
+"K.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "k-before-and-after",
+"name": "Before and after",
+"ccss": [
+"1.MD.B.3"
 ],
 "review": false
 }
 ],
 "priority": [
 {
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"event": "Unit pre-assessment \u00b7 Position and Direction"
-},
-{
-"slug": "k-describe-turns",
-"name": "Describe turns",
+"slug": "k-compare-capacity",
+"name": "Compare capacity",
 "ccss": [
-"K.G.A.1"
+"K.MD.A.2"
 ],
 "review": false
 },
 {
-"slug": "k-describe-position-left-and-right",
-"name": "Describe position - left and right",
+"slug": "k-compare-capacity",
+"name": "Compare capacity",
 "ccss": [
-"K.G.A.1"
+"K.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "k-before-and-after",
+"name": "Before and after",
+"ccss": [
+"1.MD.B.3"
 ],
 "review": false
 }
 ],
 "essential": [
 {
-"event": "Domain exam \u00b7 Measurement & Data"
-},
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"event": "Unit pre-assessment \u00b7 Position and Direction"
-},
-{
-"slug": "k-describe-position-above-and-below",
-"name": "Describe position - above and below",
+"slug": "k-compare-capacity",
+"name": "Compare capacity",
 "ccss": [
-"K.G.A.1"
+"K.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "k-compare-capacity",
+"name": "Compare capacity",
+"ccss": [
+"K.MD.A.2"
+],
+"review": false
+},
+{
+"slug": "k-before-and-after",
+"name": "Before and after",
+"ccss": [
+"1.MD.B.3"
 ],
 "review": false
 }
@@ -4318,6 +4338,148 @@
 },
 {
 "wk": "W18",
+"block": "4",
+"standard": [
+{
+"slug": "k-days-of-the-week",
+"name": "Days of the week",
+"ccss": [],
+"review": false
+},
+{
+"slug": "k-months-of-the-year",
+"name": "Months of the year",
+"ccss": [],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Position and Direction"
+}
+],
+"priority": [
+{
+"slug": "k-days-of-the-week",
+"name": "Days of the week",
+"ccss": [],
+"review": false
+},
+{
+"slug": "k-months-of-the-year",
+"name": "Months of the year",
+"ccss": [],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Position and Direction"
+}
+],
+"essential": [
+{
+"slug": "k-days-of-the-week",
+"name": "Days of the week",
+"ccss": [],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Mass and Volume"
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Position and Direction"
+}
+]
+},
+{
+"wk": "W19",
+"block": "5",
+"standard": [
+{
+"slug": "k-describe-turns",
+"name": "Describe turns",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+},
+{
+"slug": "k-ordinal-numbers",
+"name": "Ordinal numbers",
+"ccss": [],
+"review": false
+},
+{
+"slug": "k-describe-position-left-and-right",
+"name": "Describe position - left and right",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "k-describe-turns",
+"name": "Describe turns",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+},
+{
+"slug": "k-describe-position-left-and-right",
+"name": "Describe position - left and right",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+},
+{
+"slug": "k-describe-position-forwards-and-backwards",
+"name": "Describe position - forward and backward",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "k-describe-position-above-and-below",
+"name": "Describe position - above and below",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+},
+{
+"slug": "k-describe-position-left-and-right",
+"name": "Describe position - left and right",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W20",
 "block": "5",
 "standard": [
 {
@@ -4335,7 +4497,39 @@
 "K.G.A.1"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "k-describe-position-above-and-below",
+"name": "Describe position - above and below",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
 },
+{
+"event": "Unit post-assessment \u00b7 Position and Direction"
+}
+],
+"essential": [
+{
+"slug": "k-describe-position-forwards-and-backwards",
+"name": "Describe position - forward and backward",
+"ccss": [
+"K.G.A.1"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Position and Direction"
+}
+]
+},
+{
+"wk": "W21",
+"block": "5",
+"standard": [
 {
 "event": "Unit pre-assessment \u00b7 Shape"
 },
@@ -4356,61 +4550,53 @@
 "K.G.B.4"
 ],
 "review": false
+},
+{
+"slug": "k-recognise-and-name-2d-shapes",
+"name": "Recognize and name 2D shapes",
+"ccss": [
+"K.G.A.2",
+"K.G.A.3"
+],
+"review": false
 }
 ],
 "priority": [
 {
-"slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forward and backward",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"slug": "k-describe-position-above-and-below",
-"name": "Describe position - above and below",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Position and Direction"
-},
-{
 "event": "Unit pre-assessment \u00b7 Shape"
+},
+{
+"slug": "k-recognise-and-name-3d-shapes",
+"name": "Recognize and name 3D shapes",
+"ccss": [
+"K.G.A.2",
+"K.G.A.3"
+],
+"review": false
+},
+{
+"slug": "k-sort-3d-shapes",
+"name": "Sort 3D shapes",
+"ccss": [
+"K.G.A.2",
+"K.G.B.4"
+],
+"review": false
+},
+{
+"slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
+"name": "Find 2-D shapes within 3-D shapes",
+"ccss": [
+"K.G.A.3",
+"K.G.B.4"
+],
+"review": false
 }
 ],
 "essential": [
 {
-"slug": "k-describe-position-left-and-right",
-"name": "Describe position - left and right",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"slug": "k-describe-position-forwards-and-backwards",
-"name": "Describe position - forward and backward",
-"ccss": [
-"K.G.A.1"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Position and Direction"
-},
-{
 "event": "Unit pre-assessment \u00b7 Shape"
-}
-]
 },
-{
-"wk": "W19",
-"block": "5",
-"standard": [
 {
 "slug": "k-recognise-and-name-2d-shapes",
 "name": "Recognize and name 2D shapes",
@@ -4420,6 +4606,20 @@
 ],
 "review": false
 },
+{
+"slug": "g1-count-sides-on-2d-shapes",
+"name": "Count sides on 2D shapes",
+"ccss": [
+"K.G.B.4"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W22",
+"block": "5",
+"standard": [
 {
 "slug": "g1-count-sides-on-2d-shapes",
 "name": "Count sides on 2D shapes",
@@ -4448,24 +4648,6 @@
 ],
 "priority": [
 {
-"slug": "k-recognise-and-name-3d-shapes",
-"name": "Recognize and name 3D shapes",
-"ccss": [
-"K.G.A.2",
-"K.G.A.3"
-],
-"review": false
-},
-{
-"slug": "k-sort-3d-shapes",
-"name": "Sort 3D shapes",
-"ccss": [
-"K.G.A.2",
-"K.G.B.4"
-],
-"review": false
-},
-{
 "slug": "k-recognise-and-name-2d-shapes",
 "name": "Recognize and name 2D shapes",
 "ccss": [
@@ -4493,18 +4675,10 @@
 ],
 "essential": [
 {
-"slug": "k-recognise-and-name-2d-shapes",
-"name": "Recognize and name 2D shapes",
+"slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
+"name": "Find 2-D shapes within 3-D shapes",
 "ccss": [
-"K.G.A.2",
-"K.G.A.3"
-],
-"review": false
-},
-{
-"slug": "g1-count-sides-on-2d-shapes",
-"name": "Count sides on 2D shapes",
-"ccss": [
+"K.G.A.3",
 "K.G.B.4"
 ],
 "review": false
@@ -4521,9 +4695,18 @@
 ]
 },
 {
-"wk": "W20",
+"wk": "W23",
 "block": "5",
 "standard": [
+{
+"slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
+"name": "Find 2-D shapes within 3-D shapes",
+"ccss": [
+"K.G.A.3",
+"K.G.B.4"
+],
+"review": false
+},
 {
 "slug": "k-patterns-with-2d-and-3d-shapes",
 "name": "Patterns with 2D and 3D shapes",
@@ -4547,9 +4730,6 @@
 "K.G.B.6"
 ],
 "review": false
-},
-{
-"event": "Domain exam \u00b7 Geometry"
 }
 ],
 "priority": [
@@ -4570,19 +4750,6 @@
 "review": false
 },
 {
-"slug": "k-compose-shapes-from-smaller-shapes",
-"name": "Compose shapes from smaller shapes",
-"ccss": [
-"K.G.B.6"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Geometry"
-}
-],
-"essential": [
-{
 "slug": "k-build-and-draw-shapes",
 "name": "Build and draw shapes",
 "ccss": [
@@ -4597,261 +4764,30 @@
 "K.G.B.6"
 ],
 "review": false
-},
-{
-"event": "Domain exam \u00b7 Geometry"
-}
-]
-},
-{
-"wk": "W21",
-"block": "2",
-"standard": [
-{
-"event": "Strand placement assessment \u00b7 Addition and Subtraction"
-},
-{
-"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 10"
-},
-{
-"slug": "k-introduce-parts-and-wholes",
-"name": "Introduce parts and wholes",
-"ccss": [
-"K.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "k-part-whole-model",
-"name": "Part-whole model",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-}
-],
-"priority": [
-{
-"event": "Strand placement assessment \u00b7 Addition and Subtraction"
-},
-{
-"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 10"
-},
-{
-"slug": "k-write-number-sentences",
-"name": "Write number sentences",
-"ccss": [
-"K.OA.A.1"
-],
-"review": false
 }
 ],
 "essential": [
 {
-"event": "Strand placement assessment \u00b7 Addition and Subtraction"
-},
-{
-"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 10"
-},
-{
-"slug": "k-introduce-parts-and-wholes",
-"name": "Introduce parts and wholes",
+"slug": "k-build-and-draw-shapes",
+"name": "Build and draw shapes",
 "ccss": [
-"K.OA.A.1"
+"K.G.B.5"
 ],
 "review": false
 },
 {
-"slug": "k-part-whole-model",
-"name": "Part-whole model",
+"slug": "k-build-and-draw-shapes",
+"name": "Build and draw shapes",
 "ccss": [
-"K.OA.A.3"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W22",
-"block": "2",
-"standard": [
-{
-"slug": "k-write-number-sentences",
-"name": "Write number sentences",
-"ccss": [
-"K.OA.A.1"
+"K.G.B.5"
 ],
 "review": false
 },
 {
-"slug": "k-fact-families-addition-facts",
-"name": "Fact families - addition facts",
+"slug": "k-compose-shapes-from-smaller-shapes",
+"name": "Compose shapes from smaller shapes",
 "ccss": [
-"K.OA.A.1",
-"K.OA.A.3",
-"1.OA.B.3"
-],
-"review": false
-},
-{
-"slug": "k-number-bonds-within-10",
-"name": "Number bonds within 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-},
-{
-"slug": "k-systematic-number-bonds-within-10",
-"name": "Systematic number bonds within 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-},
-{
-"slug": "k-number-bonds-to-10",
-"name": "Number bonds to 10",
-"ccss": [
-"K.OA.A.4"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "k-fact-families-addition-facts",
-"name": "Fact families - addition facts",
-"ccss": [
-"K.OA.A.1",
-"K.OA.A.3",
-"1.OA.B.3"
-],
-"review": false
-},
-{
-"slug": "k-number-bonds-within-10",
-"name": "Number bonds within 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-},
-{
-"slug": "k-systematic-number-bonds-within-10",
-"name": "Systematic number bonds within 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "k-write-number-sentences",
-"name": "Write number sentences",
-"ccss": [
-"K.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "k-fact-families-addition-facts",
-"name": "Fact families - addition facts",
-"ccss": [
-"K.OA.A.1",
-"K.OA.A.3",
-"1.OA.B.3"
-],
-"review": false
-},
-{
-"slug": "k-number-bonds-within-10",
-"name": "Number bonds within 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W23",
-"block": "2",
-"standard": [
-{
-"slug": "k-addition-add-together",
-"name": "Addition - add together",
-"ccss": [
-"K.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "k-addition-add-more",
-"name": "Addition - add more",
-"ccss": [
-"K.OA.A.2"
-],
-"review": false
-},
-{
-"slug": "k-addition-problems",
-"name": "Addition problems",
-"ccss": [
-"K.OA.A.2"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "k-number-bonds-to-10",
-"name": "Number bonds to 10",
-"ccss": [
-"K.OA.A.4"
-],
-"review": false
-},
-{
-"slug": "k-addition-add-together",
-"name": "Addition - add together",
-"ccss": [
-"K.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "k-addition-add-more",
-"name": "Addition - add more",
-"ccss": [
-"K.OA.A.2"
-],
-"review": false
-},
-{
-"slug": "k-addition-problems",
-"name": "Addition problems",
-"ccss": [
-"K.OA.A.2"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "k-number-bonds-to-10",
-"name": "Number bonds to 10",
-"ccss": [
-"K.OA.A.4"
-],
-"review": false
-},
-{
-"slug": "k-addition-add-together",
-"name": "Addition - add together",
-"ccss": [
-"K.OA.A.1"
+"K.G.B.6"
 ],
 "review": false
 }
@@ -4859,19 +4795,224 @@
 },
 {
 "wk": "W24",
+"block": "5",
+"standard": [],
+"priority": [],
+"essential": []
+},
+{
+"wk": "W25",
+"block": "5",
+"standard": [
+{
+"event": "Domain exam \u00b7 Geometry"
+},
+{
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 10"
+},
+{
+"slug": "k-introduce-parts-and-wholes",
+"name": "Introduce parts and wholes",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+}
+],
+"priority": [
+{
+"event": "Domain exam \u00b7 Geometry"
+},
+{
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 10"
+},
+{
+"slug": "k-write-number-sentences",
+"name": "Write number sentences",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+}
+],
+"essential": [
+{
+"event": "Domain exam \u00b7 Geometry"
+},
+{
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 10"
+},
+{
+"slug": "k-introduce-parts-and-wholes",
+"name": "Introduce parts and wholes",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W26",
 "block": "2",
 "standard": [
 {
-"slug": "k-find-a-part",
-"name": "Find a part",
+"slug": "k-part-whole-model",
+"name": "Part-whole model",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "k-write-number-sentences",
+"name": "Write number sentences",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-fact-families-addition-facts",
+"name": "Fact families - addition facts",
+"ccss": [
+"K.OA.A.1",
+"K.OA.A.3",
+"1.OA.B.3"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "k-fact-families-addition-facts",
+"name": "Fact families - addition facts",
+"ccss": [
+"K.OA.A.1",
+"K.OA.A.3",
+"1.OA.B.3"
+],
+"review": false
+},
+{
+"slug": "k-number-bonds-within-10",
+"name": "Number bonds within 10",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "k-systematic-number-bonds-within-10",
+"name": "Systematic number bonds within 10",
 "ccss": [
 "K.OA.A.3"
 ],
 "review": false
 }
 ],
-"priority": [],
 "essential": [
+{
+"slug": "k-part-whole-model",
+"name": "Part-whole model",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "k-write-number-sentences",
+"name": "Write number sentences",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-fact-families-addition-facts",
+"name": "Fact families - addition facts",
+"ccss": [
+"K.OA.A.1",
+"K.OA.A.3",
+"1.OA.B.3"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W27",
+"block": "2",
+"standard": [
+{
+"slug": "k-number-bonds-within-10",
+"name": "Number bonds within 10",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "k-systematic-number-bonds-within-10",
+"name": "Systematic number bonds within 10",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "k-number-bonds-to-10",
+"name": "Number bonds to 10",
+"ccss": [
+"K.OA.A.4"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "k-fact-families-addition-facts",
+"name": "Fact families - addition facts",
+"ccss": [
+"K.OA.A.1",
+"K.OA.A.3",
+"1.OA.B.3"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W28",
+"block": "2",
+"standard": [
+{
+"slug": "k-number-bonds-to-10",
+"name": "Number bonds to 10",
+"ccss": [
+"K.OA.A.4"
+],
+"review": false
+},
+{
+"slug": "k-addition-add-together",
+"name": "Addition - add together",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
 {
 "slug": "k-addition-add-more",
 "name": "Addition - add more",
@@ -4879,13 +5020,125 @@
 "K.OA.A.2"
 ],
 "review": false
+},
+{
+"slug": "k-addition-problems",
+"name": "Addition problems",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "k-addition-add-together",
+"name": "Addition - add together",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-addition-add-more",
+"name": "Addition - add more",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "k-addition-problems",
+"name": "Addition problems",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "k-addition-problems",
+"name": "Addition problems",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "k-number-bonds-within-10",
+"name": "Number bonds within 10",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "k-number-bonds-to-10",
+"name": "Number bonds to 10",
+"ccss": [
+"K.OA.A.4"
+],
+"review": false
+},
+{
+"slug": "k-addition-add-together",
+"name": "Addition - add together",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-addition-add-together",
+"name": "Addition - add together",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
 }
 ]
 },
 {
-"wk": "W25",
+"wk": "W29",
 "block": "2",
 "standard": [
+{
+"slug": "k-addition-problems",
+"name": "Addition problems",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "k-find-a-part",
+"name": "Find a part",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
+{
+"slug": "k-fact-families-the-eight-facts",
+"name": "Fact families - the eight facts",
+"ccss": [
+"K.OA.A.1",
+"1.OA.B.3",
+"1.OA.B.4"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "k-find-a-part",
+"name": "Find a part",
+"ccss": [
+"K.OA.A.3"
+],
+"review": false
+},
 {
 "slug": "k-fact-families-the-eight-facts",
 "name": "Fact families - the eight facts",
@@ -4896,6 +5149,46 @@
 ],
 "review": false
 },
+{
+"slug": "k-subtraction-find-a-part",
+"name": "Subtraction - find a part",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "k-addition-add-more",
+"name": "Addition - add more",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "k-addition-add-more",
+"name": "Addition - add more",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "k-addition-problems",
+"name": "Addition problems",
+"ccss": [
+"K.OA.A.2"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W30",
+"block": "2",
+"standard": [
 {
 "slug": "k-subtraction-find-a-part",
 "name": "Subtraction - find a part",
@@ -4915,26 +5208,16 @@
 ],
 "priority": [
 {
-"slug": "k-find-a-part",
-"name": "Find a part",
-"ccss": [
-"K.OA.A.3"
-],
-"review": false
-},
-{
-"slug": "k-fact-families-the-eight-facts",
-"name": "Fact families - the eight facts",
-"ccss": [
-"K.OA.A.1",
-"1.OA.B.3",
-"1.OA.B.4"
-],
-"review": false
-},
-{
 "slug": "k-subtraction-find-a-part",
 "name": "Subtraction - find a part",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-take-away-cross-out-how-many-left",
+"name": "Subtraction - take away cross out (How many left)",
 "ccss": [
 "K.OA.A.1"
 ],
@@ -4961,7 +5244,7 @@
 ]
 },
 {
-"wk": "W26",
+"wk": "W31",
 "block": "2",
 "standard": [
 {
@@ -4990,9 +5273,6 @@
 },
 {
 "event": "Unit post-assessment \u00b7 Addition and Subtraction within 10"
-},
-{
-"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 20"
 }
 ],
 "priority": [
@@ -5039,6 +5319,22 @@
 "review": false
 },
 {
+"slug": "k-subtraction-find-a-part",
+"name": "Subtraction - find a part",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-take-away-cross-out-how-many-left",
+"name": "Subtraction - take away cross out (How many left)",
+"ccss": [
+"K.OA.A.1"
+],
+"review": false
+},
+{
 "slug": "k-subtraction-take-away-cross-out-how-many-left",
 "name": "Subtraction - take away cross out (How many left)",
 "ccss": [
@@ -5049,9 +5345,12 @@
 ]
 },
 {
-"wk": "W27",
+"wk": "W32",
 "block": "2",
 "standard": [
+{
+"event": "Unit pre-assessment \u00b7 Addition and Subtraction within 20"
+},
 {
 "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
 "name": "Add and subtract within 5 written vertically (column form)",
@@ -5068,15 +5367,6 @@
 "1.OA.C.6"
 ],
 "review": false
-},
-{
-"slug": "k-doubles",
-"name": "Doubles",
-"ccss": [
-"K.OA.A.1",
-"1.OA.C.6"
-],
-"review": false
 }
 ],
 "priority": [
@@ -5085,6 +5375,14 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Addition and Subtraction within 20"
+},
+{
+"slug": "k-add-and-subtract-within-5-written-vertically-column-form",
+"name": "Add and subtract within 5 written vertically (column form)",
+"ccss": [
+"K.OA.A.5"
+],
+"review": false
 }
 ],
 "essential": [
@@ -5105,13 +5403,30 @@
 "K.OA.A.5"
 ],
 "review": false
+},
+{
+"slug": "k-add-or-subtract-1-or-2",
+"name": "Add or subtract 1 or 2",
+"ccss": [
+"K.OA.A.5"
+],
+"review": false
 }
 ]
 },
 {
-"wk": "W28",
+"wk": "W33",
 "block": "2",
 "standard": [
+{
+"slug": "k-doubles",
+"name": "Doubles",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
 {
 "slug": "k-subtraction-counting-back",
 "name": "Subtraction - counting back",
@@ -5141,14 +5456,6 @@
 ],
 "priority": [
 {
-"slug": "k-add-and-subtract-within-5-written-vertically-column-form",
-"name": "Add and subtract within 5 written vertically (column form)",
-"ccss": [
-"K.OA.A.5"
-],
-"review": false
-},
-{
 "slug": "k-add-by-counting-on-within-20",
 "name": "Add by counting on within 10",
 "ccss": [
@@ -5163,6 +5470,24 @@
 "ccss": [
 "K.OA.A.1",
 "1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-counting-back",
+"name": "Subtraction - counting back",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.5"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-finding-the-difference",
+"name": "Subtraction - finding the difference",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.5"
 ],
 "review": false
 }
@@ -5182,13 +5507,31 @@
 "1.OA.C.6"
 ],
 "review": false
+},
+{
+"slug": "k-add-by-counting-on-within-20",
+"name": "Add by counting on within 10",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
 }
 ]
 },
 {
-"wk": "W29",
+"wk": "W34",
 "block": "2",
 "standard": [
+{
+"slug": "k-missing-number-problems",
+"name": "Missing number problems",
+"ccss": [
+"K.OA.A.1",
+"1.OA.D.8"
+],
+"review": false
+},
 {
 "slug": "k-missing-number-problems",
 "name": "Missing number problems",
@@ -5209,40 +5552,15 @@
 "1.OA.C.6"
 ],
 "review": false
-},
-{
-"slug": "k-part-whole-model",
-"name": "Part-whole model",
-"ccss": [
-"K.OA.A.3"
-],
-"review": true
-},
-{
-"slug": "k-number-bonds-within-10",
-"name": "Number bonds within 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": true
 }
 ],
 "priority": [
 {
-"slug": "k-subtraction-counting-back",
-"name": "Subtraction - counting back",
+"slug": "k-missing-number-problems",
+"name": "Missing number problems",
 "ccss": [
 "K.OA.A.1",
-"1.OA.C.5"
-],
-"review": false
-},
-{
-"slug": "k-subtraction-finding-the-difference",
-"name": "Subtraction - finding the difference",
-"ccss": [
-"K.OA.A.1",
-"1.OA.C.5"
+"1.OA.D.8"
 ],
 "review": false
 },
@@ -5270,6 +5588,15 @@
 "review": false
 },
 {
+"slug": "k-subtraction-counting-back",
+"name": "Subtraction - counting back",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.5"
+],
+"review": false
+},
+{
 "slug": "k-missing-number-problems",
 "name": "Missing number problems",
 "ccss": [
@@ -5281,26 +5608,30 @@
 ]
 },
 {
-"wk": "W30",
+"wk": "W35",
 "block": "2",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
+"slug": "k-part-whole-model",
+"name": "Part-whole model",
+"ccss": [
+"K.OA.A.3"
+],
+"review": true
+},
+{
+"slug": "k-number-bonds-within-10",
+"name": "Number bonds within 10",
+"ccss": [
+"K.OA.A.3"
+],
+"review": true
 },
 {
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
-{
-"slug": "k-ordinal-numbers",
-"name": "Ordinal numbers",
-"ccss": [],
-"review": false
 }
 ],
 "priority": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "slug": "k-number-bonds-within-10",
 "name": "Number bonds within 10",
@@ -5323,7 +5654,13 @@
 ],
 "essential": [
 {
-"event": "MAP Growth window (spring)"
+"slug": "k-missing-number-problems",
+"name": "Missing number problems",
+"ccss": [
+"K.OA.A.1",
+"1.OA.D.8"
+],
+"review": false
 },
 {
 "event": "Unit post-assessment \u00b7 Addition and Subtraction within 20"
@@ -5334,670 +5671,25 @@
 ]
 },
 {
-"wk": "W31",
-"block": "E",
-"standard": [
-{
-"slug": "k-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"K.OA.A.1",
-"K.CC.B.5",
-"K.CC.C.6",
-"K.G.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.2",
-"K.NBT.A.1",
-"K.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"K.OA.A.4",
-"K.CC.B.5",
-"K.CC.C.7",
-"K.G.A.2"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"K.OA.A.1",
-"K.CC.B.5",
-"K.CC.C.6",
-"K.G.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.2",
-"K.NBT.A.1",
-"K.MD.A.2"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-number-bonds-within-10",
-"name": "Number bonds within 10",
-"ccss": [
-"K.OA.A.3"
-],
-"review": true
-},
-{
-"slug": "k-understand-11-12-and-13",
-"name": "Understand 11, 12 and 13",
-"ccss": [
-"K.NBT.A.1"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W32",
-"block": "E",
-"standard": [
-{
-"slug": "k-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"K.OA.A.2",
-"K.CC.B.4",
-"K.NBT.A.1",
-"K.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"K.OA.A.2",
-"K.CC.A.2",
-"K.CC.C.7",
-"K.G.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"K.OA.A.3",
-"K.CC.B.5",
-"K.NBT.A.1",
-"K.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-7",
-"name": "Mixed review 7",
-"ccss": [
-"K.OA.A.2",
-"K.CC.B.4",
-"K.CC.C.7",
-"K.G.B.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"K.OA.A.2",
-"K.CC.B.4",
-"K.NBT.A.1",
-"K.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"K.OA.A.2",
-"K.CC.A.2",
-"K.CC.C.7",
-"K.G.A.1"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-number-bonds-to-10",
-"name": "Number bonds to 10",
-"ccss": [
-"K.OA.A.4"
-],
-"review": true
-},
-{
-"slug": "k-compare-numbers-to-20",
-"name": "Compare numbers to 20",
-"ccss": [
-"K.CC.C.7",
-"1.NBT.B.3"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W33",
-"block": "E",
-"standard": [
-{
-"slug": "k-mixed-review-8",
-"name": "Mixed review 8",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.2",
-"K.NBT.A.1",
-"K.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"K.OA.A.3",
-"K.CC.B.4",
-"K.CC.C.6",
-"K.G.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-10",
-"name": "Mixed review 10",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.1",
-"K.OA.A.4",
-"K.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-11",
-"name": "Mixed review 11",
-"ccss": [
-"K.OA.A.2",
-"K.CC.A.3",
-"K.CC.C.7",
-"K.G.B.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-mixed-review-8",
-"name": "Mixed review 8",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.2",
-"K.NBT.A.1",
-"K.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"K.OA.A.3",
-"K.CC.B.4",
-"K.CC.C.6",
-"K.G.A.1"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-count-on-from-any-number",
-"name": "Count on from any number",
-"ccss": [
-"K.CC.A.2"
-],
-"review": true
-},
-{
-"slug": "k-count-in-10s",
-"name": "Count in 10s",
-"ccss": [
-"K.CC.A.1",
-"2.NBT.A.2"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W34",
-"block": "E",
-"standard": [
-{
-"slug": "k-mixed-review-12",
-"name": "Mixed review 12",
-"ccss": [
-"K.OA.A.3",
-"K.CC.B.4",
-"K.NBT.A.1",
-"K.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-13",
-"name": "Mixed review 13",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.1",
-"K.CC.C.6",
-"K.G.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-14",
-"name": "Mixed review 14",
-"ccss": [
-"K.OA.A.5",
-"K.CC.A.1",
-"K.NBT.A.1",
-"K.G.B.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-mixed-review-12",
-"name": "Mixed review 12",
-"ccss": [
-"K.OA.A.3",
-"K.CC.B.4",
-"K.NBT.A.1",
-"K.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-13",
-"name": "Mixed review 13",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.1",
-"K.CC.C.6",
-"K.G.A.1"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-write-number-sentences",
-"name": "Write number sentences",
-"ccss": [
-"K.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "k-addition-problems",
-"name": "Addition problems",
-"ccss": [
-"K.OA.A.2"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W35",
-"block": "E",
-"standard": [
-{
-"slug": "k-mixed-review-15",
-"name": "Mixed review 15",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.2",
-"K.NBT.A.1",
-"K.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-16",
-"name": "Mixed review 16",
-"ccss": [
-"K.OA.A.2",
-"K.CC.A.1",
-"K.OA.A.1",
-"K.G.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-17",
-"name": "Mixed review 17",
-"ccss": [
-"K.OA.A.1",
-"K.CC.B.4",
-"K.OA.A.2",
-"K.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-18",
-"name": "Mixed review 18",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.2",
-"K.G.B.6",
-"K.MD.A.2"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-mixed-review-15",
-"name": "Mixed review 15",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.2",
-"K.NBT.A.1",
-"K.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-17",
-"name": "Mixed review 17",
-"ccss": [
-"K.OA.A.1",
-"K.CC.B.4",
-"K.OA.A.2",
-"K.MD.A.1"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-count-objects-from-a-larger-group",
-"name": "Count objects from a larger group",
-"ccss": [
-"K.CC.B.5"
-],
-"review": true
-},
-{
-"slug": "k-understand-14-15-and-16",
-"name": "Understand 14, 15 and 16",
-"ccss": [
-"K.NBT.A.1"
-],
-"review": true
-}
-]
-},
-{
 "wk": "W36",
 "block": "E",
-"standard": [
-{
-"slug": "k-mixed-review-19",
-"name": "Mixed review 19",
-"ccss": [
-"K.OA.A.3",
-"K.CC.A.1",
-"K.CC.C.7",
-"K.G.A.1"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-20",
-"name": "Mixed review 20",
-"ccss": [
-"K.OA.A.5",
-"K.CC.C.7",
-"K.CC.B.4",
-"K.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-21",
-"name": "Mixed review 21",
-"ccss": [
-"K.OA.A.3",
-"K.CC.A.2",
-"K.OA.A.2",
-"K.G.B.4"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-22",
-"name": "Mixed review 22",
-"ccss": [
-"K.OA.A.1",
-"K.CC.A.1",
-"K.OA.A.2",
-"K.G.B.5"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-mixed-review-11",
-"name": "Mixed review 11",
-"ccss": [
-"K.OA.A.2",
-"K.CC.A.3",
-"K.CC.C.7",
-"K.G.B.4"
-],
-"review": true
-},
-{
-"slug": "k-mixed-review-14",
-"name": "Mixed review 14",
-"ccss": [
-"K.OA.A.5",
-"K.CC.A.1",
-"K.NBT.A.1",
-"K.G.B.4"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-subtraction-take-away-cross-out-how-many-left",
-"name": "Subtraction - take away cross out (How many left)",
-"ccss": [
-"K.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "k-recognise-and-name-2d-shapes",
-"name": "Recognize and name 2D shapes",
-"ccss": [
-"K.G.A.2",
-"K.G.A.3"
-],
-"review": true
-}
-]
+"standard": [],
+"priority": [],
+"essential": []
 },
 {
 "wk": "W37",
 "block": "E",
-"standard": [
-{
-"slug": "k-before-and-after",
-"name": "Before and after",
-"ccss": [
-"1.MD.B.3"
-],
-"review": false
-},
-{
-"slug": "k-days-of-the-week",
-"name": "Days of the week",
-"ccss": [],
-"review": false
-},
-{
-"slug": "k-represent-objects",
-"name": "Represent objects",
-"ccss": [
-"K.CC.A.3",
-"K.CC.B.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-days-of-the-week",
-"name": "Days of the week",
-"ccss": [],
-"review": false
-},
-{
-"slug": "k-before-and-after",
-"name": "Before and after",
-"ccss": [
-"1.MD.B.3"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "k-before-and-after",
-"name": "Before and after",
-"ccss": [
-"1.MD.B.3"
-],
-"review": false
-},
-{
-"slug": "k-compare-groups-by-matching",
-"name": "Compare groups by matching",
-"ccss": [
-"K.CC.C.6"
-],
-"review": true
-}
-]
+"standard": [],
+"priority": [],
+"essential": []
 },
 {
 "wk": "W38",
 "block": "E",
-"standard": [
-{
-"slug": "k-months-of-the-year",
-"name": "Months of the year",
-"ccss": [],
-"review": false
-},
-{
-"slug": "k-measure-capacity",
-"name": "Measure capacity",
-"ccss": [
-"K.MD.A.1",
-"K.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "k-compare-capacity",
-"name": "Compare capacity",
-"ccss": [
-"K.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "k-1-more",
-"name": "1 more",
-"ccss": [
-"K.CC.B.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "k-months-of-the-year",
-"name": "Months of the year",
-"ccss": [],
-"review": false
-},
-{
-"slug": "k-measure-capacity",
-"name": "Measure capacity",
-"ccss": [
-"K.MD.A.1",
-"K.MD.A.2"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-days-of-the-week",
-"name": "Days of the week",
-"ccss": [],
-"review": false
-},
-{
-"slug": "k-subtraction-find-a-part",
-"name": "Subtraction - find a part",
-"ccss": [
-"K.OA.A.1"
-],
-"review": true
-}
-]
+"standard": [],
+"priority": [],
+"essential": []
 },
 {
 "wk": "W39",
@@ -6029,20 +5721,20 @@
 "name": "Measurement & Data",
 "domain": "MD",
 "from": "W15",
-"to": "W19"
+"to": "W23"
 },
 {
 "id": "1",
 "name": "Operations & Algebraic Thinking",
 "domain": "OA",
-"from": "W19",
-"to": "W25"
+"from": "W23",
+"to": "W35"
 },
 {
 "id": "E",
 "name": "Enrichment lessons",
 "domain": "E",
-"from": "W26",
+"from": "W36",
 "to": "W38"
 }
 ],
@@ -7321,15 +7013,6 @@
 "1.MD.A.2"
 ],
 "review": false
-},
-{
-"slug": "g1-measure-in-centimetres",
-"name": "Measure length with cubes",
-"ccss": [
-"1.MD.A.2",
-"2.MD.A.1"
-],
-"review": false
 }
 ],
 "priority": [
@@ -7372,87 +7055,6 @@
 "block": "4",
 "standard": [
 {
-"slug": "g1-compare-lengths-and-heights",
-"name": "Compare lengths and heights",
-"ccss": [
-"1.MD.A.1",
-"2.MD.A.4"
-],
-"review": false
-},
-{
-"slug": "g1-order-lengths-and-heights",
-"name": "Order lengths and heights",
-"ccss": [
-"1.MD.A.1",
-"2.MD.A.4"
-],
-"review": false
-},
-{
-"slug": "g1-compare-lengths-with-a-string",
-"name": "Compare lengths with a string",
-"ccss": [
-"1.MD.A.1"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Length and Height"
-},
-{
-"event": "Unit pre-assessment \u00b7 Time"
-},
-{
-"slug": "g1-o-clock-and-half-past",
-"name": "O'clock and half past",
-"ccss": [
-"1.MD.B.3"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "g1-compare-lengths-and-heights",
-"name": "Compare lengths and heights",
-"ccss": [
-"1.MD.A.1",
-"2.MD.A.4"
-],
-"review": false
-},
-{
-"slug": "g1-order-lengths-and-heights",
-"name": "Order lengths and heights",
-"ccss": [
-"1.MD.A.1",
-"2.MD.A.4"
-],
-"review": false
-},
-{
-"slug": "g1-compare-lengths-with-a-string",
-"name": "Compare lengths with a string",
-"ccss": [
-"1.MD.A.1"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Length and Height"
-},
-{
-"slug": "g1-o-clock-and-half-past",
-"name": "O'clock and half past",
-"ccss": [
-"1.MD.B.3"
-],
-"review": false
-}
-],
-"essential": [
-{
 "slug": "g1-measure-in-centimetres",
 "name": "Measure length with cubes",
 "ccss": [
@@ -7487,10 +7089,315 @@
 ],
 "review": false
 }
+],
+"priority": [
+{
+"slug": "g1-compare-lengths-and-heights",
+"name": "Compare lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.A.4"
+],
+"review": false
+},
+{
+"slug": "g1-compare-lengths-and-heights",
+"name": "Compare lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.A.4"
+],
+"review": false
+},
+{
+"slug": "g1-order-lengths-and-heights",
+"name": "Order lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.A.4"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-measure-in-centimetres",
+"name": "Measure length with cubes",
+"ccss": [
+"1.MD.A.2",
+"2.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-compare-lengths-and-heights",
+"name": "Compare lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.A.4"
+],
+"review": false
+},
+{
+"slug": "g1-compare-lengths-and-heights",
+"name": "Compare lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.A.4"
+],
+"review": false
+}
 ]
 },
 {
 "wk": "W17",
+"block": "4",
+"standard": [
+{
+"slug": "g1-measure-in-metres",
+"name": "Measure in meters",
+"ccss": [
+"1.MD.A.2",
+"2.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-four-operations-with-lengths-and-heights",
+"name": "Four operations with lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.B.5"
+],
+"review": false
+},
+{
+"slug": "g1-tell-time-to-the-hour",
+"name": "Tell time to the hour",
+"ccss": [
+"1.MD.B.3",
+"2.MD.C.7"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-compare-lengths-with-a-string",
+"name": "Compare lengths with a string",
+"ccss": [
+"1.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-compare-lengths-with-a-string",
+"name": "Compare lengths with a string",
+"ccss": [
+"1.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "k-tell-the-time-to-the-half-hour",
+"name": "Tell the time to the half hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "k-tell-the-time-to-the-half-hour",
+"name": "Tell the time to the half hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-order-lengths-and-heights",
+"name": "Order lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.A.4"
+],
+"review": false
+},
+{
+"slug": "g1-order-lengths-and-heights",
+"name": "Order lengths and heights",
+"ccss": [
+"1.MD.A.1",
+"2.MD.A.4"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W18",
+"block": "4",
+"standard": [
+{
+"slug": "g1-tell-time-to-the-hour",
+"name": "Tell time to the hour",
+"ccss": [
+"1.MD.B.3",
+"2.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "k-tell-the-time-to-the-half-hour",
+"name": "Tell the time to the half hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "k-tell-the-time-to-the-half-hour",
+"name": "Tell the time to the half hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "k-tell-the-time-to-the-hour",
+"name": "Tell the time to the hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "k-tell-the-time-to-the-hour",
+"name": "Tell the time to the hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "k-tell-the-time-to-the-hour",
+"name": "Tell the time to the hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Length and Height"
+}
+],
+"essential": [
+{
+"slug": "g1-compare-lengths-with-a-string",
+"name": "Compare lengths with a string",
+"ccss": [
+"1.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-compare-lengths-with-a-string",
+"name": "Compare lengths with a string",
+"ccss": [
+"1.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "k-tell-the-time-to-the-hour",
+"name": "Tell the time to the hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W19",
+"block": "4",
+"standard": [
+{
+"slug": "k-tell-the-time-to-the-hour",
+"name": "Tell the time to the hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Length and Height"
+},
+{
+"event": "Unit pre-assessment \u00b7 Time"
+},
+{
+"slug": "g1-o-clock-and-half-past",
+"name": "O'clock and half past",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-o-clock-and-half-past",
+"name": "O'clock and half past",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"slug": "g1-minutes-in-an-hour",
+"name": "Minutes in an hour",
+"ccss": [
+"1.MD.B.3",
+"4.MD.A.1"
+],
+"review": false
+},
+{
+"event": "Strand placement assessment \u00b7 Statistics and Data"
+},
+{
+"event": "Unit pre-assessment \u00b7 Statistics"
+}
+],
+"essential": [
+{
+"slug": "k-tell-the-time-to-the-hour",
+"name": "Tell the time to the hour",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Length and Height"
+},
+{
+"slug": "g1-o-clock-and-half-past",
+"name": "O'clock and half past",
+"ccss": [
+"1.MD.B.3"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W20",
 "block": "4",
 "standard": [
 {
@@ -7509,7 +7416,45 @@
 "4.MD.A.1"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g1-make-tally-charts",
+"name": "Make tally charts",
+"ccss": [
+"1.MD.C.4"
+],
+"review": false
 },
+{
+"slug": "g1-tables",
+"name": "Tables",
+"ccss": [
+"1.MD.C.4"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-minutes-in-an-hour",
+"name": "Minutes in an hour",
+"ccss": [
+"1.MD.B.3",
+"4.MD.A.1"
+],
+"review": false
+},
+{
+"event": "Strand placement assessment \u00b7 Statistics and Data"
+}
+]
+},
+{
+"wk": "W21",
+"block": "4",
+"standard": [
 {
 "event": "Unit post-assessment \u00b7 Time"
 },
@@ -7518,21 +7463,55 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Statistics"
+},
+{
+"slug": "g1-make-tally-charts",
+"name": "Make tally charts",
+"ccss": [
+"1.MD.C.4"
+],
+"review": false
 }
 ],
 "priority": [
 {
-"slug": "g1-minutes-in-an-hour",
-"name": "Minutes in an hour",
+"slug": "g1-block-diagrams",
+"name": "Block diagrams",
 "ccss": [
-"1.MD.B.3",
-"4.MD.A.1"
+"1.MD.C.4",
+"2.MD.D.10"
 ],
 "review": false
 },
 {
-"event": "Strand placement assessment \u00b7 Statistics and Data"
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
 },
+{
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+}
+],
+"essential": [
 {
 "event": "Unit pre-assessment \u00b7 Statistics"
 },
@@ -7543,50 +7522,6 @@
 "1.MD.C.4"
 ],
 "review": false
-}
-],
-"essential": [
-{
-"event": "Unit post-assessment \u00b7 Length and Height"
-},
-{
-"slug": "g1-o-clock-and-half-past",
-"name": "O'clock and half past",
-"ccss": [
-"1.MD.B.3"
-],
-"review": false
-},
-{
-"slug": "g1-minutes-in-an-hour",
-"name": "Minutes in an hour",
-"ccss": [
-"1.MD.B.3",
-"4.MD.A.1"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W18",
-"block": "4",
-"standard": [
-{
-"slug": "g1-make-tally-charts",
-"name": "Make tally charts",
-"ccss": [
-"1.MD.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-tables",
-"name": "Tables",
-"ccss": [
-"1.MD.C.4"
-],
-"review": false
 },
 {
 "slug": "g1-block-diagrams",
@@ -7594,355 +7529,6 @@
 "ccss": [
 "1.MD.C.4",
 "2.MD.D.10"
-],
-"review": false
-},
-{
-"slug": "g1-draw-pictograms-1-1",
-"name": "Draw picture graphs (1-1)",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-},
-{
-"slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret picture graphs (1-1)",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "g1-tables",
-"name": "Tables",
-"ccss": [
-"1.MD.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-block-diagrams",
-"name": "Block diagrams",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-},
-{
-"slug": "g1-draw-pictograms-1-1",
-"name": "Draw picture graphs (1-1)",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-},
-{
-"slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret picture graphs (1-1)",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-}
-],
-"essential": [
-{
-"event": "Strand placement assessment \u00b7 Statistics and Data"
-},
-{
-"event": "Unit pre-assessment \u00b7 Statistics"
-},
-{
-"slug": "g1-make-tally-charts",
-"name": "Make tally charts",
-"ccss": [
-"1.MD.C.4"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W19",
-"block": "4",
-"standard": [
-{
-"event": "Unit post-assessment \u00b7 Statistics"
-},
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-},
-{
-"event": "Strand placement assessment \u00b7 Addition and Subtraction"
-},
-{
-"slug": "g1-bonds-to-10",
-"name": "Bonds to 10",
-"ccss": [
-"1.OA.C.6",
-"K.OA.A.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"event": "Unit post-assessment \u00b7 Statistics"
-},
-{
-"event": "Strand placement assessment \u00b7 Addition and Subtraction"
-},
-{
-"slug": "g1-bonds-to-10",
-"name": "Bonds to 10",
-"ccss": [
-"1.OA.C.6",
-"K.OA.A.4"
-],
-"review": true
-},
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-}
-],
-"essential": [
-{
-"slug": "g1-block-diagrams",
-"name": "Block diagrams",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-},
-{
-"slug": "g1-draw-pictograms-1-1",
-"name": "Draw picture graphs (1-1)",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-},
-{
-"slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret picture graphs (1-1)",
-"ccss": [
-"1.MD.C.4",
-"2.MD.D.10"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Measurement & Data"
-}
-]
-},
-{
-"wk": "W20",
-"block": "1",
-"standard": [
-{
-"slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
-"name": "Fact families - addition and subtraction bonds within 20",
-"ccss": [
-"1.OA.B.3",
-"1.OA.B.4",
-"1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "g1-related-facts",
-"name": "Related facts",
-"ccss": [
-"1.OA.B.3",
-"1.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-and-subtract-1s",
-"name": "Add and subtract 1s",
-"ccss": [
-"1.OA.C.5",
-"1.OA.C.6"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
-"name": "Fact families - addition and subtraction bonds within 20",
-"ccss": [
-"1.OA.B.3",
-"1.OA.B.4",
-"1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "g1-related-facts",
-"name": "Related facts",
-"ccss": [
-"1.OA.B.3",
-"1.OA.B.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-and-subtract-1s",
-"name": "Add and subtract 1s",
-"ccss": [
-"1.OA.C.5",
-"1.OA.C.6"
-],
-"review": false
-}
-],
-"essential": [
-{
-"event": "Strand placement assessment \u00b7 Addition and Subtraction"
-},
-{
-"slug": "g1-bonds-to-10",
-"name": "Bonds to 10",
-"ccss": [
-"1.OA.C.6",
-"K.OA.A.4"
-],
-"review": true
-},
-{
-"slug": "g1-add-three-1-digit-numbers",
-"name": "Add three 1-digit numbers",
-"ccss": [
-"1.OA.A.2"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W21",
-"block": "1",
-"standard": [
-{
-"slug": "k-add-by-counting-on-within-20",
-"name": "Add by counting on within 10",
-"ccss": [
-"K.OA.A.1",
-"1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "k-subtraction-counting-back",
-"name": "Subtraction - counting back",
-"ccss": [
-"K.OA.A.1",
-"1.OA.C.5"
-],
-"review": false
-},
-{
-"slug": "g1-add-by-making-10",
-"name": "Add by making 10",
-"ccss": [
-"1.OA.B.3",
-"1.OA.C.6"
-],
-"review": true
-},
-{
-"slug": "g1-add-three-1-digit-numbers",
-"name": "Add three 1-digit numbers",
-"ccss": [
-"1.OA.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-subtract-across-10",
-"name": "Subtract across 10",
-"ccss": [
-"1.OA.C.6"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "k-add-by-counting-on-within-20",
-"name": "Add by counting on within 10",
-"ccss": [
-"K.OA.A.1",
-"1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "k-subtraction-counting-back",
-"name": "Subtraction - counting back",
-"ccss": [
-"K.OA.A.1",
-"1.OA.C.5"
-],
-"review": false
-},
-{
-"slug": "g1-add-by-making-10",
-"name": "Add by making 10",
-"ccss": [
-"1.OA.B.3",
-"1.OA.C.6"
-],
-"review": true
-},
-{
-"slug": "g1-add-three-1-digit-numbers",
-"name": "Add three 1-digit numbers",
-"ccss": [
-"1.OA.A.2"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
-"name": "Fact families - addition and subtraction bonds within 20",
-"ccss": [
-"1.OA.B.3",
-"1.OA.B.4",
-"1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "g1-add-and-subtract-1s",
-"name": "Add and subtract 1s",
-"ccss": [
-"1.OA.C.5",
-"1.OA.C.6"
-],
-"review": false
-},
-{
-"slug": "k-add-by-counting-on-within-20",
-"name": "Add by counting on within 10",
-"ccss": [
-"K.OA.A.1",
-"1.OA.C.6"
 ],
 "review": false
 }
@@ -7950,45 +7536,454 @@
 },
 {
 "wk": "W22",
+"block": "4",
+"standard": [
+{
+"slug": "g1-tables",
+"name": "Tables",
+"ccss": [
+"1.MD.C.4"
+],
+"review": false
+},
+{
+"slug": "g1-block-diagrams",
+"name": "Block diagrams",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Statistics"
+}
+],
+"essential": [
+{
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W23",
+"block": "4",
+"standard": [
+{
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Statistics"
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"slug": "g1-bonds-to-10",
+"name": "Bonds to 10",
+"ccss": [
+"1.OA.C.6",
+"K.OA.A.4"
+],
+"review": true
+}
+],
+"priority": [
+{
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"slug": "g1-bonds-to-10",
+"name": "Bonds to 10",
+"ccss": [
+"1.OA.C.6",
+"K.OA.A.4"
+],
+"review": true
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+"name": "Fact families - addition and subtraction bonds within 20",
+"ccss": [
+"1.OA.B.3",
+"1.OA.B.4",
+"1.OA.C.6"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
+"ccss": [
+"1.MD.C.4",
+"2.MD.D.10"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"event": "Strand placement assessment \u00b7 Addition and Subtraction"
+},
+{
+"slug": "g1-bonds-to-10",
+"name": "Bonds to 10",
+"ccss": [
+"1.OA.C.6",
+"K.OA.A.4"
+],
+"review": true
+}
+]
+},
+{
+"wk": "W24",
+"block": "1",
+"standard": [],
+"priority": [
+{
+"slug": "g1-related-facts",
+"name": "Related facts",
+"ccss": [
+"1.OA.B.3",
+"1.OA.B.4"
+],
+"review": false
+}
+],
+"essential": []
+},
+{
+"wk": "W25",
 "block": "1",
 "standard": [
 {
-"slug": "g1-find-the-missing-number-within-20",
-"name": "Find the missing number within 20",
+"slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+"name": "Fact families - addition and subtraction bonds within 20",
 "ccss": [
-"1.OA.D.8"
+"1.OA.B.3",
+"1.OA.B.4",
+"1.OA.C.6"
 ],
 "review": false
 },
 {
-"slug": "g1-compare-number-sentences",
-"name": "Compare number sentences",
+"slug": "g1-related-facts",
+"name": "Related facts",
 "ccss": [
-"1.OA.D.7"
+"1.OA.B.3",
+"1.OA.B.4"
 ],
 "review": false
 },
 {
-"slug": "g1-missing-number-problems",
-"name": "Missing number problems",
+"slug": "g1-add-and-subtract-1s",
+"name": "Add and subtract 1s",
 "ccss": [
-"1.OA.D.8"
+"1.OA.C.5",
+"1.OA.C.6"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-add-and-subtract-1s",
+"name": "Add and subtract 1s",
+"ccss": [
+"1.OA.C.5",
+"1.OA.C.6"
 ],
 "review": false
 },
 {
-"slug": "g1-word-problems-join-and-take-away",
-"name": "Word problems: join and take away",
+"slug": "k-add-by-counting-on-within-20",
+"name": "Add by counting on within 10",
 "ccss": [
-"1.OA.A.1"
+"K.OA.A.1",
+"1.OA.C.6"
 ],
 "review": false
 },
 {
-"slug": "g1-word-problems-put-together-and-take-apart",
-"name": "Word problems: put together and take apart",
+"slug": "k-doubles",
+"name": "Doubles",
 "ccss": [
-"1.OA.A.1"
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-add-three-1-digit-numbers",
+"name": "Add three 1-digit numbers",
+"ccss": [
+"1.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g1-add-three-1-digit-numbers",
+"name": "Add three 1-digit numbers",
+"ccss": [
+"1.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-counting-back",
+"name": "Subtraction - counting back",
+"ccss": [
+"K.OA.A.2",
+"K.OA.A.1"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W26",
+"block": "1",
+"standard": [
+{
+"slug": "k-add-by-counting-on-within-20",
+"name": "Add by counting on within 10",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-doubles",
+"name": "Doubles",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-near-doubles",
+"name": "Near doubles",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-find-and-make-number-bonds-to-20",
+"name": "Find and make number bonds to 20",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "k-find-and-make-number-bonds-to-20",
+"name": "Find and make number bonds to 20",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-counting-back",
+"name": "Subtraction - counting back",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.5"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-finding-the-difference",
+"name": "Subtraction - finding the difference",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.5"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "k-subtraction-counting-back",
+"name": "Subtraction - counting back",
+"ccss": [
+"K.OA.A.2",
+"K.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+"name": "Fact families - addition and subtraction bonds within 20",
+"ccss": [
+"1.OA.B.3",
+"1.OA.B.4",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+"name": "Fact families - addition and subtraction bonds within 20",
+"ccss": [
+"1.OA.B.3",
+"1.OA.B.4",
+"1.OA.C.6"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W27",
+"block": "1",
+"standard": [
+{
+"slug": "k-subtraction-counting-back",
+"name": "Subtraction - counting back",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.5"
+],
+"review": false
+},
+{
+"slug": "k-subtraction-finding-the-difference",
+"name": "Subtraction - finding the difference",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.5"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-add-by-making-10",
+"name": "Add by making 10",
+"ccss": [
+"1.OA.B.3",
+"1.OA.C.6"
+],
+"review": true
+},
+{
+"slug": "g1-add-three-1-digit-numbers",
+"name": "Add three 1-digit numbers",
+"ccss": [
+"1.OA.A.2"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-add-and-subtract-1s",
+"name": "Add and subtract 1s",
+"ccss": [
+"1.OA.C.5",
+"1.OA.C.6"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W28",
+"block": "1",
+"standard": [
+{
+"slug": "g1-add-by-making-10",
+"name": "Add by making 10",
+"ccss": [
+"1.OA.B.3",
+"1.OA.C.6"
+],
+"review": true
+},
+{
+"slug": "g1-add-three-1-digit-numbers",
+"name": "Add three 1-digit numbers",
+"ccss": [
+"1.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g1-subtract-across-10",
+"name": "Subtract across 10",
+"ccss": [
+"1.OA.C.6"
 ],
 "review": false
 }
@@ -8003,24 +7998,124 @@
 "review": false
 },
 {
+"slug": "g1-subtract-across-10",
+"name": "Subtract across 10",
+"ccss": [
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "g1-subtract-from-a-10",
+"name": "Subtract from a 10",
+"ccss": [
+"1.OA.C.6",
+"2.NBT.B.5"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-add-and-subtract-1s",
+"name": "Add and subtract 1s",
+"ccss": [
+"1.OA.C.5",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-add-by-counting-on-within-20",
+"name": "Add by counting on within 10",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-add-by-counting-on-within-20",
+"name": "Add by counting on within 10",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "k-find-and-make-number-bonds-to-20",
+"name": "Find and make number bonds to 20",
+"ccss": [
+"K.OA.A.1",
+"1.OA.C.6"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W29",
+"block": "1",
+"standard": [
+{
+"slug": "g1-subtract-across-10",
+"name": "Subtract across 10",
+"ccss": [
+"1.OA.C.6"
+],
+"review": false
+},
+{
+"slug": "g1-subtract-from-a-10",
+"name": "Subtract from a 10",
+"ccss": [
+"1.OA.C.6",
+"2.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+"name": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+"ccss": [
+"1.OA.C.6",
+"2.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+"name": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+"ccss": [
+"1.OA.C.6",
+"2.NBT.B.5"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+"name": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+"ccss": [
+"1.OA.C.6",
+"2.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+"name": "Subtract a 1-digit number from a 2-digit number (across a 10)",
+"ccss": [
+"1.OA.C.6",
+"2.NBT.B.5"
+],
+"review": false
+},
+{
 "slug": "g1-find-the-missing-number-within-20",
 "name": "Find the missing number within 20",
-"ccss": [
-"1.OA.D.8"
-],
-"review": false
-},
-{
-"slug": "g1-compare-number-sentences",
-"name": "Compare number sentences",
-"ccss": [
-"1.OA.D.7"
-],
-"review": false
-},
-{
-"slug": "g1-missing-number-problems",
-"name": "Missing number problems",
 "ccss": [
 "1.OA.D.8"
 ],
@@ -8046,6 +8141,38 @@
 "review": false
 },
 {
+"slug": "g1-subtract-across-10",
+"name": "Subtract across 10",
+"ccss": [
+"1.OA.C.6"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W30",
+"block": "1",
+"standard": [
+{
+"slug": "g1-find-the-missing-number-within-20",
+"name": "Find the missing number within 20",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
+},
+{
+"slug": "g1-find-the-missing-number-within-20",
+"name": "Find the missing number within 20",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
+}
+],
+"priority": [
+{
 "slug": "g1-find-the-missing-number-within-20",
 "name": "Find the missing number within 20",
 "ccss": [
@@ -8061,42 +8188,120 @@
 ],
 "review": false
 }
+],
+"essential": [
+{
+"slug": "g1-find-the-missing-number-within-20",
+"name": "Find the missing number within 20",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
+}
 ]
 },
 {
-"wk": "W23",
+"wk": "W31",
 "block": "1",
 "standard": [
 {
-"slug": "g1-word-problems-how-many-more-how-many-fewer",
-"name": "Word problems: how many more, how many fewer",
+"slug": "g1-compare-number-sentences",
+"name": "Compare number sentences",
 "ccss": [
-"1.OA.A.1"
+"1.OA.D.7"
 ],
 "review": false
 },
 {
-"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-"name": "Solve one-step word problems within 20 using bar models",
+"slug": "g1-missing-number-problems",
+"name": "Missing number problems",
 "ccss": [
-"1.OA.A.1"
+"1.OA.D.8"
 ],
 "review": false
 },
 {
-"event": "Unit post-assessment \u00b7 Addition and Subtraction"
+"slug": "g1-missing-number-problems",
+"name": "Missing number problems",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
 },
 {
-"slug": "g1-add-and-subtract-1s",
-"name": "Add and subtract 1s",
+"slug": "g1-word-problems-join-and-take-away",
+"name": "Word problems: join and take away",
 "ccss": [
-"1.OA.C.5",
-"1.OA.C.6"
+"1.OA.A.1"
 ],
-"review": true
+"review": false
 }
 ],
 "priority": [
+{
+"slug": "g1-compare-number-sentences",
+"name": "Compare number sentences",
+"ccss": [
+"1.OA.D.7"
+],
+"review": false
+},
+{
+"slug": "g1-missing-number-problems",
+"name": "Missing number problems",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
+},
+{
+"slug": "g1-missing-number-problems",
+"name": "Missing number problems",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-find-the-missing-number-within-20",
+"name": "Find the missing number within 20",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
+},
+{
+"slug": "g1-compare-number-sentences",
+"name": "Compare number sentences",
+"ccss": [
+"1.OA.D.7"
+],
+"review": false
+},
+{
+"slug": "g1-compare-number-sentences",
+"name": "Compare number sentences",
+"ccss": [
+"1.OA.D.7"
+],
+"review": false
+},
+{
+"slug": "g1-missing-number-problems",
+"name": "Missing number problems",
+"ccss": [
+"1.OA.D.8"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W32",
+"block": "1",
+"standard": [
 {
 "slug": "g1-word-problems-join-and-take-away",
 "name": "Word problems: join and take away",
@@ -8114,16 +8319,42 @@
 "review": false
 },
 {
-"slug": "g1-word-problems-how-many-more-how-many-fewer",
-"name": "Word problems: how many more, how many fewer",
+"slug": "g1-word-problems-put-together-and-take-apart",
+"name": "Word problems: put together and take apart",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-word-problems-join-and-take-away",
+"name": "Word problems: join and take away",
 "ccss": [
 "1.OA.A.1"
 ],
 "review": false
 },
 {
-"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
-"name": "Solve one-step word problems within 20 using bar models",
+"slug": "g1-word-problems-join-and-take-away",
+"name": "Word problems: join and take away",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-word-problems-put-together-and-take-apart",
+"name": "Word problems: put together and take apart",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-word-problems-put-together-and-take-apart",
+"name": "Word problems: put together and take apart",
 "ccss": [
 "1.OA.A.1"
 ],
@@ -8148,6 +8379,88 @@
 "review": false
 },
 {
+"slug": "g1-word-problems-join-and-take-away",
+"name": "Word problems: join and take away",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W33",
+"block": "1",
+"standard": [
+{
+"slug": "g1-word-problems-how-many-more-how-many-fewer",
+"name": "Word problems: how many more, how many fewer",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-word-problems-how-many-more-how-many-fewer",
+"name": "Word problems: how many more, how many fewer",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"name": "Solve one-step word problems within 20 using bar models",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"name": "Solve one-step word problems within 20 using bar models",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-word-problems-how-many-more-how-many-fewer",
+"name": "Word problems: how many more, how many fewer",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-word-problems-how-many-more-how-many-fewer",
+"name": "Word problems: how many more, how many fewer",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"name": "Solve one-step word problems within 20 using bar models",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-word-problems-put-together-and-take-apart",
+"name": "Word problems: put together and take apart",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
 "slug": "g1-word-problems-put-together-and-take-apart",
 "name": "Word problems: put together and take apart",
 "ccss": [
@@ -8166,25 +8479,87 @@
 ]
 },
 {
-"wk": "W24",
+"wk": "W34",
 "block": "1",
 "standard": [
 {
-"slug": "g1-bonds-to-10",
-"name": "Bonds to 10",
+"slug": "g1-mixed-addition-and-subtraction",
+"name": "Mixed addition and subtraction",
 "ccss": [
-"1.OA.C.6",
-"K.OA.A.4"
+"1.NBT.C.4",
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-doubling-and-halving",
+"name": "Doubling and halving",
+"ccss": [
+"2.OA.C.3",
+"3.OA.A.1",
+"3.OA.A.2"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Addition and Subtraction"
+},
+{
+"slug": "g1-add-and-subtract-1s",
+"name": "Add and subtract 1s",
+"ccss": [
+"1.OA.C.5",
+"1.OA.C.6"
 ],
 "review": true
 }
 ],
 "priority": [
 {
-"event": "Unit post-assessment \u00b7 Addition and Subtraction"
+"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"name": "Solve one-step word problems within 20 using bar models",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-mixed-addition-and-subtraction",
+"name": "Mixed addition and subtraction",
+"ccss": [
+"1.NBT.C.4",
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-doubling-and-halving",
+"name": "Doubling and halving",
+"ccss": [
+"2.OA.C.3",
+"3.OA.A.1",
+"3.OA.A.2"
+],
+"review": false
 }
 ],
 "essential": [
+{
+"slug": "g1-word-problems-how-many-more-how-many-fewer",
+"name": "Word problems: how many more, how many fewer",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+"name": "Solve one-step word problems within 20 using bar models",
+"ccss": [
+"1.OA.A.1"
+],
+"review": false
+},
 {
 "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
 "name": "Solve one-step word problems within 20 using bar models",
@@ -8196,11 +8571,17 @@
 ]
 },
 {
-"wk": "W25",
+"wk": "W35",
 "block": "1",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
+"slug": "g1-bonds-to-10",
+"name": "Bonds to 10",
+"ccss": [
+"1.OA.C.6",
+"K.OA.A.4"
+],
+"review": true
 },
 {
 "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
@@ -8218,7 +8599,7 @@
 ],
 "priority": [
 {
-"event": "MAP Growth window (spring)"
+"event": "Unit post-assessment \u00b7 Addition and Subtraction"
 },
 {
 "slug": "g1-bonds-to-10",
@@ -8235,7 +8616,14 @@
 ],
 "essential": [
 {
-"event": "MAP Growth window (spring)"
+"slug": "g1-doubling-and-halving",
+"name": "Doubling and halving",
+"ccss": [
+"2.OA.C.3",
+"3.OA.A.1",
+"3.OA.A.2"
+],
+"review": false
 },
 {
 "event": "Unit post-assessment \u00b7 Addition and Subtraction"
@@ -8246,627 +8634,7 @@
 ]
 },
 {
-"wk": "W26",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.C.6",
-"1.G.A.1",
-"1.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.G.A.3",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"1.NBT.B.3",
-"1.OA.B.4",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.C.6",
-"1.G.A.1",
-"1.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.G.A.3",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"1.NBT.B.3",
-"1.OA.B.4",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g1-o-clock-and-half-past",
-"name": "O'clock and half past",
-"ccss": [
-"1.MD.B.3"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W27",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.C.6",
-"1.G.A.3",
-"1.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.C.6",
-"1.G.A.3",
-"1.MD.A.2"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W28",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.C.6",
-"1.G.A.3",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-7",
-"name": "Mixed review 7",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.2",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-8",
-"name": "Mixed review 8",
-"ccss": [
-"1.NBT.B.3",
-"1.NBT.C.4",
-"1.G.A.3",
-"1.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.G.A.1",
-"1.MD.A.2"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.C.6",
-"1.G.A.3",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-7",
-"name": "Mixed review 7",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.2",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.G.A.1",
-"1.MD.A.2"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W29",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-10",
-"name": "Mixed review 10",
-"ccss": [
-"1.NBT.B.2",
-"1.NBT.C.4",
-"1.G.A.3",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-11",
-"name": "Mixed review 11",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.D.8",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-12",
-"name": "Mixed review 12",
-"ccss": [
-"1.NBT.B.2",
-"1.NBT.C.4",
-"1.G.A.2",
-"1.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-13",
-"name": "Mixed review 13",
-"ccss": [
-"1.NBT.B.3",
-"1.OA.A.1",
-"1.G.A.3",
-"1.MD.A.1"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-10",
-"name": "Mixed review 10",
-"ccss": [
-"1.NBT.B.2",
-"1.NBT.C.4",
-"1.G.A.3",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-11",
-"name": "Mixed review 11",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.D.8",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-12",
-"name": "Mixed review 12",
-"ccss": [
-"1.NBT.B.2",
-"1.NBT.C.4",
-"1.G.A.2",
-"1.MD.B.3"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W30",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-14",
-"name": "Mixed review 14",
-"ccss": [
-"1.NBT.A.1",
-"1.NBT.C.5",
-"1.G.A.3",
-"1.OA.C.5"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-15",
-"name": "Mixed review 15",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.C.5",
-"1.G.A.1",
-"1.NBT.C.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-14",
-"name": "Mixed review 14",
-"ccss": [
-"1.NBT.A.1",
-"1.NBT.C.5",
-"1.G.A.3",
-"1.OA.C.5"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W31",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-16",
-"name": "Mixed review 16",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.D.7",
-"1.G.A.3",
-"1.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-17",
-"name": "Mixed review 17",
-"ccss": [
-"1.NBT.B.2",
-"1.NBT.C.4",
-"1.G.A.3",
-"1.NBT.C.6"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-18",
-"name": "Mixed review 18",
-"ccss": [
-"1.NBT.B.3",
-"1.OA.D.8",
-"1.G.A.1",
-"1.OA.C.6"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-19",
-"name": "Mixed review 19",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.C.6",
-"1.G.A.1",
-"1.OA.D.8"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-19",
-"name": "Mixed review 19",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.C.6",
-"1.G.A.1",
-"1.OA.D.8"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W32",
-"block": "E",
-"standard": [
-{
-"slug": "g1-doubling-and-halving",
-"name": "Doubling and halving",
-"ccss": [
-"2.OA.C.3",
-"3.OA.A.1",
-"3.OA.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-order-objects-and-numbers",
-"name": "Order objects and numbers",
-"ccss": [
-"1.NBT.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-10-more-10-less",
-"name": "10 more, 10 less",
-"ccss": [
-"1.NBT.C.5"
-],
-"review": true
-},
-{
-"slug": "g1-find-a-half",
-"name": "Find a half",
-"ccss": [
-"1.G.A.3"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-flexibly-partition-numbers-to-100",
-"name": "Break apart numbers to 100 in different ways",
-"ccss": [
-"1.NBT.B.2"
-],
-"review": true
-},
-{
-"slug": "g1-compare-numbers",
-"name": "Compare numbers",
-"ccss": [
-"1.NBT.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-count-in-3s",
-"name": "Count in 3s",
-"ccss": [
-"1.NBT.A.1"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "g1-doubling-and-halving",
-"name": "Doubling and halving",
-"ccss": [
-"2.OA.C.3",
-"3.OA.A.1",
-"3.OA.A.2"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W33",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-20",
-"name": "Mixed review 20",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.C.6",
-"1.G.A.1",
-"1.G.A.3"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-21",
-"name": "Mixed review 21",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.OA.C.6",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-22",
-"name": "Mixed review 22",
-"ccss": [
-"1.NBT.B.3",
-"1.OA.C.6",
-"1.G.A.1",
-"1.MD.A.2"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-doubling-and-halving",
-"name": "Doubling and halving",
-"ccss": [
-"2.OA.C.3",
-"3.OA.A.1",
-"3.OA.A.2"
-],
-"review": false
-},
-{
-"slug": "g1-mixed-review-20",
-"name": "Mixed review 20",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.C.6",
-"1.G.A.1",
-"1.G.A.3"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W34",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-23",
-"name": "Mixed review 23",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.A.2",
-"1.G.A.3",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-24",
-"name": "Mixed review 24",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.NBT.C.4",
-"1.MD.C.4"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-22",
-"name": "Mixed review 22",
-"ccss": [
-"1.NBT.B.3",
-"1.OA.C.6",
-"1.G.A.1",
-"1.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-23",
-"name": "Mixed review 23",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.A.2",
-"1.G.A.3",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-24",
-"name": "Mixed review 24",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.NBT.C.4",
-"1.MD.C.4"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W35",
+"wk": "W36",
 "block": "E",
 "standard": [
 {
@@ -8874,24 +8642,34 @@
 "name": "Temperature",
 "ccss": [],
 "review": false
+},
+{
+"slug": "k-count-from-50-to-100",
+"name": "Count from 50 to 100",
+"ccss": [
+"K.CC.A.1",
+"1.NBT.A.1"
+],
+"review": false
+},
+{
+"slug": "k-compare-numbers-with-the-same-number-of-tens",
+"name": "Compare numbers with the same number of tens",
+"ccss": [
+"1.NBT.B.2",
+"1.NBT.B.3"
+],
+"review": false
 }
 ],
 "priority": [
 {
-"slug": "g1-find-a-half",
-"name": "Find a half",
+"slug": "g1-count-in-3s",
+"name": "Count in 3s",
 "ccss": [
-"1.G.A.3"
+"1.NBT.A.1"
 ],
-"review": true
-},
-{
-"slug": "g1-find-a-quarter",
-"name": "Find a quarter",
-"ccss": [
-"1.G.A.3"
-],
-"review": true
+"review": false
 },
 {
 "slug": "g1-find-the-whole",
@@ -8900,60 +8678,7 @@
 "1.G.A.3"
 ],
 "review": false
-}
-],
-"essential": []
 },
-{
-"wk": "W36",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-25",
-"name": "Mixed review 25",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.D.8",
-"1.G.A.1",
-"1.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-26",
-"name": "Mixed review 26",
-"ccss": [
-"1.NBT.A.1",
-"1.NBT.C.4",
-"1.G.A.3",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-27",
-"name": "Mixed review 27",
-"ccss": [
-"1.NBT.B.3",
-"1.OA.A.1",
-"1.NBT.C.4",
-"1.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-28",
-"name": "Mixed review 28",
-"ccss": [
-"1.NBT.C.5",
-"1.OA.C.5",
-"1.G.A.3",
-"1.MD.A.2"
-],
-"review": true
-}
-],
-"priority": [
 {
 "slug": "g1-recognise-three-quarters",
 "name": "Recognize three quarters",
@@ -8961,143 +8686,46 @@
 "1.G.A.3"
 ],
 "review": false
-},
-{
-"slug": "g1-mixed-review-25",
-"name": "Mixed review 25",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.D.8",
-"1.G.A.1",
-"1.MD.B.3"
-],
-"review": true
 }
 ],
-"essential": []
+"essential": [
+{
+"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+"name": "Add two 2-digit numbers (not across a 10)",
+"ccss": [
+"1.NBT.C.4"
+],
+"review": false
+}
+]
 },
 {
 "wk": "W37",
 "block": "E",
 "standard": [
 {
-"slug": "g1-mixed-review-29",
-"name": "Mixed review 29",
+"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+"name": "Add two 2-digit numbers (not across a 10)",
 "ccss": [
-"1.NBT.B.2",
-"1.OA.D.7",
-"1.MD.C.4",
-"1.G.A.1"
+"1.NBT.C.4"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g1-mixed-review-30",
-"name": "Mixed review 30",
+"slug": "g1-add-two-2-digit-numbers-across-a-10",
+"name": "Add two 2-digit numbers (across a 10)",
 "ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.NBT.C.4",
+"1.NBT.C.4"
+],
+"review": false
+},
+{
+"slug": "k-find-a-half-of-an-object-or-a-shape",
+"name": "Find a half of an object or a shape",
+"ccss": [
 "1.G.A.3"
 ],
-"review": true
-},
-{
-"slug": "g1-mixed-review-31",
-"name": "Mixed review 31",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.C.6",
-"1.G.A.2",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-32",
-"name": "Mixed review 32",
-"ccss": [
-"1.NBT.A.1",
-"1.NBT.C.4",
-"1.G.A.3",
-"1.MD.B.3"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g1-mixed-review-29",
-"name": "Mixed review 29",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.D.7",
-"1.MD.C.4",
-"1.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-30",
-"name": "Mixed review 30",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.A.1",
-"1.NBT.C.4",
-"1.G.A.3"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W38",
-"block": "E",
-"standard": [
-{
-"slug": "g1-mixed-review-33",
-"name": "Mixed review 33",
-"ccss": [
-"1.NBT.B.2",
-"1.OA.D.7",
-"1.G.A.1",
-"1.MD.C.4"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-34",
-"name": "Mixed review 34",
-"ccss": [
-"1.NBT.B.3",
-"1.NBT.C.4",
-"1.G.A.3",
-"1.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-35",
-"name": "Mixed review 35",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.C.5",
-"1.G.A.1",
-"1.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g1-mixed-review-36",
-"name": "Mixed review 36",
-"ccss": [
-"1.NBT.A.1",
-"1.OA.C.6",
-"1.G.A.3",
-"1.G.A.1"
-],
-"review": true
+"review": false
 }
 ],
 "priority": [
@@ -9108,16 +8736,86 @@
 "1.NBT.B.3"
 ],
 "review": false
+},
+{
+"slug": "k-compare-numbers-with-the-same-number-of-tens",
+"name": "Compare numbers with the same number of tens",
+"ccss": [
+"1.NBT.B.2",
+"1.NBT.B.3"
+],
+"review": false
+},
+{
+"slug": "g1-add-two-2-digit-numbers-not-across-a-10",
+"name": "Add two 2-digit numbers (not across a 10)",
+"ccss": [
+"1.NBT.C.4"
+],
+"review": false
 }
 ],
 "essential": [
 {
-"slug": "g1-make-tally-charts",
-"name": "Make tally charts",
+"slug": "g1-add-two-2-digit-numbers-across-a-10",
+"name": "Add two 2-digit numbers (across a 10)",
 "ccss": [
-"1.MD.C.4"
+"1.NBT.C.4"
 ],
-"review": true
+"review": false
+}
+]
+},
+{
+"wk": "W38",
+"block": "E",
+"standard": [
+{
+"slug": "k-find-a-quarter-of-an-object-or-a-shape",
+"name": "Find a quarter of an object or a shape",
+"ccss": [
+"1.G.A.3"
+],
+"review": false
+},
+{
+"slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+"name": "Recognize the equivalence of a half and two quarters",
+"ccss": [
+"1.G.A.3",
+"3.NF.A.3.B"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-add-two-2-digit-numbers-across-a-10",
+"name": "Add two 2-digit numbers (across a 10)",
+"ccss": [
+"1.NBT.C.4"
+],
+"review": false
+},
+{
+"slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+"name": "Recognize the equivalence of a half and two quarters",
+"ccss": [
+"1.G.A.3",
+"3.NF.A.3.B"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+"name": "Recognize the equivalence of a half and two quarters",
+"ccss": [
+"1.G.A.3",
+"3.NF.A.3.B"
+],
+"review": false
 }
 ]
 },
@@ -9144,27 +8842,27 @@
 "name": "Measurement & Data",
 "domain": "MD",
 "from": "W10",
-"to": "W23"
+"to": "W26"
 },
 {
 "id": "4",
 "name": "Geometry",
 "domain": "G",
-"from": "W23",
-"to": "W28"
+"from": "W27",
+"to": "W31"
 },
 {
 "id": "2",
 "name": "Operations & Algebraic Thinking",
 "domain": "OA",
-"from": "W28",
-"to": "W31"
+"from": "W31",
+"to": "W35"
 },
 {
 "id": "E",
 "name": "Enrichment lessons",
 "domain": "E",
-"from": "W32",
+"from": "W36",
 "to": "W38"
 }
 ],
@@ -10618,17 +10316,17 @@
 "2.MD.D.9"
 ],
 "review": false
-},
-{
-"slug": "g2-record-the-measurement-data-in-a-table",
-"name": "Record the measurement data in a table",
-"ccss": [
-"2.MD.D.9"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"slug": "g2-solve-longer-by-problems-using-bar-models",
+"name": "Solve 'longer by' problems using bar models",
+"ccss": [
+"2.MD.B.5"
+],
+"review": false
+},
 {
 "slug": "g2-solve-longer-by-problems-using-bar-models",
 "name": "Solve 'longer by' problems using bar models",
@@ -10647,6 +10345,14 @@
 }
 ],
 "essential": [
+{
+"slug": "g2-show-measurement-data-on-a-line-plot",
+"name": "Show measurement data on a line plot",
+"ccss": [
+"2.MD.D.9"
+],
+"review": false
+},
 {
 "slug": "g2-show-measurement-data-on-a-line-plot",
 "name": "Show measurement data on a line plot",
@@ -10670,6 +10376,14 @@
 "block": "3",
 "standard": [
 {
+"slug": "g2-record-the-measurement-data-in-a-table",
+"name": "Record the measurement data in a table",
+"ccss": [
+"2.MD.D.9"
+],
+"review": false
+},
+{
 "slug": "g2-show-measurement-data-on-a-line-plot",
 "name": "Show measurement data on a line plot",
 "ccss": [
@@ -10692,44 +10406,9 @@
 "2.MD.B.5"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Length and Perimeter"
-},
-{
-"slug": "g2-add-lengths",
-"name": "Add lengths",
-"ccss": [
-"2.MD.B.5"
-],
-"review": true
 }
 ],
 "priority": [
-{
-"event": "Unit post-assessment \u00b7 Length and Perimeter"
-},
-{
-"event": "Unit pre-assessment \u00b7 Money"
-},
-{
-"slug": "g1-count-money-pence-us-dollars-cents",
-"name": "Count money - dirhams",
-"ccss": [
-"2.MD.C.8"
-],
-"review": false
-},
-{
-"slug": "g2-pounds-and-pence-us-dollars-cents",
-"name": "Riyals and dirhams",
-"ccss": [
-"2.MD.C.8"
-],
-"review": false
-}
-],
-"essential": [
 {
 "slug": "g2-solve-shorter-by-problems-using-bar-models",
 "name": "Solve 'shorter by' problems using bar models",
@@ -10743,6 +10422,43 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Money"
+},
+{
+"slug": "g1-count-money-pence-us-dollars-cents",
+"name": "Count money - dirhams",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g2-solve-longer-by-problems-using-bar-models",
+"name": "Solve 'longer by' problems using bar models",
+"ccss": [
+"2.MD.B.5"
+],
+"review": false
+},
+{
+"slug": "g2-solve-shorter-by-problems-using-bar-models",
+"name": "Solve 'shorter by' problems using bar models",
+"ccss": [
+"2.MD.B.5"
+],
+"review": false
+},
+{
+"slug": "g2-solve-shorter-by-problems-using-bar-models",
+"name": "Solve 'shorter by' problems using bar models",
+"ccss": [
+"2.MD.B.5"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Length and Perimeter"
 }
 ]
 },
@@ -10750,6 +10466,17 @@
 "wk": "W17",
 "block": "3",
 "standard": [
+{
+"event": "Unit post-assessment \u00b7 Length and Perimeter"
+},
+{
+"slug": "g2-add-lengths",
+"name": "Add lengths",
+"ccss": [
+"2.MD.B.5"
+],
+"review": true
+},
 {
 "slug": "g2-subtract-lengths",
 "name": "Subtract lengths",
@@ -10760,15 +10487,9 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Money"
-},
-{
-"slug": "g1-count-money-pence-us-dollars-cents",
-"name": "Count money - dirhams",
-"ccss": [
-"2.MD.C.8"
+}
 ],
-"review": false
-},
+"priority": [
 {
 "slug": "g2-pounds-and-pence-us-dollars-cents",
 "name": "Riyals and dirhams",
@@ -10784,9 +10505,7 @@
 "2.MD.C.8"
 ],
 "review": false
-}
-],
-"priority": [
+},
 {
 "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
 "name": "Convert riyals and dirhams",
@@ -10794,25 +10513,20 @@
 "2.MD.C.8"
 ],
 "review": false
-},
-{
-"slug": "g2-add-money-us-dollars-cents",
-"name": "Add money (riyals and dirhams)",
-"ccss": [
-"2.MD.C.8"
-],
-"review": false
-},
-{
-"slug": "g2-subtract-money-us-dollars-cents",
-"name": "Subtract money (riyals and dirhams)",
-"ccss": [
-"2.MD.C.8"
-],
-"review": false
 }
 ],
 "essential": [
+{
+"event": "Unit pre-assessment \u00b7 Money"
+},
+{
+"slug": "g1-count-money-pence-us-dollars-cents",
+"name": "Count money - dirhams",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
 {
 "slug": "g1-count-money-pence-us-dollars-cents",
 "name": "Count money - dirhams",
@@ -10836,53 +10550,21 @@
 "block": "3",
 "standard": [
 {
-"slug": "g2-add-money-us-dollars-cents",
-"name": "Add money (riyals and dirhams)",
+"slug": "g1-count-money-pence-us-dollars-cents",
+"name": "Count money - dirhams",
 "ccss": [
 "2.MD.C.8"
 ],
 "review": false
 },
 {
-"slug": "g2-subtract-money-us-dollars-cents",
-"name": "Subtract money (riyals and dirhams)",
+"slug": "g2-pounds-and-pence-us-dollars-cents",
+"name": "Riyals and dirhams",
 "ccss": [
 "2.MD.C.8"
 ],
 "review": false
 },
-{
-"slug": "g2-find-change-us-dollars-cents",
-"name": "Find change (riyals and dirhams)",
-"ccss": [
-"2.MD.C.8"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Money"
-},
-{
-"event": "Unit pre-assessment \u00b7 Time"
-}
-],
-"priority": [
-{
-"slug": "g2-find-change-us-dollars-cents",
-"name": "Find change (riyals and dirhams)",
-"ccss": [
-"2.MD.C.8"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Money"
-},
-{
-"event": "Unit pre-assessment \u00b7 Time"
-}
-],
-"essential": [
 {
 "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
 "name": "Convert riyals and dirhams",
@@ -10898,10 +10580,65 @@
 "2.MD.C.8"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g2-add-money-us-dollars-cents",
+"name": "Add money (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
 },
 {
 "slug": "g2-subtract-money-us-dollars-cents",
 "name": "Subtract money (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-find-change-us-dollars-cents",
+"name": "Find change (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Money"
+}
+],
+"essential": [
+{
+"slug": "g2-pounds-and-pence-us-dollars-cents",
+"name": "Riyals and dirhams",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+"name": "Convert riyals and dirhams",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+"name": "Convert riyals and dirhams",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-add-money-us-dollars-cents",
+"name": "Add money (riyals and dirhams)",
 "ccss": [
 "2.MD.C.8"
 ],
@@ -10911,6 +10648,89 @@
 },
 {
 "wk": "W19",
+"block": "3",
+"standard": [
+{
+"slug": "g2-subtract-money-us-dollars-cents",
+"name": "Subtract money (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-find-change-us-dollars-cents",
+"name": "Find change (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Money"
+},
+{
+"event": "Unit pre-assessment \u00b7 Time"
+}
+],
+"priority": [
+{
+"event": "Unit pre-assessment \u00b7 Time"
+},
+{
+"slug": "g2-tell-the-time-to-5-minutes",
+"name": "Tell the time to 5 minutes",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-tell-the-time-to-5-minutes",
+"name": "Tell the time to 5 minutes",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g2-add-money-us-dollars-cents",
+"name": "Add money (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-subtract-money-us-dollars-cents",
+"name": "Subtract money (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-subtract-money-us-dollars-cents",
+"name": "Subtract money (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+},
+{
+"slug": "g2-find-change-us-dollars-cents",
+"name": "Find change (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W20",
 "block": "3",
 "standard": [
 {
@@ -10936,28 +10756,12 @@
 "2.MD.C.7"
 ],
 "review": false
-},
-{
-"slug": "g2-years-months-and-days",
-"name": "Years, months and days",
-"ccss": [
-"2.MD.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-add-money-us-dollars-cents",
-"name": "Add money (riyals and dirhams)",
-"ccss": [
-"2.MD.C.8"
-],
-"review": true
 }
 ],
 "priority": [
 {
-"slug": "g2-tell-the-time-to-5-minutes",
-"name": "Tell the time to 5 minutes",
+"slug": "g2-read-time-on-a-digital-clock",
+"name": "Read time on a digital clock",
 "ccss": [
 "2.MD.C.7"
 ],
@@ -10974,14 +10778,6 @@
 {
 "slug": "g2-use-am-and-pm",
 "name": "Use am and pm",
-"ccss": [
-"2.MD.C.7"
-],
-"review": false
-},
-{
-"slug": "g2-years-months-and-days",
-"name": "Years, months and days",
 "ccss": [
 "2.MD.C.7"
 ],
@@ -11003,9 +10799,25 @@
 ]
 },
 {
-"wk": "W20",
+"wk": "W21",
 "block": "3",
 "standard": [
+{
+"slug": "g2-years-months-and-days",
+"name": "Years, months and days",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-add-money-us-dollars-cents",
+"name": "Add money (riyals and dirhams)",
+"ccss": [
+"2.MD.C.8"
+],
+"review": true
+},
 {
 "slug": "g2-days-and-hours",
 "name": "Days and hours",
@@ -11021,20 +10833,17 @@
 "2.MD.C.7"
 ],
 "review": false
-},
+}
+],
+"priority": [
 {
-"slug": "g2-units-of-time",
-"name": "Units of time",
+"slug": "g2-years-months-and-days",
+"name": "Years, months and days",
 "ccss": [
 "2.MD.C.7"
 ],
 "review": false
 },
-{
-"event": "Unit post-assessment \u00b7 Time"
-}
-],
-"priority": [
 {
 "slug": "g2-minutes-and-seconds",
 "name": "Minutes and seconds",
@@ -11058,13 +10867,40 @@
 "2.MD.C.7"
 ],
 "review": false
+},
+{
+"slug": "g2-tell-the-time-to-5-minutes",
+"name": "Tell the time to 5 minutes",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-read-time-on-a-digital-clock",
+"name": "Read time on a digital clock",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
 }
 ]
 },
 {
-"wk": "W21",
+"wk": "W22",
 "block": "3",
 "standard": [
+{
+"slug": "g2-units-of-time",
+"name": "Units of time",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Time"
+},
 {
 "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
 "name": "Convert riyals and dirhams",
@@ -11080,21 +10916,6 @@
 "2.MD.C.8"
 ],
 "review": true
-},
-{
-"slug": "g2-measure-and-draw-accurately",
-"name": "Measure and draw accurately",
-"ccss": [
-"2.MD.A.1",
-"3.MD.B.4"
-],
-"review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Statistics and Data"
-},
-{
-"event": "Unit pre-assessment \u00b7 Statistics"
 }
 ],
 "priority": [
@@ -11113,18 +10934,26 @@
 "review": false
 },
 {
-"slug": "g2-add-lengths",
-"name": "Add lengths",
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
 "ccss": [
-"2.MD.B.5"
+"2.MD.D.10"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": [
 {
 "slug": "g2-read-time-on-a-digital-clock",
 "name": "Read time on a digital clock",
+"ccss": [
+"2.MD.C.7"
+],
+"review": false
+},
+{
+"slug": "g2-use-am-and-pm",
+"name": "Use am and pm",
 "ccss": [
 "2.MD.C.7"
 ],
@@ -11149,9 +10978,24 @@
 ]
 },
 {
-"wk": "W22",
+"wk": "W23",
 "block": "3",
 "standard": [
+{
+"slug": "g2-measure-and-draw-accurately",
+"name": "Measure and draw accurately",
+"ccss": [
+"2.MD.A.1",
+"3.MD.B.4"
+],
+"review": false
+},
+{
+"event": "Strand placement assessment \u00b7 Statistics and Data"
+},
+{
+"event": "Unit pre-assessment \u00b7 Statistics"
+},
 {
 "slug": "g1-interpret-pictograms-1-1",
 "name": "Interpret picture graphs (1-1)",
@@ -11159,6 +11003,24 @@
 "2.MD.D.10"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g2-add-lengths",
+"name": "Add lengths",
+"ccss": [
+"2.MD.B.5"
+],
+"review": true
+},
+{
+"slug": "g2-subtract-lengths",
+"name": "Subtract lengths",
+"ccss": [
+"2.MD.B.5"
+],
+"review": true
 },
 {
 "slug": "g1-draw-pictograms-1-1",
@@ -11167,7 +11029,66 @@
 "2.MD.D.10"
 ],
 "review": false
+}
+],
+"essential": [
+{
+"event": "Unit post-assessment \u00b7 Time"
 },
+{
+"event": "Strand placement assessment \u00b7 Statistics and Data"
+},
+{
+"event": "Unit pre-assessment \u00b7 Statistics"
+},
+{
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W24",
+"block": "3",
+"standard": [
+{
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw picture graphs (1-1)",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g1-draw-pictograms-1-1",
+"name": "Draw picture graphs (1-1)",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g1-interpret-pictograms-1-1",
+"name": "Interpret picture graphs (1-1)",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W25",
+"block": "3",
+"standard": [
 {
 "slug": "g2-subtract-money-us-dollars-cents",
 "name": "Subtract money (riyals and dirhams)",
@@ -11195,16 +11116,8 @@
 ],
 "priority": [
 {
-"slug": "g2-subtract-lengths",
-"name": "Subtract lengths",
-"ccss": [
-"2.MD.B.5"
-],
-"review": true
-},
-{
-"slug": "g1-draw-pictograms-1-1",
-"name": "Draw picture graphs (1-1)",
+"slug": "g2-interpret-bar-charts",
+"name": "Interpret bar charts",
 "ccss": [
 "2.MD.D.10"
 ],
@@ -11217,22 +11130,45 @@
 "2.MD.D.10"
 ],
 "review": false
+},
+{
+"slug": "g2-draw-bar-charts",
+"name": "Draw bar charts",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
 }
 ],
 "essential": [
 {
-"event": "Unit post-assessment \u00b7 Time"
+"slug": "g2-interpret-bar-charts",
+"name": "Interpret bar charts",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
 },
 {
-"event": "Strand placement assessment \u00b7 Statistics and Data"
+"slug": "g2-interpret-bar-charts",
+"name": "Interpret bar charts",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
 },
 {
-"event": "Unit pre-assessment \u00b7 Statistics"
+"slug": "g2-draw-bar-charts",
+"name": "Draw bar charts",
+"ccss": [
+"2.MD.D.10"
+],
+"review": false
 }
 ]
 },
 {
-"wk": "W23",
+"wk": "W26",
 "block": "3",
 "standard": [
 {
@@ -11256,14 +11192,6 @@
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
-},
-{
-"slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-"name": "Partition a rectangle into rows and columns of squares",
-"ccss": [
-"2.G.A.2"
-],
-"review": false
 }
 ],
 "priority": [
@@ -11280,33 +11208,9 @@
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
-},
-{
-"slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-"name": "Partition a rectangle into rows and columns of squares",
-"ccss": [
-"2.G.A.2"
-],
-"review": false
 }
 ],
 "essential": [
-{
-"slug": "g1-interpret-pictograms-1-1",
-"name": "Interpret picture graphs (1-1)",
-"ccss": [
-"2.MD.D.10"
-],
-"review": false
-},
-{
-"slug": "g2-interpret-bar-charts",
-"name": "Interpret bar charts",
-"ccss": [
-"2.MD.D.10"
-],
-"review": false
-},
 {
 "slug": "g2-draw-bar-charts",
 "name": "Draw bar charts",
@@ -11324,27 +11228,37 @@
 ]
 },
 {
-"wk": "W24",
+"wk": "W27",
 "block": "4",
 "standard": [
 {
-"slug": "g2-understand-the-whole",
-"name": "Understand the whole",
+"slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+"name": "Partition a rectangle into rows and columns of squares",
 "ccss": [
-"2.G.A.3",
-"3.NF.A.1"
+"2.G.A.2"
 ],
+"review": false
+},
+{
+"slug": "g1-recognise-a-third",
+"name": "Recognize a third",
+"ccss": [],
 "review": false
 }
 ],
 "priority": [
 {
-"slug": "g2-understand-the-whole",
-"name": "Understand the whole",
+"slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+"name": "Partition a rectangle into rows and columns of squares",
 "ccss": [
-"2.G.A.3",
-"3.NF.A.1"
+"2.G.A.2"
 ],
+"review": false
+},
+{
+"slug": "g1-recognise-a-third",
+"name": "Recognize a third",
+"ccss": [],
 "review": false
 }
 ],
@@ -11356,13 +11270,28 @@
 "2.G.A.2"
 ],
 "review": false
+},
+{
+"slug": "g1-recognise-a-third",
+"name": "Recognize a third",
+"ccss": [],
+"review": false
 }
 ]
 },
 {
-"wk": "W25",
+"wk": "W28",
 "block": "4",
 "standard": [
+{
+"slug": "g2-understand-the-whole",
+"name": "Understand the whole",
+"ccss": [
+"2.G.A.3",
+"3.NF.A.1"
+],
+"review": false
+},
 {
 "event": "Strand placement assessment \u00b7 Geometry"
 },
@@ -11377,23 +11306,32 @@
 "K.G.A.2"
 ],
 "review": false
-},
-{
-"slug": "g2-recognise-and-describe-3d-shapes",
-"name": "Recognize and describe 3D shapes",
-"ccss": [
-"2.G.A.1",
-"1.G.A.1"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"slug": "g2-understand-the-whole",
+"name": "Understand the whole",
+"ccss": [
+"2.G.A.3",
+"3.NF.A.1"
+],
+"review": false
+},
 {
 "event": "Strand placement assessment \u00b7 Geometry"
 },
 {
 "event": "Unit pre-assessment \u00b7 Shape"
+},
+{
+"slug": "g2-recognise-and-describe-2d-shapes",
+"name": "Recognize and describe 2D shapes",
+"ccss": [
+"2.G.A.1",
+"K.G.A.2"
+],
+"review": false
 }
 ],
 "essential": [
@@ -11415,9 +11353,18 @@
 ]
 },
 {
-"wk": "W26",
+"wk": "W29",
 "block": "4",
 "standard": [
+{
+"slug": "g2-recognise-and-describe-3d-shapes",
+"name": "Recognize and describe 3D shapes",
+"ccss": [
+"2.G.A.1",
+"1.G.A.1"
+],
+"review": false
+},
 {
 "slug": "g2-turns-and-angles",
 "name": "Turns and angles",
@@ -11445,29 +11392,9 @@
 "4.G.A.2"
 ],
 "review": false
-},
-{
-"slug": "g2-draw-polygons",
-"name": "Draw polygons",
-"ccss": [
-"2.G.A.1"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Shape"
 }
 ],
 "priority": [
-{
-"slug": "g2-recognise-and-describe-2d-shapes",
-"name": "Recognize and describe 2D shapes",
-"ccss": [
-"2.G.A.1",
-"K.G.A.2"
-],
-"review": false
-},
 {
 "slug": "g2-recognise-and-describe-3d-shapes",
 "name": "Recognize and describe 3D shapes",
@@ -11493,6 +11420,14 @@
 "4.G.A.2"
 ],
 "review": false
+},
+{
+"slug": "g2-draw-polygons",
+"name": "Draw polygons",
+"ccss": [
+"2.G.A.1"
+],
+"review": false
 }
 ],
 "essential": [
@@ -11526,57 +11461,29 @@
 ]
 },
 {
-"wk": "W27",
+"wk": "W30",
 "block": "4",
 "standard": [
 {
-"slug": "g2-mixed-review-1",
-"name": "Mixed review 1",
+"slug": "g2-draw-polygons",
+"name": "Draw polygons",
 "ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.G.A.1",
-"2.MD.C.8"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"2.NBT.A.4",
-"2.NBT.B.5",
-"2.MD.C.7",
 "2.G.A.1"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g2-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"2.NBT.A.3",
-"2.OA.B.2",
-"2.MD.D.10",
-"2.MD.A.4"
-],
-"review": true
+"event": "Unit post-assessment \u00b7 Shape"
 }
 ],
 "priority": [
 {
-"slug": "g2-mixed-review-1",
-"name": "Mixed review 1",
+"slug": "g2-draw-polygons",
+"name": "Draw polygons",
 "ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.G.A.1",
-"2.MD.C.8"
+"2.G.A.1"
 ],
-"review": true
-},
-{
-"event": "Domain exam \u00b7 Geometry"
+"review": false
 }
 ],
 "essential": [
@@ -11586,7 +11493,7 @@
 ]
 },
 {
-"wk": "W28",
+"wk": "W31",
 "block": "4",
 "standard": [
 {
@@ -11605,18 +11512,12 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Multiplication and Division A"
-},
-{
-"slug": "g2-multiplication-equal-groups",
-"name": "Multiplication - equal groups",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"event": "Domain exam \u00b7 Geometry"
+},
 {
 "slug": "g2-apply-number-bonds-within-10",
 "name": "Apply number bonds within 10",
@@ -11630,15 +11531,6 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Multiplication and Division A"
-},
-{
-"slug": "g2-multiplication-equal-groups",
-"name": "Multiplication - equal groups",
-"ccss": [
-"2.OA.C.4",
-"3.OA.A.1"
-],
-"review": false
 }
 ],
 "essential": [
@@ -11663,347 +11555,367 @@
 ]
 },
 {
-"wk": "W29",
-"block": "2",
-"standard": [
-{
-"slug": "g1-make-equal-groups",
-"name": "Make equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-equal-groups",
-"name": "Add equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "k-make-arrays",
-"name": "Make arrays",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "g2-odd-and-even-numbers",
-"name": "Odd and even numbers",
-"ccss": [
-"2.OA.C.3"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Multiplication and Division A"
-}
-],
-"priority": [
-{
-"slug": "g1-make-equal-groups",
-"name": "Make equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-equal-groups",
-"name": "Add equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "k-make-arrays",
-"name": "Make arrays",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "g2-apply-number-bonds-within-10",
-"name": "Apply number bonds within 10",
-"ccss": [
-"2.OA.B.2"
-],
-"review": true
-},
-{
-"slug": "g1-add-equal-groups",
-"name": "Add equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g1-make-equal-groups",
-"name": "Make equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "g1-add-equal-groups",
-"name": "Add equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-},
-{
-"slug": "k-make-arrays",
-"name": "Make arrays",
-"ccss": [
-"2.OA.C.4"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W30",
-"block": "2",
-"standard": [
-{
-"event": "MAP Growth window (spring)"
-},
-{
-"slug": "g2-apply-number-bonds-within-10",
-"name": "Apply number bonds within 10",
-"ccss": [
-"2.OA.B.2"
-],
-"review": true
-},
-{
-"slug": "g1-add-equal-groups",
-"name": "Add equal groups",
-"ccss": [
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-solve-one-step-word-problems-using-bar-models",
-"name": "Solve one-step word problems using bar models",
-"ccss": [
-"2.OA.A.1"
-],
-"review": false
-}
-],
-"priority": [
-{
-"event": "MAP Growth window (spring)"
-},
-{
-"slug": "g2-odd-and-even-numbers",
-"name": "Odd and even numbers",
-"ccss": [
-"2.OA.C.3"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Multiplication and Division A"
-},
-{
-"slug": "g2-solve-one-step-word-problems-using-bar-models",
-"name": "Solve one-step word problems using bar models",
-"ccss": [
-"2.OA.A.1"
-],
-"review": false
-}
-],
-"essential": [
-{
-"event": "MAP Growth window (spring)"
-},
-{
-"slug": "g2-odd-and-even-numbers",
-"name": "Odd and even numbers",
-"ccss": [
-"2.OA.C.3"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Multiplication and Division A"
-}
-]
-},
-{
-"wk": "W31",
-"block": "2",
-"standard": [
-{
-"slug": "k-make-arrays",
-"name": "Make arrays",
-"ccss": [
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
-"name": "Solve two-step word problems identifying both operations",
-"ccss": [
-"2.OA.A.1"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
-{
-"slug": "g2-represent-numbers-to-100",
-"name": "Represent numbers to 100",
-"ccss": [
-"2.NBT.A.1"
-],
-"review": true
-},
-{
-"slug": "g2-draw-polygons",
-"name": "Draw polygons",
-"ccss": [
-"2.G.A.1"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
-"name": "Solve two-step word problems identifying both operations",
-"ccss": [
-"2.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "k-make-arrays",
-"name": "Make arrays",
-"ccss": [
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
-{
-"slug": "g2-partition-numbers-to-100",
-"name": "Break apart numbers to 100",
-"ccss": [
-"2.NBT.A.1",
-"1.NBT.B.2"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g2-solve-one-step-word-problems-using-bar-models",
-"name": "Solve one-step word problems using bar models",
-"ccss": [
-"2.OA.A.1"
-],
-"review": false
-},
-{
-"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
-"name": "Solve two-step word problems identifying both operations",
-"ccss": [
-"2.OA.A.1"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
-{
-"slug": "g2-add-lengths",
-"name": "Add lengths",
-"ccss": [
-"2.MD.B.5"
-],
-"review": true
-}
-]
-},
-{
 "wk": "W32",
-"block": "E",
+"block": "2",
 "standard": [
 {
-"slug": "g2-mixed-review-4",
-"name": "Mixed review 4",
+"slug": "g2-multiplication-equal-groups",
+"name": "Multiplication - equal groups",
 "ccss": [
-"2.NBT.B.8",
-"2.NBT.B.7",
 "2.OA.C.4",
-"2.MD.C.8"
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-make-equal-groups",
+"name": "Make equal groups",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "k-make-arrays",
+"name": "Make arrays",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g2-multiplication-equal-groups",
+"name": "Multiplication - equal groups",
+"ccss": [
+"2.OA.C.4",
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-multiplication-equal-groups",
+"name": "Multiplication - equal groups",
+"ccss": [
+"2.OA.C.4",
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-make-equal-groups",
+"name": "Make equal groups",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g2-multiplication-equal-groups",
+"name": "Multiplication - equal groups",
+"ccss": [
+"2.OA.C.4",
+"3.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g1-make-equal-groups",
+"name": "Make equal groups",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W33",
+"block": "2",
+"standard": [
+{
+"slug": "g2-use-arrays",
+"name": "Use arrays",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "g2-odd-and-even-numbers",
+"name": "Odd and even numbers",
+"ccss": [
+"2.OA.C.3"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Multiplication and Division A"
+},
+{
+"slug": "g2-apply-number-bonds-within-10",
+"name": "Apply number bonds within 10",
+"ccss": [
+"2.OA.B.2"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "k-make-arrays",
+"name": "Make arrays",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "g2-use-arrays",
+"name": "Use arrays",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "g2-apply-number-bonds-within-10",
+"name": "Apply number bonds within 10",
+"ccss": [
+"2.OA.B.2"
 ],
 "review": true
 },
 {
-"slug": "g2-mixed-review-5",
-"name": "Mixed review 5",
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
 "ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.MD.C.7",
-"2.OA.A.1"
+"2.OA.C.4"
 ],
 "review": true
+}
+],
+"essential": [
+{
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
+"ccss": [
+"2.OA.C.4"
+],
+"review": false
 },
 {
-"slug": "g2-mixed-review-6",
-"name": "Mixed review 6",
+"slug": "k-make-arrays",
+"name": "Make arrays",
 "ccss": [
-"2.NBT.A.4",
-"2.OA.B.2",
-"2.MD.A.1",
+"2.OA.C.4"
+],
+"review": false
+},
+{
+"slug": "g2-odd-and-even-numbers",
+"name": "Odd and even numbers",
+"ccss": [
+"2.OA.C.3"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W34",
+"block": "2",
+"standard": [
+{
+"slug": "g1-add-equal-groups",
+"name": "Add equal groups",
+"ccss": [
 "2.OA.C.4"
 ],
 "review": true
 },
 {
-"slug": "g2-mixed-review-7",
-"name": "Mixed review 7",
+"slug": "g2-solve-one-step-word-problems-using-bar-models",
+"name": "Solve one-step word problems using bar models",
 "ccss": [
-"2.NBT.A.3",
-"2.NBT.B.7",
-"2.MD.D.10",
-"2.G.A.1"
+"2.OA.A.1"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g2-mixed-review-8",
-"name": "Mixed review 8",
+"slug": "g2-solve-one-step-word-problems-using-bar-models",
+"name": "Solve one-step word problems using bar models",
 "ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.OA.C.3",
-"2.MD.C.7"
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-make-arrays",
+"name": "Make arrays",
+"ccss": [
+"2.OA.C.4"
 ],
 "review": true
 }
 ],
+"priority": [
+{
+"slug": "g2-odd-and-even-numbers",
+"name": "Odd and even numbers",
+"ccss": [
+"2.OA.C.3"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Multiplication and Division A"
+},
+{
+"slug": "g2-solve-one-step-word-problems-using-bar-models",
+"name": "Solve one-step word problems using bar models",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-solve-one-step-word-problems-using-bar-models",
+"name": "Solve one-step word problems using bar models",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+}
+],
+"essential": [
+{
+"event": "Unit post-assessment \u00b7 Multiplication and Division A"
+},
+{
+"slug": "g2-solve-one-step-word-problems-using-bar-models",
+"name": "Solve one-step word problems using bar models",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-solve-one-step-word-problems-using-bar-models",
+"name": "Solve one-step word problems using bar models",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W35",
+"block": "2",
+"standard": [
+{
+"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+"name": "Solve two-step word problems identifying both operations",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+"name": "Solve two-step word problems identifying both operations",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
+}
+],
+"priority": [
+{
+"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+"name": "Solve two-step word problems identifying both operations",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+"name": "Solve two-step word problems identifying both operations",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "k-make-arrays",
+"name": "Make arrays",
+"ccss": [
+"2.OA.C.4"
+],
+"review": true
+},
+{
+"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
+}
+],
+"essential": [
+{
+"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+"name": "Solve two-step word problems identifying both operations",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+"name": "Solve two-step word problems identifying both operations",
+"ccss": [
+"2.OA.A.1"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Operations & Algebraic Thinking"
+}
+]
+},
+{
+"wk": "W36",
+"block": "E",
+"standard": [],
 "priority": [
 {
 "slug": "g2-find-1-10-or-100-more-or-less",
@@ -12012,346 +11924,24 @@
 "2.NBT.B.8"
 ],
 "review": false
-},
-{
-"slug": "g2-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"2.NBT.B.8",
-"2.NBT.B.7",
-"2.OA.C.4",
-"2.MD.C.8"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.MD.C.7",
-"2.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-8",
-"name": "Mixed review 8",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.OA.C.3",
-"2.MD.C.7"
-],
-"review": true
 }
 ],
 "essential": [
 {
-"slug": "g2-compare-numbers-to-1000",
-"name": "Compare numbers to 1,000",
-"ccss": [
-"2.NBT.A.4"
-],
-"review": true
-},
-{
-"slug": "g2-hundreds-tens-and-ones",
-"name": "Hundreds, tens and ones",
-"ccss": [
-"2.NBT.A.1"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W33",
-"block": "E",
-"standard": [
-{
-"slug": "g2-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"2.NBT.A.2",
-"2.NBT.B.7",
-"2.G.A.2",
-"2.MD.C.8"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-10",
-"name": "Mixed review 10",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.MD.A.1",
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-11",
-"name": "Mixed review 11",
-"ccss": [
-"2.MD.B.6",
-"2.OA.B.2",
-"2.MD.C.8",
-"2.MD.D.9"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-12",
-"name": "Mixed review 12",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.OA.A.1",
-"2.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-13",
-"name": "Mixed review 13",
-"ccss": [
-"2.NBT.A.2",
-"2.NBT.B.6",
-"2.G.A.3",
-"2.MD.B.5"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g2-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"2.NBT.A.2",
-"2.NBT.B.7",
-"2.G.A.2",
-"2.MD.C.8"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-10",
-"name": "Mixed review 10",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.MD.A.1",
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-11",
-"name": "Mixed review 11",
-"ccss": [
-"2.MD.B.6",
-"2.OA.B.2",
-"2.MD.C.8",
-"2.MD.D.9"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g2-add-two-numbers-across-a-10",
-"name": "Add two numbers (across a 10)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g1-subtract-two-2-digit-numbers-across-a-10",
-"name": "Subtract two 2-digit numbers (across a 10)",
-"ccss": [
-"2.NBT.B.5"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W34",
-"block": "E",
-"standard": [
-{
-"slug": "g2-mixed-review-14",
-"name": "Mixed review 14",
-"ccss": [
-"2.NBT.A.2",
-"2.NBT.B.8",
-"2.MD.C.7",
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-15",
-"name": "Mixed review 15",
-"ccss": [
-"2.NBT.A.1",
-"2.MD.B.6",
-"2.MD.D.10",
-"2.MD.C.8"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-16",
-"name": "Mixed review 16",
-"ccss": [
-"2.MD.B.6",
-"2.NBT.B.8",
-"2.MD.B.5",
-"2.MD.C.7"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-17",
-"name": "Mixed review 17",
-"ccss": [
-"2.OA.B.2",
-"2.NBT.B.7",
-"2.MD.D.10",
-"2.MD.B.5"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-18",
-"name": "Mixed review 18",
-"ccss": [
-"2.NBT.B.7",
-"2.MD.C.8",
-"2.MD.D.10",
-"2.G.A.1"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g2-draw-polygons",
-"name": "Draw polygons",
-"ccss": [
-"2.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g2-mixed-review-13",
-"name": "Mixed review 13",
-"ccss": [
-"2.NBT.A.2",
-"2.NBT.B.6",
-"2.G.A.3",
-"2.MD.B.5"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-15",
-"name": "Mixed review 15",
-"ccss": [
-"2.NBT.A.1",
-"2.MD.B.6",
-"2.MD.D.10",
-"2.MD.C.8"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g2-add-two-numbers-across-a-100",
-"name": "Add two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-subtract-two-numbers-across-a-100",
-"name": "Subtract two numbers (across a 100)",
-"ccss": [
-"2.NBT.B.7"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W35",
-"block": "E",
-"standard": [
-{
-"slug": "g2-mixed-review-19",
-"name": "Mixed review 19",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.MD.C.7",
-"2.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-20",
-"name": "Mixed review 20",
+"slug": "g2-make-connections",
+"name": "Make connections",
 "ccss": [
 "2.NBT.B.5",
-"2.MD.C.8",
-"2.NBT.A.4",
-"2.OA.C.4"
+"2.NBT.B.9"
 ],
-"review": true
-},
-{
-"slug": "g2-mixed-review-21",
-"name": "Mixed review 21",
-"ccss": [
-"2.MD.A.4",
-"2.MD.D.10",
-"2.NBT.A.3",
-"2.OA.B.2"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-22",
-"name": "Mixed review 22",
-"ccss": [
-"2.OA.A.1",
-"2.NBT.B.7",
-"2.MD.C.8",
-"2.NBT.B.8"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-23",
-"name": "Mixed review 23",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.A.3",
-"2.OA.C.4",
-"2.NBT.B.7",
-"2.MD.A.1"
-],
-"review": true
+"review": false
 }
-],
+]
+},
+{
+"wk": "W37",
+"block": "E",
+"standard": [],
 "priority": [
 {
 "slug": "g2-count-in-50s",
@@ -12360,234 +11950,14 @@
 "2.NBT.A.2"
 ],
 "review": false
-},
-{
-"slug": "g2-mixed-review-19",
-"name": "Mixed review 19",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.MD.C.7",
-"2.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-20",
-"name": "Mixed review 20",
-"ccss": [
-"2.NBT.B.5",
-"2.MD.C.8",
-"2.NBT.A.4",
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-21",
-"name": "Mixed review 21",
-"ccss": [
-"2.MD.A.4",
-"2.MD.D.10",
-"2.NBT.A.3",
-"2.OA.B.2"
-],
-"review": true
 }
 ],
-"essential": [
-{
-"slug": "g2-tell-the-time-to-5-minutes",
-"name": "Tell the time to 5 minutes",
-"ccss": [
-"2.MD.C.7"
-],
-"review": true
+"essential": []
 },
 {
-"slug": "g2-pounds-and-pence-us-dollars-cents",
-"name": "Riyals and dirhams",
-"ccss": [
-"2.MD.C.8"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W36",
+"wk": "W38",
 "block": "E",
-"standard": [
-{
-"slug": "g2-mixed-review-24",
-"name": "Mixed review 24",
-"ccss": [
-"2.OA.B.2",
-"2.MD.D.9",
-"2.MD.C.8",
-"2.NBT.A.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-25",
-"name": "Mixed review 25",
-"ccss": [
-"2.G.A.2",
-"2.NBT.A.2",
-"2.NBT.B.7",
-"2.MD.C.7"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-26",
-"name": "Mixed review 26",
-"ccss": [
-"2.NBT.A.1",
-"2.MD.B.5",
-"2.NBT.B.7",
-"2.MD.D.10"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-27",
-"name": "Mixed review 27",
-"ccss": [
-"2.NBT.B.6",
-"2.MD.A.1",
-"2.G.A.1",
-"2.NBT.B.5"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-28",
-"name": "Mixed review 28",
-"ccss": [
-"2.MD.C.8",
-"2.NBT.B.7",
-"2.OA.C.4",
-"2.MD.B.6"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g2-mixed-review-25",
-"name": "Mixed review 25",
-"ccss": [
-"2.G.A.2",
-"2.NBT.A.2",
-"2.NBT.B.7",
-"2.MD.C.7"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-26",
-"name": "Mixed review 26",
-"ccss": [
-"2.NBT.A.1",
-"2.MD.B.5",
-"2.NBT.B.7",
-"2.MD.D.10"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-28",
-"name": "Mixed review 28",
-"ccss": [
-"2.MD.C.8",
-"2.NBT.B.7",
-"2.OA.C.4",
-"2.MD.B.6"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g2-solve-one-step-word-problems-using-bar-models",
-"name": "Solve one-step word problems using bar models",
-"ccss": [
-"2.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "g2-solve-two-step-word-problems-identifying-both-operations",
-"name": "Solve two-step word problems identifying both operations",
-"ccss": [
-"2.OA.A.1"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W37",
-"block": "E",
-"standard": [
-{
-"slug": "g2-mixed-review-29",
-"name": "Mixed review 29",
-"ccss": [
-"2.MD.D.10",
-"2.MD.C.8",
-"2.NBT.A.1",
-"2.OA.B.2"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-30",
-"name": "Mixed review 30",
-"ccss": [
-"2.NBT.B.8",
-"2.G.A.3",
-"2.MD.B.5",
-"2.NBT.B.5"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-31",
-"name": "Mixed review 31",
-"ccss": [
-"2.MD.C.8",
-"2.OA.C.3",
-"2.NBT.B.7",
-"2.MD.D.9"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-32",
-"name": "Mixed review 32",
-"ccss": [
-"2.G.A.1",
-"2.NBT.A.3",
-"2.MD.C.7",
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-33",
-"name": "Mixed review 33",
-"ccss": [
-"2.MD.B.6",
-"2.MD.B.5",
-"2.NBT.B.5",
-"2.MD.D.10"
-],
-"review": true
-}
-],
+"standard": [],
 "priority": [
 {
 "slug": "g2-order-numbers-to-1000",
@@ -12596,130 +11966,6 @@
 "2.NBT.A.4"
 ],
 "review": false
-},
-{
-"slug": "g2-mixed-review-30",
-"name": "Mixed review 30",
-"ccss": [
-"2.NBT.B.8",
-"2.G.A.3",
-"2.MD.B.5",
-"2.NBT.B.5"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-31",
-"name": "Mixed review 31",
-"ccss": [
-"2.MD.C.8",
-"2.OA.C.3",
-"2.NBT.B.7",
-"2.MD.D.9"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "k-make-arrays",
-"name": "Make arrays",
-"ccss": [
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-subtract-lengths",
-"name": "Subtract lengths",
-"ccss": [
-"2.MD.B.5"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W38",
-"block": "E",
-"standard": [
-{
-"slug": "g2-mixed-review-34",
-"name": "Mixed review 34",
-"ccss": [
-"2.NBT.B.7",
-"2.MD.C.7",
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-35",
-"name": "Mixed review 35",
-"ccss": [
-"2.MD.D.10",
-"2.NBT.A.1",
-"2.MD.A.3",
-"2.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-36",
-"name": "Mixed review 36",
-"ccss": [
-"2.MD.D.10",
-"2.MD.B.5",
-"2.NBT.B.8",
-"2.NBT.A.2"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-37",
-"name": "Mixed review 37",
-"ccss": [
-"2.NBT.B.5",
-"2.MD.B.6",
-"2.MD.C.7",
-"2.MD.D.9"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g2-mixed-review-24",
-"name": "Mixed review 24",
-"ccss": [
-"2.OA.B.2",
-"2.MD.D.9",
-"2.MD.C.8",
-"2.NBT.A.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-33",
-"name": "Mixed review 33",
-"ccss": [
-"2.MD.B.6",
-"2.MD.B.5",
-"2.NBT.B.5",
-"2.MD.D.10"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-37",
-"name": "Mixed review 37",
-"ccss": [
-"2.NBT.B.5",
-"2.MD.B.6",
-"2.MD.C.7",
-"2.MD.D.9"
-],
-"review": true
 }
 ],
 "essential": []
@@ -12761,20 +12007,20 @@
 "name": "Measurement & Data",
 "domain": "MD",
 "from": "W20",
-"to": "W30"
+"to": "W33"
 },
 {
 "id": "5",
 "name": "Geometry",
 "domain": "G",
-"from": "W31",
-"to": "W32"
+"from": "W33",
+"to": "W35"
 },
 {
 "id": "E",
 "name": "Enrichment lessons",
 "domain": "E",
-"from": "W33",
+"from": "W36",
 "to": "W38"
 }
 ],
@@ -14099,6 +13345,15 @@
 ],
 "essential": [
 {
+"slug": "g3-factor-pairs",
+"name": "Factor pairs",
+"ccss": [
+"3.OA.A.4",
+"4.OA.B.4"
+],
+"review": false
+},
+{
 "slug": "g3-patterns-on-the-multiplication-table",
 "name": "Patterns on the multiplication table",
 "ccss": [
@@ -14235,6 +13490,15 @@
 "name": "Understand the whole",
 "ccss": [
 "3.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-fractions-on-a-number-line",
+"name": "Fractions on a number line",
+"ccss": [
+"2.MD.B.6",
+"3.NF.A.2"
 ],
 "review": false
 },
@@ -14417,12 +13681,6 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"event": "Strand placement assessment \u00b7 Measurement"
-},
-{
-"event": "Unit pre-assessment \u00b7 Area"
 }
 ],
 "priority": [
@@ -14440,12 +13698,6 @@
 },
 {
 "event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"event": "Strand placement assessment \u00b7 Measurement"
-},
-{
-"event": "Unit pre-assessment \u00b7 Area"
 }
 ],
 "essential": [
@@ -14476,6 +13728,100 @@
 "wk": "W20",
 "block": "4",
 "standard": [
+{
+"event": "Strand placement assessment \u00b7 Measurement"
+},
+{
+"event": "Unit pre-assessment \u00b7 Area"
+},
+{
+"slug": "g3-what-is-area",
+"name": "What is area?",
+"ccss": [
+"3.MD.C.5"
+],
+"review": false
+}
+],
+"priority": [
+{
+"event": "Strand placement assessment \u00b7 Measurement"
+},
+{
+"event": "Unit pre-assessment \u00b7 Area"
+},
+{
+"slug": "g3-what-is-area",
+"name": "What is area?",
+"ccss": [
+"3.MD.C.5"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g3-what-is-area",
+"name": "What is area?",
+"ccss": [
+"3.MD.C.5"
+],
+"review": false
+},
+{
+"slug": "g3-what-is-area",
+"name": "What is area?",
+"ccss": [
+"3.MD.C.5"
+],
+"review": false
+},
+{
+"slug": "g3-count-squares",
+"name": "Count squares",
+"ccss": [
+"3.MD.C.6",
+"2.G.A.2"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W21",
+"block": "4",
+"standard": [
+{
+"slug": "g3-count-squares",
+"name": "Count squares",
+"ccss": [
+"3.MD.C.6",
+"2.G.A.2"
+],
+"review": false
+},
+{
+"slug": "g3-make-shapes",
+"name": "Make shapes",
+"ccss": [
+"3.MD.C.5",
+"3.MD.C.6"
+],
+"review": false
+},
+{
+"slug": "g3-compare-areas",
+"name": "Compare areas",
+"ccss": [
+"3.MD.C.6"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Area"
+}
+],
+"priority": [
 {
 "slug": "g3-what-is-area",
 "name": "What is area?",
@@ -14511,61 +13857,32 @@
 "review": false
 }
 ],
-"priority": [
+"essential": [
 {
-"slug": "g3-what-is-area",
-"name": "What is area?",
+"slug": "g3-compare-areas",
+"name": "Compare areas",
 "ccss": [
-"3.MD.C.5"
-],
-"review": false
-},
-{
-"slug": "g3-count-squares",
-"name": "Count squares",
-"ccss": [
-"3.MD.C.6",
-"2.G.A.2"
-],
-"review": false
-},
-{
-"slug": "g3-make-shapes",
-"name": "Make shapes",
-"ccss": [
-"3.MD.C.5",
 "3.MD.C.6"
 ],
 "review": false
-}
-],
-"essential": [
+},
 {
-"slug": "g3-what-is-area",
-"name": "What is area?",
+"slug": "g3-compare-areas",
+"name": "Compare areas",
 "ccss": [
-"3.MD.C.5"
+"3.MD.C.6"
 ],
 "review": false
 },
 {
-"slug": "g3-count-squares",
-"name": "Count squares",
-"ccss": [
-"3.MD.C.6",
-"2.G.A.2"
-],
-"review": false
+"event": "Unit post-assessment \u00b7 Area"
 }
 ]
 },
 {
-"wk": "W21",
+"wk": "W22",
 "block": "4",
 "standard": [
-{
-"event": "Unit post-assessment \u00b7 Area"
-},
 {
 "event": "Unit pre-assessment \u00b7 Length and Perimeter"
 },
@@ -14620,28 +13937,9 @@
 "3.MD.D.8"
 ],
 "review": false
-},
-{
-"slug": "g3-perimeter-on-a-grid",
-"name": "Perimeter on a grid",
-"ccss": [
-"3.MD.D.8"
-],
-"review": false
 }
 ],
 "essential": [
-{
-"slug": "g3-compare-areas",
-"name": "Compare areas",
-"ccss": [
-"3.MD.C.6"
-],
-"review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Area"
-},
 {
 "event": "Unit pre-assessment \u00b7 Length and Perimeter"
 },
@@ -14652,11 +13950,29 @@
 "3.MD.D.8"
 ],
 "review": false
+},
+{
+"slug": "g2-what-is-perimeter",
+"name": "What is perimeter?",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+},
+{
+"slug": "g3-area-as-multiplication",
+"name": "Area as multiplication",
+"ccss": [
+"3.MD.C.7",
+"3.MD.C.7.A",
+"3.MD.C.7.B"
+],
+"review": false
 }
 ]
 },
 {
-"wk": "W22",
+"wk": "W23",
 "block": "4",
 "standard": [
 {
@@ -14690,17 +14006,27 @@
 "3.MD.D.8"
 ],
 "review": false
-},
+}
+],
+"priority": [
 {
-"slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
-"name": "Calculate the perimeter of rectilinear shapes",
+"slug": "g3-perimeter-on-a-grid",
+"name": "Perimeter on a grid",
 "ccss": [
 "3.MD.D.8"
 ],
 "review": false
-}
+},
+{
+"slug": "g3-area-as-multiplication",
+"name": "Area as multiplication",
+"ccss": [
+"3.MD.C.7",
+"3.MD.C.7.A",
+"3.MD.C.7.B"
 ],
-"priority": [
+"review": false
+},
 {
 "slug": "g3-area-as-multiplication",
 "name": "Area as multiplication",
@@ -14724,14 +14050,6 @@
 {
 "slug": "g3-perimeter-of-a-rectangle",
 "name": "Perimeter of a rectangle",
-"ccss": [
-"3.MD.D.8"
-],
-"review": false
-},
-{
-"slug": "g3-perimeter-of-rectilinear-shapes",
-"name": "Perimeter of rectilinear shapes",
 "ccss": [
 "3.MD.D.8"
 ],
@@ -14760,6 +14078,42 @@
 "review": false
 },
 {
+"slug": "g3-distributive-and-additive-area",
+"name": "Distributive and additive area",
+"ccss": [
+"3.MD.C.7",
+"3.MD.C.7.C",
+"3.MD.C.7.D"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W24",
+"block": "4",
+"standard": [
+{
+"slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
+"name": "Calculate the perimeter of rectilinear shapes",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g3-perimeter-of-rectilinear-shapes",
+"name": "Perimeter of rectilinear shapes",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+}
+],
+"essential": [
+{
 "slug": "g3-perimeter-on-a-grid",
 "name": "Perimeter on a grid",
 "ccss": [
@@ -14770,7 +14124,7 @@
 ]
 },
 {
-"wk": "W23",
+"wk": "W25",
 "block": "4",
 "standard": [
 {
@@ -14796,7 +14150,65 @@
 "3.MD.A.2"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
+"name": "Calculate the perimeter of rectilinear shapes",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
 },
+{
+"slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+"name": "Find missing lengths in rectilinear shapes",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+},
+{
+"slug": "g3-find-missing-lengths-in-rectilinear-shapes",
+"name": "Find missing lengths in rectilinear shapes",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g3-perimeter-on-a-grid",
+"name": "Perimeter on a grid",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+},
+{
+"slug": "g3-perimeter-of-a-rectangle",
+"name": "Perimeter of a rectangle",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+},
+{
+"slug": "g3-perimeter-of-a-rectangle",
+"name": "Perimeter of a rectangle",
+"ccss": [
+"3.MD.D.8"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W26",
+"block": "4",
+"standard": [
 {
 "slug": "g2-measure-mass-in-kilograms-and-grams",
 "name": "Measure mass in kilograms and grams",
@@ -14812,17 +14224,25 @@
 "3.MD.A.2"
 ],
 "review": false
-}
-],
-"priority": [
+},
 {
-"slug": "g3-calculate-the-perimeter-of-rectilinear-shapes",
-"name": "Calculate the perimeter of rectilinear shapes",
+"slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+"name": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
 "ccss": [
-"3.MD.D.8"
+"3.MD.A.2"
 ],
 "review": false
 },
+{
+"slug": "g2-add-and-subtract-mass",
+"name": "Add and subtract mass",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
+}
+],
+"priority": [
 {
 "slug": "g2-use-scales",
 "name": "Use scales",
@@ -14846,17 +14266,17 @@
 "3.MD.A.2"
 ],
 "review": false
+},
+{
+"slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
+"name": "Measure capacity and volume in liters and milliliters",
+"ccss": [
+"3.MD.A.2"
+],
+"review": false
 }
 ],
 "essential": [
-{
-"slug": "g3-perimeter-of-a-rectangle",
-"name": "Perimeter of a rectangle",
-"ccss": [
-"3.MD.D.8"
-],
-"review": false
-},
 {
 "slug": "g2-measure-mass-in-kilograms-and-grams",
 "name": "Measure mass in kilograms and grams",
@@ -14884,51 +14304,9 @@
 ]
 },
 {
-"wk": "W24",
+"wk": "W27",
 "block": "4",
 "standard": [
-{
-"slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
-"name": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
-"ccss": [
-"3.MD.A.2"
-],
-"review": false
-}
-],
-"priority": [
-{
-"slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
-"name": "Measure capacity and volume in liters and milliliters",
-"ccss": [
-"3.MD.A.2"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "g3-measure-to-the-half-and-quarter-inch",
-"name": "Measure to the half and quarter inch",
-"ccss": [
-"3.MD.B.4"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W25",
-"block": "4",
-"standard": [
-{
-"slug": "g2-add-and-subtract-mass",
-"name": "Add and subtract mass",
-"ccss": [
-"3.MD.A.2"
-],
-"review": false
-},
 {
 "slug": "g1-four-operations-with-volume-and-capacity",
 "name": "Four operations with volume and capacity",
@@ -14944,14 +14322,6 @@
 "3.MD.B.4"
 ],
 "review": false
-},
-{
-"slug": "g3-build-a-line-plot-from-inch-measurements",
-"name": "Build a line plot from inch measurements",
-"ccss": [
-"3.MD.B.4"
-],
-"review": false
 }
 ],
 "priority": [
@@ -14970,20 +14340,31 @@
 "3.MD.B.4"
 ],
 "review": false
-},
-{
-"event": "Unit pre-assessment \u00b7 Time"
-},
-{
-"slug": "g3-years-months-weeks-and-days",
-"name": "Years, months, weeks and days",
-"ccss": [
-"3.MD.A.1"
-],
-"review": false
 }
 ],
 "essential": [
+{
+"slug": "g3-measure-to-the-half-and-quarter-inch",
+"name": "Measure to the half and quarter inch",
+"ccss": [
+"3.MD.B.4"
+],
+"review": false
+},
+{
+"slug": "g3-build-a-line-plot-from-inch-measurements",
+"name": "Build a line plot from inch measurements",
+"ccss": [
+"3.MD.B.4"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W28",
+"block": "4",
+"standard": [
 {
 "slug": "g3-build-a-line-plot-from-inch-measurements",
 "name": "Build a line plot from inch measurements",
@@ -15002,13 +14383,17 @@
 "3.MD.A.1"
 ],
 "review": false
-}
-]
 },
 {
-"wk": "W26",
-"block": "4",
-"standard": [
+"slug": "g3-hours-minutes-and-seconds",
+"name": "Hours, minutes and seconds",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+}
+],
+"priority": [
 {
 "event": "Unit pre-assessment \u00b7 Time"
 },
@@ -15035,17 +14420,20 @@
 "3.MD.A.1"
 ],
 "review": false
+}
+],
+"essential": [
+{
+"event": "Unit pre-assessment \u00b7 Time"
 },
 {
-"slug": "g3-convert-between-analogue-and-digital-times",
-"name": "Convert between analogue and digital times",
+"slug": "g3-years-months-weeks-and-days",
+"name": "Years, months, weeks and days",
 "ccss": [
 "3.MD.A.1"
 ],
 "review": false
-}
-],
-"priority": [
+},
 {
 "slug": "g3-hours-minutes-and-seconds",
 "name": "Hours, minutes and seconds",
@@ -15053,7 +14441,13 @@
 "3.MD.A.1"
 ],
 "review": false
+}
+]
 },
+{
+"wk": "W29",
+"block": "4",
+"standard": [
 {
 "slug": "g2-tell-the-time-to-the-minute",
 "name": "Tell the time to the minute",
@@ -15077,12 +14471,54 @@
 "3.MD.A.1"
 ],
 "review": false
+},
+{
+"slug": "g3-convert-to-the-24-hour-clock",
+"name": "Convert to the 24 hour clock",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g3-convert-between-analogue-and-digital-times",
+"name": "Convert between analogue and digital times",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-convert-between-analogue-and-digital-times",
+"name": "Convert between analogue and digital times",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g2-hours-and-minutes-use-start-and-end-times",
+"name": "Hours and minutes - use start and end times",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-convert-to-the-24-hour-clock",
+"name": "Convert to the 24 hour clock",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
 }
 ],
 "essential": [
 {
-"slug": "g3-hours-minutes-and-seconds",
-"name": "Hours, minutes and seconds",
+"slug": "g2-tell-the-time-to-the-minute",
+"name": "Tell the time to the minute",
 "ccss": [
 "3.MD.A.1"
 ],
@@ -15091,6 +14527,14 @@
 {
 "slug": "g2-tell-the-time-to-the-minute",
 "name": "Tell the time to the minute",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-convert-between-analogue-and-digital-times",
+"name": "Convert between analogue and digital times",
 "ccss": [
 "3.MD.A.1"
 ],
@@ -15107,24 +14551,11 @@
 ]
 },
 {
-"wk": "W27",
+"wk": "W30",
 "block": "4",
 "standard": [
 {
-"slug": "g2-hours-and-minutes-use-start-and-end-times",
-"name": "Hours and minutes - use start and end times",
-"ccss": [
-"3.MD.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-convert-to-the-24-hour-clock",
-"name": "Convert to the 24 hour clock",
-"ccss": [
-"3.MD.A.1"
-],
-"review": false
+"event": "MAP Growth window (spring)"
 },
 {
 "slug": "g3-convert-from-the-24-hour-clock",
@@ -15133,9 +14564,20 @@
 "3.MD.A.1"
 ],
 "review": false
+},
+{
+"slug": "g2-solve-problems-with-time",
+"name": "Solve problems with time",
+"ccss": [
+"3.MD.A.1"
+],
+"review": false
 }
 ],
 "priority": [
+{
+"event": "MAP Growth window (spring)"
+},
 {
 "slug": "g3-convert-to-the-24-hour-clock",
 "name": "Convert to the 24 hour clock",
@@ -15153,6 +14595,9 @@
 ],
 "essential": [
 {
+"event": "MAP Growth window (spring)"
+},
+{
 "slug": "g2-hours-and-minutes-use-start-and-end-times",
 "name": "Hours and minutes - use start and end times",
 "ccss": [
@@ -15163,17 +14608,9 @@
 ]
 },
 {
-"wk": "W28",
+"wk": "W31",
 "block": "4",
 "standard": [
-{
-"slug": "g2-solve-problems-with-time",
-"name": "Solve problems with time",
-"ccss": [
-"3.MD.A.1"
-],
-"review": false
-},
 {
 "event": "Unit post-assessment \u00b7 Time"
 },
@@ -15230,11 +14667,19 @@
 },
 {
 "event": "Unit pre-assessment \u00b7 Statistics"
+},
+{
+"slug": "g3-interpret-charts",
+"name": "Interpret charts",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
 }
 ]
 },
 {
-"wk": "W29",
+"wk": "W32",
 "block": "4",
 "standard": [
 {
@@ -15268,14 +14713,6 @@
 "3.MD.B.3"
 ],
 "review": false
-},
-{
-"slug": "g3-comparison-sum-and-difference",
-"name": "Comparison, sum and difference",
-"ccss": [
-"3.MD.B.3"
-],
-"review": false
 }
 ],
 "priority": [
@@ -15298,14 +14735,6 @@
 }
 ],
 "essential": [
-{
-"slug": "g3-interpret-charts",
-"name": "Interpret charts",
-"ccss": [
-"3.MD.B.3"
-],
-"review": false
-},
 {
 "slug": "g3-comparison-sum-and-difference",
 "name": "Comparison, sum and difference",
@@ -15328,11 +14757,16 @@
 ]
 },
 {
-"wk": "W30",
+"wk": "W33",
 "block": "4",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
+"slug": "g3-comparison-sum-and-difference",
+"name": "Comparison, sum and difference",
+"ccss": [
+"3.MD.B.3"
+],
+"review": false
 },
 {
 "slug": "g3-count-squares",
@@ -15354,12 +14788,17 @@
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"slug": "g3-partition-shapes-into-equal-areas",
+"name": "Partition shapes into equal areas",
+"ccss": [
+"3.G.A.2"
+],
+"review": false
 }
 ],
 "priority": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "slug": "g3-polygons",
 "name": "Polygons",
@@ -15383,12 +14822,20 @@
 "3.G.A.1"
 ],
 "review": true
+},
+{
+"event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"slug": "g3-partition-shapes-into-equal-areas",
+"name": "Partition shapes into equal areas",
+"ccss": [
+"3.G.A.2"
+],
+"review": false
 }
 ],
 "essential": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "slug": "g3-compare-areas",
 "name": "Compare areas",
@@ -15407,39 +14854,6 @@
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
-}
-]
-},
-{
-"wk": "W31",
-"block": "5",
-"standard": [
-{
-"slug": "g3-partition-shapes-into-equal-areas",
-"name": "Partition shapes into equal areas",
-"ccss": [
-"3.G.A.2"
-],
-"review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"event": "Unit pre-assessment \u00b7 Shape"
-},
-{
-"slug": "g3-polygons",
-"name": "Polygons",
-"ccss": [
-"3.G.A.1"
-],
-"review": false
-}
-],
-"priority": [
-{
-"event": "Domain exam \u00b7 Measurement & Data"
 },
 {
 "slug": "g3-partition-shapes-into-equal-areas",
@@ -15448,758 +14862,152 @@
 "3.G.A.2"
 ],
 "review": false
-}
-],
-"essential": [
-{
-"slug": "g3-partition-shapes-into-equal-areas",
-"name": "Partition shapes into equal areas",
-"ccss": [
-"3.G.A.2"
-],
-"review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"event": "Unit pre-assessment \u00b7 Shape"
-}
-]
-},
-{
-"wk": "W32",
-"block": "5",
-"standard": [
-{
-"slug": "g3-triangles",
-"name": "Triangles",
-"ccss": [
-"3.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-quadrilaterals",
-"name": "Quadrilaterals",
-"ccss": [
-"3.G.A.1",
-"5.G.B.3"
-],
-"review": false
-},
-{
-"slug": "g3-polygons",
-"name": "Polygons",
-"ccss": [
-"3.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-triangles",
-"name": "Triangles",
-"ccss": [
-"3.G.A.1"
-],
-"review": true
-},
-{
-"event": "Domain exam \u00b7 Geometry"
-}
-],
-"priority": [
-{
-"slug": "g3-quadrilaterals",
-"name": "Quadrilaterals",
-"ccss": [
-"3.G.A.1",
-"5.G.B.3"
-],
-"review": false
-},
-{
-"slug": "g3-triangles",
-"name": "Triangles",
-"ccss": [
-"3.G.A.1"
-],
-"review": true
-},
-{
-"event": "Domain exam \u00b7 Geometry"
-}
-],
-"essential": [
-{
-"slug": "g3-triangles",
-"name": "Triangles",
-"ccss": [
-"3.G.A.1"
-],
-"review": false
-},
-{
-"slug": "g3-quadrilaterals",
-"name": "Quadrilaterals",
-"ccss": [
-"3.G.A.1",
-"5.G.B.3"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Geometry"
-}
-]
-},
-{
-"wk": "W33",
-"block": "E",
-"standard": [
-{
-"slug": "g3-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"3.OA.A.1",
-"3.MD.D.8",
-"3.NBT.A.2",
-"3.NF.A.3.D"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"3.MD.C.7",
-"3.NBT.A.1",
-"3.MD.A.1",
-"3.OA.A.2"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"3.NBT.A.2",
-"3.MD.B.3",
-"3.NF.A.2",
-"3.OA.C.7"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"3.G.A.1",
-"3.OA.D.8",
-"3.NF.A.3.B",
-"3.MD.D.8"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g3-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"3.OA.A.1",
-"3.MD.D.8",
-"3.NBT.A.2",
-"3.NF.A.3.D"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"3.MD.C.7",
-"3.NBT.A.1",
-"3.MD.A.1",
-"3.OA.A.2"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"3.G.A.1",
-"3.OA.D.8",
-"3.NF.A.3.B",
-"3.MD.D.8"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g3-7-times-table-and-division-facts",
-"name": "7 times-table and division facts",
-"ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
-],
-"review": true
 }
 ]
 },
 {
 "wk": "W34",
-"block": "E",
+"block": "5",
 "standard": [
 {
-"slug": "g3-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"3.NBT.A.1",
-"3.OA.C.7",
-"3.MD.C.7",
-"3.MD.A.1"
-],
-"review": true
+"event": "Strand placement assessment \u00b7 Geometry"
 },
 {
-"slug": "g3-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"3.MD.B.4",
-"3.NBT.A.2",
-"3.OA.C.7",
-"3.NF.A.1"
-],
-"review": true
+"event": "Unit pre-assessment \u00b7 Shape"
 },
 {
-"slug": "g3-mixed-review-7",
-"name": "Mixed review 7",
+"slug": "g3-polygons",
+"name": "Polygons",
 "ccss": [
-"3.OA.D.8",
-"3.MD.A.2",
-"3.OA.C.7",
-"3.NF.A.3.D"
+"3.G.A.1"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g3-mixed-review-8",
-"name": "Mixed review 8",
+"slug": "g3-triangles",
+"name": "Triangles",
 "ccss": [
-"3.G.A.1",
-"3.OA.A.3",
-"3.MD.C.6",
-"3.NF.A.3.B"
+"3.G.A.1"
 ],
-"review": true
-},
-{
-"slug": "g3-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"3.MD.A.2",
-"3.NBT.A.2",
-"3.OA.B.6",
-"3.MD.B.3"
-],
-"review": true
+"review": false
 }
 ],
 "priority": [
 {
-"slug": "g3-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"3.NBT.A.1",
-"3.OA.C.7",
-"3.MD.C.7",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"3.MD.B.4",
-"3.NBT.A.2",
-"3.OA.C.7",
-"3.NF.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-7",
-"name": "Mixed review 7",
-"ccss": [
-"3.OA.D.8",
-"3.MD.A.2",
-"3.OA.C.7",
-"3.NF.A.3.D"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-8",
-"name": "Mixed review 8",
+"slug": "g3-quadrilaterals",
+"name": "Quadrilaterals",
 "ccss": [
 "3.G.A.1",
-"3.OA.A.3",
-"3.MD.C.6",
-"3.NF.A.3.B"
+"5.G.B.3"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": [
 {
-"slug": "g3-9-times-table-and-division-facts",
-"name": "9 times-table and division facts",
+"slug": "g3-partition-shapes-into-equal-areas",
+"name": "Partition shapes into equal areas",
 "ccss": [
-"3.OA.B.6",
-"3.OA.C.7"
+"3.G.A.2"
 ],
-"review": true
+"review": false
+},
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Shape"
 }
 ]
 },
 {
 "wk": "W35",
-"block": "E",
+"block": "5",
 "standard": [
 {
-"slug": "g3-mixed-review-10",
-"name": "Mixed review 10",
+"slug": "g3-quadrilaterals",
+"name": "Quadrilaterals",
 "ccss": [
-"3.NBT.A.2",
-"3.OA.C.7",
-"3.NF.A.1",
-"3.MD.C.5"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-11",
-"name": "Mixed review 11",
-"ccss": [
-"3.MD.A.1",
-"3.NBT.A.2",
-"3.OA.C.7",
-"3.NF.A.3.A"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-12",
-"name": "Mixed review 12",
-"ccss": [
-"3.NBT.A.3",
-"3.OA.A.2",
-"3.MD.D.8",
-"3.NBT.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-13",
-"name": "Mixed review 13",
-"ccss": [
-"3.NBT.A.2",
-"3.OA.A.1",
-"3.OA.C.7",
-"3.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-14",
-"name": "Mixed review 14",
-"ccss": [
-"3.NF.A.1",
-"3.NBT.A.2",
-"3.OA.A.3",
-"3.OA.C.7"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g3-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"3.MD.A.2",
-"3.NBT.A.2",
-"3.OA.B.6",
-"3.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-10",
-"name": "Mixed review 10",
-"ccss": [
-"3.NBT.A.2",
-"3.OA.C.7",
-"3.NF.A.1",
-"3.MD.C.5"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-12",
-"name": "Mixed review 12",
-"ccss": [
-"3.NBT.A.3",
-"3.OA.A.2",
-"3.MD.D.8",
-"3.NBT.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-14",
-"name": "Mixed review 14",
-"ccss": [
-"3.NF.A.1",
-"3.NBT.A.2",
-"3.OA.A.3",
-"3.OA.C.7"
-],
-"review": true
-}
-],
-"essential": []
-},
-{
-"wk": "W36",
-"block": "E",
-"standard": [
-{
-"slug": "g3-mixed-review-15",
-"name": "Mixed review 15",
-"ccss": [
-"3.NBT.A.1",
-"3.OA.C.7",
-"3.OA.D.9",
-"3.MD.C.6"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-16",
-"name": "Mixed review 16",
-"ccss": [
-"3.NBT.A.2",
-"3.OA.C.7",
-"3.NF.A.1",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-17",
-"name": "Mixed review 17",
-"ccss": [
-"3.OA.C.7",
-"4.NBT.A.1",
-"2.MD.B.6",
-"3.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-18",
-"name": "Mixed review 18",
-"ccss": [
-"3.OA.C.7",
-"3.OA.A.3",
-"3.NF.A.1",
-"3.MD.D.8"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-19",
-"name": "Mixed review 19",
-"ccss": [
-"3.OA.C.7",
-"3.OA.A.2",
-"3.G.A.2",
-"3.MD.A.2"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g3-fractions-on-a-number-line",
-"name": "Fractions on a number line",
-"ccss": [
-"2.MD.B.6",
-"3.NF.A.2"
+"3.G.A.1",
+"5.G.B.3"
 ],
 "review": false
 },
 {
-"slug": "g3-mixed-review-3",
-"name": "Mixed review 3",
+"slug": "g3-polygons",
+"name": "Polygons",
 "ccss": [
-"3.NBT.A.2",
-"3.MD.B.3",
-"3.NF.A.2",
-"3.OA.C.7"
+"3.G.A.1"
 ],
 "review": true
 },
 {
-"slug": "g3-mixed-review-15",
-"name": "Mixed review 15",
+"slug": "g3-triangles",
+"name": "Triangles",
 "ccss": [
-"3.NBT.A.1",
-"3.OA.C.7",
-"3.OA.D.9",
-"3.MD.C.6"
+"3.G.A.1"
 ],
 "review": true
 },
 {
-"slug": "g3-mixed-review-18",
-"name": "Mixed review 18",
-"ccss": [
-"3.OA.C.7",
-"3.OA.A.3",
-"3.NF.A.1",
-"3.MD.D.8"
-],
-"review": true
+"event": "Domain exam \u00b7 Geometry"
 }
 ],
+"priority": [
+{
+"slug": "g3-triangles",
+"name": "Triangles",
+"ccss": [
+"3.G.A.1"
+],
+"review": true
+},
+{
+"event": "Domain exam \u00b7 Geometry"
+}
+],
+"essential": [
+{
+"slug": "g3-triangles",
+"name": "Triangles",
+"ccss": [
+"3.G.A.1"
+],
+"review": false
+},
+{
+"slug": "g3-quadrilaterals",
+"name": "Quadrilaterals",
+"ccss": [
+"3.G.A.1",
+"5.G.B.3"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Geometry"
+}
+]
+},
+{
+"wk": "W36",
+"block": "E",
+"standard": [],
+"priority": [],
 "essential": []
 },
 {
 "wk": "W37",
 "block": "E",
-"standard": [
-{
-"slug": "g3-mixed-review-20",
-"name": "Mixed review 20",
-"ccss": [
-"3.OA.C.7",
-"3.NF.A.3.D",
-"3.MD.D.8"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-21",
-"name": "Mixed review 21",
-"ccss": [
-"3.OA.C.7",
-"3.OA.D.9",
-"3.NF.A.3.B",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-22",
-"name": "Mixed review 22",
-"ccss": [
-"3.OA.B.5",
-"3.OA.B.6",
-"3.MD.C.6",
-"3.MD.A.2"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-23",
-"name": "Mixed review 23",
-"ccss": [
-"3.OA.C.7",
-"3.OA.B.5",
-"3.NF.A.3.D",
-"3.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-24",
-"name": "Mixed review 24",
-"ccss": [
-"3.OA.C.7",
-"3.OA.B.5",
-"3.MD.D.8",
-"3.G.A.1"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g3-mixed-review-16",
-"name": "Mixed review 16",
-"ccss": [
-"3.NBT.A.2",
-"3.OA.C.7",
-"3.NF.A.1",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-21",
-"name": "Mixed review 21",
-"ccss": [
-"3.OA.C.7",
-"3.OA.D.9",
-"3.NF.A.3.B",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-23",
-"name": "Mixed review 23",
-"ccss": [
-"3.OA.C.7",
-"3.OA.B.5",
-"3.NF.A.3.D",
-"3.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-24",
-"name": "Mixed review 24",
-"ccss": [
-"3.OA.C.7",
-"3.OA.B.5",
-"3.MD.D.8",
-"3.G.A.1"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g3-two-step-word-problems-with-the-four-operations",
-"name": "Two-step word problems with the four operations",
-"ccss": [
-"3.OA.D.8"
-],
-"review": true
-}
-]
+"standard": [],
+"priority": [],
+"essential": []
 },
 {
 "wk": "W38",
 "block": "E",
-"standard": [
-{
-"slug": "g3-mixed-review-25",
-"name": "Mixed review 25",
-"ccss": [
-"3.OA.B.5",
-"3.OA.D.8",
-"3.NF.A.3.B",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-26",
-"name": "Mixed review 26",
-"ccss": [
-"3.OA.C.7",
-"3.OA.A.4",
-"3.MD.D.8",
-"3.MD.B.4"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-27",
-"name": "Mixed review 27",
-"ccss": [
-"3.OA.C.7",
-"3.OA.B.6",
-"3.MD.C.7.C",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-28",
-"name": "Mixed review 28",
-"ccss": [
-"3.OA.C.7",
-"3.OA.B.5",
-"3.NF.A.2",
-"3.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-29",
-"name": "Mixed review 29",
-"ccss": [
-"3.OA.B.5",
-"3.MD.D.8",
-"3.MD.A.2",
-"3.MD.B.3"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g3-find-missing-lengths-in-rectilinear-shapes",
-"name": "Find missing lengths in rectilinear shapes",
-"ccss": [
-"3.MD.D.8"
-],
-"review": false
-},
-{
-"slug": "g3-mixed-review-13",
-"name": "Mixed review 13",
-"ccss": [
-"3.NBT.A.2",
-"3.OA.A.1",
-"3.OA.C.7",
-"3.MD.B.3"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-26",
-"name": "Mixed review 26",
-"ccss": [
-"3.OA.C.7",
-"3.OA.A.4",
-"3.MD.D.8",
-"3.MD.B.4"
-],
-"review": true
-},
-{
-"slug": "g3-mixed-review-28",
-"name": "Mixed review 28",
-"ccss": [
-"3.OA.C.7",
-"3.OA.B.5",
-"3.NF.A.2",
-"3.MD.A.1"
-],
-"review": true
-}
-],
+"standard": [],
+"priority": [],
 "essential": []
 },
 {
@@ -18803,6 +17611,9 @@
 "block": "5",
 "standard": [
 {
+"event": "MAP Growth window (spring)"
+},
+{
 "slug": "g4-kilograms-and-kilometres",
 "name": "Kilograms and kilometers",
 "ccss": [
@@ -18826,17 +17637,12 @@
 "5.MD.A.1"
 ],
 "review": false
-},
-{
-"slug": "g4-convert-units-of-time",
-"name": "Convert units of time",
-"ccss": [
-"4.MD.A.1"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"event": "MAP Growth window (spring)"
+},
 {
 "slug": "g4-kilograms-and-kilometres",
 "name": "Kilograms and kilometers",
@@ -18864,6 +17670,9 @@
 }
 ],
 "essential": [
+{
+"event": "MAP Growth window (spring)"
+},
 {
 "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
 "name": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -18895,6 +17704,14 @@
 "block": "5",
 "standard": [
 {
+"slug": "g4-convert-units-of-time",
+"name": "Convert units of time",
+"ccss": [
+"4.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
 "name": "Customary capacity: cups, pints, quarts and gallons",
 "ccss": [
@@ -18921,14 +17738,6 @@
 {
 "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
 "name": "Measurement word problems: distance, time, mass, money and capacity",
-"ccss": [
-"4.MD.A.2"
-],
-"review": false
-},
-{
-"slug": "g4-calculate-with-timetables",
-"name": "Calculate with schedules",
 "ccss": [
 "4.MD.A.2"
 ],
@@ -18988,7 +17797,12 @@
 "block": "5",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
+"slug": "g4-calculate-with-timetables",
+"name": "Calculate with schedules",
+"ccss": [
+"4.MD.A.2"
+],
+"review": false
 },
 {
 "slug": "g5-metric-measures",
@@ -19015,9 +17829,6 @@
 ],
 "priority": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
 "name": "Measurement word problems: distance, time, mass, money and capacity",
 "ccss": [
@@ -19041,9 +17852,6 @@
 }
 ],
 "essential": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "slug": "g4-multiples",
 "name": "Multiples",
@@ -19531,63 +18339,7 @@
 {
 "wk": "W38",
 "block": "E",
-"standard": [
-{
-"slug": "g4-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"4.NBT.B.4",
-"4.NF.A.1",
-"4.MD.A.3",
-"4.NBT.B.5"
-],
-"review": true
-},
-{
-"slug": "g4-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"4.NBT.B.5",
-"4.NF.A.2",
-"4.MD.C.7",
-"4.NBT.A.3"
-],
-"review": true
-},
-{
-"slug": "g4-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"4.NBT.B.6",
-"4.NF.B.3",
-"4.NF.C.7",
-"4.MD.A.3"
-],
-"review": true
-},
-{
-"slug": "g4-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"4.NBT.B.4",
-"4.NF.B.3",
-"4.NF.C.6",
-"4.OA.A.1"
-],
-"review": true
-},
-{
-"slug": "g4-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"4.OA.A.3",
-"4.NF.B.4",
-"4.MD.C.7",
-"4.NF.C.5"
-],
-"review": true
-}
-],
+"standard": [],
 "priority": [
 {
 "slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
@@ -19612,56 +18364,9 @@
 "4.NBT.B.6"
 ],
 "review": false
-},
-{
-"slug": "g4-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"4.NBT.B.4",
-"4.NF.A.1",
-"4.MD.A.3",
-"4.NBT.B.5"
-],
-"review": true
-},
-{
-"slug": "g4-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"4.NBT.B.6",
-"4.NF.B.3",
-"4.NF.C.7",
-"4.MD.A.3"
-],
-"review": true
 }
 ],
-"essential": [
-{
-"slug": "g4-round-within-1000000",
-"name": "Round within 1,000,000",
-"ccss": [
-"4.NBT.A.3"
-],
-"review": true
-},
-{
-"slug": "g4-add-whole-numbers-with-more-than-four-digits",
-"name": "Add whole numbers with more than four digits",
-"ccss": [
-"4.NBT.B.4"
-],
-"review": true
-},
-{
-"slug": "g4-subtract-whole-numbers-with-more-than-four-digits",
-"name": "Subtract whole numbers with more than four digits",
-"ccss": [
-"4.NBT.B.4"
-],
-"review": true
-}
-]
+"essential": []
 },
 {
 "wk": "W39",
@@ -19699,14 +18404,14 @@
 "id": "5",
 "name": "Geometry",
 "domain": "G",
-"from": "W23",
+"from": "W22",
 "to": "W26"
 },
 {
 "id": "2",
 "name": "Operations & Algebraic Thinking",
 "domain": "OA",
-"from": "W26",
+"from": "W27",
 "to": "W29"
 },
 {
@@ -21097,8 +19802,75 @@
 "review": false
 },
 {
+"slug": "g5-equivalent-fractions-and-simplifying",
+"name": "Equivalent fractions and simplifying",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Fractions B"
+}
+],
+"priority": [
+{
 "event": "Unit post-assessment \u00b7 Fractions B"
 },
+{
+"event": "Strand placement assessment \u00b7 Measurement"
+},
+{
+"event": "Unit pre-assessment \u00b7 Converting Units"
+},
+{
+"slug": "g5-metric-measures",
+"name": "Metric measures",
+"ccss": [
+"5.MD.A.1"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g5-equivalent-fractions-and-simplifying",
+"name": "Equivalent fractions and simplifying",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g5-equivalent-fractions-and-simplifying",
+"name": "Equivalent fractions and simplifying",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g5-divide-a-fraction-by-an-integer",
+"name": "Divide a fraction by an integer",
+"ccss": [
+"5.NF.B.7"
+],
+"review": false
+},
+{
+"slug": "g5-divide-a-fraction-by-an-integer",
+"name": "Divide a fraction by an integer",
+"ccss": [
+"5.NF.B.7"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W16",
+"block": "3",
+"standard": [
 {
 "slug": "g5-decimal-and-fraction-equivalents",
 "name": "Decimal and fraction equivalents",
@@ -21115,25 +19887,67 @@
 "5.NF.B.3"
 ],
 "review": false
+},
+{
+"slug": "g5-add-and-subtract-simple-fractions",
+"name": "Add and subtract simple fractions",
+"ccss": [
+"5.NF.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-add-or-multiply",
+"name": "Add or multiply?",
+"ccss": [
+"5.NF.B.5",
+"4.OA.A.2"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Number & Operations: Fractions"
 }
 ],
 "priority": [
 {
-"event": "Unit post-assessment \u00b7 Fractions B"
+"slug": "g5-convert-metric-measures",
+"name": "Convert metric measures",
+"ccss": [
+"5.MD.A.1",
+"4.MD.A.1"
+],
+"review": false
 },
 {
-"event": "Strand placement assessment \u00b7 Measurement"
+"slug": "g5-convert-metric-measures",
+"name": "Convert metric measures",
+"ccss": [
+"5.MD.A.1",
+"4.MD.A.1"
+],
+"review": false
 },
 {
-"event": "Unit pre-assessment \u00b7 Converting Units"
+"slug": "g5-equivalent-fractions-and-simplifying",
+"name": "Equivalent fractions and simplifying",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"event": "Domain exam \u00b7 Number & Operations: Fractions"
 }
 ],
 "essential": [
 {
-"slug": "g5-divide-a-fraction-by-an-integer",
-"name": "Divide a fraction by an integer",
+"slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+"name": "Divide a whole number by a unit fraction",
 "ccss": [
-"5.NF.B.7"
+"5.NF.B.7",
+"5.NF.B.7.B",
+"5.NF.B.7.C"
 ],
 "review": false
 },
@@ -21154,93 +19968,12 @@
 "5.NF.B.6"
 ],
 "review": false
-}
-]
 },
-{
-"wk": "W16",
-"block": "3",
-"standard": [
-{
-"slug": "g5-add-and-subtract-simple-fractions",
-"name": "Add and subtract simple fractions",
-"ccss": [
-"5.NF.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-add-or-multiply",
-"name": "Add or multiply?",
-"ccss": [
-"5.NF.B.5",
-"4.OA.A.2"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"event": "Strand placement assessment \u00b7 Measurement"
-},
-{
-"event": "Unit pre-assessment \u00b7 Converting Units"
-}
-],
-"priority": [
-{
-"slug": "g5-metric-measures",
-"name": "Metric measures",
-"ccss": [
-"5.MD.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-convert-metric-measures",
-"name": "Convert metric measures",
-"ccss": [
-"5.MD.A.1",
-"4.MD.A.1"
-],
-"review": false
-},
-{
-"event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"slug": "g5-calculate-with-metric-measures",
-"name": "Calculate with metric measures",
-"ccss": [
-"5.MD.A.1"
-],
-"review": false
-},
-{
-"slug": "g5-calculate-with-metric-measures",
-"name": "Calculate with metric measures",
-"ccss": [
-"5.MD.A.1"
-],
-"review": true
-}
-],
-"essential": [
 {
 "event": "Unit post-assessment \u00b7 Fractions B"
 },
 {
 "event": "Domain exam \u00b7 Number & Operations: Fractions"
-},
-{
-"slug": "g5-convert-metric-measures",
-"name": "Convert metric measures",
-"ccss": [
-"5.MD.A.1",
-"4.MD.A.1"
-],
-"review": false
 }
 ]
 },
@@ -21249,6 +19982,12 @@
 "block": "4",
 "standard": [
 {
+"event": "Strand placement assessment \u00b7 Measurement"
+},
+{
+"event": "Unit pre-assessment \u00b7 Converting Units"
+},
+{
 "slug": "g5-metric-measures",
 "name": "Metric measures",
 "ccss": [
@@ -21272,7 +20011,68 @@
 "5.MD.A.1"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g5-calculate-with-metric-measures",
+"name": "Calculate with metric measures",
+"ccss": [
+"5.MD.A.1"
+],
+"review": false
 },
+{
+"slug": "g5-calculate-with-metric-measures",
+"name": "Calculate with metric measures",
+"ccss": [
+"5.MD.A.1"
+],
+"review": true
+},
+{
+"event": "Strand placement assessment \u00b7 Measurement"
+},
+{
+"event": "Unit pre-assessment \u00b7 Area, Perimeter and Volume"
+}
+],
+"essential": [
+{
+"slug": "g5-convert-metric-measures",
+"name": "Convert metric measures",
+"ccss": [
+"5.MD.A.1",
+"4.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g5-convert-metric-measures",
+"name": "Convert metric measures",
+"ccss": [
+"5.MD.A.1",
+"4.MD.A.1"
+],
+"review": false
+},
+{
+"slug": "g5-calculate-with-metric-measures",
+"name": "Calculate with metric measures",
+"ccss": [
+"5.MD.A.1"
+],
+"review": false
+},
+{
+"event": "Strand placement assessment \u00b7 Measurement"
+}
+]
+},
+{
+"wk": "W18",
+"block": "4",
+"standard": [
 {
 "slug": "g5-miles-and-kilometres",
 "name": "Miles and kilometers",
@@ -21283,54 +20083,7 @@
 },
 {
 "event": "Unit post-assessment \u00b7 Converting Units"
-}
-],
-"priority": [
-{
-"event": "Strand placement assessment \u00b7 Measurement"
 },
-{
-"event": "Unit pre-assessment \u00b7 Area, Perimeter and Volume"
-},
-{
-"slug": "g4-cubic-centimetres",
-"name": "Cubic centimeters",
-"ccss": [
-"5.MD.C.3",
-"5.MD.C.4"
-],
-"review": false
-}
-],
-"essential": [
-{
-"slug": "g5-calculate-with-metric-measures",
-"name": "Calculate with metric measures",
-"ccss": [
-"5.MD.A.1"
-],
-"review": false
-},
-{
-"event": "Strand placement assessment \u00b7 Measurement"
-},
-{
-"event": "Unit pre-assessment \u00b7 Area, Perimeter and Volume"
-},
-{
-"slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
-"name": "Convert customary units of length (inches, feet, yards, miles)",
-"ccss": [
-"5.MD.A.1"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W18",
-"block": "4",
-"standard": [
 {
 "event": "Unit pre-assessment \u00b7 Area, Perimeter and Volume"
 },
@@ -21349,26 +20102,18 @@
 "5.MD.A.1"
 ],
 "review": false
-},
-{
-"slug": "g5-calculate-with-metric-measures",
-"name": "Calculate with metric measures",
-"ccss": [
-"5.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-convert-metric-measures",
-"name": "Convert metric measures",
-"ccss": [
-"5.MD.A.1",
-"4.MD.A.1"
-],
-"review": true
 }
 ],
 "priority": [
+{
+"slug": "g4-cubic-centimetres",
+"name": "Cubic centimeters",
+"ccss": [
+"5.MD.C.3",
+"5.MD.C.4"
+],
+"review": false
+},
 {
 "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
 "name": "Convert customary units of length (inches, feet, yards, miles)",
@@ -21397,27 +20142,29 @@
 ],
 "essential": [
 {
-"slug": "g5-convert-customary-units-of-weight-and-capacity",
-"name": "Convert customary units of weight and capacity",
+"event": "Unit pre-assessment \u00b7 Area, Perimeter and Volume"
+},
+{
+"slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+"name": "Convert customary units of length (inches, feet, yards, miles)",
 "ccss": [
 "5.MD.A.1"
 ],
 "review": false
 },
 {
-"slug": "g4-cubic-centimetres",
-"name": "Cubic centimeters",
+"slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+"name": "Convert customary units of length (inches, feet, yards, miles)",
 "ccss": [
-"5.MD.C.3",
-"5.MD.C.4"
+"5.MD.A.1"
 ],
 "review": false
 },
 {
-"slug": "g5-volume-counting-cubes",
-"name": "Volume - counting cubes",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
-"5.MD.C.4"
+"5.MD.A.1"
 ],
 "review": false
 }
@@ -21428,6 +20175,23 @@
 "block": "4",
 "standard": [
 {
+"slug": "g5-calculate-with-metric-measures",
+"name": "Calculate with metric measures",
+"ccss": [
+"5.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-convert-metric-measures",
+"name": "Convert metric measures",
+"ccss": [
+"5.MD.A.1",
+"4.MD.A.1"
+],
+"review": true
+},
+{
 "slug": "g4-cubic-centimetres",
 "name": "Cubic centimeters",
 "ccss": [
@@ -21451,14 +20215,6 @@
 "5.MD.C.5"
 ],
 "review": false
-},
-{
-"slug": "g5-metric-measures",
-"name": "Metric measures",
-"ccss": [
-"5.MD.A.1"
-],
-"review": true
 }
 ],
 "priority": [
@@ -21498,19 +20254,27 @@
 ],
 "essential": [
 {
-"slug": "g5-volume-of-a-cuboid",
-"name": "Volume of a rectangular prism",
+"slug": "g5-convert-customary-units-of-weight-and-capacity",
+"name": "Convert customary units of weight and capacity",
 "ccss": [
-"5.MD.C.5"
+"5.MD.A.1"
 ],
 "review": false
 },
 {
-"slug": "g5-volume-of-composite-solids",
-"name": "Volume of composite solids",
+"slug": "g4-cubic-centimetres",
+"name": "Cubic centimeters",
 "ccss": [
-"5.MD.C.5",
-"5.MD.C.5.C"
+"5.MD.C.3",
+"5.MD.C.4"
+],
+"review": false
+},
+{
+"slug": "g5-volume-counting-cubes",
+"name": "Volume - counting cubes",
+"ccss": [
+"5.MD.C.4"
 ],
 "review": false
 }
@@ -21521,6 +20285,14 @@
 "block": "4",
 "standard": [
 {
+"slug": "g5-metric-measures",
+"name": "Metric measures",
+"ccss": [
+"5.MD.A.1"
+],
+"review": true
+},
+{
 "slug": "g5-volume-of-composite-solids",
 "name": "Volume of composite solids",
 "ccss": [
@@ -21544,9 +20316,6 @@
 "5.MD.B.2"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Area, Perimeter and Volume"
 }
 ],
 "priority": [
@@ -21572,15 +20341,29 @@
 ],
 "essential": [
 {
+"slug": "g5-volume-of-a-cuboid",
+"name": "Volume of a rectangular prism",
+"ccss": [
+"5.MD.C.5"
+],
+"review": false
+},
+{
+"slug": "g5-volume-of-composite-solids",
+"name": "Volume of composite solids",
+"ccss": [
+"5.MD.C.5",
+"5.MD.C.5.C"
+],
+"review": false
+},
+{
 "slug": "g5-fraction-line-plots",
 "name": "Fraction line plots",
 "ccss": [
 "5.MD.B.2"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Area, Perimeter and Volume"
 }
 ]
 },
@@ -21588,6 +20371,9 @@
 "wk": "W21",
 "block": "4",
 "standard": [
+{
+"event": "Unit post-assessment \u00b7 Area, Perimeter and Volume"
+},
 {
 "slug": "g5-convert-customary-units-of-weight-and-capacity",
 "name": "Convert customary units of weight and capacity",
@@ -21638,6 +20424,9 @@
 }
 ],
 "essential": [
+{
+"event": "Unit post-assessment \u00b7 Area, Perimeter and Volume"
+},
 {
 "slug": "g5-volume-of-a-cuboid",
 "name": "Volume of a rectangular prism",
@@ -21653,41 +20442,14 @@
 },
 {
 "wk": "W22",
-"block": null,
-"standard": [
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"event": "Unit pre-assessment \u00b7 Position and Direction"
-}
-],
-"priority": [
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"event": "Unit pre-assessment \u00b7 Position and Direction"
-}
-],
-"essential": [
-{
-"event": "Strand placement assessment \u00b7 Geometry"
-},
-{
-"slug": "g4-read-and-plot-coordinates",
-"name": "Read and plot coordinates",
-"ccss": [
-"5.G.A.1"
-],
-"review": false
-}
-]
-},
-{
-"wk": "W23",
 "block": "5",
 "standard": [
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Position and Direction"
+},
 {
 "slug": "g4-read-and-plot-coordinates",
 "name": "Read and plot coordinates",
@@ -21707,6 +20469,12 @@
 }
 ],
 "priority": [
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"event": "Unit pre-assessment \u00b7 Position and Direction"
+},
 {
 "slug": "g5-the-first-quadrant",
 "name": "The first quadrant",
@@ -21723,6 +20491,42 @@
 "5.G.A.2"
 ],
 "review": false
+}
+],
+"essential": [
+{
+"event": "Strand placement assessment \u00b7 Geometry"
+},
+{
+"slug": "g4-read-and-plot-coordinates",
+"name": "Read and plot coordinates",
+"ccss": [
+"5.G.A.1"
+],
+"review": false
+},
+{
+"slug": "g5-the-first-quadrant",
+"name": "The first quadrant",
+"ccss": [
+"5.G.A.1",
+"5.G.A.2"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W23",
+"block": "5",
+"standard": [
+{
+"slug": "g4-problem-solving-with-coordinates",
+"name": "Problem solving with coordinates",
+"ccss": [
+"5.G.A.2"
+],
+"review": false
 },
 {
 "event": "Unit post-assessment \u00b7 Position and Direction"
@@ -21731,12 +20535,35 @@
 "event": "Unit pre-assessment \u00b7 Shape"
 }
 ],
+"priority": [
+{
+"slug": "g4-problem-solving-with-coordinates",
+"name": "Problem solving with coordinates",
+"ccss": [
+"5.G.A.2"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Position and Direction"
+},
+{
+"event": "Unit pre-assessment \u00b7 Shape"
+},
+{
+"slug": "g5-line-graphs",
+"name": "Line graphs",
+"ccss": [
+"5.G.A.2"
+],
+"review": false
+}
+],
 "essential": [
 {
-"slug": "g5-the-first-quadrant",
-"name": "The first quadrant",
+"slug": "g4-problem-solving-with-coordinates",
+"name": "Problem solving with coordinates",
 "ccss": [
-"5.G.A.1",
 "5.G.A.2"
 ],
 "review": false
@@ -21756,16 +20583,6 @@
 "block": "5",
 "standard": [
 {
-"slug": "g4-problem-solving-with-coordinates",
-"name": "Problem solving with coordinates",
-"ccss": [
-"5.G.A.2"
-],
-"review": false
-}
-],
-"priority": [
-{
 "slug": "g5-line-graphs",
 "name": "Line graphs",
 "ccss": [
@@ -21774,13 +20591,22 @@
 "review": false
 }
 ],
+"priority": [
+{
+"slug": "g4-draw-line-graphs",
+"name": "Draw line graphs",
+"ccss": [
+"5.G.A.2"
+],
+"review": false
+}
+],
 "essential": [
 {
-"slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-"name": "Classify two-dimensional figures in a hierarchy",
+"slug": "g5-line-graphs",
+"name": "Line graphs",
 "ccss": [
-"5.G.B.3",
-"5.G.B.4"
+"5.G.A.2"
 ],
 "review": false
 }
@@ -21791,34 +20617,30 @@
 "block": "5",
 "standard": [
 {
-"event": "Unit post-assessment \u00b7 Position and Direction"
-},
-{
-"event": "Unit pre-assessment \u00b7 Shape"
-},
-{
-"slug": "g5-line-graphs",
-"name": "Line graphs",
+"slug": "g4-draw-line-graphs",
+"name": "Draw line graphs",
 "ccss": [
 "5.G.A.2"
 ],
 "review": false
 },
 {
-"slug": "g4-draw-line-graphs",
-"name": "Draw line graphs",
+"slug": "g4-regular-and-irregular-polygons",
+"name": "Regular and irregular polygons",
 "ccss": [
-"5.G.A.2"
+"4.G.A.2",
+"5.G.B.3"
 ],
 "review": false
 }
 ],
 "priority": [
 {
-"slug": "g4-draw-line-graphs",
-"name": "Draw line graphs",
+"slug": "g4-regular-and-irregular-polygons",
+"name": "Regular and irregular polygons",
 "ccss": [
-"5.G.A.2"
+"4.G.A.2",
+"5.G.B.3"
 ],
 "review": false
 },
@@ -21838,6 +20660,17 @@
 "5.OA.A.1"
 ],
 "review": false
+}
+],
+"essential": [
+{
+"slug": "g4-regular-and-irregular-polygons",
+"name": "Regular and irregular polygons",
+"ccss": [
+"4.G.A.2",
+"5.G.B.3"
+],
+"review": false
 },
 {
 "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
@@ -21847,17 +20680,6 @@
 "5.G.B.4"
 ],
 "review": false
-}
-],
-"essential": [
-{
-"slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-"name": "Classify two-dimensional figures in a hierarchy",
-"ccss": [
-"5.G.B.3",
-"5.G.B.4"
-],
-"review": true
 }
 ]
 },
@@ -21879,18 +20701,18 @@
 },
 {
 "event": "Domain exam \u00b7 Geometry"
-},
-{
-"slug": "g5-mental-calculations-and-estimation",
-"name": "Mental calculations and estimation",
-"ccss": [
-"5.OA.A.2",
-"4.NBT.A.3"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+"name": "Classify two-dimensional figures in a hierarchy",
+"ccss": [
+"5.G.B.3",
+"5.G.B.4"
+],
+"review": false
+},
 {
 "event": "Unit post-assessment \u00b7 Shape"
 },
@@ -21905,20 +20727,20 @@
 },
 {
 "event": "Domain exam \u00b7 Geometry"
-},
-{
-"event": "Strand placement assessment \u00b7 Operations and Algebra"
 }
 ],
 "essential": [
 {
+"slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+"name": "Classify two-dimensional figures in a hierarchy",
+"ccss": [
+"5.G.B.3",
+"5.G.B.4"
+],
+"review": true
+},
+{
 "event": "Domain exam \u00b7 Geometry"
-},
-{
-"event": "Strand placement assessment \u00b7 Operations and Algebra"
-},
-{
-"event": "Unit pre-assessment \u00b7 Operations and Algebra"
 }
 ]
 },
@@ -21933,16 +20755,25 @@
 "5.OA.A.2",
 "4.NBT.A.3"
 ],
+"review": false
+},
+{
+"slug": "g5-mental-calculations-and-estimation",
+"name": "Mental calculations and estimation",
+"ccss": [
+"5.OA.A.2",
+"4.NBT.A.3"
+],
 "review": true
 },
 {
 "event": "Strand placement assessment \u00b7 Operations and Algebra"
-},
-{
-"event": "Unit pre-assessment \u00b7 Operations and Algebra"
 }
 ],
 "priority": [
+{
+"event": "Strand placement assessment \u00b7 Operations and Algebra"
+},
 {
 "event": "Unit pre-assessment \u00b7 Operations and Algebra"
 },
@@ -21957,6 +20788,12 @@
 ],
 "essential": [
 {
+"event": "Strand placement assessment \u00b7 Operations and Algebra"
+},
+{
+"event": "Unit pre-assessment \u00b7 Operations and Algebra"
+},
+{
 "slug": "g5-order-of-operations",
 "name": "Order of operations",
 "ccss": [
@@ -21970,6 +20807,9 @@
 "wk": "W28",
 "block": "2",
 "standard": [
+{
+"event": "Unit pre-assessment \u00b7 Operations and Algebra"
+},
 {
 "slug": "g5-order-of-operations",
 "name": "Order of operations",
@@ -21997,14 +20837,6 @@
 {
 "slug": "g5-1-step-function-machines",
 "name": "1-step function machines",
-"ccss": [
-"5.OA.A.2"
-],
-"review": false
-},
-{
-"slug": "g5-2-step-function-machines",
-"name": "2-step function machines",
 "ccss": [
 "5.OA.A.2"
 ],
@@ -22041,6 +20873,14 @@
 "name": "Write and interpret numerical expressions (words to expressions, expressions to words)",
 "ccss": [
 "5.OA.A.2"
+],
+"review": false
+},
+{
+"slug": "g5-form-ordered-pairs-from-corresponding-terms",
+"name": "Form ordered pairs from corresponding terms",
+"ccss": [
+"5.OA.B.3"
 ],
 "review": false
 }
@@ -22077,6 +20917,14 @@
 "block": "2",
 "standard": [
 {
+"slug": "g5-2-step-function-machines",
+"name": "2-step function machines",
+"ccss": [
+"5.OA.A.2"
+],
+"review": false
+},
+{
 "slug": "g5-form-ordered-pairs-from-corresponding-terms",
 "name": "Form ordered pairs from corresponding terms",
 "ccss": [
@@ -22097,25 +20945,9 @@
 },
 {
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
-},
-{
-"slug": "g5-compare-and-order-any-integers",
-"name": "Compare and order any integers",
-"ccss": [
-"4.NBT.A.2"
-],
-"review": false
 }
 ],
 "priority": [
-{
-"slug": "g5-form-ordered-pairs-from-corresponding-terms",
-"name": "Form ordered pairs from corresponding terms",
-"ccss": [
-"5.OA.B.3"
-],
-"review": false
-},
 {
 "slug": "g5-round-any-integer",
 "name": "Round any integer",
@@ -22133,7 +20965,19 @@
 "review": false
 },
 {
+"slug": "g5-mental-calculations-and-estimation",
+"name": "Mental calculations and estimation",
+"ccss": [
+"5.OA.A.2",
+"4.NBT.A.3"
+],
+"review": false
+},
+{
 "event": "Domain exam \u00b7 Operations & Algebraic Thinking"
+},
+{
+"event": "Unit post-assessment \u00b7 Operations and Algebra"
 }
 ],
 "essential": [
@@ -22169,10 +21013,39 @@
 "event": "MAP Growth window (spring)"
 },
 {
+"slug": "g5-compare-and-order-any-integers",
+"name": "Compare and order any integers",
+"ccss": [
+"4.NBT.A.2"
+],
+"review": false
+},
+{
 "slug": "g5-round-any-integer",
 "name": "Round any integer",
 "ccss": [
 "4.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g5-solve-ratio-problems-with-a-ratio-table",
+"name": "Solve ratio problems with a ratio table",
+"ccss": [
+"6.RP.A.3a"
+],
+"review": false
+}
+],
+"priority": [
+{
+"event": "MAP Growth window (spring)"
+},
+{
+"slug": "g5-solve-ratio-problems-with-a-ratio-table",
+"name": "Solve ratio problems with a ratio table",
+"ccss": [
+"6.RP.A.3a"
 ],
 "review": false
 },
@@ -22193,25 +21066,17 @@
 "review": false
 }
 ],
-"priority": [
-{
-"event": "MAP Growth window (spring)"
-},
-{
-"event": "Unit post-assessment \u00b7 Operations and Algebra"
-},
-{
-"slug": "g5-solve-ratio-problems-with-a-ratio-table",
-"name": "Solve ratio problems with a ratio table",
-"ccss": [
-"6.RP.A.3a"
-],
-"review": false
-}
-],
 "essential": [
 {
 "event": "MAP Growth window (spring)"
+},
+{
+"slug": "g5-compare-and-order-any-integers",
+"name": "Compare and order any integers",
+"ccss": [
+"4.NBT.A.2"
+],
+"review": false
 },
 {
 "slug": "g5-compare-and-order-any-integers",
@@ -22236,6 +21101,14 @@
 "block": "E",
 "standard": [
 {
+"slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+"name": "Find a percent of a number with a percent bar",
+"ccss": [
+"6.RP.A.3c"
+],
+"review": false
+},
+{
 "slug": "g5-solve-one-step-equations-with-a-bar-model",
 "name": "Solve one-step equations with a bar model",
 "ccss": [
@@ -22244,21 +21117,12 @@
 "review": false
 },
 {
-"slug": "g5-powers-of-10",
-"name": "Powers of 10",
+"slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+"name": "Use known facts to add and subtract decimals within 1",
 "ccss": [
-"5.NBT.A.2"
+"5.NBT.B.7"
 ],
-"review": true
-},
-{
-"slug": "g5-read-and-write-numbers-to-10000000",
-"name": "Read and write numbers to 10,000,000",
-"ccss": [
-"5.NBT.A.1",
-"4.NBT.A.2"
-],
-"review": true
+"review": false
 }
 ],
 "priority": [
@@ -22281,20 +21145,20 @@
 ],
 "essential": [
 {
-"slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
-"name": "Multiply up to a 4-digit number by a 2-digit number",
+"slug": "g5-solve-ratio-problems-with-a-ratio-table",
+"name": "Solve ratio problems with a ratio table",
 "ccss": [
-"5.NBT.B.5"
+"6.RP.A.3a"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g5-long-division-with-remainders",
-"name": "Long division with remainders",
+"slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+"name": "Find a percent of a number with a percent bar",
 "ccss": [
-"5.NBT.B.6"
+"6.RP.A.3c"
 ],
-"review": true
+"review": false
 }
 ]
 },
@@ -22302,253 +21166,6 @@
 "wk": "W32",
 "block": "E",
 "standard": [
-{
-"slug": "g5-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"5.NBT.B.7",
-"5.NBT.B.5",
-"5.NF.A.1",
-"5.MD.C.5"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g5-mental-calculations-and-estimation",
-"name": "Mental calculations and estimation",
-"ccss": [
-"5.OA.A.2",
-"4.NBT.A.3"
-],
-"review": false
-},
-{
-"slug": "g5-mixed-review-1",
-"name": "Mixed review 1",
-"ccss": [
-"5.NBT.B.7",
-"5.NBT.B.5",
-"5.NF.A.1",
-"5.MD.C.5"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
-"name": "Order and compare any decimals with up to 3 decimal places",
-"ccss": [
-"4.NF.C.7",
-"5.NBT.A.3"
-],
-"review": true
-},
-{
-"slug": "g5-multiply-decimals-by-decimals",
-"name": "Multiply decimals by decimals",
-"ccss": [
-"5.NBT.B.7"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W33",
-"block": "E",
-"standard": [
-{
-"slug": "g5-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"5.NBT.B.6",
-"5.NBT.A.4",
-"5.NF.B.4",
-"5.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"5.OA.A.1",
-"5.NBT.B.7",
-"5.NF.A.1",
-"5.MD.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"5.NBT.B.5",
-"5.NBT.A.3",
-"5.NF.B.7",
-"5.MD.B.2"
-],
-"review": true
-},
-{
-"slug": "g5-mixed-review-5",
-"name": "Mixed review 5",
-"ccss": [
-"5.NBT.B.6",
-"5.NF.B.4",
-"5.MD.C.5",
-"5.OA.A.1"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g5-mixed-review-2",
-"name": "Mixed review 2",
-"ccss": [
-"5.NBT.B.6",
-"5.NBT.A.4",
-"5.NF.B.4",
-"5.G.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-mixed-review-3",
-"name": "Mixed review 3",
-"ccss": [
-"5.OA.A.1",
-"5.NBT.B.7",
-"5.NF.A.1",
-"5.MD.A.1"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
-"name": "Find a percent of a number with a percent bar",
-"ccss": [
-"6.RP.A.3c"
-],
-"review": false
-},
-{
-"slug": "g5-divide-by-a-decimal",
-"name": "Divide by a decimal",
-"ccss": [
-"5.NBT.B.7"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W34",
-"block": "E",
-"standard": [
-{
-"slug": "g5-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"5.NBT.B.7",
-"5.NF.A.1",
-"5.G.A.2",
-"5.NBT.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-mixed-review-7",
-"name": "Mixed review 7",
-"ccss": [
-"5.NBT.B.5",
-"5.NF.B.4",
-"5.MD.C.4",
-"5.NBT.B.7"
-],
-"review": true
-},
-{
-"slug": "g5-mixed-review-8",
-"name": "Mixed review 8",
-"ccss": [
-"5.NBT.B.6",
-"5.NF.B.4",
-"5.MD.A.1",
-"5.G.A.2"
-],
-"review": true
-},
-{
-"slug": "g5-mixed-review-9",
-"name": "Mixed review 9",
-"ccss": [
-"5.NBT.B.6",
-"5.NF.B.7",
-"5.NBT.A.2",
-"5.NF.B.3"
-],
-"review": true
-}
-],
-"priority": [
-{
-"slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
-"name": "Use known facts to add and subtract decimals within 1",
-"ccss": [
-"5.NBT.B.7"
-],
-"review": false
-},
-{
-"slug": "g5-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"5.NBT.B.7",
-"5.NF.A.1",
-"5.G.A.2",
-"5.NBT.A.1"
-],
-"review": true
-}
-],
-"essential": [
-{
-"slug": "g5-add-and-subtract-any-two-fractions",
-"name": "Add and subtract any two fractions",
-"ccss": [
-"5.NF.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-multi-step-problems",
-"name": "Multi-step problems",
-"ccss": [
-"5.NF.A.2"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W35",
-"block": "E",
-"standard": [
-{
-"slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
-"name": "Use known facts to add and subtract decimals within 1",
-"ccss": [
-"5.NBT.B.7"
-],
-"review": false
-},
 {
 "slug": "g4-complements-to-1",
 "name": "Complements to 1",
@@ -22576,43 +21193,51 @@
 ],
 "priority": [
 {
-"slug": "g4-complements-to-1",
-"name": "Complements to 1",
+"slug": "g5-solve-one-step-equations-with-a-bar-model",
+"name": "Solve one-step equations with a bar model",
+"ccss": [
+"6.EE.B.7"
+],
+"review": false
+},
+{
+"slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+"name": "Use known facts to add and subtract decimals within 1",
 "ccss": [
 "5.NBT.B.7"
 ],
 "review": false
 },
 {
-"slug": "g5-1-step-function-machines",
-"name": "1-step function machines",
+"slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+"name": "Use known facts to add and subtract decimals within 1",
 "ccss": [
-"5.OA.A.2"
+"5.NBT.B.7"
 ],
-"review": true
+"review": false
 }
 ],
 "essential": [
 {
-"slug": "g5-multiply-fractions-by-fractions",
-"name": "Multiply fractions by fractions",
+"slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+"name": "Find a percent of a number with a percent bar",
 "ccss": [
-"5.NF.B.4"
+"6.RP.A.3c"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g5-mixed-questions-with-fractions",
-"name": "Mixed questions with fractions",
+"slug": "g5-solve-one-step-equations-with-a-bar-model",
+"name": "Solve one-step equations with a bar model",
 "ccss": [
-"5.NF.B.6"
+"6.EE.B.7"
 ],
-"review": true
+"review": false
 }
 ]
 },
 {
-"wk": "W36",
+"wk": "W33",
 "block": "E",
 "standard": [
 {
@@ -22630,7 +21255,59 @@
 "5.NBT.B.7"
 ],
 "review": false
+}
+],
+"priority": [
+{
+"slug": "g4-complements-to-1",
+"name": "Complements to 1",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
 },
+{
+"slug": "g4-complements-to-1",
+"name": "Complements to 1",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g5-solve-one-step-equations-with-a-bar-model",
+"name": "Solve one-step equations with a bar model",
+"ccss": [
+"6.EE.B.7"
+],
+"review": false
+},
+{
+"slug": "g4-thousandths-as-fractions",
+"name": "Thousandths as fractions",
+"ccss": [
+"4.NF.C.6",
+"5.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-thousandths-as-fractions",
+"name": "Thousandths as fractions",
+"ccss": [
+"4.NF.C.6",
+"5.NBT.A.3"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W34",
+"block": "E",
+"standard": [
 {
 "slug": "g4-decimal-sequences",
 "name": "Decimal sequences",
@@ -22641,12 +21318,20 @@
 "review": false
 },
 {
-"slug": "g5-fraction-line-plots",
-"name": "Fraction line plots",
+"slug": "g4-multiply-and-divide-decimals-missing-values",
+"name": "Multiply and divide decimals - missing values",
 "ccss": [
-"5.MD.B.2"
+"5.NBT.A.2"
 ],
-"review": true
+"review": false
+},
+{
+"slug": "g5-consolidation-of-arithmetic",
+"name": "Consolidation of arithmetic",
+"ccss": [
+"5.OA.A.1"
+],
+"review": false
 }
 ],
 "priority": [
@@ -22665,67 +21350,7 @@
 "5.NBT.B.7"
 ],
 "review": false
-}
-],
-"essential": [
-{
-"slug": "g5-solve-one-step-equations-with-a-bar-model",
-"name": "Solve one-step equations with a bar model",
-"ccss": [
-"6.EE.B.7"
-],
-"review": false
 },
-{
-"slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
-"name": "Write and interpret numerical expressions (words to expressions, expressions to words)",
-"ccss": [
-"5.OA.A.2"
-],
-"review": true
-}
-]
-},
-{
-"wk": "W37",
-"block": "E",
-"standard": [
-{
-"slug": "g4-multiply-and-divide-decimals-missing-values",
-"name": "Multiply and divide decimals - missing values",
-"ccss": [
-"5.NBT.A.2"
-],
-"review": false
-},
-{
-"slug": "g5-the-first-quadrant",
-"name": "The first quadrant",
-"ccss": [
-"5.G.A.1",
-"5.G.A.2"
-],
-"review": true
-},
-{
-"slug": "g5-subtract-mixed-numbers",
-"name": "Subtract mixed numbers",
-"ccss": [
-"5.NF.A.1"
-],
-"review": true
-},
-{
-"slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
-"name": "Classify two-dimensional figures in a hierarchy",
-"ccss": [
-"5.G.B.3",
-"5.G.B.4"
-],
-"review": true
-}
-],
-"priority": [
 {
 "slug": "g4-subtract-decimals-with-different-numbers-of-decimal-places",
 "name": "Subtract decimals with different numbers of decimal places",
@@ -22733,48 +21358,31 @@
 "5.NBT.B.7"
 ],
 "review": false
-},
-{
-"slug": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
-"name": "Efficient strategies for adding and subtracting decimals",
-"ccss": [
-"5.NBT.B.7"
-],
-"review": false
 }
 ],
 "essential": [
 {
-"slug": "g5-volume-of-a-cuboid",
-"name": "Volume of a rectangular prism",
+"slug": "g4-round-to-the-nearest-whole-number",
+"name": "Round to the nearest whole number",
 "ccss": [
-"5.MD.C.5"
+"5.NBT.A.4"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g5-the-first-quadrant",
-"name": "The first quadrant",
+"slug": "g4-round-to-the-nearest-whole-number",
+"name": "Round to the nearest whole number",
 "ccss": [
-"5.G.A.1",
-"5.G.A.2"
+"5.NBT.A.4"
 ],
-"review": true
+"review": false
 }
 ]
 },
 {
-"wk": "W38",
+"wk": "W35",
 "block": "E",
 "standard": [
-{
-"slug": "g5-consolidation-of-arithmetic",
-"name": "Consolidation of arithmetic",
-"ccss": [
-"5.OA.A.1"
-],
-"review": false
-},
 {
 "slug": "g5-problem-solving-across-strands",
 "name": "Problem solving across strands",
@@ -22802,6 +21410,14 @@
 ],
 "priority": [
 {
+"slug": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
+"name": "Efficient strategies for adding and subtracting decimals",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
+},
+{
 "slug": "g4-decimal-sequences",
 "name": "Decimal sequences",
 "ccss": [
@@ -22809,37 +21425,100 @@
 "5.OA.B.3"
 ],
 "review": false
-},
-{
-"slug": "g5-fraction-line-plots",
-"name": "Fraction line plots",
-"ccss": [
-"5.MD.B.2"
-],
-"review": true
 }
 ],
 "essential": [
 {
-"slug": "g5-convert-metric-measures",
-"name": "Convert metric measures",
+"slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+"name": "Use known facts to add and subtract decimals within 1",
 "ccss": [
-"5.MD.A.1",
-"4.MD.A.1"
+"5.NBT.B.7"
 ],
-"review": true
+"review": false
 },
 {
-"slug": "g5-divide-a-whole-number-by-a-unit-fraction",
-"name": "Divide a whole number by a unit fraction",
+"slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+"name": "Use known facts to add and subtract decimals within 1",
 "ccss": [
-"5.NF.B.7",
-"5.NF.B.7.B",
-"5.NF.B.7.C"
+"5.NBT.B.7"
 ],
-"review": true
+"review": false
 }
 ]
+},
+{
+"wk": "W36",
+"block": "E",
+"standard": [
+{
+"slug": "g4-thousandths-as-fractions",
+"name": "Thousandths as fractions",
+"ccss": [
+"4.NF.C.6",
+"5.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-round-to-the-nearest-whole-number",
+"name": "Round to the nearest whole number",
+"ccss": [
+"5.NBT.A.4"
+],
+"review": false
+}
+],
+"priority": [
+{
+"slug": "g4-thousandths-as-fractions",
+"name": "Thousandths as fractions",
+"ccss": [
+"4.NF.C.6",
+"5.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g4-round-to-the-nearest-whole-number",
+"name": "Round to the nearest whole number",
+"ccss": [
+"5.NBT.A.4"
+],
+"review": false
+}
+],
+"essential": [
+{
+"slug": "g4-complements-to-1",
+"name": "Complements to 1",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
+},
+{
+"slug": "g4-complements-to-1",
+"name": "Complements to 1",
+"ccss": [
+"5.NBT.B.7"
+],
+"review": false
+}
+]
+},
+{
+"wk": "W37",
+"block": "E",
+"standard": [],
+"priority": [],
+"essential": []
+},
+{
+"wk": "W38",
+"block": "E",
+"standard": [],
+"priority": [],
+"essential": []
 },
 {
 "wk": "W39",

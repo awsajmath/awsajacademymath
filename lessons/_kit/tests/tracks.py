@@ -24,6 +24,7 @@ TRACKS = ('essential', 'priority', 'standard')   # Essential pacing (HANDOFF_STR
 TRACK_NAME = {'essential': 'Essential', 'priority': 'Priority', 'standard': 'Normal'}
 TRACK_FILE = {'essential': 'intervention',   # file names kept so published links still work
               'priority': 'priority', 'standard': 'normal'}
+JANUARY = 15                                                      # the first week of the January plans (pacing_january.py)
 TRACK_PACE = {'essential': 2, 'priority': 3, 'standard': 4}       # lessons per week (Tim, 28 Nov)
 
 Lesson = namedtuple('Lesson', 'title week L published codes')
@@ -167,10 +168,15 @@ def lessons_by_track(uid):
         late = [wk for wk, st in ents if t < wk <= ex and _unit_entry(st, g, steps) and norm(st['n']) not in before
                 and norm(st['n']) in stdn]
         if late and tr != 'standard': t = max(late)
+        # "If the unit did not teach it, it should not be tested": from January a lesson after the unit's own post-assessment on
+        # this pacing is not on its test (Grade 1 and 5, weeks 15 to 38). The tests of weeks 1 to 14 were given and stay.
+        post = next((i for i, (wk, st) in enumerate(ents) if wk >= JANUARY and st.get('k') == 'upost' and st.get('u') == uid), None)
+        if post is not None: t = min(t, ents[post][0])
+        given = next((i for i, (wk, st) in enumerate(ents) if st.get('k') == 'upost' and st.get('u') == uid), len(ents))
         tw[tr] = t
         seen, ls, sk = set(), [], []
-        for wk, st in ents:
-            if wk > t or not _unit_entry(st, g, steps): continue
+        for i, (wk, st) in enumerate(ents):
+            if wk > t or not _unit_entry(st, g, steps) or (wk >= JANUARY and i > given): continue
             n = norm(st['n'])
             if n in seen: continue
             seen.add(n)

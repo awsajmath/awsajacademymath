@@ -7,12 +7,12 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | Grade | Units | Tests | Questions | With new numbers | Gate FAIL |
 |---|---|---|---|---|---|
 | PK | 17 | 102 | 574 | 23 (4%) | 0 |
-| K | 11 | 66 | 428 | 168 (39%) | 0 |
+| K | 11 | 66 | 422 | 168 (39%) | 0 |
 | G1 | 7 | 42 | 310 | 118 (38%) | 0 |
-| G2 | 10 | 60 | 354 | 154 (43%) | 0 |
-| G3 | 11 | 66 | 532 | 169 (31%) | 0 |
+| G2 | 10 | 60 | 366 | 158 (43%) | 0 |
+| G3 | 11 | 66 | 534 | 173 (32%) | 0 |
 | G4 | 13 | 74 | 583 | 170 (29%) | 0 |
-| G5 | 13 | 70 | 438 | 115 (26%) | 0 |
+| G5 | 13 | 70 | 440 | 114 (25%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.MD.4 Time, G1.G.3 Position and Direction, G1.MD.3 Mass, Capacity and Temperature, G1.OA.2 Multiplication and Division, G2.OA.2 Multiplication and Division B, G3.MD.3 Money, G4.MD.4 Volume, G5.MD.3 Statistics.
 
@@ -1058,16 +1058,16 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 4 / 4 | 0 of 8 | W29 | 0 FAIL, 8 WARN |
-| Priority pacing | 1 | 1 | 3 / 3 | 0 of 6 | W29 | 0 FAIL, 6 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W29 | 0 FAIL, 6 WARN |
+| Standard pacing | 2 | 2 | 4 / 4 | 0 of 8 | W34 | 0 FAIL, 8 WARN |
+| Priority pacing | 1 | 1 | 3 / 3 | 0 of 6 | W34 | 0 FAIL, 6 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W34 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Count in 10s | `K_Count_in_10s` | W08 | K.CC.A.1, 2.NBT.A.2 | 1 (K.CC.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.CC.A.1; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 4) |
-| Make doubles | `K_Make_doubles` | W29 | K.OA.A.1, 1.OA.C.6 | 3 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Make doubles | `K_Make_doubles` | W34 | K.OA.A.1, 1.OA.C.6 | 3 (K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
 
 ### Priority pacing
 
@@ -1094,72 +1094,72 @@ Pre Part 1 (all pacings): grades PK; 4 questions; thin; gate 0 FAIL, 3 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 17 | 8 | 8 / 8 | 14 of 16 | W26 | 0 FAIL, 11 WARN |
-| Priority pacing | 17 | 8 | 8 / 8 | 14 of 16 | W26 | 0 FAIL, 11 WARN |
-| Essential pacing | 14 | 8 | 8 / 8 | 14 of 16 | W27 | 0 FAIL, 8 WARN |
+| Standard pacing | 17 | 8 | 8 / 8 | 14 of 16 | W31 | 0 FAIL, 11 WARN |
+| Priority pacing | 17 | 8 | 8 / 8 | 14 of 16 | W31 | 0 FAIL, 11 WARN |
+| Essential pacing | 14 | 8 | 8 / 8 | 14 of 16 | W32 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Introduce parts and wholes | `K_Introduce_parts_and_wholes` | W21 | K.OA.A.1 | sampled | sampled |
-| Part-whole model | `K_Part_whole_model` | W21 | K.OA.A.3 | sampled | sampled |
-| Write number sentences | `K_Write_number_sentences` | W22 | K.OA.A.1 | 1 (K.OA.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Fact families - addition facts | `K_Fact_families_addition_facts` | W22 | K.OA.A.1, K.OA.A.3, 1.OA.B.3 | 2 (K.OA.A.1, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
-| Number bonds within 10 | `K_Number_bonds_within_10` | W22 | K.OA.A.3 | sampled | sampled |
-| Systematic number bonds within 10 | `K_Systematic_number_bonds_within_10` | W22 | K.OA.A.3 | sampled | sampled |
-| Number bonds to 10 | `K_Number_bonds_to_10` | W22 | K.OA.A.4 | 3 (K.OA.A.4; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
-| Addition - add together | `K_Addition_add_together` | W23 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Addition - add more | `K_Addition_add_more` | W23 | K.OA.A.2 | 5 (K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Addition problems | `K_Addition_problems` | W23 | K.OA.A.2 | sampled | sampled |
-| Find a part | `K_Find_a_part` | W24 | K.OA.A.3 | sampled | sampled |
-| Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W25 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | 6 (K.OA.A.1; You Do 2; numbers changed) | 6 (You Do 2) |
-| Subtraction - find a part | `K_Subtraction_find_a_part` | W25 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W25 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away (How many left) | `K_Subtraction_take_away_How_many_left` | W26 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Subtraction on a number line | `K_Subtraction_on_a_number_line` | W26 | K.OA.A.1 | sampled | sampled |
-| Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W26 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
+| Introduce parts and wholes | `K_Introduce_parts_and_wholes` | W25 | K.OA.A.1 | sampled | sampled |
+| Part-whole model | `K_Part_whole_model` | W26 | K.OA.A.3 | sampled | sampled |
+| Write number sentences | `K_Write_number_sentences` | W26 | K.OA.A.1 | 1 (K.OA.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Fact families - addition facts | `K_Fact_families_addition_facts` | W26 | K.OA.A.1, K.OA.A.3, 1.OA.B.3 | 2 (K.OA.A.1, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
+| Number bonds within 10 | `K_Number_bonds_within_10` | W27 | K.OA.A.3 | sampled | sampled |
+| Systematic number bonds within 10 | `K_Systematic_number_bonds_within_10` | W27 | K.OA.A.3 | sampled | sampled |
+| Number bonds to 10 | `K_Number_bonds_to_10` | W28 | K.OA.A.4 | 3 (K.OA.A.4; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
+| Addition - add together | `K_Addition_add_together` | W28 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Addition - add more | `K_Addition_add_more` | W28 | K.OA.A.2 | 5 (K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Addition problems | `K_Addition_problems` | W28 | K.OA.A.2 | sampled | sampled |
+| Find a part | `K_Find_a_part` | W29 | K.OA.A.3 | sampled | sampled |
+| Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W29 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | 6 (K.OA.A.1; You Do 2; numbers changed) | 6 (You Do 2) |
+| Subtraction - find a part | `K_Subtraction_find_a_part` | W30 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W30 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away (How many left) | `K_Subtraction_take_away_How_many_left` | W31 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Subtraction on a number line | `K_Subtraction_on_a_number_line` | W31 | K.OA.A.1 | sampled | sampled |
+| Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W31 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Introduce parts and wholes | `K_Introduce_parts_and_wholes` | W19 | K.OA.A.1 | sampled | sampled |
-| Part-whole model | `K_Part_whole_model` | W20 | K.OA.A.3 | sampled | sampled |
-| Write number sentences | `K_Write_number_sentences` | W21 | K.OA.A.1 | 1 (K.OA.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Fact families - addition facts | `K_Fact_families_addition_facts` | W22 | K.OA.A.1, K.OA.A.3, 1.OA.B.3 | 2 (K.OA.A.1, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
-| Number bonds within 10 | `K_Number_bonds_within_10` | W22 | K.OA.A.3 | sampled | sampled |
-| Systematic number bonds within 10 | `K_Systematic_number_bonds_within_10` | W22 | K.OA.A.3 | sampled | sampled |
-| Number bonds to 10 | `K_Number_bonds_to_10` | W23 | K.OA.A.4 | 3 (K.OA.A.4; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
-| Addition - add together | `K_Addition_add_together` | W23 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Addition - add more | `K_Addition_add_more` | W23 | K.OA.A.2 | 5 (K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Addition problems | `K_Addition_problems` | W23 | K.OA.A.2 | sampled | sampled |
-| Find a part | `K_Find_a_part` | W25 | K.OA.A.3 | sampled | sampled |
-| Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W25 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | 6 (K.OA.A.1; You Do 2; numbers changed) | 6 (You Do 2) |
-| Subtraction - find a part | `K_Subtraction_find_a_part` | W25 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W26 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away (How many left) | `K_Subtraction_take_away_How_many_left` | W26 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
-| Subtraction on a number line | `K_Subtraction_on_a_number_line` | W26 | K.OA.A.1 | sampled | sampled |
-| Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W26 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
+| Introduce parts and wholes | `K_Introduce_parts_and_wholes` | W22 | K.OA.A.1 | sampled | sampled |
+| Part-whole model | `K_Part_whole_model` | W23 | K.OA.A.3 | sampled | sampled |
+| Write number sentences | `K_Write_number_sentences` | W25 | K.OA.A.1 | 1 (K.OA.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Fact families - addition facts | `K_Fact_families_addition_facts` | W26 | K.OA.A.1, K.OA.A.3, 1.OA.B.3 | 2 (K.OA.A.1, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
+| Number bonds within 10 | `K_Number_bonds_within_10` | W26 | K.OA.A.3 | sampled | sampled |
+| Systematic number bonds within 10 | `K_Systematic_number_bonds_within_10` | W26 | K.OA.A.3 | sampled | sampled |
+| Number bonds to 10 | `K_Number_bonds_to_10` | W27 | K.OA.A.4 | 3 (K.OA.A.4; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
+| Addition - add together | `K_Addition_add_together` | W28 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Addition - add more | `K_Addition_add_more` | W28 | K.OA.A.2 | 5 (K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Addition problems | `K_Addition_problems` | W28 | K.OA.A.2 | sampled | sampled |
+| Find a part | `K_Find_a_part` | W29 | K.OA.A.3 | sampled | sampled |
+| Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W29 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | 6 (K.OA.A.1; You Do 2; numbers changed) | 6 (You Do 2) |
+| Subtraction - find a part | `K_Subtraction_find_a_part` | W29 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W30 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away (How many left) | `K_Subtraction_take_away_How_many_left` | W31 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Subtraction on a number line | `K_Subtraction_on_a_number_line` | W31 | K.OA.A.1 | sampled | sampled |
+| Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W31 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Introduce parts and wholes | `K_Introduce_parts_and_wholes` | W21 | K.OA.A.1 | sampled | sampled |
-| Part-whole model | `K_Part_whole_model` | W21 | K.OA.A.3 | sampled | sampled |
-| Write number sentences | `K_Write_number_sentences` | W22 | K.OA.A.1 | 1 (K.OA.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Fact families - addition facts | `K_Fact_families_addition_facts` | W22 | K.OA.A.1, K.OA.A.3, 1.OA.B.3 | 2 (K.OA.A.1, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
-| Number bonds within 10 | `K_Number_bonds_within_10` | W22 | K.OA.A.3 | sampled | sampled |
-| Number bonds to 10 | `K_Number_bonds_to_10` | W23 | K.OA.A.4 | 3 (K.OA.A.4; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
-| Addition - add together | `K_Addition_add_together` | W23 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Addition - add more | `K_Addition_add_more` | W24 | K.OA.A.2 | 5 (K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Addition problems | `K_Addition_problems` | W25 | K.OA.A.2 | sampled | sampled |
-| Find a part | `K_Find_a_part` | W25 | K.OA.A.3 | 6 (K.OA.A.3; You Do 2; numbers changed) | 6 (You Do 2) |
-| Subtraction - find a part | `K_Subtraction_find_a_part` | W26 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W26 | K.OA.A.1 | 7 (K.OA.A.1; You Do 1; numbers changed) | 7 (You Do 1) |
-| Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W27 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | sampled | sampled |
-| Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W27 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
+| Introduce parts and wholes | `K_Introduce_parts_and_wholes` | W25 | K.OA.A.1 | sampled | sampled |
+| Part-whole model | `K_Part_whole_model` | W26 | K.OA.A.3 | sampled | sampled |
+| Write number sentences | `K_Write_number_sentences` | W26 | K.OA.A.1 | 1 (K.OA.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Fact families - addition facts | `K_Fact_families_addition_facts` | W26 | K.OA.A.1, K.OA.A.3, 1.OA.B.3 | 2 (K.OA.A.1, K.OA.A.3; You Do 1; as in the lesson, no number to change) | 2 (Exit ticket 1) |
+| Number bonds within 10 | `K_Number_bonds_within_10` | W28 | K.OA.A.3 | sampled | sampled |
+| Number bonds to 10 | `K_Number_bonds_to_10` | W28 | K.OA.A.4 | 3 (K.OA.A.4; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
+| Addition - add together | `K_Addition_add_together` | W28 | K.OA.A.1 | 4 (K.OA.A.1; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Addition - add more | `K_Addition_add_more` | W29 | K.OA.A.2 | 5 (K.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Addition problems | `K_Addition_problems` | W29 | K.OA.A.2 | sampled | sampled |
+| Find a part | `K_Find_a_part` | W30 | K.OA.A.3 | 6 (K.OA.A.3; You Do 2; numbers changed) | 6 (You Do 2) |
+| Subtraction - find a part | `K_Subtraction_find_a_part` | W31 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W31 | K.OA.A.1 | 7 (K.OA.A.1; You Do 1; numbers changed) | 7 (You Do 1) |
+| Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W32 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | sampled | sampled |
+| Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W32 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
 
 ## K.OA.2 Addition and Subtraction within 20
 
@@ -1172,39 +1172,39 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 6 | 6 | 6 / 6 | 4 of 12 | W29 | 0 FAIL, 8 WARN |
-| Priority pacing | 6 | 6 | 6 / 6 | 4 of 12 | W29 | 0 FAIL, 8 WARN |
-| Essential pacing | 3 | 3 | 6 / 6 | 2 of 12 | W29 | 0 FAIL, 10 WARN |
+| Standard pacing | 6 | 6 | 6 / 6 | 4 of 12 | W34 | 0 FAIL, 8 WARN |
+| Priority pacing | 6 | 6 | 6 / 6 | 4 of 12 | W34 | 0 FAIL, 8 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 2 of 12 | W34 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract within 5 written vertically (column form) | `K_Add_subtract_within_5_column` | W27 | K.OA.A.5 | 1 (K.OA.A.5; You Do 5; numbers changed) | 1 (You Do 5) |
-| Add by counting on within 10 | `K_Add_by_counting_on_within_20` | W27 | K.OA.A.2, K.OA.A.1, K.CC.A.2, 1.OA.C.6 | 2 (K.OA.A.2, K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Doubles | `K_Doubles` | W27 | K.OA.A.1, 1.OA.C.6 | 3 (K.OA.A.1; Exit ticket 2; as in the lesson, no number to change); 5 (K.OA.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 1); 5 (You Do 2) |
-| Subtraction - counting back | `K_Subtraction_counting_back` | W28 | K.OA.A.2, K.OA.A.1, 1.OA.C.5 | 4 (K.OA.A.2, K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 5) |
-| Subtraction - finding the difference | `K_Subtraction_finding_the_difference` | W28 | K.OA.A.1, 1.OA.C.5 | sampled | sampled |
-| Missing number problems | `K_Missing_number_problems` | W29 | K.OA.A.1, 1.OA.D.8 | 6 (K.OA.A.1; You Do 3; numbers changed) | 6 (You Do 3) |
+| Add and subtract within 5 written vertically (column form) | `K_Add_subtract_within_5_column` | W32 | K.OA.A.5 | 1 (K.OA.A.5; You Do 5; numbers changed) | 1 (You Do 5) |
+| Add by counting on within 10 | `K_Add_by_counting_on_within_20` | W32 | K.OA.A.2, K.OA.A.1, K.CC.A.2, 1.OA.C.6 | 2 (K.OA.A.2, K.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Doubles | `K_Doubles` | W33 | K.OA.A.1, 1.OA.C.6 | 3 (K.OA.A.1; Exit ticket 2; as in the lesson, no number to change); 5 (K.OA.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 1); 5 (You Do 2) |
+| Subtraction - counting back | `K_Subtraction_counting_back` | W33 | K.OA.A.2, K.OA.A.1, 1.OA.C.5 | 4 (K.OA.A.2, K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 5) |
+| Subtraction - finding the difference | `K_Subtraction_finding_the_difference` | W33 | K.OA.A.1, 1.OA.C.5 | sampled | sampled |
+| Missing number problems | `K_Missing_number_problems` | W34 | K.OA.A.1, 1.OA.D.8 | 6 (K.OA.A.1; You Do 3; numbers changed) | 6 (You Do 3) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add and subtract within 5 written vertically (column form) | `K_Add_subtract_within_5_column` | W28 | K.OA.A.5 | 1 (K.OA.A.5; You Do 5; numbers changed) | 1 (You Do 5) |
-| Add by counting on within 10 | `K_Add_by_counting_on_within_20` | W28 | K.OA.A.2, K.OA.A.1, K.CC.A.2, 1.OA.C.6 | 2 (K.OA.A.2, K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 5 (K.OA.A.2, K.OA.A.1; You Do 2; as in the lesson, no number to change) | 2 (You Do 1); 5 (You Do 3) |
-| Doubles | `K_Doubles` | W28 | K.OA.A.1, 1.OA.C.6 | 3 (K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
-| Subtraction - counting back | `K_Subtraction_counting_back` | W29 | K.OA.A.2, K.OA.A.1, 1.OA.C.5 | 4 (K.OA.A.2, K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 5) |
-| Subtraction - finding the difference | `K_Subtraction_finding_the_difference` | W29 | K.OA.A.1, 1.OA.C.5 | sampled | sampled |
-| Missing number problems | `K_Missing_number_problems` | W29 | K.OA.A.1, 1.OA.D.8 | 6 (K.OA.A.1; You Do 3; numbers changed) | 6 (You Do 3) |
+| Add and subtract within 5 written vertically (column form) | `K_Add_subtract_within_5_column` | W32 | K.OA.A.5 | 1 (K.OA.A.5; You Do 5; numbers changed) | 1 (You Do 5) |
+| Add by counting on within 10 | `K_Add_by_counting_on_within_20` | W33 | K.OA.A.2, K.OA.A.1, K.CC.A.2, 1.OA.C.6 | 2 (K.OA.A.2, K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 5 (K.OA.A.2, K.OA.A.1; You Do 2; as in the lesson, no number to change) | 2 (You Do 1); 5 (You Do 3) |
+| Doubles | `K_Doubles` | W33 | K.OA.A.1, 1.OA.C.6 | 3 (K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
+| Subtraction - counting back | `K_Subtraction_counting_back` | W33 | K.OA.A.2, K.OA.A.1, 1.OA.C.5 | 4 (K.OA.A.2, K.OA.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 5) |
+| Subtraction - finding the difference | `K_Subtraction_finding_the_difference` | W33 | K.OA.A.1, 1.OA.C.5 | sampled | sampled |
+| Missing number problems | `K_Missing_number_problems` | W34 | K.OA.A.1, 1.OA.D.8 | 6 (K.OA.A.1; You Do 3; numbers changed) | 6 (You Do 3) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Add by counting on within 10 | `K_Add_by_counting_on_within_20` | W28 | K.OA.A.2, K.OA.A.1, K.CC.A.2, 1.OA.C.6 | 1 (K.OA.A.2, K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.2, K.OA.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
-| Subtraction - counting back | `K_Subtraction_counting_back` | W29 | K.OA.A.2, K.OA.A.1, 1.OA.C.5 | 3 (K.OA.A.2, K.OA.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.OA.A.2, K.OA.A.1; You Do 5; as in the lesson, no number to change) | 3 (You Do 7); 4 (You Do 5) |
-| Missing number problems | `K_Missing_number_problems` | W29 | K.OA.A.1, 1.OA.D.8 | 5 (K.OA.A.1; You Do 3; numbers changed); 6 (K.OA.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 3); 6 (You Do 2) |
+| Add by counting on within 10 | `K_Add_by_counting_on_within_20` | W33 | K.OA.A.2, K.OA.A.1, K.CC.A.2, 1.OA.C.6 | 1 (K.OA.A.2, K.OA.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.OA.A.2, K.OA.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Subtraction - counting back | `K_Subtraction_counting_back` | W34 | K.OA.A.2, K.OA.A.1, 1.OA.C.5 | 3 (K.OA.A.2, K.OA.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.OA.A.2, K.OA.A.1; You Do 5; as in the lesson, no number to change) | 3 (You Do 7); 4 (You Do 5) |
+| Missing number problems | `K_Missing_number_problems` | W34 | K.OA.A.1, 1.OA.D.8 | 5 (K.OA.A.1; You Do 3; numbers changed); 6 (K.OA.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 3); 6 (You Do 2) |
 
 ## K.NBT.1 Place Value within 50
 
@@ -1351,9 +1351,9 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 7 | 7 / 7 | 6 of 14 | W16 | 0 FAIL, 6 WARN |
-| Priority pacing | 6 | 6 | 6 / 6 | 6 of 12 | W16 | 0 FAIL, 4 WARN |
-| Essential pacing | 6 | 6 | 6 / 6 | 6 of 12 | W16 | 0 FAIL, 4 WARN |
+| Standard pacing | 7 | 7 | 7 / 7 | 6 of 14 | W17 | 0 FAIL, 6 WARN |
+| Priority pacing | 6 | 6 | 6 / 6 | 6 of 12 | W17 | 0 FAIL, 4 WARN |
+| Essential pacing | 6 | 6 | 6 / 6 | 6 of 12 | W17 | 0 FAIL, 4 WARN |
 
 ### Standard pacing
 
@@ -1362,10 +1362,10 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 | Heavier and lighter | `K_Heavier_and_lighter` | W14 | K.MD.A.1, K.MD.A.2 (readiness), K.MD.A.2 | 1 (K.MD.A.1, K.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Measure mass | `K_Measure_mass` | W15 | K.MD.A.1, K.MD.A.2 (readiness), K.MD.A.2 | 2 (K.MD.A.1, K.MD.A.2; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
 | Compare mass | `K_Compare_mass` | W15 | K.MD.A.2 | 3 (K.MD.A.2; You Do 3; numbers changed) | 3 (You Do 3) |
-| Full and empty | `K_Full_and_empty` | W15 | K.MD.A.1 | 4 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Full and empty | `K_Full_and_empty` | W16 | K.MD.A.1 | 4 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Compare volume | `K_Compare_volume` | W16 | K.MD.A.2 | 5 (K.MD.A.2; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1) |
-| Measure capacity | `K_Measure_capacity` | W16 | K.MD.A.1, K.MD.A.2 (readiness), K.MD.A.2 | 6 (K.MD.A.1, K.MD.A.2; You Do 1; numbers changed) | 6 (You Do 1) |
-| Compare capacity | `K_Compare_capacity` | W16 | K.MD.A.2 | 7 (K.MD.A.2; You Do 6; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| Measure capacity | `K_Measure_capacity` | W17 | K.MD.A.1, K.MD.A.2 (readiness), K.MD.A.2 | 6 (K.MD.A.1, K.MD.A.2; You Do 1; numbers changed) | 6 (You Do 1) |
+| Compare capacity | `K_Compare_capacity` | W17 | K.MD.A.2 | 7 (K.MD.A.2; You Do 6; as in the lesson, no number to change) | 7 (Exit ticket 1) |
 
 ### Priority pacing
 
@@ -1376,7 +1376,7 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 | Compare mass | `K_Compare_mass` | W15 | K.MD.A.2 | 3 (K.MD.A.2; You Do 3; numbers changed) | 3 (You Do 3) |
 | Full and empty | `K_Full_and_empty` | W16 | K.MD.A.1 | 4 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Measure capacity | `K_Measure_capacity` | W16 | K.MD.A.1, K.MD.A.2 (readiness), K.MD.A.2 | 5 (K.MD.A.1, K.MD.A.2; You Do 1; numbers changed) | 5 (You Do 1) |
-| Compare capacity | `K_Compare_capacity` | W16 | K.MD.A.2 | 6 (K.MD.A.2; You Do 2; as in the lesson, no number to change) | 6 (You Do 3) |
+| Compare capacity | `K_Compare_capacity` | W17 | K.MD.A.2 | 6 (K.MD.A.2; You Do 2; as in the lesson, no number to change) | 6 (You Do 3) |
 
 ### Essential pacing
 
@@ -1387,7 +1387,7 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 | Compare mass | `K_Compare_mass` | W15 | K.MD.A.2 | 3 (K.MD.A.2; You Do 3; numbers changed) | 3 (You Do 3) |
 | Full and empty | `K_Full_and_empty` | W16 | K.MD.A.1 | 4 (K.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Measure capacity | `K_Measure_capacity` | W16 | K.MD.A.1, K.MD.A.2 (readiness), K.MD.A.2 | 5 (K.MD.A.1, K.MD.A.2; You Do 1; numbers changed) | 5 (You Do 1) |
-| Compare capacity | `K_Compare_capacity` | W16 | K.MD.A.2 | 6 (K.MD.A.2; You Do 6; as in the lesson, no number to change) | 6 (You Do 1) |
+| Compare capacity | `K_Compare_capacity` | W17 | K.MD.A.2 | 6 (K.MD.A.2; You Do 6; as in the lesson, no number to change) | 6 (You Do 1) |
 
 ## K.G.3 Position and Direction
 
@@ -1400,35 +1400,39 @@ Pre Part 1 (all pacings): grades PK; 2 questions; thin; gate 0 FAIL, 2 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 4 | 4 | 8 / 8 | 0 of 16 | W18 | 0 FAIL, 16 WARN |
-| Priority pacing | 4 | 4 | 8 / 8 | 0 of 16 | W18 | 0 FAIL, 16 WARN |
-| Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W18 | 0 FAIL, 12 WARN |
+| Standard pacing | 5 | 5 | 5 / 5 | 0 of 10 | W20 | 0 FAIL, 12 WARN |
+| Priority pacing | 4 | 4 | 8 / 8 | 0 of 16 | W20 | 0 FAIL, 16 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W20 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Describe turns | `K_Describe_turns` | W17 | K.G.A.1 | sampled | sampled |
-| Describe position - left and right | `K_Describe_position_left_and_right` | W17 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 2 (You Do 6); 3 (You Do 4); 4 (You Do 5) |
-| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 3; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 5); 5 (You Do 1); 6 (You Do 2) |
-| Describe position - above and below | `K_Describe_position_above_and_below` | W18 | K.G.A.1 | 1 (K.G.A.1; You Do 3; as in the lesson, no number to change); 7 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 8 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
+| Describe turns | `K_Describe_turns` | W19 | K.G.A.1 | sampled | 1 (You Do 1) |
+| Ordinal numbers | `K_Ordinal_numbers` | W19 | K.CC.B.4 (readiness) | 2 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 2 (You Do 1) |
+| Describe position - left and right | `K_Describe_position_left_and_right` | W19 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 3) |
+| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W20 | K.G.A.1 | 4 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
+| Describe position - above and below | `K_Describe_position_above_and_below` | W20 | K.G.A.1 | 1 (K.G.A.1; You Do 3; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+
+- WARN ccss: K.G.3 Standard pre 2: K.G.A.1: the lesson has no code; the unit's code
+- WARN ccss: K.G.3 Standard post 2: K.G.A.1: the lesson has no code; the unit's code
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Describe turns | `K_Describe_turns` | W17 | K.G.A.1 | sampled | sampled |
-| Describe position - left and right | `K_Describe_position_left_and_right` | W17 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
-| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 2 (K.G.A.1; You Do 6; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 2 (You Do 4); 5 (You Do 1); 6 (You Do 2) |
-| Describe position - above and below | `K_Describe_position_above_and_below` | W18 | K.G.A.1 | 1 (K.G.A.1; You Do 4; as in the lesson, no number to change); 7 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 8 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 6); 7 (You Do 1); 8 (You Do 2) |
+| Describe turns | `K_Describe_turns` | W19 | K.G.A.1 | sampled | sampled |
+| Describe position - left and right | `K_Describe_position_left_and_right` | W19 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
+| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W19 | K.G.A.1 | 2 (K.G.A.1; You Do 6; as in the lesson, no number to change); 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 2 (You Do 4); 5 (You Do 1); 6 (You Do 2) |
+| Describe position - above and below | `K_Describe_position_above_and_below` | W20 | K.G.A.1 | 1 (K.G.A.1; You Do 4; as in the lesson, no number to change); 7 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 8 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 6); 7 (You Do 1); 8 (You Do 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Describe position - above and below | `K_Describe_position_above_and_below` | W17 | K.G.A.1 | 1 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Describe position - left and right | `K_Describe_position_left_and_right` | W18 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
-| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W18 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
+| Describe position - above and below | `K_Describe_position_above_and_below` | W19 | K.G.A.1 | 1 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
+| Describe position - left and right | `K_Describe_position_left_and_right` | W19 | K.G.A.1 | 3 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (K.G.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
+| Describe position - forward and backward | `K_Describe_position_forwards_and_backwards` | W20 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (K.G.A.1; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
 
 ## K.G.1 Shape
 
@@ -1442,40 +1446,40 @@ Pre Part 1 (all pacings): grades PK; 3 questions; thin; gate 0 FAIL, 3 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 7 | 9 / 7 | 0 of 16 | W20 | 0 FAIL, 16 WARN |
-| Priority pacing | 5 | 5 | 7 / 5 | 0 of 12 | W20 | 0 FAIL, 12 WARN |
-| Essential pacing | 4 | 4 | 10 / 8 | 0 of 18 | W20 | 0 FAIL, 18 WARN |
+| Standard pacing | 7 | 7 | 9 / 7 | 0 of 16 | W23 | 0 FAIL, 16 WARN |
+| Priority pacing | 5 | 5 | 7 / 5 | 0 of 12 | W23 | 0 FAIL, 12 WARN |
+| Essential pacing | 4 | 4 | 10 / 8 | 0 of 18 | W23 | 0 FAIL, 18 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W18 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
-| Sort 3D shapes | `K_Sort_3D_shapes` | W18 | K.G.A.2, K.G.B.4 | 2 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W19 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
-| Sort 2D shapes | `K_Sort_2D_shapes` | W19 | K.G.A.2, K.G.B.4 | 5 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
-| Patterns with 2D and 3D shapes | `K_Patterns_with_2D_and_3D_shapes` | W20 | K.G.A.2 | 6 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Build and draw shapes | `K_Build_and_draw_shapes` | W20 | K.G.B.5 | 7 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2) |
-| Compose shapes from smaller shapes | `K_Compose_shapes` | W20 | K.G.B.6 | 9 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 7 (Exit ticket 2) |
+| Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W21 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Sort 3D shapes | `K_Sort_3D_shapes` | W21 | K.G.A.2, K.G.B.4 | 2 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W21 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
+| Sort 2D shapes | `K_Sort_2D_shapes` | W22 | K.G.A.2, K.G.B.4 | 5 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Patterns with 2D and 3D shapes | `K_Patterns_with_2D_and_3D_shapes` | W23 | K.G.A.2 | 6 (K.G.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Build and draw shapes | `K_Build_and_draw_shapes` | W23 | K.G.B.5 | 7 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2) |
+| Compose shapes from smaller shapes | `K_Compose_shapes` | W23 | K.G.B.6 | 9 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 7 (Exit ticket 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W19 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
-| Sort 3D shapes | `K_Sort_3D_shapes` | W19 | K.G.A.2, K.G.B.4 | 2 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W19 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
-| Build and draw shapes | `K_Build_and_draw_shapes` | W20 | K.G.B.5 | 5 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 6 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 4 (Exit ticket 2) |
-| Compose shapes from smaller shapes | `K_Compose_shapes` | W20 | K.G.B.6 | 7 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
+| Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W21 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Sort 3D shapes | `K_Sort_3D_shapes` | W21 | K.G.A.2, K.G.B.4 | 2 (K.G.A.2, K.G.B.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W22 | K.G.A.2, K.G.A.3 | 3 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 3 (Exit ticket 2) |
+| Build and draw shapes | `K_Build_and_draw_shapes` | W23 | K.G.B.5 | 5 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 6 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 4 (Exit ticket 2) |
+| Compose shapes from smaller shapes | `K_Compose_shapes` | W23 | K.G.B.6 | 7 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W19 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 2 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 3 (K.G.A.2, K.G.A.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W19 | K.G.A.2, K.G.A.3 | 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change); 5 (K.G.A.2, K.G.A.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
-| Build and draw shapes | `K_Build_and_draw_shapes` | W20 | K.G.B.5 | 6 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 7 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (K.G.B.5; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
-| Compose shapes from smaller shapes | `K_Compose_shapes` | W20 | K.G.B.6 | 9 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 10 (K.G.B.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
+| Recognize and name 2D shapes | `K_Recognise_and_name_2D_shapes` | W21 | K.G.A.2, K.G.A.3 | 1 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 2 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 3 (K.G.A.2, K.G.A.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
+| Recognize and name 3D shapes | `K_Recognise_and_name_3D_shapes` | W22 | K.G.A.2, K.G.A.3 | 4 (K.G.A.2, K.G.A.3; Exit ticket 1; as in the lesson, no number to change); 5 (K.G.A.2, K.G.A.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
+| Build and draw shapes | `K_Build_and_draw_shapes` | W23 | K.G.B.5 | 6 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 7 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (K.G.B.5; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
+| Compose shapes from smaller shapes | `K_Compose_shapes` | W23 | K.G.B.6 | 9 (K.G.B.6; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 10 (K.G.B.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ## G1.OA.1 Addition and Subtraction
 
@@ -1490,9 +1494,9 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 19 | 12 | 12 / 12 | 14 of 24 | W23 | 0 FAIL, 20 WARN |
-| Priority pacing | 19 | 12 | 12 / 12 | 14 of 24 | W23 | 0 FAIL, 20 WARN |
-| Essential pacing | 17 | 12 | 12 / 12 | 14 of 24 | W24 | 0 FAIL, 18 WARN |
+| Standard pacing | 20 | 12 | 12 / 12 | 14 of 24 | W34 | 0 FAIL, 21 WARN |
+| Priority pacing | 20 | 12 | 12 / 12 | 14 of 24 | W35 | 0 FAIL, 21 WARN |
+| Essential pacing | 17 | 12 | 12 / 12 | 14 of 24 | W35 | 0 FAIL, 18 WARN |
 
 ### Standard pacing
 
@@ -1502,21 +1506,22 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Bonds to 100 (tens) | `G1_Bonds_to_100_tens` | W06 | 1.NBT.B.2, 1.NBT.C.4, K.OA.A.4 | 1 (1.NBT.B.2, 1.NBT.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
 | Add by making 10 | `G1_Add_by_making_10` | W06 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
 | Add to the next 10 | `G1_Add_to_the_next_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
-| Add across a 10 | `G1_Add_across_a_10` | W07 | 1.NBT.C.4, 1.OA.C.6 | 2 (1.NBT.C.4, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
-| 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 3 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 6) |
-| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 4 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 5 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
-| Related facts | `G1_Related_facts` | W20 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 6 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 6 (You Do 3) |
-| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W21 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (You Do 4) |
-| Subtract across 10 | `G1_Subtract_across_10` | W21 | 1.OA.C.6 | sampled | sampled |
-| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W22 | 1.OA.D.8 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W22 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
-| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W22 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
-| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W22 | 1.OA.A.1 | sampled | sampled |
-| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W23 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
+| Add across a 10 | `G1_Add_across_a_10` | W07 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
+| 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
+| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W25 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
+| Related facts | `G1_Related_facts` | W25 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W25 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
+| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W28 | 1.OA.A.2, 1.OA.B.3 | 6 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 6 (You Do 3) |
+| Subtract across 10 | `G1_Subtract_across_10` | W28 | 1.OA.C.6 | 7 (1.OA.C.6; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
+| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W30 | 1.OA.D.8 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W31 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W31 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W31 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
+| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W32 | 1.OA.A.1 | sampled | sampled |
+| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W33 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W33 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
+| Mixed addition and subtraction | `G1_Mixed_addition_and_subtraction` | W34 | 1.NBT.C.4, 1.OA.A.1 | sampled | sampled |
 
 - WARN time: G1.OA.1 Standard: 12 items, about 12 minutes (aim: 8)
 
@@ -1528,21 +1533,22 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Bonds to 100 (tens) | `G1_Bonds_to_100_tens` | W06 | 1.NBT.B.2, 1.NBT.C.4, K.OA.A.4 | 1 (1.NBT.B.2, 1.NBT.C.4; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
 | Add by making 10 | `G1_Add_by_making_10` | W06 | 1.OA.B.3, 1.OA.C.6 | sampled | sampled |
 | Add to the next 10 | `G1_Add_to_the_next_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
-| Add across a 10 | `G1_Add_across_a_10` | W07 | 1.NBT.C.4, 1.OA.C.6 | 2 (1.NBT.C.4, 1.OA.C.6; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
-| 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 3 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 3 (You Do 6) |
-| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 4 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W20 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 5 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
-| Related facts | `G1_Related_facts` | W20 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W20 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 6 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 6 (You Do 3) |
-| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W21 | 1.OA.A.2, 1.OA.B.3 | 7 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 7 (You Do 4) |
-| Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | sampled | sampled |
-| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W22 | 1.OA.D.8 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W22 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
-| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
-| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W23 | 1.OA.A.1 | sampled | sampled |
-| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W23 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W23 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
+| Add across a 10 | `G1_Add_across_a_10` | W07 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
+| 10 more, 10 less | `G1_10_more_10_less` | W07 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
+| Add and subtract 10s | `G1_Add_and_subtract_10s` | W07 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W23 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 4 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 4 (You Do 2) |
+| Related facts | `G1_Related_facts` | W24 | 1.OA.B.4, 1.NBT.C.4, 1.NBT.C.6, 1.OA.B.3 | sampled | sampled |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W25 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 5 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 5 (You Do 3) |
+| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W27 | 1.OA.A.2, 1.OA.B.3 | 6 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 6 (You Do 3) |
+| Subtract across 10 | `G1_Subtract_across_10` | W28 | 1.OA.C.6 | 7 (1.OA.C.6; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
+| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W29 | 1.OA.D.8 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W30 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W31 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W32 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
+| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W32 | 1.OA.A.1 | sampled | sampled |
+| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W33 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W33 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
+| Mixed addition and subtraction | `G1_Mixed_addition_and_subtraction` | W34 | 1.NBT.C.4, 1.OA.A.1 | sampled | sampled |
 
 - WARN time: G1.OA.1 Priority: 12 items, about 12 minutes (aim: 8)
 
@@ -1556,17 +1562,17 @@ Pre Part 1 (all pacings): grades PK, K; 8 questions; thin; gate 0 FAIL, 4 WARN.
 | Add across a 10 | `G1_Add_across_a_10` | W06 | 1.NBT.C.4, 1.OA.C.6 | sampled | sampled |
 | 10 more, 10 less | `G1_10_more_10_less` | W06 | 1.NBT.C.5 | 2 (1.NBT.C.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 6) |
 | Add and subtract 10s | `G1_Add_and_subtract_10s` | W06 | 1.NBT.C.4, 1.NBT.C.6 | 3 (1.NBT.C.4, 1.NBT.C.6; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
-| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W20 | 1.OA.A.2, 1.OA.B.3 | 4 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 4 (You Do 4) |
-| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W21 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 5 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
-| Add and subtract 1s | `G1_Add_and_subtract_1s` | W21 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 6 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 6 (You Do 3) |
-| Subtract across 10 | `G1_Subtract_across_10` | W22 | 1.OA.C.6 | 7 (1.OA.C.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
-| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W22 | 1.OA.D.8 | sampled | sampled |
-| Compare number sentences | `G1_Compare_number_sentences` | W22 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
-| Missing number problems | `G1_Missing_number_problems` | W23 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
-| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W23 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
-| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W23 | 1.OA.A.1 | sampled | sampled |
-| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W23 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
-| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W24 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
+| Add three 1-digit numbers | `G1_Add_three_1digit_numbers` | W25 | 1.OA.A.2, 1.OA.B.3 | 4 (1.OA.A.2, 1.OA.B.3; You Do 1; as in the lesson, no number to change) | 4 (You Do 4) |
+| Fact families - addition and subtraction bonds within 20 | `G1_Fact_families_addition_and_subtraction_bonds_within_20` | W26 | 1.OA.B.3, 1.OA.B.4, 1.OA.C.6 | 5 (1.OA.B.3, 1.OA.B.4; You Do 2; numbers changed) | 5 (You Do 2) |
+| Add and subtract 1s | `G1_Add_and_subtract_1s` | W27 | 1.OA.C.5, 1.NBT.C.4, 1.OA.C.6 | 6 (1.OA.C.5, 1.NBT.C.4; You Do 3; numbers changed) | 6 (You Do 3) |
+| Subtract across 10 | `G1_Subtract_across_10` | W29 | 1.OA.C.6 | 7 (1.OA.C.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
+| Find the missing number within 20 | `G1_Find_the_missing_number_within_20` | W30 | 1.OA.D.8 | sampled | sampled |
+| Compare number sentences | `G1_Compare_number_sentences` | W31 | 1.OA.D.7 | 8 (1.OA.D.7; You Do 1; numbers changed) | 8 (You Do 1) |
+| Missing number problems | `G1_Missing_number_problems` | W31 | 1.OA.D.8 | 9 (1.OA.D.8; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Word problems: join and take away | `G1_Word_problems_join_and_take_away` | W32 | 1.OA.A.1 | 10 (1.OA.A.1; Exit ticket 1; numbers changed) | 10 (Exit ticket 1) |
+| Word problems: put together and take apart | `G1_Word_problems_put_together_and_take_apart` | W33 | 1.OA.A.1 | sampled | sampled |
+| Word problems: how many more, how many fewer | `G1_Word_problems_how_many_more_how_many_fewer` | W33 | 1.OA.A.1 | 11 (1.OA.A.1; Exit ticket 1; numbers changed) | 11 (Exit ticket 1) |
+| Solve one-step word problems within 20 using bar models | `G1_Word_problems_within_20_bar_models` | W34 | 1.OA.A.1 | 12 (1.OA.A.1; You Do 1; numbers changed) | 12 (You Do 1) |
 
 - WARN time: G1.OA.1 Essential: 12 items, about 12 minutes (aim: 8)
 
@@ -1762,14 +1768,14 @@ Pre Part 1 (all pacings): grades PK, K; 4 questions; thin; gate 0 FAIL, 4 WARN.
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
 | Standard pacing | 4 | 4 | 8 / 8 | 4 of 16 | W16 | 0 FAIL, 12 WARN |
-| Priority pacing | 4 | 4 | 8 / 8 | 4 of 16 | W16 | 0 FAIL, 12 WARN |
-| Essential pacing | 4 | 4 | 8 / 8 | 4 of 16 | W16 | 0 FAIL, 12 WARN |
+| Priority pacing | 4 | 4 | 8 / 8 | 4 of 16 | W17 | 0 FAIL, 12 WARN |
+| Essential pacing | 4 | 4 | 8 / 8 | 4 of 16 | W18 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Measure length with cubes | `G1_Measure_in_centimetres` | W15 | 1.MD.A.2, 1.MD.A.1, 2.MD.A.1 | 1 (1.MD.A.2, 1.MD.A.1; Exit ticket 1; numbers changed); 2 (1.MD.A.2, 1.MD.A.1; You Do 1; numbers changed) | 1 (Exit ticket 1); 2 (You Do 1) |
+| Measure length with cubes | `G1_Measure_in_centimetres` | W16 | 1.MD.A.2, 1.MD.A.1, 2.MD.A.1 | 1 (1.MD.A.2, 1.MD.A.1; Exit ticket 1; numbers changed); 2 (1.MD.A.2, 1.MD.A.1; You Do 1; numbers changed) | 1 (Exit ticket 1); 2 (You Do 1) |
 | Compare lengths and heights | `G1_Compare_lengths_and_heights` | W16 | 1.MD.A.1, 2.MD.A.4 | 3 (1.NBT.B.3; You Do 1; as in the lesson, no number to change); 4 (1.NBT.B.3; You Do 4; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 5) |
 | Order lengths and heights | `G1_Order_lengths_and_heights` | W16 | 1.MD.A.1, 2.MD.A.4 | 5 (1.MD.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (1.MD.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
 | Compare lengths with a string | `G1_Compare_lengths_with_a_string` | W16 | 1.MD.A.1 | 7 (1.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 8 (1.MD.A.1; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 2 (post)); 8 (You Do 2 (post)) |
@@ -1781,7 +1787,7 @@ Pre Part 1 (all pacings): grades PK, K; 4 questions; thin; gate 0 FAIL, 4 WARN.
 | Measure length with cubes | `G1_Measure_in_centimetres` | W15 | 1.MD.A.2, 1.MD.A.1, 2.MD.A.1 | 1 (1.MD.A.2, 1.MD.A.1; Exit ticket 1; numbers changed); 2 (1.MD.A.2, 1.MD.A.1; You Do 1; numbers changed) | 1 (Exit ticket 1); 2 (You Do 1) |
 | Compare lengths and heights | `G1_Compare_lengths_and_heights` | W16 | 1.MD.A.1, 2.MD.A.4 | 3 (1.NBT.B.3; You Do 1; as in the lesson, no number to change); 4 (1.NBT.B.3; You Do 4; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 5) |
 | Order lengths and heights | `G1_Order_lengths_and_heights` | W16 | 1.MD.A.1, 2.MD.A.4 | 5 (1.MD.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (1.MD.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
-| Compare lengths with a string | `G1_Compare_lengths_with_a_string` | W16 | 1.MD.A.1 | 7 (1.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 8 (1.MD.A.1; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 2 (post)); 8 (You Do 2 (post)) |
+| Compare lengths with a string | `G1_Compare_lengths_with_a_string` | W17 | 1.MD.A.1 | 7 (1.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 8 (1.MD.A.1; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 2 (post)); 8 (You Do 2 (post)) |
 
 ### Essential pacing
 
@@ -1789,8 +1795,8 @@ Pre Part 1 (all pacings): grades PK, K; 4 questions; thin; gate 0 FAIL, 4 WARN.
 |---|---|---|---|---|---|
 | Measure length with cubes | `G1_Measure_in_centimetres` | W16 | 1.MD.A.2, 1.MD.A.1, 2.MD.A.1 | 1 (1.MD.A.2, 1.MD.A.1; Exit ticket 1; numbers changed); 2 (1.MD.A.2, 1.MD.A.1; You Do 1; numbers changed) | 1 (Exit ticket 1); 2 (You Do 1) |
 | Compare lengths and heights | `G1_Compare_lengths_and_heights` | W16 | 1.MD.A.1, 2.MD.A.4 | 3 (1.NBT.B.3; You Do 1; as in the lesson, no number to change); 4 (1.NBT.B.3; You Do 4; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 5) |
-| Order lengths and heights | `G1_Order_lengths_and_heights` | W16 | 1.MD.A.1, 2.MD.A.4 | 5 (1.MD.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (1.MD.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
-| Compare lengths with a string | `G1_Compare_lengths_with_a_string` | W16 | 1.MD.A.1 | 7 (1.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 8 (1.MD.A.1; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 2 (post)); 8 (You Do 2 (post)) |
+| Order lengths and heights | `G1_Order_lengths_and_heights` | W17 | 1.MD.A.1, 2.MD.A.4 | 5 (1.MD.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (1.MD.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+| Compare lengths with a string | `G1_Compare_lengths_with_a_string` | W18 | 1.MD.A.1 | 7 (1.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 8 (1.MD.A.1; You Do 2; as in the lesson, no number to change) | 7 (Exit ticket 2 (post)); 8 (You Do 2 (post)) |
 
 ## G1.MD.4 Time
 
@@ -1802,31 +1808,31 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 3 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 3 | 1 | 3 / 3 | 2 of 6 | W17 | 0 FAIL, 6 WARN |
-| Priority pacing | 2 | 1 | 3 / 3 | 2 of 6 | W17 | 0 FAIL, 5 WARN |
-| Essential pacing | 2 | 1 | 3 / 3 | 2 of 6 | W17 | 0 FAIL, 5 WARN |
+| Standard pacing | 3 | 1 | 3 / 3 | 2 of 6 | W20 | 0 FAIL, 6 WARN |
+| Priority pacing | 2 | 1 | 3 / 3 | 2 of 6 | W20 | 0 FAIL, 5 WARN |
+| Essential pacing | 2 | 1 | 3 / 3 | 2 of 6 | W20 | 0 FAIL, 5 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W16 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
-| Hours in a day | `G1_Hours_in_a_day` | W17 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3 | sampled | sampled |
-| Minutes in an hour | `G1_Minutes_in_an_hour` | W17 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | sampled | sampled |
+| O'clock and half past | `G1_Oclock_and_half_past` | W19 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
+| Hours in a day | `G1_Hours_in_a_day` | W20 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3 | sampled | sampled |
+| Minutes in an hour | `G1_Minutes_in_an_hour` | W20 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | sampled | sampled |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W16 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
-| Minutes in an hour | `G1_Minutes_in_an_hour` | W17 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | sampled | sampled |
+| O'clock and half past | `G1_Oclock_and_half_past` | W19 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
+| Minutes in an hour | `G1_Minutes_in_an_hour` | W19 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | sampled | sampled |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| O'clock and half past | `G1_Oclock_and_half_past` | W17 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
-| Minutes in an hour | `G1_Minutes_in_an_hour` | W17 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | sampled | sampled |
+| O'clock and half past | `G1_Oclock_and_half_past` | W19 | 1.MD.B.3 | 1 (1.MD.B.3; Exit ticket 2; numbers changed); 2 (1.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 3 (1.MD.B.3; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 2); 2 (You Do 2); 3 (You Do 3) |
+| Minutes in an hour | `G1_Minutes_in_an_hour` | W20 | 1.MD.B.3 (readiness), 2.MD.C.7 (readiness), 1.MD.B.3, 4.MD.A.1 | sampled | sampled |
 
 ## G1.MD.5 Statistics
 
@@ -1838,38 +1844,38 @@ Pre Part 1 (all pacings): grades PK, K; 2 questions; thin; gate 0 FAIL, 2 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 5 | 5 | 5 / 5 | 6 of 10 | W18 | 0 FAIL, 4 WARN |
-| Priority pacing | 5 | 5 | 5 / 5 | 6 of 10 | W18 | 0 FAIL, 4 WARN |
-| Essential pacing | 4 | 4 | 8 / 8 | 8 of 16 | W19 | 0 FAIL, 8 WARN |
+| Standard pacing | 5 | 5 | 5 / 5 | 6 of 10 | W23 | 0 FAIL, 4 WARN |
+| Priority pacing | 5 | 5 | 5 / 5 | 6 of 10 | W22 | 0 FAIL, 4 WARN |
+| Essential pacing | 4 | 4 | 8 / 8 | 8 of 16 | W23 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Make tally charts | `G1_Make_tally_charts` | W18 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed) | 1 (You Do 1) |
-| Tables | `G1_Tables` | W18 | 1.MD.C.4 | 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Block diagrams | `G1_Block_diagrams` | W18 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
-| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
+| Make tally charts | `G1_Make_tally_charts` | W21 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed) | 1 (You Do 1) |
+| Tables | `G1_Tables` | W22 | 1.MD.C.4 | 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Block diagrams | `G1_Block_diagrams` | W22 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
+| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W22 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W23 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Make tally charts | `G1_Make_tally_charts` | W17 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed) | 1 (You Do 1) |
-| Tables | `G1_Tables` | W18 | 1.MD.C.4 | 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Block diagrams | `G1_Block_diagrams` | W18 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
-| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
-| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W18 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
+| Make tally charts | `G1_Make_tally_charts` | W20 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed) | 1 (You Do 1) |
+| Tables | `G1_Tables` | W20 | 1.MD.C.4 | 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Block diagrams | `G1_Block_diagrams` | W21 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed) | 3 (You Do 3) |
+| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W21 | 1.MD.C.4, 2.MD.D.10 | 4 (1.MD.C.4; Exit ticket 1; numbers changed) | 4 (Exit ticket 1) |
+| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W21 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order) | 5 (Exit ticket 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Make tally charts | `G1_Make_tally_charts` | W18 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed); 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1); 2 (Exit ticket 2) |
-| Block diagrams | `G1_Block_diagrams` | W19 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed); 4 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 3); 4 (Exit ticket 2) |
-| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W19 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; numbers changed); 6 (1.MD.C.4; You Do 1; numbers changed) | 5 (Exit ticket 1); 6 (You Do 1) |
-| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W19 | 1.MD.C.4, 2.MD.D.10 | 7 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (1.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
+| Make tally charts | `G1_Make_tally_charts` | W21 | 1.MD.C.4 | 1 (1.MD.C.4; You Do 1; numbers changed); 2 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1); 2 (Exit ticket 2) |
+| Block diagrams | `G1_Block_diagrams` | W21 | 1.MD.C.4, 2.MD.D.10 | 3 (1.MD.C.4; You Do 3; numbers changed); 4 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 3); 4 (Exit ticket 2) |
+| Draw picture graphs (1-1) | `G1_Draw_pictograms_1_1` | W22 | 1.MD.C.4, 2.MD.D.10 | 5 (1.MD.C.4; Exit ticket 1; numbers changed); 6 (1.MD.C.4; You Do 1; numbers changed) | 5 (Exit ticket 1); 6 (You Do 1) |
+| Interpret picture graphs (1-1) | `G1_Interpret_pictograms_1_1` | W23 | 1.MD.C.4, 2.MD.D.10 | 7 (1.MD.C.4; Exit ticket 1; as in the lesson, no number to change, choices in a new order); 8 (1.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ## G2.NBT.1 Place Value
 
@@ -2041,30 +2047,32 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 4 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 4 / 4 | 2 of 8 | W29 | 0 FAIL, 6 WARN |
-| Priority pacing | 2 | 2 | 4 / 4 | 2 of 8 | W30 | 0 FAIL, 6 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 2 of 8 | W30 | 0 FAIL, 6 WARN |
+| Standard pacing | 3 | 3 | 6 / 6 | 4 of 12 | W33 | 0 FAIL, 8 WARN |
+| Priority pacing | 3 | 3 | 6 / 6 | 4 of 12 | W34 | 0 FAIL, 8 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 2 of 8 | W33 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W28 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed); 2 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (You Do 2) |
-| Odd and even numbers | `G2_Odd_and_even_numbers` | W29 | 2.OA.C.3 | 3 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.OA.C.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (Exit ticket 2) |
+| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W32 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed); 2 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (You Do 2) |
+| Use arrays | `G2_Use_arrays` | W33 | 2.OA.C.4 | 3 (2.OA.C.4; You Do 2; numbers changed); 4 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Odd and even numbers | `G2_Odd_and_even_numbers` | W33 | 2.OA.C.3 | 5 (2.OA.C.3; You Do 1; as in the lesson, no number to change); 6 (2.OA.C.3; You Do 2; as in the lesson, no number to change) | 5 (Exit ticket 2); 6 (You Do 6) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W28 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed); 2 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (You Do 2) |
-| Odd and even numbers | `G2_Odd_and_even_numbers` | W30 | 2.OA.C.3 | 3 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.OA.C.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (Exit ticket 2) |
+| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W32 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed); 2 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (You Do 2) |
+| Use arrays | `G2_Use_arrays` | W33 | 2.OA.C.4 | 3 (2.OA.C.4; You Do 2; numbers changed); 4 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Odd and even numbers | `G2_Odd_and_even_numbers` | W34 | 2.OA.C.3 | 5 (2.OA.C.3; You Do 1; as in the lesson, no number to change); 6 (2.OA.C.3; You Do 2; as in the lesson, no number to change) | 5 (Exit ticket 2); 6 (You Do 6) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W28 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed); 2 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (You Do 2) |
-| Odd and even numbers | `G2_Odd_and_even_numbers` | W30 | 2.OA.C.3 | 3 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.OA.C.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (Exit ticket 2) |
+| Multiplication - equal groups | `G2_Multiplication_equal_groups` | W31 | 2.OA.C.4, 3.OA.A.1 | 1 (2.OA.C.4; Exit ticket 1; numbers changed); 2 (2.OA.C.4; You Do 1; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (You Do 2) |
+| Odd and even numbers | `G2_Odd_and_even_numbers` | W33 | 2.OA.C.3 | 3 (2.OA.C.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.OA.C.3; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (Exit ticket 2) |
 
 ## G2.MD.1 Length and Perimeter
 
@@ -2098,7 +2106,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 8 WARN.
 | Measure and estimate in inches and feet | `G2_Measure_estimate_inches_feet` | W15 | 2.MD.A.3 | sampled | sampled |
 | Compare units: inches, feet, yards and centimeters | `G2_Compare_units_inches_feet_yards_cm` | W15 | 2.MD.A.2, 2.MD.A.3 | 5 (2.MD.A.2, 2.MD.A.3; You Do 1; as in the lesson, no number to change) | 5 (You Do 4) |
 | Measure lengths of a set of objects to the nearest whole unit | `G2_Measure_set_of_objects_nearest_unit` | W15 | 2.MD.D.9 | 6 (2.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
-| Record the measurement data in a table | `G2_Record_measurement_data_in_a_table` | W15 | 2.MD.D.9 | sampled | sampled |
+| Record the measurement data in a table | `G2_Record_measurement_data_in_a_table` | W16 | 2.MD.D.9 | sampled | sampled |
 | Show measurement data on a line plot | `G2_Show_measurement_data_on_a_line_plot` | W16 | 2.MD.D.9 | 7 (2.MD.D.9; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
 | Solve 'longer by' problems using bar models | `G2_Solve_longer_by_problems_bar_models` | W16 | 2.MD.B.5 | 8 (2.MD.B.5; Exit ticket 2; numbers changed) | 8 (Exit ticket 2) |
 | Solve 'shorter by' problems using bar models | `G2_Solve_shorter_by_problems_bar_models` | W16 | 2.MD.B.5 | sampled | sampled |
@@ -2145,7 +2153,7 @@ Pre Part 1: none (none of the unit's key skills has a question from a lower grad
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 5 | 5 | 5 / 5 | 6 of 10 | W18 | 0 FAIL, 4 WARN |
+| Standard pacing | 5 | 5 | 5 / 5 | 6 of 10 | W19 | 0 FAIL, 4 WARN |
 | Priority pacing | 5 | 5 | 5 / 5 | 6 of 10 | W18 | 0 FAIL, 4 WARN |
 | Essential pacing | 5 | 5 | 5 / 5 | 6 of 10 | W19 | 0 FAIL, 4 WARN |
 
@@ -2153,20 +2161,20 @@ Pre Part 1: none (none of the unit's key skills has a question from a lower grad
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Riyals and dirhams | `G2_Pounds_and_pence` | W17 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
-| Convert riyals and dirhams | `G2_Convert_pounds_and_pence` | W17 | 2.MD.C.8 | 2 (2.MD.C.8; You Do 3; as in the lesson, no number to change) | 2 (Exit ticket 1) |
+| Riyals and dirhams | `G2_Pounds_and_pence` | W18 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
+| Convert riyals and dirhams | `G2_Convert_pounds_and_pence` | W18 | 2.MD.C.8 | 2 (2.MD.C.8; You Do 3; as in the lesson, no number to change) | 2 (Exit ticket 1) |
 | Add money (riyals and dirhams) | `G2_Add_money` | W18 | 2.MD.C.8 | 3 (2.MD.C.8; You Do 4; numbers changed) | 3 (You Do 4) |
-| Subtract money (riyals and dirhams) | `G2_Subtract_money` | W18 | 2.MD.C.8 | 4 (2.MD.C.8; You Do 1; numbers changed) | 4 (You Do 1) |
-| Find change (riyals and dirhams) | `G2_Find_change` | W18 | 1.OA.A.1, 2.MD.C.8 | 5 (2.MD.C.8; You Do 1; numbers changed) | 5 (You Do 1) |
+| Subtract money (riyals and dirhams) | `G2_Subtract_money` | W19 | 2.MD.C.8 | 4 (2.MD.C.8; You Do 1; numbers changed) | 4 (You Do 1) |
+| Find change (riyals and dirhams) | `G2_Find_change` | W19 | 1.OA.A.1, 2.MD.C.8 | 5 (2.MD.C.8; You Do 1; numbers changed) | 5 (You Do 1) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Riyals and dirhams | `G2_Pounds_and_pence` | W16 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
+| Riyals and dirhams | `G2_Pounds_and_pence` | W17 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Convert riyals and dirhams | `G2_Convert_pounds_and_pence` | W17 | 2.MD.C.8 | 2 (2.MD.C.8; You Do 3; as in the lesson, no number to change) | 2 (Exit ticket 1) |
-| Add money (riyals and dirhams) | `G2_Add_money` | W17 | 2.MD.C.8 | 3 (2.MD.C.8; You Do 4; numbers changed) | 3 (You Do 4) |
-| Subtract money (riyals and dirhams) | `G2_Subtract_money` | W17 | 2.MD.C.8 | 4 (2.MD.C.8; You Do 1; numbers changed) | 4 (You Do 1) |
+| Add money (riyals and dirhams) | `G2_Add_money` | W18 | 2.MD.C.8 | 3 (2.MD.C.8; You Do 4; numbers changed) | 3 (You Do 4) |
+| Subtract money (riyals and dirhams) | `G2_Subtract_money` | W18 | 2.MD.C.8 | 4 (2.MD.C.8; You Do 1; numbers changed) | 4 (You Do 1) |
 | Find change (riyals and dirhams) | `G2_Find_change` | W18 | 1.OA.A.1, 2.MD.C.8 | 5 (2.MD.C.8; You Do 1; numbers changed) | 5 (You Do 1) |
 
 ### Essential pacing
@@ -2176,7 +2184,7 @@ Pre Part 1: none (none of the unit's key skills has a question from a lower grad
 | Riyals and dirhams | `G2_Pounds_and_pence` | W17 | 2.MD.C.8 | 1 (2.MD.C.8; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Convert riyals and dirhams | `G2_Convert_pounds_and_pence` | W18 | 2.MD.C.8 | 2 (2.MD.C.8; You Do 3; as in the lesson, no number to change) | 2 (Exit ticket 1) |
 | Add money (riyals and dirhams) | `G2_Add_money` | W18 | 2.MD.C.8 | 3 (2.MD.C.8; You Do 4; numbers changed) | 3 (You Do 4) |
-| Subtract money (riyals and dirhams) | `G2_Subtract_money` | W18 | 2.MD.C.8 | 4 (2.MD.C.8; You Do 1; numbers changed) | 4 (You Do 1) |
+| Subtract money (riyals and dirhams) | `G2_Subtract_money` | W19 | 2.MD.C.8 | 4 (2.MD.C.8; You Do 1; numbers changed) | 4 (You Do 1) |
 | Find change (riyals and dirhams) | `G2_Find_change` | W19 | 1.OA.A.1, 2.MD.C.8 | 5 (2.MD.C.8; You Do 1; numbers changed) | 5 (You Do 1) |
 
 ## G2.MD.4 Time
@@ -2189,40 +2197,40 @@ Pre Part 1 (all pacings): grades PK, K, G1; 3 questions; thin; gate 0 FAIL, 3 WA
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 7 | 7 / 7 | 6 of 14 | W20 | 0 FAIL, 8 WARN |
-| Priority pacing | 5 | 5 | 5 / 5 | 8 of 10 | W20 | 0 FAIL, 4 WARN |
-| Essential pacing | 4 | 4 | 8 / 8 | 10 of 16 | W21 | 0 FAIL, 6 WARN |
+| Standard pacing | 7 | 7 | 7 / 7 | 6 of 14 | W22 | 0 FAIL, 8 WARN |
+| Priority pacing | 5 | 5 | 5 / 5 | 8 of 10 | W21 | 0 FAIL, 4 WARN |
+| Essential pacing | 4 | 4 | 8 / 8 | 10 of 16 | W22 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Tell the time to 5 minutes | `G2_Tell_the_time_to_5_minutes` | W19 | 2.MD.C.7 | 1 (2.MD.C.7; Exit ticket 2; numbers changed) | 1 (Exit ticket 2) |
-| Read time on a digital clock | `G2_Read_time_on_a_digital_clock` | W19 | 2.MD.C.7 | 2 (2.MD.C.7; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Use am and pm | `G2_Use_am_and_pm` | W19 | 2.MD.C.7 | 3 (2.MD.C.7; You Do 6; numbers changed); 6 (2.MD.C.7; You Do 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 6) |
-| Years, months and days | `G2_Years_months_and_days` | W19 | 2.MD.C.7 | 4 (2.MD.C.7; You Do 5; as in the lesson, no number to change) | 4 (You Do 1); 6 (You Do 2) |
-| Days and hours | `G2_Days_and_hours` | W20 | 2.MD.C.7 | 5 (2.MD.C.7; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
-| Minutes and seconds | `G2_Minutes_and_seconds` | W20 | 2.MD.C.7 | sampled | sampled |
-| Units of time | `G2_Units_of_time` | W20 | 2.MD.C.7 | 7 (2.MD.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
+| Tell the time to 5 minutes | `G2_Tell_the_time_to_5_minutes` | W20 | 2.MD.C.7 | 1 (2.MD.C.7; Exit ticket 2; numbers changed) | 1 (Exit ticket 2) |
+| Read time on a digital clock | `G2_Read_time_on_a_digital_clock` | W20 | 2.MD.C.7 | 2 (2.MD.C.7; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
+| Use am and pm | `G2_Use_am_and_pm` | W20 | 2.MD.C.7 | 3 (2.MD.C.7; You Do 6; numbers changed); 6 (2.MD.C.7; You Do 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 6) |
+| Years, months and days | `G2_Years_months_and_days` | W21 | 2.MD.C.7 | 4 (2.MD.C.7; You Do 5; as in the lesson, no number to change) | 4 (You Do 1); 6 (You Do 2) |
+| Days and hours | `G2_Days_and_hours` | W21 | 2.MD.C.7 | 5 (2.MD.C.7; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
+| Minutes and seconds | `G2_Minutes_and_seconds` | W21 | 2.MD.C.7 | sampled | sampled |
+| Units of time | `G2_Units_of_time` | W22 | 2.MD.C.7 | 7 (2.MD.C.7; You Do 3; as in the lesson, no number to change) | 7 (Exit ticket 1) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Tell the time to 5 minutes | `G2_Tell_the_time_to_5_minutes` | W19 | 2.MD.C.7 | 1 (2.MD.C.7; Exit ticket 2; numbers changed); 5 (2.MD.C.7; You Do 1; numbers changed) | 1 (Exit ticket 2) |
-| Read time on a digital clock | `G2_Read_time_on_a_digital_clock` | W19 | 2.MD.C.7 | 2 (2.MD.C.7; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
-| Use am and pm | `G2_Use_am_and_pm` | W19 | 2.MD.C.7 | 3 (2.MD.C.7; You Do 6; numbers changed) | 3 (You Do 6); 5 (You Do 6) |
-| Years, months and days | `G2_Years_months_and_days` | W19 | 2.MD.C.7 | 4 (2.MD.C.7; You Do 5; as in the lesson, no number to change) | 4 (You Do 1) |
-| Minutes and seconds | `G2_Minutes_and_seconds` | W20 | 2.MD.C.7 | sampled | sampled |
+| Read time on a digital clock | `G2_Read_time_on_a_digital_clock` | W20 | 2.MD.C.7 | 2 (2.MD.C.7; Exit ticket 1; numbers changed) | 2 (Exit ticket 1) |
+| Use am and pm | `G2_Use_am_and_pm` | W20 | 2.MD.C.7 | 3 (2.MD.C.7; You Do 6; numbers changed) | 3 (You Do 6); 5 (You Do 6) |
+| Years, months and days | `G2_Years_months_and_days` | W21 | 2.MD.C.7 | 4 (2.MD.C.7; You Do 5; as in the lesson, no number to change) | 4 (You Do 1) |
+| Minutes and seconds | `G2_Minutes_and_seconds` | W21 | 2.MD.C.7 | sampled | sampled |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Tell the time to 5 minutes | `G2_Tell_the_time_to_5_minutes` | W20 | 2.MD.C.7 | 1 (2.MD.C.7; Exit ticket 2; numbers changed); 2 (2.MD.C.7; You Do 1; numbers changed) | 1 (Exit ticket 2); 2 (You Do 1) |
+| Tell the time to 5 minutes | `G2_Tell_the_time_to_5_minutes` | W21 | 2.MD.C.7 | 1 (2.MD.C.7; Exit ticket 2; numbers changed); 2 (2.MD.C.7; You Do 1; numbers changed) | 1 (Exit ticket 2); 2 (You Do 1) |
 | Read time on a digital clock | `G2_Read_time_on_a_digital_clock` | W21 | 2.MD.C.7 | 3 (2.MD.C.7; Exit ticket 1; numbers changed); 4 (2.MD.C.7; You Do 2; numbers changed) | 3 (Exit ticket 1); 4 (You Do 2) |
-| Use am and pm | `G2_Use_am_and_pm` | W21 | 2.MD.C.7 | 5 (2.MD.C.7; You Do 6; numbers changed); 6 (2.MD.C.7; You Do 2; as in the lesson, no number to change, choices in a new order) | 5 (You Do 6); 6 (You Do 3) |
-| Years, months and days | `G2_Years_months_and_days` | W21 | 2.MD.C.7 | 7 (2.MD.C.7; You Do 5; as in the lesson, no number to change); 8 (2.MD.C.7; You Do 1; as in the lesson, no number to change) | 7 (You Do 2); 8 (You Do 4) |
+| Use am and pm | `G2_Use_am_and_pm` | W22 | 2.MD.C.7 | 5 (2.MD.C.7; You Do 6; numbers changed); 6 (2.MD.C.7; You Do 2; as in the lesson, no number to change, choices in a new order) | 5 (You Do 6); 6 (You Do 3) |
+| Years, months and days | `G2_Years_months_and_days` | W22 | 2.MD.C.7 | 7 (2.MD.C.7; You Do 5; as in the lesson, no number to change); 8 (2.MD.C.7; You Do 1; as in the lesson, no number to change) | 7 (You Do 2); 8 (You Do 4) |
 
 ## G2.MD.5 Statistics
 
@@ -2235,18 +2243,18 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 4 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 4 | 4 | 7 / 7 | 4 of 14 | W23 | 0 FAIL, 12 WARN |
-| Priority pacing | 2 | 2 | 4 / 4 | 0 of 8 | W23 | 0 FAIL, 8 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W23 | 0 FAIL, 8 WARN |
+| Standard pacing | 4 | 4 | 7 / 7 | 4 of 14 | W26 | 0 FAIL, 12 WARN |
+| Priority pacing | 2 | 2 | 4 / 4 | 0 of 8 | W26 | 0 FAIL, 8 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W26 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Interpret bar charts | `G2_Interpret_bar_charts` | W22 | 2.MD.D.10 | 1 (2.MD.D.10; You Do 3; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Draw bar charts | `G2_Draw_bar_charts` | W22 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
-| Collect and represent data | `G2_Collect_and_represent_data` | W23 | 2.MD.D.10 | 5 (2.MD.D.10; You Do 2; numbers changed); 6 (2.MD.D.10; You Do 3; numbers changed) | 5 (You Do 2); 6 (You Do 3) |
-| Two-way tables | `G2_Two_way_tables` | W23 | 2.MD.D.10 | 7 (1.OA.D.8; Exit ticket 2; as in the lesson, no number to change) | 7 (Exit ticket 2) |
+| Interpret bar charts | `G2_Interpret_bar_charts` | W25 | 2.MD.D.10 | 1 (2.MD.D.10; You Do 3; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
+| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Collect and represent data | `G2_Collect_and_represent_data` | W26 | 2.MD.D.10 | 5 (2.MD.D.10; You Do 2; numbers changed); 6 (2.MD.D.10; You Do 3; numbers changed) | 5 (You Do 2); 6 (You Do 3) |
+| Two-way tables | `G2_Two_way_tables` | W26 | 2.MD.D.10 | 7 (1.OA.D.8; Exit ticket 2; as in the lesson, no number to change) | 7 (Exit ticket 2) |
 
 - WARN ccss: G2.MD.5 Standard pre 7: 1.OA.D.8 is below G2 (the lesson has no G2 code)
 - WARN ccss: G2.MD.5 Standard post 7: 1.OA.D.8 is below G2 (the lesson has no G2 code)
@@ -2255,15 +2263,15 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 4 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Interpret bar charts | `G2_Interpret_bar_charts` | W22 | 2.MD.D.10 | 1 (2.MD.D.10; You Do 3; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Draw bar charts | `G2_Draw_bar_charts` | W23 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Interpret bar charts | `G2_Interpret_bar_charts` | W25 | 2.MD.D.10 | 1 (2.MD.D.10; You Do 3; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
+| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Interpret bar charts | `G2_Interpret_bar_charts` | W23 | 2.MD.D.10 | 1 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
-| Draw bar charts | `G2_Draw_bar_charts` | W23 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Interpret bar charts | `G2_Interpret_bar_charts` | W25 | 2.MD.D.10 | 1 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 2 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Draw bar charts | `G2_Draw_bar_charts` | W25 | 2.MD.D.10 | 3 (2.MD.D.10; Exit ticket 2; as in the lesson, no number to change); 4 (2.MD.D.10; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
 
 ## G2.G.1 Fractions A
 
@@ -2276,30 +2284,30 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 4 / 4 | 0 of 8 | W24 | 0 FAIL, 8 WARN |
-| Priority pacing | 2 | 2 | 4 / 4 | 0 of 8 | W24 | 0 FAIL, 8 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W25 | 0 FAIL, 8 WARN |
+| Standard pacing | 2 | 2 | 4 / 4 | 0 of 8 | W28 | 0 FAIL, 8 WARN |
+| Priority pacing | 2 | 2 | 4 / 4 | 0 of 8 | W28 | 0 FAIL, 8 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W28 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W23 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Understand the whole | `G2_Understand_the_whole` | W24 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
+| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W27 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
+| Understand the whole | `G2_Understand_the_whole` | W28 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W23 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Understand the whole | `G2_Understand_the_whole` | W24 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
+| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W27 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
+| Understand the whole | `G2_Understand_the_whole` | W28 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W24 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
-| Understand the whole | `G2_Understand_the_whole` | W25 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
+| Partition a rectangle into rows and columns of squares | `G2_Partition_rectangle_rows_columns_squares` | W27 | 2.G.A.2 | 1 (2.G.A.2; You Do 1; as in the lesson, no number to change); 2 (2.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 3); 2 (Exit ticket 1) |
+| Understand the whole | `G2_Understand_the_whole` | W28 | 2.G.A.3, 3.NF.A.1 | 3 (2.G.A.3; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.3; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 3 (You Do 1); 4 (You Do 2) |
 
 ## G2.G.2 Shape
 
@@ -2312,38 +2320,39 @@ Pre Part 1 (all pacings): grades PK, K, G1; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 7 | 5 | 5 / 5 | 2 of 10 | W26 | 0 FAIL, 10 WARN |
-| Priority pacing | 4 | 2 | 4 / 4 | 0 of 8 | W26 | 0 FAIL, 10 WARN |
-| Essential pacing | 3 | 2 | 4 / 4 | 0 of 8 | W26 | 0 FAIL, 9 WARN |
+| Standard pacing | 7 | 5 | 5 / 5 | 2 of 10 | W30 | 0 FAIL, 10 WARN |
+| Priority pacing | 5 | 3 | 6 / 6 | 0 of 12 | W30 | 0 FAIL, 14 WARN |
+| Essential pacing | 3 | 2 | 4 / 4 | 0 of 8 | W30 | 0 FAIL, 9 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Measure and draw accurately | `G2_Measure_and_draw_accurately` | W21 | 2.MD.A.1, 3.MD.B.4 | 1 (2.MD.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Recognize and describe 2D shapes | `G2_Recognise_and_describe_2D_shapes` | W25 | 2.G.A.1, K.G.A.2 | 2 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
-| Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W25 | 2.G.A.1, 1.G.A.1 | 3 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
-| Turns and angles | `G2_Turns_and_angles` | W26 | 2.G.A.1 | sampled | sampled |
-| Make 3D shapes | `G2_Make_3D_shapes` | W26 | 2.G.A.1, 1.G.A.1, K.G.B.5, 1.G.A.2 | 4 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
-| Right angles | `G2_Right_angles` | W26 | 2.G.A.1, 4.G.A.2 | sampled | sampled |
-| Draw polygons | `G2_Draw_polygons` | W26 | 2.G.A.1 | 5 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Measure and draw accurately | `G2_Measure_and_draw_accurately` | W23 | 2.MD.A.1, 3.MD.B.4 | 1 (2.MD.A.1; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Recognize and describe 2D shapes | `G2_Recognise_and_describe_2D_shapes` | W28 | 2.G.A.1, K.G.A.2 | 2 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W29 | 2.G.A.1, 1.G.A.1 | 3 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Turns and angles | `G2_Turns_and_angles` | W29 | 2.G.A.1 | sampled | sampled |
+| Make 3D shapes | `G2_Make_3D_shapes` | W29 | 2.G.A.1, 1.G.A.1, K.G.B.5, 1.G.A.2 | 4 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Right angles | `G2_Right_angles` | W29 | 2.G.A.1, 4.G.A.2 | sampled | sampled |
+| Draw polygons | `G2_Draw_polygons` | W30 | 2.G.A.1 | 5 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Recognize and describe 2D shapes | `G2_Recognise_and_describe_2D_shapes` | W26 | 2.G.A.1, K.G.A.2 | 1 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (2.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
-| Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W26 | 2.G.A.1, 1.G.A.1 | 3 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.1; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 4) |
-| Turns and angles | `G2_Turns_and_angles` | W26 | 2.G.A.1 | sampled | sampled |
-| Right angles | `G2_Right_angles` | W26 | 2.G.A.1, 4.G.A.2 | sampled | sampled |
+| Recognize and describe 2D shapes | `G2_Recognise_and_describe_2D_shapes` | W28 | 2.G.A.1, K.G.A.2 | 1 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (2.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
+| Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W29 | 2.G.A.1, 1.G.A.1 | 3 (2.G.A.1; You Do 2; as in the lesson, no number to change); 4 (2.G.A.1; You Do 3; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 6) |
+| Turns and angles | `G2_Turns_and_angles` | W29 | 2.G.A.1 | sampled | sampled |
+| Right angles | `G2_Right_angles` | W29 | 2.G.A.1, 4.G.A.2 | sampled | sampled |
+| Draw polygons | `G2_Draw_polygons` | W29 | 2.G.A.1 | 5 (2.G.A.1; Exit ticket 2; as in the lesson, no number to change); 6 (2.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Recognize and describe 2D shapes | `G2_Recognise_and_describe_2D_shapes` | W26 | 2.G.A.1, K.G.A.2 | 1 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (2.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
-| Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W26 | 2.G.A.1, 1.G.A.1 | 3 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.1; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 4) |
-| Right angles | `G2_Right_angles` | W26 | 2.G.A.1, 4.G.A.2 | sampled | sampled |
+| Recognize and describe 2D shapes | `G2_Recognise_and_describe_2D_shapes` | W29 | 2.G.A.1, K.G.A.2 | 1 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (2.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 4) |
+| Recognize and describe 3D shapes | `G2_Recognise_and_describe_3D_shapes` | W29 | 2.G.A.1, 1.G.A.1 | 3 (2.G.A.1; Exit ticket 1; as in the lesson, no number to change); 4 (2.G.A.1; You Do 2; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 4) |
+| Right angles | `G2_Right_angles` | W29 | 2.G.A.1, 4.G.A.2 | sampled | sampled |
 
 ## G2.OA.4 Operations and Algebra
 
@@ -2355,30 +2364,30 @@ Pre Part 1 (all pacings): grades PK, K, G1; 3 questions; thin; gate 0 FAIL, 2 WA
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 4 / 4 | 4 of 8 | W31 | 0 FAIL, 7 WARN |
-| Priority pacing | 2 | 2 | 4 / 4 | 4 of 8 | W31 | 0 FAIL, 7 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 4 of 8 | W31 | 0 FAIL, 7 WARN |
+| Standard pacing | 2 | 2 | 4 / 4 | 4 of 8 | W35 | 0 FAIL, 7 WARN |
+| Priority pacing | 2 | 2 | 4 / 4 | 4 of 8 | W35 | 0 FAIL, 7 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 4 of 8 | W35 | 0 FAIL, 7 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W30 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
-| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W31 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
+| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W34 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
+| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W35 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W30 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
-| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W31 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
+| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W34 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
+| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W35 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W31 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
-| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W31 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
+| Solve one-step word problems using bar models | `G2_One_step_word_problems_bar_models` | W34 | 2.OA.A.1 | 1 (2.OA.A.1; You Do 1; numbers changed); 2 (2.OA.A.1; Exit ticket 1; numbers changed) | 1 (You Do 1); 2 (Exit ticket 1) |
+| Solve two-step word problems identifying both operations | `G2_Two_step_word_problems` | W35 | 2.OA.A.1 | 3 (2.OA.A.1; You Do 1; as in the lesson, no number to change); 4 (2.OA.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 2) |
 
 ## G3.OA.1 Multiplication and Division A
 
@@ -2539,7 +2548,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 3 questions; thin; gate 0 FAIL, 4 WA
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
 | Standard pacing | 10 | 10 | 13 / 13 | 10 of 26 | W18 | 0 FAIL, 17 WARN |
-| Priority pacing | 9 | 9 | 12 / 12 | 8 of 24 | W18 | 0 FAIL, 17 WARN |
+| Priority pacing | 10 | 10 | 13 / 13 | 10 of 26 | W18 | 0 FAIL, 17 WARN |
 | Essential pacing | 9 | 9 | 11 / 11 | 10 of 22 | W19 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
@@ -2566,14 +2575,15 @@ Pre Part 1 (all pacings): grades K, G1, G2; 3 questions; thin; gate 0 FAIL, 4 WA
 | Understand the denominators of unit fractions | `G2_Understand_the_denominators_of_unit_fractions` | W16 | 3.NF.A.1, 2.G.A.3 | 8 (3.NF.A.1; You Do 2; numbers changed) | 8 (You Do 2) |
 | Understand the whole | `G3_Understand_the_whole` | W17 | 3.NF.A.1 | 1 (3.NF.A.1; You Do 1; as in the lesson, no number to change); 2 (3.NF.A.1; You Do 4; as in the lesson, no number to change) | 1 (You Do 6); 2 (You Do 5) |
 | Understand the numerators of non-unit fractions | `G2_Understand_the_numerators_of_non_unit_fractions` | W17 | 2.G.A.3, 3.NF.A.1 | 9 (3.NF.A.1; Exit ticket 2; numbers changed) | 9 (Exit ticket 2) |
-| Compare and order unit fractions | `G2_Compare_and_order_unit_fractions` | W17 | 3.NF.A.3.D, 3.NF.A.1 | 10 (3.NF.A.3.D, 3.NF.A.1; You Do 1; numbers changed) | 10 (You Do 1) |
-| Compare and order non-unit fractions | `G2_Compare_and_order_non_unit_fractions` | W17 | 3.NF.A.1, 3.NF.A.3.D | 11 (3.NF.A.1, 3.NF.A.3.D; You Do 1; numbers changed) | 11 (You Do 1) |
+| Fractions on a number line | `G2_Fractions_on_a_number_line` | W17 | 2.MD.B.6, 3.NF.A.2 | 10 (3.NF.A.2; You Do 1; numbers changed) | 10 (You Do 1) |
+| Compare and order unit fractions | `G2_Compare_and_order_unit_fractions` | W17 | 3.NF.A.3.D, 3.NF.A.1 | 11 (3.NF.A.3.D, 3.NF.A.1; You Do 1; numbers changed) | 11 (You Do 1) |
+| Compare and order non-unit fractions | `G2_Compare_and_order_non_unit_fractions` | W17 | 3.NF.A.1, 3.NF.A.3.D | 12 (3.NF.A.1, 3.NF.A.3.D; You Do 1; numbers changed) | 12 (You Do 1) |
 | Understand improper fractions | `G3_Understand_improper_fractions` | W18 | 3.NF.A.1, 3.NF.A.3.C | 3 (3.NF.A.1, 3.NF.A.3.C; Exit ticket 1; as in the lesson, no number to change); 4 (3.NF.A.1, 3.NF.A.3.C; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
 | Equivalent fractions on a number line | `G3_Equivalent_fractions_on_a_number_line` | W18 | 3.NF.A.2, 3.NF.A.3.A | 5 (3.NF.A.2, 3.NF.A.3.A; You Do 1; as in the lesson, no number to change) | 5 (You Do 8) |
-| Equivalent fraction families | `G3_Equivalent_fraction_families` | W18 | 3.NF.A.3.B, 4.NF.A.1 | 6 (3.NF.A.3.B; Exit ticket 1; as in the lesson, no number to change); 7 (3.NF.A.3.B; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 1); 7 (You Do 2) |
-| Equivalent fractions as bar models | `G2_Equivalent_fractions_as_bar_models` | W18 | 3.NF.A.3.B | 12 (3.NF.A.3.B; Exit ticket 1; as in the lesson, no number to change) | 12 (Exit ticket 2) |
+| Equivalent fraction families | `G3_Equivalent_fraction_families` | W18 | 3.NF.A.3.B, 4.NF.A.1 | 6 (3.NF.A.3.B; Exit ticket 1; as in the lesson, no number to change); 7 (3.NF.A.3.B; You Do 1; as in the lesson, no number to change) | 6 (You Do 2); 7 (You Do 3) |
+| Equivalent fractions as bar models | `G2_Equivalent_fractions_as_bar_models` | W18 | 3.NF.A.3.B | 13 (3.NF.A.3.B; Exit ticket 2; as in the lesson, no number to change, choices in a new order) | 13 (You Do 1) |
 
-- WARN time: G3.NF.1 Priority: 12 items, about 12 minutes (aim: 8)
+- WARN time: G3.NF.1 Priority: 13 items, about 13 minutes (aim: 8)
 
 ### Essential pacing
 
@@ -2681,7 +2691,7 @@ Pre Part 1 (all pacings): grades K, G1, G2; 3 questions; thin; gate 0 FAIL, 4 WA
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 4 | 4 | 8 / 8 | 0 of 16 | W20 | 0 FAIL, 16 WARN |
+| Standard pacing | 4 | 4 | 8 / 8 | 0 of 16 | W21 | 0 FAIL, 16 WARN |
 | Priority pacing | 4 | 4 | 8 / 8 | 0 of 16 | W21 | 0 FAIL, 16 WARN |
 | Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W21 | 0 FAIL, 12 WARN |
 
@@ -2690,17 +2700,17 @@ Pre Part 1 (all pacings): grades K, G1, G2; 3 questions; thin; gate 0 FAIL, 4 WA
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | What is area? | `G3_What_is_area` | W20 | 3.MD.C.5 | 1 (3.MD.C.5; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.C.5; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Count squares | `G3_Count_squares` | W20 | 3.MD.C.6, 2.G.A.2 | 3 (3.MD.C.6; Exit ticket 1; as in the lesson, no number to change); 4 (3.MD.C.6; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
-| Make shapes | `G3_Make_shapes` | W20 | 3.MD.C.5, 3.MD.C.6 | 5 (3.MD.C.5, 3.MD.C.6; Exit ticket 2; as in the lesson, no number to change); 6 (3.MD.C.5, 3.MD.C.6; You Do 1; as in the lesson, no number to change) | 5 (You Do 3); 6 (You Do 5) |
-| Compare areas | `G3_Compare_areas` | W20 | 3.MD.C.6 | 7 (3.MD.C.6; Exit ticket 1; as in the lesson, no number to change); 8 (3.MD.C.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
+| Count squares | `G3_Count_squares` | W21 | 3.MD.C.6, 2.G.A.2 | 3 (3.MD.C.6; Exit ticket 1; as in the lesson, no number to change); 4 (3.MD.C.6; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Make shapes | `G3_Make_shapes` | W21 | 3.MD.C.5, 3.MD.C.6 | 5 (3.MD.C.5, 3.MD.C.6; Exit ticket 2; as in the lesson, no number to change); 6 (3.MD.C.5, 3.MD.C.6; You Do 1; as in the lesson, no number to change) | 5 (You Do 3); 6 (You Do 5) |
+| Compare areas | `G3_Compare_areas` | W21 | 3.MD.C.6 | 7 (3.MD.C.6; Exit ticket 1; as in the lesson, no number to change); 8 (3.MD.C.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | What is area? | `G3_What_is_area` | W20 | 3.MD.C.5 | 1 (3.MD.C.5; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.C.5; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Count squares | `G3_Count_squares` | W20 | 3.MD.C.6, 2.G.A.2 | 3 (3.MD.C.6; Exit ticket 1; as in the lesson, no number to change); 4 (3.MD.C.6; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
-| Make shapes | `G3_Make_shapes` | W20 | 3.MD.C.5, 3.MD.C.6 | 5 (3.MD.C.5, 3.MD.C.6; Exit ticket 2; as in the lesson, no number to change); 6 (3.MD.C.5, 3.MD.C.6; You Do 1; as in the lesson, no number to change) | 5 (You Do 3); 6 (You Do 5) |
+| Count squares | `G3_Count_squares` | W21 | 3.MD.C.6, 2.G.A.2 | 3 (3.MD.C.6; Exit ticket 1; as in the lesson, no number to change); 4 (3.MD.C.6; You Do 1; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 3) |
+| Make shapes | `G3_Make_shapes` | W21 | 3.MD.C.5, 3.MD.C.6 | 5 (3.MD.C.5, 3.MD.C.6; Exit ticket 2; as in the lesson, no number to change); 6 (3.MD.C.5, 3.MD.C.6; You Do 1; as in the lesson, no number to change) | 5 (You Do 3); 6 (You Do 5) |
 | Compare areas | `G3_Compare_areas` | W21 | 3.MD.C.6 | 7 (3.MD.C.6; Exit ticket 1; as in the lesson, no number to change); 8 (3.MD.C.6; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 2) |
 
 ### Essential pacing
@@ -2724,33 +2734,33 @@ Pre Part 1 (all pacings): grades K, G1, G2; 12 questions; gate 0 FAIL, 8 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 19 | 14 | 14 / 14 | 22 of 28 | W31 | 0 FAIL, 12 WARN |
-| Priority pacing | 14 | 12 | 12 / 12 | 12 of 24 | W31 | 0 FAIL, 15 WARN |
-| Essential pacing | 11 | 11 | 11 / 11 | 10 of 22 | W31 | 0 FAIL, 12 WARN |
+| Standard pacing | 19 | 14 | 14 / 14 | 22 of 28 | W33 | 0 FAIL, 12 WARN |
+| Priority pacing | 15 | 12 | 12 / 12 | 14 of 24 | W33 | 0 FAIL, 14 WARN |
+| Essential pacing | 11 | 11 | 11 / 11 | 10 of 22 | W33 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Area as multiplication | `G3_Area_as_multiplication` | W21 | 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B | 1 (3.MD.C.7, 3.MD.C.7.A; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Distributive and additive area | `G3_Distributive_and_additive_area` | W21 | 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D | 2 (3.MD.C.7, 3.MD.C.7.C; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| What is perimeter? | `G2_What_is_perimeter` | W21 | 3.MD.D.8, 2.MD.A.1 | 9 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 9 (You Do 1) |
-| Perimeter on a grid | `G3_Perimeter_on_a_grid` | W22 | 3.MD.D.8 | sampled | sampled |
-| Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W22 | 3.MD.D.8 | sampled | sampled |
-| Perimeter of rectilinear shapes | `G3_Perimeter_of_rectilinear_shapes` | W22 | 3.MD.D.8 | sampled | sampled |
-| Find missing lengths in rectilinear shapes | `G3_Find_missing_lengths_in_rectilinear_shapes` | W22 | 3.MD.D.8 | 3 (3.MD.D.8; You Do 3; numbers changed) | 3 (You Do 3) |
-| Calculate the perimeter of rectilinear shapes | `G3_Calculate_the_perimeter_of_rectilinear_shapes` | W22 | 3.MD.D.8 | 4 (3.MD.D.8; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Perimeter of regular polygons | `G3_Perimeter_of_regular_polygons` | W23 | 3.MD.D.8 | sampled | sampled |
-| Perimeter of polygons | `G3_Perimeter_of_polygons` | W23 | 3.MD.D.8 | 5 (3.MD.D.8; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Use scales | `G2_Use_scales` | W23 | 3.MD.A.2, 2.MD.B.6 | 10 (3.MD.A.2; You Do 2; numbers changed) | 10 (You Do 2) |
-| Measure mass in kilograms and grams | `G2_Measure_mass_in_kilograms_and_grams` | W23 | 3.MD.A.2, 2.MD.B.6 | 11 (3.MD.A.2; You Do 1; numbers changed) | 11 (You Do 1) |
-| Measure capacity and volume in liters and milliliters | `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | W23 | 3.MD.A.2, 2.MD.B.6 | 12 (3.MD.A.2; You Do 2; numbers changed) | 12 (You Do 2) |
-| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W24 | 3.MD.A.2 | 6 (3.MD.A.2; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
-| Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W25 | 3.MD.B.4 | 7 (3.MD.B.4; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
-| Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W25 | 3.MD.B.4 | sampled | sampled |
-| Add and subtract mass | `G2_Add_and_subtract_mass` | W25 | 3.MD.A.2 | 13 (3.MD.A.2; You Do 1; numbers changed) | 13 (You Do 1) |
-| Four operations with volume and capacity | `G1_Four_operations_with_volume_and_capacity` | W25 | 3.MD.A.2 | 14 (3.MD.A.2; You Do 3; numbers changed) | 14 (You Do 3) |
-| Partition shapes into equal areas | `G3_Partition_shapes_into_equal_areas` | W31 | 3.G.A.2 | 8 (3.G.A.2; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Area as multiplication | `G3_Area_as_multiplication` | W22 | 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B | 1 (3.MD.C.7, 3.MD.C.7.A; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Distributive and additive area | `G3_Distributive_and_additive_area` | W22 | 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D | 2 (3.MD.C.7, 3.MD.C.7.C; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| What is perimeter? | `G2_What_is_perimeter` | W22 | 3.MD.D.8, 2.MD.A.1 | 9 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 9 (You Do 1) |
+| Perimeter on a grid | `G3_Perimeter_on_a_grid` | W23 | 3.MD.D.8 | sampled | sampled |
+| Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W23 | 3.MD.D.8 | sampled | sampled |
+| Perimeter of rectilinear shapes | `G3_Perimeter_of_rectilinear_shapes` | W23 | 3.MD.D.8 | sampled | sampled |
+| Find missing lengths in rectilinear shapes | `G3_Find_missing_lengths_in_rectilinear_shapes` | W23 | 3.MD.D.8 | 3 (3.MD.D.8; You Do 3; numbers changed) | 3 (You Do 3) |
+| Calculate the perimeter of rectilinear shapes | `G3_Calculate_the_perimeter_of_rectilinear_shapes` | W24 | 3.MD.D.8 | 4 (3.MD.D.8; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| Perimeter of regular polygons | `G3_Perimeter_of_regular_polygons` | W25 | 3.MD.D.8 | sampled | sampled |
+| Perimeter of polygons | `G3_Perimeter_of_polygons` | W25 | 3.MD.D.8 | 5 (3.MD.D.8; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Use scales | `G2_Use_scales` | W25 | 3.MD.A.2, 2.MD.B.6 | 10 (3.MD.A.2; You Do 2; numbers changed) | 10 (You Do 2) |
+| Measure mass in kilograms and grams | `G2_Measure_mass_in_kilograms_and_grams` | W26 | 3.MD.A.2, 2.MD.B.6 | 11 (3.MD.A.2; You Do 1; numbers changed) | 11 (You Do 1) |
+| Measure capacity and volume in liters and milliliters | `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | W26 | 3.MD.A.2, 2.MD.B.6 | 12 (3.MD.A.2; You Do 2; numbers changed) | 12 (You Do 2) |
+| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W26 | 3.MD.A.2 | 6 (3.MD.A.2; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W27 | 3.MD.B.4 | 7 (3.MD.B.4; Exit ticket 1; numbers changed) | 7 (Exit ticket 1) |
+| Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W28 | 3.MD.B.4 | sampled | sampled |
+| Add and subtract mass | `G2_Add_and_subtract_mass` | W26 | 3.MD.A.2 | 13 (3.MD.A.2; You Do 1; numbers changed) | 13 (You Do 1) |
+| Four operations with volume and capacity | `G1_Four_operations_with_volume_and_capacity` | W27 | 3.MD.A.2 | 14 (3.MD.A.2; You Do 3; numbers changed) | 14 (You Do 3) |
+| Partition shapes into equal areas | `G3_Partition_shapes_into_equal_areas` | W33 | 3.G.A.2 | 8 (3.G.A.2; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
 - WARN time: G3.MD.2 Standard: 14 items, about 14 minutes (aim: 8)
 
@@ -2758,20 +2768,21 @@ Pre Part 1 (all pacings): grades K, G1, G2; 12 questions; gate 0 FAIL, 8 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Perimeter on a grid | `G3_Perimeter_on_a_grid` | W21 | 3.MD.D.8 | 1 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
-| What is perimeter? | `G2_What_is_perimeter` | W21 | 3.MD.D.8, 2.MD.A.1 | 9 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 9 (You Do 1) |
-| Area as multiplication | `G3_Area_as_multiplication` | W22 | 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B | sampled | sampled |
-| Distributive and additive area | `G3_Distributive_and_additive_area` | W22 | 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D | 2 (3.MD.C.7, 3.MD.C.7.C; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W22 | 3.MD.D.8 | 3 (3.MD.D.8; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
-| Perimeter of rectilinear shapes | `G3_Perimeter_of_rectilinear_shapes` | W22 | 3.MD.D.8 | sampled | sampled |
-| Calculate the perimeter of rectilinear shapes | `G3_Calculate_the_perimeter_of_rectilinear_shapes` | W23 | 3.MD.D.8 | 4 (3.MD.D.8; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W23 | 3.MD.A.2 | 5 (3.MD.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Use scales | `G2_Use_scales` | W23 | 3.MD.A.2, 2.MD.B.6 | 10 (3.MD.A.2; You Do 2; numbers changed) | 10 (You Do 2) |
-| Measure mass in kilograms and grams | `G2_Measure_mass_in_kilograms_and_grams` | W23 | 3.MD.A.2, 2.MD.B.6 | 11 (3.MD.A.2; You Do 1; numbers changed) | 11 (You Do 1) |
-| Measure capacity and volume in liters and milliliters | `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | W24 | 3.MD.A.2, 2.MD.B.6 | 12 (3.MD.A.2; You Do 2; numbers changed) | 12 (You Do 2) |
-| Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W25 | 3.MD.B.4 | 6 (3.MD.B.4; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
-| Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W25 | 3.MD.B.4 | 7 (3.MD.B.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
-| Partition shapes into equal areas | `G3_Partition_shapes_into_equal_areas` | W31 | 3.G.A.2 | 8 (3.G.A.2; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| What is perimeter? | `G2_What_is_perimeter` | W22 | 3.MD.D.8, 2.MD.A.1 | 9 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 9 (You Do 1) |
+| Perimeter on a grid | `G3_Perimeter_on_a_grid` | W23 | 3.MD.D.8 | sampled | sampled |
+| Area as multiplication | `G3_Area_as_multiplication` | W23 | 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B | 1 (3.MD.C.7, 3.MD.C.7.A; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
+| Distributive and additive area | `G3_Distributive_and_additive_area` | W23 | 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D | 2 (3.MD.C.7, 3.MD.C.7.C; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W23 | 3.MD.D.8 | sampled | sampled |
+| Perimeter of rectilinear shapes | `G3_Perimeter_of_rectilinear_shapes` | W24 | 3.MD.D.8 | 3 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
+| Calculate the perimeter of rectilinear shapes | `G3_Calculate_the_perimeter_of_rectilinear_shapes` | W25 | 3.MD.D.8 | 4 (3.MD.D.8; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| Find missing lengths in rectilinear shapes | `G3_Find_missing_lengths_in_rectilinear_shapes` | W25 | 3.MD.D.8 | sampled | sampled |
+| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W26 | 3.MD.A.2 | 5 (3.MD.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Use scales | `G2_Use_scales` | W26 | 3.MD.A.2, 2.MD.B.6 | 10 (3.MD.A.2; You Do 2; numbers changed) | 10 (You Do 2) |
+| Measure mass in kilograms and grams | `G2_Measure_mass_in_kilograms_and_grams` | W26 | 3.MD.A.2, 2.MD.B.6 | 11 (3.MD.A.2; You Do 1; numbers changed) | 11 (You Do 1) |
+| Measure capacity and volume in liters and milliliters | `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | W26 | 3.MD.A.2, 2.MD.B.6 | 12 (3.MD.A.2; You Do 2; numbers changed) | 12 (You Do 2) |
+| Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W27 | 3.MD.B.4 | 6 (3.MD.B.4; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W27 | 3.MD.B.4 | 7 (3.MD.B.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
+| Partition shapes into equal areas | `G3_Partition_shapes_into_equal_areas` | W33 | 3.G.A.2 | 8 (3.G.A.2; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
 - WARN time: G3.MD.2 Priority: 12 items, about 12 minutes (aim: 8)
 
@@ -2779,17 +2790,17 @@ Pre Part 1 (all pacings): grades K, G1, G2; 12 questions; gate 0 FAIL, 8 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| What is perimeter? | `G2_What_is_perimeter` | W21 | 3.MD.D.8, 2.MD.A.1 | 9 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 9 (You Do 1) |
+| What is perimeter? | `G2_What_is_perimeter` | W22 | 3.MD.D.8, 2.MD.A.1 | 9 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 9 (You Do 1) |
 | Area as multiplication | `G3_Area_as_multiplication` | W22 | 3.MD.C.7, 3.MD.C.7.A, 3.MD.C.7.B | 1 (3.MD.C.7, 3.MD.C.7.A; Exit ticket 1; numbers changed) | 1 (Exit ticket 1) |
-| Distributive and additive area | `G3_Distributive_and_additive_area` | W22 | 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D | 2 (3.MD.C.7, 3.MD.C.7.C; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
-| Perimeter on a grid | `G3_Perimeter_on_a_grid` | W22 | 3.MD.D.8 | 3 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
-| Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W23 | 3.MD.D.8 | 4 (3.MD.D.8; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
-| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W23 | 3.MD.A.2 | 5 (3.MD.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Measure mass in kilograms and grams | `G2_Measure_mass_in_kilograms_and_grams` | W23 | 3.MD.A.2, 2.MD.B.6 | 10 (3.MD.A.2; You Do 1; numbers changed) | 10 (You Do 1) |
-| Measure capacity and volume in liters and milliliters | `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | W23 | 3.MD.A.2, 2.MD.B.6 | 11 (3.MD.A.2; You Do 2; numbers changed) | 11 (You Do 2) |
-| Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W24 | 3.MD.B.4 | 6 (3.MD.B.4; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
-| Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W25 | 3.MD.B.4 | 7 (3.MD.B.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
-| Partition shapes into equal areas | `G3_Partition_shapes_into_equal_areas` | W31 | 3.G.A.2 | 8 (3.G.A.2; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Distributive and additive area | `G3_Distributive_and_additive_area` | W23 | 3.MD.C.7, 3.MD.C.7.C, 3.MD.C.7.D | 2 (3.MD.C.7, 3.MD.C.7.C; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
+| Perimeter on a grid | `G3_Perimeter_on_a_grid` | W24 | 3.MD.D.8 | 3 (3.MD.D.8; Exit ticket 1; as in the lesson, no number to change) | 3 (Exit ticket 2) |
+| Perimeter of a rectangle | `G3_Perimeter_of_a_rectangle` | W25 | 3.MD.D.8 | 4 (3.MD.D.8; Exit ticket 2; as in the lesson, no number to change) | 4 (You Do 1) |
+| Measure and estimate mass and liquid volume (g, kg, ml, l) | `G3_Measure_and_estimate_mass_and_liquid_volume` | W26 | 3.MD.A.2 | 5 (3.MD.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
+| Measure mass in kilograms and grams | `G2_Measure_mass_in_kilograms_and_grams` | W26 | 3.MD.A.2, 2.MD.B.6 | 10 (3.MD.A.2; You Do 1; numbers changed) | 10 (You Do 1) |
+| Measure capacity and volume in liters and milliliters | `G2_Measure_capacity_and_volume_in_litres_and_millilitres` | W26 | 3.MD.A.2, 2.MD.B.6 | 11 (3.MD.A.2; You Do 2; numbers changed) | 11 (You Do 2) |
+| Measure to the half and quarter inch | `G3_Measure_to_the_half_and_quarter_inch` | W27 | 3.MD.B.4 | 6 (3.MD.B.4; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Build a line plot from inch measurements | `G3_Build_a_line_plot_from_inch_measurements` | W27 | 3.MD.B.4 | 7 (3.MD.B.4; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
+| Partition shapes into equal areas | `G3_Partition_shapes_into_equal_areas` | W33 | 3.G.A.2 | 8 (3.G.A.2; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
 
 ## G3.MD.4 Time
 
@@ -2802,22 +2813,22 @@ Pre Part 1 (all pacings): grades K, G1, G2; 4 questions; thin; gate 0 FAIL, 5 WA
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 8 | 8 | 8 / 8 | 6 of 16 | W28 | 0 FAIL, 12 WARN |
-| Priority pacing | 6 | 6 | 9 / 9 | 10 of 18 | W28 | 0 FAIL, 12 WARN |
-| Essential pacing | 5 | 5 | 7 / 7 | 6 of 14 | W28 | 0 FAIL, 12 WARN |
+| Standard pacing | 8 | 8 | 8 / 8 | 6 of 16 | W30 | 0 FAIL, 12 WARN |
+| Priority pacing | 6 | 6 | 9 / 9 | 10 of 18 | W30 | 0 FAIL, 12 WARN |
+| Essential pacing | 5 | 5 | 7 / 7 | 6 of 14 | W30 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Years, months, weeks and days | `G3_Years_months_weeks_and_days` | W26 | 3.MD.A.1 | 1 (3.MD.A.1; You Do 2; as in the lesson, no number to change) | 1 (You Do 3) |
-| Hours, minutes and seconds | `G3_Hours_minutes_and_seconds` | W26 | 3.MD.A.1 | 2 (3.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 2 (You Do 3) |
-| Convert between analogue and digital times | `G3_Convert_between_analogue_and_digital_times` | W26 | 3.MD.A.1 | 3 (2.MD.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
-| Tell the time to the minute | `G2_Tell_the_time_to_the_minute` | W26 | 3.MD.A.1, 2.MD.C.7 | 6 (3.MD.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
-| Convert to the 24 hour clock | `G3_Convert_to_the_24_hour_clock` | W27 | 3.MD.A.1 | 4 (3.MD.A.1; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Convert from the 24 hour clock | `G3_Convert_from_the_24_hour_clock` | W27 | 3.MD.A.1 | 5 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
-| Hours and minutes - use start and end times | `G2_Hours_and_minutes_use_start_and_end_times` | W27 | 3.MD.A.1, 2.MD.C.7 | 7 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 7 (You Do 5) |
-| Solve problems with time | `G2_Solve_problems_with_time` | W28 | 3.MD.A.1, 2.MD.C.7 | 8 (3.MD.A.1; You Do 3; as in the lesson, no number to change) | 8 (Exit ticket 1) |
+| Years, months, weeks and days | `G3_Years_months_weeks_and_days` | W28 | 3.MD.A.1 | 1 (3.MD.A.1; You Do 2; as in the lesson, no number to change) | 1 (You Do 3) |
+| Hours, minutes and seconds | `G3_Hours_minutes_and_seconds` | W28 | 3.MD.A.1 | 2 (3.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 2 (You Do 3) |
+| Convert between analogue and digital times | `G3_Convert_between_analogue_and_digital_times` | W29 | 3.MD.A.1 | 3 (2.MD.C.7; You Do 1; numbers changed) | 3 (You Do 1) |
+| Tell the time to the minute | `G2_Tell_the_time_to_the_minute` | W29 | 3.MD.A.1, 2.MD.C.7 | 6 (3.MD.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Convert to the 24 hour clock | `G3_Convert_to_the_24_hour_clock` | W29 | 3.MD.A.1 | 4 (3.MD.A.1; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
+| Convert from the 24 hour clock | `G3_Convert_from_the_24_hour_clock` | W30 | 3.MD.A.1 | 5 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2) |
+| Hours and minutes - use start and end times | `G2_Hours_and_minutes_use_start_and_end_times` | W29 | 3.MD.A.1, 2.MD.C.7 | 7 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 7 (You Do 5) |
+| Solve problems with time | `G2_Solve_problems_with_time` | W30 | 3.MD.A.1, 2.MD.C.7 | 8 (3.MD.A.1; You Do 3; as in the lesson, no number to change) | 8 (Exit ticket 1) |
 
 - WARN ccss: G3.MD.4 Standard pre 3: 2.MD.C.7 is below G3 (the lesson has no G3 code)
 - WARN ccss: G3.MD.4 Standard post 3: 2.MD.C.7 is below G3 (the lesson has no G3 code)
@@ -2826,12 +2837,12 @@ Pre Part 1 (all pacings): grades K, G1, G2; 4 questions; thin; gate 0 FAIL, 5 WA
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Years, months, weeks and days | `G3_Years_months_weeks_and_days` | W25 | 3.MD.A.1 | 1 (3.MD.A.1; You Do 2; as in the lesson, no number to change); 2 (3.MD.A.1; You Do 3; as in the lesson, no number to change) | 1 (You Do 7); 2 (You Do 8) |
-| Hours, minutes and seconds | `G3_Hours_minutes_and_seconds` | W26 | 3.MD.A.1 | 3 (3.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
-| Convert between analogue and digital times | `G3_Convert_between_analogue_and_digital_times` | W26 | 3.MD.A.1 | 4 (2.MD.C.7; You Do 1; numbers changed); 5 (2.MD.C.7; You Do 2; numbers changed) | 4 (You Do 1); 5 (You Do 2) |
-| Tell the time to the minute | `G2_Tell_the_time_to_the_minute` | W26 | 3.MD.A.1, 2.MD.C.7 | 8 (3.MD.A.1; Exit ticket 1; numbers changed) | 8 (Exit ticket 1) |
-| Hours and minutes - use start and end times | `G2_Hours_and_minutes_use_start_and_end_times` | W26 | 3.MD.A.1, 2.MD.C.7 | 9 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 9 (You Do 5) |
-| Convert to the 24 hour clock | `G3_Convert_to_the_24_hour_clock` | W27 | 3.MD.A.1 | 6 (3.MD.A.1; Exit ticket 2; numbers changed); 7 (3.MD.A.1; You Do 2; numbers changed) | 6 (Exit ticket 2); 7 (You Do 2) |
+| Years, months, weeks and days | `G3_Years_months_weeks_and_days` | W28 | 3.MD.A.1 | 1 (3.MD.A.1; You Do 2; as in the lesson, no number to change); 2 (3.MD.A.1; You Do 3; as in the lesson, no number to change) | 1 (You Do 7); 2 (You Do 8) |
+| Hours, minutes and seconds | `G3_Hours_minutes_and_seconds` | W28 | 3.MD.A.1 | 3 (3.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
+| Convert between analogue and digital times | `G3_Convert_between_analogue_and_digital_times` | W29 | 3.MD.A.1 | 4 (2.MD.C.7; You Do 1; numbers changed); 5 (2.MD.C.7; You Do 2; numbers changed) | 4 (You Do 1); 5 (You Do 2) |
+| Tell the time to the minute | `G2_Tell_the_time_to_the_minute` | W28 | 3.MD.A.1, 2.MD.C.7 | 8 (3.MD.A.1; Exit ticket 1; numbers changed) | 8 (Exit ticket 1) |
+| Hours and minutes - use start and end times | `G2_Hours_and_minutes_use_start_and_end_times` | W29 | 3.MD.A.1, 2.MD.C.7 | 9 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 9 (You Do 5) |
+| Convert to the 24 hour clock | `G3_Convert_to_the_24_hour_clock` | W29 | 3.MD.A.1 | 6 (3.MD.A.1; Exit ticket 2; numbers changed); 7 (3.MD.A.1; You Do 2; numbers changed) | 6 (Exit ticket 2); 7 (You Do 2) |
 
 - WARN ccss: G3.MD.4 Priority pre 4: 2.MD.C.7 is below G3 (the lesson has no G3 code)
 - WARN ccss: G3.MD.4 Priority pre 5: 2.MD.C.7 is below G3 (the lesson has no G3 code)
@@ -2842,11 +2853,11 @@ Pre Part 1 (all pacings): grades K, G1, G2; 4 questions; thin; gate 0 FAIL, 5 WA
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Years, months, weeks and days | `G3_Years_months_weeks_and_days` | W25 | 3.MD.A.1 | 1 (3.MD.A.1; You Do 2; as in the lesson, no number to change); 2 (3.MD.A.1; You Do 3; as in the lesson, no number to change) | 1 (You Do 7); 2 (You Do 8) |
-| Hours, minutes and seconds | `G3_Hours_minutes_and_seconds` | W26 | 3.MD.A.1 | 3 (3.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
-| Convert between analogue and digital times | `G3_Convert_between_analogue_and_digital_times` | W26 | 3.MD.A.1 | 4 (2.MD.C.7; You Do 1; numbers changed); 5 (2.MD.C.7; You Do 2; numbers changed) | 4 (You Do 1); 5 (You Do 2) |
-| Tell the time to the minute | `G2_Tell_the_time_to_the_minute` | W26 | 3.MD.A.1, 2.MD.C.7 | 6 (3.MD.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
-| Hours and minutes - use start and end times | `G2_Hours_and_minutes_use_start_and_end_times` | W27 | 3.MD.A.1, 2.MD.C.7 | 7 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 7 (You Do 5) |
+| Years, months, weeks and days | `G3_Years_months_weeks_and_days` | W28 | 3.MD.A.1 | 1 (3.MD.A.1; You Do 2; as in the lesson, no number to change); 2 (3.MD.A.1; You Do 3; as in the lesson, no number to change) | 1 (You Do 7); 2 (You Do 8) |
+| Hours, minutes and seconds | `G3_Hours_minutes_and_seconds` | W28 | 3.MD.A.1 | 3 (3.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 3 (You Do 3) |
+| Convert between analogue and digital times | `G3_Convert_between_analogue_and_digital_times` | W29 | 3.MD.A.1 | 4 (2.MD.C.7; You Do 1; numbers changed); 5 (2.MD.C.7; You Do 2; numbers changed) | 4 (You Do 1); 5 (You Do 2) |
+| Tell the time to the minute | `G2_Tell_the_time_to_the_minute` | W29 | 3.MD.A.1, 2.MD.C.7 | 6 (3.MD.A.1; Exit ticket 1; numbers changed) | 6 (Exit ticket 1) |
+| Hours and minutes - use start and end times | `G2_Hours_and_minutes_use_start_and_end_times` | W30 | 3.MD.A.1, 2.MD.C.7 | 7 (3.MD.A.1; You Do 1; as in the lesson, no number to change) | 7 (You Do 5) |
 
 - WARN ccss: G3.MD.4 Essential pre 4: 2.MD.C.7 is below G3 (the lesson has no G3 code)
 - WARN ccss: G3.MD.4 Essential pre 5: 2.MD.C.7 is below G3 (the lesson has no G3 code)
@@ -2864,34 +2875,34 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 4 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 4 | 4 | 7 / 7 | 2 of 14 | W29 | 0 FAIL, 12 WARN |
-| Priority pacing | 3 | 3 | 6 / 6 | 2 of 12 | W29 | 0 FAIL, 10 WARN |
-| Essential pacing | 3 | 3 | 6 / 6 | 2 of 12 | W29 | 0 FAIL, 10 WARN |
+| Standard pacing | 4 | 4 | 7 / 7 | 2 of 14 | W33 | 0 FAIL, 12 WARN |
+| Priority pacing | 3 | 3 | 6 / 6 | 2 of 12 | W32 | 0 FAIL, 10 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 2 of 12 | W32 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Draw bar charts | `G2_Draw_bar_charts` | W28 | 3.MD.B.3, 2.MD.D.10 | 7 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
-| Interpret charts | `G3_Interpret_charts` | W29 | 3.MD.B.3 | 1 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Draw scaled picture and bar graphs | `G3_Draw_scaled_picture_and_bar_graphs` | W29 | 3.MD.B.3 | 3 (3.MD.B.3; Exit ticket 1; numbers changed); 4 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (You Do 1) |
-| Comparison, sum and difference | `G3_Comparison_sum_and_difference` | W29 | 3.MD.B.3 | 5 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 6 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
+| Draw bar charts | `G2_Draw_bar_charts` | W31 | 3.MD.B.3, 2.MD.D.10 | 7 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 7 (You Do 1) |
+| Interpret charts | `G3_Interpret_charts` | W32 | 3.MD.B.3 | 1 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
+| Draw scaled picture and bar graphs | `G3_Draw_scaled_picture_and_bar_graphs` | W32 | 3.MD.B.3 | 3 (3.MD.B.3; Exit ticket 1; numbers changed); 4 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (You Do 1) |
+| Comparison, sum and difference | `G3_Comparison_sum_and_difference` | W33 | 3.MD.B.3 | 5 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 6 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Interpret charts | `G3_Interpret_charts` | W28 | 3.MD.B.3 | 1 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Draw scaled picture and bar graphs | `G3_Draw_scaled_picture_and_bar_graphs` | W28 | 3.MD.B.3 | 3 (3.MD.B.3; Exit ticket 1; numbers changed); 4 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (You Do 1) |
-| Comparison, sum and difference | `G3_Comparison_sum_and_difference` | W29 | 3.MD.B.3 | 5 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 6 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
+| Interpret charts | `G3_Interpret_charts` | W31 | 3.MD.B.3 | 1 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
+| Draw scaled picture and bar graphs | `G3_Draw_scaled_picture_and_bar_graphs` | W31 | 3.MD.B.3 | 3 (3.MD.B.3; Exit ticket 1; numbers changed); 4 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (You Do 1) |
+| Comparison, sum and difference | `G3_Comparison_sum_and_difference` | W32 | 3.MD.B.3 | 5 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 6 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1); 6 (You Do 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Interpret charts | `G3_Interpret_charts` | W29 | 3.MD.B.3 | 1 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Comparison, sum and difference | `G3_Comparison_sum_and_difference` | W29 | 3.MD.B.3 | 3 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 4 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
-| Draw scaled picture and bar graphs | `G3_Draw_scaled_picture_and_bar_graphs` | W29 | 3.MD.B.3 | 5 (3.MD.B.3; Exit ticket 1; numbers changed); 6 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 5 (Exit ticket 1); 6 (You Do 1) |
+| Interpret charts | `G3_Interpret_charts` | W31 | 3.MD.B.3 | 1 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 2 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
+| Comparison, sum and difference | `G3_Comparison_sum_and_difference` | W32 | 3.MD.B.3 | 3 (3.MD.B.3; Exit ticket 1; as in the lesson, no number to change); 4 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1); 4 (You Do 2) |
+| Draw scaled picture and bar graphs | `G3_Draw_scaled_picture_and_bar_graphs` | W32 | 3.MD.B.3 | 5 (3.MD.B.3; Exit ticket 1; numbers changed); 6 (3.MD.B.3; Exit ticket 2; as in the lesson, no number to change) | 5 (Exit ticket 1); 6 (You Do 1) |
 
 ## G3.G.1 Shape
 
@@ -2904,17 +2915,17 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 3 | 3 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 13 WARN |
-| Priority pacing | 3 | 3 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 13 WARN |
-| Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 13 WARN |
+| Standard pacing | 3 | 3 | 6 / 6 | 0 of 12 | W35 | 0 FAIL, 13 WARN |
+| Priority pacing | 3 | 3 | 6 / 6 | 0 of 12 | W35 | 0 FAIL, 13 WARN |
+| Essential pacing | 3 | 3 | 6 / 6 | 0 of 12 | W35 | 0 FAIL, 13 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Polygons | `G3_Polygons` | W31 | 3.G.A.1 | 1 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
-| Triangles | `G3_Triangles` | W32 | 3.G.A.1 | 3 (3.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (3.G.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 6); 4 (You Do 1) |
-| Quadrilaterals | `G3_Quadrilaterals` | W32 | 3.G.A.1, 5.G.B.3 | 5 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+| Polygons | `G3_Polygons` | W34 | 3.G.A.1 | 1 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Triangles | `G3_Triangles` | W34 | 3.G.A.1 | 3 (3.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (3.G.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 6); 4 (You Do 1) |
+| Quadrilaterals | `G3_Quadrilaterals` | W35 | 3.G.A.1, 5.G.B.3 | 5 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
 
 - WARN ccss: G3.G.1 Standard post 4: K.G.A.2 is below G3 (the lesson has no G3 code)
 
@@ -2922,9 +2933,9 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Polygons | `G3_Polygons` | W30 | 3.G.A.1 | 1 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
-| Triangles | `G3_Triangles` | W30 | 3.G.A.1 | 3 (3.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (3.G.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 6); 4 (You Do 1) |
-| Quadrilaterals | `G3_Quadrilaterals` | W32 | 3.G.A.1, 5.G.B.3 | 5 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+| Polygons | `G3_Polygons` | W33 | 3.G.A.1 | 1 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Triangles | `G3_Triangles` | W33 | 3.G.A.1 | 3 (3.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (3.G.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 6); 4 (You Do 1) |
+| Quadrilaterals | `G3_Quadrilaterals` | W34 | 3.G.A.1, 5.G.B.3 | 5 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
 
 - WARN ccss: G3.G.1 Priority post 4: K.G.A.2 is below G3 (the lesson has no G3 code)
 
@@ -2932,9 +2943,9 @@ Pre Part 1 (all pacings): grades K, G1, G2; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Polygons | `G3_Polygons` | W30 | 3.G.A.1 | 1 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
-| Triangles | `G3_Triangles` | W32 | 3.G.A.1 | 3 (3.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (3.G.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 6); 4 (You Do 1) |
-| Quadrilaterals | `G3_Quadrilaterals` | W32 | 3.G.A.1, 5.G.B.3 | 5 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
+| Polygons | `G3_Polygons` | W33 | 3.G.A.1 | 1 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 2 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Triangles | `G3_Triangles` | W35 | 3.G.A.1 | 3 (3.G.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (3.G.A.1; You Do 4; as in the lesson, no number to change) | 3 (You Do 6); 4 (You Do 1) |
+| Quadrilaterals | `G3_Quadrilaterals` | W35 | 3.G.A.1, 5.G.B.3 | 5 (3.G.A.1; Exit ticket 1; as in the lesson, no number to change); 6 (3.G.A.1; You Do 1; as in the lesson, no number to change) | 5 (You Do 2); 6 (You Do 3) |
 
 - WARN ccss: G3.G.1 Essential post 4: K.G.A.2 is below G3 (the lesson has no G3 code)
 
@@ -3357,7 +3368,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 6 W
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
 | Standard pacing | 14 | 10 | 14 / 14 | 16 of 28 | W21 | 0 FAIL, 17 WARN |
-| Priority pacing | 7 | 7 | 11 / 11 | 12 of 22 | W21 | 0 FAIL, 10 WARN |
+| Priority pacing | 7 | 7 | 11 / 11 | 12 of 22 | W20 | 0 FAIL, 10 WARN |
 | Essential pacing | 7 | 7 | 11 / 11 | 12 of 22 | W21 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
@@ -3489,13 +3500,13 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 3 questions; thin; gate 0 FAIL, 4 W
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 1 | 1 | 3 / 3 | 0 of 6 | W23 | 0 FAIL, 6 WARN |
+| Standard pacing | 1 | 1 | 3 / 3 | 0 of 6 | W25 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Lines of symmetry | `G4_Lines_of_symmetry` | W23 | 4.G.A.3 | 1 (4.G.A.3; Exit ticket 1; as in the lesson, no number to change); 2 (4.G.A.3; Exit ticket 2; as in the lesson, no number to change); 3 (4.G.A.3; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3); 3 (You Do 4) |
+| Lines of symmetry | `G4_Lines_of_symmetry` | W25 | 4.G.A.3 | 1 (4.G.A.3; Exit ticket 1; as in the lesson, no number to change); 2 (4.G.A.3; Exit ticket 2; as in the lesson, no number to change); 3 (4.G.A.3; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3); 3 (You Do 4) |
 
 ## G4.MD.1 Perimeter and Area
 
@@ -3596,7 +3607,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 3 W
 |---|---|---|---|---|---|---|
 | Standard pacing | 7 | 7 | 7 / 7 | 0 of 14 | W32 | 0 FAIL, 14 WARN |
 | Priority pacing | 6 | 6 | 6 / 6 | 0 of 12 | W32 | 0 FAIL, 12 WARN |
-| Essential pacing | 4 | 4 | 8 / 8 | 0 of 16 | W32 | 0 FAIL, 16 WARN |
+| Essential pacing | 4 | 4 | 8 / 8 | 0 of 16 | W31 | 0 FAIL, 16 WARN |
 
 ### Standard pacing
 
@@ -3605,9 +3616,9 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 3 W
 | Kilograms and kilometers | `G4_Kilograms_and_kilometres` | W30 | 4.MD.A.1 | 1 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Millimeters and milliliters | `G4_Millimetres_and_millilitres` | W30 | 4.MD.A.1 | 2 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 2 (Exit ticket 2) |
 | Convert units of length | `G4_Convert_units_of_length` | W30 | 4.MD.A.1, 5.MD.A.1 | 3 (4.MD.A.1; You Do 3; as in the lesson, no number to change) | 3 (Exit ticket 1) |
-| Convert units of time | `G4_Convert_units_of_time` | W30 | 4.MD.A.1 | 4 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Convert units of time | `G4_Convert_units_of_time` | W31 | 4.MD.A.1 | 4 (4.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Convert between metric and customary units | `G4_Convert_between_metric_and_imperial_units` | W31 | 4.MD.A.1, 4.MD.A.2 | 5 (4.MD.A.1, 4.MD.A.2; You Do 3; as in the lesson, no number to change) | 5 (You Do 1) |
-| Calculate with schedules | `G4_Calculate_with_timetables` | W31 | 4.MD.A.2 | 6 (4.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Calculate with schedules | `G4_Calculate_with_timetables` | W32 | 4.MD.A.2 | 6 (4.MD.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 | Metric measures | `G5_Metric_measures` | W32 | 4.MD.A.1, 5.MD.A.1 | 7 (4.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order) | 7 (You Do 4) |
 
 ### Priority pacing
@@ -3882,27 +3893,21 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 9 questions; gate 0 FAIL, 3 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 8 | 8 | 8 / 8 | 8 of 16 | W31 | 0 FAIL, 12 WARN |
-| Priority pacing | 8 | 8 | 8 / 8 | 9 of 16 | W31 | 0 FAIL, 12 WARN |
-| Essential pacing | 6 | 6 | 6 / 6 | 6 of 12 | W31 | 0 FAIL, 6 WARN |
+| Standard pacing | 7 | 7 | 7 / 7 | 8 of 14 | W29 | 0 FAIL, 6 WARN |
+| Priority pacing | 7 | 7 | 7 / 7 | 8 of 14 | W29 | 0 FAIL, 6 WARN |
+| Essential pacing | 6 | 6 | 6 / 6 | 6 of 12 | W29 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
 | Order of operations | `G5_Order_of_operations` | W28 | 5.OA.A.1 | 1 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
-| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W28 | 5.OA.A.1 | 2 (5.OA.A.1; You Do 1; numbers changed) | 2 (You Do 1); 8 (You Do 4) |
+| Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W28 | 5.OA.A.1 | 2 (5.OA.A.1; You Do 1; numbers changed) | 2 (You Do 1) |
 | Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W28 | 5.OA.A.2 | 3 (5.OA.A.2; Exit ticket 1; numbers changed) | 3 (Exit ticket 1) |
 | 1-step function machines | `G5_1_step_function_machines` | W28 | 5.OA.A.2 | 4 (5.OA.A.2; You Do 1; numbers changed) | 4 (You Do 1) |
-| 2-step function machines | `G5_2_step_function_machines` | W28 | 5.OA.A.2 | 5 (5.OA.A.2; You Do 5; numbers changed) | 5 (You Do 5) |
-| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W29 | 5.OA.B.3 | 6 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W29 | 5.OA.B.3 | 7 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 2) |
-| Solve one-step equations with a bar model | `G5_Solve_one_step_equations_with_a_bar_model` | W31 | 6.EE.B.7 | 8 (5.OA.A.1, 5.OA.A.2; Exit ticket 1; as in the lesson, no number to change) | sampled |
-
-- WARN ccss: G5.OA.2 Standard pre 8: 5.OA.A.1: the lesson has no code; the unit's code
-- WARN ccss: G5.OA.2 Standard pre 8: 5.OA.A.2: the lesson has no code; the unit's code
-- WARN ccss: G5.OA.2 Standard post 8: 5.OA.A.1: the lesson has no code; the unit's code
-- WARN ccss: G5.OA.2 Standard post 8: 5.OA.A.2: the lesson has no code; the unit's code
+| 2-step function machines | `G5_2_step_function_machines` | W29 | 5.OA.A.2 | 5 (5.OA.A.2; You Do 5; numbers changed) | 5 (You Do 5) |
+| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W29 | 5.OA.B.3 | 6 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W29 | 5.OA.B.3 | 7 (5.OA.B.3; You Do 2; as in the lesson, no number to change) | 7 (You Do 3) |
 
 ### Priority pacing
 
@@ -3911,16 +3916,10 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 9 questions; gate 0 FAIL, 3 WARN.
 | Order of operations | `G5_Order_of_operations` | W25 | 5.OA.A.1 | 1 (5.OA.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
 | 1-step function machines | `G5_1_step_function_machines` | W27 | 5.OA.A.2 | 2 (5.OA.A.2; You Do 1; numbers changed) | 2 (You Do 1) |
 | Evaluate expressions with parentheses, brackets and braces | `G5_Evaluate_expressions_with_brackets` | W28 | 5.OA.A.1 | 3 (5.OA.A.1; You Do 1; numbers changed) | 3 (You Do 1) |
-| 2-step function machines | `G5_2_step_function_machines` | W28 | 5.OA.A.2 | 4 (5.OA.A.2; You Do 5; numbers changed) | 4 (You Do 5); 8 (You Do 5) |
+| 2-step function machines | `G5_2_step_function_machines` | W28 | 5.OA.A.2 | 4 (5.OA.A.2; You Do 5; numbers changed) | 4 (You Do 5) |
 | Write and interpret numerical expressions (words to expressions, expressions to words) | `G5_Write_and_interpret_numerical_expressions` | W28 | 5.OA.A.2 | 5 (5.OA.A.2; Exit ticket 1; numbers changed) | 5 (Exit ticket 1) |
-| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W29 | 5.OA.B.3 | 6 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W29 | 5.OA.B.3 | 7 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 2) |
-| Solve one-step equations with a bar model | `G5_Solve_one_step_equations_with_a_bar_model` | W31 | 6.EE.B.7 | 8 (5.OA.A.1, 5.OA.A.2; Exit ticket 1; as in the lesson, no number to change) | sampled |
-
-- WARN ccss: G5.OA.2 Priority pre 8: 5.OA.A.1: the lesson has no code; the unit's code
-- WARN ccss: G5.OA.2 Priority pre 8: 5.OA.A.2: the lesson has no code; the unit's code
-- WARN ccss: G5.OA.2 Priority post 8: 5.OA.A.1: the lesson has no code; the unit's code
-- WARN ccss: G5.OA.2 Priority post 8: 5.OA.A.2: the lesson has no code; the unit's code
+| Form ordered pairs from corresponding terms | `G5_Form_ordered_pairs` | W28 | 5.OA.B.3 | 6 (5.OA.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Generate two sequences using two different rules | `G5_Generate_two_sequences` | W29 | 5.OA.B.3 | 7 (5.OA.B.3; You Do 2; as in the lesson, no number to change) | 7 (You Do 3) |
 
 ### Essential pacing
 
@@ -3944,9 +3943,9 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 5 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 5 | 5 | 5 / 5 | 0 of 10 | W11 | 0 FAIL, 10 WARN |
-| Priority pacing | 5 | 4 | 5 / 5 | 0 of 10 | W11 | 0 FAIL, 11 WARN |
-| Essential pacing | 5 | 5 | 5 / 5 | 0 of 10 | W12 | 0 FAIL, 10 WARN |
+| Standard pacing | 5 | 5 | 5 / 5 | 0 of 10 | W15 | 0 FAIL, 10 WARN |
+| Priority pacing | 5 | 4 | 5 / 5 | 0 of 10 | W16 | 0 FAIL, 11 WARN |
+| Essential pacing | 5 | 5 | 5 / 5 | 0 of 10 | W15 | 0 FAIL, 10 WARN |
 
 ### Standard pacing
 
@@ -3992,7 +3991,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 9 questions; gate 0 FAIL, 7 WARN.
 |---|---|---|---|---|---|---|
 | Standard pacing | 10 | 8 | 8 / 8 | 4 of 16 | W15 | 0 FAIL, 14 WARN |
 | Priority pacing | 8 | 8 | 8 / 8 | 4 of 16 | W15 | 0 FAIL, 12 WARN |
-| Essential pacing | 8 | 8 | 8 / 8 | 4 of 16 | W15 | 0 FAIL, 12 WARN |
+| Essential pacing | 8 | 8 | 8 / 8 | 4 of 16 | W16 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
@@ -4032,8 +4031,8 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 9 questions; gate 0 FAIL, 7 WARN.
 | Find the area of a rectangle with fractional side lengths | `G5_Area_rectangle_fractional_sides` | W14 | 5.NF.B.4.B | 4 (5.NF.B.4.B; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 | Fraction of an amount | `G5_Fraction_of_an_amount` | W14 | 5.NF.B.4 | 5 (5.NF.B.4; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 2) |
 | Divide a fraction by an integer | `G5_Divide_a_fraction_by_an_integer` | W15 | 5.NF.B.7 | 6 (5.NF.B.7; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 4) |
-| Divide a whole number by a unit fraction | `G5_Divide_whole_by_unit_fraction` | W15 | 5.NF.B.7, 5.NF.B.7.B, 5.NF.B.7.C | 7 (5.NF.B.7, 5.NF.B.7.B; You Do 4; numbers changed) | 7 (You Do 4) |
-| Mixed questions with fractions | `G5_Mixed_questions_with_fractions` | W15 | 5.NF.B.6 | 8 (5.NF.B.6; You Do 3; as in the lesson, no number to change) | 8 (You Do 1) |
+| Divide a whole number by a unit fraction | `G5_Divide_whole_by_unit_fraction` | W16 | 5.NF.B.7, 5.NF.B.7.B, 5.NF.B.7.C | 7 (5.NF.B.7, 5.NF.B.7.B; You Do 4; numbers changed) | 7 (You Do 4) |
+| Mixed questions with fractions | `G5_Mixed_questions_with_fractions` | W16 | 5.NF.B.6 | 8 (5.NF.B.6; You Do 3; as in the lesson, no number to change) | 8 (You Do 1) |
 
 ## G5.NF.3 Fractions and Decimals
 
@@ -4046,16 +4045,16 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 2 | 2 | 4 / 4 | 2 of 8 | W15 | 0 FAIL, 6 WARN |
-| Priority pacing | 2 | 2 | 4 / 4 | 2 of 8 | W15 | 0 FAIL, 6 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 2 of 6 | W15 | 0 FAIL, 4 WARN |
+| Standard pacing | 2 | 2 | 4 / 4 | 2 of 8 | W16 | 0 FAIL, 6 WARN |
+| Priority pacing | 2 | 2 | 4 / 4 | 2 of 8 | W16 | 0 FAIL, 6 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 2 of 6 | W16 | 0 FAIL, 4 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Decimal and fraction equivalents | `G5_Decimal_and_fraction_equivalents` | W15 | 5.NF.B.3, 4.NF.C.6 | 1 (5.NF.B.3; Exit ticket 2; as in the lesson, no number to change); 2 (5.NF.B.3; You Do 2; as in the lesson, no number to change) | 1 (You Do 4); 2 (You Do 5) |
-| Fractions as division | `G5_Fractions_as_division` | W15 | 5.NF.B.3 | 3 (5.NF.B.3; You Do 2; numbers changed); 4 (5.NF.B.3; You Do 3; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
+| Decimal and fraction equivalents | `G5_Decimal_and_fraction_equivalents` | W16 | 5.NF.B.3, 4.NF.C.6 | 1 (5.NF.B.3; Exit ticket 2; as in the lesson, no number to change); 2 (5.NF.B.3; You Do 2; as in the lesson, no number to change) | 1 (You Do 4); 2 (You Do 5) |
+| Fractions as division | `G5_Fractions_as_division` | W16 | 5.NF.B.3 | 3 (5.NF.B.3; You Do 2; numbers changed); 4 (5.NF.B.3; You Do 3; as in the lesson, no number to change) | 3 (You Do 2); 4 (You Do 4) |
 
 ### Priority pacing
 
@@ -4081,9 +4080,9 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 4 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 4 | 3 | 5 / 5 | 0 of 10 | W17 | 0 FAIL, 11 WARN |
-| Priority pacing | 3 | 3 | 5 / 5 | 0 of 10 | W17 | 0 FAIL, 10 WARN |
-| Essential pacing | 2 | 2 | 3 / 3 | 0 of 6 | W17 | 0 FAIL, 6 WARN |
+| Standard pacing | 4 | 3 | 5 / 5 | 0 of 10 | W18 | 0 FAIL, 11 WARN |
+| Priority pacing | 3 | 3 | 5 / 5 | 0 of 10 | W18 | 0 FAIL, 10 WARN |
+| Essential pacing | 2 | 2 | 3 / 3 | 0 of 6 | W18 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
@@ -4092,22 +4091,22 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 4 WARN.
 | Metric measures | `G5_Metric_measures` | W17 | 5.MD.A.1 | 1 (5.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order); 2 (5.MD.A.1; You Do 5; as in the lesson, no number to change) | 1 (You Do 6); 2 (Exit ticket 2) |
 | Convert metric measures | `G5_Convert_metric_measures` | W17 | 5.MD.A.1, 4.MD.A.1 | 3 (5.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 4) |
 | Calculate with metric measures | `G5_Calculate_with_metric_measures` | W17 | 5.MD.A.1 | 5 (5.MD.A.1; You Do 6; as in the lesson, no number to change) | 5 (You Do 6) |
-| Miles and kilometers | `G5_Miles_and_kilometres` | W17 | 5.MD.A.1 | sampled | sampled |
+| Miles and kilometers | `G5_Miles_and_kilometres` | W18 | 5.MD.A.1 | sampled | sampled |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Metric measures | `G5_Metric_measures` | W16 | 5.MD.A.1 | 1 (5.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order); 2 (5.MD.A.1; You Do 5; as in the lesson, no number to change) | 1 (You Do 6); 2 (Exit ticket 2) |
+| Metric measures | `G5_Metric_measures` | W15 | 5.MD.A.1 | 1 (5.MD.A.1; You Do 3; as in the lesson, no number to change, choices in a new order); 2 (5.MD.A.1; You Do 5; as in the lesson, no number to change) | 1 (You Do 6); 2 (Exit ticket 2) |
 | Convert metric measures | `G5_Convert_metric_measures` | W16 | 5.MD.A.1, 4.MD.A.1 | 3 (5.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 4 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 3 (You Do 3); 4 (You Do 4) |
-| Calculate with metric measures | `G5_Calculate_with_metric_measures` | W16 | 5.MD.A.1 | 5 (5.MD.A.1; You Do 6; as in the lesson, no number to change) | 5 (You Do 6) |
+| Calculate with metric measures | `G5_Calculate_with_metric_measures` | W17 | 5.MD.A.1 | 5 (5.MD.A.1; You Do 6; as in the lesson, no number to change) | 5 (You Do 6) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Convert metric measures | `G5_Convert_metric_measures` | W16 | 5.MD.A.1, 4.MD.A.1 | 1 (5.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 2 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 4) |
-| Calculate with metric measures | `G5_Calculate_with_metric_measures` | W16 | 5.MD.A.1 | 3 (5.MD.A.1; You Do 6; as in the lesson, no number to change) | 3 (You Do 6) |
+| Convert metric measures | `G5_Convert_metric_measures` | W17 | 5.MD.A.1, 4.MD.A.1 | 1 (5.MD.A.1; Exit ticket 2; as in the lesson, no number to change); 2 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 1 (You Do 3); 2 (You Do 4) |
+| Calculate with metric measures | `G5_Calculate_with_metric_measures` | W17 | 5.MD.A.1 | 3 (5.MD.A.1; You Do 6; as in the lesson, no number to change) | 3 (You Do 6) |
 
 ## G5.MD.2 Area, Perimeter and Volume
 
@@ -4143,7 +4142,7 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 12 questions; gate 0 FAIL, 7 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Cubic centimeters | `G4_Cubic_centimetres` | W17 | 5.MD.C.3, 5.MD.C.4 | 7 (5.MD.C.3, 5.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
+| Cubic centimeters | `G4_Cubic_centimetres` | W18 | 5.MD.C.3, 5.MD.C.4 | 7 (5.MD.C.3, 5.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
 | Convert customary units of length (inches, feet, yards, miles) | `G5_Convert_customary_units_of_length` | W18 | 5.MD.A.1 | 1 (5.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Convert customary units of weight and capacity | `G5_Convert_customary_units_of_weight_and_capacity` | W18 | 5.MD.A.1 | 2 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
 | Volume - counting cubes | `G5_Volume_counting_cubes` | W19 | 5.MD.C.3, 5.MD.C.4 | 3 (5.MD.C.3, 5.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
@@ -4156,12 +4155,12 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 12 questions; gate 0 FAIL, 7 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Convert customary units of length (inches, feet, yards, miles) | `G5_Convert_customary_units_of_length` | W17 | 5.MD.A.1 | 1 (5.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
+| Convert customary units of length (inches, feet, yards, miles) | `G5_Convert_customary_units_of_length` | W18 | 5.MD.A.1 | 1 (5.MD.A.1; Exit ticket 1; as in the lesson, no number to change) | 1 (Exit ticket 2) |
 | Convert customary units of weight and capacity | `G5_Convert_customary_units_of_weight_and_capacity` | W18 | 5.MD.A.1 | 2 (5.MD.A.1; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
-| Volume - counting cubes | `G5_Volume_counting_cubes` | W18 | 5.MD.C.3, 5.MD.C.4 | 3 (5.MD.C.3, 5.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
-| Cubic centimeters | `G4_Cubic_centimetres` | W18 | 5.MD.C.3, 5.MD.C.4 | 7 (5.MD.C.3, 5.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
-| Volume of a rectangular prism | `G5_Volume_of_a_cuboid` | W19 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Volume of composite solids | `G5_Volume_of_composite_solids` | W19 | 5.MD.C.5, 5.MD.C.5.C | 5 (5.MD.C.5, 5.MD.C.5.C; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Volume - counting cubes | `G5_Volume_counting_cubes` | W19 | 5.MD.C.3, 5.MD.C.4 | 3 (5.MD.C.3, 5.MD.C.4; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
+| Cubic centimeters | `G4_Cubic_centimetres` | W19 | 5.MD.C.3, 5.MD.C.4 | 7 (5.MD.C.3, 5.MD.C.4; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1) |
+| Volume of a rectangular prism | `G5_Volume_of_a_cuboid` | W20 | 5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B | 4 (5.MD.C.5, 5.MD.C.5.A; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
+| Volume of composite solids | `G5_Volume_of_composite_solids` | W20 | 5.MD.C.5, 5.MD.C.5.C | 5 (5.MD.C.5, 5.MD.C.5.C; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 | Fraction line plots | `G5_Fraction_line_plots` | W20 | 5.MD.B.2 | 6 (5.MD.B.2; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 3) |
 
 ## G5.G.1 Shape
@@ -4175,34 +4174,35 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 6 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 3 | 3 | 5 / 5 | 0 of 10 | W26 | 0 FAIL, 10 WARN |
+| Standard pacing | 5 | 5 | 7 / 7 | 0 of 14 | W26 | 0 FAIL, 14 WARN |
 | Priority pacing | 4 | 4 | 6 / 6 | 0 of 12 | W26 | 0 FAIL, 12 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W26 | 0 FAIL, 7 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W26 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Line graphs | `G5_Line_graphs` | W25 | 5.G.A.2 | 1 (5.G.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Draw line graphs | `G4_Draw_line_graphs` | W25 | 5.G.A.2 | 5 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change) | 5 (Exit ticket 1) |
+| Problem solving with coordinates | `G4_Problem_solving_with_coordinates` | W23 | 5.G.A.2, 4.G.A.1, 5.G.A.1 | 5 (5.G.A.2, 5.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| Line graphs | `G5_Line_graphs` | W24 | 5.G.A.2 | 1 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change); 2 (5.G.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Draw line graphs | `G4_Draw_line_graphs` | W25 | 5.G.A.2 | 6 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change) | 6 (Exit ticket 1) |
+| Regular and irregular polygons | `G4_Regular_and_irregular_polygons` | W25 | 4.G.A.2, 5.G.B.3 | 7 (5.G.B.3; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
 | Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W26 | 5.G.B.3, 5.G.B.4 | 3 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 4 (5.G.B.3, 5.G.B.4; You Do 2; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Problem solving with coordinates | `G4_Problem_solving_with_coordinates` | W23 | 5.G.A.2, 4.G.A.1, 5.G.A.1 | 5 (5.G.A.2, 5.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Line graphs | `G5_Line_graphs` | W24 | 5.G.A.2 | 1 (5.G.A.2; Exit ticket 1; as in the lesson, no number to change); 2 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 1); 2 (You Do 2) |
-| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W25 | 5.G.B.3, 5.G.B.4 | 3 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 4 (5.G.B.3, 5.G.B.4; You Do 2; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
-| Draw line graphs | `G4_Draw_line_graphs` | W25 | 5.G.A.2 | 6 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change) | 6 (Exit ticket 1) |
+| Line graphs | `G5_Line_graphs` | W23 | 5.G.A.2 | 1 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change); 2 (5.G.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Draw line graphs | `G4_Draw_line_graphs` | W24 | 5.G.A.2 | 5 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change) | 5 (Exit ticket 1) |
+| Regular and irregular polygons | `G4_Regular_and_irregular_polygons` | W25 | 4.G.A.2, 5.G.B.3 | 6 (5.G.B.3; You Do 1; as in the lesson, no number to change) | 6 (You Do 2) |
+| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W26 | 5.G.B.3, 5.G.B.4 | 3 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 4 (5.G.B.3, 5.G.B.4; You Do 2; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W24 | 5.G.B.3, 5.G.B.4 | 1 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 2 (5.G.B.3, 5.G.B.4; You Do 2; as in the lesson, no number to change); 3 (5.G.B.3, 5.G.B.4; You Do 4; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 6); 3 (You Do 3) |
-
-- WARN ccss: G5.G.1 Essential post 3: 4.G.A.2 is below G5 (the lesson has no G5 code)
+| Line graphs | `G5_Line_graphs` | W24 | 5.G.A.2 | 1 (5.G.A.2; Exit ticket 2; as in the lesson, no number to change); 2 (5.G.A.2; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (You Do 3) |
+| Classify two-dimensional figures in a hierarchy | `G5_Classify_two_dimensional_figures_in_a_hierarchy` | W25 | 5.G.B.3, 5.G.B.4 | 3 (5.G.B.3, 5.G.B.4; Exit ticket 2; as in the lesson, no number to change); 4 (5.G.B.3, 5.G.B.4; You Do 2; as in the lesson, no number to change) | 3 (You Do 4); 4 (You Do 5) |
 
 ## G5.G.2 Position and Direction
 
@@ -4214,29 +4214,29 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 3 questions; thin; gate 0 FAIL, 4 W
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 3 | 3 | 5 / 5 | 4 of 10 | W24 | 0 FAIL, 6 WARN |
-| Priority pacing | 1 | 1 | 3 / 3 | 2 of 6 | W24 | 0 FAIL, 4 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 2 of 6 | W24 | 0 FAIL, 4 WARN |
+| Standard pacing | 2 | 2 | 4 / 4 | 4 of 8 | W23 | 0 FAIL, 4 WARN |
+| Priority pacing | 2 | 2 | 4 / 4 | 2 of 8 | W23 | 0 FAIL, 6 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 2 of 6 | W23 | 0 FAIL, 4 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| The first quadrant | `G5_The_first_quadrant` | W23 | 5.G.A.1, 5.G.A.2 | 1 (5.G.A.1, 5.G.A.2; You Do 5; numbers changed); 2 (5.G.A.1, 5.G.A.2; You Do 1; as in the lesson, no number to change); 3 (5.G.A.1, 5.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 3); 3 (You Do 6) |
-| Read and plot coordinates | `G4_Read_and_plot_coordinates` | W23 | 5.G.A.1, 4.G.A.1 | 4 (5.G.A.1; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
-| Problem solving with coordinates | `G4_Problem_solving_with_coordinates` | W24 | 5.G.A.2, 4.G.A.1, 5.G.A.1 | 5 (5.G.A.2, 5.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
+| The first quadrant | `G5_The_first_quadrant` | W22 | 5.G.A.1, 5.G.A.2 | 1 (5.G.A.1, 5.G.A.2; You Do 5; numbers changed); 2 (5.G.A.1, 5.G.A.2; You Do 1; as in the lesson, no number to change); 3 (5.G.A.1, 5.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 3); 3 (You Do 6) |
+| Read and plot coordinates | `G4_Read_and_plot_coordinates` | W22 | 5.G.A.1, 4.G.A.1 | 4 (5.G.A.1; Exit ticket 2; numbers changed) | 4 (Exit ticket 2) |
 
 ### Priority pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| The first quadrant | `G5_The_first_quadrant` | W23 | 5.G.A.1, 5.G.A.2 | 1 (5.G.A.1, 5.G.A.2; You Do 5; numbers changed); 2 (5.G.A.1, 5.G.A.2; You Do 1; as in the lesson, no number to change); 3 (5.G.A.1, 5.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 3); 3 (You Do 6) |
+| The first quadrant | `G5_The_first_quadrant` | W22 | 5.G.A.1, 5.G.A.2 | 1 (5.G.A.1, 5.G.A.2; You Do 5; numbers changed); 2 (5.G.A.1, 5.G.A.2; You Do 1; as in the lesson, no number to change); 3 (5.G.A.1, 5.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 3); 3 (You Do 6) |
+| Problem solving with coordinates | `G4_Problem_solving_with_coordinates` | W22 | 5.G.A.2, 4.G.A.1, 5.G.A.1 | 4 (5.G.A.2, 5.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
 
 ### Essential pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| The first quadrant | `G5_The_first_quadrant` | W23 | 5.G.A.1, 5.G.A.2 | 1 (5.G.A.1, 5.G.A.2; You Do 5; numbers changed); 2 (5.G.A.1, 5.G.A.2; You Do 1; as in the lesson, no number to change); 3 (5.G.A.1, 5.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 3); 3 (You Do 6) |
+| The first quadrant | `G5_The_first_quadrant` | W22 | 5.G.A.1, 5.G.A.2 | 1 (5.G.A.1, 5.G.A.2; You Do 5; numbers changed); 2 (5.G.A.1, 5.G.A.2; You Do 1; as in the lesson, no number to change); 3 (5.G.A.1, 5.G.A.2; You Do 2; as in the lesson, no number to change) | 1 (You Do 5); 2 (You Do 3); 3 (You Do 6) |
 
 ## G5.OA.1 Ratio
 
@@ -4268,16 +4268,16 @@ Pre Part 1 (all pacings): grades G2, G3, G4; 6 questions; gate 0 FAIL, 5 WARN.
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 4 | 4 | 7 / 7 | 8 of 14 | W38 | 0 FAIL, 12 WARN |
+| Standard pacing | 4 | 4 | 7 / 7 | 8 of 14 | W35 | 0 FAIL, 12 WARN |
 
 ### Standard pacing
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Consolidation of arithmetic | `G5_Consolidation_of_arithmetic` | W38 | 5.OA.A.1 | 1 (5.OA.A.1; You Do 6; as in the lesson, no number to change, choices in a new order) | 1 (You Do 9) |
-| Problem solving across strands | `G5_Problem_solving_across_strands` | W38 | 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6, 5.OA.A.1 | 2 (5.MD.A.1, 5.NBT.B.7; Exit ticket 1; numbers changed); 3 (5.MD.A.1, 5.NBT.B.7; You Do 1; numbers changed) | 2 (Exit ticket 1); 3 (You Do 1) |
-| End-of-year investigation projects | `G5_Endofyear_investigation_projects` | W38 | 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5, 5.OA.A.1 | 4 (4.NF.A.1; Exit ticket 2; numbers changed); 5 (4.MD.A.3; You Do 1; as in the lesson, no number to change) | 4 (Exit ticket 2); 5 (You Do 2) |
-| Reasoning tasks | `G5_Reasoning_tasks` | W38 | 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4, 5.OA.A.1 | 6 (5.NBT.A.3.B, 5.NF.B.5; Exit ticket 2; numbers changed); 7 (5.NBT.A.3.B, 5.NF.B.5; You Do 6; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2); 7 (Exit ticket 1) |
+| Consolidation of arithmetic | `G5_Consolidation_of_arithmetic` | W34 | 5.OA.A.1 | 1 (5.OA.A.1; You Do 6; as in the lesson, no number to change, choices in a new order) | 1 (You Do 9) |
+| Problem solving across strands | `G5_Problem_solving_across_strands` | W35 | 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6, 5.OA.A.1 | 2 (5.MD.A.1, 5.NBT.B.7; Exit ticket 1; numbers changed); 3 (5.MD.A.1, 5.NBT.B.7; You Do 1; numbers changed) | 2 (Exit ticket 1); 3 (You Do 1) |
+| End-of-year investigation projects | `G5_Endofyear_investigation_projects` | W35 | 5.NBT.B.7, 5.MD.B.2, 5.MD.C.5, 5.OA.A.1 | 4 (4.NF.A.1; Exit ticket 2; numbers changed); 5 (4.MD.A.3; You Do 1; as in the lesson, no number to change) | 4 (Exit ticket 2); 5 (You Do 2) |
+| Reasoning tasks | `G5_Reasoning_tasks` | W35 | 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4, 5.OA.A.1 | 6 (5.NBT.A.3.B, 5.NF.B.5; Exit ticket 2; numbers changed); 7 (5.NBT.A.3.B, 5.NF.B.5; You Do 6; as in the lesson, no number to change, choices in a new order) | 6 (Exit ticket 2); 7 (Exit ticket 1) |
 
 - WARN ccss: G5.OA.3 Standard pre 4: 4.NF.A.1 is below G5 (the lesson has no G5 code)
 - WARN ccss: G5.OA.3 Standard pre 5: 4.MD.A.3 is below G5 (the lesson has no G5 code)
