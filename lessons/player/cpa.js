@@ -323,7 +323,7 @@
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
     const k = st.ask && st.k && (st.ask.own || st.k === st.data.plan.M - 1) ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
-    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.keep || [], st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
+    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.keep || [], st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own || host.querySelector('.ps-frac-top')) return;   // fraction × whole number: its pieces go on fraction bars (probsteps.js drawFrac)
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one
