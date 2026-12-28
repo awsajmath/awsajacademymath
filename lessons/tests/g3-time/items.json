@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W30",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Tell_the_time_to_the_minute",
      "title": "Tell the time to the minute",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1",
       "2.MD.C.7"
@@ -69,7 +69,7 @@
     {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -78,7 +78,7 @@
     {
      "id": "G3_Convert_from_the_24_hour_clock",
      "title": "Convert from the 24 hour clock",
-     "week": "W27",
+     "week": "W30",
      "codes": [
       "3.MD.A.1"
      ],
@@ -87,7 +87,7 @@
     {
      "id": "G2_Hours_and_minutes_use_start_and_end_times",
      "title": "Hours and minutes - use start and end times",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "3.MD.A.1",
       "2.MD.C.7"
@@ -97,7 +97,7 @@
     {
      "id": "G2_Solve_problems_with_time",
      "title": "Solve problems with time",
-     "week": "W28",
+     "week": "W30",
      "codes": [
       "3.MD.A.1",
       "2.MD.C.7"
@@ -223,7 +223,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "ttable"
        },
@@ -265,7 +265,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -303,7 +303,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -344,7 +344,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -384,7 +384,7 @@
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
         "url": "/lessons/g3-convert-from-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "dclock"
        },
@@ -423,7 +423,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -464,7 +464,7 @@
         "id": "G2_Hours_and_minutes_use_start_and_end_times",
         "title": "Hours and minutes - use start and end times",
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "se_clocks"
        },
@@ -502,7 +502,7 @@
         "id": "G2_Solve_problems_with_time",
         "title": "Solve problems with time",
         "url": "/lessons/g2-solve-problems-with-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "You Do 3",
         "helper": "jline"
        },
@@ -551,7 +551,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -593,7 +593,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -631,7 +631,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -672,7 +672,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -712,7 +712,7 @@
         "id": "G3_Convert_from_the_24_hour_clock",
         "title": "Convert from the 24 hour clock",
         "url": "/lessons/g3-convert-from-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 2",
         "helper": "dclock"
        },
@@ -751,7 +751,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -792,7 +792,7 @@
         "id": "G2_Hours_and_minutes_use_start_and_end_times",
         "title": "Hours and minutes - use start and end times",
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 5",
         "helper": "se_clocks"
        },
@@ -830,7 +830,7 @@
         "id": "G2_Solve_problems_with_time",
         "title": "Solve problems with time",
         "url": "/lessons/g2-solve-problems-with-time/",
-        "week": "W28",
+        "week": "W30",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -844,12 +844,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W30",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W25",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -858,7 +858,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -867,7 +867,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -876,7 +876,7 @@
     {
      "id": "G2_Tell_the_time_to_the_minute",
      "title": "Tell the time to the minute",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "3.MD.A.1",
       "2.MD.C.7"
@@ -886,7 +886,7 @@
     {
      "id": "G2_Hours_and_minutes_use_start_and_end_times",
      "title": "Hours and minutes - use start and end times",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1",
       "2.MD.C.7"
@@ -896,7 +896,7 @@
     {
      "id": "G3_Convert_to_the_24_hour_clock",
      "title": "Convert to the 24 hour clock",
-     "week": "W27",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1021,7 +1021,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "ttable"
        },
@@ -1059,7 +1059,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1101,7 +1101,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -1139,7 +1139,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -1180,7 +1180,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1220,7 +1220,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1260,7 +1260,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -1301,7 +1301,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -1342,7 +1342,7 @@
         "id": "G2_Hours_and_minutes_use_start_and_end_times",
         "title": "Hours and minutes - use start and end times",
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "se_clocks"
        },
@@ -1396,7 +1396,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 7",
         "helper": ""
        },
@@ -1440,7 +1440,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 8",
         "helper": ""
        },
@@ -1482,7 +1482,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -1520,7 +1520,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -1561,7 +1561,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -1601,7 +1601,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1641,7 +1641,7 @@
         "id": "G3_Convert_to_the_24_hour_clock",
         "title": "Convert to the 24 hour clock",
         "url": "/lessons/g3-convert-to-the-24-hour-clock/",
-        "week": "W27",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -1682,7 +1682,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -1723,7 +1723,7 @@
         "id": "G2_Hours_and_minutes_use_start_and_end_times",
         "title": "Hours and minutes - use start and end times",
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 5",
         "helper": "se_clocks"
        },
@@ -1737,12 +1737,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W30",
    "lessons": [
     {
      "id": "G3_Years_months_weeks_and_days",
      "title": "Years, months, weeks and days",
-     "week": "W25",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1751,7 +1751,7 @@
     {
      "id": "G3_Hours_minutes_and_seconds",
      "title": "Hours, minutes and seconds",
-     "week": "W26",
+     "week": "W28",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1760,7 +1760,7 @@
     {
      "id": "G3_Convert_between_analogue_and_digital_times",
      "title": "Convert between analogue and digital times",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1"
      ],
@@ -1769,7 +1769,7 @@
     {
      "id": "G2_Tell_the_time_to_the_minute",
      "title": "Tell the time to the minute",
-     "week": "W26",
+     "week": "W29",
      "codes": [
       "3.MD.A.1",
       "2.MD.C.7"
@@ -1779,7 +1779,7 @@
     {
      "id": "G2_Hours_and_minutes_use_start_and_end_times",
      "title": "Hours and minutes - use start and end times",
-     "week": "W27",
+     "week": "W30",
      "codes": [
       "3.MD.A.1",
       "2.MD.C.7"
@@ -1905,7 +1905,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 2",
         "helper": "ttable"
        },
@@ -1943,7 +1943,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1985,7 +1985,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -2023,7 +2023,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -2064,7 +2064,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -2105,7 +2105,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -2146,7 +2146,7 @@
         "id": "G2_Hours_and_minutes_use_start_and_end_times",
         "title": "Hours and minutes - use start and end times",
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 1",
         "helper": "se_clocks"
        },
@@ -2200,7 +2200,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 7",
         "helper": ""
        },
@@ -2244,7 +2244,7 @@
         "id": "G3_Years_months_weeks_and_days",
         "title": "Years, months, weeks and days",
         "url": "/lessons/g3-years-months-weeks-and-days/",
-        "week": "W25",
+        "week": "W28",
         "problem": "You Do 8",
         "helper": ""
        },
@@ -2286,7 +2286,7 @@
         "id": "G3_Hours_minutes_and_seconds",
         "title": "Hours, minutes and seconds",
         "url": "/lessons/g3-hours-minutes-and-seconds/",
-        "week": "W26",
+        "week": "W28",
         "problem": "You Do 3",
         "helper": "Constant"
        },
@@ -2324,7 +2324,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "clock"
        },
@@ -2365,7 +2365,7 @@
         "id": "G3_Convert_between_analogue_and_digital_times",
         "title": "Convert between analogue and digital times",
         "url": "/lessons/g3-convert-between-analogue-and-digital-times/",
-        "week": "W26",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "clock"
        },
@@ -2406,7 +2406,7 @@
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
         "url": "/lessons/g2-tell-the-time-to-the-minute/",
-        "week": "W26",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -2447,7 +2447,7 @@
         "id": "G2_Hours_and_minutes_use_start_and_end_times",
         "title": "Hours and minutes - use start and end times",
         "url": "/lessons/g2-hours-and-minutes-use-start-and-end-times/",
-        "week": "W27",
+        "week": "W30",
         "problem": "You Do 5",
         "helper": "se_clocks"
        },

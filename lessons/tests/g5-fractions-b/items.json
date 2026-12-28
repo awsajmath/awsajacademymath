@@ -1728,7 +1728,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W15",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G5_Multiply_fractions_by_integers",
@@ -1789,7 +1789,7 @@
     {
      "id": "G5_Divide_whole_by_unit_fraction",
      "title": "Divide a whole number by a unit fraction",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "5.NF.B.7",
       "5.NF.B.7.B",
@@ -1800,7 +1800,7 @@
     {
      "id": "G5_Mixed_questions_with_fractions",
      "title": "Mixed questions with fractions",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "5.NF.B.6"
      ],
@@ -2173,7 +2173,7 @@
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -2216,7 +2216,7 @@
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 3",
         "helper": "rect_pic"
        },
@@ -2506,7 +2506,7 @@
         "id": "G5_Divide_whole_by_unit_fraction",
         "title": "Divide a whole number by a unit fraction",
         "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "num_line_frac"
        },
@@ -2549,7 +2549,7 @@
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
         "url": "/lessons/g5-mixed-questions-with-fractions/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": ""
        },

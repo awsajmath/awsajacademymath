@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W38",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G5_Consolidation_of_arithmetic",
      "title": "Consolidation of arithmetic",
-     "week": "W38",
+     "week": "W34",
      "codes": [
       "5.OA.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Problem_solving_across_strands",
      "title": "Problem solving across strands",
-     "week": "W38",
+     "week": "W35",
      "codes": [
       "5.MD.A.1",
       "5.NBT.B.7",
@@ -53,7 +53,7 @@
     {
      "id": "G5_Endofyear_investigation_projects",
      "title": "End-of-year investigation projects",
-     "week": "W38",
+     "week": "W35",
      "codes": [
       "5.NBT.B.7",
       "5.MD.B.2",
@@ -65,7 +65,7 @@
     {
      "id": "G5_Reasoning_tasks",
      "title": "Reasoning tasks",
-     "week": "W38",
+     "week": "W35",
      "codes": [
       "5.NBT.A.3.B",
       "5.NF.B.5",
@@ -200,7 +200,7 @@
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
         "url": "/lessons/g5-consolidation-of-arithmetic/",
-        "week": "W38",
+        "week": "W34",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -244,7 +244,7 @@
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
         "url": "/lessons/g5-problem-solving-across-strands/",
-        "week": "W38",
+        "week": "W35",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -287,7 +287,7 @@
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
         "url": "/lessons/g5-problem-solving-across-strands/",
-        "week": "W38",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -332,7 +332,7 @@
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
         "url": "/lessons/g5-end-of-year-investigation-projects/",
-        "week": "W38",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -374,7 +374,7 @@
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
         "url": "/lessons/g5-end-of-year-investigation-projects/",
-        "week": "W38",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "Name"
        },
@@ -414,7 +414,7 @@
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
         "url": "/lessons/g5-reasoning-tasks/",
-        "week": "W38",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -463,7 +463,7 @@
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
         "url": "/lessons/g5-reasoning-tasks/",
-        "week": "W38",
+        "week": "W35",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -513,7 +513,7 @@
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
         "url": "/lessons/g5-consolidation-of-arithmetic/",
-        "week": "W38",
+        "week": "W34",
         "problem": "You Do 9",
         "helper": ""
        },
@@ -553,7 +553,7 @@
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
         "url": "/lessons/g5-problem-solving-across-strands/",
-        "week": "W38",
+        "week": "W35",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -596,7 +596,7 @@
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
         "url": "/lessons/g5-problem-solving-across-strands/",
-        "week": "W38",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -640,7 +640,7 @@
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
         "url": "/lessons/g5-end-of-year-investigation-projects/",
-        "week": "W38",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -682,7 +682,7 @@
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
         "url": "/lessons/g5-end-of-year-investigation-projects/",
-        "week": "W38",
+        "week": "W35",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -722,7 +722,7 @@
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
         "url": "/lessons/g5-reasoning-tasks/",
-        "week": "W38",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -767,7 +767,7 @@
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
         "url": "/lessons/g5-reasoning-tasks/",
-        "week": "W38",
+        "week": "W35",
         "problem": "Exit ticket 1",
         "helper": ""
        },

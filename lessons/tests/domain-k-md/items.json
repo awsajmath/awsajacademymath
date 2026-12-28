@@ -119,7 +119,7 @@
     {
      "id": "K_Full_and_empty",
      "title": "Full and empty",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "K.MD.A.1"
      ],
@@ -158,7 +158,7 @@
     {
      "id": "K_Compare_capacity",
      "title": "Compare capacity",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "K.MD.A.2"
      ],
@@ -172,7 +172,7 @@
     {
      "id": "K_Describe_turns",
      "title": "Describe turns",
-     "week": "W17",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -568,7 +568,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "glasses_ab",
         "slug": "k-full-and-empty"
@@ -687,7 +687,7 @@
        ]
       }
      ],
-     "week": "W17"
+     "week": "W18"
     },
     "post": {
      "name": "Version B",
@@ -994,7 +994,7 @@
         "id": "K_Full_and_empty",
         "title": "Full and empty",
         "url": "/lessons/k-full-and-empty/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "glasses_ab",
         "slug": "k-full-and-empty"
@@ -1116,7 +1116,7 @@
        ]
       }
      ],
-     "week": "W17"
+     "week": "W18"
     }
    }
   }
@@ -1127,11 +1127,11 @@
  "blocks": [
   {
    "id": "4",
-   "weeks": "W13-W17"
+   "weeks": "W13-W18"
   }
  ],
  "pre_week": "W13",
- "post_week": "W17",
+ "post_week": "W18",
  "standards_taught": [
   "K.MD.A.1",
   "K.MD.A.2",

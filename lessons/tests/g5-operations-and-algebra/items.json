@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W31",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G5_Order_of_operations",
@@ -68,7 +68,7 @@
     {
      "id": "G5_2_step_function_machines",
      "title": "2-step function machines",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "5.OA.A.2"
      ],
@@ -91,20 +91,11 @@
       "5.OA.B.3"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Solve_one_step_equations_with_a_bar_model",
-     "title": "Solve one-step equations with a bar model",
-     "week": "W31",
-     "codes": [
-      "6.EE.B.7"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -122,25 +113,7 @@
       "level": "WARN",
       "where": "G5.OA.2 Standard pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Generate_two_sequences as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Standard pre 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Standard pre 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Standard pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Solve_one_step_equations_with_a_bar_model as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
@@ -152,31 +125,13 @@
       "level": "WARN",
       "where": "G5.OA.2 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Form_ordered_pairs as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.OA.2 Standard post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Standard post 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Standard post 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Standard post 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Solve_one_step_equations_with_a_bar_model as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Generate_two_sequences as the lesson has it"
      }
     ]
    },
@@ -186,7 +141,7 @@
      "paper": "g5-operations-and-algebra/standard-pre.pdf",
      "key": "g5-operations-and-algebra/standard-pre-key.pdf",
      "pages": 6,
-     "minutes": 17,
+     "minutes": 16,
      "items": [
       {
        "id": "G5_OA_2-standard-pre-1",
@@ -392,7 +347,7 @@
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
         "url": "/lessons/g5-2-step-function-machines/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 5",
         "helper": "machine"
        },
@@ -451,23 +406,22 @@
        ],
        "review": false,
        "ccss_label": "5.OA.B.3",
-       "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
-       "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "prompt": "Both start at 0. Fill in both patterns.",
+       "form_prompt": "Both start at 0. Fill in both patterns. Each B term is ___ times the A term.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "0, 4, 8, 12; 0, 8, 16, 24",
+       "answer": "3",
        "accept": [
-        "0, 4, 8, 12; 0, 8, 16, 24",
-        "0, 4, 8, 12, 0, 8, 16, 24"
+        "3"
        ],
-       "paper_answer": "0, 4, 8, 12; 0, 8, 16, 24",
-       "answer_full": "0, 4, 8, 12; 0, 8, 16, 24",
+       "paper_answer": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
+       "answer_full": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
        "points": 1,
-       "help": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Each B term is ___ times the A term.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-standard-pre-7.png",
@@ -476,62 +430,22 @@
         "title": "Generate two sequences using two different rules",
         "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
         "week": "W29",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "T"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_OA_2-standard-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.1",
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve n + 9 = 20. Use the bar model.",
-       "form_prompt": "Solve n + 9 = 20. Use the bar model. n = (a) ___ Check: (b) ___ + 9 = 20 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "11; 11",
-       "accept": [
-        "11; 11",
-        "11, 11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11 (check: 11 + 9 = 20)",
-       "points": 1,
-       "help": "Say: \"Solve n + 9 = 20. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: blank + 9 = 20\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve n + 9 = 20. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: blank + 9 = 20\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "n = ___ Check: ___ + 9 = 20",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-standard-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W31",
-        "problem": "Exit ticket 1",
-        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-operations-and-algebra/standard-post.pdf",
      "key": "g5-operations-and-algebra/standard-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_OA_2-standard-post-1",
@@ -737,7 +651,7 @@
         "id": "G5_2_step_function_machines",
         "title": "2-step function machines",
         "url": "/lessons/g5-2-step-function-machines/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 5",
         "helper": "machine"
        },
@@ -757,22 +671,25 @@
        ],
        "review": false,
        "ccss_label": "5.OA.B.3",
-       "prompt": "Look at the pairs. Complete the sentence.",
-       "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Make an ordered pair from each column.",
+       "form_prompt": "Make an ordered pair from each column. x: 0, 1, 2, 3 y: 0, 3, 6, 9 Column 1: (a) ___ Column 2: (b) ___ Column 3: (c) ___ Column 4: (d) ___ Type each pair like (5, 7). Type the answers in order, with a ; between them.",
+       "form": "paper",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "(0, 0); (1, 3); (2, 6); (3, 9)",
        "accept": [
-        "3"
+        "(0, 0); (1, 3); (2, 6); (3, 9)",
+        "(0, 0), (1, 3), (2, 6), (3, 9)",
+        "(0,0); (1,3); (2,6); (3,9)",
+        "(0,0), (1,3), (2,6), (3,9)"
        ],
-       "paper_answer": "3 times",
-       "answer_full": "3 times",
+       "paper_answer": "(0, 0); (1, 3); (2, 6); (3, 9)",
+       "answer_full": "(0, 0), (1, 3), (2, 6), (3, 9)",
        "points": 1,
-       "help": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Make an ordered pair from each column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Make an ordered pair from each column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Each y is ___ times x.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-standard-post-6.png",
@@ -781,8 +698,8 @@
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
         "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "big"
+        "problem": "You Do 1",
+        "helper": "TP"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -795,20 +712,20 @@
        ],
        "review": false,
        "ccss_label": "5.OA.B.3",
-       "prompt": "Both start at 0. Fill in both patterns.",
-       "form_prompt": "Both start at 0. Fill in both patterns. Each B term is ___ times the A term.",
+       "prompt": "Compare the columns.",
+       "form_prompt": "Compare the columns. Each B term is ___ times the A term.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
-       "answer_full": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
+       "paper_answer": "2 times",
+       "answer_full": "2 times",
        "points": 1,
-       "help": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Compare the columns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare the columns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Each B term is ___ times the A term.",
        "scoring": "auto",
@@ -819,48 +736,8 @@
         "title": "Generate two sequences using two different rules",
         "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
         "week": "W29",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "T"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_OA_2-standard-post-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1",
-       "prompt": "Work from the inside out.",
-       "form_prompt": "Work from the inside out. [(9 − 3) × 5] ÷ 3 Value of ( ): (a) ___ Value of [ ]: (b) ___ Answer: (c) ___ Type the answers in order, with a ; between them.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 30; 10",
-       "accept": [
-        "6; 30; 10",
-        "6, 30, 10",
-        "( ) = 6; [ ] = 30; Answer 10"
-       ],
-       "paper_answer": "( ) = 6; [ ] = 30; Answer 10",
-       "answer_full": "( ) = 6; [ ] = 30; Answer 10",
-       "points": 1,
-       "help": "Say: \"Work from the inside out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work from the inside out.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-standard-post-8.png",
-       "source_lesson": {
-        "id": "G5_Evaluate_expressions_with_brackets",
-        "title": "Evaluate expressions with parentheses, brackets and braces",
-        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
-        "week": "W28",
-        "problem": "You Do 4",
-        "helper": "LAD"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -872,7 +749,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W31",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G5_Order_of_operations",
@@ -922,7 +799,7 @@
     {
      "id": "G5_Form_ordered_pairs",
      "title": "Form ordered pairs from corresponding terms",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "5.OA.B.3"
      ],
@@ -936,20 +813,11 @@
       "5.OA.B.3"
      ],
      "tested": true
-    },
-    {
-     "id": "G5_Solve_one_step_equations_with_a_bar_model",
-     "title": "Solve one-step equations with a bar model",
-     "week": "W31",
-     "codes": [
-      "6.EE.B.7"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -967,25 +835,7 @@
       "level": "WARN",
       "where": "G5.OA.2 Priority pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Generate_two_sequences as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Priority pre 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Priority pre 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Priority pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Solve_one_step_equations_with_a_bar_model as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
      },
      {
       "level": "WARN",
@@ -997,31 +847,13 @@
       "level": "WARN",
       "where": "G5.OA.2 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Form_ordered_pairs as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Form_ordered_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.OA.2 Priority post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Priority post 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Priority post 8",
-      "rule": "ccss",
-      "msg": "5.OA.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.OA.2 Priority post 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Solve_one_step_equations_with_a_bar_model as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Generate_two_sequences as the lesson has it"
      }
     ]
    },
@@ -1031,7 +863,7 @@
      "paper": "g5-operations-and-algebra/priority-pre.pdf",
      "key": "g5-operations-and-algebra/priority-pre-key.pdf",
      "pages": 6,
-     "minutes": 17,
+     "minutes": 16,
      "items": [
       {
        "id": "G5_OA_2-priority-pre-1",
@@ -1281,7 +1113,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "big"
        },
@@ -1296,23 +1128,22 @@
        ],
        "review": false,
        "ccss_label": "5.OA.B.3",
-       "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
-       "form_prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+       "prompt": "Both start at 0. Fill in both patterns.",
+       "form_prompt": "Both start at 0. Fill in both patterns. Each B term is ___ times the A term.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "0, 4, 8, 12; 0, 8, 16, 24",
+       "answer": "3",
        "accept": [
-        "0, 4, 8, 12; 0, 8, 16, 24",
-        "0, 4, 8, 12, 0, 8, 16, 24"
+        "3"
        ],
-       "paper_answer": "0, 4, 8, 12; 0, 8, 16, 24",
-       "answer_full": "0, 4, 8, 12; 0, 8, 16, 24",
+       "paper_answer": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
+       "answer_full": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
        "points": 1,
-       "help": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Each B term is ___ times the A term.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-7.png",
@@ -1321,62 +1152,22 @@
         "title": "Generate two sequences using two different rules",
         "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
         "week": "W29",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 2",
         "helper": "T"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_OA_2-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.1",
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.1 · 5.OA.A.2",
-       "prompt": "Solve n + 9 = 20. Use the bar model.",
-       "form_prompt": "Solve n + 9 = 20. Use the bar model. n = (a) ___ Check: (b) ___ + 9 = 20 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "11; 11",
-       "accept": [
-        "11; 11",
-        "11, 11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11 (check: 11 + 9 = 20)",
-       "points": 1,
-       "help": "Say: \"Solve n + 9 = 20. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: blank + 9 = 20\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Solve n + 9 = 20. Use the bar model.\" Point to the picture. Read the answer line: \"n = blank Check: blank + 9 = 20\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "n = ___ Check: ___ + 9 = 20",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G5_Solve_one_step_equations_with_a_bar_model",
-        "title": "Solve one-step equations with a bar model",
-        "url": "/lessons/g5-solve-one-step-equations-with-a-bar-model/",
-        "week": "W31",
-        "problem": "Exit ticket 1",
-        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 9,
-     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 16"
     },
     "post": {
      "name": "Version B",
      "paper": "g5-operations-and-algebra/priority-post.pdf",
      "key": "g5-operations-and-algebra/priority-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G5_OA_2-priority-post-1",
@@ -1602,22 +1393,25 @@
        ],
        "review": false,
        "ccss_label": "5.OA.B.3",
-       "prompt": "Look at the pairs. Complete the sentence.",
-       "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Make an ordered pair from each column.",
+       "form_prompt": "Make an ordered pair from each column. x: 0, 1, 2, 3 y: 0, 3, 6, 9 Column 1: (a) ___ Column 2: (b) ___ Column 3: (c) ___ Column 4: (d) ___ Type each pair like (5, 7). Type the answers in order, with a ; between them.",
+       "form": "paper",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "(0, 0); (1, 3); (2, 6); (3, 9)",
        "accept": [
-        "3"
+        "(0, 0); (1, 3); (2, 6); (3, 9)",
+        "(0, 0), (1, 3), (2, 6), (3, 9)",
+        "(0,0); (1,3); (2,6); (3,9)",
+        "(0,0), (1,3), (2,6), (3,9)"
        ],
-       "paper_answer": "3 times",
-       "answer_full": "3 times",
+       "paper_answer": "(0, 0); (1, 3); (2, 6); (3, 9)",
+       "answer_full": "(0, 0), (1, 3), (2, 6), (3, 9)",
        "points": 1,
-       "help": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Make an ordered pair from each column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Make an ordered pair from each column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Each y is ___ times x.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-6.png",
@@ -1625,9 +1419,9 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "big"
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "TP"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1640,20 +1434,20 @@
        ],
        "review": false,
        "ccss_label": "5.OA.B.3",
-       "prompt": "Both start at 0. Fill in both patterns.",
-       "form_prompt": "Both start at 0. Fill in both patterns. Each B term is ___ times the A term.",
+       "prompt": "Compare the columns.",
+       "form_prompt": "Compare the columns. Each B term is ___ times the A term.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "2",
        "accept": [
-        "3"
+        "2"
        ],
-       "paper_answer": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
-       "answer_full": "0, 4, 8, 12, 16; 0, 12, 24, 36, 48; 3 times",
+       "paper_answer": "2 times",
+       "answer_full": "2 times",
        "points": 1,
-       "help": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Both start at 0. Fill in both patterns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Compare the columns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare the columns.\" Point to the picture. Read the answer line: \"Each B term is blank times the A term.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Each B term is ___ times the A term.",
        "scoring": "auto",
@@ -1664,55 +1458,11 @@
         "title": "Generate two sequences using two different rules",
         "url": "/lessons/g5-generate-two-sequences-using-two-different-rules/",
         "week": "W29",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "T"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G5_OA_2-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "5.OA.A.2"
-       ],
-       "review": false,
-       "ccss_label": "5.OA.A.2",
-       "prompt": "Find the input. Undo the last box first.",
-       "form_prompt": "Find the input. Undo the last box first. Input, then − 4, then × 5. The output is 50. The input is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "14",
-       "accept": [
-        "14",
-        "50 ÷ 5 = 10, 10 + 4 = 14"
-       ],
-       "paper_answer": "50 ÷ 5 = 10, 10 + 4 = 14",
-       "answer_full": "50 ÷ 5 = 10, 10 + 4 = 14. The input is 14.",
-       "points": 1,
-       "help": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the input. Undo the last box first.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-operations-and-algebra/img/G5_OA_2-priority-post-8.png",
-       "source_lesson": {
-        "id": "G5_2_step_function_machines",
-        "title": "2-step function machines",
-        "url": "/lessons/g5-2-step-function-machines/",
-        "week": "W28",
-        "problem": "You Do 5",
-        "helper": "machine"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "4",
-        "4": "5",
-        "40": "50",
-        "13": "14"
-       }
       }
      ]
     }
@@ -1721,7 +1471,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W31",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G5_Order_of_operations",

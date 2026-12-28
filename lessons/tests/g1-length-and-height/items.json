@@ -32,7 +32,7 @@
     {
      "id": "G1_Measure_in_centimetres",
      "title": "Measure length with cubes",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "1.MD.A.2",
       "1.MD.A.1",
@@ -189,7 +189,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "hm"
        },
@@ -231,7 +231,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "hm"
        },
@@ -516,7 +516,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "hm"
        },
@@ -558,7 +558,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "hm"
        },
@@ -809,7 +809,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W16",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G1_Measure_in_centimetres",
@@ -845,7 +845,7 @@
     {
      "id": "G1_Compare_lengths_with_a_string",
      "title": "Compare lengths with a string",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "1.MD.A.1"
      ],
@@ -1209,7 +1209,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -1247,7 +1247,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "cmp"
        },
@@ -1539,7 +1539,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2 (post)",
         "helper": "cmp"
        },
@@ -1577,7 +1577,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 2 (post)",
         "helper": "cmp"
        },
@@ -1591,7 +1591,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W16",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G1_Measure_in_centimetres",
@@ -1617,7 +1617,7 @@
     {
      "id": "G1_Order_lengths_and_heights",
      "title": "Order lengths and heights",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "1.MD.A.1",
       "2.MD.A.4"
@@ -1627,7 +1627,7 @@
     {
      "id": "G1_Compare_lengths_with_a_string",
      "title": "Compare lengths with a string",
-     "week": "W16",
+     "week": "W18",
      "codes": [
       "1.MD.A.1"
      ],
@@ -1913,7 +1913,7 @@
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "lines_abc"
        },
@@ -1953,7 +1953,7 @@
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "lines_abc"
        },
@@ -1991,7 +1991,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "cmp"
        },
@@ -2029,7 +2029,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W18",
         "problem": "You Do 2",
         "helper": "cmp"
        },
@@ -2243,7 +2243,7 @@
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "towers"
        },
@@ -2283,7 +2283,7 @@
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
         "url": "/lessons/g1-order-lengths-and-heights/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "lines_abc"
        },
@@ -2321,7 +2321,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W18",
         "problem": "Exit ticket 2 (post)",
         "helper": "cmp"
        },
@@ -2359,7 +2359,7 @@
         "id": "G1_Compare_lengths_with_a_string",
         "title": "Compare lengths with a string",
         "url": "/lessons/g1-compare-lengths-with-a-string/",
-        "week": "W16",
+        "week": "W18",
         "problem": "You Do 2 (post)",
         "helper": "cmp"
        },

@@ -31,7 +31,7 @@
     {
      "id": "G5_Mental_calculations_and_estimation",
      "title": "Mental calculations and estimation",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "5.OA.A.2",
       "4.NBT.A.3"
@@ -58,7 +58,7 @@
     {
      "id": "G5_Order_of_operations",
      "title": "Order of operations",
-     "week": "W28",
+     "week": "W27",
      "codes": [
       "5.OA.A.1"
      ],
@@ -114,7 +114,7 @@
     {
      "id": "G5_Form_ordered_pairs",
      "title": "Form ordered pairs from corresponding terms",
-     "week": "W29",
+     "week": "W28",
      "codes": [
       "5.OA.B.3"
      ],
@@ -335,7 +335,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W28",
+        "week": "W27",
         "problem": "Exit ticket 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -557,7 +557,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 1",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -658,7 +658,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
+        "week": "W28",
         "problem": "New question",
         "helper": "TP",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -827,7 +827,7 @@
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
-        "week": "W28",
+        "week": "W27",
         "problem": "You Do 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
@@ -1048,7 +1048,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
+        "week": "W28",
         "problem": "Exit ticket 2",
         "helper": "big",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -1148,7 +1148,7 @@
         "id": "G5_Form_ordered_pairs",
         "title": "Form ordered pairs from corresponding terms",
         "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
-        "week": "W29",
+        "week": "W28",
         "problem": "New question",
         "helper": "TP",
         "slug": "g5-form-ordered-pairs-from-corresponding-terms"
@@ -1180,10 +1180,10 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W26-W29"
+   "weeks": "W27-W29"
   }
  ],
- "pre_week": "W26",
+ "pre_week": "W27",
  "post_week": "W29",
  "standards_taught": [
   "5.OA.A.1",

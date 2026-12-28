@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W11",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
@@ -576,7 +576,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W11",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
@@ -1128,7 +1128,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W12",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",

@@ -323,7 +323,7 @@
     {
      "id": "G1_Add_two_2digit_not_across_10",
      "title": "Add two 2-digit numbers (not across a 10)",
-     "week": "W06",
+     "week": "W36",
      "codes": [
       "1.NBT.C.4"
      ],
@@ -337,7 +337,7 @@
     {
      "id": "G1_Add_two_2digit_across_10",
      "title": "Add two 2-digit numbers (across a 10)",
-     "week": "W06",
+     "week": "W37",
      "codes": [
       "1.NBT.C.4"
      ],
@@ -365,7 +365,7 @@
     {
      "id": "G1_Mixed_addition_and_subtraction",
      "title": "Mixed addition and subtraction",
-     "week": "W06",
+     "week": "W34",
      "codes": [
       "1.NBT.C.4",
       "1.OA.A.1"

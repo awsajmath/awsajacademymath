@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W17",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G5_Metric_measures",
@@ -60,7 +60,7 @@
     {
      "id": "G5_Miles_and_kilometres",
      "title": "Miles and kilometers",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "5.MD.A.1"
      ],
@@ -572,12 +572,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W17",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G5_Metric_measures",
      "title": "Metric measures",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "5.MD.A.1"
      ],
@@ -596,7 +596,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -713,7 +713,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "icon"
        },
@@ -751,7 +751,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -875,7 +875,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -926,7 +926,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -967,7 +967,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1088,7 +1088,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1102,12 +1102,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W17",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G5_Convert_metric_measures",
      "title": "Convert metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1",
       "4.MD.A.1"
@@ -1117,7 +1117,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1206,7 +1206,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1246,7 +1246,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1291,7 +1291,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1341,7 +1341,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -1381,7 +1381,7 @@
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -1423,7 +1423,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },

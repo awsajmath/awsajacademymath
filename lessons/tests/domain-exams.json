@@ -124,11 +124,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W13-W17"
+     "weeks": "W13-W18"
     }
    ],
    "pre_week": "W13",
-   "post_week": "W17",
+   "post_week": "W18",
    "files": {
     "pre": "domain-k-md/pre.pdf",
     "post": "domain-k-md/post.pdf",
@@ -179,11 +179,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W17-W21"
+     "weeks": "W19-W25"
     }
    ],
-   "pre_week": "W17",
-   "post_week": "W21",
+   "pre_week": "W19",
+   "post_week": "W25",
    "files": {
     "pre": "domain-k-g/pre.pdf",
     "post": "domain-k-g/post.pdf",
@@ -240,11 +240,11 @@
    "blocks": [
     {
      "id": "2",
-     "weeks": "W21-W30"
+     "weeks": "W25-W35"
     }
    ],
-   "pre_week": "W21",
-   "post_week": "W30",
+   "pre_week": "W25",
+   "post_week": "W35",
    "files": {
     "pre": "domain-k-oa/pre.pdf",
     "post": "domain-k-oa/post.pdf",
@@ -415,11 +415,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W15-W19"
+     "weeks": "W15-W23"
     }
    ],
    "pre_week": "W15",
-   "post_week": "W19",
+   "post_week": "W23",
    "files": {
     "pre": "domain-g1-md/pre.pdf",
     "post": "domain-g1-md/post.pdf",
@@ -472,11 +472,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W19-W25"
+     "weeks": "W23-W35"
     }
    ],
-   "pre_week": "W19",
-   "post_week": "W25",
+   "pre_week": "W23",
+   "post_week": "W35",
    "files": {
     "pre": "domain-g1-oa/pre.pdf",
     "post": "domain-g1-oa/post.pdf",
@@ -604,11 +604,11 @@
    "blocks": [
     {
      "id": "3",
-     "weeks": "W10-W23"
+     "weeks": "W10-W26"
     }
    ],
    "pre_week": "W10",
-   "post_week": "W23",
+   "post_week": "W26",
    "files": {
     "pre": "domain-g2-md/pre.pdf",
     "post": "domain-g2-md/post.pdf",
@@ -673,11 +673,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W23-W28"
+     "weeks": "W27-W31"
     }
    ],
-   "pre_week": "W23",
-   "post_week": "W28",
+   "pre_week": "W27",
+   "post_week": "W31",
    "files": {
     "pre": "domain-g2-g/pre.pdf",
     "post": "domain-g2-g/post.pdf",
@@ -728,11 +728,11 @@
    "blocks": [
     {
      "id": "2",
-     "weeks": "W28-W31"
+     "weeks": "W31-W35"
     }
    ],
-   "pre_week": "W28",
-   "post_week": "W31",
+   "pre_week": "W31",
+   "post_week": "W35",
    "files": {
     "pre": "domain-g2-oa/pre.pdf",
     "post": "domain-g2-oa/post.pdf",
@@ -840,11 +840,11 @@
    "blocks": [
     {
      "id": "1",
-     "weeks": "W05-W16"
+     "weeks": "W05-W15"
     }
    ],
    "pre_week": "W05",
-   "post_week": "W16",
+   "post_week": "W15",
    "files": {
     "pre": "domain-g3-oa/pre.pdf",
     "post": "domain-g3-oa/post.pdf",
@@ -962,11 +962,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W20-W31"
+     "weeks": "W20-W33"
     }
    ],
    "pre_week": "W20",
-   "post_week": "W31",
+   "post_week": "W33",
    "files": {
     "pre": "domain-g3-md/pre.pdf",
     "post": "domain-g3-md/post.pdf",
@@ -1027,11 +1027,11 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W31-W33"
+     "weeks": "W33-W35"
     }
    ],
-   "pre_week": "W31",
-   "post_week": "W33",
+   "pre_week": "W33",
+   "post_week": "W35",
    "files": {
     "pre": "domain-g3-g/pre.pdf",
     "post": "domain-g3-g/post.pdf",
@@ -1507,11 +1507,11 @@
    "blocks": [
     {
      "id": "4",
-     "weeks": "W17-W22"
+     "weeks": "W17-W21"
     }
    ],
    "pre_week": "W17",
-   "post_week": "W22",
+   "post_week": "W21",
    "files": {
     "pre": "domain-g5-md/pre.pdf",
     "post": "domain-g5-md/post.pdf",
@@ -1566,10 +1566,10 @@
    "blocks": [
     {
      "id": "5",
-     "weeks": "W23-W26"
+     "weeks": "W22-W26"
     }
    ],
-   "pre_week": "W23",
+   "pre_week": "W22",
    "post_week": "W26",
    "files": {
     "pre": "domain-g5-g/pre.pdf",
@@ -1623,10 +1623,10 @@
    "blocks": [
     {
      "id": "2",
-     "weeks": "W26-W29"
+     "weeks": "W27-W29"
     }
    ],
-   "pre_week": "W26",
+   "pre_week": "W27",
    "post_week": "W29",
    "files": {
     "pre": "domain-g5-oa/pre.pdf",

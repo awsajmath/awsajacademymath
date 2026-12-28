@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W29",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "K_Add_subtract_within_5_column",
      "title": "Add and subtract within 5 written vertically (column form)",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "K.OA.A.5"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "K_Add_by_counting_on_within_20",
      "title": "Add by counting on within 10",
-     "week": "W27",
+     "week": "W32",
      "codes": [
       "K.OA.A.2",
       "K.OA.A.1",
@@ -53,7 +53,7 @@
     {
      "id": "K_Doubles",
      "title": "Doubles",
-     "week": "W27",
+     "week": "W33",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -63,7 +63,7 @@
     {
      "id": "K_Subtraction_counting_back",
      "title": "Subtraction - counting back",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "K.OA.A.2",
       "K.OA.A.1",
@@ -74,7 +74,7 @@
     {
      "id": "K_Subtraction_finding_the_difference",
      "title": "Subtraction - finding the difference",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
@@ -84,7 +84,7 @@
     {
      "id": "K_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "K.OA.A.1",
       "1.OA.D.8"
@@ -185,7 +185,7 @@
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -226,7 +226,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W27",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "line"
        },
@@ -264,7 +264,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W27",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -303,7 +303,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W28",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": "nl10"
        },
@@ -341,7 +341,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W27",
+        "week": "W33",
         "problem": "You Do 4",
         "helper": "domino"
        },
@@ -379,7 +379,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "nline"
        },
@@ -431,7 +431,7 @@
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -472,7 +472,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W27",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "nc"
        },
@@ -510,7 +510,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W27",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "domino"
        },
@@ -549,7 +549,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "line"
        },
@@ -587,7 +587,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W27",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "side_by_side"
        },
@@ -625,7 +625,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "nline"
        },
@@ -642,12 +642,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W29",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "K_Add_subtract_within_5_column",
      "title": "Add and subtract within 5 written vertically (column form)",
-     "week": "W28",
+     "week": "W32",
      "codes": [
       "K.OA.A.5"
      ],
@@ -656,7 +656,7 @@
     {
      "id": "K_Add_by_counting_on_within_20",
      "title": "Add by counting on within 10",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "K.OA.A.2",
       "K.OA.A.1",
@@ -668,7 +668,7 @@
     {
      "id": "K_Doubles",
      "title": "Doubles",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -678,7 +678,7 @@
     {
      "id": "K_Subtraction_counting_back",
      "title": "Subtraction - counting back",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "K.OA.A.2",
       "K.OA.A.1",
@@ -689,7 +689,7 @@
     {
      "id": "K_Subtraction_finding_the_difference",
      "title": "Subtraction - finding the difference",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.5"
@@ -699,7 +699,7 @@
     {
      "id": "K_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "K.OA.A.1",
       "1.OA.D.8"
@@ -800,7 +800,7 @@
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W28",
+        "week": "W32",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -841,7 +841,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": "line"
        },
@@ -879,7 +879,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W28",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -918,7 +918,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
+        "week": "W33",
         "problem": "Exit ticket 2",
         "helper": "nl10"
        },
@@ -957,7 +957,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "line"
        },
@@ -995,7 +995,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "nline"
        },
@@ -1047,7 +1047,7 @@
         "id": "K_Add_subtract_within_5_column",
         "title": "Add and subtract within 5 written vertically (column form)",
         "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
-        "week": "W28",
+        "week": "W32",
         "problem": "You Do 5",
         "helper": "col"
        },
@@ -1088,7 +1088,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "nc"
        },
@@ -1126,7 +1126,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "domino"
        },
@@ -1165,7 +1165,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "line"
        },
@@ -1204,7 +1204,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 3",
         "helper": "kbar"
        },
@@ -1242,7 +1242,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "nline"
        },
@@ -1259,12 +1259,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W29",
+   "test_week": "W34",
    "lessons": [
     {
      "id": "K_Add_by_counting_on_within_20",
      "title": "Add by counting on within 10",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "K.OA.A.2",
       "K.OA.A.1",
@@ -1276,7 +1276,7 @@
     {
      "id": "K_Subtraction_counting_back",
      "title": "Subtraction - counting back",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "K.OA.A.2",
       "K.OA.A.1",
@@ -1287,7 +1287,7 @@
     {
      "id": "K_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "K.OA.A.1",
       "1.OA.D.8"
@@ -1401,7 +1401,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "Exit ticket 1",
         "helper": "line"
        },
@@ -1440,7 +1440,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "nc"
        },
@@ -1479,7 +1479,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
+        "week": "W34",
         "problem": "Exit ticket 2",
         "helper": "nl10"
        },
@@ -1518,7 +1518,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 5",
         "helper": "line"
        },
@@ -1556,7 +1556,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "nline"
        },
@@ -1597,7 +1597,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "pwc"
        },
@@ -1647,7 +1647,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "line"
        },
@@ -1686,7 +1686,7 @@
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
         "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W28",
+        "week": "W33",
         "problem": "You Do 3",
         "helper": "kbar"
        },
@@ -1725,7 +1725,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 7",
         "helper": "nl10"
        },
@@ -1763,7 +1763,7 @@
         "id": "K_Subtraction_counting_back",
         "title": "Subtraction - counting back",
         "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 5",
         "helper": "line"
        },
@@ -1801,7 +1801,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "nline"
        },
@@ -1842,7 +1842,7 @@
         "id": "K_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/k-missing-number-problems/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "take_row"
        },

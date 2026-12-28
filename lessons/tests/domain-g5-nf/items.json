@@ -267,7 +267,7 @@
     {
      "id": "G5_Metric_measures",
      "title": "Metric measures",
-     "week": "W16",
+     "week": "W15",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1102,7 +1102,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "New question",
         "helper": "",
         "slug": "g5-fractions-as-division"
@@ -1942,7 +1942,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W14",
         "problem": "New question",
         "helper": "",
         "slug": "g5-fractions-as-division"

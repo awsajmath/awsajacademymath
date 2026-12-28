@@ -21,6 +21,7 @@ numbers), problems already used by unit / domain / rung assessment items avoided
     python3 lessons/_kit/render_weekly_quiz.py --plan     # the week plan only (fast)
     python3 lessons/_kit/render_weekly_quiz.py --check-only            # items + gate, no PDFs
     python3 lessons/_kit/render_weekly_quiz.py quiz-g3-standard:3      # one quiz (folder:week)  or a folder, or nothing = all
+    python3 lessons/_kit/render_weekly_quiz.py --from 15 quiz-g1-standard   # the calendar changed from week 15 on (the weeks before stay)
     python3 lessons/_kit/render_weekly_quiz.py --jobs 4                # every folder, 4 processes
     python3 lessons/_kit/render_weekly_quiz.py --check-pdfs            # the 2 PDFs per week the site serves: open, pages, size, gate
     python3 lessons/_kit/render_weekly_quiz.py --page                  # weekly-quizzes.html / .json and WEEKLY_QUIZ_REPORT.md
@@ -406,6 +407,20 @@ def printed(folder):
     return out
 
 
+def known():
+    """(lesson id, words and answer) of every weekly quiz question in the last commit (--from): each was read by a person and has its
+    Steps, tools and Show me (_kit/assess_help), so a quiz that moves to another week asks these first."""
+    import subprocess
+    if not hasattr(known, 'k'):
+        known.k = set()
+        git = lambda *a: subprocess.run(['git', *a], cwd=OUT, capture_output=True, text=True, check=True).stdout
+        for f in git('ls-files', 'quiz-*/items.json').split():
+            for v in json.loads(git('show', 'HEAD:./' + f))['versions'].values():
+                known.k |= {(it['source_lesson']['id'], sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'), it.get('answer_line')))
+                            for F in v['forms'].values() for it in F['items']}
+    return known.k
+
+
 def too_hard(Q, n, it):
     """a question test_swaps.json takes off a paper (above the grade, or not taught yet): never picked as a new review question."""
     import swap_questions as S, fix_test_keys as TK
@@ -434,11 +449,21 @@ def build_quiz(Q, n):
                 if P.label == lab and re.findall(r'\d+', shown(it)[1]) == re.findall(r'\d+', k): near.append((P, d, info))
             if len(near) == 1: return near[0]             # the same problem with a word corrected after it was printed
 
+    def ready(le):
+        """--from: a question of this lesson that a quiz has now, not asked yet on this pacing."""
+        keys = Q.setdefault('vk', {})
+        if le.id not in keys:
+            keys[le.id] = [(shown(finish(RU.make_item(le.uid, Q['tr'], f'w{n:02d}', 1, le.l, P, d, info, g, n), le, P, d, info, 'week', None)), P, d, info)
+                           for P, d, info in variants(le)]
+        for k, P, d, info in keys[le.id]:
+            if k in known() and k not in Q.get('shown', ()) and sig(d) not in seen and isig(d) not in seen and 'V|' + k[1] not in seen: return P, d, info
+
     def add(le, section, gap=None):
         for _try in range(12):
             got = take(Q, le, seen)
             if not got: return False
             if kept is not None and not _try: got = same(le, section) or got
+            if kept is None and Q.get('from') and not _try: got = ready(le) or got
             P, d, info = got
             seen.add(sig(d)); seen.add(isig(d))
             it = RU.make_item(le.uid, Q['tr'], f'w{n:02d}', len(its) + 1, le.l, P, d, info, g, n)
@@ -479,7 +504,7 @@ def build_quiz(Q, n):
                 it = finish(it, le, P, d, info, 'review', n - le.week)
                 k = shown(it)
                 if k in Q['shown'] or k in Q['later'] or k[1] in used: continue
-                c = (loose(k) in near, off > 1, (le.id, P.label) in Q['shown_from'], off, (le.id, P.label) in existing()['src'], j)
+                c = (loose(k) in near, bool(Q.get('from')) and k not in known(), off > 1, (le.id, P.label) in Q['shown_from'], off, (le.id, P.label) in existing()['src'], j)
                 best.append((c, len(best), it))
         return next((it for *_, it in sorted(best, key=lambda x: x[:2]) if not too_hard(Q, n, it)), None)
 
@@ -1120,6 +1145,12 @@ def main(argv):
         if want and Q['folder'] not in want: continue
         prepare(Q)
         if '--keep' in argv: Q['printed'] = printed(Q['folder'])     # print a week again without changing the questions it has, but for a repeated review question
+        w0 = int(argv[argv.index('--from') + 1]) if '--from' in argv else 0
+        if w0:                                                       # the calendar changed from week w0 on: the weeks before it keep their quiz
+            Q['from'] = w0; Q['printed'] = {w: k for w, k in printed(Q['folder']).items() if w < w0}
+            for x in [] if check_only else glob.glob(os.path.join(OUT, Q['folder'], 'w[0-9][0-9]*')):
+                if int(os.path.basename(x)[1:3]) >= w0 and int(os.path.basename(x)[1:3]) not in Q['weeks']: os.remove(x)      # a week with no quiz any more
+            want[Q['folder']] = {w for w in Q['weeks'] if w >= w0}
         if not Q['weeks']: print(f'NO QUIZ  {Q["folder"]}: no usable lesson ({len(Q["left"])} left out)', flush=True); continue
         res += run_folder(Q, want.get(Q['folder']) if want else None, check_only, fc, report)
     nf = sum(r['fail'] for r in res); lf = sum(r['layout_fail'] for r in res)

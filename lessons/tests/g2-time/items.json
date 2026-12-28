@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W20",
+   "test_week": "W22",
    "lessons": [
     {
      "id": "G2_Tell_the_time_to_5_minutes",
      "title": "Tell the time to 5 minutes",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Read_time_on_a_digital_clock",
      "title": "Read time on a digital clock",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G2_Years_months_and_days",
      "title": "Years, months and days",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G2_Days_and_hours",
      "title": "Days and hours",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -77,7 +77,7 @@
     {
      "id": "G2_Minutes_and_seconds",
      "title": "Minutes and seconds",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -86,7 +86,7 @@
     {
      "id": "G2_Units_of_time",
      "title": "Units of time",
-     "week": "W20",
+     "week": "W22",
      "codes": [
       "2.MD.C.7"
      ],
@@ -187,7 +187,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -228,7 +228,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -268,7 +268,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -310,7 +310,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 5",
         "helper": "calendar"
        },
@@ -348,7 +348,7 @@
         "id": "G2_Days_and_hours",
         "title": "Days and hours",
         "url": "/lessons/g2-days-and-hours/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "Constant"
        },
@@ -389,7 +389,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "sky"
        },
@@ -427,7 +427,7 @@
         "id": "G2_Units_of_time",
         "title": "Units of time",
         "url": "/lessons/g2-units-of-time/",
-        "week": "W20",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "acts2"
        },
@@ -477,7 +477,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -518,7 +518,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -558,7 +558,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -599,7 +599,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "Constant"
        },
@@ -644,7 +644,7 @@
         "id": "G2_Days_and_hours",
         "title": "Days and hours",
         "url": "/lessons/g2-days-and-hours/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -683,7 +683,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -725,7 +725,7 @@
         "id": "G2_Units_of_time",
         "title": "Units of time",
         "url": "/lessons/g2-units-of-time/",
-        "week": "W20",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -739,7 +739,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W20",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G2_Tell_the_time_to_5_minutes",
@@ -753,7 +753,7 @@
     {
      "id": "G2_Read_time_on_a_digital_clock",
      "title": "Read time on a digital clock",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -762,7 +762,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "2.MD.C.7"
      ],
@@ -771,7 +771,7 @@
     {
      "id": "G2_Years_months_and_days",
      "title": "Years, months and days",
-     "week": "W19",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -780,7 +780,7 @@
     {
      "id": "G2_Minutes_and_seconds",
      "title": "Minutes and seconds",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -898,7 +898,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -938,7 +938,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -980,7 +980,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 5",
         "helper": "calendar"
        },
@@ -1112,7 +1112,7 @@
         "id": "G2_Read_time_on_a_digital_clock",
         "title": "Read time on a digital clock",
         "url": "/lessons/g2-read-time-on-a-digital-clock/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "clock"
        },
@@ -1152,7 +1152,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -1193,7 +1193,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W19",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "Constant"
        },
@@ -1231,7 +1231,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -1248,12 +1248,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W21",
+   "test_week": "W22",
    "lessons": [
     {
      "id": "G2_Tell_the_time_to_5_minutes",
      "title": "Tell the time to 5 minutes",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.C.7"
      ],
@@ -1271,7 +1271,7 @@
     {
      "id": "G2_Use_am_and_pm",
      "title": "Use am and pm",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "2.MD.C.7"
      ],
@@ -1280,7 +1280,7 @@
     {
      "id": "G2_Years_months_and_days",
      "title": "Years, months and days",
-     "week": "W21",
+     "week": "W22",
      "codes": [
       "2.MD.C.7"
      ],
@@ -1369,7 +1369,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -1410,7 +1410,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -1532,7 +1532,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -1576,7 +1576,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "sky"
        },
@@ -1618,7 +1618,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 5",
         "helper": "calendar"
        },
@@ -1656,7 +1656,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "Constant"
        },
@@ -1706,7 +1706,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "clk"
        },
@@ -1747,7 +1747,7 @@
         "id": "G2_Tell_the_time_to_5_minutes",
         "title": "Tell the time to 5 minutes",
         "url": "/lessons/g2-tell-the-time-to-5-minutes/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "clk"
        },
@@ -1869,7 +1869,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 6",
         "helper": "clock"
        },
@@ -1915,7 +1915,7 @@
         "id": "G2_Use_am_and_pm",
         "title": "Use am and pm",
         "url": "/lessons/g2-use-am-and-pm/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "dclock"
        },
@@ -1954,7 +1954,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -1998,7 +1998,7 @@
         "id": "G2_Years_months_and_days",
         "title": "Years, months and days",
         "url": "/lessons/g2-years-months-and-days/",
-        "week": "W21",
+        "week": "W22",
         "problem": "You Do 4",
         "helper": "Constant"
        },

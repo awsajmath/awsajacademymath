@@ -1363,6 +1363,16 @@
      "tested": true
     },
     {
+     "id": "G2_Fractions_on_a_number_line",
+     "title": "Fractions on a number line",
+     "week": "W17",
+     "codes": [
+      "2.MD.B.6",
+      "3.NF.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G2_Compare_and_order_unit_fractions",
      "title": "Compare and order unit fractions",
      "week": "W17",
@@ -1466,13 +1476,13 @@
       "level": "WARN",
       "where": "G3.NF.1 Priority pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Equivalent_fraction_families as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.NF.1 Priority pre 12",
+      "where": "G3.NF.1 Priority pre 13",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Equivalent_fractions_as_bar_models as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Equivalent_fractions_as_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
@@ -1508,25 +1518,25 @@
       "level": "WARN",
       "where": "G3.NF.1 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+      "msg": "no number to change: You Do 2 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Equivalent_fraction_families as the lesson has it"
+      "msg": "no number to change: You Do 3 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.NF.1 Priority post 12",
+      "where": "G3.NF.1 Priority post 13",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Equivalent_fractions_as_bar_models as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Equivalent_fractions_as_bar_models as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.NF.1 Priority",
       "rule": "time",
-      "msg": "12 items, about 12 minutes (aim: 8)"
+      "msg": "13 items, about 13 minutes (aim: 8)"
      }
     ]
    },
@@ -1535,8 +1545,8 @@
      "name": "Version A",
      "paper": "g3-fractions/priority-pre.pdf",
      "key": "g3-fractions/priority-pre-key.pdf",
-     "pages": 5,
-     "minutes": 15,
+     "pages": 6,
+     "minutes": 16,
      "items": [
       {
        "id": "G3_NF_1-priority-pre-1",
@@ -1779,52 +1789,20 @@
        ],
        "review": false,
        "ccss_label": "3.NF.A.3.B",
-       "prompt": "Write one fraction equal to 4/6.",
-       "form_prompt": "Write one fraction equal to 4/6. Type one fraction with a /.",
-       "form": "rephrased",
-       "kind": "fraction",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "2/3",
+       "answer": "1",
        "accept": [
-        "2/3",
-        "6/9",
-        "8/12",
-        "10/15",
-        "12/18",
-        "14/21",
-        "16/24",
-        "18/27",
-        "20/30",
-        "22/33",
-        "24/36",
-        "26/39",
-        "28/42",
-        "30/45",
-        "32/48",
-        "34/51",
-        "36/54",
-        "38/57",
-        "40/60",
-        "42/63",
-        "44/66",
-        "46/69",
-        "48/72",
-        "50/75",
-        "52/78",
-        "54/81",
-        "56/84",
-        "58/87",
-        "60/90",
-        "80/120",
-        "100/150",
-        "200/300",
-        "400/600"
+        "1"
        ],
-       "paper_answer": "2/3 or 8/12",
-       "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
+       "paper_answer": "3/6",
+       "answer_full": "3/6",
        "points": 1,
-       "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -1835,8 +1813,8 @@
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
         "week": "W18",
-        "problem": "Exit ticket 2",
-        "helper": "E"
+        "problem": "You Do 1",
+        "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1926,6 +1904,46 @@
        "id": "G3_NF_1-priority-pre-10",
        "n": 10,
        "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "What is each interval?",
+       "form_prompt": "What is each interval?",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/8",
+       "accept": [
+        "1/8"
+       ],
+       "paper_answer": "1/8",
+       "answer_full": "1/8 (8 equal parts)",
+       "points": 1,
+       "help": "Say: \"What is each interval?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is each interval?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-10.png",
+       "source_lesson": {
+        "id": "G2_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g2-fractions-on-a-number-line/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "NL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8"
+       }
+      },
+      {
+       "id": "G3_NF_1-priority-pre-11",
+       "n": 11,
+       "ccss": [
         "3.NF.A.3.D",
         "3.NF.A.1"
        ],
@@ -1949,7 +1967,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-10.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-11.png",
        "source_lesson": {
         "id": "G2_Compare_and_order_unit_fractions",
         "title": "Compare and order unit fractions",
@@ -1965,8 +1983,8 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-pre-11",
-       "n": 11,
+       "id": "G3_NF_1-priority-pre-12",
+       "n": 12,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.D"
@@ -1991,7 +2009,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-11.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-12.png",
        "source_lesson": {
         "id": "G2_Compare_and_order_non_unit_fractions",
         "title": "Compare and order non-unit fractions",
@@ -2007,54 +2025,57 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-pre-12",
-       "n": 12,
+       "id": "G3_NF_1-priority-pre-13",
+       "n": 13,
        "ccss": [
         "3.NF.A.3.B"
        ],
        "review": false,
        "ccss_label": "3.NF.A.3.B",
-       "prompt": "Split each quarter into 2 equal parts. Complete.",
-       "form_prompt": "Split each quarter into 2 equal parts. Complete. 1/4 = ___/8",
+       "prompt": "Is 1/3 equivalent to 2/6? Circle.",
+       "form_prompt": "Is 1/3 equivalent to 2/6? Circle.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2",
-        "2/8"
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
        ],
-       "paper_answer": "2/8",
-       "answer_full": "2/8",
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. The same amount is shaded.",
        "points": 1,
-       "help": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split each quarter into 2 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is 1/3 equivalent to 2/6? Circle.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 1/3 equivalent to 2/6? Circle.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "No Yes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-12.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-pre-13.png",
        "source_lesson": {
         "id": "G2_Equivalent_fractions_as_bar_models",
         "title": "Equivalent fractions as bar models",
         "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
         "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "pic"
+        "problem": "Exit ticket 2",
+        "helper": "B"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
      ],
      "part1_items": 3,
-     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 15"
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 16"
     },
     "post": {
      "name": "Version B",
      "paper": "g3-fractions/priority-post.pdf",
      "key": "g3-fractions/priority-post-key.pdf",
      "pages": 4,
-     "minutes": 12,
+     "minutes": 13,
      "items": [
       {
        "id": "G3_NF_1-priority-post-1",
@@ -2270,8 +2291,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3/6",
-       "answer_full": "3/6",
+       "paper_answer": "4/8",
+       "answer_full": "4/8",
        "points": 1,
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -2285,7 +2306,7 @@
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
         "week": "W18",
-        "problem": "You Do 1",
+        "problem": "You Do 2",
         "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
@@ -2308,8 +2329,8 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "4/8",
-       "answer_full": "4/8",
+       "paper_answer": "2/8",
+       "answer_full": "2/8",
        "points": 1,
        "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -2323,7 +2344,7 @@
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
         "week": "W18",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": "pic"
        },
        "how": "as in the lesson, no number to change",
@@ -2414,6 +2435,46 @@
        "id": "G3_NF_1-priority-post-10",
        "n": 10,
        "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "What is each interval?",
+       "form_prompt": "What is each interval?",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/4",
+       "accept": [
+        "1/4"
+       ],
+       "paper_answer": "1/4",
+       "answer_full": "1/4 (4 equal parts)",
+       "points": 1,
+       "help": "Say: \"What is each interval?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is each interval?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-10.png",
+       "source_lesson": {
+        "id": "G2_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g2-fractions-on-a-number-line/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "NL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "4"
+       }
+      },
+      {
+       "id": "G3_NF_1-priority-post-11",
+       "n": 11,
+       "ccss": [
         "3.NF.A.3.D",
         "3.NF.A.1"
        ],
@@ -2437,7 +2498,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-10.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-11.png",
        "source_lesson": {
         "id": "G2_Compare_and_order_unit_fractions",
         "title": "Compare and order unit fractions",
@@ -2453,8 +2514,8 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-post-11",
-       "n": 11,
+       "id": "G3_NF_1-priority-post-12",
+       "n": 12,
        "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.D"
@@ -2479,7 +2540,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-11.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-12.png",
        "source_lesson": {
         "id": "G2_Compare_and_order_non_unit_fractions",
         "title": "Compare and order non-unit fractions",
@@ -2495,45 +2556,41 @@
        }
       },
       {
-       "id": "G3_NF_1-priority-post-12",
-       "n": 12,
+       "id": "G3_NF_1-priority-post-13",
+       "n": 13,
        "ccss": [
         "3.NF.A.3.B"
        ],
        "review": false,
        "ccss_label": "3.NF.A.3.B",
-       "prompt": "Is 1/3 equivalent to 2/6? Circle.",
-       "form_prompt": "Is 1/3 equivalent to 2/6? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "No",
-        "Yes"
-       ],
-       "answer": "Yes",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "Yes",
-        "yes"
+        "1"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. The same amount is shaded.",
+       "paper_answer": "2/4",
+       "answer_full": "2/4",
        "points": 1,
-       "help": "Say: \"Is 1/3 equivalent to 2/6? Circle.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is 1/3 equivalent to 2/6? Circle.\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "No Yes",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-12.png",
+       "image": "/lessons/tests/g3-fractions/img/G3_NF_1-priority-post-13.png",
        "source_lesson": {
         "id": "G2_Equivalent_fractions_as_bar_models",
         "title": "Equivalent fractions as bar models",
         "url": "/lessons/g2-equivalent-fractions-as-bar-models/",
         "week": "W18",
-        "problem": "Exit ticket 2",
-        "helper": "B"
+        "problem": "You Do 1",
+        "helper": "pic"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ]

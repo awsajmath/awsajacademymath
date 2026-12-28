@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W31",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "2.OA.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "2.OA.A.1"
      ],
@@ -135,7 +135,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -184,7 +184,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -226,7 +226,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -271,7 +271,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 3",
         "helper": "cmp"
        },
@@ -320,7 +320,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -368,7 +368,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -417,7 +417,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -462,7 +462,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -476,12 +476,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W31",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "2.OA.A.1"
      ],
@@ -490,7 +490,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "2.OA.A.1"
      ],
@@ -584,7 +584,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -633,7 +633,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -675,7 +675,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -720,7 +720,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 3",
         "helper": "cmp"
        },
@@ -769,7 +769,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -817,7 +817,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -866,7 +866,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -911,7 +911,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -925,12 +925,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W31",
+   "test_week": "W35",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
      "title": "Solve one-step word problems using bar models",
-     "week": "W31",
+     "week": "W34",
      "codes": [
       "2.OA.A.1"
      ],
@@ -939,7 +939,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "2.OA.A.1"
      ],
@@ -1033,7 +1033,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W31",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -1082,7 +1082,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W31",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1124,7 +1124,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -1169,7 +1169,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "You Do 3",
         "helper": "cmp"
        },
@@ -1218,7 +1218,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W31",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bm"
        },
@@ -1266,7 +1266,7 @@
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
         "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
-        "week": "W31",
+        "week": "W34",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1315,7 +1315,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1360,7 +1360,7 @@
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W31",
+        "week": "W35",
         "problem": "Exit ticket 2",
         "helper": ""
        },
