@@ -772,7 +772,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
       return Promise.all(picks.map(p => loadV(p.g)).concat(loadToday())).then(render);
     });
   }
-  function close() { if (AWAY) away(false); stopPlay(); if (window.AwsajNFWritten) window.AwsajNFWritten.reset(); if (root) { root.style.display = 'none'; root.innerHTML = ''; } setBtns(false); }
+  function close() { OPTS = WHY = false; if (AWAY) away(false); stopPlay(); if (window.AwsajNFWritten) window.AwsajNFWritten.reset(); if (root) { root.style.display = 'none'; root.innerHTML = ''; } setBtns(false); }
   const isOpen = () => root && root.style.display === 'flex';
 
   const helpB = () => HOME && window.AwsajHelp ? `<button class="b" data-act="help" title="Help: how to use this screen"><b style="font:800 17px Lexend">?</b> Help</button>` : '';   // on the Number Fluency page: the page's own Help and Feedback buttons sit over Next (second audit), so they are hidden and Help is up here
@@ -2556,6 +2556,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     // while Number Fluency is open the lesson player must not move slides under it
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
     if (e.key === 'Escape' && GD) { e.stopImmediatePropagation(); return guideClose(); }
+    if (e.key === 'Escape' && (OPTS || WHY || QM || SV)) { e.stopImmediatePropagation(); OPTS = WHY = false; QM = SV = null; return render(); }   // a box over the screen closes first
     if (e.key === 'Escape') { e.stopImmediatePropagation(); close(); }
   }, true);
   window.addEventListener('resize', () => { if (isOpen() && !root.classList.contains('full')) root.style.top = headerBottom() + 'px'; if (G && G.fit) G.fit(); else if (G && !G.end) fit(); });

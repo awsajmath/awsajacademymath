@@ -65,18 +65,18 @@ ok(!bad.length, 'G3: Extra facts are right (' + bad.slice(0, 3).map(f => f.t + '
   ok(g && /Not on the Common Core ladder\. Use any time\./.test(g.tip) && /Not on the Common Core ladder/.test(g.rowTip), 'Extra skills have the hover tip');
   ok(g && /11 times table/.test(g.txt) && /Bonds and complements to 100/.test(g.txt), 'the group lists the 11s and bonds to 100');
   await click('.xgrp .row[data-id="G3-10"]');
-  const side = await S("return r.querySelector('.side').innerText");
-  ok(/Consolidate facts/.test(side) && /Grade 3 · Extra/.test(side), 'a picked Extra says Extra in Your pick (' + side.split('\n').slice(0, 4).join(' / ') + ')');
+  const chosen = "return (r.querySelector('.onk') || { innerText: '' }).innerText", side = await S(chosen), more = async () => { await click('[data-act=more]'); await p.waitForTimeout(300); };
+  ok(/Consolidate facts/.test(side) && /Grade 3 · Extra/.test(side), 'a picked Extra says Extra beside its name (' + side.split('\n').slice(0, 4).join(' / ') + ')');
   // the print code of a sheet with this Extra (skill number 31: the 5 more bits) reads back to the same skill
-  await click('[data-tab=print]'); await p.waitForTimeout(600);
+  await more();
   const code = await S("const c = r.querySelector('.pcodechip'); return c ? c.innerText.trim() : ''");
   ok(/^NF-\d{4}-[0-9A-Z]+$/.test(code), 'print code shows (' + code + ')');
-  await click('[data-tab=pick]'); await click('.side [data-act=unpick]');
-  ok(!/Consolidate facts/.test(await S("return r.querySelector('.side').innerText")), 'picks cleared');
-  await click('[data-tab=print]'); await p.waitForTimeout(400);
+  await click('[data-act=poptsx]'); await click('.onk [data-act=unpick]');
+  ok(!/Consolidate facts/.test(await S(chosen)), 'picks cleared');
+  await click('.tabpanel .row'); await more();
   await S("const i = r.querySelector('.pcode'); i.value = a; i.dispatchEvent(new Event('change', { bubbles: true }));", code); await p.waitForTimeout(900);
-  await click('[data-tab=pick]');
-  ok(/Consolidate facts/.test(await S("return r.querySelector('.side').innerText")), 'the print code reads back to the Extra skill');
+  await click('[data-act=poptsx]');
+  ok(/Consolidate facts/.test(await S(chosen)), 'the print code reads back to the Extra skill');
   // By grade: the Extra tag
   await click('[data-ptab=grade]'); await click('[data-fold="grade:G3"]'); await p.waitForTimeout(600);
   const bg = await S("return [...r.querySelectorAll('.row')].filter(x => x.querySelector('.xtag')).map(x => x.innerText.split('\\n')[0])");
