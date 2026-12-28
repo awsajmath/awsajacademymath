@@ -41,7 +41,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(G.cur, 'Grade 3 pill underlined');
   ok(/^Home > Grade 3 > .+/.test(G.crumb), 'breadcrumb: ' + G.crumb);
   ok(G.rows > 2 && /TEACH,PRACTICE,HELP/i.test(G.labels.join()), 'lesson rows in TEACH / PRACTICE / HELP ' + G.labels);
-  ok(G.teach.slice(0, 2).join() === 'PDF,Slides' && G.prac[0] === 'Print' && G.prac.some(t => /^Mastery/.test(t)) && !G.prac.includes('Answer key') && G.help, 'every button in its group ' + G.teach + ' | ' + G.prac);
+  ok(G.teach.slice(0, 2).join() === 'PDF,Slides' && G.prac[0] === 'HW' && !G.prac.includes('Print') && G.prac.some(t => /^Advanced/.test(t)) && !G.prac.includes('Answer key') && G.help, 'every button in its group ' + G.teach + ' | ' + G.prac);
   ok(G.akey === 'rgb(91, 63, 168)', 'the Key part is purple ' + G.akey);
   const tr = await p.evaluate(() => { const L = [...document.querySelectorAll('#maLessonList .pc-test .ab3-blk')].map(b => Math.round(b.getBoundingClientRect().right - b.closest('.pc-test').getBoundingClientRect().right)); return { n: L.length, xs: [...new Set(L)] }; });
   ok(tr.n > 3 && tr.xs.length === 1, 'lesson list assessment rows: the block sits at the same place in every row ' + JSON.stringify(tr));

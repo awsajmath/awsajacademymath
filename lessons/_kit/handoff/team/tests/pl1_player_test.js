@@ -101,9 +101,8 @@ const PAN = 'body > .panel'; const ok = (c, m) => { if (!c) { fails++; console.l
     await q.click('#pdfLink'); const tab = await tabP; ok(!!tab, 'classic: Open the PDF opens a new tab'); if (tab) await tab.close();
     await q.evaluate(() => { window.__printed = 0; window.print = () => { window.__printed++; }; });
     await q.keyboard.press('Shift+P'); await q.waitForTimeout(400);
-    const pp = await q.evaluate(() => { const m = document.querySelector('#navPrintBox .pp-more'); const a = m && [...m.querySelectorAll('a')].find(x => /sheet\.pdf$/.test(x.href)); return { txt: m && m.textContent, ok: !!a && a.target === '_blank' }; });
-    ok(/^Open the PDF/.test(pp.txt || '') && pp.ok, `classic: 🖨 print checklist → Open the PDF ${JSON.stringify(pp)}`);
-    await q.click('#navPrintBox [data-a=marked]'); await q.waitForTimeout(200);
+    ok(await q.locator('#navPrintBox [data-act=pdf]').count() === 1, 'classic: 🖨 the Print screen has Save as PDF');
+    await q.click('#navPrintBox .pz-more'); await q.click('#navPrintBox [data-act=marked]'); await q.waitForTimeout(200);
     ok(await q.evaluate(() => window.__printed === 1), 'classic: 🖨 the sheet with my writing prints as before');
     // an old saved "pdf" view
     const lid = await q.evaluate(() => LESSON.id || location.pathname);
