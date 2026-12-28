@@ -89,3 +89,16 @@ body.mwsteps .mw-st #guide,body.mwsteps .mw-st>*:not(#mwSteps):not(#guide){displ
 #mwWhole:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
 body.mwsteps #lyBot [data-sb=next]{min-width:186px;justify-content:center}
 body.inking #sheet.mw-zoom .mw-n{pointer-events:none}/* zoomed in, a number is big: a pen writes over it */
+
+/* the Steps tab in the large window (Ana, 28 Dec: tools on a sheet go large as in a lesson): its button, and the steps beside their picture */
+/* the panel draws at 0.8 of its size, so 56 px is a 44 px button */
+#mwSteps .mw-top{display:flex;align-items:flex-start;gap:10px;flex:none}#mwSteps .mw-nl{flex:1 1 0;min-width:0}#mwSteps .mw-nl .parts{margin-top:8px}
+#mwSteps .mw-lg{flex:none;min-width:56px;height:56px;padding:0 12px;border:2px solid #1565C0;border-radius:10px;background:#fff;color:#1565C0;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:19px}#mwSteps .mw-lg svg{width:27px;height:27px}#mwSteps .mw-lg[hidden]{display:none}
+#mwSteps .mw-lg span{padding-right:5px}
+html.ap-tw #mwSteps .nums{justify-content:flex-start}
+html.ap-tw #mwSteps:has(>.pic:not(:empty)){display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:28px;align-content:start}
+html.ap-tw #mwSteps:has(>.pic:not(:empty))>*{grid-column:2}
+html.ap-tw #mwSteps:has(>.pic:not(:empty))>:is(.mw-top,.q){grid-column:1/-1}
+html.ap-tw #mwSteps>.pic:not(:empty){grid-column:1;grid-row:3/span 30}
+html.ap-tw #mwSteps .pic svg{max-width:none;max-height:calc(100vh - 380px);min-height:220px}
+html.ap-tw #mwSteps .q{font-size:36px}html.ap-tw #mwSteps .now{font-size:26px}html.ap-tw #mwSteps .now .e{font-size:32px}html.ap-tw #mwSteps .old{font-size:20px}

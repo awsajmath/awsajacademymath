@@ -739,18 +739,26 @@
     let twOn = false, twQ = null, twId = null;
     function canWide(w) { return !!w && w.where === 'tab' && !NOT_WIDE.has(w.k) && catPlace(w.k) !== 'overlay' && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900; }
     function isWide(w) { return canWide(w) && twId === w.id; }
+    // on an MW4K sheet the Steps tab goes large too (Ana, 28 Dec): it holds the tool most teachers use there. twId is 'guide' then
+    const TW_BACK = L.mwSheet ? 'Back to the sheet' : 'Back to the slide';
+    const stepsCan = () => !!L.mwSheet && !S.two && !window.AWSAJ_TOOL_NARROW && innerWidth > 900, stepsWide = () => twId === 'guide' && S.active === 'guide' && stepsCan();
+    A.steps = { can: stepsCan, wide: stepsWide, set: on => wide(on ? 'guide' : null), back: TW_BACK };
+    A.toolLarge = () => twOn;
     // the Steps window goes away when the tool goes large: it would cover the left half of the tool
     function wide(id) { if (id && window.AwsajSteps && window.AwsajSteps.close) window.AwsajSteps.close(); twId = id; render(); schedule(); }
-    function placeTitle(w, st) { return canWide(w) ? (st ? 'Back to the slide' : 'Larger window') : st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; }
+    function placeTitle(w, st) { return canWide(w) ? (st ? TW_BACK : 'Larger window') : st ? 'Back into its tab' : `Bigger: ${catPlace(w.k) === 'overlay' ? 'on the problem' : EDGE_NAME[edgeOf(w.k)]}`; }
     function toolWide() {
-      const w = isTool(S.active) ? W[kOf(S.active)] : null, on = isWide(w) && !folded();
+      const w = isTool(S.active) ? W[kOf(S.active)] : null, on = (isWide(w) || stepsWide()) && !folded();
       if (!on) twId = null;
       root.classList.toggle('ap-toolon', isTool(S.active) && !folded());     // Both view gives the panel more room (coach.js bothSizes)
       if (on !== twOn) { twOn = on; root.classList.toggle('ap-tw', on); if (!on) twQ = null; setTimeout(fitHosted, 30); }
       if (on) toolLine();
     }
     function toolLine() {
-      let el = $('#apTwLine'); if (!el) { el = h('div', ''); el.id = 'apTwLine'; el.innerHTML = '<b class="tw-n"></b><span class="tw-t"></span><button type="button" class="tw-x">Back to the slide</button>'; $('.tw-x', el).onclick = () => wide(null); deckBody.appendChild(el); }
+      if (S.active === 'guide') { const e = $('#apTwLine'); if (e) e.hidden = true; twQ = null; return; }      // Steps shows its problem itself
+      let el = $('#apTwLine'); if (!el) { el = h('div', ''); el.id = 'apTwLine'; el.innerHTML = '<b class="tw-n"></b><span class="tw-t"></span><button type="button" class="tw-x">' + TW_BACK + '</button>'; $('.tw-x', el).onclick = () => wide(null); deckBody.appendChild(el); }
+      el.hidden = false;
+      if (L.mwSheet) { const d = window.AwsajSheetNav && window.AwsajSheetNav.line(), k = d ? d.n + ':' + d.html : ''; if (k === twQ) return; twQ = k; $('.tw-n', el).textContent = d ? d.n : ''; $('.tw-t', el).innerHTML = d ? d.html : ''; twFit(el); return; }
       let q = ''; try { q = String((P.currentProblem() || {}).key || '').replace(/^prereq-/, 'pre-'); } catch (e) { }
       const A2 = window.AwsajSteps, key = q + ':' + N.cur(); if (key === twQ) return; twQ = key;
       $('.tw-n', el).textContent = ''; $('.tw-t', el).textContent = '';

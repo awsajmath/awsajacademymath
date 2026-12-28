@@ -665,6 +665,7 @@ html.aplus.ap-tw.ap-penR #apdeck{left:0;right:48px}
 html.aplus.ap-tw.ap-penR.ly44 #apdeck{right:72px}
 html.aplus.ap-tw #apBody{width:auto!important}
 html.aplus.ap-tw #apEdge{display:none}
+html.aplus.ap-tw #apTwLine[hidden]{display:none}
 #apTwLine{display:none}
 html.aplus.ap-tw #apTwLine{position:absolute;left:0;right:0;top:0;min-height:54px;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:4px 16px;background:#fff;border-bottom:1px solid var(--c-line);z-index:2;color:#1A1614;font-family:Lexend,Andika,sans-serif}
 #apTwLine .tw-n{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1F4E8C;color:#fff;font-size:18px;font-weight:800}
