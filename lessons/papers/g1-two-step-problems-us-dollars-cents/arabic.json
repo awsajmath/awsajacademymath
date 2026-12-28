@@ -53,27 +53,33 @@
   30907,
   "4849a49e95"
  ],
+ "A book costs QR 8. A ruler costs QR 5. Ali pays with 2 QR 10 notes. How much change does Ali get?": [
+  "ثمن الكتاب 8 ريالات. ثمن المسطرة 5 ريالات. يشتري علي الكتاب والمسطرة. يدفع ورقتين نقديتين من فئة 10 ريالات. كم ريالا يبقى له؟",
+  233784,
+  32526,
+  "61f8c9105d"
+ ],
  "A bag costs QR 47. A cap costs QR 26. Add in columns. Find the total.": [
   "ثمن الحقيبة 47 ريالا. ثمن القبعة 26 ريالا. اجمع في أعمدة. أوجد المجموع.",
-  233784,
+  266310,
   21933,
   "4e7c1ad30d"
  ],
  "Khalid has QR 73. Khalid spends QR 46. Subtract in columns. How much is left?": [
   "لدى خالد 73 ريالا. يصرف خالد 46 ريالا. اطرح في أعمدة. كم ريالا بقي؟",
-  255717,
+  288243,
   19375,
   "74367fdfaf"
  ],
  "There is QR 83 in a box. Ali takes QR 22. Mona takes QR 37. How much money is left in the box?": [
   "في الصندوق 83 ريالا. يأخذ علي 22 ريالا. تأخذ منى 37 ريالا. كم ريالا بقي في الصندوق؟",
-  275092,
+  307618,
   26435,
   "c39866af36"
  ],
  "You have QR 30. Buy 2 different things. How much is left? Find 2 ways.": [
   "لديك 30 ريالا. اشترِ شيئين مختلفين. كم ريالا بقي لديك؟ أوجد طريقتين.",
-  301527,
+  334053,
   15451,
   "a9dc3b79cb"
  ]
