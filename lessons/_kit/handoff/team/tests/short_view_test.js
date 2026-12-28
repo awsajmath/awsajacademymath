@@ -232,9 +232,9 @@ function overlapCheck() {
   ok(after.opt === 'A' && after.on && after.n === 9 && after.chip, 'after a reload: option A and the short board are back ' + JSON.stringify(after));
 
   // print: the student packet and the adult set
-  await p.evaluate(() => AwsajNav.openPrint()); await p.waitForTimeout(400);
-  const pm = await p.evaluate(() => { const b = document.getElementById('navPrintBox'); return { stu: !!b.querySelector('[data-shortgo=stu]'), adult: !!b.querySelector('[data-shortgo=adult]'), rows: [...b.querySelectorAll('input[data-shortk]')].map(i => i.dataset.shortk + ':' + i.checked), first: (b.querySelector('.npb > *') || {}).innerText || '' }; });
-  ok(pm.stu && pm.adult && /slides:true/.test(pm.rows.join()) && /foldT:true/.test(pm.rows.join()) && /dbl:false/.test(pm.rows.join()) && /Short lesson · A Review \+ Teach · 2 groups/.test(pm.first), 'Print offers the student packet and the adult set first: ' + JSON.stringify(pm));
+  await p.evaluate(() => AwsajNav.openPrint({ only: 'g2' })); await p.waitForTimeout(400); await p.click('[data-pick=g2adult]');
+  const pm = await p.evaluate(() => { const b = document.getElementById('navPrintBox'); return { stu: !!b.querySelector('[data-pick=g2stu].on'), adult: !!b.querySelector('[data-pick=g2adult]'), rows: [...b.querySelectorAll('input[data-short]')].map(i => i.dataset.short + ':' + i.checked) }; });
+  ok(pm.stu && pm.adult && /slides:true/.test(pm.rows.join()) && /foldT:true/.test(pm.rows.join()) && /dbl:false/.test(pm.rows.join()), 'Print offers the student packet and the teacher set: ' + JSON.stringify(pm));
   if (SHOT) await p.screenshot({ path: SHOT + '/short-print-menu.png' });
   await p.keyboard.press('Escape');
   {
@@ -289,10 +289,9 @@ function overlapCheck() {
   await p.evaluate(() => { AwsajPlayer.nav.go(0); document.getElementById('next').click(); });
   ok(await p.evaluate(() => AwsajPlayer.nav.cur() === 1 && !AwsajShort.on() && /\/ 25$/.test(document.getElementById('count').textContent)), 'Show all: the full lesson again (25 slides, Next goes to slide 2)');
   {
-    const [pop] = await Promise.all([ctx.waitForEvent('page'), p.evaluate(() => AwsajNav.openCombined({ warm: true, lesson: true }, 'cards'))]);
-    await pop.waitForFunction(() => document.getElementById('ppbar') && document.querySelectorAll('#pages .page').length, null, { timeout: 60000 }); await pop.waitForTimeout(800);
-    ok(await pop.evaluate(() => document.querySelectorAll('#pages .page').length >= 5 && !document.querySelector('.stp, .stl, [data-part]')), 'the full lesson print (Show all) has no labels');
-    await pop.close();
+    await p.evaluate(() => AwsajNav.openPrint({ only: 'sheet' })); await p.waitForFunction(() => /\d page/.test((document.querySelector('.pz-print small') || {}).textContent || ''), null, { timeout: 60000 });
+    ok(await p.evaluate(() => { const d = document.querySelector('.pz-doc').contentDocument; return d.querySelectorAll('.page').length >= 5 && !d.querySelector('.stp, .stl, [data-part]'); }), 'the full lesson print (Show all) has no labels');
+    await p.keyboard.press('Escape');
   }
   ok(md5(path.join(ROOT, 'lessons', SLUG, 'sheet.html')) === sheetMd5, 'sheet.html on disk is unchanged');
 

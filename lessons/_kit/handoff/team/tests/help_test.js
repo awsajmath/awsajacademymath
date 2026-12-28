@@ -29,7 +29,7 @@ const nx = n => async p => { for (let i = 0; i < n; i++) { await p.click('#lyBot
 const A = [
   ['home', 'index.html'], ['settings', 'index.html', p => p.addInitScript(() => localStorage.removeItem('awsaj_my_teaching_v1')), p => p.click('[data-act=setup]')],
   ['setup', 'index.html', p => p.addInitScript(() => localStorage.removeItem('awsaj_my_teaching_v1')), p => p.click('[data-act=setup2]')],
-  ['grade', 'index.html', route({ g: 'G3' })], ['print', 'index.html', route({ g: 'G3' }), p => p.evaluate(() => document.querySelector('[data-print-lesson]').click())],
+  ['grade', 'index.html', route({ g: 'G3' })], ['print', 'index.html', route({ g: 'G3' }), async p => { await p.locator('.ll-pdf:visible').first().click(); await p.click('#gpPop .gp-p'); }],
   ['assign', 'index.html', route({ g: 'G3' }), p => p.evaluate(() => document.querySelector('.ll-asg').click())],
   ['teaching', 'index.html', route({ p: 'track' })], ['assess', 'index.html', route({ p: 'assess' })],
   ['assess-grade', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-grade=G3]')], ['assess-strand', 'index.html', route({ p: 'assess' }), p => p.click('[data-al-strand=geometry]')],
@@ -98,7 +98,7 @@ async function flows(b) {
     await press(); await wait(p, 1200); ok(/Step 3/.test(await stepOf()) && !!(await p.$('.ab3')), 'and to step 3 on the grade page'); await p.click('[data-ah=next]'); ok(!(await p.$('.ah')), 'Done closes the job');
     // a job that opens a lesson goes on in the lesson
     await p.evaluate(() => localStorage.setItem('awsaj_route', '{"g":"G3"}')); await p.reload(); await p.waitForSelector('#awHelpBtn'); await wait(p, 1800); await p.click('#awHelpBtn'); await p.click('.ah-job:has-text("Open a lesson")'); await wait(p, 400);
-    const pop = ctx.waitForEvent('page', { timeout: 3000 }).catch(() => null); await press(); const q = (await pop) || p; await q.waitForSelector('.ah-run', { timeout: 20000 }); ok(/lessons\/g3-/.test(q.url()) && /Step 2/.test(await q.evaluate(() => document.querySelector('.ah-f span').textContent)), 'Open a lesson goes on in the lesson');
+    const pop = ctx.waitForEvent('page', { timeout: 3000 }).catch(() => null); await press(); await p.waitForSelector('.gp-s'); await wait(p, 400); ok(/Step 2/.test(await stepOf()), 'the lit Slides asks Show or Print'); await press(); const q = (await pop) || p; await q.waitForSelector('.ah-run', { timeout: 20000 }); ok(/lessons\/g3-/.test(q.url()) && /Step 3/.test(await q.evaluate(() => document.querySelector('.ah-f span').textContent)), 'Open a lesson goes on in the lesson');
     if (q !== p) await q.close(); else { await p.keyboard.press('Escape'); await p.goto(B + 'index.html'); await p.waitForSelector('#awHelpBtn'); await wait(p, 1500); }
     // the arrow keys move Help, not the lesson under it
     const L = await ctx.newPage(); await L.goto(B + LES); await L.waitForSelector('#lyHow', { timeout: 20000 }); await wait(L, 1500); const no = () => L.evaluate(() => document.querySelector('#lyBot').innerText), was = await no(); await L.click('#lyHow'); await L.click('[data-ah=show]'); await L.keyboard.press('ArrowRight'); await L.keyboard.press('ArrowRight'); await wait(L, 500); ok(/Step 3/.test(await L.textContent('.ah-f span')) && was === await no(), 'arrow keys move Help, not the lesson'); await L.close();
@@ -131,7 +131,7 @@ async function presses(b) {
     await job(p, 'lesson', 'Open a tool'); await press(p); ok(await tab() === 'tools' && /2 of 2/.test(await at(p)), 'the lit Tools opens and Help goes on'); await p.keyboard.press('Escape');
     await job(p, 'lesson', 'Show the steps when students are stuck'); await press(p); ok(await tab() === 'guide' && /2 of 2/.test(await at(p)), 'the lit Guide opens and Help goes on');
     await press(p); ok(!!(await p.$('.ps-layer')) && await at(p) === 'closed', 'the lit Show me opens the steps'); await p.keyboard.press('Escape'); await wait(p, 400);
-    await job(p, 'lesson', 'Teach in groups'); await press(p); ok(await p.evaluate(() => window.AwsajShort.on()), 'the lit 2 groups starts the group lesson');
+    await job(p, 'lesson', 'Teach in groups'); await press(p); await p.waitForSelector('.gp-s'); await wait(p, 400); await press(p); await wait(p, 200); ok(await p.evaluate(() => window.AwsajShort.on()), 'the lit 2 groups starts the group lesson');
     await job(p, 'lesson', 'Finish the lesson'); await press(p); ok(await p.evaluate(() => { const e = document.getElementById('flEnd'); return !!e && !e.hidden; }), 'the lit Finish opens the end card'); await p.context().close();
     const h = await go('index.html', MT); await job(h, 'home', 'Set up my groups'); await press(h); ok(/Step 2/.test(await at(h)) && !(await h.$('.wkr')), 'Set up my groups, with groups: opens Your groups, not Get this week ready');
     await press(h); ok(/Step 3/.test(await at(h)) && !!(await h.$('[data-hm2-setup]')), 'and Change my groups opens the groups'); await h.context().close();

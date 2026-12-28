@@ -41,7 +41,7 @@ async function open(b, w, h, ls, day) {
   ok(/^Give the strand retest \(Form B\): Multiplication and Division Required · Tue 5 Jan \(today\) Next: .+ · \w{3} \d{1,2} Jan$/.test(AD.t) && (AD.t.match(/retest/g) || []).length === 1 && AD.pap && !AD.les, 'an assessment day: its name once, Required, Paper, next lesson: ' + JSON.stringify(AD));
   await p.click('[data-hm2-lessonbtn=gT]'); await p.waitForSelector('.hm2-lpop');
   const title = await p.textContent('.hm2-lpop .pwl-ph b');
-  ok(await p.evaluate(() => { const e = document.querySelector('.hm2-lpop'), r = e.getBoundingClientRect(); return ['[data-sheet-lesson]', '[data-open-lesson]', '[data-print-lesson]', '[data-more-res]', '[data-mt-do=t]', '[data-hm2-golesson]'].every(s => e.querySelector(s)) && r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight; }), 'Lesson: the pop-up has the full row, Taught | Skip and the link, on the screen');
+  ok(await p.evaluate(() => { const e = document.querySelector('.hm2-lpop'), r = e.getBoundingClientRect(); return ['[data-sheet-lesson]', '[data-open-lesson]', '[data-more-res]', '[data-mt-do=t]', '[data-hm2-golesson]'].every(s => e.querySelector(s)) && r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight; }), 'Lesson: the pop-up has the full row, Taught | Skip and the link, on the screen');
   await p.click('.hm2-lpop [data-mt-do=t]'); await p.waitForTimeout(300);
   ok(await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('awsaj_my_teaching_v1')).groups[0].marks; return Object.keys(s).length === 1 && !!document.querySelector('.hm2-lpop [data-mt-state=t]'); }), 'Taught in the pop-up is saved for the group and shows');
   await p.click('.hm2-lpop [data-mt-state=t]'); await p.keyboard.press('Escape'); await p.waitForTimeout(200);
@@ -55,7 +55,7 @@ async function open(b, w, h, ls, day) {
   await p.click('[data-act=opengroups]'); await p.click('[data-act=homeback]'); await p.waitForSelector('#hm2Row'); ok(!!(await p.$('#hm2Grade')), 'Back to all grades and strands');
   await p.click('[data-act=opengroups]'); await p.click('[data-nav=home]'); await p.click('[data-act=opengroups]'); await p.click('[data-act=homeback]'); await p.waitForTimeout(300); ok(!!(await p.$('#hm2Grade')), 'Back after Home was pressed in the groups view still lands on the tiles');
   await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group]'); await p.reload(); await p.waitForSelector('#hm2Row', { timeout: 20000 }); ok(!!(await p.$('#hm2Grade')), 'a new visit always opens on the tiles');
-  await p.click('[data-act=opengroups]'); await p.click('[data-hm2-group=gT] [data-open-lesson]'); await p.waitForURL(/lessons\//); await p.evaluate(() => sessionStorage.setItem('awsajBack', '1')); await p.goto(BASE + 'index.html');
+  await p.click('[data-act=opengroups]'); await p.click('[data-hm2-group=gT] [data-open-lesson]'); await p.click('#gpPop .gp-s'); await p.waitForURL(/lessons\//); await p.evaluate(() => sessionStorage.setItem('awsajBack', '1')); await p.goto(BASE + 'index.html');
   await p.waitForSelector('[data-hm2-group]', { timeout: 20000 }); ok(true, 'Back from a lesson opened there returns to the groups');
   await p.context().close(); const q = await open(b, 1440, 760, { awsaj_my_teaching_v1: MT }, '2027-01-04');   // the day before: a lesson day
   await q.click('[data-hm2-lessonbtn=gF]'); await q.click('[data-hm2-golesson]'); await q.waitForURL(/intervention\/multiplication-division-operations\/#step-/); ok(true, 'an Intervention lesson opens its step on the strand page');
