@@ -243,7 +243,12 @@
     sheet.addEventListener('pointermove', e => { if (!e.buttons) sheet.classList.toggle('mw-over', !!under(e)); });
     /* the problem goes into the tool that is open, or into Steps when that tool is not one of the problem's own (Tim, 23 Dec) */
     const openTool = () => A().S && !A().S.collapsed && /^tool:/.test(A().S.active) ? A().W[A().S.active.slice(5)] : null;
-    function show(tool) { if (A().W) Object.values(A().W).forEach(w => { if (w.where !== 'tab') load(w); }); if (!(tool && load(tool)) && A().activate) A().activate('guide'); }
+    function show(tool) { const big = A().toolLarge && A().toolLarge(); if (A().W) Object.values(A().W).forEach(w => { if (w.where !== 'tab') load(w); }); if (!(tool && load(tool)) && A().activate) { A().activate('guide'); if (big) large(true); } }
+    // the Steps tab in the large window, the same as a tool's own (aplus.js A.steps); the button stays in the row of the problem numbers
+    const LG = () => A().steps, isLarge = () => !!LG() && LG().wide();
+    function large(on) { if (LG()) LG().set(on); largeBtn(); }
+    const icon = up => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${up ? '<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>' : '<path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/>'}</svg>`;
+    function largeBtn() { const b = pane.querySelector('.mw-lg'); if (!b || !LG()) return; const on = isLarge(), t = on ? LG().back : 'Larger window'; b.hidden = !LG().can(); if (b.getAttribute('aria-label') === t) return; b.setAttribute('aria-label', t); delete b.dataset.awtip; if (on) b.removeAttribute('title'); else b.title = t; b.innerHTML = icon(!on) + (on ? `<span>${t}</span>` : ''); }
     function tap(i, j) { const tool = openTool(); pick(i, j); show(tool); }
     // the page zooms in to the problem (the player's own zoom for a lesson's PDF page); the Whole page button or Focus goes back
     function zoom() { if (A().refocus) A().refocus(); }
@@ -262,7 +267,8 @@
     }
     // a Page button: the whole page, with its first problem picked
     const page = q => { if (q !== pg) { const tool = openTool(); pick(q, D.p[q] && D.p[q].length ? 0 : -1); if (tool) load(tool); } };
-    root.AwsajSheetNav = { step, page, end: d => d > 0 ? last() && pg >= D.p.length - 1 : first() && pg <= 0, next: () => more() ? 'Next part' : last() ? (pg < D.p.length - 1 ? 'Next page' : 'Next problem') : 'Next problem',
+    root.AwsajSheetNav = { step, page, end: d => d > 0 ? last() && pg >= D.p.length - 1 : first() && pg <= 0, line: () => M ? { n: String(nm(cur)), html: (partsOf(pg, cur) ? `<b>${esc(partsOf(pg, cur)[pt].n)}</b> ` : '') + (M.line ? M.line(false, 0) : fracs(M.q || '')) } : null,
+      next: () => more() ? 'Next part' : last() ? (pg < D.p.length - 1 ? 'Next page' : 'Next problem') : 'Next problem',
       name: () => M ? `Problem ${nm(cur)}${D.names[pg] ? '' : ` of ${D.p[pg].length}`}${partsOf(pg, cur) ? `, ${partsOf(pg, cur)[pt].n}` : ''}` : '' };
     const seen = new WeakMap(), now = () => [pg, cur, pt].join();   // the problem each open tool shows
     function load(w) {
@@ -299,12 +305,14 @@
       tool.draw(); return true;
     }
     const partRow = () => { const P = partsOf(pg, cur); return P ? `<div class="parts" role="group" aria-label="Parts of problem ${esc(nm(cur))}">${P.map((x, i) => `<button type="button" data-pt="${i}" class="${i === pt ? 'on' : ''}"${i === pt ? ' aria-current="true"' : ''}>${esc(x.n)}</button>`).join('')}</div>` : ''; };
-    function draw() {
-      const list = D.p[pg] || [], nums = `<div class="nums" role="group" aria-label="Problems on this page">${list.map((_, j) => `<button type="button" data-j="${j}" class="${j === cur ? 'on' : ''}"${j === cur ? ' aria-current="true"' : ''}>${nm(j)}</button>`).join('')}</div>` + partRow();
+    const fracs = q => q.replace(/(\d+) (\d+)\/(\d+)|(\d+|\?)\/(\d+|\?)/g, (_, w, n, d, a, b) => w ? w + fr(n, d) : fr(a, b)).replace(/(^|[^>])\?/g, `$1${box('', false)}`);
+    function draw() { paint(); largeBtn(); }
+    function paint() {
+      const list = D.p[pg] || [], nums = `<div class="mw-top"><div class="mw-nl"><div class="nums" role="group" aria-label="Problems on this page">${list.map((_, j) => `<button type="button" data-j="${j}" class="${j === cur ? 'on' : ''}"${j === cur ? ' aria-current="true"' : ''}>${nm(j)}</button>`).join('')}</div>` + partRow() + `</div>${M ? '<button type="button" class="mw-lg"></button>' : ''}</div>`;
       if (!M) { pane.innerHTML = list.length ? `<h3>Pick a problem</h3>${nums}` : '<h3>No problems to open on this page</h3><p>The Tools tab works on every page.</p>'; return; }
       const tl = M.tools.map((t, i) => `<button type="button" data-t="${i}">${esc(A().toolName ? A().toolName(t.k) : t.k)}</button>`).join('');
       if (only && !M.steps.length) { if (!M.first && embed(nums)) return; if (M.own.length) { M.steps = M.own; at(0); } }
-      if (!M.steps.length) { const q = M.q; pane.innerHTML = nums + `<div class="no pn">Problem ${esc(nm(cur))}</div>` + (q ? `<div class="q">${q.replace(/(\d+) (\d+)\/(\d+)|(\d+|\?)\/(\d+|\?)/g, (_, w, n, d, a, b) => w ? w + fr(n, d) : fr(a, b)).replace(/(^|[^>])\?/g, `$1${box('', false)}`)}</div>` : '') + (tl ? `<div class="tl big"><b>★ Tools with these numbers</b><div>${tl}</div></div>` : ''); return; }
+      if (!M.steps.length) { const q = M.q; pane.innerHTML = nums + `<div class="no pn">Problem ${esc(nm(cur))}</div>` + (q ? `<div class="q">${fracs(q)}</div>` : '') + (tl ? `<div class="tl big"><b>★ Tools with these numbers</b><div>${tl}</div></div>` : ''); return; }
       const n = M.steps.length, asks = ph === 'ask' ? askOf(k) : null, why = ph === 'why', last = k === n - 1 && !asks, done = last && (why || !M.end || !!root.AWSAJ_ASK_OFF), s = asks || M.steps[k];
       // the question stands over the picture of the step before, so the picture does not give the answer
       const pic = (asks && !k ? M.steps[0].askPic : (M.steps[asks ? k - 1 : k] || {}).pic) || '';
@@ -317,7 +325,8 @@
     }
     pane.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b || b.closest('.tool')) return;
-      if (b.dataset.j) pick(pg, +b.dataset.j);
+      if (b.classList.contains('mw-lg')) large(!isLarge());
+      else if (b.dataset.j) pick(pg, +b.dataset.j);
       else if (b.dataset.pt) pick(pg, cur, +b.dataset.pt);
       else if (b.dataset.t) A().openTool(Object.assign({}, M.tools[+b.dataset.t]));
       else if (b.dataset.g) { const g = +b.dataset.g, n = M.steps.length;
@@ -328,8 +337,8 @@
     // the picked problem is still on the screen: the page is the same, also when a zoom shows some of the next page
     const inView = () => { const f = document.querySelector('.mw-fr:not([hidden])'); if (!f) return false; const a = f.getBoundingClientRect(), b = sheet.getBoundingClientRect(); return Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > Math.min(a.height, b.height) * .4; };
     document.body.append(whole);
-    const seeWhole = () => { whole.hidden = !zoomed(); sheet.classList.toggle('mw-zoom', !whole.hidden); if (whole.hidden) return; const d = document.getElementById('apdeck'), b = document.getElementById('mwBar'), l = d ? d.getBoundingClientRect().left : 0; whole.style.top = (b ? b.getBoundingClientRect().bottom : 0) + 10 + 'px'; whole.style.right = innerWidth - (l > innerWidth / 2 ? l : innerWidth) + 14 + 'px'; };   // at the top right of the page's room
-    const tick = () => { tabName(); marks(); const p = api.page(); seeWhole(); if (p !== pg && document.querySelector('.mw-n') && !inView()) pick(p, D.p[p] && D.p[p].length ? 0 : -1); fresh(); };
+    const seeWhole = () => { whole.hidden = !zoomed() || !!(A().toolLarge && A().toolLarge()); sheet.classList.toggle('mw-zoom', !whole.hidden); if (whole.hidden) return; const d = document.getElementById('apdeck'), b = document.getElementById('mwBar'), l = d ? d.getBoundingClientRect().left : 0; whole.style.top = (b ? b.getBoundingClientRect().bottom : 0) + 10 + 'px'; whole.style.right = innerWidth - (l > innerWidth / 2 ? l : innerWidth) + 14 + 'px'; };   // at the top right of the page's room
+    const tick = () => { tabName(); marks(); const p = api.page(); seeWhole(); largeBtn(); if (p !== pg && document.querySelector('.mw-n') && !inView()) pick(p, D.p[p] && D.p[p].length ? 0 : -1); fresh(); };
     setInterval(tick, 250); tick();
     if (A().activate) A().activate('guide');
     return true;
