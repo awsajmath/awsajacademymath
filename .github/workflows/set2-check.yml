@@ -40,3 +40,21 @@ jobs:
               if m: open(f, 'w', encoding='utf-8').write(t.replace(m[0], f'{m[1]} × {m[2]} = {int(m[3]) + 1}')); print('planted', f, m[0]); break
           P
           if python3 lessons/_kit/before_publish.py --only files,homework,player; then echo "::error::the planted fault was not stopped"; exit 1; else echo "stopped, as it should"; fi
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: { t: ['problems_test 1/6','problems_test 2/6','problems_test 3/6','problems_test 4/6','problems_test 5/6','problems_test 6/6','hearit_test','wordcards_test'] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 && "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+      - name: Test
+        env: { NODE_PATH: '${{ runner.temp }}/pw/node_modules' }
+        run: |
+          python3 -m http.server 8811 --directory . >/dev/null 2>&1 &
+          sleep 2; set -- ${{ matrix.t }}
+          set -o pipefail
+          node lessons/_kit/handoff/team/tests/$1.js 8811 $2 | tee log.txt || { grep FAIL log.txt | head -8 | sed 's/^/::error::/'; exit 1; }
