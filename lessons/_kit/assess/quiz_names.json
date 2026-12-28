@@ -1052,6 +1052,8 @@
   "grade G2: g2-collect-and-represent-data": "Collect and show data",
   "grade G2: g2-make-3d-shapes, g2-recognise-and-describe-3d-shapes": "Name and make solid shapes",
   "grade G5: g5-compare-and-order-any-integers, g5-round-any-integer": "Compare, order and round integers",
-  "grade K: k-describe-position-left-and-right, k-describe-turns": "Left and right; turns"
+  "grade K: k-describe-position-left-and-right, k-describe-turns": "Left and right; turns",
+  "grade G4: g4-convert-between-metric-and-imperial-units, g4-convert-units-of-time, g4-customary-capacity-cups-pints-quarts-and-gallons, g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds, g4-measurement-word-problems-distance-time-mass-money-and-capacity": "Convert units: time and customary; word problems",
+  "grade G4: g4-calculate-with-timetables, g5-metric-measures": "Schedules; metric measures"
  }
 }

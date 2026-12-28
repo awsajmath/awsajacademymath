@@ -387,7 +387,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g3-area | essential-post 4 | Count the rows. Find the area. | Count the rows. Find the area. (a) ___ rows of (b) ___ squares. The area is (c) ___ squares. Type the answers in order, with a ; between them. | 2; 6; 12 |
 | g3-fractions | standard-pre 2 | What fraction of the bar is shaded? | What fraction of the bar is shaded? ___ Type the fraction. | 5/8 |
 | g3-fractions | standard-pre 7 | Write one fraction equal to 4/6. | Write one fraction equal to 4/6. Type one fraction with a /. | 2/3 |
-| g3-fractions | priority-pre 2 | What fraction of the bar is shaded? | What fraction of the bar is shaded? ___ / | 5/8 |
+| g3-fractions | priority-pre 2 | What fraction of the bar is shaded? | What fraction of the bar is shaded? ___ Type the fraction. | 5/8 |
 | g3-fractions | priority-post 2 | Complete to make 1 whole. | Complete to make 1 whole. 2/7 + (a) ___ = 1 and 1 = 7/12 + (b) ___. Type the answers in order, with a ; between them. | 5/7; 5/12 |
 | g3-fractions | essential-pre 2 | What fraction of the bar is shaded? | What fraction of the bar is shaded? ___ Type the fraction. | 5/8 |
 | g3-fractions | essential-pre 5 | Write one fraction equal to 4/6. | Write one fraction equal to 4/6. Type one fraction with a /. | 2/3 |
@@ -1442,7 +1442,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-standard | standard-w26 6 | Circle acute, right or obtuse for each angle. | Is each angle acute, right or obtuse? A is (a) ___, B is (b) ___, C is (c) ___. Type the answers in order, with a ; between them. | acute; right; obtuse |
 | quiz-g4-standard | standard-w28 2 | Find the area of the rectangle. | Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them. | 5; 2; 10; 10 |
 | quiz-g4-standard | standard-w29 5 | Find the missing lengths a and b. | Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them. | 4; 4 |
-| quiz-g4-standard | standard-w32 2 | Order from shortest to longest. | Order from shortest to longest. 2 m · 150 cm · 1,800 mm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 150 cm; 1,800 mm; 2 m |
+| quiz-g4-standard | standard-w31 6 | Order from shortest to longest. | Order from shortest to longest. 2 m · 150 cm · 1,800 mm (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 150 cm; 1,800 mm; 2 m |
 | quiz-g4-standard | standard-w33 1 | Is 7 a factor of 56? Explain. | Is 7 a factor of 56? Yes or No? (a) ___ Explain. (b) ___ × (c) ___ = 56 Type the answers in order, with a ; between them. | Yes; 7; 8 |
 | quiz-g4-standard | standard-w34 1 | Complete the sentences. | Complete the sentences. To multiply by 50, multiply by 5, then by (a) ___ . To multiply by 200, multiply by (b) ___ , then by (c) ___ . To multiply by 7,000, multiply by 7, then by (d) ___ . Type the answers in order, with a ; between them. | 10; 2; 100; 1,000 |
 | quiz-g4-standard | standard-w34 2 | Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation. | Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation. l = (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them. | 3; 7; 21 |
@@ -2423,7 +2423,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1597)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1599)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -3178,6 +3178,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g1-priority | priority-w13 4 | Circle the shapes with 1 equal part shaded. | A and C |
 | quiz-g1-priority | priority-w13 6 | Draw 2 different shapes with 4 sides. | e.g. a square and a rectangle |
 | quiz-g1-priority | priority-w14 2 | Circle equal or unequal. | Unequal |
+| quiz-g1-priority | priority-w16 4 | Split the square in half. Shade 1 part. | 1 of 2 equal parts is shaded |
 | quiz-g1-priority | priority-w17 2 | Draw the hands. Show half past 11. | minute hand to 6; hour hand halfway between 11 and 12 |
 | quiz-g1-priority | priority-w17 4 | Draw lines. Make 4 equal parts. Color 1 quarter. | 2 lines |
 | quiz-g1-priority | priority-w19 1 | Draw the hands. Show 9:30. | minute hand to 6; hour hand halfway between 9 and 10 |
@@ -3343,7 +3344,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-standard | standard-w23 4 | Circle the parallel lines. | B |
 | quiz-g4-standard | standard-w24 2 | Draw 3 acute angles. | 3 angles less than a right angle |
 | quiz-g4-standard | standard-w30 3 | Circle True or False. | True, False, True |
-| quiz-g4-standard | standard-w31 2 | Complete the table. | 60, 72, 84 |
+| quiz-g4-standard | standard-w31 3 | Complete the table. | 60, 72, 84 |
+| quiz-g4-standard | standard-w32 3 | Circle True or False. | False, True, True |
 | quiz-g4-standard | standard-w33 2 | Circle all the prime numbers. | 53, 59, 61, 67, 71, 73, 79 |
 | quiz-g4-standard | standard-w34 6 | Circle True or False. | False, True, True |
 | quiz-g5-essential | essential-w04 3 | Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |

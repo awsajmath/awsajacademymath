@@ -10080,7 +10080,7 @@
      "html": "quiz-g4-standard/w30.html",
      "key_html": "quiz-g4-standard/w30-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -10099,17 +10099,18 @@
        "slug": "g4-convert-units-of-length",
        "id": "G4_Convert_units_of_length",
        "title": "Convert units of length"
-      },
-      {
-       "slug": "g4-convert-units-of-time",
-       "id": "G4_Convert_units_of_time",
-       "title": "Convert units of time"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W30",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-g4-standard W30 1",
@@ -10139,22 +10140,10 @@
         "where": "quiz-g4-standard W30 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W30 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W30 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -10303,6 +10292,212 @@
       {
        "id": "quiz-g4-standard-w30-4",
        "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 28,
+        "gap": 2,
+        "lesson": "G4_Area_of_compound_shapes"
+       },
+       "ccss": [
+        "3.MD.C.6"
+       ],
+       "prompt": "Find the area. Each square is 1 cm².",
+       "form_prompt": "Find the area. Each square is 1 cm². ___ cm²",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16 cm²",
+       "answer_full": "16 cm²",
+       "points": 1,
+       "help": "Find the area. Each square is 1 cm².",
+       "read_aloud": "Find the area. Each square is 1 cm².",
+       "model_boxes": false,
+       "answer_line": "___ cm²",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-standard/w30.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Area_of_compound_shapes",
+        "title": "Area of compound shapes",
+        "url": "/lessons/g4-area-of-compound-shapes/",
+        "slug": "g4-area-of-compound-shapes",
+        "week": "W28",
+        "problem": "You Do 2",
+        "helper": "poly"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-standard-w30-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 26,
+        "gap": 4,
+        "lesson": "G4_Calculate_angles_around_a_point"
+       },
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find angle c.",
+       "form_prompt": "Find angle c. c = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90"
+       ],
+       "paper_answer": "90",
+       "answer_full": "90",
+       "points": 1,
+       "help": "Find angle c.",
+       "read_aloud": "Find angle c.",
+       "model_boxes": false,
+       "answer_line": "c = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-standard/w30.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G4_Calculate_angles_around_a_point",
+        "title": "Calculate angles around a point",
+        "url": "/lessons/g4-calculate-angles-around-a-point/",
+        "slug": "g4-calculate-angles-around-a-point",
+        "week": "W26",
+        "problem": "You Do 3",
+        "helper": "around"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Convert metric units"
+    },
+    "w31": {
+     "name": "Week 5 quiz",
+     "week": 31,
+     "unit_week": 5,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g4-standard/w31.pdf",
+     "key": "quiz-g4-standard/w31-key.pdf",
+     "html": "quiz-g4-standard/w31.html",
+     "key_html": "quiz-g4-standard/w31-key.html",
+     "pages": 2,
+     "minutes": 10,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-convert-units-of-time",
+       "id": "G4_Convert_units_of_time",
+       "title": "Convert units of time"
+      },
+      {
+       "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+       "id": "G4_Customary_capacity",
+       "title": "Customary capacity: cups, pints, quarts and gallons"
+      },
+      {
+       "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+       "id": "G4_Customary_length_and_weight",
+       "title": "Customary length and weight - inches, feet, yards, ounces and pounds"
+      },
+      {
+       "slug": "g4-convert-between-metric-and-imperial-units",
+       "id": "G4_Convert_between_metric_and_imperial_units",
+       "title": "Convert between metric and customary units"
+      },
+      {
+       "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+       "id": "G4_Measurement_word_problems",
+       "title": "Measurement word problems: distance, time, mass, money and capacity"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W31 7",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g4-standard-w31-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -10340,7 +10535,7 @@
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
         "slug": "g4-convert-units-of-time",
-        "week": "W30",
+        "week": "W31",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -10353,217 +10548,8 @@
        }
       },
       {
-       "id": "quiz-g4-standard-w30-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 28,
-        "gap": 2,
-        "lesson": "G4_Area_of_compound_shapes"
-       },
-       "ccss": [
-        "4.MD.A.3"
-       ],
-       "prompt": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
-       "form_prompt": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area. ___ m²",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "36",
-       "accept": [
-        "36"
-       ],
-       "paper_answer": "36 m²",
-       "answer_full": "36 m²",
-       "points": 1,
-       "help": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
-       "read_aloud": "A rectangle is 8 m by 6 m. A 3 m by 4 m corner is cut out. Find the area.",
-       "model_boxes": false,
-       "answer_line": "___ m²",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Area_of_compound_shapes",
-        "title": "Area of compound shapes",
-        "url": "/lessons/g4-area-of-compound-shapes/",
-        "slug": "g4-area-of-compound-shapes",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-standard-w30-6",
-       "n": 6,
-       "section": "review",
-       "review_of": {
-        "week": 26,
-        "gap": 4,
-        "lesson": "G4_Calculate_angles_around_a_point"
-       },
-       "ccss": [
-        "4.MD.C.7"
-       ],
-       "prompt": "Find angle x.",
-       "form_prompt": "Find angle x. x = ___ °",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "150",
-       "accept": [
-        "150"
-       ],
-       "paper_answer": "150",
-       "answer_full": "150",
-       "points": 1,
-       "help": "Find angle x.",
-       "read_aloud": "Find angle x.",
-       "model_boxes": false,
-       "answer_line": "x = ___ °",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-standard/w30.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "G4_Calculate_angles_around_a_point",
-        "title": "Calculate angles around a point",
-        "url": "/lessons/g4-calculate-angles-around-a-point/",
-        "slug": "g4-calculate-angles-around-a-point",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "around"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Convert metric and time units"
-    },
-    "w31": {
-     "name": "Week 5 quiz",
-     "week": 31,
-     "unit_week": 5,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g4-standard/w31.pdf",
-     "key": "quiz-g4-standard/w31-key.pdf",
-     "html": "quiz-g4-standard/w31.html",
-     "key_html": "quiz-g4-standard/w31-key.html",
-     "pages": 2,
-     "minutes": 10,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
-       "id": "G4_Customary_capacity",
-       "title": "Customary capacity: cups, pints, quarts and gallons"
-      },
-      {
-       "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
-       "id": "G4_Customary_length_and_weight",
-       "title": "Customary length and weight - inches, feet, yards, ounces and pounds"
-      },
-      {
-       "slug": "g4-convert-between-metric-and-imperial-units",
-       "id": "G4_Convert_between_metric_and_imperial_units",
-       "title": "Convert between metric and customary units"
-      },
-      {
-       "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
-       "id": "G4_Measurement_word_problems",
-       "title": "Measurement word problems: distance, time, mass, money and capacity"
-      },
-      {
-       "slug": "g4-calculate-with-timetables",
-       "id": "G4_Calculate_with_timetables",
-       "title": "Calculate with schedules"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 9,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 3",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W31 7",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-g4-standard-w31-1",
-       "n": 1,
+       "id": "quiz-g4-standard-w31-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -10591,7 +10577,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-standard/w31.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G4_Customary_capacity",
@@ -10611,8 +10597,8 @@
        }
       },
       {
-       "id": "quiz-g4-standard-w31-2",
-       "n": 2,
+       "id": "quiz-g4-standard-w31-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -10639,7 +10625,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-standard/w31.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
@@ -10659,8 +10645,8 @@
        }
       },
       {
-       "id": "quiz-g4-standard-w31-3",
-       "n": 3,
+       "id": "quiz-g4-standard-w31-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -10697,7 +10683,7 @@
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -10705,8 +10691,8 @@
        }
       },
       {
-       "id": "quiz-g4-standard-w31-4",
-       "n": 4,
+       "id": "quiz-g4-standard-w31-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -10733,7 +10719,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-standard/w31.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
@@ -10753,290 +10739,12 @@
        }
       },
       {
-       "id": "quiz-g4-standard-w31-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.A.2"
-       ],
-       "prompt": "Use the metro schedule. Find when Train 2 gets to the Museum.",
-       "form_prompt": "Use the metro schedule. Find when Train 2 gets to the Museum. Train 2 gets to the Museum at ___ .",
-       "form": "as on paper",
-       "kind": "time",
-       "choices": [],
-       "answer": "10:48",
-       "accept": [
-        "10:48"
-       ],
-       "paper_answer": "10:48",
-       "answer_full": "10:48",
-       "points": 1,
-       "help": "Use the metro schedule. Find when Train 2 gets to the Museum.",
-       "read_aloud": "Use the metro schedule. Find when Train 2 gets to the Museum.",
-       "model_boxes": false,
-       "answer_line": "Train 2 gets to the Museum at ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-standard/w31.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with schedules",
-        "url": "/lessons/g4-calculate-with-timetables/",
-        "slug": "g4-calculate-with-timetables",
-        "week": "W31",
-        "problem": "You Do 2",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g4-standard-w31-6",
        "n": 6,
        "section": "review",
        "review_of": {
         "week": 30,
         "gap": 1,
-        "lesson": "G4_Millimetres_and_millilitres"
-       },
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "prompt": "Circle the best estimate for the capacity of a cup.",
-       "form_prompt": "Circle the best estimate for the capacity of a cup.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 25 mL",
-        "b) 250 mL",
-        "c) 25 L",
-        "d) 250 L"
-       ],
-       "answer": "b) 250 mL",
-       "accept": [
-        "b) 250 mL",
-        "b",
-        "250 mL",
-        "b) 250 ml"
-       ],
-       "paper_answer": "b) 250 mL",
-       "answer_full": "b) 250 mL",
-       "points": 1,
-       "help": "Circle the best estimate for the capacity of a cup. Is it a) 25 mL, b) 250 mL, c) 25 L or d) 250 L?",
-       "read_aloud": "Circle the best estimate for the capacity of a cup. Is it a) 25 mL, b) 250 mL, c) 25 L or d) 250 L?",
-       "model_boxes": false,
-       "answer_line": "a) 25 mL b) 250 mL c) 25 L d) 250 L",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G4_Millimetres_and_millilitres",
-        "title": "Millimeters and milliliters",
-        "url": "/lessons/g4-millimetres-and-millilitres/",
-        "slug": "g4-millimetres-and-millilitres",
-        "week": "W30",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-standard-w31-7",
-       "n": 7,
-       "section": "review",
-       "review_of": {
-        "week": 26,
-        "gap": 5,
-        "lesson": "G4_Calculate_angles_on_a_straight_line"
-       },
-       "ccss": [
-        "4.MD.C.7"
-       ],
-       "prompt": "Find angle a.",
-       "form_prompt": "Find angle a. a = ___ °",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "48",
-       "accept": [
-        "48"
-       ],
-       "paper_answer": "48",
-       "answer_full": "48",
-       "points": 1,
-       "help": "Find angle a.",
-       "read_aloud": "Find angle a.",
-       "model_boxes": false,
-       "answer_line": "a = ___ °",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-standard/w31.html",
-        "cell": "youdo-6"
-       },
-       "source_lesson": {
-        "id": "G4_Calculate_angles_on_a_straight_line",
-        "title": "Calculate angles on a straight line",
-        "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
-        "slug": "g4-calculate-angles-on-a-straight-line",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "sline"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ],
-     "topic": "Customary units; measurement problems; schedules"
-    },
-    "w32": {
-     "name": "Week 6 quiz",
-     "week": 32,
-     "unit_week": 6,
-     "block": "Measurement & Data",
-     "subtitle": "Measurement",
-     "paper": "quiz-g4-standard/w32.pdf",
-     "key": "quiz-g4-standard/w32-key.pdf",
-     "html": "quiz-g4-standard/w32.html",
-     "key_html": "quiz-g4-standard/w32-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "g5-metric-measures",
-       "id": "G5_Metric_measures",
-       "title": "Metric measures"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 6,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W32",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W32",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W32",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W32 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W32 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-standard W32 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-g4-standard-w32-1",
-       "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "prompt": "Circle the best unit for the capacity of a glass.",
-       "form_prompt": "Circle the best unit for the capacity of a glass.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "cm",
-        "L",
-        "mL",
-        "g"
-       ],
-       "answer": "mL",
-       "accept": [
-        "mL",
-        "ml"
-       ],
-       "paper_answer": "mL",
-       "answer_full": "mL",
-       "points": 1,
-       "help": "Circle the best unit for the capacity of a glass. Is it cm, L, mL or g?",
-       "read_aloud": "Circle the best unit for the capacity of a glass. Is it cm, L, mL or g?",
-       "model_boxes": false,
-       "answer_line": "cm L mL g",
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G5_Metric_measures",
-        "title": "Metric measures",
-        "url": "/lessons/g5-metric-measures/",
-        "slug": "g5-metric-measures",
-        "week": "W32",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g4-standard-w32-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 30,
-        "gap": 2,
         "lesson": "G4_Convert_units_of_length"
        },
        "ccss": [
@@ -11091,48 +10799,180 @@
        }
       },
       {
-       "id": "quiz-g4-standard-w32-3",
-       "n": 3,
+       "id": "quiz-g4-standard-w31-7",
+       "n": 7,
        "section": "review",
        "review_of": {
-        "week": 28,
-        "gap": 4,
-        "lesson": "G4_Area_of_compound_shapes"
+        "week": 26,
+        "gap": 5,
+        "lesson": "G4_Calculate_angles_on_a_straight_line"
        },
        "ccss": [
-        "3.MD.C.6"
+        "4.MD.C.7"
        ],
-       "prompt": "Find the area. Each square is 1 cm².",
-       "form_prompt": "Find the area. Each square is 1 cm². ___ cm²",
+       "prompt": "Find angle a.",
+       "form_prompt": "Find angle a. a = ___ °",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "16",
+       "answer": "75",
        "accept": [
-        "16"
+        "75"
        ],
-       "paper_answer": "16 cm²",
-       "answer_full": "16 cm²",
+       "paper_answer": "75",
+       "answer_full": "75",
        "points": 1,
-       "help": "Find the area. Each square is 1 cm².",
-       "read_aloud": "Find the area. Each square is 1 cm².",
+       "help": "Find angle a.",
+       "read_aloud": "Find angle a.",
        "model_boxes": false,
-       "answer_line": "___ cm²",
+       "answer_line": "a = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-standard/w31.html",
+        "cell": "youdo-6"
+       },
+       "source_lesson": {
+        "id": "G4_Calculate_angles_on_a_straight_line",
+        "title": "Calculate angles on a straight line",
+        "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
+        "slug": "g4-calculate-angles-on-a-straight-line",
+        "week": "W26",
+        "problem": "You Do 4",
+        "helper": "sline"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "25": "15",
+        "65": "75"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ],
+     "topic": "Convert units: time and customary; word problems"
+    },
+    "w32": {
+     "name": "Week 6 quiz",
+     "week": 32,
+     "unit_week": 6,
+     "block": "Measurement & Data",
+     "subtitle": "Measurement",
+     "paper": "quiz-g4-standard/w32.pdf",
+     "key": "quiz-g4-standard/w32-key.pdf",
+     "html": "quiz-g4-standard/w32.html",
+     "key_html": "quiz-g4-standard/w32-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-calculate-with-timetables",
+       "id": "G4_Calculate_with_timetables",
+       "title": "Calculate with schedules"
+      },
+      {
+       "slug": "g5-metric-measures",
+       "id": "G5_Metric_measures",
+       "title": "Metric measures"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W32",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W32",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W32 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W32 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W32 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W32 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-standard W32 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-g4-standard-w32-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Use the metro schedule. Find when Train 2 gets to the Museum.",
+       "form_prompt": "Use the metro schedule. Find when Train 2 gets to the Museum. Train 2 gets to the Museum at ___ .",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "10:48",
+       "accept": [
+        "10:48"
+       ],
+       "paper_answer": "10:48",
+       "answer_full": "10:48",
+       "points": 1,
+       "help": "Use the metro schedule. Find when Train 2 gets to the Museum.",
+       "read_aloud": "Use the metro schedule. Find when Train 2 gets to the Museum.",
+       "model_boxes": false,
+       "answer_line": "Train 2 gets to the Museum at ___ .",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-standard/w32.html",
-        "cell": "youdo-2"
+        "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G4_Area_of_compound_shapes",
-        "title": "Area of compound shapes",
-        "url": "/lessons/g4-area-of-compound-shapes/",
-        "slug": "g4-area-of-compound-shapes",
-        "week": "W28",
+        "id": "G4_Calculate_with_timetables",
+        "title": "Calculate with schedules",
+        "url": "/lessons/g4-calculate-with-timetables/",
+        "slug": "g4-calculate-with-timetables",
+        "week": "W32",
         "problem": "You Do 2",
-        "helper": "poly"
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -11141,9 +10981,162 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
+      },
+      {
+       "id": "quiz-g4-standard-w32-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Circle the best unit for the length of a pencil.",
+       "form_prompt": "Circle the best unit for the length of a pencil.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) mm",
+        "b) cm",
+        "c) m",
+        "d) km"
+       ],
+       "answer": "b) cm",
+       "accept": [
+        "b) cm",
+        "b",
+        "cm"
+       ],
+       "paper_answer": "b) cm",
+       "answer_full": "b) cm",
+       "points": 1,
+       "help": "Circle the best unit for the length of a pencil. Is it a) mm, b) cm, c) m or d) km?",
+       "read_aloud": "Circle the best unit for the length of a pencil. Is it a) mm, b) cm, c) m or d) km?",
+       "model_boxes": false,
+       "answer_line": "a) mm b) cm c) m d) km",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "slug": "g5-metric-measures",
+        "week": "W32",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-standard-w32-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 30,
+        "gap": 2,
+        "lesson": "G4_Millimetres_and_millilitres"
+       },
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "False, True, True",
+       "answer_full": "False, True, True",
+       "points": 1,
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
+       "model_boxes": false,
+       "answer_line": "5 L = 500 mL True False 2,000 mm = 2 m True False 1 L 250 mL = 1,250 mL True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Millimetres_and_millilitres",
+        "title": "Millimeters and milliliters",
+        "url": "/lessons/g4-millimetres-and-millilitres/",
+        "slug": "g4-millimetres-and-millilitres",
+        "week": "W30",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-standard-w32-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 28,
+        "gap": 4,
+        "lesson": "G4_Perimeter_of_rectangles"
+       },
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the perimeter of the square.",
+       "form_prompt": "Find the perimeter of the square. 4 × 5 = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20 cm",
+       "answer_full": "20 cm",
+       "points": 1,
+       "help": "Find the perimeter of the square.",
+       "read_aloud": "Find the perimeter of the square.",
+       "model_boxes": false,
+       "answer_line": "4 × 5 = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-standard/w32.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Perimeter_of_rectangles",
+        "title": "Perimeter of rectangles",
+        "url": "/lessons/g4-perimeter-of-rectangles/",
+        "slug": "g4-perimeter-of-rectangles",
+        "week": "W28",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
       }
      ],
-     "topic": "Metric measures"
+     "topic": "Schedules; metric measures"
     },
     "w33": {
      "name": "Week 1 quiz",

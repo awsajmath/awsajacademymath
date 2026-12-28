@@ -60,7 +60,7 @@
     {
      "id": "G4_Convert_units_of_time",
      "title": "Convert units of time",
-     "week": "W30",
+     "week": "W31",
      "codes": [
       "4.MD.A.1"
      ],
@@ -79,7 +79,7 @@
     {
      "id": "G4_Calculate_with_timetables",
      "title": "Calculate with schedules",
-     "week": "W31",
+     "week": "W32",
      "codes": [
       "4.MD.A.2"
      ],
@@ -342,7 +342,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W30",
+        "week": "W31",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -420,7 +420,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with schedules",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W31",
+        "week": "W32",
         "problem": "Exit ticket 1",
         "helper": "tline"
        },
@@ -629,7 +629,7 @@
         "id": "G4_Convert_units_of_time",
         "title": "Convert units of time",
         "url": "/lessons/g4-convert-units-of-time/",
-        "week": "W30",
+        "week": "W31",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -705,7 +705,7 @@
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with schedules",
         "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W31",
+        "week": "W32",
         "problem": "You Do 1",
         "helper": "tline"
        },

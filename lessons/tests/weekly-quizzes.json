@@ -5,16 +5,16 @@
   "quizzes": 895,
   "questions": 4177,
   "week": 2812,
-  "as_is": 3210,
-  "same_question": 725,
-  "new_problem": 3312,
+  "as_is": 3209,
+  "same_question": 726,
+  "new_problem": 3311,
   "gate_fail": 0,
-  "gate_warn": 5113,
+  "gate_warn": 5112,
   "layout_fail": 1,
-  "layout_warn": 1527,
+  "layout_warn": 1530,
   "review": 1365,
   "same_problem": 140,
-  "numbers": 967
+  "numbers": 968
  },
  "quizzes": [
   {
@@ -20026,7 +20026,7 @@
    "week": 30,
    "title": "Week 4 quiz",
    "subtitle": "Measurement",
-   "topic": "Convert metric and time units",
+   "topic": "Convert metric units",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w30.pdf",
     "key": "lessons/tests/quiz-g4-standard/w30-key.pdf"
@@ -20037,23 +20037,22 @@
     "items": "lessons/tests/quiz-g4-standard/items.json"
    },
    "path": "versions.standard.forms.w30.items",
-   "questions": 6,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g4-kilograms-and-kilometres",
     "g4-millimetres-and-millilitres",
-    "g4-convert-units-of-length",
-    "g4-convert-units-of-time"
+    "g4-convert-units-of-length"
    ],
    "ccss": [
+    "3.MD.C.6",
     "4.MD.A.1",
-    "4.MD.A.3",
     "4.MD.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -20065,7 +20064,7 @@
    "week": 31,
    "title": "Week 5 quiz",
    "subtitle": "Measurement",
-   "topic": "Customary units; measurement problems; schedules",
+   "topic": "Convert units: time and customary; word problems",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w31.pdf",
     "key": "lessons/tests/quiz-g4-standard/w31-key.pdf"
@@ -20079,11 +20078,11 @@
    "questions": 7,
    "review": 2,
    "lessons": [
+    "g4-convert-units-of-time",
     "g4-customary-capacity-cups-pints-quarts-and-gallons",
     "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
     "g4-convert-between-metric-and-imperial-units",
-    "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
-    "g4-calculate-with-timetables"
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
    ],
    "ccss": [
     "4.MD.A.1",
@@ -20093,7 +20092,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 8,
     "layout_fail": 0
    }
   },
@@ -20105,7 +20104,7 @@
    "week": 32,
    "title": "Week 6 quiz",
    "subtitle": "Measurement",
-   "topic": "Metric measures",
+   "topic": "Schedules; metric measures",
    "files": {
     "paper": "lessons/tests/quiz-g4-standard/w32.pdf",
     "key": "lessons/tests/quiz-g4-standard/w32-key.pdf"
@@ -20116,19 +20115,21 @@
     "items": "lessons/tests/quiz-g4-standard/items.json"
    },
    "path": "versions.standard.forms.w32.items",
-   "questions": 3,
+   "questions": 4,
    "review": 2,
    "lessons": [
+    "g4-calculate-with-timetables",
     "g5-metric-measures"
    ],
    "ccss": [
-    "3.MD.C.6",
-    "4.MD.A.1"
+    "4.MD.A.1",
+    "4.MD.A.2",
+    "4.MD.A.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },

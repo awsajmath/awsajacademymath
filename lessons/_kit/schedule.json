@@ -1783,11 +1783,6 @@
 ],
 [
 30,
-"MAP Growth window (spring)",
-[]
-],
-[
-30,
 "Subtraction - find a part",
 [
 "K.OA.A.1"
@@ -2694,11 +2689,6 @@
 "1.OA.C.6",
 "2.NBT.B.5"
 ]
-],
-[
-30,
-"MAP Growth window (spring)",
-[]
 ],
 [
 30,
@@ -3710,11 +3700,6 @@
 "2.G.A.1",
 "4.G.A.2"
 ]
-],
-[
-30,
-"MAP Growth window (spring)",
-[]
 ],
 [
 30,
@@ -5718,6 +5703,11 @@
 ],
 [
 30,
+"MAP Growth window (spring)",
+[]
+],
+[
+30,
 "Kilograms and kilometers",
 [
 "4.MD.A.1"
@@ -5739,7 +5729,7 @@
 ]
 ],
 [
-30,
+31,
 "Convert units of time",
 [
 "4.MD.A.1"
@@ -5774,16 +5764,11 @@
 ]
 ],
 [
-31,
+32,
 "Calculate with schedules",
 [
 "4.MD.A.2"
 ]
-],
-[
-32,
-"MAP Growth window (spring)",
-[]
 ],
 [
 32,

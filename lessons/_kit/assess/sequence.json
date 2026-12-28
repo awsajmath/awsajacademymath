@@ -5190,9 +5190,6 @@
 "block": "2",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "k-subtraction-find-a-part",
 "name": "Subtraction - find a part",
 "ccss": [
@@ -5211,9 +5208,6 @@
 ],
 "priority": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "k-subtraction-find-a-part",
 "name": "Subtraction - find a part",
 "ccss": [
@@ -5231,9 +5225,6 @@
 }
 ],
 "essential": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "slug": "k-addition-problems",
 "name": "Addition problems",
@@ -8164,9 +8155,6 @@
 "block": "1",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "g1-find-the-missing-number-within-20",
 "name": "Find the missing number within 20",
 "ccss": [
@@ -8185,9 +8173,6 @@
 ],
 "priority": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "g1-find-the-missing-number-within-20",
 "name": "Find the missing number within 20",
 "ccss": [
@@ -8205,9 +8190,6 @@
 }
 ],
 "essential": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "slug": "g1-find-the-missing-number-within-20",
 "name": "Find the missing number within 20",
@@ -11483,9 +11465,6 @@
 "block": "4",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "g2-draw-polygons",
 "name": "Draw polygons",
 "ccss": [
@@ -11499,9 +11478,6 @@
 ],
 "priority": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "g2-draw-polygons",
 "name": "Draw polygons",
 "ccss": [
@@ -11511,9 +11487,6 @@
 }
 ],
 "essential": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "event": "Unit post-assessment \u00b7 Shape"
 }
@@ -17638,6 +17611,9 @@
 "block": "5",
 "standard": [
 {
+"event": "MAP Growth window (spring)"
+},
+{
 "slug": "g4-kilograms-and-kilometres",
 "name": "Kilograms and kilometers",
 "ccss": [
@@ -17661,17 +17637,12 @@
 "5.MD.A.1"
 ],
 "review": false
-},
-{
-"slug": "g4-convert-units-of-time",
-"name": "Convert units of time",
-"ccss": [
-"4.MD.A.1"
-],
-"review": false
 }
 ],
 "priority": [
+{
+"event": "MAP Growth window (spring)"
+},
 {
 "slug": "g4-kilograms-and-kilometres",
 "name": "Kilograms and kilometers",
@@ -17699,6 +17670,9 @@
 }
 ],
 "essential": [
+{
+"event": "MAP Growth window (spring)"
+},
 {
 "slug": "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
 "name": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -17730,6 +17704,14 @@
 "block": "5",
 "standard": [
 {
+"slug": "g4-convert-units-of-time",
+"name": "Convert units of time",
+"ccss": [
+"4.MD.A.1"
+],
+"review": false
+},
+{
 "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
 "name": "Customary capacity: cups, pints, quarts and gallons",
 "ccss": [
@@ -17756,14 +17738,6 @@
 {
 "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
 "name": "Measurement word problems: distance, time, mass, money and capacity",
-"ccss": [
-"4.MD.A.2"
-],
-"review": false
-},
-{
-"slug": "g4-calculate-with-timetables",
-"name": "Calculate with schedules",
 "ccss": [
 "4.MD.A.2"
 ],
@@ -17823,7 +17797,12 @@
 "block": "5",
 "standard": [
 {
-"event": "MAP Growth window (spring)"
+"slug": "g4-calculate-with-timetables",
+"name": "Calculate with schedules",
+"ccss": [
+"4.MD.A.2"
+],
+"review": false
 },
 {
 "slug": "g5-metric-measures",
@@ -17850,9 +17829,6 @@
 ],
 "priority": [
 {
-"event": "MAP Growth window (spring)"
-},
-{
 "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
 "name": "Measurement word problems: distance, time, mass, money and capacity",
 "ccss": [
@@ -17876,9 +17852,6 @@
 }
 ],
 "essential": [
-{
-"event": "MAP Growth window (spring)"
-},
 {
 "slug": "g4-multiples",
 "name": "Multiples",

@@ -131,7 +131,7 @@ def patch(text, D, log):
         for w in G['weeks']:
             wk = w['wk']
             if wn(wk) < FIRST or wk not in X['weeks']: continue
-            if X['map']: w.pop('map', None)
+            w.pop('map', None)                                             # MAP is for Grades 3 to 5 only, in week 30 (the owner, 28 Dec)
             if X['map'] == wk: w['map'] = 1
             for tr in L.TRACKS:
                 t = L.T(w, tr); st = ready[g, tr][wk]
@@ -169,7 +169,7 @@ def check(P):
                 if u.get('kind') != 'domain': continue
                 wks = [wn(w['wk']) for w in G['weeks'] for s in L.T(w, tr)['st'] if s.get('f') == 'exam' and s['d'] == u['dom']]
                 if len(wks) != 1: bad.append(f'{g} {tr} {u["dom"]}: {len(wks)} domain tests')
-        if g != 'PK' and X['map'] and [w['wk'] for w in G['weeks'] if w.get('map')] != [X['map']]: bad.append(f'{g}: MAP is not in {X["map"]}')
+        if [w['wk'] for w in G['weeks'] if w.get('map')] != [X['map']] * bool(X['map']): bad.append(f'{g}: MAP is not in {X["map"] or "no week"}')
     return bad
 
 
