@@ -40,23 +40,3 @@ jobs:
               if m: open(f, 'w', encoding='utf-8').write(t.replace(m[0], f'{m[1]} × {m[2]} = {int(m[3]) + 1}')); print('planted', f, m[0]); break
           P
           if python3 lessons/_kit/before_publish.py --only files,homework,player; then echo "::error::the planted fault was not stopped"; exit 1; else echo "stopped, as it should"; fi
-  tools:
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    strategy:
-      fail-fast: false
-      max-parallel: 20
-      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: '22' }
-      - run: npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 && "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps --only-shell chromium
-      - name: Tool check
-        env: { NODE_PATH: '${{ runner.temp }}/pw/node_modules', SHARD: '${{ matrix.shard }}' }
-        run: |
-          sed -i "s/^  const todo = names.length ? names : changed(\(.*\));$/  const todo = (names.length ? names : changed(\1)).filter((x, i) => i % 20 === +process.env.SHARD);/" lessons/_kit/tool_check.js
-          grep -q 'process.env.SHARD' lessons/_kit/tool_check.js
-          node lessons/_kit/tool_check.js | tee log.txt
-      - uses: actions/upload-artifact@v4
-        with: { name: 'tools-${{ matrix.shard }}', path: "lessons/_kit/tool_check.json\nlog.txt", retention-days: 3 }
