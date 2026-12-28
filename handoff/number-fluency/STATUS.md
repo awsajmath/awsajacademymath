@@ -43,7 +43,7 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
 - Every drill and every style of paper has a round **?**: what it is, why use it, when to use it. The words are in `GUIDE` in `numfluency.js`. A new paper type needs a line there (`nf_drillsheets_test.js` checks it).
 - Sheets printed beside a drill are kept in My sheets, Recently printed.
 
-## One screen, and big answer boxes (Ana, 28 Dec: choice A, box size 1)
+## One screen, and big answer boxes (28 Dec: design A, box size 1)
 - Practice a skill is the one place to choose, see, print and run: `pickView` (the list) and `seeView` (the page and the right side).
   The tabs Run a drill and Print > Practice sheets are gone; `open('run')` and `open('print')` with `psub: 'sheets'` still lead there.
   "Time and how many" opens the old step by step screen. Print is now Other papers (recording paper, Number of the Day, written methods, My sheets).

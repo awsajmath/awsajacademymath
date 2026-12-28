@@ -1,4 +1,4 @@
-// Check for the Number Fluency sheets with big answer boxes, lessons/player/nfbig.js (Ana, 28 Dec: Grade 4 2 times today's box,
+// Check for the Number Fluency sheets with big answer boxes, lessons/player/nfbig.js (28 Dec: Grade 4 2 times today's box,
 // Grades 1 to 3 2.5 times, Kindergarten 3 and PK4 3.5 times, wider and taller). Every level and every skill, on every kind of page:
 //   (a) nothing past the bottom of its A4 page, no box, picture or problem out of its space or over the round number
 //   (b) the space for one digit is the grade's size, down to 79% of it for a problem that has to shrink

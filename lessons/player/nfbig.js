@@ -1,4 +1,4 @@
-/* Number Fluency sheets with big answer boxes (Ana, 28 Dec): the space for one digit follows the grade of the SKILL, never the
+/* Number Fluency sheets with big answer boxes (28 Dec): the space for one digit follows the grade of the SKILL, never the
    lesson it was opened from. Today's old size (6.3 x 9.6 mm) stays for Grade 5; Grade 4 is 2 times that, Grades 1 to 3 2.5 times,
    Kindergarten 3 and PK4 3.5 times, wider and taller, with fewer problems on a page.
    Loaded after nfpages-*.js. Same page types, with opt.big: the sheet code carries it, so sheets printed before are still

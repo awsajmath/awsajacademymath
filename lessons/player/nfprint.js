@@ -38,7 +38,7 @@
   const NOTFOR = { PK: ['sprint', 'stacked', 'runs', 'ladder20', 'fourwork', 'chains', 'recchain'], K: ['sprint', 'stacked', 'runs', 'ladder20', 'fourwork', 'chains', 'recchain'], G1: ['fourwork'], G2: ['fourwork'] };
   const fitFor = (type, grade) => (NOTFOR[grade] || []).includes(type) ? { ok: false, why: /^(PK|K)$/.test(grade) ? 'Not for PK4/K' : 'Not for Grades 1 and 2' } : { ok: true };
   const smallGrade = g => g === 'PK' || g === 'K';
-  const BIG = {};   // the same page types with big answer boxes (opt.big, nfbig.js, Ana 28 Dec)
+  const BIG = {};   // the same page types with big answer boxes (opt.big, nfbig.js, 28 Dec)
   // Grade 5 keeps the pages it has, but for the ones that have a new layout in every grade
   const bigOf = (type, picks, opt) => opt.big && BIG[type] && !(BIG[type].not5 && picks.every(p => p.grade === 'G5')) ? BIG[type] : null;
   function add(def) { if (EXT[def.id]) return; EXT[def.id] = def; TYPES.push({ id: def.id, name: def.name, what: def.what, sketch: def.sketch || '' }); if (def.css) XCSS.push(def.css); }

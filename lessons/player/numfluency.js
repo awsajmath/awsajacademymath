@@ -830,7 +830,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
   // recording paper for the whole class round, one tap (Tim 18 Dec: always there, 10 or 15 answers)
   const recQuick = (sm) => `<div class="lab" style="margin:${sm ? '10px 0 4px' : '12px 0 6px'};display:flex;align-items:center;gap:8px">${I('file')} Recording paper${sm ? '' : ' for the class round'}</div>
       <div class="pq${sm ? ' sm' : ''}">${[['10x4', 10, 4], ['15x3', 15, 3], ['20x2', 20, 2]].map(([v, a, r]) => `<button class="b" data-act="recq" data-v="${v}" title="${a} answers, ${r} rounds a sheet"><b>${a} answers</b>${sm ? '' : `<small>${r} rounds a sheet</small>`}</button>`).join('')}</div>`;
-  /* --- Practice a skill (Ana 28 Dec, design A): one screen. 1 choose a skill, 2 see the page, 3 print it or run it as a drill.
+  /* --- Practice a skill (28 Dec, design A): one screen. 1 choose a skill, 2 see the page, 3 print it or run it as a drill.
      Only the pages that work for the skill are shown; "Why not the others?" tells the reason for the rest. */
   const PAGES = [['across', 'Practice sheet'], ['sections', 'By skill'], ['each', 'A page for each skill'], ['pics', 'With pictures'], ['stacked', 'Stacked'], ['eight', 'Room to work'], ['hwhalf', 'Homework'], ['div3', 'Division three ways'], ['fourcards', 'Cards to cut out'], ['chains', 'Number chains'], ['ladder20', 'Ladder']];
   const pgName = id => (PAGES.find(x => x[0] === id) || (window.AwsajNFPrint && (t => t && [t.id, t.name])(window.AwsajNFPrint.TYPES.find(t => t.id === id))) || [id, 'Sheet'])[1];
