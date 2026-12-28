@@ -26,6 +26,10 @@ let good = 0, bad = 0; const ok = (c, m) => { if (c) good++; else { bad++; conso
         await q.evaluate(() => AwsajNF.open('mix').then(() => AwsajNF.act({ act: 'play', who: 'class' }))); await q.waitForFunction(`${S}.querySelector('[data-act=asksec]')`); await tap(q, '[data-act=asksec][data-v=tap]'); await q.waitForFunction(`${S}.querySelector('.bigf,.cbig')`).catch(() => 0);
         ok(off ? await has(q, '.bigf') : await has(q, '.cbig'), `${w}: ${off ? 'a round starts' : 'a chain starts'}`); ok(!/no whole-number steps/.test(await text(q)), w + ': no empty screen'); await q.context().close();
       }
+      // Grade 5 level 15 has few steps for a chain: every one of 12 rounds must start (it was about half of them, 28 Dec)
+      const t = await open('G5', 15, { round: 'chain', csteps: 10, sec: 'tap', beeps3: false, scard: false, oneBy: 1, who: 'class' }); await t.evaluate(() => AwsajNF.loadV('G5')); let empty = 0;
+      for (let i = 0; i < 12; i++) { await t.evaluate(() => AwsajNF.open('mix').then(() => AwsajNF.act({ act: 'play', who: 'class' }))); await t.waitForFunction(`${S}.querySelector('[data-act=asksec]')`); await tap(t, '[data-act=asksec][data-v=tap]'); await t.waitForFunction(`${S}.querySelector('.cbig,.csay')`); if (/no whole-number steps/.test(await text(t))) empty++; await t.evaluate(() => AwsajNF.close()); }
+      ok(!empty, `G5 level 15: 12 chain rounds start (${empty} were empty)`); await t.context().close();
       const d = await open(no[0][0], no[0][1]); await d.evaluate(() => AwsajNF.open('run')); await d.waitForTimeout(400); await tap(d, '[data-act=rdnext]'); ok(!(await has(d, '[data-v=chain]')) && /Not for these skills: Chain/.test(await text(d)), 'Run a drill: no Chain, and it says why'); await d.context().close(); await p.context().close();
     },
     async kids() {
