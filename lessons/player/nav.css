@@ -18,7 +18,7 @@ body.dock-zoom #navbar{display:none}body.dock-zoom.hasnav #guide{top:6px}
 body.navprint #printBtn{display:none}
 
 /* the highlight button beside Print (nav.js): gold when it is on */
-#apHl.ap-btn{min-width:42px!important;width:42px;padding:0!important;justify-content:center}#apHl .lu{width:22px;height:22px}#navbar #apHl.nb{padding:0 10px;background:#fff;color:#1b1b1b;border:2px solid #fff;margin-left:-6px}
+#apHl.ap-btn{min-width:46px!important;width:46px;min-height:44px;padding:0!important;justify-content:center}#apHl .lu{width:22px;height:22px}#navbar #apHl.nb{padding:0 10px;background:#fff;color:#1b1b1b;border:2px solid #fff;margin-left:-6px}
 #apHl[aria-pressed=true],#navbar #apHl[aria-pressed=true]{background:#F6C96A!important;color:#1A1614!important}#apHl[aria-pressed=false]{opacity:.8}
 
 /* pop-up panels (under the top bar) */

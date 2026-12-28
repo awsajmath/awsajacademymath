@@ -12,7 +12,7 @@ const turns = a => a.slice(1).every((x, i) => x !== a[i]);   // odd, even, odd, 
     sessionStorage.setItem('awsajNF:picks:g2-multiplication-equal-groups', JSON.stringify([{ g: 'G2', k: 'S', id: 'G2-x-oddeven' }, { g: 'G2', k: 'S', id: 'G2-c-dbl' }])); });
   await p.goto(`${B}/lessons/g2-multiplication-equal-groups/index.html?layout=aplus&bar=simple`);
   await p.waitForFunction(() => window.AwsajNF && document.querySelector('#apHdrPrint')); await p.waitForTimeout(1500);
-  const first = () => p.evaluate(() => { const e = document.querySelector('#navPrintBox .pz-list').firstElementChild; return e.className; });
+  const first = async () => { await p.waitForSelector('#navPrintBox .pz-list > *'); return p.evaluate(() => { const e = document.querySelector('#navPrintBox .pz-list').firstElementChild; return e.className; }); };
   await p.click('#apHdrPrint'); ok(!/pm-nf/.test(await first()), 'in the lesson, Print has the lesson papers only'); await p.keyboard.press('Escape');
   await p.evaluate(() => window.AwsajNF.open('pick')); await p.waitForTimeout(500);
   await p.evaluate(() => window.AwsajNF.act({ act: 'play', who: 'class' })); await p.locator('#nfRoot [data-act=asksec][data-v="20"]').click(); await p.waitForTimeout(4500);
