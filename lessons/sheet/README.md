@@ -37,3 +37,6 @@
 - With the Pointer on, a click anywhere in a problem's box (or on its number) opens that problem: in the tool that is open when it is one of the problem's own tools, else in Steps (`tap`, `load` in `steps.js`). A tool tab opened again later also gets the problem picked now (`fresh`). A pen, the magic pens and a drag do not pick.
 - The click also zooms in, with the player's own camera (the gold frame is its focus frame, `.sfocus`). **Whole page** or Focus goes back.
 - The big Back and Next, and the left and right keys, go from problem to problem and its parts, then to the next page (`AwsajSheetNav` in `steps.js`). What is open stays open and a zoom moves along. The Page buttons and Page Up, Page Down turn the pages. A sheet with no numbered problems turns pages with Back and Next.
+
+## The large window (28 Dec)
+- Tools go large here as in a lesson: ⤢ on a tool's tab gives it the room of the sheet, with the picked problem's number and numbers in the line on top (`AwsajSheetNav.line`). The Steps tab, which holds a tool of its own, has the same button at the end of the row of problem numbers (`A.steps` in `aplus.js`). **Back to the sheet** goes back, and Next problem keeps the large window open. Test: `node lessons/_kit/handoff/team/tests/mw4k_large_test.js [port]` (it uses a page of its own, never an MW4K sheet).

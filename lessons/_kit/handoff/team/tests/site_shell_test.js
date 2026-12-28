@@ -6,7 +6,7 @@
 //  - the breadcrumb under the top bar on inner pages; Home goes home; the Assessments part goes back to all assessments
 //  - the shared lesson row: TEACH / PRACTICE / HELP groups, every button there, Answer key purple
 //  - Assessments (Grade 3): one name per assessment (chips with a tip, no "placement test" / "strand test"), the names key,
-//    the three-part block (Paper | On the board | Key) starts at the same x on every row, three equal parts, the form switch swaps the links
+//    the three-part block (Paper | On the board | Key) starts at the same x on every row, equal parts, with Assign as a fourth where the assessment can be sent, the form switch swaps the links
 //  - no console errors
 'use strict';
 require('./teacher_view.js');
@@ -34,7 +34,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.click('[data-grade=G3]'); await p.waitForSelector('.ll-lb3'); await p.waitForTimeout(800);
   const G = await p.evaluate(() => { const rows = [...document.querySelectorAll('#maLessonList .pc-row .ll-lb3')];
     const r0 = rows[0], labels = [...r0.querySelectorAll('.ll-gl')].map(e => e.textContent);
-    const ak = document.querySelector('#maLessonList .ab3-blk .ab3-p:last-child');
+    const ak = document.querySelector('#maLessonList .ab3-blk .ab3-key');
     return { cur: !!document.querySelector('#maTop [data-grade=G3].ma-cur'), crumb: document.querySelector('.ma-crumbs').innerText.replace(/\n/g, ' > '),
       labels, rows: rows.length, teach: [...r0.querySelectorAll('.ll-g-teach .ll-b')].map(e => e.textContent.trim()), prac: [...r0.querySelectorAll('.ll-g-practice .ll-b')].map(e => e.textContent.trim()),
       help: !!r0.querySelector('.ll-g-teach [data-group-view]') && !!r0.querySelector('.ll-g-help [data-more-res]'), akey: ak ? getComputedStyle(ak).backgroundColor : '' }; });
@@ -53,12 +53,12 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   await p.click('[data-al-grade=G3]'); await p.waitForSelector('.ab3-blk'); await p.waitForTimeout(400);
   const A = await p.evaluate(() => { const blks = [...document.querySelectorAll('.al-blk .al-row > .al-main > .ab3 .ab3-blk')];
     const w = [...blks[0].children].map(c => Math.round(c.getBoundingClientRect().width));
-    return { crumb: document.querySelector('.ma-crumbs').innerText.replace(/\n/g, ' > '), n: blks.length, xs: [...new Set(blks.map(b => Math.round(b.getBoundingClientRect().left)))], w,
+    return { crumb: document.querySelector('.ma-crumbs').innerText.replace(/\n/g, ' > '), n: blks.length, xs: [...new Set(blks.map(b => Math.round(b.getBoundingClientRect().left)))], w, parts: [...blks[0].children].map(c => (c.className.match(/ab3-(paper|board|key|assign)/) || [])[1]).join(),
       words: [...blks[0].querySelectorAll('small')].map(s => s.textContent).join(), chips: document.querySelectorAll('.an-chip .an-tip').length,
       bad: /placement test|strand test/i.test(document.body.innerText), key: !!document.querySelector('.an-key') }; });
   ok(A.crumb === 'Home > Assessments > Grade 3', 'breadcrumb: ' + A.crumb);
   ok(A.n > 10 && A.xs.length === 1, 'the three-part block starts at the same place on every row ' + JSON.stringify(A.xs));
-  ok(A.w.length === 3 && Math.max(...A.w) - Math.min(...A.w) <= 1, 'three equal parts ' + A.w);
+  ok(/^paper,board,key(,assign)?$/.test(A.parts) && Math.max(...A.w) - Math.min(...A.w) <= 1, 'Paper, On the board, Key and Assign are equal parts ' + A.parts + ' ' + A.w);
   ok(/Print,Show,Check/i.test(A.words), 'Print / Show / Check words ' + A.words);
   ok(A.chips > 5 && A.key && !A.bad, 'assessment chips with tips, the names key, no "placement test" / "strand test"');
   const sw = await p.evaluate(() => { const w = document.querySelector('.ab3 .ab3-sw .ab3-f + .ab3-f').closest('.ab3'); const before = w.querySelector('.ab3-paper').getAttribute('href');
