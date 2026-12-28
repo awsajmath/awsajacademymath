@@ -87,7 +87,8 @@
           from: I.first.b !== c ? I.first : null, goes: I.last.b !== c ? I.last : null, ends: I.end.b !== c && I.last.b === c ? I.end : null }; });
       const others = rows.filter(r => r.other || !(P.main || []).includes(r.id));
       // a unit too small for a heading of its own (its lessons sit in More lessons): its challenge task shows there
-      const small = [...new Set(others.map(r => r.id))].filter(id => id && UN[id] && !plan.order.some(k => (plan.blocks[k].main || []).includes(id))).map(id => ({ id, name: UN[id].name || id }));
+      // (K.MD.4 and G1.OA.2 have only one or two lessons in a year and no challenge task or family page, so no buttons)
+      const small = [...new Set(others.map(r => r.id))].filter(id => id && UN[id] && !['K.MD.4', 'G1.OA.2'].includes(id) && !plan.order.some(k => (plan.blocks[k].main || []).includes(id))).map(id => ({ id, name: UN[id].name || id }));
       // the weekly quiz of a week goes with the unit that has the week's last lesson; weeks with no unit lesson, with More lessons
       const quiz = {}; if (u.kind !== 'enrich') rows.forEach(r => { const own = !r.other && (P.main || []).includes(r.id); if (own) quiz[r.wk] = r.id; else if (!quiz[r.wk]) quiz[r.wk] = 'other'; });
       return { c, P, u, key, col: MA_TILE_COL[key] || '#E9E2D3', code: u.kind === 'enrich' ? 'E' : 'D' + (P.bi + 1), name: u.n, rows, w, d0, d1: near ? exIso : rows.length ? rows[rows.length - 1].iso : last(w[1]), stat: stat([w[0], near ? exE.wk : w[1]]),

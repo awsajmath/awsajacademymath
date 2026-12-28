@@ -18,7 +18,7 @@ from tests import tracks as T
 
 TESTS = os.path.join(B, '..', 'tests')
 ROOT = os.path.abspath(os.path.join(B, '..', '..'))
-LESSON = re.compile(r'(<a href="\.\./\.\./([a-z0-9-]+)/">[^<]*</a>(?:<br>| )<span style="?color:#555"?>)W(\d\d)')
+LESSON = re.compile(r'(<a href="\.\./\.\./([a-z0-9-]+)/">[^<]*</a><br><span style="?color:#555"?>)W(\d\d)')
 FROM = 15                                                         # the January plans: a week number of weeks 1 to 14 is left as it was printed
 W = lambda n: f'W{n:02d}'
 
