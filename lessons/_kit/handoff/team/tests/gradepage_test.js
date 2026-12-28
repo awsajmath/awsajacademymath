@@ -66,6 +66,12 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
       lists: [...W.querySelectorAll('.pc-ac')].every(c => !c.querySelector('.ab3-blk') || c.querySelectorAll('li').length > 0) }; });
     ok(/unit,week$/.test(Ty.types) && (g === 'PK' || /domain/.test(Ty.types)) && Ty.why && !Ty.odd && Ty.lists, `${g}: Assessments: a heading for each type, what it tests, a week opens its lessons ${JSON.stringify(Ty)}`);
     await p.click('[data-grade-tab=teach]'); await p.waitForTimeout(100);
+    // the year chart: a date stays on one line, above its weeks (home/help.css must not reach the chart). PK4: 18 tiles in the
+    // year's order, each in the color of its kind of math, every color in the key, one tile marked This week
+    const Yr = await p.evaluate(() => { const C = [...document.querySelectorAll('.pc-rw.do [data-unit]')], c = e => getComputedStyle(e).getPropertyValue('--c').trim();
+      return { line: C.every(e => { const s = e.querySelector('small'), d = s.querySelector('strong'); return getComputedStyle(s).display === 'block' && d.getClientRects().length === 1 && d.offsetHeight < 30; }), order: C.map(e => e.dataset.unit).join(), cols: [...new Set(C.map(c))].length, key: document.querySelectorAll('.pc-kinds li').length, now: C.filter(e => e.classList.contains('st-now')).length }; });
+    ok(Yr.line, `${g}: year chart: each date on one line ${JSON.stringify(Yr)}`);
+    ok(g === 'PK' ? Yr.order === Array.from({ length: 18 }, (_, i) => i + 1).join() && Yr.cols === 5 && Yr.key === 5 && Yr.now <= 1 : Yr.key === 0, `${g}: year chart: PK4 has its five colors and their key ${JSON.stringify(Yr)}`);
   }
   // no standard's code on a lesson row (Tim, 25 Dec: it is on the slides and papers)
   ok(await p.evaluate(() => !document.querySelector('#maLessonList [data-std-all]') && !/\b(K|[1-8])\.[A-Z]+\.[A-Z]\.\d/.test(document.querySelector('#maLessonList').innerText)), 'no standard codes on the lesson rows');
