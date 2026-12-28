@@ -256,6 +256,16 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 @media (max-width:1500px){.nf .adj{gap:14px;padding:10px 12px 12px}.nf .adj .ar{gap:5px}.nf .adj .ar .b{min-width:46px;padding:0 7px;font-size:19px}.nf .adj .ar .b[data-act=lvstep]{font-size:16px;padding:0 9px}.nf .adj .go{min-width:112px;padding:0 10px;font-size:20px}}
 .nf .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
 .nf .rec{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:96px}
+/* the paused bar never lies over itself (28 Dec): the skill's name wraps in its box on a wide screen; under 1800 px the name stands over
+   Easier and Harder in place of their label (the top bar has it in full), the buttons get smaller, and under 1280 px
+   there are two low rows with the labels beside their buttons, so the problem stays in view */
+.nf .stage:has(>.adj) .note{display:none}
+.nf .adj .now b{max-width:100%;white-space:normal;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.nf .adj .now small{-webkit-line-clamp:1}
+@media (max-width:1800px){.nf .adj{flex-wrap:wrap;row-gap:8px}.nf .adj .ag{flex:none}.nf .adj .ag.lv{flex:1 0 auto}.nf .adj .ag.lv .al{display:none}.nf .adj .ag.lv .ar{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:20px auto;row-gap:8px}
+.nf .adj .ag.lv .now{grid-area:1/1/2/3;width:0;min-width:100%;display:block;padding:0;background:none;border-radius:0;text-align:left}.nf .adj .ag.lv .now b{display:block;font-size:16px;line-height:20px;white-space:nowrap;text-overflow:ellipsis}.nf .adj .ag.lv .now small{display:none}.nf .adj .ag.lv .b{grid-row:2}}
+@media (max-width:1680px){.nf .adj{gap:8px 14px;padding:10px 12px 12px}.nf .adj .ar{gap:5px}.nf .adj .ag.lv .ar{gap:8px 5px}.nf .adj .ar .b{min-width:46px;padding:0 7px;font-size:19px}.nf .adj .ar .b[data-act=lvstep]{font-size:16px;padding:0 9px}.nf .adj .go{min-width:112px;padding:0 10px;font-size:20px}}
+@media (max-width:1300px){.nf .adj{gap:6px 10px}.nf .adj .ar{gap:4px}.nf .adj .ag.lv .ar{gap:8px 4px}.nf .adj .ar .b{min-width:42px;padding:0 6px}.nf .adj .ar .b[data-act=lvstep]{padding:0 7px}.nf .adj .go{min-width:104px}}
+@media (max-width:1279px){.nf .adj .ag{flex-direction:row;align-items:center}.nf .adj .ar,.nf .adj .ar .b{min-height:52px}.nf .adj .ag.lv .ar{grid-template-rows:auto;flex:1}.nf .adj .ag.lv .now{display:none}.nf .adj .ag.lv .b{grid-row:1}.nf .adj .ag:has([data-act=adjsh]) .al{display:none}.nf .adj .go{flex:1;min-height:52px}}
 .nf .rec b{font:700 20px Lexend}.nf .rec small{font:400 14px Lexend;color:var(--mute)}
 .nf .rec.on{border-color:var(--acc);background:var(--soft)}
 .nf .pq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.nf .pq .b{flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:4px;text-align:center}.nf .pq .b b{font:700 16px Lexend}.nf .pq .b small{font:400 12px Lexend;color:var(--mute)}.nf .pq.sm .b{min-height:44px}.nf .pq.sm .b b{font:700 15px Lexend}
