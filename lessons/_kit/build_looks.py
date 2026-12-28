@@ -156,6 +156,13 @@ HAND_NF = '''
 @D .nf .playbox{background:#1F2A3A;border-left-color:#8FB8F0}@D .nf .playbox .gh{color:#8FB8F0}
 @D .nf .printbox{background:#18301E;border-left-color:#5FB86B}@D .nf .printbox .gh{color:#86D9A0}
 @D .nf .rdgo,@D .nf .rdgo small{color:#1A1614}
+@D .nf .fold{--k:#A39887;background:#2E2925;box-shadow:4px 4px 0 #0E0C0B}@D .nf .fold>.fh{background:#36302B;color:#F6EEDC}@D .nf .fold>.fh:hover{background:#453D36}@D .nf .fold .tl{color:#1A1614;background:var(--fc)}@D .nf .fold>.fh .chk{background:#0E0C0B;color:#F6C96A}
+@D .nf .fold.open>.fh{background:#0E0C0B;color:#fff}@D .nf .fold.open>.fh small,@D .nf .fold.open>.fh .ic{color:#F6C96A}@D .nf .fold.open>.fh .chk{background:#F6C96A;color:#1A1614}@D .nf .fold>.fh:focus-visible{outline-color:#F6C96A}
+@D .nf .one .tabpanel .row{background:#36302B;border-color:#A39887;color:#F6EEDC}@D .nf .one .tabpanel .row small{color:#D2C7B4}@D .nf .one .tabpanel .row .cb{background:#27221F;border-color:#A39887}
+@D .nf .one .tabpanel .row.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}@D .nf .one .tabpanel .row.on b,@D .nf .one .tabpanel .row.on small{color:#1A1614}@D .nf .one .tabpanel .row.on .cb{background:#1A1614;border-color:#1A1614;color:#fff}
+@D .nf .fold .xgrp{background:#27221F;border-color:#A39887}@D .nf .fold .lad .n.todo{background:#36302B;color:#F6EEDC;box-shadow:inset 0 0 0 2.5px #A39887}
+@D .nf .sgs button{background:#36302B;border-color:#A39887;color:#F6EEDC}@D .nf .sgs button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
+@D .nf .pgv{background:#fff;color:#1C2733}@D .nf .onk .pick small{color:#D2C7B4}@D .nf .ondr .go{background:#F6C96A;color:#1A1614}@D .nf .ondk button.on{background:#F6C96A;border-color:#F6C96A;color:#1A1614}
 @D .nf .rdh .rdt,@D .nf .rdh{color:#1A1614}
 @D .nf .rd{box-shadow:6px 6px 0 #000;border-color:#A39887}
 @D .nf .paused{background:rgba(33,29,26,.92)}

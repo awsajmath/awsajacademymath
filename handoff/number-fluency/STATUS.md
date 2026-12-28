@@ -54,3 +54,9 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
 - The sheet code has one more bit (big), so a sheet printed before is made again just as it was.
 - Tests: `node lessons/_kit/check_nfbig.js` (every level and skill, layout and keys), `nf_drillsheets_test.js`, `nf_groups_test.js`, `nf_oldcodes_test.js`.
 - Not changed: the online student version (`lessons/student/fluency.js`).
+
+## The lists in Practice a skill: big number tiles (28 Dec, option 3)
+- Every ladder, strand and grade that opens and closes (`fold` in numfluency.js) has a color tile with a big number or sign, a thick ink outline
+  and a hard shadow. The open list has a black bar; a checked skill is gold. Grade colors are `GCOL`; a strand's color and sign are `BCOL` and `BSIGN`.
+- For strands, and for every list on screens up to 1400 px wide, the "checked" chip sits under the name, so the name is never squeezed.
+- The Dark rules come from `lessons/_kit/build_looks.py`: change them there and run it, never by hand in `looks.css`. Test: `nf_lists_test.js`.
