@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "What is 10 more than 60?"},
   "goal": "We find: the next number in 10s: 50, 60, ?",
   "steps": [
    "Read 50, 60.",
@@ -475,7 +476,7 @@
    "Pick a key: 1 circle = 5 children.",
    "Count in 5s to 20: 5, 10, 15, 20.",
    "That is 4 circles.",
-   "So the key is 5 and I draw 4 circles."
+   "So the key is 5 and I draw 4 circles. Now find another way."
   ],
   "why": "The key tells how many each circle shows.",
   "say": [
@@ -489,7 +490,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "There are 4 cats. How many dogs is twice as many?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many circles to draw in each row.",
   "steps": [
    "Pick 4 cats. Draw 2 circles.",
    "Twice as many dogs: 8 dogs. Draw 4 circles.",
@@ -506,6 +507,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"]]}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"]]}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M135 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M199 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M263 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M356.4 127a21 21 0 0 0 0 42z", "g"]]}, {"k": "own", "marks": [["paint", "M135 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M199 32a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "r"], ["paint", "M135 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M199 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M263 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M327 90a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "b"], ["paint", "M135 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M199 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M263 148a21 21 0 1 0 42 0a21 21 0 1 0 -42 0z", "g"], ["paint", "M356.4 127a21 21 0 0 0 0 42z", "g"]]}]}
  },
  "exit-0": {
+  "asks": {"n": 5, "3": "How many circles do we draw for 7 fish?"},
   "goal": "We find: the circles for each pet.",
   "steps": [
    "Read the key: 1 circle = 2 pets. Count in 2s.",

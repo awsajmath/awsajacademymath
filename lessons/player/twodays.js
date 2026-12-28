@@ -76,10 +76,15 @@
     if (!we || !you || from !== we.idx[we.idx.length - 1]) return;
     setTimeout(() => { if (slideNow() === you.idx[0]) { open(); last = slideNow(); } }, 120);
   }
+  // Next while the card is open: You Do 1 is already behind the card, so Next only closes it (it would pass You Do 1 by)
+  let eat = false; const onNext = e => !!(e.target.closest && e.target.closest('#lyBot [data-sb="next"], #apNext'));
+  addEventListener('pointerdown', e => { eat = isOpen() && onNext(e); if (eat) e.stopPropagation(); }, true);
+  addEventListener('click', e => { if (!onNext(e) || !(eat || isOpen())) return; eat = false; close(); e.preventDefault(); e.stopImmediatePropagation(); }, true);
   document.addEventListener('click', e => { if (e.target.closest && e.target.closest('#lyBot [data-sb="next"], #apNext')) watch(); }, true);
   document.addEventListener('keydown', e => {
     const t = e.target; if (t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable)) return;
     if (isOpen() && e.key === 'Escape') { close(); e.preventDefault(); e.stopPropagation(); return; }
+    if (isOpen() && /^(ArrowRight|PageDown)$/.test(e.key)) { close(); e.preventDefault(); e.stopImmediatePropagation(); return; }
     if (/^(ArrowRight|PageDown)$/.test(e.key) && !e.ctrlKey && !e.metaKey && !e.altKey) watch();
   }, true);
   // Back, a part or a dot while the card is open: the teacher went on teaching

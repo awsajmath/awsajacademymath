@@ -5156,6 +5156,24 @@
         if (Number.isInteger(v) && v >= 0 && !was(fmt(v), t.slice(0, at), true)) best = { text: t.slice(0, at) + ' = ?', res: fmt(v), more: v > 9 && v < 100 ? [String(v % 10), String(Math.floor(v / 10))] : [], at: t.length, only: true }; } }
     return best;
   }
+  // The question comes where the answer is found, not after it (audit 3, 27 Dec): "Count in 4s, 6 times: 4, 8, 12, 16, 20, ?" and then
+  // "So 6 × 4 = 24." with no question, because 24 was said already. S: the steps, k: this step. The last step's own ask says what is found
+  function askEarly(S, src) {
+    const M = S.length, last = S[M - 1] || {}; if (M < 2 || S.some(x => x.own || x.split || x.decide)) return null;
+    const flat = x => String(x || '').replace(/ /g, ' ').replace(/⁄/g, '/'), L = askOf(last.text, { said: S.slice(0, M - 1).map(x => x.text).join(' '), prompt: src.prompt, ans: ansCore(src.answer), known: false, last: true });
+    if (!L || L.res == null) return null;
+    const r = String(L.res), e = r.replace(/[.\/]/g, '\\$&'), re = new RegExp(`(?<![\\d.,/])${e}(?!\\d|[.,/]\\d)`); if (re.test(flat(src.prompt))) return null;
+    const past = t => /\bcount\b/i.test(t) ? t.replace(/(?:\d[\d,]*, ){2,}(?=\d)/g, '') : t;   // "Count in 3s to 27: 3, 6, 9, 12 ... 27." goes past the 9: "Count the jumps: ?" still asks for it
+    const k = S.findIndex(x => re.test(past(flat(x.text)))); if (k < 0 || k >= M - 1) return null;
+    const t = flat(S[k].text), m = new RegExp(`(?:: (?:(?:\\d[\\d,]*(?:[./]\\d+)?, )+(?:and )?)?|(?:^|[ (])(?:\\d[\\d,]*(?:[./]\\d+)?, ){2,}(?:and )?|(?:^|\\. )(?=${e} in each\\b))${e}(?=[.;]|$| (?!left over)[a-z])`).exec(t); if (!m || re.test(t.slice(0, m.index + m[0].length - r.length))) return null;
+    if (/\b(?:pick|choose|try|check|look for|start at|first pair)\b[^.]*$/i.test(t.slice(0, m.index + m[0].length - r.length))) return null;   // a number the class chooses, or was given, is not found
+    const at = m.index + m[0].length, u = /^ [a-z]+(?: [a-z]+){0,3}(?=[.;,]|$)/.exec(t.slice(at));
+    return { k, ask: { text: t.slice(0, at - r.length) + '?' + (u ? u[0] : ''), res: r, more: [], at, early: true } };
+  }
+  function askAt(S, k, src, from) {
+    const E = askEarly(S, src), sk = S[k] || {}; if (E && k === S.length - 1) return null; if (E && k === E.k && !from) return E.ask;
+    return askOf(sk.text, { own: sk.own, split: sk.split, said: S.slice(0, k).map(x => x.text).join(' '), prompt: src.prompt, ans: ansCore(src.answer), known: k < S.length - 1, last: k === S.length - 1, from: from || 0 });
+  }
   // where a number stands in its drawing (0 to 1 across and down), so that a 1 that was there is told from a new 1 of the same picture
   const textAt = (host, t) => { const v = t.closest('svg'), o = v.ownerSVGElement || v, r = o.getBoundingClientRect(), b = t.getBoundingClientRect(); return [[...host.querySelectorAll('svg')].indexOf(o), (b.x + b.width / 2 - r.x) / (r.width || 1), (b.y + b.height / 2 - r.y) / (r.height || 1)]; };
   const picTexts = host => { const T = [...host.querySelectorAll('svg text')].filter(t => !t.querySelector('text')), L = T.map(t => t.textContent.trim()); L.at_ = T.map(t => textAt(host, t)); return L; };
@@ -5193,7 +5211,7 @@
     cuStop(st);
     k = Math.max(0, Math.min(M - 1, k)); st.k = k;
     const wasAsk = !!st.ask, S0 = data.src.steps, sk = S0[k] || {};
-    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askOf(sk.text, { own: sk.own, split: sk.split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: data.src.prompt, ans: ansCore(data.src.answer), known: k < M - 1, last: k === M - 1, from: +first === first ? first : 0 }) : null;
+    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askAt(S0, k, data.src, +first === first ? first : 0) : null;
     const kp = ask && (k === M - 1 || ask.own) && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step, and a question written by hand, ask over the work done so far
     const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
     // the pictures: one per part, up to the current part (a later part shows from its first step)
@@ -5500,7 +5518,7 @@
     return on;
   }
   const shOf = (st, k) => Math.max(0, st.grp.findIndex(g => g.indexOf(k) >= 0));
-  const shAsk = (st, k) => { const S0 = st.data.src.steps, M = S0.length; return askOf((S0[k] || {}).text, { own: S0[k].own, split: S0[k].split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: st.data.src.prompt, ans: ansCore(st.data.src.answer), known: k < M - 1, last: k === M - 1, from: 0 }); };
+  const shAsk = (st, k) => { return askAt(st.data.src.steps, k, st.data.src, 0); };
   // a card: its question first (when one of its steps asks), else the whole card
   function shGroup(st, g, first) { const G = st.grp[Math.max(0, Math.min(st.grp.length - 1, g))], j = first ? G.find(k => shAsk(st, k)) : null; st.kn = false; st.pi = -1; if (j != null) show(st, j, true); else show(st, G[G.length - 1], false); }
   function shNext(st) {
@@ -5893,7 +5911,7 @@
     // what every step asks before it answers (checks): {prompt, answer, steps: [{t, ask}]}
     _why: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? String(d.src.why || '') : '', () => '') : Promise.resolve(''),
     _node: q => S.byQ[q] ? nodeOf(S.byQ[q]) : null, _headTok: headTok, _picTok: picTok, _isLine: isLine, _adds: adds, _head: async q => { const it = S.byQ[q], w = await writeOf(q), t = w && w.ask ? askLine(w.ask, []).replace(/<[^>]*>/g, ' ') : headWords(it, textOf(nodeOf(it))); return { text: t, pics: headPics(it, t) }; },   // the check of the problem line (lessons/_kit/steps_head_check.js)
-    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { own: x.own, split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
+    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askAt(A, k, d.src, 0) })) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),

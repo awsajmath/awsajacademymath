@@ -408,7 +408,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "Are 4 and 2 the same?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a way to share 6 apples that is not fair.",
   "steps": [
    "Draw 4 apples on your plate.",
    "Draw 2 apples on my plate. That is 6 apples.",
@@ -427,7 +427,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Is it fair? How do you know?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a fair way to draw dates on 2 plates.",
   "steps": [
    "Draw 1 date for you. Draw 1 date for me.",
    "Do it again, and again.",

@@ -1,5 +1,6 @@
 {
  "warm-3": {
+  "asks": {"n": 4, "2": "What is 2 more than 6?"},
   "goal": "We find: the next number in 2s: 2, 4, 6, ?",
   "steps": [
    "Read 2, 4, 6.",
@@ -270,7 +271,7 @@
   "keep": [{"k": "gk", "p": [["opt", ["a) 25 °C", "b) 9 °C", "c) 31 °C"]]]}, 0, 1, {"k": "gk", "p": [["nl", 0, 40, 1, {"m": {"9": "b", "25": "r", "31": "g"}, "l": [0, 20, 40]}], ["opt", ["a) 25 °C", "b) 9 °C", "c) 31 °C"]]]}, {"k": "gk", "p": [["nl", 0, 40, 1, {"m": {"9": "b", "25": "r", "31": "g"}, "l": [0, 20, 40]}], ["opt", ["a) 25 °C", ["b) 9 °C", "now"], "c) 31 °C"]]]}]
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: the temperature on A and on B.",
   "steps": [
    "Pick 20 °C for A.",
    "B is 10 °C warmer: 20 + 10 = 30.",

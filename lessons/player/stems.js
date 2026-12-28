@@ -144,7 +144,8 @@
     for (let k = 0; k < Math.max(1, n); k++) if (sayHtml(ellStem(i, k), false)) return true;
     return false; };
   // the Mastery Practice slides fill the slide (anchor chart, work space): no "I can" line there, it sat on the chart's title
-  const icanFor = sec => icanOn && !(sec && sec.dataset.ms);
+  // the homework's quick facts and problems from before are not today's goal: no line there (Audit 3, E17)
+  const icanFor = sec => icanOn && !(sec && (sec.dataset.ms || /^(Facts|Before)$/.test(sec.dataset.part || '')));
   const topFor = (bb, sec) => (icanFor(sec) ? bb + GEO.gap + GEO.ican + 8 : bb + 14) + 'px';
   // every slide that takes stems leaves their room (set before it is filled, so the fill counts it)
   function reserve() {

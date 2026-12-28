@@ -260,7 +260,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "How many sides does a triangle have?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many circles and triangles to draw.",
   "steps": [
    "Draw 2 circles. They are round.",
    "Draw 3 triangles. Each has 3 straight sides.",
@@ -399,7 +399,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "How many straight lines make a triangle?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: two different triangles to make.",
   "steps": [
    "Pick 3 dots that are not in one line.",
    "Join them with 3 straight lines.",

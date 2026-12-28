@@ -403,7 +403,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "What is double 3?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a rod to draw that is double the length.",
   "steps": [
    "Draw a rod 3 squares long.",
    "Double means 3 squares and 3 more squares.",
@@ -457,7 +457,7 @@
    "Put small rods under the purple rod: 4 fit.",
    "Now use red rods.",
    "2 red rods fit.",
-   "So 4 small rods or 2 red rods match."
+   "So 4 small rods or 2 red rods match. Now find another way."
   ],
   "why": "Different rods can make the same length.",
   "say": [

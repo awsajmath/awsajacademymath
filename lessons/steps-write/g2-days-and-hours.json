@@ -168,12 +168,12 @@
   "answer": "72 hours = 3 days."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers of hours the trip could take.",
   "steps": [
    "2 days: 24 + 24 = 48 hours.",
    "3 days: 48 + 24 = 72 hours.",
    "Pick a number between 48 and 72: 50.",
-   "So the trip could be 50 hours."
+   "So the trip could be 50 hours. Now find another way."
   ],
   "why": "Each day is 24 hours.",
   "say": [
@@ -432,7 +432,7 @@
    "1 day = 24 hours.",
    "Pick sleep 10 and school 6. That is 16 hours.",
    "24 − 16 = 8.",
-   "So 10 + 6 + 8 = 24 hours."
+   "So 10 + 6 + 8 = 24 hours. Now find another way."
   ],
   "why": "A whole day has 24 hours, day and night.",
   "say": [

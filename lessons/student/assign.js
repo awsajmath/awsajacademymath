@@ -48,7 +48,7 @@
     const c = box.querySelector('.asg-c');
     c.innerHTML = (nf ? '<div class="asg-nf"></div>' : test ? `<div class="asg-s">${n(1)}<b>What students get</b></div><div class="asg-all"><b>The whole assessment</b><small>${plural(set.items.length, set.items[0].whole ? 'page' : 'question')}. No answers, no Show me.</small></div>`
       : `<div class="asg-s">${n(1)}<b>Choose the parts</b><span class="asg-k" role="status"></span></div><div class="asg-g">${parts.map(p => `<label><input type="checkbox" value="${p[0]}"${ticked.includes(p[0]) ? ' checked' : ''}><i aria-hidden="true"></i><span><b>${p[1]}</b><small>${p[2]}</small></span></label>`).join('')}</div>`) +
-      `<div class="asg-s">${n(nf ? 4 : 2)}<b>Choose where</b></div><div class="asg-g"><button type="button" class="asg-go see" data-go="seesaw"><b>Seesaw</b><small>Saves one PDF, then opens Seesaw</small></button><a class="asg-go goo" data-go="google" target="_blank" rel="noreferrer"><b>Google Classroom</b><small>${G ? 'The student page: students write on it' : 'Opens a new post with the link in it'}</small></a>${G ? '<button type="button" class="asg-go frm" data-go="form"><b>Google Form</b><small>A quiz that marks itself, saved in your Google Drive</small></button>' : ''}</div>` +
+      `<div class="asg-s">${n(nf ? 4 : 2)}<b>Choose where</b></div><div class="asg-g"><button type="button" class="asg-go see" data-go="seesaw"><b>Seesaw</b><small>Saves one PDF, then opens Seesaw</small></button><a class="asg-go goo" data-go="google" target="_blank" rel="noreferrer"><b>Google Classroom</b><small>${G ? 'The student page: students write on it' : 'Opens a new post with the link in it'}</small></a>${G ? '<button type="button" class="asg-go frm" data-go="form"><b>Google Form</b><small>A quiz in your Drive. Students see ✓ or ✗</small></button><button type="button" class="asg-go scr" data-go="scores"><b>Get scores</b><small>Reads the Form and marks it like the paper</small></button>' : ''}</div>` +
       `<div class="asg-l"><a data-go="page" target="_blank" rel="noreferrer">See the student page</a><button type="button" data-go="copy">Copy the student link</button><button type="button" data-go="pdf">Get the PDF</button>${nf ? '<button type="button" data-go="key">Get the answer key</button>' : ''}</div><div class="asg-m" role="status"></div>`;
     const msg = c.querySelector('.asg-m'), want = () => [...c.querySelectorAll('input:checked')].map(i => i.value);
     const req = () => (nf ? NF && NF.req() : test ? { t: test } : { l: slug, p: want() });
@@ -78,17 +78,49 @@
       const bs = [...c.querySelectorAll('button')].filter(b => !b.disabled); bs.forEach(b => { b.disabled = true; }); let h;
       try {
         const f = await G.make(test, title, t => { if (my === job) msg.innerHTML = `<p>${esc(t)}</p>`; }), p = f.paper, last = p.length > 1 ? p.slice(0, -1).join(', ') + ' and ' + p[p.length - 1] : p[0];
-        h = `<p><b>Your Form is ready.</b> It is in your Google Drive.</p>` + (p.length ? `<p>${p.length > 1 ? 'Questions' : 'Question'} ${last} ${p.length > 1 ? 'stay' : 'stays'} on paper, because students draw or explain.</p>` : '') +
-          // the teacher ticks the students in Google Classroom: no names on our site (Tim, 24 Dec). Grades come back only from a Form added from Drive, not from a link
-          `<div class="asg-s asg-s3">${n(3)}<b>Give it to students</b></div><div class="asg-g asg-two"><div><a class="asg-go goo" href="${esc('https://classroom.google.com/share?' + new URLSearchParams({ url: f.view, title, itemtype: 'assignment', body: 'Open the Form. Answer every question, then press Submit.' }))}" target="_blank" rel="noreferrer"><b>Fast</b><small>Scores stay in the Form</small></a><ol><li>Choose your class.</li><li>Press <b>All students</b> and check who gets it.</li><li>Press <b>Assign</b>.</li></ol></div>` +
-          `<div><a class="asg-go see" href="https://classroom.google.com/" target="_blank" rel="noreferrer"><b>With grades</b><small>Grades can go to Classroom</small></a><ol><li>Open your class. Press <b>Create</b>, then <b>Assignment</b>.</li><li>Press <b>Drive</b> and choose this Form. Add nothing else.</li><li>Press <b>All students</b> and check who gets it.</li><li>Turn on <b>Grade importing</b>, then <b>Assign</b>.</li></ol></div></div>` +
+        h = `<p><b>Your Form is ready.</b> It is in your Google Drive.</p>` + (p.length ? `<p>${p.length > 1 ? 'Questions' : 'Question'} ${last} ${p.length > 1 ? 'stay' : 'stays'} on paper, because students draw, measure or explain.</p>` : '') +
+          // the teacher ticks the students in Google Classroom: no names on our site (Tim, 24 Dec). The Form has no points: the scores come from Get scores (27 Dec)
+          `<div class="asg-s asg-s3">${n(3)}<b>Give it to students</b></div><div class="asg-g asg-two"><div><a class="asg-go goo" href="${esc('https://classroom.google.com/share?' + new URLSearchParams({ url: f.view, title, itemtype: 'assignment', body: 'Open the Form. Answer every question, then press Submit.' }))}" target="_blank" rel="noreferrer"><b>Google Classroom</b><small>Opens a new post with the Form in it</small></a><ol><li>Choose your class.</li><li>Press <b>All students</b> and check who gets it.</li><li>Press <b>Assign</b>.</li></ol></div>` +
+          `<div><b class="asg-after">After students press Submit</b><ol><li>Open this Assign window again.</li><li>Press <b>Get scores</b>.</li><li>You see each student’s level for every standard. The Form shows only ✓ and ✗, no points.</li></ol></div></div>` +
           `<div class="asg-l"><a href="${esc(f.edit)}" target="_blank" rel="noreferrer">Open the Form</a><a href="${esc(f.view)}" target="_blank" rel="noreferrer">See it as a student</a></div>`;
       } catch (e) { console.error(e); h = `<p class="bad">${esc(G.why(e))}</p>`; }
       if (my !== job) return; bs.forEach(b => { b.disabled = false; }); msg.innerHTML = h; msg.scrollIntoView({ block: 'nearest' }); const o = msg.querySelector('a'); if (o) o.focus();
     }
+    // the scores of a Form, on this page only: nothing about a student is kept or sent
+    async function getScores(id) {
+      const bs = [...c.querySelectorAll('button')].filter(b => !b.disabled); bs.forEach(b => { b.disabled = true; }); let h, R = null; const say = t => { if (my === job) msg.innerHTML = `<p>${esc(t)}</p>`; };
+      const day = d => (d ? new Date(d).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '');
+      try {
+        let L = null; if (!id) { L = await G.list(test, title, say); const mine = L.filter(f => f.mine); if (mine.length) L = mine; if (mine.length === 1) id = mine[0].id; if (!mine.length) L.none = 1; }
+        if (id) { R = await G.scores(test, id, say); h = R.students.length ? '' : `<p><b>No answers yet.</b> Students press Submit in the Form. Then press Get scores again.</p>`; }
+        else if (!L.length) h = '<p><b>There is no Google Form yet.</b> Press Google Form to make one. This finds only the Forms that this site made, in the Google account you chose.</p>';
+        else h = (L.none ? '<p><b>We cannot find a Form with the name of this paper.</b> Is it one of these?</p>' : '<p><b>Which Form?</b></p>') + `<div class="asg-fl">${L.slice(0, 30).map(f => `<button type="button" data-form="${esc(f.id)}"><b>${esc(f.name)}</b><small>Made ${esc(day(f.made))}</small></button>`).join('')}</div>`;
+      } catch (e) { console.error(e); h = `<p class="bad">${esc(G.why(e, true))}</p>`; }
+      if (my !== job) return; bs.forEach(b => { b.disabled = false; });
+      if (!R || !R.students.length) { msg.innerHTML = h; msg.scrollIntoView({ block: 'nearest' }); const o = msg.querySelector('button'); if (o) o.focus(); return; }
+      const S = window.AwsajScores, wide = box.querySelector('.asg-b'), notes = S.notes(R); let view = 'standard';
+      const show = () => { msg.querySelector('.asg-tb').innerHTML = S.table(R, view); msg.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === view)); };
+      wide.classList.add('wide'); c.classList.add('scores');
+      msg.innerHTML = `<div class="asg-s"><b>Scores, marked like the paper</b><span class="asg-k">${plural(R.students.length, 'student')} · ${plural(R.total, 'question')}</span></div><p class="asg-ru">${esc(S.RULE)}</p>${notes.map(x => `<p class="asg-no">${x}</p>`).join('')}` +
+        `<div class="asg-cs"><button type="button" class="asg-ch" data-view="standard">By standard</button><button type="button" class="asg-ch" data-view="question">By question</button><button type="button" class="asg-ch pr" data-print>Print</button><button type="button" class="asg-ch" data-back>Back</button></div><div class="asg-tb" tabindex="0" role="region" aria-label="Scores"></div><p class="asg-ru">This table is not saved. Print it, or press Get scores again.</p>`;
+      show(); c.scrollTop = 0; msg.querySelector('[data-view]').focus();
+      msg.onclick = e => {
+        const b = e.target.closest('button'); if (!b) return;
+        if (b.dataset.view) { view = b.dataset.view; show(); }
+        if ('back' in b.dataset) { wide.classList.remove('wide'); c.classList.remove('scores'); msg.onclick = null; msg.innerHTML = ''; c.querySelector('[data-go=scores]').focus(); }
+        if ('print' in b.dataset) printScores(`<h1>${esc(R.name || title)}</h1><p>${esc(S.RULE)}</p>${notes.map(x => `<p>${x}</p>`).join('')}${S.table(R, view)}`);
+      };
+    }
+    function printScores(html) {   // in a frame of its own, so that only the table is on the paper
+      const f = document.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.style.cssText = 'position:fixed;left:-3000px;width:1100px;height:700px;border:0';
+      f.onload = () => { const w = f.contentWindow; w.onafterprint = () => f.remove(); w.focus(); w.print(); };
+      f.srcdoc = `<!doctype html><html lang="en"><meta charset="utf-8"><title>Scores</title><link rel="stylesheet" href="${esc(HERE)}assign.css"><style>@page{size:A4 landscape;margin:10mm}body{margin:0;font:400 11pt/1.35 Archivo,Arial,sans-serif;color:#1A1614;-webkit-print-color-adjust:exact;print-color-adjust:exact}h1{font-size:16pt;margin:0 0 2mm}p{margin:0 0 2mm}</style><body class="asg-pr">${html}</body></html>`; document.body.append(f);
+    }
     c.onclick = async e => {
+      const pick = e.target.closest('[data-form]'); if (pick) { getScores(pick.dataset.form); return; }
       const b = e.target.closest('[data-go]'), g = b && b.dataset.go; if (!g) return;
       if (g === 'form') makeForm();
+      if (g === 'scores') getScores('');
       if (/^(seesaw|pdf|key)$/.test(g)) makePdf(g === 'seesaw', g === 'key');
       if (g === 'copy') { const l = P.link(req()); try { await navigator.clipboard.writeText(l); msg.innerHTML = '<p><b>Link copied.</b></p>'; } catch (er) { msg.innerHTML = `<p>Copy this link:</p><input class="asg-u" readonly value="${esc(l)}">`; msg.querySelector('input').select(); } }
     };

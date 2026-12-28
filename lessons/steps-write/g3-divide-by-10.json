@@ -259,7 +259,7 @@
    "Put 0 in the ones: 690.",
    "690 is 69 tens. 690 ÷ 10 = 69.",
    "69 ÷ 3 = 23.",
-   "So 690 ÷ 10 = 69 and 69 ÷ 3 = 23."
+   "So 690 ÷ 10 = 69 and 69 ÷ 3 = 23. Now find another way."
   ],
   "why": "A number with 0 ones is a number of tens.",
   "say": [
@@ -278,7 +278,7 @@
    "3 notes make 300 dh. 40 dh is 4 coins.",
    "Exchange 1 note for 10 coins.",
    "Now there are 2 notes and 14 coins.",
-   "So 2 notes and 14 coins make QR 3 and 40 dh."
+   "So 2 notes and 14 coins make QR 3 and 40 dh. Now find another way."
   ],
   "why": "100 ÷ 10 = 10, so QR 1 is 10 coins.",
   "say": [

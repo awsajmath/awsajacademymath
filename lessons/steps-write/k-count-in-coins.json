@@ -30,6 +30,7 @@
   "answer": "After 15 comes 20."
  },
  "ido-0": {
+  "asks": {"n": 4, "1": "How much money do the top coins make?"},
   "goal": "We find: the total of each row.",
   "steps": [
    "Read the top coins: 5 dh. Count in 5s.",
@@ -169,6 +170,7 @@
   "answer": "The total is 20 dirhams."
  },
  "exit-0": {
+  "asks": {"n": 3, "1": "How do we count the bottom coins?"},
   "goal": "We find: the total of each row.",
   "steps": [
    "The top coins say 5. Count in 5s: 5, 10, 15, 20, 25.",
@@ -406,7 +408,7 @@
    "Pick the 5 dh coin.",
    "Count in 5s: 5, 10.",
    "That is 2 coins.",
-   "So 2 coins of 5 dh make 10 dirhams."
+   "So 2 coins of 5 dh make 10 dirhams. Now find another way."
   ],
   "why": "Bigger coins need fewer coins to make 10 dirhams.",
   "say": [
@@ -420,7 +422,7 @@
  },
  "youdo-7": {
   "asks": {"n": 3, "1": "Count 4 coins in 5s. How many?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many dirhams the coins make.",
   "steps": [
    "Pick 5 dh. Draw 4 coins.",
    "Count in 5s: 5, 10, 15, 20.",

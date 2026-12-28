@@ -339,7 +339,7 @@
    "The box holds about 48 cubes.",
    "Pick 6 cubes in 1 layer.",
    "6 × 8 = 48.",
-   "So the box can have 8 layers of 6 cubes."
+   "So the box can have 8 layers of 6 cubes. Now find another way."
   ],
   "why": "Cubes in 1 layer × number of layers gives the volume.",
   "say": [
@@ -505,7 +505,7 @@
    "1 layer is about 8 cubes.",
    "5 layers is 40 cubes. I need more.",
    "6 × 8 = 48, and 48 is between 40 and 70.",
-   "So 6 layers works."
+   "So 6 layers works. Now find another way."
   ],
   "why": "Each layer adds about 8 cm³.",
   "say": [

@@ -1,5 +1,6 @@
 {
  "warm-2": {
+  "asks": {"n": 5, "2": "What is 10 more than 30?"},
   "goal": "We find: 10, 20, 30, ? Is it 31 or 40?",
   "steps": [
    "Each number is 10 more.",
@@ -532,7 +533,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "How many more coins make 5 coins?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many coins of each kind to draw.",
   "steps": [
    "Pick 10 dh and 5 dh.",
    "Draw 3 coins of 10 dh.",

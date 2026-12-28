@@ -508,7 +508,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 73 − 28 with your number cards.', choices=[44, 45, 46], answer=45, correct_when='Shows 45 (the number cards): 45', tool={'k': 'numberline', 'from': 40, 'to': 80, 'step': 10, 'labels': 'all', 'open': True, 'jumps': [[73, 43, '−30'], [43, 45, '+2']]}),
     ],
     "prereq": [
-        dict(mode='hold_up', card='word', prompt='Show the card:  or 5 + 4?', choices=['', '5 + 4'], answer='', correct_when='Shows : 5 groups of 4', tool={'k': 'array', 'rows': 5, 'cols': 4}),
+        dict(mode='hold_up', card='word', prompt='Show the card: 5 groups of 4 or 5 + 4?', choices=['5 groups of 4', '5 + 4'], answer='5 groups of 4', correct_when='Shows 5 groups of 4', tool={'k': 'array', 'rows': 5, 'cols': 4}),
         dict(mode='hold_up', card='word', prompt='Show the card: 2 × 5 or 2 × 4?', choices=['2 × 5', '2 × 4'], answer='2 × 5', correct_when='Shows 2 × 5: 2 × 5', tool={'k': 'array', 'rows': 2, 'cols': 5, 'showTotal': True}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 4 × 5 with your number cards.', choices=[10, 20, 30], answer=20, correct_when='Shows 20 (the number cards): 20', tool={'k': 'array', 'rows': 4, 'cols': 5, 'showTotal': True}),
     ],

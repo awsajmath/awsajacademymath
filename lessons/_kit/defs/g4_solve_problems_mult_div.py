@@ -77,7 +77,7 @@ L = dict(
              work=S("6 × 3 = n,  n = □", "n × 24 = □"),
              a="6 × 3 = 18, 18 × 24 = 432 bottles",
              notes="ASK: 'What must we find first?' The bottles in one box: 6 × 3 = 18. 'Then?' 18 × 24 = 432. Partners say: 'First I ___, then I ___.'"),
-        dict(prompt="Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?",
+        dict(prompt="Mona buys 13 packs of 5 crayons. Mona puts 8 crayons in each pot. How many pots does Mona need?",
              svg=bar_model(["5", "5", "5", "…", "5"], "?", "13 packs"),
              work=S("13 × 5 = n,  n = □", "n ÷ 8 = □", "□ pots"),
              a="13 × 5 = 65, 65 ÷ 8 = 8 r 1, so 9 pots",
@@ -446,7 +446,7 @@ _sb(L, {
         [{"k": "barmodel", "mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}, {"k": "barbuilder", "story": "Pencils are packed in boxes of 6. There are 735 pencils. How many full boxes? How many pencils are left over?", "target": {"mode": "group", "total": 735, "each": 6, "groups": "?", "unit": "pencils", "answer": "122 r 3"}}, {"k": "column", "op": "÷", "a": 735, "b": 6}],
         [{"k": "barmodel", "mode": "group", "total": 150, "each": 8, "groups": "?", "unit": "people", "answer": 19}, {"k": "barbuilder", "story": "150 people come to a party. Each table seats 8 people. How many tables are needed?", "target": {"mode": "group", "total": 150, "each": 8, "groups": "?", "unit": "people", "answer": 19}}, {"k": "column", "op": "÷", "a": 150, "b": 8}],
         [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 6, "total": "?", "unit": "bottles", "answer": 18}, {"k": "barbuilder", "story": "A pack has 6 bottles. A box holds 3 packs. A shop orders 24 boxes. How many bottles?", "target": {"mode": "equal", "groups": 3, "each": 6, "total": "?", "unit": "bottles", "answer": 18}}, {"k": "column", "op": "x", "a": 18, "b": 24}],
-        [{"k": "barmodel", "mode": "equal", "groups": 13, "each": 5, "total": "?", "unit": "crayons", "answer": 65}, {"k": "barbuilder", "story": "Mrs Rose buys 13 packs of 5 crayons. Mrs Rose puts 8 crayons in each pot. How many pots does Mrs Rose need?", "target": {"mode": "equal", "groups": 13, "each": 5, "total": "?", "unit": "crayons", "answer": 65}}, {"k": "column", "op": "÷", "a": 65, "b": 8}],
+        [{"k": "barmodel", "mode": "equal", "groups": 13, "each": 5, "total": "?", "unit": "crayons", "answer": 65}, {"k": "barbuilder", "story": "Mona buys 13 packs of 5 crayons. Mona puts 8 crayons in each pot. How many pots does Mona need?", "target": {"mode": "equal", "groups": 13, "each": 5, "total": "?", "unit": "crayons", "answer": 65}}, {"k": "column", "op": "÷", "a": 65, "b": 8}],
     ],
     "youdo": [
         [{"k": "barmodel", "mode": "equal", "groups": 7, "each": 24, "total": "?", "unit": "eggs", "answer": 168}, {"k": "barbuilder", "story": "7 boxes of 24 eggs. How many eggs?", "target": {"mode": "equal", "groups": 7, "each": 24, "total": "?", "unit": "eggs", "answer": 168}}, {"k": "column", "op": "x", "a": 24, "b": 7}],

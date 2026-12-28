@@ -1,4 +1,4 @@
-"""Grade 1 · Tell time to the hour (support block).
+"""Grade 1 · Tell time to the next hour (support block).
 Sources: WRM Y2 Summer Block 2 (Time) Step 4 "Tell the time to the hour" teaching slides, worksheet, answers and its
 Guide D teaching guide (Curriculum Hub). In WRM this step is the "to" times: after half past we count the minutes
 left TO the next hour (25, 20, quarter, 10, 5 to). The right side of the clock is "past", the left side is "to"; the
@@ -26,7 +26,7 @@ L = dict(
     id="G1_Tell_time_to_the_hour", warm_h=30, check_h=46,
     tools=["clock", "numberline", "hundred"],
     grade="Grade 1",
-    title="Tell time to the hour",
+    title="Tell time to the next hour",
     ican="I can tell the time when it is minutes to the next hour.",
     ccss="1.MD.B.3, 2.MD.C.7 (readiness)",
     wrm="WRM Year 2 · Summer Block 2 · Step 4",

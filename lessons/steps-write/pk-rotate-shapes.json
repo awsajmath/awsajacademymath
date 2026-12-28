@@ -284,7 +284,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "What does the picture look like now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a picture to draw with a turned square.",
   "steps": [
    "Draw a square on its corner.",
    "Draw a line below it for a string.",
@@ -433,7 +433,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "1": "Where else can the point go?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 different ways to draw the turned triangle.",
   "steps": [
    "Turn the triangle so its point is down. Draw it.",
    "Turn it again so its point is at the side.",

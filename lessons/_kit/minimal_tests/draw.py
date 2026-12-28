@@ -4,7 +4,7 @@ import math, re
 from fractions import Fraction as Fr
 
 
-class S: key = 0; v = 0; log = []          # key page? version (0 = A, 1 = B); the equations to check
+class S: key = 0; v = 0; log = []; form = 0; hit = ()          # key page? version (0 = A, 1 = B); the equations to check; for a Google Form (forms.py)? the shapes to choose
 
 
 RED, BL, INK, SOFT = '#C81E1E', '#1f4e8c', '#222', '#E3EEFB'
@@ -167,6 +167,7 @@ def coord(k=10, pts=(), ap=(), s=6.2, join=0, lx='x', ly='y'):          # first 
         if join: b += ''.join(ln(X(p[0]), Y(p[1]), X(q[0]), Y(q[1]), RED, .5) for p, q in zip(ap, ap[1:]))
     return svg(W + 13, W + 11, b)
 def shapes(items, w=80, per=4, hit=(), g=20, names=1):          # a row of shapes; items = [(name, points or 'circle')]; hit = the ones the key circles
+    if S.form: names = any(z[0] for z in items); S.hit = hit          # on a Form nobody can circle: each shape has its letter
     s = ''; h = 8 if names else 3
     for i, (nm, ps) in enumerate(items):
         x, y = i % per * g, i // per * (g + h)

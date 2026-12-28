@@ -417,7 +417,7 @@
    "2 and 3 make 5.",
    "5 is the whole.",
    "Write the whole first.",
-   "So 5 = 2 + 3."
+   "So 5 = 2 + 3. Now find another way."
   ],
   "why": "The whole is equal to its 2 parts together.",
   "say": [
@@ -489,7 +489,7 @@
   "pic": {"fp": "1fko4yd", "make": [["Put 4 red and 4 yellow counters in 2 rows.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]]}], ["Count on from 4. How many is the whole?", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"lab": "?", "per": 11}]]}], ["Turn it around. Is it still 4 and 4?", {"k": "gk", "p": [["cu", [[4, "y"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]}]], "see": [["Point to 4 red. Point to 4 yellow.", {"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]]}], ["The parts are 4 and 4. Find the whole.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 150}, {"k": "gk", "p": [["pw", "?", ["4", "4"]]]}]], ["Switch the parts: 4 and 4 again.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 130}, {"k": "gk", "p": [["row", ["pw", "?", ["4", "4"]], ["pw", "?", ["4", "4"]], {"gap": 40}]]}]], ["So write the whole in both facts.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 = [?]"], ["eq", "[?] = 4 + 4"]]}]]]}
  },
  "youdo-5": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 parts of 9 and 2 addition facts.",
   "steps": [
    "Pick 5 for one part.",
    "5 and 4 make 9.",

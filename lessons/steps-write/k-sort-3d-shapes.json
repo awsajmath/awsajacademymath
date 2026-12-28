@@ -10711,7 +10711,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "What kind of surface does B have?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We decide: which 3 shapes go together and which is odd.",
   "steps": [
    "A, D and F have only flat faces.",
    "Circle A, D and F.",

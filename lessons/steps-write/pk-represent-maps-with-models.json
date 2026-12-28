@@ -425,7 +425,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Where does the tree go here?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the same place for a tree on map and model.",
   "steps": [
    "Draw a tree next to the house on the map.",
    "Find the house on the model.",

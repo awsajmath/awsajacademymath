@@ -265,7 +265,7 @@
    "Pick the second money: QR 3 and 30 dh.",
    "Add the riyals: 3 + 2 = 5.",
    "Add the dirhams: 30 + 50 = 80.",
-   "So the first money is QR 5 and 80 dh."
+   "So the first money is QR 5 and 80 dh. Now find another way."
   ],
   "why": "The answer and the second money make the first money.",
   "say": [
@@ -472,7 +472,7 @@
    "Pick QR 3 and 65 dh.",
    "Count on 35 dh to QR 4.",
    "Count on QR 1 to QR 5.",
-   "So QR 1 and 35 dh are left."
+   "So QR 1 and 35 dh are left. Now find another way."
   ],
   "why": "100 dirhams make 1 riyal.",
   "say": [

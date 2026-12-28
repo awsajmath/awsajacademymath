@@ -221,11 +221,30 @@
   const oneMany = (D, p) => { const own = D.at.blocks.map(b => b.html); return ONES.test(p.blocks.map((h, i) => bare(h == null ? own[i] : h)).join(' ; ')) && !ONES.test(own.map(bare).join(' ; ')); };
   const ONE1 = /(?<![\d.,/] ?)\b1 (part|counter|dot|cube|ten|one|hundred|group|row|jump|hour|minute|half|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|hundredth|thousandth)s\b/g;      // the Guide too: 1 part, not 1 parts
   const tidy = o => typeof o === 'string' ? o.replace(ONE1, '1 $1') : Array.isArray(o) ? o.map(tidy) : o && Object.getPrototypeOf(o) === Object.prototype ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, tidy(v)])) : o;
+  // a lesson whose name gives a limit ("Number line to 100", "Compare numbers to 20"): Same and Easier stay inside it (Harder may go past it)
+  const TOP = /(?:^|-)(?:to|within)-(\d+)(?=-|$)(?!-(?:minutes|decimal|parts))/, NO_TOP = /time|round|decimal|fraction|shapes|angle|roman|exponent|up-to/;
+  const numsIn = h => (String(h == null ? '' : h).replace(/<(?:style|defs)[\s\S]*?<\/(?:style|defs)>/g, ' ').replace(/<span class="jbox[^>]*data-an="([^"]*)"[\s\S]*?<\/span><\/span>(?:<span class="jp[^>]*><\/span>)*<\/span>/g, ' $1 ').replace(/<[^>]*? data-an="([^"]*)"[^>]*>/g, ' $1 ').replace(/<[^>]*>/g, ' ').match(/\d[\d,]*/g) || []).map(x => +x.replace(/,/g, ''));
+  function topOf(D) {
+    if (D.nnTop !== undefined) return D.nnTop; const at = D.at || {}, sl = at.slug || '', m = NO_TOP.test(sl) ? null : TOP.exec(sl);
+    return (D.nnTop = m && D.K ? Math.max(+m[1], ...at.blocks.flatMap(b => numsIn(b.html)), ...numsIn(at.ans)) : 0);
+  }
+  const past = (D, p) => { const own = D.at.blocks, top = topOf(D); return p.blocks.some((h, i) => numsIn(h == null ? own[i].html : h).some(n => n > top)) || p.answers.some(a => numsIn(a).some(n => n > top)); };
   function make(D, lv, seen) {
-    seen = seen || new Set(); let best = null;
+    seen = seen || new Set(); if (lv > D.lv || !topOf(D)) return makeAny(D, lv, seen);
+    // the kit's levels go up in tens, hundreds, thousands: when this level has nothing inside the limit, the one under it has
+    for (let k = lv; k >= D.lo; k--) { const p = makeAny(D, k, seen, q => past(D, q)); if (p) { p.lv = lv; return p; } if (lv < D.lv) return null; }
+    const up = D.K && lv < D.hi ? makeAny(D, lv + 1, seen, q => past(D, q)) : null; if (up) { up.lv = lv; return up; }
+    return makeAny(D, lv, seen);
+  }
+  // a desk of 17 cm is no desk: things from a story keep a true size
+  const SIZE = { desk: 50, table: 40, bench: 50, bed: 90, sofa: 90, door: 60 }, THING = /\b(desk|table|bench|bed|sofa|door)\b[^.?!]{0,24}?\b(\d+) (?:cm|centimeters)\b/gi;
+  const tooSmall = (D, p) => { const own = D.at.blocks, t = f => own.map((b, i) => bare(f(b, i))).join(' ; '), bad = s => [...s.matchAll(THING)].some(m => +m[2] < SIZE[m[1].toLowerCase()]); return bad(t((b, i) => p.blocks[i] == null ? b.html : p.blocks[i])) && !bad(t(b => b.html)); };
+  function makeAny(D, lv, seen, out) {
+    let best = null;
     for (let t = 0; t < 120; t++) {
       const p = D.K ? D.K.make(D, lv) : D.kind === 'plain' ? makePlain(D, lv) : makeLink(D, lv); if (!p) continue; if (D.K) { p.kit = true; p.lv = lv; p.harder0 = D.harder; }
       if (D.K ? mistakeIsRight(p) : p.rows.some(r => r.v && r.v.slice().sort((x, y) => x - y).join() === '2,2,4')) continue;      // 2 × 2 = 2 + 2: the common mistake would be the right answer
+      if (out && out(p) || D.K && tooSmall(D, p)) continue;
       if (D.K && oneMany(D, p)) continue; if (D.K) { p.talk = tidy(p.talk); if (p.plain) p.plain = tidy(p.plain); }
       if (D.K && FIN && !FIN.finish(D, p)) continue;
       if (!seen.has(p.key)) return p; best = best || p;

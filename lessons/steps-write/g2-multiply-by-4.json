@@ -446,7 +446,7 @@
    "Pick 6.",
    "Double 6 is 12.",
    "Double 12 is 24. 24 is between 20 and 40.",
-   "So 6 → 12 → 24, and 6 × 4 = 24."
+   "So 6 → 12 → 24, and 6 × 4 = 24. Now find another way."
   ],
   "why": "Double and double again is the same as × 4.",
   "say": [

@@ -373,7 +373,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "2": "Where can the apples go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where to draw the bananas and the apples.",
   "steps": [
    "Draw bananas on the top shelf.",
    "Look at the shelves below it.",
@@ -391,7 +391,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "Where does the car go?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 things to draw with a car between them.",
   "steps": [
    "Draw a tree on one side.",
    "Draw a school on the other side.",

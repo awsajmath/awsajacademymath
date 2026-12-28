@@ -543,22 +543,22 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Find the missing angle in the triangle.",
-       "form_prompt": "Find the missing angle in the triangle.",
-       "help": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
-       "kind": "measure",
-       "choices": [],
-       "answer": "60°",
-       "accept": [
-        "60",
-        "60°",
-        "60 °",
-        "60 degrees",
-        "sixty",
-        "sixty degrees"
+       "prompt": "What do all rhombuses have?",
+       "form_prompt": "What do all rhombuses have?",
+       "help": "Look at the rhombus. What do all rhombuses have: 4 equal sides or 4 right angles?",
+       "kind": "choice",
+       "choices": [
+        "4 equal sides",
+        "4 right angles"
        ],
-       "read_aloud": "A triangle has angles of 48 degrees and 72 degrees. How many degrees is the missing angle?",
-       "picture": "The lesson picture with new numbers: triangle_angles(48, 72): a pale orange triangle with angles labeled 48° and 72° and a red ? at the third",
+       "answer": "4 equal sides",
+       "accept": [
+        "4 equal sides",
+        "equal sides",
+        "four equal sides"
+       ],
+       "read_aloud": "Look at the rhombus. What do all rhombuses have: 4 equal sides or 4 right angles?",
+       "picture": "The lesson picture without marks: quad('rhombus', marks=[]): one light blue rhombus, no marks and no letter",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G5-A2.png",
        "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
       },
@@ -1110,23 +1110,22 @@
         "5.G.B.3",
         "5.G.B.4"
        ],
-       "prompt": "Find the missing angle in the triangle.",
-       "form_prompt": "Find the missing angle in the triangle.",
-       "help": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
-       "kind": "measure",
-       "choices": [],
-       "answer": "65°",
-       "accept": [
-        "65",
-        "65°",
-        "65 °",
-        "65 degrees",
-        "sixty-five",
-        "sixty-five degrees",
-        "sixty five"
+       "prompt": "What do all rectangles have?",
+       "form_prompt": "What do all rectangles have?",
+       "help": "Look at the rectangle. What do all rectangles have: 4 equal sides or 4 right angles?",
+       "kind": "choice",
+       "choices": [
+        "4 equal sides",
+        "4 right angles"
        ],
-       "read_aloud": "A triangle has angles of 35 degrees and 80 degrees. How many degrees is the missing angle?",
-       "picture": "The lesson picture with new numbers: triangle_angles(35, 80): a pale orange triangle with angles labeled 35° and 80° and a red ? at the third",
+       "answer": "4 right angles",
+       "accept": [
+        "4 right angles",
+        "right angles",
+        "four right angles"
+       ],
+       "read_aloud": "Look at the rectangle. What do all rectangles have: 4 equal sides or 4 right angles?",
+       "picture": "The lesson picture without marks: quad('rectangle', marks=[]): one light blue rectangle, no marks and no letter",
        "image": "/lessons/tests/strand-geometry/paper/GEO-G5-B2.png",
        "source_lesson": "g5-classify-two-dimensional-figures-in-a-hierarchy"
       },

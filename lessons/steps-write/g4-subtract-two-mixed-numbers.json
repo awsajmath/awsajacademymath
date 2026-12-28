@@ -408,7 +408,7 @@
    "Break a whole: 5 1/6 is 4 and 7 sixths.",
    "4 − 2 = 2 wholes.",
    "7 sixths − 3 sixths = 4 sixths.",
-   "So 5 1/6 − 2 3/6 = 2 4/6."
+   "So 5 1/6 − 2 3/6 = 2 4/6. Now find another way."
   ],
   "why": "1 whole is 6 sixths.",
   "say": [
@@ -425,7 +425,7 @@
    "3 fourths = 6 eighths.",
    "Pick 4 and 1 eighth. 6 − 4 = 2.",
    "6 eighths − 1 eighth = 5 eighths.",
-   "So the answer is 2 and 5 eighths."
+   "So the answer is 2 and 5 eighths. Now find another way."
   ],
   "why": "We subtract the wholes and the fractions.",
   "say": [

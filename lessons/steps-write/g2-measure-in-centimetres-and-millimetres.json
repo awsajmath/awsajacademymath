@@ -277,6 +277,7 @@
   "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 6, 0, {"e": 1}]], ["eq", "{r:46} + [4] = 50", 38]]}, {"k": "gk", "p": [["pw", "7", ["4", "3"]]]}, {"k": "gk", "p": [["nl", 45, 54, 1, {"j": [[46, 50, "+4", 1]], "m": {"46": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 45, 54, 1, {"j": [[46, 50, "+4", 0], [50, 53, "+3", 1]], "m": {"46": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 45, 54, 1, {"j": [[46, 50, "+4", 0], [50, 53, "+3", 1]], "m": {"46": "r", "50": "k", "53": "b"}}], ["eq", "{r:46} + {b:7} = [53]", 40]]}]
  },
  "exit-1": {
+  "asks": {"n": 4, "1": "How many millimeters are in 8 cm?"},
   "goal": "We decide: is 85 mm the same as 8 cm and 5 mm?",
   "steps": [
    "1 cm = 10 mm.",
@@ -411,6 +412,7 @@
   }
  },
  "youdo-6": {
+  "asks": {"n": 4, "1": "How many centimeters is it from 1 to 6?"},
   "goal": "We find: the mistake.",
   "steps": [
    "Look at the left end. It starts at 1 cm, not at 0.",
@@ -429,7 +431,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What is wrong?", [{"k": "own"}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}]]], "write": [[{"k": "own", "marks": [["ring", 108.3, 122.5, 46.2, 35.5]]}, {"k": "eq", "rows": ["It is ? cm and ? mm long."]}], [{"k": "own", "marks": [["t", 165.1, 33.7, "1", "k", 30], ["t", 232.6, 33.7, "2", "k", 30], ["t", 300, 33.7, "3", "k", 30], ["t", 367.5, 33.7, "4", "k", 30], ["t", 433.2, 33.7, "5", "k", 30]]}, {"k": "eq", "rows": ["It is 5 cm and ? mm long."]}], [{"k": "own", "marks": [["ring", 459.8, 65.7, 42.6, 46.2]]}, {"k": "eq", "rows": ["It is 5 cm and 4 mm long."]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["It is 5 cm and 4 mm long."]}]]}
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 lines to draw, with B 5 mm longer.",
   "steps": [
    "Pick line A: 4 cm and 2 mm.",
    "Add 5 mm: 2 + 5 = 7 mm.",
@@ -485,7 +487,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How can we make it a little longer than 6 cm?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: the length of a line between 6 cm and 7 cm.",
   "steps": [
    "Start the line at 0.",
    "Draw past 6 cm.",

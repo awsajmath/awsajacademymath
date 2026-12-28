@@ -110,7 +110,7 @@ h3{font-size:19px;margin:16px 0 4px}
       <div class="how">Checked items go into the kit PDF. <b>Untick what you already have.</b></div>
       <table><thead><tr><th></th><th>Item</th><th>How many</th><th>Copies</th></tr></thead><tbody>${rows}</tbody></table>
       ${papers ? `<h3>Lesson papers</h3><table><tbody>${papers}</tbody></table>` : ''}
-      <div class="note">Grey rows are only for the warm-up or check. Print at 100% (Actual size) so rulers and base 10 pieces are true to size.</div></div>`;
+      <div class="note">Gray rows are only for the warm-up or check. Print at 100% (Actual size) so rulers and base 10 pieces are true to size.</div></div>`;
   }
   out.innerHTML = html;
   document.getElementById('head').textContent = slugs.length > 1 ? 'Materials and kits (' + slugs.length + ' lessons)' : 'Materials list and lesson kit';

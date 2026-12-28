@@ -395,7 +395,7 @@
    "Pick 3 big boats: 3 × 8 = 24.",
    "40 − 24 = 16 people are waiting.",
    "16 ÷ 4 = 4 small boats.",
-   "So 3 big boats and 4 small boats work."
+   "So 3 big boats and 4 small boats work. Now find another way."
   ],
   "why": "2 small boats hold the same as 1 big boat.",
   "say": [
@@ -484,7 +484,7 @@
    "Pick 8 groups of 8.",
    "8 is 2 groups fewer than 10.",
    "2 groups of 8 is 16.",
-   "So 8 × 8 = 80 − 16 = 64."
+   "So 8 × 8 = 80 − 16 = 64. Now find another way."
   ],
   "why": "Each group we take away is 8.",
   "say": [

@@ -338,12 +338,12 @@
   }
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 ratios that work, and how many beads are red.",
   "steps": [
    "Try 1 : 2. There are 1 + 2 = 3 parts.",
    "Share 24 beads into 3 parts: 24 ÷ 3 = 8.",
    "1 part is red.",
-   "So 8 beads are red."
+   "So 8 beads are red. Now find another way."
   ],
   "why": "The number of parts must divide 24 with nothing left over.",
   "say": [
@@ -567,7 +567,7 @@
    "The bar has 7 parts.",
    "Blue is more than half, so blue is 4 parts or more.",
    "Choose 4 blue. 7 − 4 = 3 red.",
-   "So red : blue = 3 : 4, and blue is 4 sevenths."
+   "So red : blue = 3 : 4, and blue is 4 sevenths. Now find another way."
   ],
   "why": "The fraction counts all the parts, red and blue.",
   "say": [

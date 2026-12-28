@@ -169,6 +169,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 4, "2": "How can we sort in a new way?"},
   "goal": "We find: 2 ways to sort the buttons.",
   "steps": [
    "Row 1: I pick size. Find the big ones.",
@@ -415,7 +416,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "What size is the other button?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 buttons with the same color but different sizes.",
   "steps": [
    "Pick blue.",
    "Draw a big blue button.",
@@ -434,6 +435,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"]]}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M449 115a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["paint", "M467.02 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"], ["paint", "M488.78 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"]]}, {"k": "own", "marks": [["paint", "M75 115a82 82 0 1 0 164 0a82 82 0 1 0 -164 0z", "b"], ["paint", "M118.46 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M170.94 115a12.3 12.3 0 1 0 24.6 0a12.3 12.3 0 1 0 -24.6 0z", "y"], ["paint", "M449 115a34 34 0 1 0 68 0a34 34 0 1 0 -68 0z", "b"], ["paint", "M467.02 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"], ["paint", "M488.78 115a5.1 5.1 0 1 0 10.2 0a5.1 5.1 0 1 0 -10.2 0z", "y"]]}]}
  },
  "exit-0": {
+  "asks": {"n": 4, "2": "How can we sort in a new way?"},
   "goal": "We find: 2 ways to sort the buttons.",
   "steps": [
    "Row 1: I pick size. Find the big ones.",
@@ -458,7 +460,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "Which buttons are the same color?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: buttons that go together, and how we sorted them.",
   "steps": [
    "Look at the color.",
    "Circle the red buttons. There are 3.",

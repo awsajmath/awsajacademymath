@@ -34,6 +34,8 @@ async function strandPage(b) {
   const store = await p.evaluate(() => localStorage['awsajCatchup:v1']); ok(!/Blue|Green/.test(store), 'no names in what is saved');
   await p.goto('about:blank'); await p.goto(U + '#catch=G5'); await p.waitForSelector('.cu-c.here'); ok(await here() === D.strands[MD].G5[0], '#catch=G5 starts at Grade 5');
   await p.click('.pw-views [data-view=crit]'); await p.evaluate(() => { location.hash = '#catch=G4'; }); await p.waitForTimeout(300); ok(await here() === D.strands[MD].G4[0] && await see('.cu-c'), 'the same link on the open page works too');
+  await p.evaluate(() => { for (let i = 0; i < 90; i++) { const x = document.querySelector('.cu-c.here [data-cu-mark=p]'); if (!x) break; x.click(); } });
+  ok(/^Every lesson up to Grade 5 is passed\./.test(await p.evaluate(() => (document.querySelector('.cu-all') || {}).textContent || '')) && await p.evaluate(() => { const m = document.querySelector('[data-cu-done]').textContent.split(' of '); return m[0] === m[1]; }), 'the end of the list, in words');
   ok(!errs.length, 'strand page errors: ' + errs[0]); await c.close();
 }
 async function lesson(b, s) {

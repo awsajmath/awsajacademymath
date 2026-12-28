@@ -420,7 +420,7 @@
   "box": ["6", "1", "5"]
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 subtraction facts with 3 as a part.",
   "steps": [
    "Pick 8 for the whole.",
    "8 − 3 = 5. The other part is 5.",
@@ -474,6 +474,7 @@
   "box": ["4", "4", "4", "4", "3", "3", "1", "1"]
  },
  "exit-0": {
+  "asks": {"n": 5, "2": "How many are left when we take 2 from 7?"},
   "goal": "We find: 4 facts for 2, 5 and 7.",
   "steps": [
    "7 is the whole. 2 and 5 are the parts.",
@@ -592,7 +593,7 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: an addition and a subtraction with the whole 10.",
   "steps": [
    "Pick parts 6 and 4.",
    "6 + 4 = 10.",

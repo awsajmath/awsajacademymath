@@ -321,7 +321,7 @@
   "answer": "Choice b) 5 × 9 + 2 × 9 is the same as 7 × 9."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 multiplications and 1 division to make with cards.",
   "steps": [
    "Look for 7s facts. 3 × 7 = 21.",
    "8 × 7 = 56.",
@@ -418,7 +418,7 @@
    "Split 7 into 4 and 3.",
    "4 × 6 = 24. 3 × 6 = 18.",
    "24 + 18 = 42.",
-   "So 7 × 6 = 42."
+   "So 7 × 6 = 42. Now find another way."
   ],
   "why": "7 groups can be split in many ways.",
   "say": [

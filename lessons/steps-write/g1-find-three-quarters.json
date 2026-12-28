@@ -331,7 +331,7 @@
    "Draw 4 groups with 2 dates each: 8 dates.",
    "Sara eats 3 groups: 2 + 2 + 2 = 6.",
    "1 group is left: 2.",
-   "So all is 8, eats 6 and left 2."
+   "So all is 8, eats 6 and left 2. Now find another way."
   ],
   "why": "3 fourths and 1 fourth make the whole.",
   "say": [
@@ -445,7 +445,7 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: one fourth and three fourths of our number.",
   "steps": [
    "Pick 16. Share it into 4 equal groups.",
    "4 in each group. A fourth is 4.",

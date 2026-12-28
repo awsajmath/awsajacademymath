@@ -331,7 +331,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Which balls match?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: colors for 4 balls so only 2 match.",
   "steps": [
    "Pick red. Color 2 balls red.",
    "Color 1 ball blue.",
@@ -534,7 +534,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "1": "What matches a red ball?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 things to draw that match.",
   "steps": [
    "Draw a red ball.",
    "Draw another red ball.",

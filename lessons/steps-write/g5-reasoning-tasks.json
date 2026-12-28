@@ -19,7 +19,7 @@
   "answer": "A rhombus is always a parallelogram."
  },
  "wedo-1": {
-  "asks": {"n": 5, "2": "Think of a long rectangle. Are all its sides equal?"},
+  "asks": {"n": 4, "1": "Think of a long rectangle. Are all its sides equal?"},
   "goal": "We decide: is a rectangle always, sometimes or never a square?",
   "steps": [
    "A square is a rectangle with 4 equal sides.",
@@ -84,6 +84,7 @@
   "fill": ["4", "3", "34"]
  },
  "exit-1": {
+  "asks": {"n": 3, "2": "Which is more, 58 hundredths or 60 hundredths?"},
   "goal": "We decide: is 0.6 greater than 0.58?",
   "steps": [
    "Write 0.6 as 0.60. A 0 at the end keeps the value.",
@@ -221,6 +222,7 @@
   }
  },
  "ido-1": {
+  "asks": {"n": 3, "2": "Which is more, 25 hundredths or 30 hundredths?"},
   "boxes": [
    "25",
    "30"

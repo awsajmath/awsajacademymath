@@ -479,7 +479,7 @@
    "Start with 2 fifths.",
    "Split every fifth into 3. The parts are fifteenths.",
    "Each group gets 2 of the fifteenths.",
-   "So 2 fifths ÷ 3 = 2 fifteenths."
+   "So 2 fifths ÷ 3 = 2 fifteenths. Now find another way."
   ],
   "why": "5 × 3 = 15, so the new parts are fifteenths.",
   "say": [
@@ -528,7 +528,7 @@
    "Make 3 fourths. The last card is 5.",
    "Split every fourth into 5. The parts are twentieths.",
    "Each group gets 3 twentieths.",
-   "So 3 fourths ÷ 5 = 3 twentieths."
+   "So 3 fourths ÷ 5 = 3 twentieths. Now find another way."
   ],
   "why": "Splitting every part makes smaller parts.",
   "say": [

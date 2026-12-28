@@ -357,7 +357,7 @@
    "6 pairs are 6 groups of 2: 12 grapes.",
    "Pick 7 grapes for Ali.",
    "7 + 5 = 12. Sara has 5.",
-   "So Ali has 7 and Sara has 5."
+   "So Ali has 7 and Sara has 5. Now find another way."
   ],
   "why": "12 grapes make 6 groups of 2.",
   "say": [
@@ -423,7 +423,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Share 8 between 2 plates. How many on each?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a division by 2 that matches our 2 plates.",
   "steps": [
    "Draw 4 counters on each plate.",
    "Count all: 8 counters.",

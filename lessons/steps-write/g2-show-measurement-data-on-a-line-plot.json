@@ -284,7 +284,7 @@
   "answer": "There are 7 leaves."
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: how many X marks to draw at each length.",
   "steps": [
    "Put 1 X at 5.",
    "1 + 2 = 3, so put 3 X at 7.",
@@ -304,7 +304,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", {"k": "own"}]], "write": [{"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["t", 241.4, 157.3, "1", "k", 30], ["t", 465.1, 157.3, "2", "k", 30], ["t", 465.1, 116.5, "3", "k", 30], ["t", 465.1, 73.9, "4", "k", 30]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M307 146l26 26m0 -26l-26 26", "r"], ["path", "M307 104l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["path", "M527 146l26 26m0 -26l-26 26", "r"], ["path", "M527 104l26 26m0 -26l-26 26", "r"]]}, {"k": "own", "marks": [["path", "M197 146l26 26m0 -26l-26 26", "r"], ["path", "M307 146l26 26m0 -26l-26 26", "r"], ["path", "M307 104l26 26m0 -26l-26 26", "r"], ["path", "M417 146l26 26m0 -26l-26 26", "r"], ["path", "M417 104l26 26m0 -26l-26 26", "r"], ["path", "M417 62l26 26m0 -26l-26 26", "r"], ["path", "M527 146l26 26m0 -26l-26 26", "r"], ["path", "M527 104l26 26m0 -26l-26 26", "r"]]}]}
  },
  "youdo-7": {
-  "goal": "We find: one that works.",
+  "goal": "We find: where to draw 7 X marks on the line plot.",
   "steps": [
    "Longer than 5 is 6, 7 or 8.",
    "Put 4 X there: 2 at 6, 1 at 7 and 1 at 8.",

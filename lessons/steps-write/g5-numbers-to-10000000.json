@@ -355,12 +355,12 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "How many columns are empty? What goes in them?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers to make with 5,000,000 and 3 more cards.",
   "steps": [
    "Pick 70,000, 400 and 6.",
    "Put 5 in millions, 7 in ten thousands, 4 in hundreds and 6 in ones.",
    "Put 0 in the 3 empty columns.",
-   "So the number is 5,070,406."
+   "So the number is 5,070,406. Now find another way."
   ],
   "why": "Zeros hold the empty places.",
   "say": [
@@ -516,7 +516,7 @@
    "Choose 3 for the millions.",
    "The digits add to 5, so 2 more is left.",
    "Put 2 in the ones. Put 0 in all the other columns.",
-   "So 3,000,002 works: 3 + 2 = 5."
+   "So 3,000,002 works: 3 + 2 = 5. Now find another way."
   ],
   "why": "Zeros keep each digit in its place.",
   "say": [

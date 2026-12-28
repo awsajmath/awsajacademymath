@@ -66,6 +66,7 @@ section.on{display:block}
 .lead{font:700 40px Andika;margin:30px 0 16px}
 .ylist{list-style:none;padding:0;margin:0}.ylist li{display:flex;align-items:center;gap:22px;font-size:32px;height:86px}
 .ylist .st{color:#C0392B;width:90px;font-size:30px}.ylist .badge{background:#C0392B}
+.ylist .yw:has(>.ywr){white-space:normal}.ylist .ywr{display:inline-block;white-space:nowrap;margin:.05em 1.1em .05em 0}
 .ylist.ans li{height:96px;font-size:26px;margin-top:4px}.ylist.ans .q{flex:1}.ylist.ans .a{font:700 32px Andika;color:#1E7B34;width:560px}
 .egrid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px}
 .ecell{border:3px solid #444;border-radius:8px;height:560px;padding:22px;position:relative}

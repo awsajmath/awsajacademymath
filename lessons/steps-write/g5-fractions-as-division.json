@@ -544,7 +544,7 @@
    "Pick 5 children.",
    "2 each is 10 cakes. 3 each is 15 cakes.",
    "Pick 12 cakes. 12 ÷ 5 is 12 fifths.",
-   "So each child gets 2 and 2 fifths cakes."
+   "So each child gets 2 and 2 fifths cakes. Now find another way."
   ],
   "why": "The cakes that are left are cut into equal parts.",
   "say": [
@@ -561,7 +561,7 @@
    "Pick 1 ÷ 4. As a fraction it is 1 fourth.",
    "Exchange 1 one for 10 tenths: 10 ÷ 4 = 2, with 2 left.",
    "Exchange 2 tenths for 20 hundredths: 20 ÷ 4 = 5.",
-   "So 1 ÷ 4 = 0.25."
+   "So 1 ÷ 4 = 0.25. Now find another way."
   ],
   "why": "A fraction is a division.",
   "say": [

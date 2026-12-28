@@ -73,6 +73,7 @@
   "answer": "A triangle has 3 corners."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which side of the circle is the heart on?"},
   "goal": "We decide: left or right. Then we move the circle.",
   "steps": [
    "Put your finger on the circle.",
@@ -304,7 +305,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "3": "Which is on the left: circle or square?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where each shape goes in the row.",
   "steps": [
    "Draw the circle in the 1st square.",
    "Draw the square shape in the 2nd square.",
@@ -455,7 +456,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Which side is the star on now?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where the circle can go.",
   "steps": [
    "Find the heart.",
    "Go to the right: 1, 2 squares.",

@@ -486,7 +486,7 @@
    "Each interval is 1,000.",
    "Draw an arrow to 2,000.",
    "Count 3 intervals: 3,000, 4,000, 5,000.",
-   "So the arrows point to 2,000 and 5,000."
+   "So the arrows point to 2,000 and 5,000. Now find another way."
   ],
   "why": "3 intervals of 1,000 are 3,000.",
   "say": [

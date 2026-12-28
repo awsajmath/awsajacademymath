@@ -500,7 +500,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "Which day comes after Monday?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 school days that come one after the other.",
   "steps": [
    "Pick a blue day: Monday.",
    "The day after Monday is Tuesday.",
@@ -603,7 +603,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "1": "Which day is just before Tuesday?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the day before and the day after.",
   "steps": [
    "Circle Tuesday.",
    "Go 1 back: Monday.",

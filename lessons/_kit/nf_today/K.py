@@ -790,6 +790,21 @@ def cut_yes(n):
     return mix4(g)
 
 
+def equal_parts():
+    def cut(e):
+        sh, n = one('rect', 'square', 'circle'), one(2, 2, 4)
+        return pic('Are the parts equal?', yes(e), 'kgCut', sh, n, one(0, 1) if e else 'x', say='□.', how='Equal parts are the same size.')
+
+    def grp(e):
+        a = rng(2, 5)
+        return pic('Are the groups equal?', yes(e), 'kgGroups', [a, a if e else one(*[x for x in range(2, 6) if x != a])], say='□.', how='Count each group.')
+    e = [True, False]
+    R.shuffle(e)
+    f = [True, False]
+    R.shuffle(f)
+    return [cut(e[0]), grp(f[0]), cut(e[1]), grp(f[1])]
+
+
 # ---- time, money, measuring
 def before_after():
     L = ['wake up', 'breakfast', 'school', 'play', 'bed']
@@ -1193,6 +1208,7 @@ SPEC = {
     'k-count-in-2s': ('Count in 2s', ['kgSkip', [2, 5], [2, 4], [2, 3]], by(2, 20, ['8, 10, 12, □', '20, 18, 16, □', '18, 16, 14, □', '10, 12, 14, □', '10, □, 14, 16', '14, □, 18, 20', '8, □, 12, 14', '12, 14, 16, □']), []),
     'k-count-in-5s': ('Count in 5s', ['kgSkip', [5, 4], [5, 3], [5, 5]], by(5, 30, ['10, 15, 20, □', '15, □, 25, 30', '10, □, 20, 25', '15, 20, 25, □']), []),
     'k-count-in-10s': ('Count in 10s', ['kgTens', [5], [4], [3]], by(10, 50, ['10, 20, 30, □', '10, □, 30, 40']), []),
+    'k-equal-parts': ('Are the parts equal?', ['kgParts', ['rect'], ['circle']], equal_parts, []),
     'k-recognise-equal-groups': ('Equal groups', ['kgEqual', [3, 5], [4, 2], [6, 4]], recog_groups, []),
     'k-add-equal-groups': ('Add equal groups', ['kgAdds', [4, 5], [3, 5], [5, 2], [4, 2]], add_groups, ['2 + 2 + 2']),
     'k-make-arrays': ('Rows and columns', ['kgArr', [3, 5], [4, 3], [2, 5], [2, 6], [3, 6]], arrays, []),

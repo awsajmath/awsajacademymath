@@ -326,7 +326,7 @@
    "Pick a shape: square.",
    "A square has 4 right angles.",
    "4 right angles make a rectangle.",
-   "So every square is a rectangle."
+   "So every square is a rectangle. Now find another way."
   ],
   "why": "A shape has all the properties of the shapes above it.",
   "say": [
@@ -471,7 +471,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "Which shape has 4 right angles and 4 equal sides?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 rectangles: one is a rhombus and one is not.",
   "steps": [
    "A rectangle has 4 right angles.",
    "A rhombus has 4 equal sides.",

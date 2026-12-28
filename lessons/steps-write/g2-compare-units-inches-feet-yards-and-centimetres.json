@@ -229,7 +229,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "Which length is longer than 5 cm and shorter than 8 cm?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: a line between 2 inches and 8 cm long.",
   "steps": [
    "Find 2 inches on the ruler. It is about 5 cm.",
    "The line must be longer than 5 cm.",
@@ -493,7 +493,7 @@
    "Put the units in order: centimeter, inch, foot, yard.",
    "Pick 2 units: foot and inch.",
    "The foot is longer.",
-   "So 1 foot > 1 inch."
+   "So 1 foot > 1 inch. Now find another way."
   ],
   "why": "Each unit has its own length.",
   "say": [

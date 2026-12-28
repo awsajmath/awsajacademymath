@@ -336,7 +336,7 @@
  },
  "youdo-7": {
   "asks": {"n": 4, "3": "How do we write 43 hundredths as a decimal?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: a fraction and a decimal for the shaded part.",
   "steps": [
    "Shade 4 full columns. That is 40 squares.",
    "Shade 3 more squares: 43 squares.",
@@ -506,7 +506,7 @@
    "Pick the cards 4 and 7.",
    "0.47 is 4 tenths and 7 hundredths.",
    "That is 47 hundredths.",
-   "So 0.47 = 47 hundredths."
+   "So 0.47 = 47 hundredths. Now find another way."
   ],
   "why": "1 tenth is 10 hundredths.",
   "say": [

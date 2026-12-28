@@ -340,7 +340,7 @@
   "answer": "Rashid is not right: the parts have 2, 2 and 4 squares, so they are not thirds."
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 ways to split a square into 4 equal parts.",
   "steps": [
    "Count the small squares: 16.",
    "16 ÷ 4 = 4, so each part has 4 squares.",

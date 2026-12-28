@@ -120,7 +120,7 @@ add(**G,id='g3-time',unit='Time',std='3.MD.A.1',near=False,ask='A game takes 50 
 # 11 graph
 W=[(b+4,b,16-2*b) for b in range(0,9)]; assert all(sum(w)==20 and w[2]>=0 for w in W) and 20-(9+4)-9<0
 N=['Apples','Bananas','Oranges']
-add(**G,id='g3-statistics',unit='Statistics',std='3.MD.B.3',near=False,ask='20 students pick a fruit. Apples get 4 more than bananas.',sub='Find different ways. Draw a bar graph for each one.',pic='',
+add(**G,id='g3-statistics',unit='Statistics',std='3.MD.B.3',near=False,ask='20 students pick a fruit. Apples get 4 more than bananas.',sub='Find different ways. Draw a bar graph for one of them.',pic='',
  slide=side(bargraph((10,6,4),N,16,2,330,250),table(['Apples','Bananas','Oranges','Total'],[(10,6,4,20)],[('','','',20)]*3)),
  paper=table(['Apples','Bananas','Oranges','Total'],[(10,6,4,20)],[('','','',20)]*4)+side(label(bargraph((10,6,4),N,16,2,300,220),'10, 6 and 4'),label(bargraph(None,N,16,2,300,220),'Your graph')),
  more='Two fruits get the same number. Find a way.',moreP=table(['Apples','Bananas','Oranges','Total'],[],[('','','',20)]),say='“____ students pick apples. That is 4 more than bananas.”',need='A ruler and a crayon. 20 counters help.',

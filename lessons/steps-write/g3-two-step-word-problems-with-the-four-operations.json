@@ -3026,7 +3026,7 @@
    "Pick 4 bags of 5 dates.",
    "4 × 5 = 20 dates.",
    "20 − 17 = 3, so Ali eats 3.",
-   "So 4 × 5 − 3 = 17."
+   "So 4 × 5 − 3 = 17. Now find another way."
   ],
   "why": "The dates at the start = dates left + dates eaten.",
   "say": [

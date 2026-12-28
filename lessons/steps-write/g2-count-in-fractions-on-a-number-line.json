@@ -1,5 +1,6 @@
 {
  "pre-2": {
+  "asks": {"n": 4, "2": "What is 2 more than 6?"},
   "goal": "We find: the next number in 2s: 4, 6, ?",
   "steps": [
    "Read 4, 6.",
@@ -267,7 +268,7 @@
    "Pick a start: 4 ninths.",
    "Jump 1 ninth: 5 ninths.",
    "Jump 1 ninth again: 6 ninths.",
-   "So count 4 ninths, 5 ninths, 6 ninths."
+   "So count 4 ninths, 5 ninths, 6 ninths. Now find another way."
   ],
   "why": "The parts stay ninths. Only the numerator goes up.",
   "say": [

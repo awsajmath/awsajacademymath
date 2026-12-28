@@ -762,7 +762,7 @@
    "Put a 4 in the hundreds: 2,418. It is worth 400.",
    "400 ÷ 10 = 40.",
    "Put a 4 in the tens: 3,142. It is worth 40.",
-   "So 400 is 10 times 40."
+   "So 400 is 10 times 40. Now find another way."
   ],
   "why": "Each place is worth 10 times the place on its right.",
   "say": [

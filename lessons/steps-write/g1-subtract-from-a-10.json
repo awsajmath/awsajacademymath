@@ -282,7 +282,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-4": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers of pens that Omar could give away.",
   "steps": [
    "5 boxes of 10 is 50 pens.",
    "Pick 3 pens to give away.",
@@ -320,7 +320,7 @@
    "10 − 3 = 7, so take away 3.",
    "Pick a tens number: 50.",
    "Go down to 4 tens and 7 ones.",
-   "So 50 − 3 = 47."
+   "So 50 − 3 = 47. Now find another way."
   ],
   "why": "The bond to 10 is the same for every tens number.",
   "say": [

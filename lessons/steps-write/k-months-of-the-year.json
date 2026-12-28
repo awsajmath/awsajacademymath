@@ -64,7 +64,7 @@
   "answer": "There are 7 days in a week."
  },
  "youdo-1": {
-  "asks": {"n": 5, "2": "Step back 1 from October. Which month?"},
+  "asks": {"n": 4, "1": "Step back 1 from October. Which month?"},
   "goal": "We find: the month before October.",
   "steps": [
    "Say: August, September, October, November.",
@@ -958,6 +958,7 @@
   ]
  },
  "ido-1": {
+  "asks": {"n": 4, "1": "Which month comes just before April?"},
   "goal": "We find: the month before and the month after April.",
   "steps": [
    "Say the months in order. Stop at April.",
@@ -1667,6 +1668,7 @@
   ]
  },
  "wedo-2": {
+  "asks": {"n": 3, "2": "Which month comes just before November?"},
   "goal": "We find: the month before November.",
   "steps": [
    "Find November.",
@@ -3139,6 +3141,7 @@
   }
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which month comes just before September?"},
   "goal": "We find: the month before and the month after September.",
   "steps": [
    "Say the months in order. Stop at September.",
@@ -4088,7 +4091,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "Which month comes after April?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: my birthday month and the month after it.",
   "steps": [
    "My birthday is in April. Color April.",
    "Say the months: March, April, May.",

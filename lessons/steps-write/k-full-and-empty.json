@@ -77,6 +77,7 @@
   "answer": "A, the bucket, can hold more."
  },
  "exit-0": {
+  "asks": {"n": 4, "1": "Which one can hold more?"},
   "goal": "We find: which can hold more, and how full the glass is.",
   "steps": [
    "Look at the size. The bucket is big.",
@@ -404,7 +405,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which needs more water to be full?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 things to draw, and which can hold more.",
   "steps": [
    "Draw a cup.",
    "Draw a bucket.",
@@ -607,7 +608,7 @@
  },
  "youdo-9": {
   "asks": {"n": 3, "1": "How high is the water when nearly full?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how much water to draw for each word.",
   "steps": [
    "Pick nearly empty. Draw a little water.",
    "Pick nearly full. Draw water close to the top.",

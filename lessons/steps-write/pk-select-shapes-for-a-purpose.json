@@ -384,7 +384,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "1": "What shape can the door be?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: good shapes for the door and the window.",
   "steps": [
    "Draw a big square for the house.",
    "Pick a tall rectangle for the door.",
@@ -402,7 +402,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "How is the triangle different?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 shapes to draw where 1 does not belong.",
   "steps": [
    "Draw 2 blue circles.",
    "Draw 1 blue triangle.",

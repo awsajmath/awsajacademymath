@@ -358,7 +358,7 @@
    "Pick a start before 38: 30.",
    "Count on 10 intervals of 1. Stop at 40.",
    "38 is between 30 and 40.",
-   "So it starts at 30 and ends at 40."
+   "So it starts at 30 and ends at 40. Now find another way."
   ],
   "why": "10 intervals of 1 make 10.",
   "say": [

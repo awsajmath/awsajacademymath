@@ -537,7 +537,7 @@
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "The bar has 6 equal parts. What fraction is each part?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many unit fractions make our shaded fraction.",
   "steps": [
    "Draw a bar with 6 equal parts.",
    "Shade 4 parts. The fraction is 4 sixths.",

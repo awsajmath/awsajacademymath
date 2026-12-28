@@ -174,6 +174,7 @@
   "answer": "−1, −3, −5"
  },
  "pre-0": {
+  "asks": {"n": 3, "2": "What number is 1 less than 1?"},
   "goal": "We find: the next number after 3, 2, 1.",
   "steps": [
    "3, 2, 1: the numbers go down 1 for each box.",
@@ -207,6 +208,7 @@
   "answer": "−2, −6"
  },
  "youdo-2": {
+  "asks": {"n": 5, "3": "What sign do we write for numbers below 0?"},
   "goal": "We find: the next 2 numbers after 2, 1, 0.",
   "steps": [
    "Read the numbers you know in order: 2, 1, 0.",
@@ -250,7 +252,7 @@
    "Pick a temperature below 0: −2 °C.",
    "Count 2 degrees up to 0.",
    "Count 4 more. That is 6 degrees.",
-   "So −2 °C and 4 °C are 6 degrees apart."
+   "So −2 °C and 4 °C are 6 degrees apart. Now find another way."
   ],
   "why": "We count across 0 on the number line.",
   "say": [
@@ -490,7 +492,7 @@
    "Pick 2 temperatures below 0: −2 and −7.",
    "−7 is farther below 0, so it is colder.",
    "Pick 1 above 0: 3.",
-   "So the order is −7 °C, −2 °C, 3 °C."
+   "So the order is −7 °C, −2 °C, 3 °C. Now find another way."
   ],
   "why": "Negative numbers get smaller as we go away from 0.",
   "say": [

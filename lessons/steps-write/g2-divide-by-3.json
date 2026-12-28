@@ -356,7 +356,7 @@
    "Count in 3s: 12, 15, 18, 21, 24, 27.",
    "Look at the cards. I can make 12.",
    "12 is 4 groups of 3.",
-   "So 12 ÷ 3 = 4."
+   "So 12 ÷ 3 = 4. Now find another way."
   ],
   "why": "Numbers in the 3s count make equal groups of 3.",
   "say": [
@@ -445,7 +445,7 @@
    "Pick how many in each pot: 4.",
    "3 pots of 4 are 12.",
    "12 is between 10 and 30.",
-   "So 12 ÷ 3 = 4."
+   "So 12 ÷ 3 = 4. Now find another way."
   ],
   "why": "3 equal groups make the total.",
   "say": [

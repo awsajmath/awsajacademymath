@@ -219,7 +219,7 @@
   "answer": "45% = 4 columns and 5 squares."
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: the percent of the square that each color covers.",
   "steps": [
    "Color 5 columns red. That is 50 squares, or 50%.",
    "50 squares are left.",

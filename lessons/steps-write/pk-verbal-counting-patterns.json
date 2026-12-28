@@ -470,7 +470,7 @@
  },
  "youdo-5": {
   "asks": {"n": 3, "1": "Which number comes after 29?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 numbers that come one after the other.",
   "steps": [
    "Look at 29.",
    "Say the next number: 30.",
@@ -486,7 +486,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "Which number comes after 19?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: the next 3 numbers after the one we pick.",
   "steps": [
    "Pick 18.",
    "After 18 comes 19.",

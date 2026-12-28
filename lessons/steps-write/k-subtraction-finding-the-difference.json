@@ -192,7 +192,7 @@
   "pic": {"first": true, "see": []}
  },
  "youdo-6": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 answers for how many cars Sara could have.",
   "steps": [
    "Sara could have 2 fewer: 8 − 2 = 6.",
    "Sara could have 2 more: 8 and 2 more is 10.",
@@ -506,7 +506,7 @@
   "seePics": [{"k": "gk", "p": ["t", "Find how many balls Yousef has.", "k", 26]}, {"k": "story", "nums": ["9", "3"], "q": "Find how many balls Yousef has."}, {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}]]
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 rows of dots with a difference of 3.",
   "steps": [
    "Draw 2 dots in each row.",
    "Draw 3 more dots in row A.",

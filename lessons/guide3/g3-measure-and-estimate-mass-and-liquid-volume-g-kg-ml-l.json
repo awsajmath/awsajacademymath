@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "The 3 amounts make 1,000 mL.",
-   "ask": "How much water is left for the last jug?",
+   "ask": "How much water is left for the last pitcher?",
    "look_for": {
-    "right": "200 mL + 300 mL + 500 mL = 1,000 mL. Example: 100, 400 and 500. Each jug has some water.",
-    "mistake": "Puts the same amount in 2 jugs."
+    "right": "200 mL + 300 mL + 500 mL = 1,000 mL. Example: 100, 400 and 500. Each pitcher has some water.",
+    "mistake": "Puts the same amount in 2 pitchers."
    }
   }
  ]

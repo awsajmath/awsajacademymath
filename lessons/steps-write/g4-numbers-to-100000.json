@@ -388,7 +388,7 @@
    "Make the thousands: forty-two thousand.",
    "Use the other cards: six hundred.",
    "Forty-two thousand, six hundred.",
-   "So the number is 42,600."
+   "So the number is 42,600. Now find another way."
   ],
   "why": "The word thousand tells where the comma goes.",
   "say": [
@@ -550,12 +550,12 @@
  },
  "youdo-12": {
   "asks": {"n": 4, "1": "The 6 is worth 60. Which place is it in?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 3 numbers that my 5-digit number could be.",
   "steps": [
    "3,000 means 3 in the thousands place.",
    "60 means 6 in the tens place.",
    "Pick the other digits: 2, 1 and 0.",
-   "So 23,160 works."
+   "So 23,160 works. Now find another way."
   ],
   "why": "The place of a digit tells its value.",
   "say": [

@@ -162,11 +162,11 @@
  },
  "youdo-6": {
   "boxes": ["36", "36"],
-  "goal": "We decide: who is right, Juan or Dana?",
+  "goal": "We decide: who is right, Omar or Dana?",
   "steps": [
    "18/50: make the denominator 100. 50 × 2 = 100.",
    "Multiply the top by 2 too.",
-   "Juan read the top number as the percent.",
+   "Omar read the top number as the percent.",
    "So circle Dana. 18/50 = 36/100 = 36%."
   ],
   "why": "50 × 2 = 100, and 18 × 2 = 36.",
@@ -186,7 +186,7 @@
    "see": [
     ["18/50 is out of 50. Percent is out of 100. Draw a table for 18/50 and 100.", {"k": "tab", "head": ["", "out of 50", "out of 100"], "rows": [["whole", "50", "100"], ["part", "18", "?"]], "first": true}],
     ["50 × 2 = 100. The part must be multiplied by 2 too.", {"+": 1, "top": [[1, 2, "× 2"]], "hr": [1]}],
-    ["Juan used 18 out of 100. But the 18 is out of 50. Draw both.", {"k": "sq100", "n": [18, 36], "names": ["18 squares", "18 pairs"]}],
+    ["Omar used 18 out of 100. But the 18 is out of 50. Draw both.", {"k": "sq100", "n": [18, 36], "names": ["18 squares", "18 pairs"]}],
     ["So circle the name that matches 18 pairs. Explain why.", {"k": "eq", "rows": ["18/50 = ?/100 = ? %"]}]
    ]
   },
@@ -278,7 +278,7 @@
   "answer": "1/5, 2/10 and 20/100 equal 20%."
  },
  "youdo-7": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: what percentage of the square each color is.",
   "steps": [
    "Color 3 columns red: 3 tenths = 30%.",
    "Color 4 columns blue: 2 fifths = 40%.",

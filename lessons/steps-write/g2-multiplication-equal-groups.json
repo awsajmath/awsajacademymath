@@ -361,7 +361,7 @@
    "Draw 3 circles.",
    "Put 1 counter in each circle. Do it again.",
    "Stop at 12 counters. Each circle has 4.",
-   "So 12 is 3 equal groups of 4."
+   "So 12 is 3 equal groups of 4. Now find another way."
   ],
   "why": "Equal groups have the same number in each group.",
   "say": [
@@ -497,7 +497,7 @@
    "The groups have 5, 3 and 4 counters.",
    "Draw 2 more in the second group.",
    "Draw 1 more in the third group.",
-   "So there are 3 equal groups of 5."
+   "So there are 3 equal groups of 5. Now find another way."
   ],
   "why": "Groups are equal when they have the same number.",
   "say": [

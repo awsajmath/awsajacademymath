@@ -211,7 +211,7 @@
    "Pick × 10. The digits move 1 place left.",
    "I need a number that is 10 times smaller than 8,000.",
    "That is 800.",
-   "So 800 × 10 = 8,000."
+   "So 800 × 10 = 8,000. Now find another way."
   ],
   "why": "Each × 10 moves the digits 1 place left.",
   "say": [
@@ -347,7 +347,7 @@
    "15 × 100 = 1,500. I need a taller plant.",
    "Try 16 cm.",
    "16 × 100 = 1,600.",
-   "So a 16 cm plant and a 1,600 cm tree work."
+   "So a 16 cm plant and a 1,600 cm tree work. Now find another way."
   ],
   "why": "× 100 moves every digit 2 places left.",
   "say": [

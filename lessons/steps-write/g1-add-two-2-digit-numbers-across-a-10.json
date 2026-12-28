@@ -471,7 +471,7 @@
    "Choose ones that make 10 or more: 5 and 8.",
    "Put 3 and 1 in the tens: 35 and 18.",
    "5 + 8 = 13 ones. Exchange 10 ones for 1 ten.",
-   "So 35 + 18 = 53."
+   "So 35 + 18 = 53. Now find another way."
   ],
   "why": "10 ones or more make a new ten.",
   "say": [

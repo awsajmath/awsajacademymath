@@ -171,6 +171,7 @@
   "answer": "100,000 more than 274,815 is 374,815."
  },
  "wedo-3": {
+  "asks": {"n": 5, "3": "What did Faisal forget to do?"},
   "goal": "We decide: is 100 less than 2,062 equal to 2,962?",
   "steps": [
    "Hundreds: 0. We cannot take 1 hundred.",
@@ -456,6 +457,7 @@
   "fill": ["50,000"]
  },
  "youdo-8": {
+  "asks": {"n": 5, "3": "What did Khalid forget to do?"},
   "goal": "We decide: is 100 less than 5,038 equal to 5,938?",
   "steps": [
    "Hundreds: 0. We cannot take 1 hundred.",
@@ -496,7 +498,7 @@
    "Pick the first jump: 1,000 more.",
    "The thousands digit goes up 1: 53,300.",
    "Pick the next jump: 100 more.",
-   "So 52,300 goes to 53,300, then 53,400."
+   "So 52,300 goes to 53,300, then 53,400. Now find another way."
   ],
   "why": "1,000 more is 1 more in the thousands column.",
   "say": [
@@ -512,7 +514,7 @@
    "100 more changes the hundreds digit.",
    "Start with 9 hundreds: 4,950.",
    "9 hundreds and 1 hundred make 1 thousand.",
-   "So 100 more than 4,950 is 5,050."
+   "So 100 more than 4,950 is 5,050. Now find another way."
   ],
   "why": "10 hundreds are 1 thousand.",
   "say": [

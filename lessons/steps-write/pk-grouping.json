@@ -410,7 +410,7 @@
  },
  "youdo-3": {
   "asks": {"n": 4, "3": "How many groups of 3 are there?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: groups to circle of the number we pick.",
   "steps": [
    "Pick 3.",
    "Circle 3 apples. Do it again and again.",
@@ -427,7 +427,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 75, 4, 100, 298, "b"], ["ring", 205, 4, 100, 298, "b"], ["ring", 335, 4, 100, 298, "b"], ["ring", 465, 4, 100, 298, "b"]]}, {"k": "own", "marks": [["ring", 75, 4, 100, 298, "b"], ["ring", 205, 4, 100, 298, "b"], ["ring", 335, 4, 100, 298, "b"], ["ring", 465, 4, 100, 298, "b"]]}, {"k": "own", "marks": [["ring", 75, 4, 100, 298, "b"], ["ring", 205, 4, 100, 298, "b"], ["ring", 335, 4, 100, 298, "b"], ["ring", 465, 4, 100, 298, "b"]]}]}
  },
  "youdo-4": {
-  "goal": "We find: one that works.",
+  "goal": "We find: a way to put 6 raisins in equal groups.",
   "steps": [
    "Draw a group of 3 raisins.",
    "Draw another group of 3. That is 6 raisins.",

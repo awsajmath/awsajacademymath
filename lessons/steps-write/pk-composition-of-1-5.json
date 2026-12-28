@@ -436,7 +436,7 @@
   "note": "Other answers are right too: 1 and 3, or 3 and 1, in any 2 colors."
  },
  "youdo-4": {
-  "goal": "We find: an answer that works.",
+  "goal": "We find: how many are inside, and how many in all.",
   "steps": [
    "2 beanbags are outside.",
    "Draw 2 beanbags inside.",
@@ -454,7 +454,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "3 and how many more make 5?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many beanbags are inside and how many are outside.",
   "steps": [
    "Draw 3 beanbags inside the hoop.",
    "Count on to 5: 4, 5.",

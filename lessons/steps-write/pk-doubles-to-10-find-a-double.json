@@ -453,7 +453,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "2": "What is double 4?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 numbers where one is double the other.",
   "steps": [
    "Pick 4.",
    "Show 4 fingers and 4 fingers.",
@@ -471,7 +471,7 @@
   "pic": {"first": true, "see": [], "write": [{"k": "own", "marks": [["paint", "M487 3h66v82h-66z", "y"], ["t", 520.0, 44, "4", "k", 36]]}, {"k": "own", "marks": [["paint", "M487 3h66v82h-66z", "y"], ["t", 520.0, 44, "4", "k", 36]]}, {"k": "own", "marks": [["paint", "M487 3h66v82h-66z", "y"], ["t", 520.0, 44, "4", "k", 36], ["ring", 160, -4, 80, 96]]}, {"k": "own", "marks": [["paint", "M487 3h66v82h-66z", "y"], ["t", 520.0, 44, "4", "k", 36], ["paint", "M167 3h66v82h-66z", "y"], ["t", 200.0, 44, "8", "k", 36]]}]}
  },
  "youdo-6": {
-  "goal": "We find: one that works.",
+  "goal": "We find: a double to make with our fingers.",
   "steps": [
    "Color 4 fingers on one hand.",
    "Color 4 fingers on the other hand.",

@@ -418,7 +418,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "3": "Which tower is the tallest?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 different towers, and which is the tallest.",
   "steps": [
    "Draw a tower 2 squares tall.",
    "Draw a tower 4 squares tall.",

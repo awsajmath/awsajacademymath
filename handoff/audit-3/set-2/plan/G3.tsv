@@ -1,0 +1,136 @@
+D	NBT	Number and Operations in Base Ten
+T	Strand assessment: Counting and Place Value
+T	Unit pre-assessment: Place Value
+L	SPE	Round to the nearest 10
+L	SPE	Round to the nearest 100
+L	SP	Round to the nearest 10, 100 or 1,000
+T	Unit post-assessment: Place Value
+T	Strand assessment: Addition and Subtraction
+T	Unit pre-assessment: Addition and Subtraction
+L	SPE	Add two 3-digit numbers - one exchange
+L	SPE	Add two 3-digit numbers - more than one exchange
+L	SPE	Subtract two 3-digit numbers - one exchange
+L	SPE	Subtract two 3-digit numbers - more than one exchange	2:E
+L	SPE	Solve addition and subtraction word problems within 1,000 using bar models	2:PE
+L	S	Estimate with money (riyals and dirhams)
+T	Unit post-assessment: Addition and Subtraction
+T	Strand assessment: Multiplication and Division
+D	OA	Operations and Algebraic Thinking
+T	Unit pre-assessment: Multiplication and Division A
+L	SPE	Multiplication - equal groups
+L	SPE	Introduce the multiplication symbol
+L	SPE	Make equal groups – grouping
+L	SPE	Make equal groups – sharing
+L	S	Sharing and grouping
+L	SPE	Link multiplication and division	2:PE
+L	SPE	The 5 and 10 times-tables
+L	SPE	Multiply by 10
+L	SP	Divide by 5
+L	S	Divide by 10
+L	SPE	Related facts - multiplication and division	2:P
+L	SPE	The 4 times-table
+L	S	Divide by 4
+L	SPE	The 8 times-table
+L	S	Divide by 8
+L	SPE	The 2, 4 and 8 times-tables
+L	SPE	Multiples of 3
+L	SPE	The 3 times table
+L	S	Divide by 3
+L	SPE	Multiply and divide by 6
+L	SPE	6 times-table and division facts
+L	SPE	Multiply and divide by 9
+L	SPE	9 times-table and division facts
+L	SP	The 3, 6 and 9 times-tables
+L	SPE	Multiply and divide by 7
+L	SPE	7 times-table and division facts	2:PE
+T	Unit post-assessment: Multiplication and Division A
+T	Unit pre-assessment: Multiplication and Division B
+L	S	Multiply by 1 and 0
+L	S	Divide a number by 1 and itself
+L	SPE	Properties of multiplication: commutative, identity and distributive	2:PE
+L	S	Multiply three numbers
+L	SPE	Factor pairs	add E	2:E
+L	S	Use factor pairs
+L	SPE	One-step multiplication and division word problems	2:PE
+L	SP	Correspondence problems	2:P
+L	S	Efficient multiplication
+L	SP	Divide a 2-digit number by a 1-digit number (1)	2:P
+L	SPE	Calculate with money (riyals and dirhams)
+T	Unit post-assessment: Multiplication and Division B
+T	Strand assessment: Operations and Algebra
+T	Unit pre-assessment: Operations and Algebra
+L	SPE	Patterns on the multiplication table
+L	SP	Find the rule in an input-output table
+L	SPE	Two-step word problems with the four operations	2:PE
+X	Domain assessment
+D	NF	Number and Operations: Fractions
+X	Domain assessment: Number and Operations in Base Ten
+T	Strand assessment: Fractions, Decimals and Percentages
+T	Unit pre-assessment: Fractions
+L	SPE	Understand the denominators of unit fractions
+L	SPE	Understand the numerators of non-unit fractions
+L	SPE	Understand the whole
+L	SPE	Fractions on a number line	move P:W36	2:PE
+L	SPE	Compare and order unit fractions
+L	SPE	Compare and order non-unit fractions
+L	SP	Understand improper fractions
+L	SPE	Equivalent fractions as bar models
+L	SPE	Equivalent fractions on a number line	2:E
+L	SPE	Equivalent fraction families
+T	Unit post-assessment: Fractions
+X	Domain assessment
+D	MD	Measurement and Data
+T	Strand assessment: Measurement
+T	Unit pre-assessment: Area
+L	SPE	What is area?
+L	SPE	Count squares
+L	SP	Make shapes
+L	SPE	Compare areas
+L	SPE	Area as multiplication	2:PE
+L	SPE	Distributive and additive area	2:PE
+T	Unit post-assessment: Area
+T	Unit pre-assessment: Length and Perimeter
+L	SPE	What is perimeter?
+L	SPE	Perimeter on a grid
+L	SPE	Perimeter of a rectangle	2:E
+L	SP	Perimeter of rectilinear shapes
+L	SP	Find missing lengths in rectilinear shapes	move P:W38
+L	SP	Calculate the perimeter of rectilinear shapes
+L	S	Perimeter of regular polygons
+L	S	Perimeter of polygons
+L	SP	Use scales
+L	SPE	Measure mass in kilograms and grams
+L	SPE	Measure capacity and volume in liters and milliliters
+L	SPE	Measure and estimate mass and liquid volume (g, kg, ml, l)
+L	S	Add and subtract mass
+L	S	Four operations with volume and capacity
+L	SPE	Measure to the half and quarter inch	2:P
+L	SPE	Build a line plot from inch measurements	2:PE
+T	Unit pre-assessment: Time
+L	SPE	Years, months, weeks and days
+L	SPE	Hours, minutes and seconds
+L	SPE	Tell the time to the minute	2:E
+L	SPE	Convert between analogue and digital times
+L	SPE	Hours and minutes - use start and end times	2:PE
+L	SP	Convert to the 24 hour clock
+L	S	Convert from the 24 hour clock
+L	S	Solve problems with time
+T	Unit post-assessment: Time
+T	Strand assessment: Statistics and Data
+T	Unit pre-assessment: Statistics
+L	S	Draw bar charts
+L	S	Draw picture graphs
+L	S	Interpret picture graphs
+L	SPE	Interpret charts
+L	SPE	Draw scaled picture and bar graphs
+L	SPE	Comparison, sum and difference	2:PE
+T	Unit post-assessment: Statistics
+X	Domain assessment
+D	G	Geometry
+T	Strand assessment: Geometry
+T	Unit pre-assessment: Shape
+L	SPE	Polygons
+L	SPE	Triangles
+L	SPE	Quadrilaterals	2:PE
+L	SPE	Partition shapes into equal areas
+X	Domain assessment

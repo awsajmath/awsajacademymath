@@ -467,7 +467,7 @@
  },
  "youdo-5": {
   "asks": {"n": 4, "1": "Which 2 numbers are the same?"},
-  "goal": "We find: an answer that works.",
+  "goal": "We find: 2 plates with the same number of dots.",
   "steps": [
    "Look at each plate: 2, 3, 1, 2, 3.",
    "2 and 2 are the same.",
@@ -485,7 +485,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "1": "How else can we draw 3 dots?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 2 different ways to draw 3 dots.",
   "steps": [
    "Draw 3 dots in a line.",
    "In the next box, draw 1 dot on top and 2 below.",

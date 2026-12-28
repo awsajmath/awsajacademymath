@@ -505,7 +505,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "A is 60 g. Should B be more or less?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: where to draw the arrows for A and B.",
   "steps": [
    "Both are more than 50 g.",
    "Pick 60 g for A.",

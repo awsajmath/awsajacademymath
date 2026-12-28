@@ -449,7 +449,7 @@
    "4 weeks is 28 days. That is not enough.",
    "5 weeks is 28 + 7 = 35 days.",
    "35 is more than 30 and fewer than 60.",
-   "So 5 weeks works."
+   "So 5 weeks works. Now find another way."
   ],
   "why": "Each week adds 7 days.",
   "say": [
@@ -467,7 +467,7 @@
    "Circle the months with 31 days.",
    "Look for 2 that come one after the other.",
    "July has 31 days. August is next. It has 31 days too.",
-   "So July and August work."
+   "So July and August work. Now find another way."
   ],
   "why": "Months can have 28, 29, 30 or 31 days.",
   "say": [

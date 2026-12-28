@@ -125,7 +125,7 @@ add(3, 'guide-3-show-what-you-know', 'Show what you know', 'Assessments: what, w
 <h2>3. Unit assessment results</h2>
 <ul>
 <li>1 point per question. A question with several boxes scores only when every box is right.</li>
-<li><b>Secure</b> 80% or more, <b>Developing</b> 50% or more, else <b>Beginning</b>.</li>
+<li><b>At Target</b> 80% or more, <b>Approaching</b> 60 to 79%, <b>Emerging</b> 59% or less.</li>
 </ul>
 <h2>4. Where to find them</h2>
 <ul>

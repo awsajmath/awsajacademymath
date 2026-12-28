@@ -780,7 +780,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "How can we draw 4 sides with no parallel sides?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 shapes with 0, 1 and 2 pairs of parallel sides.",
   "steps": [
    "2 pairs: draw a rectangle.",
    "1 pair: draw a flat top and a longer flat bottom. Join the ends.",

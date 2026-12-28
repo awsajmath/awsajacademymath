@@ -512,7 +512,7 @@
    "Pick how many each step adds: 3.",
    "Go back from 14: 14 − 3 = 11.",
    "11 − 3 = 8, and 8 − 3 = 5.",
-   "So the steps are 5, 8, 11, 14."
+   "So the steps are 5, 8, 11, 14. Now find another way."
   ],
   "why": "To go back 1 step, we take away what the step adds.",
   "say": [

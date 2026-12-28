@@ -440,7 +440,7 @@
   "steps": [
    "Draw 5 dots.",
    "Draw 5 more dots. Now there are 10.",
-   "So 10 is 2 groups of 5."
+   "So 10 is 2 groups of 5. Now find another way."
   ],
   "why": "The same number can make different equal groups.",
   "say": [
@@ -471,7 +471,7 @@
   "ask": "Hamad says: “Each plate has 3. There are 9 candies.” Circle True or False. // {True|*False}"
  },
  "youdo-9": {
-  "goal": "We find: one that works.",
+  "goal": "We find: 3 equal groups to draw and their total.",
   "steps": [
    "Draw 2 dots in each box.",
    "Count in 2s: 2, 4, 6.",

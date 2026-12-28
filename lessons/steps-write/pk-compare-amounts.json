@@ -502,7 +502,7 @@
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "How can we make red more?"},
-  "goal": "We find: one that works.",
+  "goal": "We find: how many dots to draw so red has more.",
   "steps": [
    "Draw 3 yellow dots.",
    "Draw 3 red dots to match.",

@@ -280,7 +280,7 @@
    "Choose 2 times. p is 1 part and q is 2 parts.",
    "There are 3 equal parts in 60.",
    "60 ÷ 3 = 20.",
-   "So p = 20 and q = 40."
+   "So p = 20 and q = 40. Now find another way."
   ],
   "why": "The equal parts add to 60.",
   "say": [
@@ -410,7 +410,7 @@
    "Choose a ruler for QR 5.",
    "2 rulers cost QR 10.",
    "12 − 10 = 2.",
-   "So the pen is QR 2 and the ruler is QR 5."
+   "So the pen is QR 2 and the ruler is QR 5. Now find another way."
   ],
   "why": "With 1 clue, there is more than 1 answer.",
   "say": [
