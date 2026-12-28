@@ -3697,6 +3697,13 @@
   window.AwsajPlayer.skip = (fn, step) => { skipSlide = typeof fn === 'function' ? fn : null; stepFrom = skipSlide && typeof step === 'function' ? step : null; $('count').textContent = countText(); };
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ,
     sheetGoing: () => mode === 'sheet' && sheetQ && performance.now() < goHold ? sheetQ.p : -1,   /* the page the sheet is still scrolling to, or -1 */ toast, fit,
+    // a slide as it fills the screen, for the Print screen: shown, fitted and copied in one go, so nothing is seen, moved or saved
+    copyOf: i => {
+      const s = slides[i], w = $('wrap'), was = w ? w.getAttribute('style') : null; if (!s) return null;
+      slides.forEach(x => x.classList.toggle('on', x === s));
+      if (w && getComputedStyle(w).display === 'none') w.style.setProperty('display', 'block', 'important');
+      try { if (!s.dataset.unclip) { s.dataset.unclip = '1'; unclipSvgs(s); fitSvgs(s); } fitSlide(s); fitSlide(s); return s.cloneNode(true); }
+      finally { slides.forEach((x, k) => x.classList.toggle('on', k === cur)); if (w) { if (was === null) w.removeAttribute('style'); else w.setAttribute('style', was); } } },
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
       const done = () => { if (!m) return; sheetQ = null; focusSheet(m); const f = document.querySelector('.sfocus'); if (f) scrollToFocus(f); };

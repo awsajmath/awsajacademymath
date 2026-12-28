@@ -195,9 +195,8 @@
     return { get, done: () => { if (P) P.then(f => f.remove(), () => { }); P = null; } };
   }
   async function wording(job, L, F) {
-    const f = await F.get(), w = f.contentWindow; let tw = null;
-    try { tw = JSON.parse(localStorage.getItem('awsajPlayer:printTw') || 'null'); } catch (e) { }
-    const T = w.AwsajNav.teacherParts('lesson', job.tw === 'table' ? 'table' : 'cards', { tw: tw && typeof tw === 'object' ? tw : null });
+    const f = await F.get(), w = f.contentWindow;
+    const T = w.AwsajNav.teacherParts('lesson', job.tw === 'table' ? 'table' : 'cards', { tw: null });
     return flowShots(T.css, T.body, !T.portrait, L.title + ' \u00b7 Teacher wording');
   }
   async function group(L, F, what) {
