@@ -165,7 +165,7 @@
    "mL with mL.",
    "The total is 5 L 900 mL."
   ],
-  "answer": "3 L + 2 L = 5 L. 500 mL + 400 mL = 900 mL. Total: 5 L 900 mL.",
+  "answer": "500 mL + 400 mL = 900 mL. 3 L + 2 L = 5 L. Total: 5 L 900 mL.",
   "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "?", "900"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "5", "900"]], "first": true}],
   "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "500"], ["+", "2", "400"], ["Total", "?", "?"]], "first": true}, {"k": "eq", "rows": ["3 L 500 mL", "+ 2 L 400 mL", "= ? L ? mL"]}],
   "makePics": [{"k": "gk", "p": [["row", ["grp", 3, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]], ["row", ["grp", 2, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "400 mL"}]]]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "500 mL"}], ["grp", 1, 1, {"k": "box", "t": "400 mL"}]]]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "500 mL"}], ["grp", 1, 1, {"k": "box", "t": "400 mL"}]], ["t", "? L ? mL", "r", 36]]}]
@@ -223,7 +223,7 @@
    "mL with mL.",
    "The total is 6 L 500 mL."
   ],
-  "answer": "2 L + 4 L = 6 L. 300 mL + 200 mL = 500 mL. Total: 6 L 500 mL.",
+  "answer": "300 mL + 200 mL = 500 mL. 2 L + 4 L = 6 L. Total: 6 L 500 mL.",
   "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "?", "500"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "6", "500"]], "first": true}],
   "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "2", "300"], ["+", "4", "200"], ["Total", "?", "?"]], "first": true}, {"k": "eq", "rows": ["2 L 300 mL", "+ 4 L 200 mL", "= ? L ? mL"]}],
   "makePics": [{"k": "gk", "p": [["row", ["grp", 2, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "300 mL"}]], ["row", ["grp", 4, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]]]}, {"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "300 mL"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]]]}, {"k": "gk", "p": [["grp", 6, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "300 mL"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]], ["t", "? L ? mL", "r", 36]]}]
@@ -296,7 +296,7 @@
    "mL with mL.",
    "It is 4 L 700 mL."
   ],
-  "answer": "1 L + 3 L = 4 L. 200 mL + 500 mL = 700 mL. Total: 4 L 700 mL.",
+  "answer": "200 mL + 500 mL = 700 mL. 1 L + 3 L = 4 L. Total: 4 L 700 mL.",
   "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "?", "700"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "4", "700"]], "first": true}],
   "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "1", "200"], ["+", "3", "500"], ["Total", "?", "?"]], "first": true}, {"k": "eq", "rows": ["1 L 200 mL", "+ 3 L 500 mL", "= ? L ? mL"]}],
   "makePics": [{"k": "gk", "p": [["row", ["grp", 1, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "200 mL"}]], ["row", ["grp", 3, 1, {"k": "box", "t": "1 L"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "200 mL"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "box", "t": "1 L"}], ["row", ["grp", 1, 1, {"k": "box", "t": "200 mL"}], ["grp", 1, 1, {"k": "box", "t": "500 mL"}]], ["t", "? L ? mL", "r", 36]]}]
@@ -315,7 +315,7 @@
    "Liters from liters.",
    "It is 1 L 200 mL."
   ],
-  "answer": "3 L − 2 L = 1 L. 600 mL − 400 mL = 200 mL. It is 1 L 200 mL.",
+  "answer": "600 mL − 400 mL = 200 mL. 3 L − 2 L = 1 L. It is 1 L 200 mL.",
   "keep": [0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "?", "200"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "1", "200"]], "first": true}],
   "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "3", "600"], ["−", "2", "400"], ["Left", "?", "?"]], "first": true}, {"k": "eq", "rows": ["3 L 600 mL", "− 2 L 400 mL", "= ? L ? mL"]}]
  },
@@ -335,7 +335,7 @@
    "Liters from liters.",
    "3 L 500 mL is left."
   ],
-  "answer": "5 L − 2 L = 3 L. 800 mL − 300 mL = 500 mL. 3 L 500 mL is left.",
+  "answer": "800 mL − 300 mL = 500 mL. 5 L − 2 L = 3 L. 3 L 500 mL is left.",
   "keep": [{"k": "bar", "rows": [{"parts": [[2300, "2 L 300 mL", "b", "x"], [3500, "?", "y", "d"]], "top": "5 L 800 mL"}]}, 0, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "", "?"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "?", "500"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "3", "500"]], "first": true}],
   "seePics": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["", "5", "800"], ["−", "2", "300"], ["Left", "?", "?"]], "first": true}, {"k": "eq", "rows": ["5 L 800 mL", "− 2 L 300 mL", "= ? L ? mL"]}]
  },

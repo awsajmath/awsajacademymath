@@ -25,7 +25,7 @@
    "ask": "Do we jump forward or back?",
    "look_for": {
     "right": "59",
-    "mistake": "Jumps only the tens and stops at 55."
+    "mistake": "Jumps only the ones and stops at 39."
    }
   },
   {
@@ -52,7 +52,7 @@
    "ask": "Do we jump forward or back?",
    "look_for": {
     "right": "55",
-    "mistake": "Jumps only the tens and stops at 57."
+    "mistake": "Jumps only the ones and stops at 85."
    }
   },
   {

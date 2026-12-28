@@ -1054,11 +1054,11 @@ def effdec(skill, g, level, rng):
         terms = [str(w), dstr(x)]
         if rng.random() < .5: terms.reverse()
         r = w + x; op = '+'
-        hops = [(Fraction(w), Fraction(w + int(x)), f'+{int(x)}'), (Fraction(w + int(x)), r, f'+{dstr(x - int(x))}')]
+        hops = [(Fraction(w), r - int(x), f'+{dstr(x - int(x))}'), (r - int(x), r, f'+{int(x)}')]
     elif kind == 'wminus':
         w = rng.randint(6, 10 if sup else 30); x = rng.randint(1, min(w - 2, 4 if sup else 8)) + (D(rng.randint(1, 9), 1) if sup else D(rng.randint(1, 99), 2))
         terms = [str(w), dstr(x)]; r = w - x; op = MINUS
-        hops = [(Fraction(w), Fraction(w - int(x)), f'−{int(x)}'), (Fraction(w - int(x)), r, f'−{dstr(x - int(x))}')]
+        hops = [(Fraction(w), r + int(x), f'−{dstr(x - int(x))}'), (r + int(x), r, f'−{int(x)}')]
     else:
         n = rng.randint(2, 9); near = n - D(1, 2) if rng.random() < .6 else n - D(1, 1)
         y = rng.randint(1, 9) + D(rng.randint(1, 9), 1)
@@ -1070,13 +1070,13 @@ def effdec(skill, g, level, rng):
         lo = min(lo, int(r)); start = Fraction(min(Fraction(t) for t in terms)) if op == '+' else Fraction(terms[0])
         if op == '+':
             big = max(Fraction(t) for t in terms); small = min(Fraction(t) for t in terms)
-            hops = [(big, big + int(small), f'+{int(small)}'), (big + int(small), r, f'+{dstr(small - int(small))}')] if int(small) else [(big, r, f'+{dstr(small)}')]
+            hops = [(big, r - int(small), f'+{dstr(small - int(small))}'), (r - int(small), r, f'+{int(small)}')] if int(small) else [(big, r, f'+{dstr(small)}')]
             lo = int(big)
         hi = max(lo + 1, int(max(r, Fraction(terms[0]))) + (0 if max(r, Fraction(terms[0])) == int(max(r, Fraction(terms[0]))) else 1))
         lo = min(lo, int(r))
         pic = P.dline(Fraction(lo), Fraction(hi), hi - lo, labels=[Fraction(v) for v in range(lo, hi + 1)], hops=[h for h in hops if h[0] != h[1]], box=r, fs=24)
     tip = {'wplus': 'Start with the greater number. Add the hundredths and tenths, then the ones.',
-           'wminus': 'Subtract the whole number part first, then the decimal part.',
+           'wminus': 'Subtract the decimal part first, then the whole number part.',
            'near': f'{terms[0]} is close to a whole. Add the whole, then take away the difference.'}[kind]
     return mk(skill, g, level, f'{terms[0]} {op} {terms[1]} =', ans(sr), pic, focus=bool(pic), minh=22 if sup else None,
               read=f'{terms[0]} {"plus" if op == "+" else "minus"} {terms[1]} equals what?',

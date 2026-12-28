@@ -132,26 +132,26 @@ class Ren(K):
 
 # ------------------------------------------------------------------ quick ways
 class Jump(K):
-    title = 'Jump the ones, then the rest'
-    def __init__(s, a, b, o): s.A, s.B, s.o = D(a), D(b), o; k = 1 if o == '+' else -1; s.w = D(int(s.B)); s.f = s.B - s.w; s.m = s.A + k * s.w; s.r = s.A + k * s.B; s.a = n(s.r); s.S = '+' if o == '+' else M; s.e = f'{n(a)} {s.S} {n(b)}'; s.k = k
+    title = 'Jump the decimal part, then the ones'
+    def __init__(s, a, b, o): s.A, s.B, s.o = D(a), D(b), o; k = 1 if o == '+' else -1; s.w = D(int(s.B)); s.f = s.B - s.w; s.m = s.A + k * s.f; s.r = s.A + k * s.B; s.a = n(s.r); s.S = '+' if o == '+' else M; s.e = f'{n(a)} {s.S} {n(b)}'; s.k = k      # the smallest part first (Ana, 28 Dec)
     def show(s): return s.e
     def ok(s): return s.f > 0 and s.w > 0 and s.r > 0 and s.m > 0
-    def how(s): W = 'Add' if s.k > 0 else 'Take away'; return [f'Split the second number: {n(s.B)} = {n(s.w)} + [[{n(s.f)}]]', f'{W} the ones: {n(s.A)} {s.S} {n(s.w)} = [[{n(s.m)}]]', f'{W} the rest: {n(s.m)} {s.S} {n(s.f)} = [[{s.a}]]']
+    def how(s): W = 'Add' if s.k > 0 else 'Take away'; return [f'Split the second number: {n(s.B)} = {n(s.w)} + [[{n(s.f)}]]', f'{W} the decimal part: {n(s.A)} {s.S} {n(s.f)} = [[{n(s.m)}]]', f'{W} the ones: {n(s.m)} {s.S} {n(s.w)} = [[{s.a}]]']
     def drawn(s): return bond(110, 34, n(s.B), n(s.w), n(s.f), OR, OR, RE, 46, 24, 18).replace(YE, LO)
-    def say(s): return f'{n(s.B)} is {n(s.w)} and {n(s.f)}. / I {"add" if s.k > 0 else "take away"} the ones first.'
-    def cv(s): return ([f'Make {n(s.A)} with place value counters.', f'{"Add" if s.k > 0 else "Take away"} {n(s.w)}.', f'{"Add" if s.k > 0 else "Take away"} {n(s.f)}.'], [f'Draw a number line. Start at {n(s.A)}.', f'Jump {"" if s.k > 0 else "back "}{n(s.w)}.', f'Jump {"" if s.k > 0 else "back "}{n(s.f)}.'])
-    def tools(s): lo, hi = int(min(s.A, s.r)), int(max(s.A, s.r)) + 1; p = max(pt(s.A), pt(s.B)); return [dict(k='numberline', **{'from': lo}, to=hi, step=1 if hi - lo > 2 else .5, decimals=p, labels='ends', jumps=[[fl(s.A), fl(s.m), s.S + n(s.w)], [fl(s.m), fl(s.r), s.S + n(s.f)]]), dict(k='column', op=s.o, a=n(s.A), b=n(s.B), mode='steps'), dict(k='barmodel', mode='partwhole', whole='?', parts=[fl(s.A), fl(s.B)], answer=fl(s.r)) if s.k > 0 else dict(k='barmodel', mode='partwhole', whole=fl(s.A), parts=[fl(s.B), '?'], answer=fl(s.r))]
+    def say(s): return f'{n(s.B)} is {n(s.w)} and {n(s.f)}. / I {"add" if s.k > 0 else "take away"} the decimal part first.'
+    def cv(s): return ([f'Make {n(s.A)} with place value counters.', f'{"Add" if s.k > 0 else "Take away"} {n(s.f)}.', f'{"Add" if s.k > 0 else "Take away"} {n(s.w)}.'], [f'Draw a number line. Start at {n(s.A)}.', f'Jump {"" if s.k > 0 else "back "}{n(s.f)}.', f'Jump {"" if s.k > 0 else "back "}{n(s.w)}.'])
+    def tools(s): lo, hi = int(min(s.A, s.r)), int(max(s.A, s.r)) + 1; p = max(pt(s.A), pt(s.B)); return [dict(k='numberline', **{'from': lo}, to=hi, step=1 if hi - lo > 2 else .5, decimals=p, labels='ends', jumps=[[fl(s.A), fl(s.m), s.S + n(s.f)], [fl(s.m), fl(s.r), s.S + n(s.w)]]), dict(k='column', op=s.o, a=n(s.A), b=n(s.B), mode='steps'), dict(k='barmodel', mode='partwhole', whole='?', parts=[fl(s.A), fl(s.B)], answer=fl(s.r)) if s.k > 0 else dict(k='barmodel', mode='partwhole', whole=fl(s.A), parts=[fl(s.B), '?'], answer=fl(s.r))]
     def path(s, j): L = [s.A, s.m, s.r][:j + 1]; return s.line(L)
     def line(s, L, y=74):
-        x = [30, 122, 194] if s.k > 0 else [194, 98, 26]; o = f'<path d="M8 {y}H212" stroke="#222" stroke-width="2.2"/>'          # an open number line: the small jump stays readable
-        for i, v in enumerate(L): o += f'<path d="M{x[i]} {y - 7}v14" stroke="#222" stroke-width="2.2"/>' + (hl(x[i] - 24, y + 11, 48, 24) if i == 2 else '') + tx(x[i], y + 30, n(v), 18, BL if not i else '#111') + (arc(x[i - 1], x[i], y - 8, True, s.S + n([0, s.w, s.f][i]), OR if i < 2 else RE) if i else '')
+        x = [30, 102, 194] if s.k > 0 else [194, 122, 26]; o = f'<path d="M8 {y}H212" stroke="#222" stroke-width="2.2"/>'          # an open number line: the small jump stays readable
+        for i, v in enumerate(L): o += f'<path d="M{x[i]} {y - 7}v14" stroke="#222" stroke-width="2.2"/>' + (hl(x[i] - 24, y + 11, 48, 24) if i == 2 else '') + tx(x[i], y + 30, n(v), 18, BL if not i else '#111') + (arc(x[i - 1], x[i], y - 8, True, s.S + n([0, s.f, s.w][i]), RE if i < 2 else OR) if i else '')
         return o
     def figs(s): return s.path(0), s.path(2)
     def cards(s):
         B, w, f = n(s.B), n(s.w), n(s.f); W = 'Add' if s.k > 0 else 'Take away'
-        return [('Split the second number', f'{{o:{B}}} is {{o:{w}}} and {{r:{f}}}.', bond(110, 34, B, w, f, OR, OR, RE, 46, 24, 18).replace(YE, LO)), (f'{W} the ones', f'{{b:{n(s.A)}}} {s.S} {{o:{w}}} = {{y:{n(s.m)}}}.', s.path(1)), (f'{W} the rest', f'{n(s.m)} {s.S} {{r:{f}}} = {{y:{s.a}}}. {{g:✓}}', s.path(2))], f'Do not stop at {n(s.m)}. {W} the {f} too.', f'“{W} {w}, then {f}. {s.e} = {s.a}.”'
-    fix = 'Jump the ones, then the rest.'
-    def wrong(s): return n(s.m), f'forgot the {n(s.f)}'
+        return [('Split the second number', f'{{o:{B}}} is {{o:{w}}} and {{r:{f}}}.', bond(110, 34, B, w, f, OR, OR, RE, 46, 24, 18).replace(YE, LO)), (f'{W} the decimal part', f'{{b:{n(s.A)}}} {s.S} {{r:{f}}} = {{y:{n(s.m)}}}.', s.path(1)), (f'{W} the ones', f'{n(s.m)} {s.S} {{o:{w}}} = {{y:{s.a}}}. {{g:✓}}', s.path(2))], f'Do not stop at {n(s.m)}. {W} the {w} too.', f'“{W} {f}, then {w}. {s.e} = {s.a}.”'
+    fix = 'Jump the decimal part, then the ones.'
+    def wrong(s): return n(s.A + s.k * s.w), f'forgot the {n(s.f)}'
 
 
 class Near(K):

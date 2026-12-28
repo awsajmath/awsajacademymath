@@ -142,9 +142,9 @@ D['g4-subtract-decimals-with-different-numbers-of-decimal-places'] = [Q('8.4 −
         ('7.6 − 3.24 =', '4.36', '4.4'), use='a place value chart')])]
 
 D['g4-efficient-strategies-for-adding-and-subtracting-decimals'] = [Q('15 − 4.25 = 10.75', '10.75', [
-    W('11.25', 'Kept the 0.25', 'Took 4 from 15 and wrote the 0.25 again: **15 − 4 = 11**, then .25. The 0.25 was never taken away.', 'Take away 4. Then take away 0.25 too.', [
+    W('11.25', 'Kept the 0.25', 'Took 4 from 15 and wrote the 0.25 again: **15 − 4 = 11**, then .25. The 0.25 was never taken away.', 'Take away 0.25. Then take away 4.', [
         S('Break apart 4.25', PW('4.25', '4', '0.25'), '“I have to take away **both** parts.”'),
-        S('Take away 4, then 0.25', L(10.75, (15, 11, '− 4'), (11, 10.75, '− 0.25')), '“15 − 4 = 11. The 0.25 goes too, so I go **below** 11.”'),
+        S('Take away 0.25, then 4', L(10.75, (15, 14.75, '− 0.25'), (14.75, 10.75, '− 4')), '“15 − 0.25 = 14.75. Then 14.75 − 4 = 10.75. That is **below** 11.”'),
         S('Test it', C('10.75', ' 4.25', '+', top={1: '1', 3: '1'}, ans='15.00'), '“10.75 and 4.25 make 15. **15 − 4.25 = 10.75**”')],
         ('12 − 3.25 =', '8.75', '9.25'), use=NLT),
     W('11.75', 'Forgot the exchange', 'Did **1 − 0.25 = 0.75**, which is right, but still had 15 ones: **15 − 4 = 11**.', 'I used 1 of the ones. Now there are 14.', [

@@ -69,7 +69,7 @@
    "say": "I add the tens: 20 + 10 + 30 = 60.",
    "ask": "What is 23 + 14 + 31?",
    "look_for": {
-    "right": "60 · 8 · 60 + 8 = 68",
+    "right": "8 · 60 · 60 + 8 = 68",
     "mistake": "Writes 14: adds 6 tens and 8 ones as 6 + 8."
    }
   },
@@ -78,7 +78,7 @@
    "say": "I look for a 10 in the ones: 6 + 4 = 10.",
    "ask": "What is 16 + 24 + 35 + 12?",
    "look_for": {
-    "right": "70 · 17 · 70 + 17 = 87",
+    "right": "17 · 70 · 70 + 17 = 87",
     "mistake": "Writes 75: leaves out 12 and adds only three numbers."
    }
   },
@@ -87,7 +87,7 @@
    "say": "Talk to your partner about who is right and why.",
    "ask": "What is 32 + 15 + 21?",
    "look_for": {
-    "right": "Dana: Tens 60, ones 8. 60 + 8 = 68",
+    "right": "Dana: Ones 8, tens 60. 60 + 8 = 68",
     "mistake": "Jassim: counts the 6 tens as 6 ones."
    }
   },
@@ -96,7 +96,7 @@
    "say": "4 + 6 = 10, so find that 10 first.",
    "ask": "What is 14 + 26 + 33?",
    "look_for": {
-    "right": "Tens 60. Ones 4 + 6 = 10, + 3 = 13. 60 + 13 = 73",
+    "right": "Ones 4 + 6 = 10, + 3 = 13. Tens 60. 60 + 13 = 73",
     "mistake": "Writing 63: losing the new ten."
    }
   },
@@ -123,7 +123,7 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "What is 12 + 23 + 31?",
    "look_for": {
-    "right": "Tens 60, ones 6. 66",
+    "right": "Ones 6, tens 60. 66",
     "mistake": "Writes 12: adds 6 tens and 6 ones as 6 + 6."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Find a 10 in the ones first.",
    "ask": "What is 17 + 13 + 25?",
    "look_for": {
-    "right": "Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55",
+    "right": "Ones 7 + 3 = 10, + 5 = 15. Tens 40. 40 + 15 = 55",
     "mistake": "Writes 45: adds 15 ones but forgets the new ten."
    }
   },
@@ -150,7 +150,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "Problem 1: What is 12 + 23 + 31?",
    "look_for": {
-    "right": "1: Tens 60, ones 6. 66 · 2: Tens 40. Ones 7 + 3 = 10, + 5 = 15. 40 + 15 = 55 · 3: 10 + 20 + 30 = 60 · 14 + 16 + 30 = 60 · 16 + 20 + 24 = 60. The order can change.",
+    "right": "1: Ones 6, tens 60. 66 · 2: Ones 7 + 3 = 10, + 5 = 15. Tens 40. 40 + 15 = 55 · 3: 10 + 20 + 30 = 60 · 14 + 16 + 30 = 60 · 16 + 20 + 24 = 60. The order can change.",
     "mistake": "Problem 1: Writes 12: adds 6 tens and 6 ones as 6 + 6."
    }
   },
@@ -204,7 +204,7 @@
    "say": "Look for two ones that make 10.",
    "ask": "What is 19 + 11 + 36?",
    "look_for": {
-    "right": "9 + 1 = 10. Tens 50, ones 16. 66",
+    "right": "9 + 1 = 10. Ones 16, tens 50. 66",
     "mistake": "Writing 56: losing the new ten."
    }
   },
