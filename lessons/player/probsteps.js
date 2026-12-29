@@ -3456,7 +3456,10 @@
       fracNodes(c);
       c.querySelectorAll('.mglue').forEach(x => x.replaceWith(...x.childNodes));   // the player's no-break wrap can start inside a decimal: 0.<348 = 0>.3
     }
-    return (raw ? cleanRaw : clean)(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '').replace(/(^|[.?!:]\s)\d{1,2}\.(?=\s)/g, '$1 ').replace(/\s+/g, ' ').trim();   // no list numbers ("1." at the start or after a sentence; keep "than 45.")
+    const t = (raw ? cleanRaw : clean)(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '');
+    // raw: no list numbers ("1." at the start or after a sentence; keep "than 45."). As shown: every number stays, a list's too. The 5 of
+    // "Juice : water = 2 : 5. There are 6 cups" and the 0 of "0. □ □" look the same, and the top of the Steps lost them (Audit 3.0)
+    return (raw ? t.replace(/(^|[.?!:]\s)\d{1,2}\.(?=\s)/g, '$1 ') : t).replace(/\s+/g, ' ').trim();
   }
   // the problem's answer boxes, in the order of its □ (the joined digit box, its key in data-an)
   function boxesOf(el) {
@@ -5087,7 +5090,7 @@
       if (want && !has) {
         const v = String(b.el.dataset.v || ''), d = v.replace(/[^0-9]/g, ''), cells = [...b.el.querySelectorAll(':scope > .jd')];
         cells.forEach(c => { if (!c.querySelector('.kd')) c.insertAdjacentHTML('beforeend', '<span class="kd"></span>'); });   // a digit cell written with no digit inside
-        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v) && !(/[.]/.test(v) && !b.el.querySelector('.ps-sep'))) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
+        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v) && !/\d,?\s+\d/.test(v) && !(/[.]/.test(v) && !b.el.querySelector('.ps-sep'))) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });      // never a list: 25, 25 read 2525 in its 4 cells (Audit 3.0)
         else if (!v && st.boxes.length > 1) { b.el.classList.add('ps-filled'); return; }      // which part goes here is not known: it stays empty
         else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${stackFr(esc(v || '✓'))}</span></span>`;
         b.el.querySelectorAll('.ps-sep').forEach(x => x.classList.add('on'));
