@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Count on to 3:00 first, then on to 4:35.",
+   "say": "Jump 1 hour to 3:50 first, then count on to 4:35.",
    "ask": "How long is Omar at the park?",
    "look_for": {
     "right": "1 hour and 45 minutes",

@@ -108,9 +108,9 @@
  "youdo-6": {
   "goal": "We find: 2 ways that work.",
   "steps": [
-   "5 thousands − 4 thousands = 1 thousand. Put 4 first.",
+   "Less than 2,000: only 1 thousand can be left. 5 − 4 = 1, so put 4 first.",
    "Put 1, 2 and 3 in the other places.",
-   "7 − 1 = 6, 8 − 2 = 6 and 6 − 3 = 3.",
+   "Now subtract, ones first: 6 − 3 = 3, 8 − 2 = 6, 7 − 1 = 6, 5 − 4 = 1.",
    "So 5,786 − 4,123 = 1,663. Now find another way."
   ],
   "why": "Taking away more thousands gives a smaller answer.",

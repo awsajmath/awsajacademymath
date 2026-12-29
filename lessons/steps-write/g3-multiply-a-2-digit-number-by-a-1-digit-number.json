@@ -169,8 +169,8 @@
   "goal": "We find: 5 × 32 = ?",
   "steps": [
    "Break apart 32: 30 + 2.",
-   "30 × 5 = 150. 2 × 5 = 10.",
-   "150 + 10 = 160.",
+   "2 × 5 = 10. 30 × 5 = 150.",
+   "10 + 150 = 160.",
    "So 5 × 32 = 160."
   ],
   "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 32.",
@@ -252,8 +252,8 @@
   "goal": "We find: 52 × 5 = ?",
   "steps": [
    "Break apart 52: 50 + 2.",
-   "50 × 5 = 250. 2 × 5 = 10.",
-   "250 + 10 = 260.",
+   "2 × 5 = 10. 50 × 5 = 250.",
+   "10 + 250 = 260.",
    "So 52 × 5 = 260."
   ],
   "why": "Multiplying each part by 5 and adding gives the same as multiplying all of 52.",
@@ -268,8 +268,8 @@
   "goal": "We find: 38 × 6 = ?",
   "steps": [
    "Break apart 38: 30 + 8.",
-   "30 × 6 = 180. 8 × 6 = 48.",
-   "180 + 48 = 228.",
+   "8 × 6 = 48. 30 × 6 = 180.",
+   "48 + 180 = 228.",
    "So 38 × 6 = 228."
   ],
   "why": "Multiplying each part by 6 and adding gives the same as multiplying all of 38.",
@@ -366,14 +366,14 @@
   "goal": "We decide: true or false, for each one.",
   "steps": [
    "4 × 25: 25, 50, 75, 100. True.",
-   "3 × 40 = 120 and 3 × 6 = 18.",
-   "120 + 18 = 138, not 128. False.",
+   "3 × 6 = 18 and 3 × 40 = 120.",
+   "18 + 120 = 138, not 128. False.",
    "So circle True, then False."
   ],
   "why": "4 × 25 is 100. 3 × 46 is 138, not 128.",
   "say": [
    "4 × 25 = 100. True.",
-   "120 + 18 = 138.",
+   "18 + 120 = 138.",
    "138 is not 128. False."
   ],
   "answer": "4 × 25 = 100 is true. 3 × 46 = 128 is false: it is 138.",
