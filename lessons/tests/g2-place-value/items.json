@@ -966,7 +966,7 @@
     {
      "id": "G2_Hundreds",
      "title": "Hundreds",
-     "week": "W02",
+     "week": "W01",
      "codes": [
       "2.NBT.A.1"
      ],
@@ -980,7 +980,7 @@
       "2.NBT.A.1",
       "2.NBT.A.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Partition_numbers_to_1000",
@@ -988,15 +988,6 @@
      "week": "W02",
      "codes": [
       "2.NBT.A.1",
-      "2.NBT.A.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G2_Read_write_numbers_to_1000",
-     "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-     "week": "W02",
-     "codes": [
       "2.NBT.A.3"
      ],
      "tested": true
@@ -1011,13 +1002,31 @@
      "tested": false
     },
     {
+     "id": "G2_Read_write_numbers_to_1000",
+     "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+     "week": "W02",
+     "codes": [
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
      "id": "G2_Hundreds_tens_and_ones",
      "title": "Hundreds, tens and ones",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1"
      ],
      "tested": false
+    },
+    {
+     "id": "G2_Find_1_10_or_100_more_or_less",
+     "title": "Find 1, 10 or 100 more or less",
+     "week": "W03",
+     "codes": [
+      "2.NBT.B.8"
+     ],
+     "tested": true
     },
     {
      "id": "G2_Compare_numbers_to_1000",
@@ -1029,9 +1038,27 @@
      "tested": true
     },
     {
+     "id": "G2_Order_numbers_to_1000",
+     "title": "Order numbers to 1,000",
+     "week": "W03",
+     "codes": [
+      "2.NBT.A.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Count_in_50s",
+     "title": "Count in 50s",
+     "week": "W03",
+     "codes": [
+      "2.NBT.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G2_Number_line_to_100",
      "title": "Number line to 100",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1046,7 +1073,7 @@
       "2.MD.B.6",
       "2.NBT.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Estimate_on_a_number_line_to_1000",
@@ -1061,29 +1088,35 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Priority pre 3",
+      "where": "G2.NBT.1 Priority pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Priority pre 6",
+      "where": "G2.NBT.1 Priority pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Number_line_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Priority post 3",
+      "where": "G2.NBT.1 Priority",
+      "rule": "coverage",
+      "msg": "2.NBT.B.8: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Priority post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Priority post 6",
+      "where": "G2.NBT.1 Priority post 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Number_line_to_100 as the lesson has it"
      },
@@ -1103,13 +1136,31 @@
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
+      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Priority",
+      "rule": "sampled",
       "msg": "\"Break apart numbers to 1,000 in different ways\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W02) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Order numbers to 1,000\" (G2_Order_numbers_to_1000, W03) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Number line to 1,000\" (G2_Number_line_to_1000, W04) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1152,7 +1203,7 @@
         "id": "G2_Hundreds",
         "title": "Hundreds",
         "url": "/lessons/g2-hundreds/",
-        "week": "W02",
+        "week": "W01",
         "problem": "You Do 1",
         "helper": "bags"
        },
@@ -1165,50 +1216,6 @@
       {
        "id": "G2_NBT_1-priority-pre-2",
        "n": 2,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. The parts are 600, 30 and 8. What is the whole? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "638",
-       "accept": [
-        "638"
-       ],
-       "paper_answer": "638",
-       "answer_full": "638",
-       "points": 1,
-       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G2_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g2-represent-numbers-to-1000/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "part_whole"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8",
-        "20": "30",
-        "500": "600",
-        "527": "638"
-       }
-      },
-      {
-       "id": "G2_NBT_1-priority-pre-3",
-       "n": 3,
        "ccss": [
         "2.NBT.A.1",
         "2.NBT.A.3"
@@ -1234,7 +1241,7 @@
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Break apart numbers to 1,000",
@@ -1247,8 +1254,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_1-priority-pre-4",
-       "n": 4,
+       "id": "G2_NBT_1-priority-pre-3",
+       "n": 3,
        "ccss": [
         "2.NBT.A.3"
        ],
@@ -1287,6 +1294,47 @@
         "40": "10",
         "900": "700",
         "947": "718"
+       }
+      },
+      {
+       "id": "G2_NBT_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Find 1 more than 399.",
+       "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "400",
+       "accept": [
+        "400"
+       ],
+       "paper_answer": "400",
+       "answer_full": "400",
+       "points": 1,
+       "help": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 more than 399 is ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "week": "W03",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "299": "399",
+        "300": "400"
        }
       },
       {
@@ -1334,6 +1382,47 @@
        "id": "G2_NBT_1-priority-pre-6",
        "n": 6,
        "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Each pack has 50 cards. How many cards?",
+       "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "100",
+       "accept": [
+        "100"
+       ],
+       "paper_answer": "100 cards",
+       "answer_full": "100 cards",
+       "points": 1,
+       "help": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cards",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "packs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "200": "100"
+       }
+      },
+      {
+       "id": "G2_NBT_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
@@ -1358,60 +1447,17 @@
        "answer_line": "Each interval is worth ___ It counts up in ___ s.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
         "url": "/lessons/g2-number-line-to-100/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_1-priority-pre-7",
-       "n": 7,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Write the number halfway.",
-       "form_prompt": "Write the number halfway.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "250",
-       "accept": [
-        "250"
-       ],
-       "paper_answer": "250",
-       "answer_full": "250",
-       "points": 1,
-       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-7.png",
-       "source_lesson": {
-        "id": "G2_Number_line_to_1000",
-        "title": "Number line to 1,000",
-        "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W04",
-        "problem": "You Do 4",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "300": "200",
-        "350": "250",
-        "400": "300"
-       }
       },
       {
        "id": "G2_NBT_1-priority-pre-8",
@@ -1498,7 +1544,7 @@
         "id": "G2_Hundreds",
         "title": "Hundreds",
         "url": "/lessons/g2-hundreds/",
-        "week": "W02",
+        "week": "W01",
         "problem": "You Do 1",
         "helper": "bags"
        },
@@ -1511,50 +1557,6 @@
       {
        "id": "G2_NBT_1-priority-post-2",
        "n": 2,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. The parts are 700, 30 and 5. What is the whole? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "735",
-       "accept": [
-        "735"
-       ],
-       "paper_answer": "735",
-       "answer_full": "735",
-       "points": 1,
-       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-2.png",
-       "source_lesson": {
-        "id": "G2_Represent_numbers_to_1000",
-        "title": "Represent numbers to 1,000",
-        "url": "/lessons/g2-represent-numbers-to-1000/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "part_whole"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5",
-        "20": "30",
-        "500": "700",
-        "527": "735"
-       }
-      },
-      {
-       "id": "G2_NBT_1-priority-post-3",
-       "n": 3,
        "ccss": [
         "2.NBT.A.1",
         "2.NBT.A.3"
@@ -1579,7 +1581,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Break apart numbers to 1,000",
@@ -1592,8 +1594,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_1-priority-post-4",
-       "n": 4,
+       "id": "G2_NBT_1-priority-post-3",
+       "n": 3,
        "ccss": [
         "2.NBT.A.3"
        ],
@@ -1632,6 +1634,47 @@
         "40": "20",
         "900": "600",
         "947": "628"
+       }
+      },
+      {
+       "id": "G2_NBT_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Find 1 more than 199.",
+       "form_prompt": "Find 1 more than 199. 1 more than 199 is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200",
+       "points": 1,
+       "help": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1 more than 199 is ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "week": "W03",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "299": "199",
+        "300": "200"
        }
       },
       {
@@ -1679,6 +1722,47 @@
        "id": "G2_NBT_1-priority-post-6",
        "n": 6,
        "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Each pack has 50 cards. How many cards?",
+       "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300 cards",
+       "answer_full": "300 cards",
+       "points": 1,
+       "help": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cards",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G2_Count_in_50s",
+        "title": "Count in 50s",
+        "url": "/lessons/g2-count-in-50s/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "packs"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "6",
+        "200": "300"
+       }
+      },
+      {
+       "id": "G2_NBT_1-priority-post-7",
+       "n": 7,
+       "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
        ],
@@ -1709,60 +1793,17 @@
        "answer_line": "75 is between ___ and ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-7.png",
        "source_lesson": {
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
         "url": "/lessons/g2-number-line-to-100/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_1-priority-post-7",
-       "n": 7,
-       "ccss": [
-        "2.MD.B.6",
-        "2.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
-       "prompt": "Write the number halfway.",
-       "form_prompt": "Write the number halfway.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "450",
-       "accept": [
-        "450"
-       ],
-       "paper_answer": "450",
-       "answer_full": "450",
-       "points": 1,
-       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-7.png",
-       "source_lesson": {
-        "id": "G2_Number_line_to_1000",
-        "title": "Number line to 1,000",
-        "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W04",
-        "problem": "You Do 4",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "300": "400",
-        "350": "450",
-        "400": "500"
-       }
       },
       {
        "id": "G2_NBT_1-priority-post-8",

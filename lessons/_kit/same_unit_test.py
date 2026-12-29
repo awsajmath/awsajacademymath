@@ -29,7 +29,7 @@ slug = {T.lesson_slug(l.L): l.L['id'] for l in by[Z] + bor[Z]}
 def words(s):
     s = s.replace(f'background:{color[A]}">{name[A]}', f'background:{color[Z]}">{name[Z]}').replace(name[A], name[Z])
     s = s.replace(f'({per[A]} new lessons a week)', f'({per[Z]} new lessons a week)')
-    s = re.sub(r'(<a href="\.\./\.\./([a-z0-9-]+)/">[^<]*</a><br><span style="?color:#555"?>)W\d\d', lambda m: m.group(1) + f'W{wZ[slug[m.group(2)]]:02d}' if m.group(2) in slug else m.group(0), s)
+    s = re.sub(r'(<a href="\.\./\.\./([a-z0-9-]+)/">[^<]*</a>(?:<br>| )<span style="?color:#555"?>)W\d\d', lambda m: m.group(1) + f'W{wZ[slug[m.group(2)]]:02d}' if m.group(2) in slug else m.group(0), s)
     return re.sub(r'( teaches by )W\d\d', rf'\g<1>W{tw[Z]:02d}', s)
 
 
@@ -40,6 +40,7 @@ for f in v['forms'].values():
     for it in f['items']:
         s = it.get('source_lesson') or {}
         if s.get('id') in wZ and s.get('week'): s['week'] = f'W{wZ[s["id"]]:02d}' if isinstance(s['week'], str) else wZ[s['id']]
+for x in (v.get('gate') or {}).get('findings') or []: x['msg'] = re.sub(r'\((\w+), W\d\d\)', lambda m: f'({m.group(1)}, W{wZ[m.group(1)]:02d})' if m.group(1) in wZ else m.group(0), x['msg'])
 V[Z] = v
 for f in glob.glob(os.path.join(D, 'img', f'*-{Z}-*')): os.remove(f)
 for f in glob.glob(os.path.join(D, 'img', f'*-{A}-*')): shutil.copy(f, f.replace(f'-{A}-', f'-{Z}-'))
