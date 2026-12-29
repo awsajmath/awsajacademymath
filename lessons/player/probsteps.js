@@ -211,8 +211,8 @@
       }
       if (!exch || A2.some((x, j) => x - dig(b, j) < 0)) return null;
     }
-    const L = views[views.length - 1]; L.final = true; L.now = []; L.done = done.slice();
-    script[script.length - 1].fill = [0];
+    // the answer is a step of its own: the last column keeps its words (Audit 3.0: "Tens: 3 + 2 + 1 = 6" was never said)
+    step({ text: `So ${fmt(a)} ${OPS[op]} ${fmt(b)} = ${fmt(r)}.`, say: `So ${fmt(a)} ${OPS[op]} ${fmt(b)} = ${fmt(r)}.`, ask: op === '+' ? 'Which column did we add last?' : 'How can we check the answer?', lit: [r], fill: [0] }, { now: [], final: true });
     return { kind: 'column', vis: 'column', a, b, r, op, views, script, ans: String(r), atoms: true };
   }
   /* M16 (Tim, 8 Dec): money and decimal addition and subtraction in columns. The points lined up (riyals under riyals,
@@ -330,9 +330,7 @@
         step({ text: inB ? `${Cap(NM(j))}: ${A2[j]} − ${y} = ${d}.` : `${Cap(NM(j))}: bring down the ${d}.`, say: inB ? `Take away the ${NM(j)}: ${A2[j]} − ${y} is ${d}.` : `Nothing to take from the ${NM(j)}: we write ${d}.`, lit: [] }, { lit: j });
       }
     }
-    const L = script[script.length - 1], LV = views[views.length - 1];
-    L.text = L.text.replace(/\s*$/, ' ') + So; L.say = (L.say || '').replace(/\s*$/, ' ') + So; L.fill = [0]; LV.final = true;
-    L.ask = op === '+' ? 'Why do we line up the points?' : 'How can we check the answer?';
+    step({ text: So, say: So, ask: op === '+' ? 'Why do we line up the points?' : 'How can we check the answer?', lit: [], fill: [0] }, { final: true });   // a step of its own, as in colAtoms
     const why = op === '+' ? (money ? 'We line up the points, so riyals add to riyals and dirhams to dirhams.' : `We line up the points, so ones add to ones and ${NM(dp - 1)} to ${NM(dp - 1)}.`)
       : `Check: ${sR} + ${sB} = ${sA}.`;
     return { kind: 'column', vis: 'column', dec: true, money, dp, D, op, a: +A, b: +B, r: ir / sc, sA, sB, sR, views, script, why, ans: Q + keyS };
@@ -3506,6 +3504,45 @@
   }
   // the words of the problem line without its tables, which are drawn (headPics), not read out as a row of words; \u0003: a table's box keeps its place
   function headWords(it, t) { const node = nodeOf(it); node.querySelectorAll('table').forEach(e => { const w = textOf(e); if (w && !headOut(e, node) && t.includes(w)) t = t.replace(w, () => w.replace(/[^□]/g, '').replace(/□/g, '\u0003') + ' ').trim(); }); return t; }
+  /* the problem line keeps the lines of its slide (Audit 3.0: "128 + □ = □ 128 + □ = □" ran together and broke in the middle). q: the words
+     as they come to the window; the same words back with \u0002 ... \u0005 round each line that is a number sentence, a line with answer boxes
+     or a line with choices, and \u000e ... \u000f round a choice. A slide that starts with Talk first hides its sentence frame (.tfone, player.css),
+     so a frame line that only gives the thinking away ("There are 5 intervals. 500 ÷ 5 = 100 each") is not at the top either; one with a box stays.
+     null: the words do not match the slide's, the line stays as it was. */
+  function headLines(it, q) {
+    const n0 = nodeOf(it); if (!n0) return null;
+    const d = n0.cloneNode(true), hid = d.classList.contains('tfone') && !!d.querySelector(':scope > .talkf') && !!d.querySelector('.pvis svg, .pvis img, .pvis table, .gside, .vis');
+    d.querySelectorAll('table br, table div, table p, .sfrac br, .jbox br').forEach(e => e.setAttribute('data-nl', ''));
+    d.querySelectorAll('.sch, .spick').forEach(e => { e.prepend('\u000e'); e.append('\u000f'); });
+    d.querySelectorAll('.tfr > span:nth-child(even)').forEach(e => e.after(' \u0002 '));   // a statement and its True, False
+    d.querySelectorAll('br:not([data-nl])').forEach(e => e.replaceWith(' \u0002 '));
+    d.querySelectorAll('div:not([data-nl]), p:not([data-nl]), li').forEach(e => { if (hid && e.classList.contains('frame') && !e.classList.contains('tfinfo')) { e.prepend('\u0007 '); e.append(' \u0008'); } e.before(' \u0002 '); e.after(' \u0002 '); });
+    const M = []; let line = 0, fr = false; textOf(d).split(' ').forEach(w => { if (w === '\u0002') line++; else if (w === '\u0007') fr = true; else if (w === '\u0008') fr = false; else if (w) M.push({ w, line, fr }); });
+    const bare = w => w.replace(/[\u000e\u000f]/g, ''), Q = q.replace(/[\u0002]/g, ' ').split(/\s+/).filter(Boolean), out = []; let m = 0;
+    for (const w of Q) {
+      if (/^[\u0001\u0003]+$/.test(w)) { out.push({ w, line: out.length ? out[out.length - 1].line : 0 }); continue; }
+      let k = m; while (k < M.length && bare(M[k].w) !== w) k++;
+      if (k >= M.length || k > m && !/[\u0001\u0003]/.test(q)) return null;
+      out.push(M[k]); m = k + 1;
+    }
+    const L = []; out.forEach(o => { const l = L[L.length - 1]; if (l && l.line === o.line) l.w.push(o.w); else L.push({ line: o.line, fr: o.fr, w: [o.w] }); });
+    // a line the slide only broke for room ("50 more than 150" / "is □", "400 → □ →" / "□ → □") is one line here
+    for (let i = L.length - 1; i > 0; i--) if (L[i].fr === L[i - 1].fr && (/^(is|are|and|or|=|→)$/.test(L[i].w[0]) || /^[→=+−×÷]$/.test(L[i - 1].w[L[i - 1].w.length - 1]))) { L[i - 1].w.push(...L[i].w); L.splice(i, 1); }
+    const has = l => /[□\u000e\u0001\u0003]/.test(l.t); L.forEach(l => { l.t = l.w.join(' '); });
+    const F = L.filter(l => l.fr), box = F.some(has), keep = L.filter(l => !l.fr || has(l) || box && /=/.test(l.t));
+    if (!keep.length || L.length < 2) return null;
+    // a line of numbers (or of choices), short enough to stay whole; a story or an instruction runs on
+    const eq = l => l.line !== keep[0].line && /[=→<>≈□\u000e]/.test(l.t) && l.t.length <= (/\u000e/.test(l.t) ? 90 : 60);
+    return keep.map(l => eq(l) ? `\u0002${l.t.replace(/[\s.]+$/, '')}\u0005` : l.t).join(' ');
+  }
+  // the choices of each line as chips, the right one ringed on the last step when the answer names one for each line ("Yes · No (110) · Yes")
+  function headChips(h, ans) {
+    const G = []; h = h.replace(/\u000e([^\u000f]*)\u000f(?:\s*\u000e[^\u000f]*\u000f)*/g, g => { G.push(g.split('\u000f').map(x => x.replace(/\u000e/g, '').trim()).filter(Boolean)); return `\u000e${G.length - 1}\u000f`; });
+    if (!G.length) return h;
+    const A = clean(ans || '').replace(/^answer:\s*/i, '').split(/\s*·\s*|[.;]\s+/).map(x => x.trim().toLowerCase()).filter(Boolean), txt = x => x.replace(/<[^>]*>/g, '').trim().toLowerCase();
+    const on = G.map((g, i) => A.length === G.length && G.length > 1 || G.length === 1 && g.length === 2 && A.length ? g.findIndex(x => A[i] === txt(x) || A[i].startsWith(txt(x)) && /^[\s.,(:]/.test(A[i].slice(txt(x).length))) : -1), all = on.every(x => x >= 0);
+    return h.replace(/\u000e(\d+)\u000f/g, (m, i) => `<span class="ps-chs">${G[i].map((c, j) => `<span class="ps-ch"${all && on[i] === j ? ' data-on="1"' : ''}>${c}</span>`).join('')}</span>`);
+  }
   let headN = 0;
   function headCopy(p) {
     const c = p.el.cloneNode(true), n = 'psh' + (++headN) + '-', all = [c, ...c.querySelectorAll('*')], svg = c.tagName.toLowerCase() === 'svg';
@@ -4636,8 +4673,11 @@
     // number sentences on their own lines on the slide ("8 + □ = 15", "7 + □ = 15") come here as one line: each keeps together, with a gap before it
     qtext = qtext.replace(/(=\s*(?:\d[\d,]*(?:\.\d+)?|□))\s+(?=(?:\d[\d,]*(?:\.\d+)?|□)\s*[+−×÷]\s*(?:\d|□))/g, '$1 \u0002 ');
     if (!data.src.example) qtext = headWords(it, qtext);
+    const own = !data.src.example && !ask ? headLines(it, qtext) : null; if (own) qtext = own;   // the slide's own lines
     const qh = stackFr(noteHTML(qtext.replace(/\s*\.\s*\./g, '.').replace(/^[\s.]+|[\s.]+$/g, ''), given, [], false)).replace(/[□\u0003]/g, c => c === '□' ? ansBox(boxes[bi], bi++, data) : `<span hidden>${ansBox(boxes[bi], bi++, data)}</span>`);
-    qline.innerHTML = `<span class="ps-qt">${qh.split(/\s*\u0002\s*/).map((t, j) => j ? `<span class="ps-eqs">${t}</span>` : t).join(' ')}</span>`;
+    if (own) { const h = headChips(qh, data.src.answer).replace(/\u0002([^\u0005]*)\u0005/g, '<span class="ps-eqs">$1</span>'), many = (h.match(/class="ps-eqs"/g) || []).length > 1;
+      qline.innerHTML = `<span class="ps-qt${many ? ' ps-many' : ''}">${many ? h.replace('<span class="ps-eqs">', '<br><span class="ps-eqs">') : h}</span>`; }
+    else qline.innerHTML = `<span class="ps-qt">${qh.split(/\s*\u0002\s*/).map((t, j) => j ? `<span class="ps-eqs">${t}</span>` : t).join(' ')}</span>`;
     if (cs) { const qt = qline.querySelector('.ps-qt'); qt.innerHTML = qt.innerHTML.replace('\u0001', `<span class="ps-chs">${cs.ch.map((t, j) => `<span class="ps-ch" data-i="${j}">${esc(t)}</span>`).join('')}</span>`); }
     // a box after a whole sentence ("Multiply 24 × 15."): room before it, and wide enough to look like a place for the answer
     qline.querySelectorAll('.ps-abox').forEach(b => { const t = b.previousSibling; if (t && t.nodeType === 3 && /[.!?]\s*$/.test(t.data) && b.querySelectorAll(':scope>.jd').length === 1) b.classList.add('ps-after'); });
@@ -4747,7 +4787,14 @@
     // steps-write "boxes": what goes in each □ of the problem line, in order, written by hand ("" = leave it to the rules below)
     const own = data.src.write && data.src.write.boxes; if (own && own[i] && own.length === (String(data.src.prompt || '').match(/□/g) || []).length) return own[i];
     const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
-    const v = inBox(keyVal(data, i), P, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
+    let v = inBox(keyVal(data, i), P, i);
+    // "Find all": the answer is a list, then a sentence ("5, 6 and 7. With 8, the number is 5"). One box holds the list only; as many boxes as
+    // numbers hold one each (Audit 3.0: a whole sentence stood in the box, or the boxes stayed empty)
+    const list = x => { const m = /^\s*((?:QR\s*)?\d[\d,.]*(?:(?:\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+)(?:QR\s*)?\d[\d,.]*)*)(?=\s*$|\.?\s+[A-Za-z(]|\.$)/.exec(String(x || '')); return m ? m[1].replace(/[.,]+$/, '') : ''; };
+    const nB = (String(P || '').match(/□/g) || []).length, l0 = nB > 1 ? list(data.src.answer) : '', l1 = l0 ? l0.replace(/(\d),(?=\d{3}(?!\d))/g, '$1\u0001').split(/\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).map(x => x.replace(/\u0001/g, ',').trim()).filter(Boolean) : [];
+    if (l1.length === nB && nB > 2 && (!v || /[a-z✓]/i.test(v))) v = l1[i];
+    else if (/^\s*\d[\d,.]*(?:\s*,|\s+(?:and|or)\s|\.\s+[A-Z])/.test(String(v)) && /\.\s+[A-Z]/.test(String(v))) v = list(v) || v;
+    const eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
   }
   // boxes whose written answer is a sentence, a letter or a unit too many, read one by one (23 Dec). The key is a hash of the
@@ -5099,7 +5146,7 @@
       b.el.classList.toggle('ps-fill-now', want && at === k);
     });
     if (st.cs && st.cs.rights.length) { (st.box || document).querySelectorAll('.ps-q .ps-ch').forEach(c => c.classList.toggle('ps-ch-on', st.cs.rights.includes(+c.dataset.i) && k >= M - 1)); }
-    st.box.querySelectorAll('.ps-ask .ps-ch[data-on]').forEach(c => { const at = steps.findIndex(x => x.text === `Circle ${c.textContent}.`); c.classList.toggle('ps-ch-on', k >= (at < 0 ? M - 1 : at)); });   // "Circle 4." as a step of its own: ringed right there
+    st.box.querySelectorAll('.ps-qt .ps-ch[data-on]').forEach(c => { const at = steps.findIndex(x => x.text === `Circle ${c.textContent}.`); c.classList.toggle('ps-ch-on', k >= (at < 0 ? M - 1 : at)); });   // "Circle 4." as a step of its own: ringed right there
     // the given numbers the step uses light up in the problem line too
     const s = steps[k] || {}, lit = s.lit ? s.lit : nums(s.text + ' ' + (s.change || ''));
     st.box.querySelectorAll('.ps-q .ps-r-given').forEach(e => { const v = +e.textContent.replace(/,/g, ''); e.classList.toggle('ps-lit', lit.some(x => near(x, v))); });
