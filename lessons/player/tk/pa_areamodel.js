@@ -86,7 +86,7 @@
        tens, hundreds   5 × 60 is 5 × 6 tens
        divide           fill the box with easy chunks of the side you know, what is left each time, add the chunks (+ left over)
        fractions        the columns, the rows, the parts where they cross, out of all the parts */
-  const N0 = x => String(x).replace(/\B(?=(\d{3})+(?!\d))/g, ','), sp = (k, x) => `<span class="dm-${k}">${x}</span>`, bb = x => `<b>${x}</b>`, EO = '<span class="eq-op">=</span>', KEY = ['o', 'g', 'y'];
+  const N0 = x => String(x).replace(/^\d+/, w => w.replace(/\B(?=(\d{3})+(?!\d))/g, ',')), sp = (k, x) => `<span class="dm-${k}">${x}</span>`, bb = x => `<b>${x}</b>`, EO = '<span class="eq-op">=</span>', KEY = ['o', 'g', 'y'];
   const unitOf = v => v % 1000 === 0 ? [1000, 'thousand'] : v % 100 === 0 ? [100, 'hundred'] : v % 10 === 0 ? [10, 'ten'] : [1, 'one'];
   function planMul(ARR, G, a, b, xs, ys) {
     const X = sum(xs), Yv = sum(ys), T0 = a * b, L = [], E = TK.EQ, post = G.post || [], pre = G.pre || [], add = (say, D, mv, tr) => L.push({ say, D, mv, try: tr });
@@ -123,6 +123,17 @@
     }
     return { kind: 'mul', eq: ARR.oneLine(eq), steps: ARR.steps(L), end, hint: 'Tap a part to see its product.' };
   }
+  // 3.4 × 0.5: the same box, the sides split into ones, tenths and hundredths
+  function planDec(ARR, a, b, xs, ys) {
+    if (xs.length > 4 || ys.length > 3) return null; const E = TK.EQ, L = [], M = (x, y) => N0(round(x * y, 6)), T = M(a, b), many = xs.length * ys.length > 1, add = (say, D, mv) => L.push({ say, D, mv });
+    const [X, Y] = [round(sum(xs), 6), round(sum(ys), 6)], xl = xs.map(v => ({ t: N0(v), k: xs.length > 1 ? 'n' : 'y' })), yl = ys.map((v, i) => ({ t: N0(v), k: ys.length > 1 ? KEY[i] : 'y' }));
+    const D = (n, c) => ({ look: 'box', xs, ys, xl, yl, cells: ys.map((y, i) => xs.map((x, j) => i < n ? { t: M(x, y), f: ys.length > 1 ? KEY[i] : KEY[j % 2] } : null)), cap: c || null });
+    add(`Draw a box. The sides are ${sp('y', N0(a))} and ${sp('y', N0(b))}.`, { look: 'box', xs: [X], ys: [Y], xl: [{ t: N0(X), k: 'y' }], yl: [{ t: N0(Y), k: 'y' }], cells: [[null]] }, [['in', 'c'], ['in', 'xl,yl']]);
+    if (many) add(`Split the side${xs.length > 1 && ys.length > 1 ? 's' : ''} by place value: ${[[X, xs], [Y, ys]].filter(q => q[1].length > 1).map(([v, p]) => `${N0(v)} = ${p.map(N0).join(' + ')}`).join(', and ')}.`, D(0), [['in', 'xl,yl'], ['in', 'c']]);
+    ys.forEach((y, i) => add(`${xs.map((x, j) => `${N0(y)} × ${N0(x)} = ${sp(ys.length > 1 ? KEY[i] : KEY[j % 2], M(x, y))}`).join('. ')}.`, D(i + 1), xs.map((x, j) => ['in', `ct${i}_${j}`])));
+    add(`${many ? `Add the parts: ${[].concat(...ys.map(y => xs.map(x => M(x, y)))).join(' + ')} = ${sp('a', T)}.<br>` : ''}So ${N0(a)} × ${N0(b)} = ${sp('a', T)}.` + E.end('The parts make the whole box.', `${bb(N0(a))} times ${bb(N0(b))} is ${bb(T)}.`), D(ys.length, { t: `${T} in all`, k: 'a' }), [['light', 'c'], ['in', 'cap']]);
+    return { kind: 'mul', eq: ARR.oneLine(d => `${E.g(N0(a))}${E.op('*')}${E.g(N0(b))}${EO}${E.a(T, d)}`), steps: ARR.steps(L), end: round(a * b, 6), hint: 'Tap a part to see its product.' };
+  }
   function planDiv(ARR, G, A, d) {
     const q = Math.floor(A / d), rem = A - q * d, E = TK.EQ, L = [], add = (say, D, mv, tr) => L.push({ say, D, mv, try: tr }); if (!q || (G.post || []).length || (G.pre || []).length) return null;
     const ch = q < 10 && q > 5 ? [5, q - 5] : place(q); if (ch.length > 4) return null;
@@ -158,6 +169,8 @@
   }
   const near = (x, y) => Math.abs(x - y) < 1e-6;
   function demoAM(ctx, P) { const A = window.AwsajArr, p = demoAM0(ctx, P); return p || !A || !P ? p : A.lshape(P) || A.more(P, { look: 'dots' }); }
+  // a set-up read from the problem itself (tk/always.js: sure) may be one part of the problem: the last step says so
+  const MORE = 'Now use it to finish the problem.', tailed = (p, t) => { if (p && t && p.steps && p.steps.length) { const l = p.steps[p.steps.length - 1], i = l.say.search(/<span class="dm-(?:why|echo)/); l.say = i > 0 ? `${l.say.slice(0, i)}<br>${t}${l.say.slice(i)}` : `${l.say}<br>${t}`; } return p; };
   function demoAM0(ctx, P) {
     const ARR = window.AwsajArr; if (!ARR || !ctx.start || !P) return null; const S = JSON.parse(ctx.start);
     if (S.mode === 'frac') return planFrac(ARR, S, P);
@@ -168,16 +181,18 @@
       if (G && !(G.kind === 'div' || G.kind === 'miss')) G = null;
       if (G && (G.a != null) && G.kind === 'div' && (G.b !== S.d || G.a !== S.A)) G = null;
       if (!G && !ARR.known(P) && inG(S.A) && inG(S.d) && (!V.length || inV(q)) && !/ratio|:|which|not possible/i.test(w.t)) G = { kind: 'div', pre: [], post: [], a: S.A, b: S.d, R: S.d, C: q, T: q * S.d, rem, by: 'share', u: 'r', end: q };
+      const c = ctx.loaded || {}, own = !G && c.sure; if (own) G = { kind: 'div', pre: [], post: [], a: S.A, b: S.d, u: 'r', end: q, of: c.of ? window.AwsajAlways.of(c, { a: S.A, b: S.d, r: q }).tail : V.some(v => near(v, q)) ? '' : MORE };
       if (!G) return null; G.by = G.kind === 'div' ? 'share' : 'r'; G.R = S.d; G.C = q; G.T = q * S.d; G.rem = rem;
-      return q <= 5 && S.d <= 10 && !G.pre.length && !G.post.length ? ARR.plan(G, { look: 'tiles' }) : planDiv(ARR, G, S.A, S.d);
+      return tailed(q <= 5 && S.d <= 10 && !G.pre.length && !G.post.length ? ARR.plan(G, { look: 'tiles' }) : planDiv(ARR, G, S.A, S.d), G.of || (c.of ? window.AwsajAlways.of(c, { a: S.A, b: S.d, r: q }).tail : ''));
     }
-    if (!Number.isInteger(S.a) || !Number.isInteger(S.b)) return null;
+    if (!Number.isInteger(S.a) || !Number.isInteger(S.b)) return (ctx.loaded || {}).sure ? tailed(planDec(ARR, S.a, S.b, S.xs, S.ys), V.some(v => near(v, round(S.a * S.b, 6))) ? '' : MORE) : null;
     const X = sum(S.xs), Yv = sum(S.ys); let G = at(Yv, X);
     if (!G && !ARR.known(P) && !/perimeter|which|ratio|%/i.test(w.t) && (V.length ? inV(X * Yv) || inV(S.a * S.b) : false) && (!given.length || (inG(X) && inG(Yv)) || (/each|pack|box/i.test(w.t) && given.every(v => [X, Yv, X * Yv].some(z => near(v, z)))))) G = { kind: 'mul', a: S.a, b: S.b, R: Yv, C: X, T: X * Yv, pre: [], post: [], rem: 0, u: 'r', end: X * Yv };
+    if (!G && (ctx.loaded || {}).sure) { G = { kind: 'mul', a: S.a, b: S.b, R: Yv, C: X, T: X * Yv, pre: [], post: [], rem: 0, u: 'r', end: X * Yv, of: V.some(v => near(v, X * Yv)) ? '' : MORE }; if (X <= 12 && Yv <= 12) return tailed(ARR.plan(G, { look: 'tiles', split: S.xs.length === 2 ? S.xs[0] : 0 }), G.of); }
     if (!G) return null;
     if (X <= 12 && Yv <= 12) return ARR.plan(G, { look: 'tiles', split: S.xs.length === 2 ? S.xs[0] : 0 });
     if (!/^(mul|area|rows|double|square|add)$/.test(G.kind)) return null;
-    return planMul(ARR, G, G.kind === 'area' || G.kind === 'mul' || G.kind === 'rows' ? G.a : S.a, G.kind === 'area' || G.kind === 'mul' || G.kind === 'rows' ? G.b : S.b, S.xs, S.ys);
+    return tailed(planMul(ARR, G, G.kind === 'area' || G.kind === 'mul' || G.kind === 'rows' ? G.a : S.a, G.kind === 'area' || G.kind === 'mul' || G.kind === 'rows' ? G.b : S.b, S.xs, S.ys), G.of);
   }
 
   const def = {

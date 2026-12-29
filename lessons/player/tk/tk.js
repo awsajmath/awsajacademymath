@@ -2388,6 +2388,7 @@
     const real = c => Object.keys(c).some(x => x !== 'k' && x !== 'label');
     const hit = list.find(c => keys.includes(c.k) && real(c));
     if (hit) { const c = Object.assign({}, hit); if (c.k !== key) c.k = key; return c; }
+    { const c = window.AwsajAlways && window.AwsajAlways.setup(def.key); if (c) return Object.assign({}, c, { k: key }); }      // Column method, Area model: the problem's own sum
     if (def.key === 'hundred') {
       const L = window.LESSON || {}, txt = (L.notes || []).join(' ').replace(/&quot;/g, '"');
       const m = txt.match(/"k":\s*"hundred"[^}]*?"multiples":\s*(\d+)/) || String(L.title || '').match(/\bmultiples of (\d+)\b/i);
