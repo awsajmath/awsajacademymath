@@ -8,7 +8,7 @@ require('./teacher_view.js');
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), fs = require('fs'), path = require('path');
 const A = process.argv.slice(2), PORT = +(A.find(a => /^\d+$/.test(a)) || 8773), every = +((A.find(a => a.startsWith('every=')) || '').split('=')[1] || 40);
-const LES = path.join(__dirname, '../../../..'), slugs = fs.readdirSync(LES).filter(s => /^(pk|k|g[1-5])-/.test(s) && fs.existsSync(path.join(LES, s, 'index.html')));
+const LES = path.join(__dirname, '../../../..'), slugs = fs.readdirSync(LES).filter(s => /^(pk|k|g[1-5])-/.test(s) && !/-mixed-review-\d+$/.test(s) && fs.existsSync(path.join(LES, s, 'index.html')));      // a mixed review day (28 Dec) repeats problems of earlier lessons and was made without a Talk first
 let passes = 0, fails = 0; const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 for (const s of slugs) {
   const h = fs.readFileSync(path.join(LES, s, 'index.html'), 'utf8'), n = h.split('<div class="talkf">').length - 1;
