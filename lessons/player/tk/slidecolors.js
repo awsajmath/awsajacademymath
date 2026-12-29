@@ -107,7 +107,7 @@
     G = G.concat(join(rest.filter(t => !t.frame && !t.thin && !(t.e.tagName === 'rect' && !name(t.f) && light(t.f || '#ffffff') > .8)).filter(t => !G.some(g => hit(t, g))))); const mx = Math.max(0, ...G.map(size));
     return G.filter(g => size(g) > mx * .12 && (g.r - g.x) * (g.b - g.y) > A * .0012).map(g => { const C = {}; g.P.forEach(t => { const n = t.n || (t.f && light(t.f) < .93 && light(t.f) > .2 && !t.paper ? 'gray' : !t.f && t.k ? 'gray' : ''); if (n) { const q = C[n] = C[n] || { a: 0, c: t.f || t.k, m: 0 }, a = t.w * t.h; q.a += a; if (a > q.m) { q.m = a; q.c = t.f || t.k; } } });
       const w = n => C[n].a * (n === 'brown' ? .25 : n === 'green' ? .6 : n === 'gray' ? .1 : 1), n = Object.keys(C).sort((p, q) => w(q) - w(p))[0] || '', P = g.P.slice().sort((p, q) => L.indexOf(p) - L.indexOf(q));
-      return { n, c: n ? C[n].c : '', x: g.x, y: g.y, r: g.r, b: g.b, w: g.r - g.x, h: g.b - g.y, fr: boxes.some(t => !g.P.includes(t) && inside(g, t) && t.w * t.h < A * .5), sig: [...new Set(P.map(t => t.e.tagName))].sort().join(), E: P.map(t => t.e) }; });
+      return { n, c: n ? C[n].c : '', x: g.x, y: g.y, r: g.r, b: g.b, w: g.r - g.x, h: g.b - g.y, fr: boxes.some(t => !g.P.includes(t) && inside(g, t) && t.w * t.h < A * .5), sig: [...new Set(P.map(t => t.e.tagName))].sort().join(), E: P.map(t => t.e), M: P.map(t => t.e.getScreenCTM()) }; });
   }
   // the things to compare, longest side by side: [{ n, c, k: length (or height when they stand), x, y ... }], from the top or from the left; stand: they stand on one floor
   function longs(S, n) {
@@ -121,8 +121,10 @@
   function circles() { const S = read(); if (!S) return null; const n = S.S.reduce((a, s) => a + s.querySelectorAll('circle').length, 0), key = n === 1 && /\bcircles?\b/i.test(S.el.textContent || '') && /\bkey\b/i.test(S.el.textContent || '');      // (only the key has a circle: the children draw the graph)
     if (n < 3 && !key || things().length) return null; return { c: S.disc.length === 1 && (key || S.disc[0].k > 1) ? S.disc[0].c : '' }; }
   // one of them as a drawing: its own shapes in its own colors, w wide and h high (it may be pulled a little to fit)
+  // (M: where each shape stood when the thing was measured. The slide moves and gets smaller when a tool opens beside it: a place read
+  // later put the things beside the pans of the scale; Audit 3.0)
   function cut(g, x, y, w, h, keep) {
-    if (g.E.length > 160) return ''; if (g.svg == null) { const N = v => Math.round(v * 100) / 100; g.svg = g.E.map(e => { const st = getComputedStyle(e), m = e.getScreenCTM(), k = e.cloneNode(false); if (!m) return ''; [...k.attributes].forEach(a => { if (!/^(x|y|x1|y1|x2|y2|cx|cy|r|rx|ry|width|height|d|points)$/.test(a.name)) k.removeAttribute(a.name); });
+    if (g.E.length > 160) return ''; if (g.svg == null) { const N = v => Math.round(v * 100) / 100; g.svg = g.E.map((e, i) => { const st = getComputedStyle(e), m = g.M ? g.M[i] : e.getScreenCTM(), k = e.cloneNode(false); if (!m) return ''; [...k.attributes].forEach(a => { if (!/^(x|y|x1|y1|x2|y2|cx|cy|r|rx|ry|width|height|d|points)$/.test(a.name)) k.removeAttribute(a.name); });
       const f = e.tagName === 'line' ? 'none' : solidCol(e) || 'none', s = hex(st.stroke) || 'none', at = { fill: f, stroke: s, 'stroke-width': parseFloat(st.strokeWidth) || 0, 'stroke-linecap': st.strokeLinecap, 'stroke-linejoin': st.strokeLinejoin, transform: `matrix(${[m.a, m.b, m.c, m.d].map(v => Math.round(v * 1e4) / 1e4).join(' ')} ${N(m.e - g.x)} ${N(m.f - g.y)})` }; if (st.strokeDasharray !== 'none') at['stroke-dasharray'] = st.strokeDasharray; const o = e.closest('[opacity]'); if (o) at.opacity = o.getAttribute('opacity'); Object.keys(at).forEach(a => k.setAttribute(a, at[a])); return new XMLSerializer().serializeToString(k).replace(/ xmlns="[^"]*"/, ''); }).join(''); }
     return `<svg class="sl-cut" x="${x}" y="${y}" width="${w}" height="${h}" viewBox="0 0 ${g.w} ${g.h}" preserveAspectRatio="${keep || 'none'}" overflow="visible">${g.svg}</svg>`;
   }
