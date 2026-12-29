@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (2416)
+## Rephrased (2417)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -586,10 +586,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-multiplication-and-division-b | standard-post 10 | Estimate 198 × 3. Then work it out. | Estimate 198 × 3. Then work it out. Estimate: 200 × 3 = (a) ___ 198 × 3 = (b) ___ Type the answers in order, with a ; between them. | 600; 594 |
 | g4-multiplication-and-division-b | standard-post 11 | Find 636 ÷ 6. Break apart. | Find 636 ÷ 6. Break apart. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
 | g4-multiplication-and-division-b | standard-post 12 | Count the groups of 4. Complete. | Count the groups of 4. Complete. 19 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 3 |
-| g4-multiplication-and-division-b | priority-pre 7 | Count the groups of 3. Complete. | Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 2 |
-| g4-multiplication-and-division-b | priority-post 6 | Estimate 198 × 3. Then work it out. | Estimate 198 × 3. Then work it out. Estimate: 200 × 3 = (a) ___ 198 × 3 = (b) ___ Type the answers in order, with a ; between them. | 600; 594 |
-| g4-multiplication-and-division-b | priority-post 7 | Count the groups of 4. Complete. | Count the groups of 4. Complete. 19 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 3 |
-| g4-multiplication-and-division-b | priority-post 8 | Find 636 ÷ 6. Break apart. | Find 636 ÷ 6. Break apart. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
+| g4-multiplication-and-division-b | priority-pre 8 | Count the groups of 3. Complete. | Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 2 |
+| g4-multiplication-and-division-b | priority-post 3 | Use the area model: 31 × 12. | Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 300; 10; 60; 2; 372 |
+| g4-multiplication-and-division-b | priority-post 5 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 0; 3,102 |
+| g4-multiplication-and-division-b | priority-post 7 | Estimate 198 × 3. Then work it out. | Estimate 198 × 3. Then work it out. Estimate: 200 × 3 = (a) ___ 198 × 3 = (b) ___ Type the answers in order, with a ; between them. | 600; 594 |
+| g4-multiplication-and-division-b | priority-post 8 | Count the groups of 4. Complete. | Count the groups of 4. Complete. 19 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 3 |
+| g4-multiplication-and-division-b | priority-post 9 | Find 636 ÷ 6. Break apart. | Find 636 ÷ 6. Break apart. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
 | g4-multiplication-and-division-b | essential-pre 8 | Count the groups of 3. Complete. | Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 2 |
 | g4-multiplication-and-division-b | essential-post 3 | Use the area model: 31 × 12. | Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 300; 10; 60; 2; 372 |
 | g4-multiplication-and-division-b | essential-post 5 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 0; 3,102 |
@@ -1364,9 +1366,11 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-priority | priority-w07 2 | 1,366 + 2,418 = 3,784. Write a subtraction that checks it. | 1,366 + 2,418 = 3,784. Write a subtraction that checks it. 3,784 − (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 2,418; 1,366 |
 | quiz-g4-priority | priority-w07 6 | Write <, > or =. | Write <, > or =. 52,400 (a) ___ 52,040 8,999 (b) ___ 10,000 Type the answers in order, with a ; between them. | >; < |
 | quiz-g4-priority | priority-w08 5 | Round 9,877. | Round 9,877. to the nearest 10: (a) ___ to the nearest 100: (b) ___ to the nearest 1,000: (c) ___ Type the answers in order, with a ; between them. | 9,880; 9,900; 10,000 |
-| quiz-g4-priority | priority-w09 1 | Count the jumps of 3. Complete. | Count the jumps of 3. Complete. 20 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
-| quiz-g4-priority | priority-w09 5 | Find 60 × 4. | Find 60 × 4. 6 × 4 = (a) ___ 6 tens × 4 = (b) ___ tens 60 × 4 = (c) ___ Type the answers in order, with a ; between them. | 24; 24; 240 |
-| quiz-g4-priority | priority-w10 5 | Subtract. Is there an exchange? | Subtract. (a) ___ Is there an exchange? Type Yes or No: (b) ___ Type the answers in order, with a ; between them. | 27,808; Yes |
+| quiz-g4-priority | priority-w09 2 | Use the facts. | Use the facts. 8 × 7 = (a) ___ 8 × 70 = (b) ___ 23 × 3 = (c) ___ 23 × 30 = (d) ___ Type the answers in order, with a ; between them. | 56; 560; 69; 690 |
+| quiz-g4-priority | priority-w09 3 | Count the jumps of 3. Complete. | Count the jumps of 3. Complete. 20 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
+| quiz-g4-priority | priority-w09 7 | Find 80 ÷ 4. | Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 20 |
+| quiz-g4-priority | priority-w10 1 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
+| quiz-g4-priority | priority-w11 1 | Complete. Show the × arrows. | Complete. Show the × arrows. Top arrow: × (a) ___ Bottom arrow: × (b) ___ 1/4 = (c) ___ /12 Type the answers in order, with a ; between them. | 3; 3; 3 |
 | quiz-g4-priority | priority-w13 4 | Find 26 ÷ 4. | Find 26 ÷ 4. 26 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
 | quiz-g4-priority | priority-w15 2 | Find the missing mixed number. | Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2. | 3 2/5 |
 | quiz-g4-priority | priority-w17 1 | Complete. | Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9 | 4 |
@@ -1393,9 +1397,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-priority | priority-w35 4 | Write the factors of 25. Is 25 prime? | Write the factors of 25. Is 25 prime? Factors, smallest first: (a) ___ (b) ___ (c) ___ Prime, Yes or No? (d) ___ Type the answers in order, with a ; between them. | 1; 5; 25; No |
 | quiz-g4-priority | priority-w36 3 | A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh? | A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh? d = (a) ___ × (b) ___ d = (c) ___ pounds Type the answers in order, with a ; between them. | 4; 9; 36 |
 | quiz-g4-priority | priority-w37 2 | A boat takes 8. 60 people ride. How many trips are needed? | A boat takes 8. 60 people ride. How many trips are needed? 60 ÷ 8 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ trips Type the answers in order, with a ; between them. | 7; 8 |
-| quiz-g4-priority | priority-w38 2 | Use the facts. | Use the facts. 8 × 7 = (a) ___ 8 × 70 = (b) ___ 23 × 3 = (c) ___ 23 × 30 = (d) ___ Type the answers in order, with a ; between them. | 56; 560; 69; 690 |
-| quiz-g4-priority | priority-w38 3 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
-| quiz-g4-priority | priority-w38 5 | Use 42 × 3 = 126. Complete. | Use 42 × 3 = 126. Complete. 42 × 30 = (a) ___ 42 × 300 = (b) ___ 420 × 3 = (c) ___ Type the answers in order, with a ; between them. | 1,260; 12,600; 1,260 |
 | quiz-g4-standard | standard-w01 1 | Count back in 1,000s. | Count back in 1,000s. Type the 3 answers in order, with a ; between them. | 7,000; 6,000; 5,000 |
 | quiz-g4-standard | standard-w02 5 | Break apart 438,390. | Break apart 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them. | 400,000; 30,000; 8,000; 300; 90 |
 | quiz-g4-standard | standard-w03 3 | Write <, > or =. | Write <, > or =. 538,204 (a) ___ 538,402 87,650 (b) ___ 87,560 Type the answers in order, with a ; between them. | <; > |
@@ -2423,7 +2424,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1599)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1598)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -3307,9 +3308,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-essential | essential-w30 5 | Write QR 9 and 4 dh as a decimal. | QR 9.04 |
 | quiz-g4-essential | essential-w33 2 | Circle all the prime numbers. | 53, 59, 61, 67, 71, 73, 79 |
 | quiz-g4-priority | priority-w04 4 | Complete the chain. | 300, 3,000 |
-| quiz-g4-priority | priority-w12 1 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
-| quiz-g4-priority | priority-w12 2 | Shade the bars. Write the fractions in order, smallest first. | 2/7, 2/5, 2/3 |
-| quiz-g4-priority | priority-w12 4 | Circle the fractions equivalent to 5/7. | 10/14 and 50/70 |
+| quiz-g4-priority | priority-w12 2 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
+| quiz-g4-priority | priority-w12 3 | Shade the bars. Write the fractions in order, smallest first. | 2/7, 2/5, 2/3 |
 | quiz-g4-priority | priority-w15 3 | Complete the part-whole model. | 4/7 |
 | quiz-g4-priority | priority-w16 5 | Ali has 2 5/8 bottles of juice. Omar has 3 1/8 bottles. Who has more juice? | 2 5/8 < 3 1/8. Omar has more because 3 wholes is more than 2 wholes. |
 | quiz-g4-priority | priority-w18 4 | What could the missing numerators be? Find two ways. | Any two numbers that add to 9: e.g |
