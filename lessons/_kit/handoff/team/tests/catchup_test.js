@@ -46,6 +46,7 @@ async function lesson(b, s) {
   const L = D.lessons[s], S = L.s || [['I1', 'ido-0']];
   ok(plan.length === S.length + L.p.length + L.c.length && S.length + L.p.length === 5, s + ': Make it and See it, the problems, the check');
   ok(await p.evaluate(() => [...document.querySelectorAll('#partbar .g-cu .pb-name')].map(x => x.textContent).join('|')) === `Make it and See it|${L.p.length} problems|2 question check`, s + ': the parts row');
+  await p.waitForFunction(() => (AwsajSteps.state() || {}).open === true, null, { timeout: 15000 }).catch(() => 0);      // the Steps open a moment after the parts row
   ok(await p.evaluate(() => (AwsajSteps.state() || {}).open === true && AwsajPlayer.nav.cur() === AwsajCatch.steps[0].i), s + ': opens with the Steps of Make it and See it');
   await p.evaluate(() => AwsajSteps.close()); const seq = [plan[0]];
   if (S.length > 1) { await p.evaluate(() => AwsajPlayer.nav.go(AwsajCatch.steps[0].i)); for (let i = 0; i < 40 && await p.evaluate(() => AwsajPlayer.nav.cur() === AwsajCatch.steps[0].i); i++) { await p.evaluate(() => AwsajPlayer.step(1)); await p.waitForTimeout(80); }
