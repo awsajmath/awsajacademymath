@@ -1,13 +1,13 @@
 # Weekly quizzes: report
 
-Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-28). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
+Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` (2026-12-29). Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.
 
 ## Totals
 
-- **895 quizzes, 4177 questions** (2812 on the week's lessons, 1365 review).
-- Numbers changed: 968; the lesson problem as printed (no number to change): 3209.
-- Problem source: 3311 use a lesson problem no other assessment uses; 140 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 726 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 5112 WARN. Layout (check_test_layout.py): 1 FAIL, 1530 WARN.
+- **894 quizzes, 4175 questions** (2812 on the week's lessons, 1363 review).
+- Numbers changed: 968; the lesson problem as printed (no number to change): 3207.
+- Problem source: 3308 use a lesson problem no other assessment uses; 142 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 725 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 5106 WARN. Layout (check_test_layout.py): 1 FAIL, 1530 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -18,7 +18,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 | G1 | 35 quizzes, 155 q | 35 quizzes, 145 q | 36 quizzes, 128 q |
 | G2 | 34 quizzes, 157 q | 35 quizzes, 149 q | 32 quizzes, 127 q |
 | G3 | 34 quizzes, 164 q | 32 quizzes, 140 q | 34 quizzes, 132 q |
-| G4 | 36 quizzes, 192 q | 38 quizzes, 173 q | 35 quizzes, 144 q |
+| G4 | 36 quizzes, 192 q | 37 quizzes, 171 q | 35 quizzes, 144 q |
 | G5 | 34 quizzes, 159 q | 34 quizzes, 146 q | 32 quizzes, 128 q |
 
 ## Pathway review-day quizzes (one folder per strand and grade step)
