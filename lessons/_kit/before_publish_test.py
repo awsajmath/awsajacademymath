@@ -2,7 +2,7 @@
 """Does before_publish.py stop a broken version, with the right words? Faults are put in a copy of the site (links to the real files in
 a temporary folder; the real files are never changed): a broken script, a missing file, a cut page, 5 wrong homework answers, a wrong
 printed key, another number on a student sheet, a wrong sum in Steps, a wrong Mastery answer, the marks of an unfinished git join, a list that can not be
-read, a cut packed file and a packed file that is not made again. Then a script that reads fine and breaks when it runs, in the browser.
+read, a cut packed file, a packed file that is not made again and a PDF with two boxes on top of each other. Then a script that reads fine and breaks when it runs, in the browser.
 
   python3 lessons/_kit/before_publish_test.py            the faults, then the site as it is (about 6 minutes; needs Playwright)
   python3 lessons/_kit/before_publish_test.py --faults   only the faults
@@ -52,6 +52,8 @@ def main():
     edit('home/sequence.json', lambda s: s[:len(s) // 2]); want.append(['home/sequence.json', 'can not be read'])
     z = os.path.join(T, 'lessons/bundles/g3-divide-by-100.z'); b = open(z, 'rb').read(); os.remove(z); open(z, 'wb').write(b[:len(b) // 2]); want.append(['lessons/bundles/g3-divide-by-100.z', 'can not be opened'])
     want.append(['lessons/bundles', 'OUT OF DATE', 'publish.py --write'])
+    # a PDF whose boxes lie on each other: the known page of k-count-in-2s, under a name that is not on the list
+    q = os.path.join(T, 'lessons/g3-divide-by-100/sheet.pdf'); os.remove(q); shutil.copy(os.path.join(ROOT, 'lessons/_kit/pdf_boxes_example.pdf'), q); want.append(['lessons/g3-divide-by-100/sheet.pdf, page 1', 'printed on top of each other'])
     r = subprocess.run([sys.executable, os.path.join(T, 'lessons/_kit/before_publish.py'), '--no-player'], cwd=T, env=env, capture_output=True, text=True)
     L = [x for x in r.stdout.split('\n') if x.startswith('STOPPED.')]; bad = 0
     if '-v' in sys.argv: print(r.stdout, r.stderr[-2000:])
