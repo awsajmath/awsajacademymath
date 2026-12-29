@@ -3,7 +3,7 @@
 
     python3 lessons/_kit/calendar_june.py            # patches index.html, pacing.json and schedule.json
     python3 lessons/_kit/calendar_june.py --dry      # the same, writes nothing
-    python3 lessons/_kit/calendar_june.py --check    # exit 1 if the calendar does not hold these three changes
+    python3 lessons/_kit/calendar_june.py --check    # exit 1 if the calendar does not hold these changes
     then: node home/build_sequence.js, lessons/_kit/build_calendar.js, publish.py --write
 
 1. Weeks 36 to 38, Kindergarten to Grade 5: a week with fewer than 4 planned days gets mixed review days up to 4, and keeps
@@ -12,6 +12,8 @@
    before its test, in the order of Standard (Ana, 29 Dec 2026: "within their proper domain"). The first fractions lessons of
    week 10 go to week 11 and 12, on free days. Those weeks are over this school year, so the 3 lessons come again as
    review days in week 26: before area (week 27), MAP (week 30) and the word problems (weeks 34 to 37).
+   Grade 2 Priority, the same way (Ana, 29 Dec 2026): the 3 place value lessons go from weeks 36 to 38 into Base Ten, weeks 1 to 4,
+   on its 3 free days and in the order of Standard. This school year they come again as review days in weeks 26 and 27, before MAP.
 3. Pre-K: the last lessons were dated after the last school day (week 39). They are in week 38, on its free days.
 Safe to run again."""
 import copy, json, os, sys
@@ -25,6 +27,7 @@ from pacing_25dec import save                                              # noq
 WEEKS, FULL = ('W36', 'W37', 'W38'), 4
 GRADES = ('K', 'G1', 'G2', 'G3', 'G4', 'G5')
 G4_MOVE = ('Multiply up to a 4-digit number by a 1-digit number', 'Multiply a 2-digit number by a 2-digit number', 'Divide a 4-digit number by a 1-digit number')
+G2_MOVE = ('Find 1, 10 or 100 more or less', 'Count in 50s', 'Order numbers to 1,000')
 week = lambda P, g, wk: next(w for w in P['grades'][g]['weeks'] if w['wk'] == wk)
 
 
@@ -67,6 +70,27 @@ def grade4(P, log):
     log.append('G4 priority W38 -> W08, W09, W10, and again as a review in W26: ' + ', '.join(s['n'] for s in (big, two, div)))
 
 
+def grade2(P, log):
+    w = {k: L.T(week(P, 'G2', k), 'priority') for k in ('W01', 'W02', 'W03', 'W04', 'W26', 'W27', 'W36', 'W37', 'W38')}
+    late = {s['n']: s for k in WEEKS for s in w[k]['st'] if s['n'] in G2_MOVE}
+    if not late: return
+    assert len(late) == 3 and w['W26']['sup'] >= 2 and w['W27']['sup'] >= 1, 'Grade 2 Priority: not the January plan'
+    more, fifty, order = (late[n] for n in G2_MOVE)
+    a, b, c, d = (w[k]['st'] for k in ('W01', 'W02', 'W03', 'W04'))
+    assert [s['n'] for s in c] == ['Hundreds, tens and ones', 'Compare numbers to 1,000', 'Count in 2s, 5s and 10s', 'Number line to 100'] and b[0]['n'] == 'Hundreds', 'Grade 2 Priority: weeks 1 to 4'
+    w['W01']['st'] = a + b[:1]
+    w['W02']['st'] = b[1:] + c[:1]
+    w['W03']['st'] = [more, c[1], order, c[2], fifty]
+    w['W04']['st'] = c[3:] + d
+    for k in WEEKS: w[k]['st'] = [s for s in w[k]['st'] if s['n'] not in G2_MOVE and s.get('x') != R.MARK]      # review() fills them again
+    again = [dict(copy.deepcopy(s), rv=1) for s in (more, fifty, order)]
+    for s in (more, fifty, order): s.pop('x', None); s['p'] = 1                # part of the unit now, not an extra
+    w['W26']['st'] = w['W26']['st'] + again[:2]; w['W27']['st'] = again[2:] + w['W27']['st']
+    for k in w:
+        free(P, 'G2', k, 'priority'); assert len(w[k]['st']) <= L.days(P, k), k
+    log.append('G2 priority W36, W37, W38 -> W01 to W04, and again as a review in W26 and W27: ' + ', '.join(G2_MOVE))
+
+
 def share(room, n):
     """n review days over the weeks, one each in turn, never more than a week's room: few days still reach the last week"""
     got = [0] * len(room)
@@ -97,7 +121,7 @@ def review(P, log):
 
 
 def patch(P):
-    log = []; pre_k(P, log); grade4(P, log); review(P, log); return log
+    log = []; pre_k(P, log); grade4(P, log); grade2(P, log); review(P, log); return log
 
 
 def check(P):

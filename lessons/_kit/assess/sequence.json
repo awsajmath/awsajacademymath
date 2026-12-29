@@ -9463,6 +9463,14 @@
 "1.NBT.B.2"
 ],
 "review": false
+},
+{
+"slug": "g2-hundreds",
+"name": "Hundreds",
+"ccss": [
+"2.NBT.A.1"
+],
+"review": false
 }
 ],
 "essential": [
@@ -9540,14 +9548,6 @@
 ],
 "priority": [
 {
-"slug": "g2-hundreds",
-"name": "Hundreds",
-"ccss": [
-"2.NBT.A.1"
-],
-"review": false
-},
-{
 "slug": "g2-represent-numbers-to-1000",
 "name": "Represent numbers to 1,000",
 "ccss": [
@@ -9578,6 +9578,14 @@
 "name": "Break apart numbers to 1,000 in different ways",
 "ccss": [
 "2.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g2-hundreds-tens-and-ones",
+"name": "Hundreds, tens and ones",
+"ccss": [
+"2.NBT.A.1"
 ],
 "review": false
 }
@@ -9659,16 +9667,24 @@
 ],
 "priority": [
 {
-"slug": "g2-hundreds-tens-and-ones",
-"name": "Hundreds, tens and ones",
+"slug": "g2-find-1-10-or-100-more-or-less",
+"name": "Find 1, 10 or 100 more or less",
 "ccss": [
-"2.NBT.A.1"
+"2.NBT.B.8"
 ],
 "review": false
 },
 {
 "slug": "g2-compare-numbers-to-1000",
 "name": "Compare numbers to 1,000",
+"ccss": [
+"2.NBT.A.4"
+],
+"review": false
+},
+{
+"slug": "g2-order-numbers-to-1000",
+"name": "Order numbers to 1,000",
 "ccss": [
 "2.NBT.A.4"
 ],
@@ -9684,11 +9700,10 @@
 "review": false
 },
 {
-"slug": "g2-number-line-to-100",
-"name": "Number line to 100",
+"slug": "g2-count-in-50s",
+"name": "Count in 50s",
 "ccss": [
-"2.MD.B.6",
-"2.NBT.A.1"
+"2.NBT.A.2"
 ],
 "review": false
 }
@@ -9750,6 +9765,15 @@
 }
 ],
 "priority": [
+{
+"slug": "g2-number-line-to-100",
+"name": "Number line to 100",
+"ccss": [
+"2.MD.B.6",
+"2.NBT.A.1"
+],
+"review": false
+},
 {
 "slug": "g2-number-line-to-1000",
 "name": "Number line to 1,000",
@@ -11745,6 +11769,22 @@
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"slug": "g2-find-1-10-or-100-more-or-less",
+"name": "Find 1, 10 or 100 more or less",
+"ccss": [
+"2.NBT.B.8"
+],
+"review": true
+},
+{
+"slug": "g2-count-in-50s",
+"name": "Count in 50s",
+"ccss": [
+"2.NBT.A.2"
+],
+"review": true
 }
 ],
 "essential": [
@@ -11784,6 +11824,14 @@
 }
 ],
 "priority": [
+{
+"slug": "g2-order-numbers-to-1000",
+"name": "Order numbers to 1,000",
+"ccss": [
+"2.NBT.A.4"
+],
+"review": true
+},
 {
 "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
 "name": "Partition a rectangle into rows and columns of squares",
@@ -12500,14 +12548,6 @@
 ],
 "priority": [
 {
-"slug": "g2-find-1-10-or-100-more-or-less",
-"name": "Find 1, 10 or 100 more or less",
-"ccss": [
-"2.NBT.B.8"
-],
-"review": false
-},
-{
 "slug": "g2-mixed-review-1",
 "name": "Mixed review 1",
 "ccss": [
@@ -12537,6 +12577,17 @@
 "2.OA.B.2",
 "2.MD.D.10",
 "2.MD.A.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"2.NBT.B.8",
+"2.NBT.B.7",
+"2.OA.C.4",
+"2.MD.C.8"
 ],
 "review": true
 }
@@ -12637,25 +12688,6 @@
 ],
 "priority": [
 {
-"slug": "g2-count-in-50s",
-"name": "Count in 50s",
-"ccss": [
-"2.NBT.A.2"
-],
-"review": false
-},
-{
-"slug": "g2-mixed-review-4",
-"name": "Mixed review 4",
-"ccss": [
-"2.NBT.B.8",
-"2.NBT.B.7",
-"2.OA.C.4",
-"2.MD.C.8"
-],
-"review": true
-},
-{
 "slug": "g2-mixed-review-5",
 "name": "Mixed review 5",
 "ccss": [
@@ -12667,6 +12699,17 @@
 "review": true
 },
 {
+"slug": "g2-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"2.NBT.A.4",
+"2.OA.B.2",
+"2.MD.A.1",
+"2.OA.C.4"
+],
+"review": true
+},
+{
 "slug": "g2-mixed-review-7",
 "name": "Mixed review 7",
 "ccss": [
@@ -12674,6 +12717,17 @@
 "2.NBT.B.7",
 "2.MD.D.10",
 "2.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.OA.C.3",
+"2.MD.C.7"
 ],
 "review": true
 }
@@ -12776,36 +12830,6 @@
 ],
 "priority": [
 {
-"slug": "g2-order-numbers-to-1000",
-"name": "Order numbers to 1,000",
-"ccss": [
-"2.NBT.A.4"
-],
-"review": false
-},
-{
-"slug": "g2-mixed-review-6",
-"name": "Mixed review 6",
-"ccss": [
-"2.NBT.A.4",
-"2.OA.B.2",
-"2.MD.A.1",
-"2.OA.C.4"
-],
-"review": true
-},
-{
-"slug": "g2-mixed-review-8",
-"name": "Mixed review 8",
-"ccss": [
-"2.NBT.A.1",
-"2.NBT.B.7",
-"2.OA.C.3",
-"2.MD.C.7"
-],
-"review": true
-},
-{
 "slug": "g2-mixed-review-9",
 "name": "Mixed review 9",
 "ccss": [
@@ -12813,6 +12837,39 @@
 "2.NBT.B.7",
 "2.G.A.2",
 "2.MD.C.8"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.MD.A.1",
+"2.OA.C.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-11",
+"name": "Mixed review 11",
+"ccss": [
+"2.MD.B.6",
+"2.OA.B.2",
+"2.MD.C.8",
+"2.MD.D.9"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.OA.A.1",
+"2.G.A.1"
 ],
 "review": true
 }
