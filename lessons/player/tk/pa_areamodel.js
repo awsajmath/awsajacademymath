@@ -88,6 +88,9 @@
        fractions        the columns, the rows, the parts where they cross, out of all the parts */
   const N0 = x => String(x).replace(/^\d+/, w => w.replace(/\B(?=(\d{3})+(?!\d))/g, ',')), sp = (k, x) => `<span class="dm-${k}">${x}</span>`, bb = x => `<b>${x}</b>`, EO = '<span class="eq-op">=</span>', KEY = ['o', 'g', 'y'];
   const unitOf = v => v % 1000 === 0 ? [1000, 'thousand'] : v % 100 === 0 ? [100, 'hundred'] : v % 10 === 0 ? [10, 'ten'] : [1, 'one'];
+  // the box with its parts filled up to row i, column j
+  const upTo = (D, i, j) => Object.assign(D, { cells: D.cells.map((r, y) => r.map((c, x) => (y < i || (y === i && x <= j) ? c : null))) });
+  const TEN = ['one', 'tenth', 'hundredth', 'thousandth', 'ten-thousandth'], decs = v => (String(round(v, 6)).split('.')[1] || '').length;
   function planMul(ARR, G, a, b, xs, ys) {
     const X = sum(xs), Yv = sum(ys), T0 = a * b, L = [], E = TK.EQ, post = G.post || [], pre = G.pre || [], add = (say, D, mv, tr) => L.push({ say, D, mv, try: tr });
     if (xs.length > 4 || ys.length > 2 || post.length > 1 || pre.length > 1) return null;
@@ -108,9 +111,11 @@
       const D = (n, c) => ({ look: 'box', xs, ys, xl, yl, cells: ys.map((y, i) => xs.map((x, j) => i < n ? { t: N0(x * y), f: ys.length > 1 ? KEY[i] : KEY[j % 2] } : null)), cap: c || null });
       add(`Split the side${spl.length > 1 ? 's' : ''} ${xs.concat(ys).every(v => v < 100 && (v % 10 === 0 || v < 10)) ? names : 'into parts'}: ${spl.join(', and ')}.`, D(0), [['in', 'xl,yl'], ['in', 'c']], { ask: `Split the side${spl.length > 1 ? 's' : ''}: ${[[X, xs], [Yv, ys]].filter(q => q[1].length > 1).map(([v, p]) => `${N0(v)} = ${p.map(x => `[[${N0(x)}]]`).join(' + ')}`).join(', and ')}.`, hint: 'Look at each digit. What is it worth?' });
       const big = xs.length > 2 && ys.length > 1, rs = ys.map(y => y * X);
-      ys.forEach((y, i) => add(`${xs.map((x, j) => `${N0(y)} × ${N0(x)} = ${sp(ys.length > 1 ? KEY[i] : KEY[j % 2], N0(x * y))}`).join('. ')}.${big ? `<br>Add: ${bb(N0(rs[i]))}.` : ''}`, D(i + 1, big ? { t: rs.slice(0, i + 1).map(N0).join(' and '), k: 'n' } : null), xs.map((x, j) => ['in', `ct${i}_${j}`]).concat(big ? [['in', 'cap']] : []), { ask: `${xs.map((x, j) => `${N0(y)} × ${N0(x)} = [[${N0(x * y)}]]`).join('. ')}.${big ? `<br>Add: [[${N0(rs[i])}]].` : ''}`, hint: 'Use the 2 sides of each part.' }));
+      // up to 4 parts: one part at a time, so the class works out each one
+      if (xs.length * ys.length <= 4) ys.forEach((y, i) => xs.forEach((x, j) => add(`${N0(y)} × ${N0(x)} = ${sp(ys.length > 1 ? KEY[i] : KEY[j % 2], N0(x * y))}.`, upTo(D(ys.length), i, j), [['in', `ct${i}_${j}`]], { ask: `${N0(y)} × ${N0(x)} = [[${N0(x * y)}]].`, hint: 'Use the 2 sides of this part.' })));
+      else ys.forEach((y, i) => add(`${xs.map((x, j) => `${N0(y)} × ${N0(x)} = ${sp(ys.length > 1 ? KEY[i] : KEY[j % 2], N0(x * y))}`).join('. ')}.${big ? `<br>Add: ${bb(N0(rs[i]))}.` : ''}`, D(i + 1, big ? { t: rs.slice(0, i + 1).map(N0).join(' and '), k: 'n' } : null), xs.map((x, j) => ['in', `ct${i}_${j}`]).concat(big ? [['in', 'cap']] : []), { ask: `${xs.map((x, j) => `${N0(y)} × ${N0(x)} = [[${N0(x * y)}]]`).join('. ')}.${big ? `<br>Add: [[${N0(rs[i])}]].` : ''}`, hint: 'Use the 2 sides of each part.' }));
       const terms = big ? rs : [].concat(...ys.map(y => xs.map(x => x * y)));
-      why = `The parts make the whole box.`; last = d => `Add the parts: ${terms.map(N0).join(' + ')} = ${d ? sp('a', N0(T0)) : bb(N0(T0))}.`; lastD = d => D(ys.length, { t: `${N0(T0)} in all`, k: d ? 'a' : 'n' }); lastMv = [['light', 'c'], ['in', 'cap']];
+      why = `The parts fill the whole box, so together they are ${N0(a)} × ${N0(b)}.`; last = d => `Add the parts: ${terms.map(N0).join(' + ')} = ${d ? sp('a', N0(T0)) : bb(N0(T0))}.`; lastD = d => D(ys.length, { t: `${N0(T0)} in all`, k: d ? 'a' : 'n' }); lastMv = [['light', 'c'], ['in', 'cap']];
     }
     const U = G.unit ? ` square ${{ m: 'meters', cm: 'cm', in: 'inches', ft: 'feet' }[G.unit] || G.unit}` : '';
     const so = d => `<br>${U ? `Area = ${sp('a', N0(T0) + U)}` : `So ${N0(a)} × ${N0(b)} = ${d ? sp('a', N0(T0)) : bb(N0(T0))}`}.`, vd = G.verdict ? `<br>The answer is ${sp('a', G.verdict)}.` : '';
@@ -123,15 +128,30 @@
     }
     return { kind: 'mul', eq: ARR.oneLine(eq), steps: ARR.steps(L), end, hint: 'Tap a part to see its product.' };
   }
+  // 0.3 × 0.4: a whole square cut into 10 columns and 10 rows, 100 small squares
+  function tenths(ARR, a, b) {
+    if (!(a > 0 && a < 1 && b > 0 && b < 1 && decs(a) === 1 && decs(b) === 1)) return null;
+    const E = TK.EQ, L = [], m = Math.round(a * 10), n = Math.round(b * 10), T = N0(round(a * b, 6)), add = (say, D, mv, tr) => L.push({ say, try: tr, D: Object.assign({ look: 'frac', an: m, ad: 10, bn: n, bd: 10, names: [N0(a), N0(b)] }, D), mv }), ts = k => `${k} tenth${k === 1 ? '' : 's'}`;
+    add(`This is 1 whole square. Cut it into 10 columns. Shade ${sp('o', N0(a))}: ${ts(m)}.`, { st: 1 }, [['in', 'fa'], ['in', 'la']], false);
+    add(`Now cut it into 10 rows. ${sp('g', N0(b))} is ${n} of the rows.`, { st: 2 }, [['in', 'fb'], ['in', 'lb']], false);
+    add(`All the parts in 1 whole: 10 × 10 = ${bb(100)}.`, { st: 2 }, null);
+    add(`Look where the colors cross: ${m} × ${n} = ${bb(m * n)} part${m * n === 1 ? '' : 's'}.`, { st: 3 }, [['pop', 'fo', { gap: 60 }]]);
+    add(`${m * n} of 100 parts is ${m * n} hundredth${m * n === 1 ? '' : 's'}.<br>So ${N0(a)} × ${N0(b)} = ${sp('a', T)}.` + E.end('Tenths times tenths make hundredths.', `${bb(N0(a))} times ${bb(N0(b))} is ${bb(T)}.`), { st: 4, cap: { t: `${m * n} of 100 parts`, k: 'a' } }, [['in', 'cap']]);
+    return { kind: 'mul', eq: ARR.oneLine(d => `${E.g(N0(a))}${E.op('*')}${E.g(N0(b))}${EO}${E.a(T, d)}`), steps: ARR.steps(L), end: round(a * b, 6), hint: 'Tap a part to see its product.' };
+  }
   // 3.4 × 0.5: the same box, the sides split into ones, tenths and hundredths
   function planDec(ARR, a, b, xs, ys) {
-    if (xs.length > 4 || ys.length > 3) return null; const E = TK.EQ, L = [], M = (x, y) => N0(round(x * y, 6)), T = M(a, b), many = xs.length * ys.length > 1, add = (say, D, mv) => L.push({ say, D, mv });
+    if (xs.length > 4 || ys.length > 3) return null; const g = tenths(ARR, a, b); if (g) return g;
+    const E = TK.EQ, L = [], M = (x, y) => N0(round(x * y, 6)), T = M(a, b), many = xs.length * ys.length > 1, add = (say, D, mv) => L.push({ say, D, mv });
     const [X, Y] = [round(sum(xs), 6), round(sum(ys), 6)], xl = xs.map(v => ({ t: N0(v), k: xs.length > 1 ? 'n' : 'y' })), yl = ys.map((v, i) => ({ t: N0(v), k: ys.length > 1 ? KEY[i] : 'y' }));
     const D = (n, c) => ({ look: 'box', xs, ys, xl, yl, cells: ys.map((y, i) => xs.map((x, j) => i < n ? { t: M(x, y), f: ys.length > 1 ? KEY[i] : KEY[j % 2] } : null)), cap: c || null });
     add(`Draw a box. The sides are ${sp('y', N0(a))} and ${sp('y', N0(b))}.`, { look: 'box', xs: [X], ys: [Y], xl: [{ t: N0(X), k: 'y' }], yl: [{ t: N0(Y), k: 'y' }], cells: [[null]] }, [['in', 'c'], ['in', 'xl,yl']]);
     if (many) add(`Split the side${xs.length > 1 && ys.length > 1 ? 's' : ''} by place value: ${[[X, xs], [Y, ys]].filter(q => q[1].length > 1).map(([v, p]) => `${N0(v)} = ${p.map(N0).join(' + ')}`).join(', and ')}.`, D(0), [['in', 'xl,yl'], ['in', 'c']]);
-    ys.forEach((y, i) => add(`${xs.map((x, j) => `${N0(y)} × ${N0(x)} = ${sp(ys.length > 1 ? KEY[i] : KEY[j % 2], M(x, y))}`).join('. ')}.`, D(i + 1), xs.map((x, j) => ['in', `ct${i}_${j}`])));
-    add(`${many ? `Add the parts: ${[].concat(...ys.map(y => xs.map(x => M(x, y)))).join(' + ')} = ${sp('a', T)}.<br>` : ''}So ${N0(a)} × ${N0(b)} = ${sp('a', T)}.` + E.end('The parts make the whole box.', `${bb(N0(a))} times ${bb(N0(b))} is ${bb(T)}.`), D(ys.length, { t: `${T} in all`, k: 'a' }), [['light', 'c'], ['in', 'cap']]);
+    // 0.5 × 0.4: 5 tenths × 4 tenths = 20 hundredths
+    const pl = v => { const k = decs(v), m = Math.round(v * 10 ** k); return k ? `${m} ${TEN[k]}${m === 1 ? '' : 's'}` : N0(v); };
+    const how = (x, y) => { const k = decs(x) + decs(y), m = Math.round(x * 10 ** decs(x)) * Math.round(y * 10 ** decs(y)); return k && k < 5 ? `${pl(y)} × ${pl(x)} = ${N0(m)} ${TEN[k]}${m === 1 ? '' : 's'}.<br>` : ''; };
+    if (many) ys.forEach((y, i) => xs.forEach((x, j) => add(`${how(x, y)}${N0(y)} × ${N0(x)} = ${sp(ys.length > 1 ? KEY[i] : KEY[j % 2], M(x, y))}.`, upTo(D(ys.length), i, j), [['in', `ct${i}_${j}`]])));
+    add(`${many ? `Add the parts: ${[].concat(...ys.map(y => xs.map(x => M(x, y)))).join(' + ')} = ${sp('a', T)}.<br>` : ''}${many ? '' : how(a, b)}So ${N0(a)} × ${N0(b)} = ${sp('a', T)}.` + E.end(many ? `The parts fill the whole box, so together they are ${N0(a)} × ${N0(b)}.` : `${TEN[decs(a)][0].toUpperCase() + TEN[decs(a)].slice(1)}s times ${TEN[decs(b)]}s make ${TEN[decs(a) + decs(b)]}s.`, `${bb(N0(a))} times ${bb(N0(b))} is ${bb(T)}.`), D(ys.length, { t: `${T} in all`, k: 'a' }), [['light', 'c'], ['in', 'cap']]);
     return { kind: 'mul', eq: ARR.oneLine(d => `${E.g(N0(a))}${E.op('*')}${E.g(N0(b))}${EO}${E.a(T, d)}`), steps: ARR.steps(L), end: round(a * b, 6), hint: 'Tap a part to see its product.' };
   }
   function planDiv(ARR, G, A, d) {
@@ -141,9 +161,12 @@
     add(`${miss ? `${N0(d)} times what is ${sp('y', N0(A))}?` : `The box has ${sp('y', N0(A))} inside.`} One side is ${sp('y', N0(d))}. Find the other side.`, { look: 'box', xs: [q], ys: [d], xl: [{ t: '?', k: 'q' }], yl: [side], cells: [[{ t: N0(A), k: 'y' }]] }, [['in', 'c'], ['in', 'xl,yl']]);
     let left = A;
     ch.forEach((p, i) => {
+      // the largest easy number that fits: 4 × 20 is too big, so 10
+      const was = left, u = 10 ** (String(p).length - 1), up = q < 10 && q > 5 ? 0 : p + u, big = up && (up < 10 * u || i === 0) ? `${N0(d)} × ${N0(up)} = ${N0(up * d)} is more than ${N0(was)}. Take ${sp(F(i), N0(p))}.<br>` : '';
       left -= p * d; const done = ch.slice(0, i + 1), rest = left > 0 && i < ch.length - 1 ? [Math.max(left / d, q * 0.12)] : [];
-      add(`${N0(d)} × ${sp(F(i), N0(p))} = ${N0(p * d)}.<br>${N0(left + p * d)} − ${N0(p * d)} = ${left ? `${bb(N0(left))} left` : '0. None left'}.`,
-        { look: 'box', xs: done.concat(rest), ys: [d], xl: done.map((v, j) => ({ t: N0(v), k: F(j) })).concat(rest.length ? [{ t: '?', k: 'q' }] : []), yl: [side], cells: [done.map((v, j) => ({ t: N0(v * d), f: F(j) })).concat(rest.length ? [{ t: `${N0(left)} left`, k: 'n' }] : [])], cap: rem && i === ch.length - 1 ? { t: `${rem} left over`, k: 'n' } : null }, [['in', `ct0_${i}`], ['in', `xl${i}`], ['wait', 300], ['in', `ct0_${i + 1},cap`]], { ask: `${N0(d)} × ${sp(F(i), N0(p))} = [[${N0(p * d)}]].<br>${N0(left + p * d)} − ${left ? '' : ''}that = [[${N0(left)}]] left.`, hint: `Find ${N0(d)} × ${N0(p)}. Then take it away from ${N0(left + p * d)}.` });
+      const pic = open => ({ look: 'box', xs: done.concat(rest), ys: [d], xl: done.map((v, j) => ({ t: N0(v), k: F(j) })).concat(rest.length ? [{ t: '?', k: 'q' }] : []), yl: [side], cells: [done.map((v, j) => ({ t: N0(v * d), f: F(j) })).concat(rest.length ? [open ? null : { t: `${N0(left)} left`, k: 'n' }] : [])], cap: rem && i === ch.length - 1 && !open ? { t: `${rem} left over`, k: 'n' } : null });
+      add(`${big}${N0(d)} × ${sp(F(i), N0(p))} = ${N0(p * d)}.`, pic(true), [['in', `ct0_${i}`], ['in', `xl${i}`]], { ask: `${big}${N0(d)} × ${sp(F(i), N0(p))} = [[${N0(p * d)}]].`, hint: `Think of ${N0(p)} groups of ${N0(d)}.` });
+      add(`Take it away: ${N0(was)} − ${N0(p * d)} = ${N0(left)}.${left ? '' : ' None left.'}`, pic(false), [['in', `ct0_${i + 1},cap`]], { ask: `Take it away: ${N0(was)} − ${N0(p * d)} = [[${N0(left)}]].`, hint: `What is left of ${N0(was)}?` });
     });
     const ans = `${N0(q)}${rem ? ` r ${rem}` : ''}`, vd = G.verdict ? `<br>The answer is ${sp('a', G.verdict)}.` : '';
     add(`${ch.length > 1 ? `Add the top: ${ch.map((v, i) => sp(F(i), N0(v))).join(' + ')} = ${sp('a', N0(q))}` : `The other side is ${sp('a', N0(q))}`}.<br>So ${miss ? (G.u === 'a' ? `${sp('a', N0(q))} × ${N0(d)} = ${N0(A)}` : `${N0(d)} × ${sp('a', N0(q))} = ${N0(A)}`) : `${N0(A)} ÷ ${N0(d)} = ${sp('a', ans)}`}.${vd}` + E.end(`Check: ${N0(d)} × ${N0(q)} = ${N0(q * d)}${rem ? `, and ${rem} more is ${N0(A)}` : ''}.`, miss ? `${bb(N0(d))} times ${bb(N0(q))} is ${bb(N0(A))}.` : `${bb(N0(A))} divided by ${bb(N0(d))} is ${bb(N0(q))}${rem ? `, ${bb(rem)} left` : ''}.`),
@@ -162,15 +185,23 @@
     const FA = PA.fhtml(fstr(f)), FB = PA.fhtml(fstr(g)), D = o => Object.assign({ look: 'frac', an: f.n, ad: f.d, bn: g.n, bd: g.d }, o);
     add(`This is ${f.n > f.d ? 'more than 1' : '1'} whole square. Cut it into ${sp('o', f.d)} columns. Shade ${sp('o', FA)}.`, D({ st: 1 }), [['in', 'fa'], ['in', 'la']], false);
     add(`Now cut it into ${sp('g', g.d)} rows. ${sp('g', FB)} is ${g.n} of the rows.`, D({ st: 2 }), [['in', 'fb'], ['in', 'lb']], { ask: `Now shade ${sp('g', FB)}. Cut the square into [[${g.d}]] rows. Shade [[${g.n}]] of them.`, hint: 'The bottom number is how many rows. The top number is how many to shade.' });
-    add(`Look where they cross: ${f.n} × ${g.n} = ${bb(n)} parts.<br>1 whole has ${f.d} × ${g.d} = ${bb(d)} parts.`, D({ st: 3 }), [['pop', 'fo', { gap: 180 }]], { ask: `Look where they cross: [[${n}]] parts.<br>1 whole has [[${d}]] parts.`, hint: 'Count the parts with both colors. Then count all the parts in 1 whole.' });
+    add(`All the parts in 1 whole: ${f.d} × ${g.d} = ${bb(d)}.`, D({ st: 2 }), null, { ask: `All the parts in 1 whole: ${f.d} × ${g.d} = [[${d}]].`, hint: 'Count the columns and the rows of 1 whole.' });
+    add(`Look where the colors cross: ${f.n} × ${g.n} = ${bb(n)} part${n === 1 ? '' : 's'}.`, D({ st: 3 }), [['pop', 'fo', { gap: 180 }]], { ask: `Look where the colors cross: ${f.n} × ${g.n} = [[${n}]] part${n === 1 ? '' : 's'}.`, hint: 'Count the parts with both colors.' });
     const sm = k > 1 ? (d / k === 1 ? ` = ${n / k}` : ` = ${H(n / k, d / k)}`) : '';
-    add(`${n} of ${d} parts: ${sp('a', H(n, d))}${sm}.<br>So ${FA} × ${FB} = ${sp('a', H(n, d))}.` + E.end(`Top times top, bottom times bottom.`, `<b>${n}</b> parts out of <b>${d}</b>.`), D({ st: 4, cap: { t: `${n} of ${d} parts`, k: 'a' } }), [['in', 'cap']]);
+    add(`${n} of ${d} parts are shaded twice.<br>So ${FA} × ${FB} = ${sp('a', H(n, d))}.${sm ? `<br>${H(n, d)}${sm}.` : ''}` + E.end(`The bottom numbers tell how many parts: ${f.d} × ${g.d}. The top numbers tell how many we take: ${f.n} × ${g.n}.`, `${FA} times ${FB} is ${bb(H(n, d))}.`), D({ st: 4, cap: { t: `${n} of ${d} parts`, k: 'a' } }), [['in', 'cap']]);
     return { kind: 'frac', eq: z => `<span style="font-size:.8em;display:inline-flex;align-items:center;gap:6px">${E.g('').replace('></span>', `>${FA}</span>`)}${E.op('*')}${E.g('').replace('></span>', `>${FB}</span>`)}${EO}${z ? E.a('', true).replace('></span>', `>${H(n, d)}</span>`) : E.a('', false)}</span>`, steps: ARR.steps(L), end: n / d };
   }
   const near = (x, y) => Math.abs(x - y) < 1e-6;
   function demoAM(ctx, P) { const A = window.AwsajArr, p = demoAM0(ctx, P); return p || !A || !P ? p : A.lshape(P) || A.more(P, { look: 'dots' }); }
   // a set-up read from the problem itself (tk/always.js: sure) may be one part of the problem: the last step says so
   const MORE = 'Now use it to finish the problem.', tailed = (p, t) => { if (p && t && p.steps && p.steps.length) { const l = p.steps[p.steps.length - 1], i = l.say.search(/<span class="dm-(?:why|echo)/); l.say = i > 0 ? `${l.say.slice(0, i)}<br>${t}${l.say.slice(i)}` : `${l.say}<br>${t}`; } return p; };
+  function asAsked(p, c, z) {
+    const o = c.of ? window.AwsajAlways.of(c, z) : {}; if (!p || !o.of) return p; const [x, y, v] = o.of.map(N0), E = TK.EQ, S = p.steps, l = S[S.length - 1], i = l.say.search(/<span class="dm-(?:why|echo)/);
+    S[0].say = `${o.lead}<br>${S[0].say}`;
+    // the easier sum first, then the problem's own answer as a step of its own
+    if (o.tail) { l.say = i > 0 ? l.say.slice(0, i) : l.say; S.push(Object.assign({}, l, { say: `${o.tail}${E.end(o.why, `${bb(x)} divided by ${bb(y)} is ${bb(v)}.`)}`, anim: null, try: null })); }
+    if (o.tail) p.eq = window.AwsajArr.oneLine(d => `${E.g(x)}${E.op('/')}${E.g(y)}${EO}${E.a(v, d)}`); return p;
+  }
   function demoAM0(ctx, P) {
     const ARR = window.AwsajArr; if (!ARR || !ctx.start || !P) return null; const S = JSON.parse(ctx.start);
     if (S.mode === 'frac') return planFrac(ARR, S, P);
@@ -181,9 +212,9 @@
       if (G && !(G.kind === 'div' || G.kind === 'miss')) G = null;
       if (G && (G.a != null) && G.kind === 'div' && (G.b !== S.d || G.a !== S.A)) G = null;
       if (!G && !ARR.known(P) && inG(S.A) && inG(S.d) && (!V.length || inV(q)) && !/ratio|:|which|not possible/i.test(w.t)) G = { kind: 'div', pre: [], post: [], a: S.A, b: S.d, R: S.d, C: q, T: q * S.d, rem, by: 'share', u: 'r', end: q };
-      const c = ctx.loaded || {}, own = !G && c.sure; if (own) G = { kind: 'div', pre: [], post: [], a: S.A, b: S.d, u: 'r', end: q, of: c.of ? window.AwsajAlways.of(c, { a: S.A, b: S.d, r: q }).tail : V.some(v => near(v, q)) ? '' : MORE };
+      const c = ctx.loaded || {}, own = !G && c.sure; if (own) G = { kind: 'div', pre: [], post: [], a: S.A, b: S.d, u: 'r', end: q, of: c.of ? '' : V.some(v => near(v, q)) ? '' : MORE };
       if (!G) return null; G.by = G.kind === 'div' ? 'share' : 'r'; G.R = S.d; G.C = q; G.T = q * S.d; G.rem = rem;
-      return tailed(q <= 5 && S.d <= 10 && !G.pre.length && !G.post.length ? ARR.plan(G, { look: 'tiles' }) : planDiv(ARR, G, S.A, S.d), G.of || (c.of ? window.AwsajAlways.of(c, { a: S.A, b: S.d, r: q }).tail : ''));
+      return asAsked(tailed(q <= 5 && S.d <= 10 && !G.pre.length && !G.post.length ? ARR.plan(G, { look: 'tiles' }) : planDiv(ARR, G, S.A, S.d), G.of), c, { a: S.A, b: S.d, r: q });
     }
     if (!Number.isInteger(S.a) || !Number.isInteger(S.b)) return (ctx.loaded || {}).sure ? tailed(planDec(ARR, S.a, S.b, S.xs, S.ys), V.some(v => near(v, round(S.a * S.b, 6))) ? '' : MORE) : null;
     const X = sum(S.xs), Yv = sum(S.ys); let G = at(Yv, X);
