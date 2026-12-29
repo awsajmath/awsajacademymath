@@ -110,11 +110,11 @@ def title(ws, t, sub):
 def groups_cf(ws, rng, first):
     for n, c in GROUPS: ws.conditional_formatting.add(rng, FormulaRule(formula=[f'{first}="{n}"'], fill=fill(c)))
 def pct_cf(ws, rng, first):
-    for f, c in ((f'AND(ISNUMBER({first}),{first}>=0.795)', GREEN), (f'AND(ISNUMBER({first}),{first}>=0.495)', GOLD), (f'ISNUMBER({first})', RED)):
+    for f, c in ((f'AND(ISNUMBER({first}),{first}>=0.795)', GREEN), (f'AND(ISNUMBER({first}),{first}>=0.595)', GOLD), (f'ISNUMBER({first})', RED)):
         ws.conditional_formatting.add(rng, FormulaRule(formula=[f], fill=fill(c), stopIfTrue=True))
 def score_cf(ws, rng, first, out, none=None, plain='FALSE'):
     if none: ws.conditional_formatting.add(rng, FormulaRule(formula=[none], fill=fill(GREY), stopIfTrue=True))
-    for t, c in (('>=0.795', GREEN), ('>=0.495', GOLD), ('>=0', RED)):
+    for t, c in (('>=0.795', GREEN), ('>=0.595', GOLD), ('>=0', RED)):
         ws.conditional_formatting.add(rng, FormulaRule(formula=[f'IF(OR(NOT(ISNUMBER({first})),{plain}),FALSE,{first}/{out}{t})'], fill=fill(c), stopIfTrue=True))
 def setup(ws, tab, freeze=None, zoom=100):
     ws.sheet_view.showGridLines = False; ws.sheet_properties.tabColor = tab; ws.sheet_view.zoomScale = zoom
@@ -330,7 +330,7 @@ def summary(wb, d):
     put(ws, 4, 1, 'Show', INK, True, 13, 'FBF7EF'); put(ws, 4, 2, ALL, TYPE, True, 13); put(ws, 4, 3, None, TYPE); put(ws, 4, 4, None, TYPE); ws.merge_cells('B4:D4'); ws.row_dimensions[4].height = 26
     iv = d['g'] == IV; n = 1 + (len(d['strands']) if iv else len([b for b in d['blocks'] if b['dom']]) + len(d['units']))
     v = DataValidation(type='list', formula1=f'Lists!$A$2:$A${n+1}', allow_blank=False, showErrorMessage=True, error='Pick from the list.'); ws.add_data_validation(v); v.add('B4')
-    for c, (t, bg) in enumerate((('80% or more', GREEN), ('50% to 79%', GOLD), ('under 50%', RED)), 6): put(ws, 4, c + (d['g'] == IV), t, bg, True, 10, h='center')
+    for c, (t, bg) in enumerate((('80% or more', GREEN), ('60% to 79%', GOLD), ('59% or less', RED)), 6): put(ws, 4, c + (d['g'] == IV), t, bg, True, 10, h='center')
     lab = ('Pathway', 'Quizzes', 'Unit assessments', 'Domain assessment', 'Step check: Before', 'Step check: After', 'Standards on their own')
     for r, a in ((6, ('Class and groups', 'Students')), (T1 - 1, ('Student', 'Group'))):
         for c, t in enumerate(a + lab, 1): put(ws, r, c, t, INK, True, color='FBF7EF', wrap=True, h='center' if c > 3 else None)
