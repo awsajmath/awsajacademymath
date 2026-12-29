@@ -515,6 +515,7 @@
   // a homework question has its own reason and Class echo (lessons/_kit/homework_why.py) and no Know it card: both come with its answer
   function paperEcho(st) { const g = ((window.LESSON || {}).guideProblems || {})[(st.it || {}).q]; if (!g || !g.why || !g.echo) return ''; const G = guideEcho(st);
     return G ? `<span class="cpa-echo-h">Class echo</span>${G.map(x => `<span class="cpa-echo">${x.h}</span>`).join('')}` : ''; }
+  function homeWhy(q) { const w = (((window.LESSON || {}).guideProblems || {})[q] || {}).why; return w ? `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>` : ''; }
   function whyH(st) { const own = (((window.LESSON || {}).guideProblems || {})[(st.it || {}).q] || {}).why; let w = txt(String(own || (st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100 && !own) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
     return (st.kn ? '' : paperEcho(st)) + `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
   function paintKnow(st, show) {
@@ -555,7 +556,7 @@
     window.AwsajTypesLoad = () => { if (!asked) { asked = true; const sc = document.createElement('script'); sc.src = src; sc.onload = sc.onerror = done; document.head.appendChild(sc); } return window.AwsajTypesReady; };
     if (document.readyState === 'complete') window.AwsajTypesLoad(); else window.addEventListener('load', window.AwsajTypesLoad);
   } catch (e) { } }
-  window.AwsajCPA = { forget: i => { delete cache[i]; }, get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, whyH, pic: null };
+  window.AwsajCPA = { forget: i => { delete cache[i]; }, get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, whyH, homeWhy, pic: null };
 
   let tries = 0;
   (function wait() {
