@@ -760,7 +760,7 @@
       const all = P.textContent; if (!/(^|\s)1\. \S/.test(all) || !/[.?!”]\s+2\. \S/.test(all)) return;
       [...P.childNodes].forEach(n => {
         if (n.nodeType !== 3) return;
-        const parts = n.nodeValue.split(/\s+(?=[1-9]\. [A-Z“])/); if (parts.length < 2) return;
+        const parts = n.nodeValue.split(/(?<!QR)\s+(?=[1-9]\. [A-Z“])/); if (parts.length < 2) return;
         const f = document.createDocumentFragment();
         parts.forEach((x, i) => { if (i && !/^\s*★*\s*$/.test(parts[i - 1])) f.append(document.createElement('br')); else if (i) f.append(' '); f.append(x); });
         n.replaceWith(f);

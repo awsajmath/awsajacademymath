@@ -190,14 +190,14 @@
    "After 40, Rami says 41. That is 1 more.",
    "Rami turns around and counts forward.",
    "1 less than 40 is 39.",
-   "So Rami turns around at 40. Counting back, after 40 comes 39."
+   "So Rami turns around at 40. Counting back, the next number is 39."
   ],
   "why": "Counting back, the numbers get smaller. 1 less than 40 is 39.",
   "say": [
    "I keep going the same way.",
    "Counting back, 40 then 39."
   ],
-  "answer": "Rami turns around at 40. Counting back, after 40 comes 39."
+  "answer": "Rami turns around at 40. Counting back, the next number is 39."
  },
  "youdo-0": {
   "asks": {"n": 4, "3": "What is 1 less than 27?"},
