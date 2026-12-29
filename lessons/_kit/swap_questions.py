@@ -160,7 +160,7 @@ def row(h, num, it, old, p):
 
 def swap_form(g, h, its, places, slug, tg):
     """swap the questions of one form: (student page, key page, [item ids swapped])."""
-    from fix_test_keys import cells, sig, number
+    from fix_test_keys import cells, sig, number, FILLED
     done = []
     cg, ch = cells(g), cells(h)
     again = {(sig(p['Q']['student']), str(p['n'])): p for p in places.values() if p.get('refit')}
@@ -170,7 +170,8 @@ def swap_form(g, h, its, places, slug, tg):
         if r:                                                          # already swapped, its size corrected since
             gr = grade(its[n].get('grade') or tg)
             g = g[:a] + cell(c, r['Q']['student'], r['fit'], gr, r.get('gap')) + g[z:]
-            h = h[:ka] + cell(h[ka:kz], r['Q']['key'], r['kfit'], gr, r.get('kgap')) + h[kz:]
+            k = h[ka:kz]; bare = FILLED.sub('', k); k2 = cell(bare, r['Q']['key'], r['kfit'], gr, r.get('kgap'))
+            h = h[:ka] + (k if k2 == bare else k2) + h[kz:]            # (the answers key_fill wrote in the picture's boxes stay)
             continue
         if not p or n >= len(its) or str(p.get('at') or number(c)) != str(number(c)): continue
         num = number(c); old = item(its[n], p, slug); gr = grade(its[n].get('grade') or tg)

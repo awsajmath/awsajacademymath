@@ -271,8 +271,8 @@ table{width:100%;border-collapse:collapse}th{text-align:left;font-size:9.5pt;col
           const key = (part, make) => add(L, part + ' key', make);
           if (i < days) key('Number Fluency', async () => one(await fluency(job, i, true)));
           if (on.warmup) key('Warm-up', warm(L, true));
-          if (on.sheet || on.exit) key('Lesson sheet', async () => one(await shots(L.path + 'sheet.html?key', { ready: w => w.document.querySelector('.awk'), wait: 9000 })));
-          if (on.extra) key('Extra Practice', async () => one(await shots(L.path + 'extra.html?key', { ready: w => w.document.querySelector('.awk'), wait: 9000 })));
+          if (on.sheet || on.exit) key('Lesson sheet', async () => one(await shots(L.path + 'sheet.html?key', { ready: w => w.AwsajKeyReady, wait: 9000 })));
+          if (on.extra) key('Extra Practice', async () => one(await shots(L.path + 'extra.html?key', { ready: w => w.AwsajKeyReady, wait: 9000 })));
           if (on.mastery) key('Advanced Practice', async () => ((await hasMastery(L)) ? one(await mastery(L, true)) : []));
           if (on.homework) key('Homework', () => homeworks(job, L, true));
         }

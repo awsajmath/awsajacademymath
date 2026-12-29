@@ -97,6 +97,7 @@ def mark(c, want):
 
 
 SVG = re.compile(r'<svg\b.*?</svg>', re.S)
+FILLED = re.compile(r'<g class="kf".*?</g>', re.S)
 
 
 def boxes(c):
@@ -140,6 +141,7 @@ def note(c, t):
     if not t.startswith('Answer'): t = 'Answer: ' + t
     c2, n = re.subn(r'(<div class="knote[^"]*">).*?(</div>)', lambda m: m.group(1) + t + m.group(2), c, flags=re.S)
     if n: return c2
+    if re.search(r'\bkr"', c[:c.index('>')]): return c                  # a finished key: its boxes say it all (key_fill/apply.py took the line off)
     c = re.sub(r'class="([^"]*)"', r'class="\1 kr"', c, count=1)
     row = f'<div class="knote krow">{t}</div>'
     if '<div class="mleft">' in c and 'mstep' in c[:300]:
@@ -326,7 +328,8 @@ def fix_dir(d, table, write=True, log=print):
                 continue
             try:
                 g = g[:a] + student(c, e.get('student')) + g[z:]
-                h = h[:ka] + key_cell(h[ka:kz], e, sig(c) == e.get('sig_now')) + h[kz:]
+                k = h[ka:kz]; bare = FILLED.sub('', k)                   # the answers key_fill wrote in the picture's boxes stay when nothing else changes
+                k2 = key_cell(bare, e, sig(c) == e.get('sig_now')); h = h[:ka] + (k if k2 == bare else k2) + h[kz:]
             except ValueError as x: raise ValueError(f'{os.path.basename(d)}/{base} question {number(c)}: {x}')
             if n < len(its): online(its[n], e)
             new = 'line' in e or e.get('prompt') or n < len(its) and '___' in str(its[n].get('prompt'))
