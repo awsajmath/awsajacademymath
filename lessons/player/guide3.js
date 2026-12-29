@@ -1022,7 +1022,9 @@
     if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
       gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
     }
-    if (AP) { teachFill(card, C, best, top, bestUp, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label, mat); finish(gb, card, top, guide, SUP, fk); return; }
+    const always = () => { try { if (bestUp && window.AwsajAlways) window.AwsajAlways.join(top); } catch (e) { console.error(e); } };      // Column method and Area model are always there (tk/always.js)
+    if (AP) { teachFill(card, C, best, top, bestUp, L); always(); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label, mat); finish(gb, card, top, guide, SUP, fk); return; }
+    always();
     // the Guide part: Your groups, then each section switched on
     const up = document.createElement('div'); up.className = 'g3own g3up';
     const has = {};
