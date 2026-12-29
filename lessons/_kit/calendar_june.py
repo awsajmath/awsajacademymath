@@ -8,8 +8,10 @@
 
 1. Weeks 36 to 38, Kindergarten to Grade 5: a week with fewer than 4 planned days gets mixed review days up to 4, and keeps
    the rest as support days. With too few days for that, the weeks share them. A review day comes only when the pacing has taught its 4 old lessons (review_days.pick).
-2. Grade 4 Priority: the 3 big multiplying and dividing lessons go from week 38 to the free days of week 26, before area
-   (week 27), MAP (week 30) and the word problems (weeks 34 to 37). No other lesson moves.
+2. Grade 4 Priority: the 3 big multiplying and dividing lessons go from week 38 into their own domain, Base Ten (weeks 8 to 10),
+   before its test, in the order of Standard (Ana, 29 Dec 2026: "within their proper domain"). The first fractions lessons of
+   week 10 go to week 11 and 12, on free days. Those weeks are over this school year, so the 3 lessons come again as
+   review days in week 26: before area (week 27), MAP (week 30) and the word problems (weeks 34 to 37).
 3. Pre-K: the last lessons were dated after the last school day (week 39). They are in week 38, on its free days.
 Safe to run again."""
 import copy, json, os, sys
@@ -45,13 +47,24 @@ def pre_k(P, log):
 
 
 def grade4(P, log):
-    a, z = (L.T(week(P, 'G4', wk), 'priority') for wk in ('W26', 'W38'))
-    move = [s for s in z['st'] if s['n'] in G4_MOVE]
-    if not move: return
-    assert len(move) == 3 and len(move) <= a['sup'], 'Grade 4 Priority: no room in week 26'
-    z['st'] = [s for s in z['st'] if s not in move]; a['st'] = a['st'] + [dict(s, mv=1) for s in move]
-    free(P, 'G4', 'W26', 'priority'); free(P, 'G4', 'W38', 'priority')
-    log.append('G4 priority W38 -> W26: ' + ', '.join(s['n'] for s in move))
+    w = {k: L.T(week(P, 'G4', k), 'priority') for k in ('W08', 'W09', 'W10', 'W11', 'W12', 'W26', 'W38')}
+    late = [s for s in w['W38']['st'] if s['n'] in G4_MOVE]
+    if not late: return
+    assert len(late) == 3 and w['W26']['sup'] >= 3, 'Grade 4 Priority: not the January plan'
+    big, two, div = sorted(late, key=lambda s: G4_MOVE.index(s['n']))
+    a, b, c, d, e = (w[k]['st'] for k in ('W08', 'W09', 'W10', 'W11', 'W12'))
+    area, frac = a[4], c[1:4]
+    assert area['n'].endswith('(area model)') and frac[2]['n'] == 'Recognize equivalent fractions' and c[4].get('f') == 'exam', 'Grade 4 Priority: weeks 8 to 12'
+    w['W08']['st'] = a[:4] + [big]
+    w['W09']['st'] = [area, two] + b[:3]
+    w['W10']['st'] = [div] + b[3:] + [c[0], c[4]]                  # the unit test, the fractions strand and unit tests, the domain test
+    w['W11']['st'] = d[:1] + frac + d[1:2]
+    w['W12']['st'] = d[2:] + e
+    w['W38']['st'] = [s for s in w['W38']['st'] if s not in late]
+    w['W26']['st'] = w['W26']['st'] + [dict(copy.deepcopy(s), rv=1) for s in (big, two, div)]      # this school year weeks 8 to 10 are over
+    for k in w:
+        free(P, 'G4', k, 'priority'); assert len(w[k]['st']) <= L.days(P, k), k
+    log.append('G4 priority W38 -> W08, W09, W10, and again as a review in W26: ' + ', '.join(s['n'] for s in (big, two, div)))
 
 
 def share(room, n):

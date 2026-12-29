@@ -1054,6 +1054,10 @@
   "grade G5: g5-compare-and-order-any-integers, g5-round-any-integer": "Compare, order and round integers",
   "grade K: k-describe-position-left-and-right, k-describe-turns": "Left and right; turns",
   "grade G4: g4-convert-between-metric-and-imperial-units, g4-convert-units-of-time, g4-customary-capacity-cups-pints-quarts-and-gallons, g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds, g4-measurement-word-problems-distance-time-mass-money-and-capacity": "Convert units: time and customary; word problems",
-  "grade G4: g4-calculate-with-timetables, g5-metric-measures": "Schedules; metric measures"
+  "grade G4: g4-calculate-with-timetables, g5-metric-measures": "Schedules; metric measures",
+  "grade G4: g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders, g3-divide-a-3-digit-number-by-a-1-digit-number, g4-divide-with-an-area-model, g4-multiply-a-2-digit-number-by-a-2-digit-number, g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model": "Multiply 2-digit numbers; divide by a 1-digit number",
+  "grade G4: g3-multiply-a-2-digit-number-by-a-1-digit-number, g3-multiply-a-3-digit-number-by-a-1-digit-number, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": "Multiply by a 1-digit number",
+  "grade G4: g4-compare-and-order-fractions-greater-than-1, g4-compare-fractions-less-than-1, g4-convert-mixed-numbers-to-improper-fractions, g4-order-fractions-less-than-1": "Mixed numbers to improper fractions; compare and order fractions",
+  "grade G4: g4-convert-improper-fractions-to-mixed-numbers, g4-find-fractions-equivalent-to-a-non-unit-fraction, g4-find-fractions-equivalent-to-a-unit-fraction, g4-recognise-equivalent-fractions": "Equivalent fractions; improper fractions to mixed numbers"
  }
 }
