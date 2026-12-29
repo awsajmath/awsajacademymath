@@ -78,3 +78,14 @@ Unknown keys still show as a button (disabled, "Coming soon") until the tool exi
 - intro: one short sentence that introduces the problem ("We count on from 97. What comes after 99?").
 - steps: 2 to 5 numbered steps, each one action, at most about 12 words, imperative, in the lesson's own math words (the vocab box and the sentence stem), the same term every time.
 - Keep the existing notes (point, say, ell, tier2, watch, ...); intro, steps and tools come first.
+
+## Always there: Column method and Area model (Ana, 29 Dec 2026)
+
+`player/tk/always.js` reads the sum of the problem on screen (its words, its printed answer, a homework paper's own answer) and adds
+the Column method when the problem adds, subtracts, multiplies or divides, and the Area model when it multiplies or divides. They
+come after the row's other tools and are never a second copy. Nothing is saved in the lessons. Such a set-up has:
+
+- `sure: 1` : the numbers were read from the problem, so Show me always works this sum, also when it is one part of a longer problem.
+- `of: "1.2 ÷ 0.4"` : the sum is worked with easier numbers (12 ÷ 4); the first and last steps say so.
+
+No Column method: fractions, answers below 0, numbers that stand only inside a picture. Test: `handoff/team/tests/always_tools_test.js`.
