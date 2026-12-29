@@ -12,8 +12,8 @@
 const fs = require('fs'), path = require('path');
 const { openPages, lessons, ROOT } = require('./check_pages.js');
 
-// two lessons of the audit's fault: the sign in a box, and rings round the right numbers
-const ALWAYS = ['g1-compare-lengths-and-heights', 'g3-6-times-table-and-division-facts'];
+// lessons that had the fault: the sign in a box, rings round the right numbers, a ring in a box of a Check page
+const ALWAYS = ['g1-compare-lengths-and-heights', 'g3-6-times-table-and-division-facts', 'g4-compare-and-order-numbers-to-100000'];
 // every maker (kinds: every kind of problem, the names in regen_matches.json), in a box and on a slide of its own, in as few lessons as possible
 function few(kinds) {
   const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/regen_matches.json'), 'utf8')), by = all.lessons || all, left = new Set(), of = {};
@@ -34,7 +34,7 @@ async function work() {
   // a box on a Warm-up or Check page can keep its answer on: then the new answer, or a ring round it, is no old one
   let q = ''; const bare = t => String(t).replace(/<[^>]*>/g, '').replace(/[\s,]/g, ''), right = e => { if (e.closest('section').matches('.nn-on') || !shown() || !AwsajNewNums.changed(q)) return false;
     const b = e.closest('[data-an]'), A = AwsajNewNums.core.answers(AwsajNewNums.problem(q)).map(bare), t = bare(e.textContent); return !!t && (!!b && bare(b.dataset.an) === t || A.includes(t) || A.some(x => x.endsWith(')' + t) || t.endsWith(')' + x))); };
-  const left = el => [...el.querySelectorAll(ANS)].filter(e => !e.closest('.pm, .nnb') && seen(e) && !right(e));
+  const drawn = el => [...el.querySelectorAll(ANS)].filter(e => !e.closest('.pm, .nnb') && seen(e)), left = el => drawn(el).filter(e => !right(e));
   const empty = el => [...el.querySelectorAll('.sbox, .jbox')].filter(e => seen(e) && !e.closest('.answer, .pm, .nnb') && !e.parentElement.closest('.sbox, .jbox') && ![e, ...e.querySelectorAll('*')].some(x => seen(x) && [...x.childNodes].some(c => c.nodeType === 3 && c.nodeValue.trim())) && !e.querySelector('svg')).length;
   const say = L => { const t = L.map(e => e.matches('.mg-a') || !e.querySelector('.mg-a') ? e.textContent.trim() : '').filter(Boolean)[0]; return t ? `the old answer "${t.slice(0, 40)}"` : 'a mark of the old answer'; };
   // the teacher's own button: on a Warm-up page it does more than AwsajPlayer.answer
@@ -53,9 +53,9 @@ async function work() {
     // the new problem's own answer: once in each box, and gone again with First problem
     // (on a Warm-up page the answers can stay on, with the new one in its box: hide them, then show them)
     if (shown()) { press(); await until(() => !shown()); await wait(120); }
-    const dull = words() + empty(el), told = () => left(el).length > was || words() + empty(el) !== dull; press(); await until(told); await wait(150);
+    const dull = words() + empty(el), bare0 = drawn(el).length, told = () => drawn(el).length > bare0 || words() + empty(el) !== dull; press(); await until(told); await wait(150);
     const two = [...el.querySelectorAll('.jbox, .sbox')].find(x => [...x.querySelectorAll('.mg-a')].filter(seen).length > 1); if (two) put(`two answers lie on each other in one box after Same and Show answer (${words()})`);
-    if (marks && !told() && left(el).length <= was) put(`Show answer shows nothing on the new numbers after Same (${words()})`);
+    if (marks && !told()) put(`Show answer shows nothing on the new numbers after Same (${words()})`);
     else if (empty(el) > holes) put(`Show answer leaves ${empty(el) - holes} box${empty(el) - holes > 1 ? 'es' : ''} empty on the new numbers after Same (${words()})`);
     AwsajNewNums.restore(m.q); await wait(120); L = left(el); if (L.length > was) put(`after First problem, ${say(L)} of the new numbers stays (${words()})`);
   }
