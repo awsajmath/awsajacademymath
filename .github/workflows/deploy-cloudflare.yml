@@ -62,6 +62,7 @@ jobs:
             [ -x "$pw" ] || npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 || true
             "$pw" install --with-deps --only-shell chromium && break || sleep 15
           done
+          python3 -m pip install --quiet pymupdf==2.3 || python3 -m pip install --quiet pymupdf==2.3
           python3 lessons/_kit/before_publish.py
       - name: Deploy to Cloudflare (Worker awsaj-math)
         env:

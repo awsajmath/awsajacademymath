@@ -1,6 +1,6 @@
 // Area tiles Show me (tool audit redesign 5, Tim 11 Dec): the problem's own rectangle from its words, counted row by row,
-// the area only at the last step, a Why line and a plain Class echo; no area plan when the rectangle does not match the
-// answer. Round 2 (REDESIGN_SPEC_12DEC section 5): "rows of" words say no "squares" unless the problem does ("3 rows of 5
+// the area only at the last step, a Why line and a plain Class echo; a stored answer that does not fit the rectangle is never
+// said. Round 2 (REDESIGN_SPEC_12DEC section 5): "rows of" words say no "squares" unless the problem does ("3 rows of 5
 // is 15."), and a perimeter problem on a rectangle has the walk-the-edge plan (never an area plan).
 //   python3 -m http.server PORT (repo root), then: node lessons/_kit/handoff/team/tests/areatiles_demo_test.js PORT
 'use strict';
@@ -16,7 +16,8 @@ const CASES = [
   ['Find the area. 9 × 3 =', [27], { C: 9, R: 3, unit: '' }, '3 rows of 9 is 27 squares.'],
   ['Area of a 4 m by 2 m rug', [8], { C: 4, R: 2, unit: 'm' }, '2 rows of 4 is 8 square m.'],
   ['Find the perimeter of a 5 cm by 3 cm rectangle.', [16], { C: 5, R: 3, unit: 'cm', per: '5 + 3 + 5 + 3 = 16. The perimeter is 16 cm.' }, 'The way around is 16 cm.'],
-  ['Area of a 5 cm by 3 cm rectangle = square cm', [24], null, ''],
+  // the stored answer does not fit the sides: the steps say the true area, never 24
+  ['Area of a 5 cm by 3 cm rectangle = square cm', [24], { not: '24', says: '5 × 3 = 15.' }, ''],
 ];
 (async () => {
   const b = await chromium.launch(), p = await b.newPage(); let pass = 0, fail = 0;
@@ -28,13 +29,14 @@ const CASES = [
       const TK = window.AwsajTK, d = TK.defs.grid, P = { text, ex: TK.probExpr(text), ans };
       const cfg = d.fromProb({ k: 'areatiles' }, P); if (!cfg) return { cfg: null };
       const S0 = d.init(cfg, {}); S0.col = {};
-      const plan = d.demo({ start: JSON.stringify(S0) }, P);
+      const plan = d.demo({ start: JSON.stringify(S0), s: S0, def: d, key: d.key, loaded: cfg }, P);
       if (!plan) return { cfg, S0, plan: null };
       const S = JSON.parse(JSON.stringify(S0)), seen = [];
       plan.steps.forEach((s, i) => { s.run && s.run(S); seen.push({ a: !!S.rev.a, lit: S.lit, p: !!S.rev.p, walk: S.walk || 0 }); });
       const says = plan.steps.map(s => s.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
       return { cfg, S0, plan: true, n: says.length, last: says[says.length - 1], seen, eq0: plan.eq(false), eq1: plan.eq(true) };
     }, [text, ans]);
+    if (want && want.not) { ok(!r.plan || r.last.replace(/ ([.,])/g, '$1').includes(want.says) && !r.last.includes(want.not), `${text} (${ans}): never says ${want.not} ("${r.last}")`); continue; }
     if (!want) { ok(!r.plan, `${text} (${ans}): no Show me plan`); continue; }
     ok(r.cfg && r.S0.C === want.C && r.S0.R === want.R && r.S0.unit === want.unit, `${text}: rectangle ${want.C} by ${want.R} ${want.unit} (got ${r.S0 && [r.S0.C, r.S0.R, r.S0.unit]})`);
     ok(r.plan, `${text}: Show me has a plan`); if (!r.plan) continue;

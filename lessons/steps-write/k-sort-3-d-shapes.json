@@ -243,29 +243,7 @@
    "C is the odd one out."
   ],
   "answer": "The odd one out is C, the sphere.",
-  "pic": {
-   "fp": "t0j5e",
-   "make": [
-    ["Put out 4 solids like these.", {"k": "own", "crop": [-4, -4, 252, 296]}],
-    ["Hold A. What shape are its faces?", {"k": "own", "crop": [0, 0, 122, 134]}],
-    ["A has square faces. A is a cube.", {"k": "own", "crop": [0, 0, 122, 134], "marks": [["path", "M23.0,111.0 L70.0,122.0 L70.0,70.6 L23.0,59.6 Z", "g"], ["path", "M99.4,104.4 L99.4,53.0 L70.0,70.6 L70.0,122.0 Z", "g"], ["path", "M52.4,42.0 L99.4,53.0 L70.0,70.6 L23.0,59.6 Z", "g"]]}],
-    ["Hold B. Is it a cube too?", {"k": "own", "crop": [122, 0, 122, 134]}]
-   ],
-   "see": [
-    ["Look at the 4 shapes.", {"k": "own", "crop": [-4, -4, 252, 296]}],
-    ["Look at A and B. What shape are they?", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["ring", 11, 2, 100, 132], ["ring", 133, 2, 100, 132]]}],
-    ["A and B are cubes. They have square faces.", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26]]}],
-    ["Now look at C and D. Any square faces?", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["ring", 11, 154, 100, 132], ["ring", 133, 154, 100, 132]]}],
-    ["So circle the one that is not like the others.", {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26]]}]
-   ],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["ring", 11, 2, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["ring", 133, 2, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["t", 178, 248, "cube", "k", 26], ["ring", 133, 154, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["t", 178, 248, "cube", "k", 26], ["t", 61, 245, "sphere", "k", 24], ["ring", 11, 154, 100, 132]]},
-    {"k": "own", "crop": [-4, -4, 252, 296], "marks": [["t", 56, 96, "cube", "k", 26], ["t", 178, 96, "cube", "k", 26], ["t", 178, 248, "cube", "k", 26], ["t", 61, 245, "sphere", "k", 24], ["path", "M27,154 h68 a16,16 0 0 1 16,16 v100 a16,16 0 0 1 -16,16 h-68 a16,16 0 0 1 -16,-16 v-100 a16,16 0 0 1 16,-16 Z", "b"]]}
-   ]
-  }
+  "pic": {"fp": "t0j5e", "make": [["Put out 4 solids like these.", {"k": "own", "crop": [0, -9, 488, 143]}], ["Hold A. What shape are its faces?", {"k": "own", "crop": [0, -9, 122, 143]}], ["A has square faces. A is a cube.", {"k": "own", "crop": [0, -9, 122, 143], "marks": [["path", "M23.0,111.0 L70.0,122.0 L70.0,70.6 L23.0,59.6 Z", "g"], ["path", "M99.4,104.4 L99.4,53.0 L70.0,70.6 L70.0,122.0 Z", "g"], ["path", "M52.4,42.0 L99.4,53.0 L70.0,70.6 L23.0,59.6 Z", "g"]]}], ["Hold B. Is it a cube too?", {"k": "own", "crop": [122, -9, 122, 143]}]], "see": [["Look at the 4 shapes.", {"k": "own", "crop": [0, -9, 488, 143]}], ["Look at A and B. What shape are they?", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["ring", 11, -6, 100, 137], ["ring", 133, -6, 100, 137]]}], ["A and B are cubes. They have square faces.", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24]]}], ["Now look at C and D. Any square faces?", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["ring", 255, -6, 100, 137], ["ring", 377, -6, 100, 137]]}], ["So circle the one that is not like the others.", {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24]]}]], "write": [{"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["ring", 11, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["ring", 133, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["t", 422, 95, "cube", "k", 24], ["ring", 377, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["t", 422, 95, "cube", "k", 24], ["t", 305, 93, "sphere", "k", 22], ["ring", 255, -6, 100, 137]]}, {"k": "own", "crop": [0, -9, 488, 143], "marks": [["t", 56, 95, "cube", "k", 24], ["t", 178, 95, "cube", "k", 24], ["t", 422, 95, "cube", "k", 24], ["t", 305, 93, "sphere", "k", 22], ["path", "M269 -6h72a14 14 0 0 1 14 14v109a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-109a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "wedo-1": {
   "asks": {"n": 5, "2": "Can we stack B?"},

@@ -578,6 +578,7 @@
     },
     build: function (v, P) {
       var k = Math.round(Math.log10(P.delta || 1)), dir = P.dir || 'more', d = digitAt(v.n, k), cross = (dir === 'more' ? d === 9 : d === 0);
+      v.m = v.n + (dir === 'more' ? 1 : -1) * (P.delta || 1);   // always worked out: a problem read from a slide gives n only (audit 3: "1 more than 8 is 1")
       var steps = [{ text: 'Find the ' + PLACE[k] + ' digit.', change: PLACE[k] + ': ' + d, say: fmt(P.delta) + ' ' + dir + ': look at the ' + PLACE[k] + '.' }];
       if (!cross) {
         steps.push({ text: fmt(P.delta) + ' ' + dir + ': ' + (dir === 'more' ? 'add' : 'take away') + ' 1 ' + PLACE1[k] + '.', change: d + ' ' + unitWord(k, d) + ' → ' + (dir === 'more' ? d + 1 : d - 1) + ' ' + unitWord(k, dir === 'more' ? d + 1 : d - 1), say: 'Only the ' + PLACE[k] + ' digit changes.' });
@@ -589,6 +590,10 @@
         steps.push({ text: 'Take away 1 ' + PLACE1[k] + '.', change: '10 → 9 ' + PLACE[k], say: 'Now take 1 ' + PLACE1[k] + ' away.' });
       }
       steps.push({ text: 'Read the new number.', change: fmt(v.m), say: fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.' });
+      if (!k && v.n <= 20) {   // a small number is counted, not taken apart into digits
+        var is = fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.', cnt = dir === 'more' ? 'Count on 1' : 'Count back 1';
+        steps = [{ text: 'Say ' + fmt(v.n) + '.', change: fmt(v.n), say: 'We start at ' + fmt(v.n) + '.' }, { text: cnt + '.', change: fmt(v.n) + ', ' + fmt(v.m), say: cnt + ': ' + fmt(v.n) + ', ' + fmt(v.m) + '.' }, { text: 'So ' + is, change: fmt(v.m), say: is }];
+      }
       var r = mulberry(v.ctx || 1);
       return {
         prompt: 'Find ' + fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + '.', picture: v.pic ? numPicture(v.n) : '', ans: [fmt(v.m)], focus: v.pic ? '' : fmt(v.n),
