@@ -1400,7 +1400,9 @@
     return seqScript(vals, blanks, d);
   }
   function trackOf(pic) {
-    const O = pic.objs.filter(o => o.label === '' || /^[\d,.]+$/.test(String(o.label).trim()));
+    let O = pic.objs.filter(o => o.label === '' || /^[\d,.]+$/.test(String(o.label).trim()));
+    // cubes drawn over the track have no number: they are not boxes to fill (audit 3: 5 cubes over "2, 4, 6" counted back to −8)
+    { const rowOf = o => Math.round((o.y + o.h / 2) / 10), R = {}; O.forEach(o => { (R[rowOf(o)] = R[rowOf(o)] || []).push(o); }); const L = Object.values(R).filter(r => r.some(o => o.label !== '')); if (L.length === 1 && Object.keys(R).length > 1 && L[0].length >= 3) O = L[0]; }
     if (O.length < 3) return null;
     const med = a => a.slice().sort((x, y) => x - y)[Math.floor(a.length / 2)], mw = med(O.map(o => o.w)), mh = med(O.map(o => o.h));
     const cells = O.filter(o => Math.abs(o.w - mw) <= mw * 0.35 && Math.abs(o.h - mh) <= mh * 0.35);
