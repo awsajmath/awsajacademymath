@@ -151,7 +151,7 @@
    "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 1/2 inches",
-    "mistake": "Writes 2 1 2 ."
+    "mistake": "Writes 2 1/2."
    }
   },
   {
@@ -160,7 +160,7 @@
    "ask": "How did you find your answer?",
    "look_for": {
     "right": "3 3/4 inches",
-    "mistake": "Writes 4 3 4 ."
+    "mistake": "Writes 4 3/4."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "How did you find your answer?",
    "look_for": {
     "right": "5 1/4 inches",
-    "mistake": "Writes 5 1 2 ."
+    "mistake": "Writes 5 1/2."
    }
   },
   {
