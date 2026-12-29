@@ -491,7 +491,7 @@
    "Write 4 in the hundredths place.",
    "Pick a tenths digit: 1.",
    "The thousandths digit is 2 more: 3.",
-   "So the decimal is 0.143. Now find another way."
+   "So the decimal is 0.143. There are other ways too."
   ],
   "why": "The places after the point are tenths, hundredths and thousandths.",
   "say": [
@@ -509,7 +509,7 @@
    "5 tenths or 7 tenths is too much.",
    "Use 2 for the tenths.",
    "Use 5 for the hundredths and 7 for the thousandths.",
-   "So the sum is 0.257. Now find another way."
+   "So the sum is 0.257. There are other ways too."
   ],
   "why": "Tenths, hundredths and thousandths each have their own place.",
   "say": [

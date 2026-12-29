@@ -138,7 +138,7 @@
    "1 gallon is a big unit.",
    "1 gallon has 4 quarts.",
    "The smaller unit goes with 4.",
-   "So 4 quarts = 1 gallon. Now find another way."
+   "So 4 quarts = 1 gallon. There are other ways too."
   ],
   "why": "It takes more small units to make the same amount.",
   "say": [
@@ -354,7 +354,7 @@
    "1 gallon is 4 quarts.",
    "Use 3 quarts. 1 quart is left.",
    "1 quart is 2 pints.",
-   "So 3 quarts + 2 pints = 1 gallon. Now find another way."
+   "So 3 quarts + 2 pints = 1 gallon. There are other ways too."
   ],
   "why": "We can exchange 1 quart for 2 pints.",
   "say": [

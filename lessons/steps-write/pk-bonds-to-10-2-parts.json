@@ -519,7 +519,7 @@
    "Pick 7. Put 7 counters on a ten frame.",
    "Count the gaps: 3. Color 7 and 3 red.",
    "Pick 4. There are 6 gaps. Color 4 and 6 blue.",
-   "So 7 and 3 make 10, and 4 and 6 make 10. Now find another way."
+   "So 7 and 3 make 10, and 4 and 6 make 10. There are other ways too."
   ],
   "why": "The gaps in the ten frame show the other part.",
   "say": [

@@ -111,7 +111,7 @@
    "Less than 2,000: only 1 thousand can be left. 5 − 4 = 1, so put 4 first.",
    "Put 1, 2 and 3 in the other places.",
    "Now subtract, ones first: 6 − 3 = 3, 8 − 2 = 6, 7 − 1 = 6, 5 − 4 = 1.",
-   "So 5,786 − 4,123 = 1,663. Now find another way."
+   "So 5,786 − 4,123 = 1,663. There are other ways too."
   ],
   "why": "Taking away more thousands gives a smaller answer.",
   "say": [
@@ -476,7 +476,7 @@
    "Pick the number to take away: 2,220.",
    "Add 3,210 to find the top number: 5,430.",
    "Check each column: 0 − 0, 3 − 2, 4 − 2, 5 − 2.",
-   "So 5,430 − 2,220 = 3,210. Now find another way."
+   "So 5,430 − 2,220 = 3,210. There are other ways too."
   ],
   "why": "Subtracting undoes adding.",
   "say": [

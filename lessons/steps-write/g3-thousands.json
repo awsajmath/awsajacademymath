@@ -195,7 +195,7 @@
    "Start with 3 thousands. That is 3,000.",
    "I need 1 more thousand.",
    "1 thousand is 10 hundreds.",
-   "So 3 thousands and 10 hundreds make 4,000. Now find another way."
+   "So 3 thousands and 10 hundreds make 4,000. There are other ways too."
   ],
   "why": "10 hundreds = 1 thousand.",
   "say": [
@@ -526,7 +526,7 @@
    "Put 6,000 in the 3rd box.",
    "1,000 less is 5,000. 1,000 less again is 4,000.",
    "1,000 more than 6,000 is 7,000.",
-   "So the numbers are 4,000, 5,000, 6,000 and 7,000. Now find another way."
+   "So the numbers are 4,000, 5,000, 6,000 and 7,000. There are other ways too."
   ],
   "why": "Each step changes the thousands by 1.",
   "say": [

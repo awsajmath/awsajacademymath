@@ -89,7 +89,7 @@
    "Try 315 and 428.",
    "Ones: 5 + 8 = 13. Exchange 1 time.",
    "Tens: 1 + 2 + 1 = 4. Hundreds: 3 + 4 = 7.",
-   "So 315 + 428 = 743 has only 1 exchange. Now find another way."
+   "So 315 + 428 = 743 has only 1 exchange. There are other ways too."
   ],
   "why": "We exchange when a column makes 10 or more.",
   "say": [

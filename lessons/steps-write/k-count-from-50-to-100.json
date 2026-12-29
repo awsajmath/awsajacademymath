@@ -541,7 +541,7 @@
    "Write 80 in box 3.",
    "Counting backward, after 80 comes 79.",
    "Boxes 1 and 2 are 82 and 81.",
-   "So the track is 82, 81, 80, 79. Now find another way."
+   "So the track is 82, 81, 80, 79. There are other ways too."
   ],
   "why": "Counting backward is 1 less each time.",
   "say": [

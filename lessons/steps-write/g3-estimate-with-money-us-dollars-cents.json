@@ -383,7 +383,7 @@
    "20 − 8 = 12, so the price is about QR 12.",
    "QR 11 and 70 dh has more than 50 dh.",
    "It rounds up to QR 12.",
-   "So QR 11 and 70 dh works. Now find another way."
+   "So QR 11 and 70 dh works. There are other ways too."
   ],
   "why": "Round the price first. Then subtract it from QR 20.",
   "say": [
@@ -491,7 +491,7 @@
    "Pick 2 whole riyals that make 9: QR 5 and QR 4.",
    "QR 4 and 80 dh rounds to QR 5.",
    "QR 3 and 90 dh rounds to QR 4.",
-   "So the estimate is QR 5 + QR 4 = QR 9. Now find another way."
+   "So the estimate is QR 5 + QR 4 = QR 9. There are other ways too."
   ],
   "why": "50 dh or more rounds up to the next riyal.",
   "say": [

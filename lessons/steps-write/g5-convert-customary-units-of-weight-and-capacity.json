@@ -144,7 +144,7 @@
    "1 gallon = 4 quarts.",
    "Pick 1 quart. 3 quarts are left.",
    "3 quarts = 3 × 2 = 6 pints.",
-   "So 1 quart + 6 pints = 1 gallon. Now find another way."
+   "So 1 quart + 6 pints = 1 gallon. There are other ways too."
   ],
   "why": "4 quarts and 8 pints are the same amount.",
   "say": [

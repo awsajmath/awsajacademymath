@@ -5,7 +5,7 @@
    "7 + 6 = 13 hundredths. Exchange 10 for 1 tenth.",
    "The ones 5 + 2 = 7, but the total has 8.",
    "So the tenths make 12: 1 + 2 + 9.",
-   "So 5.27 + 2.96 = 8.23. Now find another way."
+   "So 5.27 + 2.96 = 8.23. There are other ways too."
   ],
   "why": "10 hundredths make 1 tenth, and 10 tenths make 1.",
   "say": [
@@ -493,7 +493,7 @@
    "Pick a number: 2.36.",
    "Find what makes 1 with 0.36: 0.64.",
    "Pick a whole number to put with it: 1.64.",
-   "So 2.36 + 1.64 = 4. Now find another way."
+   "So 2.36 + 1.64 = 4. There are other ways too."
   ],
   "why": "100 hundredths make 1 whole.",
   "say": [

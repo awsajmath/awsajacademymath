@@ -182,7 +182,7 @@
           w.push(j);
           step({ text: `Exchange 10 ${NAME[j]} for 1 ${NAME[j + 1].replace(/s$/, '')}. Write ${sum - 10}.`, say: `${sum} ${NAME[j]} make 1 ${NAME[j + 1].replace(/s$/, '')} and ${sum - 10} ${NAME[j]}. We write ${sum - 10} in the ${NAME[j]} column.`, ask: `How many ${NAME[j]} are left after we make a ten?`, look: { right: `Write ${sum - 10}, not ${sum}.`, mistake: `Writing ${sum} in one column.` }, lit: [sum - 10] }, { now: [j] });
           c.push(j);
-          step({ text: `Write the new 1 above the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 on top.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j + 1] });
+          step({ text: `Write a small 1 under the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 under the line.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j + 1] });
           done.push(j); carry = 1;
         } else {
           w.push(j);
@@ -2527,7 +2527,7 @@
       const LT = /(\d+) (?:is less than|- (\d+)[.?]|is smaller than)/g; while ((m = LT.exec(t))) put(m.index, m.index + m[0].length, { t: 'less' });
       if (OP === '-') { const X = new RegExp(`\\b1 ${COLPL}\\b( for 10\\b)?`, 'gi'); while ((m = X.exec(t))) if (m[2] || /\bexchange\b[^.?:]*$/i.test(t.slice(0, m.index))) put(m.index, m.index + m[0].length, { t: 'ex', q: COLIX[m[1].toLowerCase()] });
         const now = [...t.matchAll(new RegExp(`(?<![\\d,])(\\d+) ${COLPL}\\b`, 'gi'))].map(z => [COLIX[z[2].toLowerCase()], +z[1]]); if (now.length > 1 && !L.some(e => e.t === 'ex') && /\b(?:now|is)\b/i.test(t)) put(0, 0, { t: 'now', now }); }   // "Now 9 hundreds, 9 tens, 10 ones."
-      else { const X = /\bexchange (?:\d+ \w+(?: \w+)? for )?(\d)\b(?! ?\d)/gi; while ((m = X.exec(t))) if (!/\bwrite the new 1\b/i.test(tx[k + 1] || '')) put(m.index, m.index + m[0].length, { t: 'c' });   // "Write the new 1 above the tens." has its own step
+      else { const X = /\bexchange (?:\d+ \w+(?: \w+)? for )?(\d)\b(?! ?\d)/gi; while ((m = X.exec(t))) if (!/\bwrite (?:the new|a small) 1\b/i.test(tx[k + 1] || '')) put(m.index, m.index + m[0].length, { t: 'c' });   // "Write the new 1 above the tens." has its own step
         const X2 = /\b(?:new|small|exchanged) 1\b (?:above|on|under|goes)|\b1 (?:ten|hundred|thousand) goes\b/gi; while ((m = X2.exec(t))) put(m.index, m.index + m[0].length, { t: 'c' });
         if (OP === '*') { const A = /\badd (?:the )?(\d)\b[^:.]*: (\d+)/gi; while ((m = A.exec(t))) put(m.index, m.index + m[0].length, { t: 'add', v: +m[2] }); } }
       L.sort((x, y) => x.s - y.s);
@@ -2553,7 +2553,7 @@
           if (j < 0 && rows && e.v === F.r && e.ops.every(o => o[0] === '+')) { E.push(Object.assign(e, { t: 'sum', j: -1 })); continue; }
           if (j < 0) { if (named >= 0 && named < F.n && !w.has(named) && e.ops[0][0] === OP) bad++; continue; }
           cur = j; const f = fits(j);
-          if (f === 2 && F.cols[j].c && (j < F.n - 1 || OP === '+' && tx.slice(k + 1).some(z => new RegExp(`\\bexchange\\b.*\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z)) && tx.slice(k + 1).some(z => /\bwrite the new 1\b/i.test(z) && z.includes(['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million'][j + 1]))) && !/\b(?:write|exchange)\b/i.test(t.slice(e.e)) && tx.slice(k + 1).some(z => new RegExp(`\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z))) { tot = j; E.push(Object.assign(e, { t: 'tot', j })); continue; }
+          if (f === 2 && F.cols[j].c && (j < F.n - 1 || OP === '+' && tx.slice(k + 1).some(z => new RegExp(`\\bexchange\\b.*\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z)) && tx.slice(k + 1).some(z => /\bwrite (?:the new|a small) 1\b/i.test(z) && z.includes(['one', 'ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand', 'million'][j + 1]))) && !/\b(?:write|exchange)\b/i.test(t.slice(e.e)) && tx.slice(k + 1).some(z => new RegExp(`\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z))) { tot = j; E.push(Object.assign(e, { t: 'tot', j })); continue; }
           if (f === 2) { w.add(j); let last = -1; F.EX.forEach((x, i) => { if (x.j <= j) last = i + 1; }); ex = Math.max(ex, last); }
           E.push(Object.assign(e, { t: f === 2 ? 'eq' : 'raw', j })); } } });
     // a carry no words name goes up with its own sum; the last column writes all of its sum
@@ -2589,7 +2589,7 @@
     const D = String(Math.max(p.a, p.b, p.r)).length, cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw, F = wv ? wv.F : colFacts(p), rows = !!(wv && wv.rows);
     const rest = ASKEND && !st.final && !rows ? Array.from({ length: Math.min(D, String(p.r).length) }, (_, j) => j).filter(j => !wOn(j)) : [], asks = j => rest.length ? rest.includes(j) : wv ? wv.ask === j : ASKING && st.now.includes(j) && wOn(j);
     if (rest.length) st = Object.assign({}, st, { now: rest, done: Array.from({ length: D }, (_, j) => j).filter(j => wOn(j)), c: st.c || st.done.concat(st.now), ex: st.ex || st.done.concat(st.now), sum: null });
-    const RO = rows ? wv.order : [], RL = rows ? F.cols.map((c, j) => [j, c.raw * Math.pow(10, j)]).filter(x => x[1]).sort((x, y) => RO.indexOf(x[0]) - RO.indexOf(y[0])) : [], yR = 326, und = !rows && p.op === '+' && !!steps && steps.some(x => /\ba small 1 under\b/i.test(x.text)), H = 380 + (rows ? RL.length * 66 : und ? 28 : 0), dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
+    const RO = rows ? wv.order : [], RL = rows ? F.cols.map((c, j) => [j, c.raw * Math.pow(10, j)]).filter(x => x[1]).sort((x, y) => RO.indexOf(x[0]) - RO.indexOf(y[0])) : [], yR = 326, und = !rows && p.op === '+' && (!!p.atoms || !!steps && steps.some(x => /\ba small 1 under\b/i.test(x.text))), H = 380 + (rows ? RL.length * 66 : und ? 28 : 0), dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
     let s = svgOpen(H, 'ps-col' + (wv && (wv.ask != null || rest.length) ? ' ps-colw' : ''), 'column method'); const X = j => x0 + (D - 1 - j) * cw + cw / 2;
     // place headers; the columns of this step gold, the worked ones gray
     for (let j = 0; j < D; j++) { const lit = st.now.includes(j);
@@ -3533,7 +3533,9 @@
     if (!keep.length || L.length < 2) return null;
     // a line of numbers (or of choices), short enough to stay whole; a story or an instruction runs on
     const eq = l => l.line !== keep[0].line && /[=→<>≈□\u000e]/.test(l.t) && l.t.length <= (/\u000e/.test(l.t) ? 90 : 60);
-    return keep.map(l => eq(l) ? `\u0002${l.t.replace(/[\s.]+$/, '')}\u0005` : l.t).join(' ');
+    // two sums on one line ("12 + 15 = 27 50 − 27 = 23") are two pieces
+    const two = s => s.replace(/(= (?:QR )?(?:□|[\d,.]*\d)(?: (?:dh|cm|m|g|kg|mL|L))?) (?=(?:□|[\d,.]*\d) [+−×÷] [^=]*=)/g, '$1\u0005 \u0002');
+    return keep.map(l => eq(l) ? `\u0002${two(l.t.replace(/[\s.]+$/, ''))}\u0005` : l.t).join(' ');
   }
   // the choices of each line as chips, the right one ringed on the last step when the answer names one for each line ("Yes · No (110) · Yes")
   function headChips(h, ans) {
@@ -4328,7 +4330,7 @@
     if (m.kind === 'column' && m.atoms) {
       const cv = m.views.find(x => x.c && x.c.length), ev = m.views.find(x => x.ex && x.ex.length), j = cv ? cv.c[0] : ev ? ev.ex[0] : 0;
       const up = ['ten', 'hundred', 'thousand', 'ten thousand', 'hundred thousand'][j] || 'ten';
-      return W(m.op === '+' ? `the 1 we wrote above the ${up}s` : `the ${up} we exchanged`);
+      return W(m.op === '+' ? `the 1 we wrote under the ${up}s` : `the ${up} we exchanged`);
     }
     if (v === 'hops' && p.hops && p.hops.length) {
       if (p.seq) return W('one jump of the rule');
@@ -4790,10 +4792,10 @@
     let v = inBox(keyVal(data, i), P, i);
     // "Find all": the answer is a list, then a sentence ("5, 6 and 7. With 8, the number is 5"). One box holds the list only; as many boxes as
     // numbers hold one each (Audit 3.0: a whole sentence stood in the box, or the boxes stayed empty)
-    const list = x => { const m = /^\s*((?:QR\s*)?\d[\d,.]*(?:(?:\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+)(?:QR\s*)?\d[\d,.]*)*)(?=\s*$|\.?\s+[A-Za-z(]|\.$)/.exec(String(x || '')); return m ? m[1].replace(/[.,]+$/, '') : ''; };
+    const list = x => { const m = /^\s*((?:QR\s*)?\d[\d,.]*(?:(?:\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+)(?:QR\s*)?\d[\d,.]*)*)(?=\s*$|\.\s+\S|\s+[A-Za-z(]|\.$)/.exec(String(x || '')); return m ? m[1].replace(/[.,]+$/, '') : ''; };
     const nB = (String(P || '').match(/□/g) || []).length, l0 = nB > 1 ? list(data.src.answer) : '', l1 = l0 ? l0.replace(/(\d),(?=\d{3}(?!\d))/g, '$1\u0001').split(/\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+/).map(x => x.replace(/\u0001/g, ',').trim()).filter(Boolean) : [];
     if (l1.length === nB && nB > 2 && (!v || /[a-z✓]/i.test(v))) v = l1[i];
-    else if (/^\s*\d[\d,.]*(?:\s*,|\s+(?:and|or)\s|\.\s+[A-Z])/.test(String(v)) && /\.\s+[A-Z]/.test(String(v))) v = list(v) || v;
+    else if (/^\s*\d[\d,.]*(?:\s*,|\s+(?:and|or)\s|\.\s+[A-Z])/.test(String(v)) && /\.\s+[A-Z\d]/.test(String(v))) v = list(v) || v;
     const eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
   }
@@ -5646,7 +5648,7 @@
   // a step that goes on the card of the next one / of the one before
   const SH_NEXT = [/^Read (it|the (story|problem)) (two|2) times/, /“to” side\.$/, /^10+ times the size means/, /^Each (X|dot|gate|tally|block|square|circle|star|picture) (is|=|means) /, /^Write the hour, then :/, /^\d+ \S+ show \d+ \S+\.$/, /^(Add|Take away|Subtract|Find the difference|Find what is left)[^=]*: \d[\d,]* [+−] \d[\d,]*( [+−] \d[\d,]*)*\.$/, /^Line up the digits/, /^Build \d[\d,]*\.?$/, /^Draw a number line\. Start at/, /^\d+ is \d+ and \d+\.$/, /^Split \d+ into \d+ and \d+\.$/, /^Start at \d+\.$/, /= \?$/];
   const SH_MAX = 6, SH_BARE = /^\d[\d,]*\.?( \d+ (tens?|ones?|hundreds?)\.)?$/, SH_COUNT = /\d[\d,]*\.?$/;
-  const SH_PREV = [/^Exchange \d/, /^Write the new /, /^Write 0 in /, /^Then count on /];
+  const SH_PREV = [/^Exchange \d/, /^Write (?:the new|a small) /, /^Write 0 in /, /^Then count on /];
   function shortType(it) {
     try { const c = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; if (c && c.type) return c.type; const T = window.AwsajCPATypes, t = T && T.forProblem ? T.forProblem(it.el, {}) : null; return (t && t.type) || ''; } catch (e) { return ''; }
   }
@@ -5661,7 +5663,7 @@
     const T = steps.map(x => clean(String(x.text || '')).replace(/[\u00a0\u202f]/g, ' ').trim()), G = [], words = L => L.reduce((n, i) => n + T[i].split(/\s+/).length, 0);
     T.forEach((t, i) => {
       const g = G[G.length - 1], last = i === T.length - 1, prev = i ? T[i - 1] : '';
-      const join = g && !last && g.length < (/^Write the new /.test(t) ? 4 : 3) && words(g.concat(i)) <= (/^Write the new /.test(t) ? 36 : 30) && (SH_NEXT.some(r => r.test(prev)) || SH_PREV.some(r => r.test(t)));
+      const join = g && !last && g.length < (/^Write (?:the new|a small) /.test(t) ? 4 : 3) && words(g.concat(i)) <= (/^Write (?:the new|a small) /.test(t) ? 36 : 30) && (SH_NEXT.some(r => r.test(prev)) || SH_PREV.some(r => r.test(t)));
       if (join) g.push(i); else G.push([i]);
     });
     // a run of bare counts ("20", "30", "40") is one card

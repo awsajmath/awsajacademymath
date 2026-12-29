@@ -590,7 +590,7 @@
    "Plot A and B. The side is flat.",
    "C must be straight up or down from B. Pick (7, 8).",
    "D is straight above A, at the same height: (3, 8).",
-   "So C is (7, 8) and D is (3, 8). Now find another way."
+   "So C is (7, 8) and D is (3, 8). There are other ways too."
   ],
   "why": "Opposite sides of a rectangle are equal.",
   "say": [
@@ -606,7 +606,7 @@
   "goal": "We find: what happens when x and y are the same.",
   "steps": [
    "Choose 4 numbers. Use each number two times.",
-   "For example: (1, 1), (2, 2), (3, 3) and (4, 4).",
+   "For example: (2, 2), (3, 3), (5, 5) and (8, 8).",
    "Plot the points. Lay a ruler on them.",
    "So the points make a straight diagonal line from the origin."
   ],
@@ -616,7 +616,7 @@
    "Go across, then up the same.",
    "The points make a straight line."
   ],
-  "answer": "For example (1, 1), (2, 2), (3, 3), (4, 4). They make a straight diagonal line from the origin.",
+  "answer": "For example (2, 2), (3, 3), (5, 5), (8, 8). They make a straight diagonal line from the origin.",
   "note": "Many answers are right: any 4 points with x = y.",
   "pic": {
    "fp": "d15h84",

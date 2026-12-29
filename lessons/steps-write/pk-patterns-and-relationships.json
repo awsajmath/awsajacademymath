@@ -457,7 +457,7 @@
    "Put small rods under the purple rod: 4 fit.",
    "Now use red rods.",
    "2 red rods fit.",
-   "So 4 small rods or 2 red rods match. Now find another way."
+   "So 4 small rods or 2 red rods match. There are other ways too."
   ],
   "why": "Different rods can make the same length.",
   "say": [

@@ -154,7 +154,7 @@
    "Start with 50 dh.",
    "75 − 50 = 25, so I need 25 dh more.",
    "Use one 25 dh coin.",
-   "So 50 dh and 25 dh make 75 dh. Now find another way."
+   "So 50 dh and 25 dh make 75 dh. There are other ways too."
   ],
   "why": "Different coins can make the same money.",
   "say": [
@@ -541,7 +541,7 @@
    "Pick 50 dh, 10 dh and 5 dh.",
    "50 + 10 = 60.",
    "60 + 5 = 65.",
-   "So the total is 65 dh. That is more than 50 dh. Now find another way."
+   "So the total is 65 dh. That is more than 50 dh. There are other ways too."
   ],
   "why": "Every coin has its own value.",
   "say": [

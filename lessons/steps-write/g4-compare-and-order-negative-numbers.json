@@ -591,7 +591,7 @@
   "steps": [
    "Both numbers must be less than 0. That is −8, −5 or −1.",
    "−8 is farther left than −5.",
-   "So −8 < −5 < 0. Now find another way."
+   "So −8 < −5 < 0. There are other ways too."
   ],
   "why": "On the number line, smaller numbers are on the left.",
   "say": [
@@ -608,7 +608,7 @@
    "Pick a number less than −4: −6.",
    "Tuesday is greater than −6 and less than 0.",
    "−3 is between −6 and 0.",
-   "So Monday is −6 °C and Tuesday is −3 °C. Now find another way."
+   "So Monday is −6 °C and Tuesday is −3 °C. There are other ways too."
   ],
   "why": "A colder temperature is a smaller number.",
   "say": [

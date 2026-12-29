@@ -514,7 +514,7 @@
    "Put 3 counters in each row.",
    "There are 4 rows: 3 + 3 + 3 + 3 = 12.",
    "12 is fewer than 20.",
-   "So 4 × 3 = 12 works. Now find another way."
+   "So 4 × 3 = 12 works. There are other ways too."
   ],
   "why": "4 rows of a number is 4 equal groups.",
   "say": [

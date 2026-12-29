@@ -558,7 +558,7 @@
    "Pick a column: hundred thousands.",
    "There are 2 counters. Draw 3 more.",
    "2 + 3 = 5. That is 500,000.",
-   "So the number is 540,310. Now find another way."
+   "So the number is 540,310. There are other ways too."
   ],
   "why": "3 more counters make that digit 3 more.",
   "say": [
@@ -576,7 +576,7 @@
    "Put 4 in the thousands. It is worth 4,000.",
    "Put 9 in the hundreds. It is worth 900.",
    "Use 7, 2, 0 and 0 in the other places.",
-   "So 724,900 works. Now find another way."
+   "So 724,900 works. There are other ways too."
   ],
   "why": "The place of a digit tells its value.",
   "say": [

@@ -497,7 +497,7 @@
    "Pick 2 cards: 3 and 2.",
    "Put the greater one in the tens: 3 tens.",
    "The other one is the ones: 2 ones.",
-   "So 3 tens and 2 ones make 32. Now find another way."
+   "So 3 tens and 2 ones make 32. There are other ways too."
   ],
   "why": "The place of a digit tells its value.",
   "say": [
@@ -693,7 +693,7 @@
    "Take 3 rods. That is 3 tens.",
    "Take 2 cubes. That is 2 ones.",
    "3 and 2 is 5 pieces.",
-   "So the number is 32. Now find another way."
+   "So the number is 32. There are other ways too."
   ],
   "why": "A rod is worth 10 and a cube is worth 1.",
   "say": [

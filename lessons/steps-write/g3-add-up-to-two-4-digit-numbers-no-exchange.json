@@ -55,7 +55,7 @@
    "Ones: 8 = 4 + 4. Tens: 5 = 1 + 4.",
    "Hundreds: 7 = 3 + 4. Thousands: 4 = 2 + 2.",
    "The 2 numbers are 2,314 and 2,444.",
-   "So 2,314 m + 2,444 m = 4,758 m. Now find another way."
+   "So 2,314 m + 2,444 m = 4,758 m. There are other ways too."
   ],
   "why": "Each column adds on its own when there is no exchange.",
   "say": [
@@ -435,7 +435,7 @@
    "6 fits in the hundreds: 3 + 6 = 9.",
    "3 fits in the thousands: 5 + 3 = 8.",
    "2 tens and 4 ones fit too.",
-   "So 5,342 + 3,624 = 8,966. Now find another way."
+   "So 5,342 + 3,624 = 8,966. There are other ways too."
   ],
   "why": "9 or less in a column needs no exchange.",
   "say": [

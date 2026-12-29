@@ -655,7 +655,7 @@
    "2³ = 2 × 2 × 2 = 8.",
    "3³ = 3 × 3 × 3 = 27.",
    "8 + 27 = 35, and 35 is less than 100.",
-   "So she can build 2³ and 3³. Now find another way."
+   "So she can build 2³ and 3³. There are other ways too."
   ],
   "why": "A big cube has the same number of layers, rows and cubes in a row.",
   "say": [
@@ -751,7 +751,7 @@
    "Try 3³.",
    "3 × 3 = 9.",
    "9 × 3 = 27, and 27 is between 20 and 220.",
-   "So 27 is a cube number that works. Now find another way."
+   "So 27 is a cube number that works. There are other ways too."
   ],
   "why": "3³ means 3 × 3 × 3.",
   "say": [

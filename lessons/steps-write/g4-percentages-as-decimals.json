@@ -272,7 +272,7 @@
    "Pick 40%.",
    "100 − 40 = 60, so I need 60%.",
    "60% = 0.6.",
-   "So 40% + 0.6 = 1. Now find another way."
+   "So 40% + 0.6 = 1. There are other ways too."
   ],
   "why": "60% is 60 hundredths, or 0.6.",
   "say": [
@@ -523,7 +523,7 @@
    "I need 2 numbers between 25% and 40%.",
    "Pick 30% and 34%.",
    "30% = 0.3.",
-   "So 25% < 0.3 < 34% < 0.4. Now find another way."
+   "So 25% < 0.3 < 34% < 0.4. There are other ways too."
   ],
   "why": "1% is 1 hundredth, or 0.01.",
   "say": [

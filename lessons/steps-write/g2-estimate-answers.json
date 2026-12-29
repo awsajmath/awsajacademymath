@@ -403,7 +403,7 @@
    "Pick a number closest to 300: 312.",
    "Pick a number closest to 200: 195.",
    "300 + 200 = 500.",
-   "So the numbers could be 312 and 195. Now find another way."
+   "So the numbers could be 312 and 195. There are other ways too."
   ],
   "why": "We use the closest hundreds to estimate.",
   "say": [
@@ -421,7 +421,7 @@
    "96 is closest to 100.",
    "198 is closest to 200.",
    "100 + 200 = 300. That is less than 650.",
-   "So Sara can buy the things for QR 96 and QR 198. Now find another way."
+   "So Sara can buy the things for QR 96 and QR 198. There are other ways too."
   ],
   "why": "An estimate shows quickly if the money is enough.",
   "say": [

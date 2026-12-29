@@ -227,7 +227,7 @@
    "1 L = 1,000 mL.",
    "1,000 − 400 = 600. She pours out 600 mL.",
    "200 + 400 = 600.",
-   "So she could pour out 200 mL, then 400 mL. Now find another way."
+   "So she could pour out 200 mL, then 400 mL. There are other ways too."
   ],
   "why": "All the parts together make 1 L.",
   "say": [
@@ -469,7 +469,7 @@
    "1 L = 1,000 mL.",
    "Pick a cup size: 500 mL.",
    "500 + 500 = 1,000.",
-   "So 2 × 500 mL = 1 L. Now find another way."
+   "So 2 × 500 mL = 1 L. There are other ways too."
   ],
   "why": "Equal cups add up to 1,000 mL.",
   "say": [

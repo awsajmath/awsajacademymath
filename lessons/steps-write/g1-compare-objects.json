@@ -598,7 +598,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "3": "Which is greater: 44 or 37?"},
-  "goal": "We decide: is Ali right that Ali has more beads?",
+  "boxes": ["Dana"], "goal": "We decide: is Ali right that Ali has more beads?",
   "steps": [
    "Ali looks at the ones first. Look at the tens first.",
    "Dana: 4 tens and 4 ones. That is 44.",
@@ -635,7 +635,7 @@
  },
  "youdo-11": {
   "asks": {"n": 4, "2": "Which do we compare first: tens or ones?"},
-  "goal": "We find: who has fewer shells, Sara or Yousef.",
+  "boxes": ["Yousef"], "goal": "We find: who has fewer shells, Sara or Yousef.",
   "steps": [
    "Sara: 5 tens and 0 ones. That is 50.",
    "Yousef: 4 tens and 7 ones. That is 47.",

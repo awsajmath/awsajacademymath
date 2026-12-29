@@ -276,7 +276,7 @@
    "13.5 is halfway. It rounds up to 14.",
    "Pick 13.6. It has 1 decimal place.",
    "Pick 14.25. It is less than 14.5.",
-   "So 13.6 and 14.25 both round to 14. Now find another way."
+   "So 13.6 and 14.25 both round to 14. There are other ways too."
   ],
   "why": "5 tenths or more rounds up.",
   "say": [

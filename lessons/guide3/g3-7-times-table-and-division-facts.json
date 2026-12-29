@@ -222,7 +222,7 @@
    "say": "A fact family uses the same 3 numbers.",
    "ask": "What is a multiple of 7 after 50?",
    "look_for": {
-    "right": "9 × 7 = 63 7 × 9 = 63 · 63 ÷ 7 = 9 63 ÷ 9 = 7. Also 56 and 8, 70 and 10, 77 and 11.",
+    "right": "9 × 7 = 63, 7 × 9 = 63 · 63 ÷ 7 = 9, 63 ÷ 9 = 7. Also 56 and 8, 70 and 10, 77 and 11.",
     "mistake": "Uses new numbers in the division facts."
    }
   }

@@ -435,7 +435,7 @@
    "Pick move 1: 5 right and 3 down.",
    "That is 2 too many right. Go 2 left.",
    "That is 1 too many down. Go 1 up.",
-   "So 5 right, 3 down, then 2 left, 1 up works. Now find another way."
+   "So 5 right, 3 down, then 2 left, 1 up works. There are other ways too."
   ],
   "why": "2 moves can make 1 translation.",
   "say": [

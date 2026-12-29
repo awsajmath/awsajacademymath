@@ -291,7 +291,7 @@
    "Read the bars: Noor 4, Hamad 8, Sara 7, Ali 5.",
    "Look for 2 numbers that add to 12.",
    "4 + 8 = 12.",
-   "So Noor and Hamad have 12 points. Now find another way."
+   "So Noor and Hamad have 12 points. There are other ways too."
   ],
   "why": "The top of each bar shows the number.",
   "say": [
@@ -456,7 +456,7 @@
    "Read 2 bars: dog 7 and fish 3.",
    "Dog is the taller bar.",
    "Subtract: 7 − 3 = 4.",
-   "So dog has 4 more than fish. Now find another way."
+   "So dog has 4 more than fish. There are other ways too."
   ],
   "why": "How many more is the difference between 2 bars.",
   "say": [

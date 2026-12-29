@@ -553,7 +553,7 @@
    "Pick a number just before it: 34,980. It rounds to 30,000.",
    "Pick a number just after it: 35,010. It rounds to 40,000.",
    "35,010 − 34,980 = 30.",
-   "So 34,980 and 35,010 work. Now find another way."
+   "So 34,980 and 35,010 work. There are other ways too."
   ],
   "why": "Halfway or more rounds up.",
   "say": [
@@ -570,7 +570,7 @@
    "Try 2 in the ten thousands.",
    "The thousands digit must be 5 or more: 6.",
    "Put 3, 4 and 7 in the other places: 26,347.",
-   "So 26,347 rounds up to 30,000. Now find another way."
+   "So 26,347 rounds up to 30,000. There are other ways too."
   ],
   "why": "5 or more thousands rounds up.",
   "say": [

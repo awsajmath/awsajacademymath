@@ -534,7 +534,7 @@
    "Make a number: 46.",
    "46 is between 40 and 50. Halfway is 45.",
    "46 is past halfway, so it is closer to 50.",
-   "So 46 rounds to 50. Now find another way."
+   "So 46 rounds to 50. There are other ways too."
   ],
   "why": "Numbers from 45 to 54 round to 50.",
   "say": [

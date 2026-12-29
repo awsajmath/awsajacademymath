@@ -271,7 +271,7 @@
    "Pick a thing that is not at the end: the ball.",
    "Look left of the ball: the cat.",
    "Look right of the ball: the car.",
-   "So the ball is between the cat and the car. Now find another way."
+   "So the ball is between the cat and the car. There are other ways too."
   ],
   "why": "A thing is between when there is one on its left and one on its right.",
   "say": [

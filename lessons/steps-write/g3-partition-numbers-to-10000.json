@@ -217,7 +217,7 @@
    "Choose 6,000, 300 and 8.",
    "There are no tens. Write 0 in the tens.",
    "6 thousands, 3 hundreds, 0 tens, 8 ones.",
-   "So the number is 6,308. Now find another way."
+   "So the number is 6,308. There are other ways too."
   ],
   "why": "A 0 keeps the other digits in the right place.",
   "say": [
@@ -406,7 +406,7 @@
    "Pick a digit for the thousands: 5.",
    "Pick 1 more digit: 3 tens.",
    "Write 0 in the other places: 5,030.",
-   "So 5,030 = 5,000 + 30. Now find another way."
+   "So 5,030 = 5,000 + 30. There are other ways too."
   ],
   "why": "A 0 adds nothing, so there are only 2 parts.",
   "say": [

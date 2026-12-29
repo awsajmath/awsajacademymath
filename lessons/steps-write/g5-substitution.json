@@ -468,7 +468,7 @@
    "Choose p = 7.",
    "2p = 2 × 7 = 14.",
    "14 + 6 = 20.",
-   "So p = 7 and q = 6. Now find another way."
+   "So p = 7 and q = 6. There are other ways too."
   ],
   "why": "Different numbers can give the same value.",
   "say": [
@@ -495,7 +495,7 @@
    "35 − 8 = 27."
   ],
   "answer": "5 × 7 = 35. 5c − 8 = 27.",
-  "pic": {"first": true, "make": [["Take 5 cards with the letter c. This is 5c.", {"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}], ["c is 7. Exchange each card for 7 cubes. How many cubes?", {"k": "grp", "n": 5, "each": 7, "as": "cube", "names": ["c", "c", "c", "c", "c"]}], ["Take away 8 cubes. How many are left?", [{"k": "arr", "r": 5, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "see": [["5c means 5 × c. c is 7. Draw a bar with 5 parts of 7.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "5 × 7 = ?"}]}], ["5 × 7 = 35. Write 35 over the bar.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}], ["So take away 8. Cross out 8. Write what is left.", [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "write": [{"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}, {"k": "eq", "rows": ["5c − 8", "5 × 7 − 8"]}, {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}, [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]}
+  "pic": {"first": true, "make": [["Take 5 cards with the letter c. This is 5c.", {"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}], ["c is 7. Exchange each card for 7 cubes. How many cubes?", {"k": "grp", "n": 5, "each": 7, "as": "cube", "names": ["c", "c", "c", "c", "c"]}], ["Take away 8 cubes. How many are left?", [{"k": "arr", "r": 5, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "see": [["5c means 5 × c. c is 7. Draw a bar with 5 parts of 7.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "5 × 7 = ?"}]}], ["5 × 7 = 35. Write 35 over the bar.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}], ["So take away 8. Cross out 8. Write what is left.", [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "write": [{"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}, {"k": "eq", "rows": ["5c − 8", "5 × 7 − 8"]}, {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}, [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = 27"]}]]}
  },
  "youdo-9": {
   "goal": "We find: the value of 4x + 2y when x = 3 and y = 9.",

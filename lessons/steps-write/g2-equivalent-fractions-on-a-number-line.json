@@ -440,7 +440,7 @@
    "Halfway is 1 half.",
    "Split the line into 4 equal parts.",
    "2 fourths is in line with 1 half.",
-   "So 4 equal parts work. Now find another way."
+   "So 4 equal parts work. There are other ways too."
   ],
   "why": "There must be the same number of parts on each side.",
   "say": [
@@ -1594,7 +1594,7 @@
      {
       "k": "eq",
       "rows": [
-       "0 < ?/8 < 1"
+       "0 < 2/8 < 1", "0 < 4/8 < 1", "0 < 6/8 < 1"
       ]
      }
     ]

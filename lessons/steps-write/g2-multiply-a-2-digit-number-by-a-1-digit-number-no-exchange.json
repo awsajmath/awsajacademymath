@@ -299,7 +299,7 @@
    "Ones: 3 × 1 = 3.",
    "Tens: 3 × 20 = 60.",
    "60 + 3 = 63.",
-   "So 21 × 3 = 63, with no exchange. Now find another way."
+   "So 21 × 3 = 63, with no exchange. There are other ways too."
   ],
   "why": "Less than 10 ones do not make a new ten.",
   "say": [
@@ -374,7 +374,7 @@
    "66 is 6 tens and 6 ones.",
    "Pick × 2.",
    "3 tens × 2 = 6 tens, and 3 ones × 2 = 6 ones.",
-   "So 33 × 2 = 66. Now find another way."
+   "So 33 × 2 = 66. There are other ways too."
   ],
   "why": "The tens and the ones are both multiplied.",
   "say": [

@@ -474,7 +474,7 @@
    "Find 40 on the line.",
    "Draw an arrow just before 40.",
    "It is a little less than 40: 38.",
-   "So the arrow is about 38. Now find another way."
+   "So the arrow is about 38. There are other ways too."
   ],
   "why": "Numbers close to 40 are near it on the line.",
   "say": [
@@ -653,7 +653,7 @@
    "45 is halfway.",
    "Numbers left of 45 are less than 45.",
    "43 is less than 45.",
-   "So 43 goes left of 45. Now find another way."
+   "So 43 goes left of 45. There are other ways too."
   ],
   "why": "Numbers get smaller to the left.",
   "say": [

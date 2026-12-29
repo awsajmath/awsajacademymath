@@ -491,7 +491,7 @@
    "1 hour is 60 minutes.",
    "Add some minutes: 60 + 10 = 70.",
    "70 is more than 60 and less than 90.",
-   "So 1 hour and 10 minutes works. Now find another way."
+   "So 1 hour and 10 minutes works. There are other ways too."
   ],
   "why": "1 hour is 60 minutes, so we add the extra minutes to 60.",
   "say": [

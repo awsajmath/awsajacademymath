@@ -490,7 +490,7 @@
    "Count by 3: 3, 6, 9, 12, 15, 18, 21, 24.",
    "Count by 8: 8, 16, 24.",
    "24 is in both lists.",
-   "So 24 is a common multiple of 3 and 8. Now find another way."
+   "So 24 is a common multiple of 3 and 8. There are other ways too."
   ],
   "why": "A common multiple is in both lists.",
   "say": [

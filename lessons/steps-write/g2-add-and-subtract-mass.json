@@ -291,7 +291,7 @@
    "Pick the light bag: 200 g.",
    "The heavy bag is 500 g more.",
    "200 + 500 = 700.",
-   "So 700 g − 200 g = 500 g. Now find another way."
+   "So 700 g − 200 g = 500 g. There are other ways too."
   ],
   "why": "The difference is how much heavier one bag is.",
   "say": [
@@ -487,7 +487,7 @@
    "Pick 2 bags: 1 kg 100 g and 1 kg 700 g.",
    "100 g + 700 g = 800 g.",
    "1 kg + 1 kg = 2 kg.",
-   "So the total is 2 kg 800 g. It is less than 4 kg. Now find another way."
+   "So the total is 2 kg 800 g. It is less than 4 kg. There are other ways too."
   ],
   "why": "We add kilograms to kilograms and grams to grams.",
   "say": [

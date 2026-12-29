@@ -507,7 +507,7 @@
    "Put 3 counters in the thousands.",
    "Put 2 in the hundreds and 1 in the tens.",
    "3 + 2 + 1 = 6 counters. There are 0 ones.",
-   "So the number is 3,210. Now find another way."
+   "So the number is 3,210. There are other ways too."
   ],
   "why": "The column tells what each counter is worth.",
   "say": [

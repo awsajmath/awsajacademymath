@@ -168,7 +168,7 @@
    "10 or 11 cm."
   ],
   "answer": "9, 10 and 11. Do not count 8 and 12.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]], "write": [[{"k": "own", "marks": [["dot", 377.2, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["Line B could be ? cm."]}]]], "write": [[{"k": "own", "marks": [["dot", 377.2, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be ? cm."]}], [{"k": "own", "marks": [["dot", 377.2, 70, "r"], ["dot", 415.3333333333333, 70, "r"], ["dot", 453.46666666666664, 70, "r"]]}, {"k": "eq", "rows": ["Line B could be 9, 10 or 11 cm."]}]]}
  },
  "exit-0": {
   "asks": {"n": 4, "3": "Which is greater: 11 cm or 7 cm?"},

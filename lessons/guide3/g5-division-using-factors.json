@@ -231,7 +231,7 @@
    "say": "5 × 3 gives the 1 step.",
    "ask": "5 × 3 = ?",
    "look_for": {
-    "right": "180 ÷ 5 ÷ 3 = 12 180 ÷ 15 = 12 · 450 ÷ 5 ÷ 3 = 30 450 ÷ 15 = 30. The number is a multiple of 15. 1 step: ÷ 15.",
+    "right": "180 ÷ 5 ÷ 3 = 12, 180 ÷ 15 = 12 · 450 ÷ 5 ÷ 3 = 30, 450 ÷ 15 = 30. The number is a multiple of 15. 1 step: ÷ 15.",
     "mistake": "Adds and writes ÷ 8."
    }
   }

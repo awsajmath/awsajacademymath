@@ -534,7 +534,7 @@
    "Circle 8.",
    "Jump back 3: 7, 6, 5.",
    "I land on 5.",
-   "So 8 − 3 = 5. Now find another way."
+   "So 8 − 3 = 5. There are other ways too."
   ],
   "why": "Each jump back takes away 1.",
   "say": [
