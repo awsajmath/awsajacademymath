@@ -298,6 +298,7 @@
   "answer": "There are 3 in each team. 6 ÷ 2 = 3."
  },
  "youdo-4": {
+  "keep": [{"k": "arr", "r": 2, "c": 8, "as": "dot"}, {"k": "arr", "r": 2, "c": 8, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7]}, {"k": "arr", "r": 2, "c": 8, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7]}, [{"k": "arr", "r": 2, "c": 8, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7], "h": 150}, {"k": "gk", "p": [["eq", "16 ÷ 2 = {b:8} groups", 36]]}], [{"k": "arr", "r": 2, "c": 8, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7], "h": 150}, {"k": "gk", "p": [["eq", "8 × 2 = 16 and 16 ÷ 2 = {b:8}", 36]]}]],
   "asks": {"n": 5, "3": "How many groups of 2 are in 16?"},
   "goal": "We find: ? × 2 = 16 and 16 ÷ 2 = ?",
   "steps": [
