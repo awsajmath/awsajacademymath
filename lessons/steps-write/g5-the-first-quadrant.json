@@ -8738,6 +8738,7 @@
   }
  },
  "youdo-8": {
+   "boxes": ["(0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)"],
   "asks": {"n": 4, "1": "Go 1 across. How far up makes 5 in all?"},
   "asks": {
    "n": 4,

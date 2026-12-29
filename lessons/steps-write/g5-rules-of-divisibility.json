@@ -420,6 +420,7 @@
   "fill": [null, null, null, "Yes", "Yes", "Yes"]
  },
  "wedo-0": {
+   "boxes": ["yes", "no"],
   "goal": "We decide: which numbers are divisible by 9?",
   "steps": [
    "63: 6 + 3 = 9.",

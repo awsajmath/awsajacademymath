@@ -245,6 +245,7 @@
   }
  },
  "wedo-0": {
+   "boxes": ["3"],
   "goal": "We find: how many are outside.",
   "steps": [
    "Here are 5 beanbags. 2 are inside.",
