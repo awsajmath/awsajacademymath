@@ -491,7 +491,7 @@
   }
   // a cell's part name ("Check 5") and its slide
   // Show answer's own marks stand in the problem now: the old sign in its box, a ring, a number in a picture (magic.js, showpic.js)
-  const MARKS = '[data-mg-on], [data-mg], .mg-a, .mg-pick', marked = m => !!(m.slide && m.slide.el) && [...m.slide.el.querySelectorAll(MARKS)].some(x => !x.closest('.pm, .answer'));
+  const MARKS = '[data-mg-on], [data-mg], .mg-a, .mg-pick, .mg-one, .mg-tok, .mg-circ, .mg-out, .mg-hid', marked = m => !!(m.slide && m.slide.el) && [...m.slide.el.querySelectorAll(MARKS)].some(x => !x.closest('.pm, .answer'));
   function readOf(m) {
     if (READ.has(m.q)) return READ.get(m.q);
     const now = marked(m);      // read with its answer in it: good for "is there an Easier?", never kept (go() reads it again without the answer)
