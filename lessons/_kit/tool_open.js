@@ -95,7 +95,7 @@ async function openLessons(slugs, each, opt = {}) {
         try {
           const p = await x.newPage(); p.setDefaultTimeout(60000); p.on('pageerror', e => errors.push(String(e).slice(0, 160)));
           await p.addInitScript(() => { window.AWSAJ_ASK_OFF = window.AWSAJ_ALL_TOOLS = true;
-            window.AwsajTKextra = row => { try { AwsajGuide3.render(); } catch (e) { /* no notes */ } return [...row.querySelectorAll('.g3xt')].map(b => b._cfg).filter(Boolean); }; });
+            window.AwsajTKextra = row => { try { AwsajGuide3.render(); } catch (e) { /* no notes */ } return [...row.querySelectorAll('.g3xt:not(.g3al)')].map(b => b._cfg).filter(Boolean); }; });
           if (opt.why) {
             p.on('console', m => { if (m.text().startsWith('WHY ')) opt.why(slug, m.text().slice(4)); });
             await p.route(/\/tk\/tk\.js/, r => r.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(path.join(ROOT, 'lessons/player/tk/tk.js'), 'utf8').replace("      if (!r) return null;\n      o.c", `      if (!r) { const T = (o.set || []).concat([as, raw, {}]).map(c => { const q = planIn(ctx, o, Object.assign({ k: ctx.key }, c)); return q ? [planHas(q.p, o) ? '' : 'a number is missing', o.own || planTrue(q.p) ? '' : 'a sum is false', planForm(q.p, o) ? '' : 'a decimal in a fraction part', planShows(q.p, o) ? '' : 'another sum'].filter(Boolean).join(', ') + ': ' + planText(q.p).slice(0, 300) : 'no plan'; }); console.log('WHY ' + probKey() + ' ' + ctx.key + ' part "' + o.x + '" needs ' + o.n.concat(o.v) + '\\n      ' + [...new Set(T)].join('\\n      ')); return null; }\n      o.c`) }));

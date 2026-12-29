@@ -1231,6 +1231,8 @@
     // planned tools, batch B: arrow cards, counting stick, share and group, part-whole mat (tk/pb.js: shared helpers, styles and their player keys)
     'tk/pb.js', 'tk/pb_arrowcards.js', 'tk/pb_countingstick.js', 'tk/pb_sharemat.js', 'tk/pb_partmat.js',
     // planned tools, batch C (tk/pc.js: shared helpers and styles for these tools; each registers its own new key)
+    // Column method and Area model on every problem with a sum for them (Ana, 29 Dec)
+    'tk/always.js',
     'tk/pc.js', 'tk/geoboard.js', 'tk/paperfold.js', 'tk/partition.js', 'tk/matchline.js',
     // steps many tools can share, asked last (after every plan a tool has of its own)
     'tk/extra_keys.js', 'tk/extrawork.js', 'tk/extra_a_count.js', 'tk/extra_b_groups.js', 'tk/extra_c_parts.js', 'tk/extra_d_shapes.js', 'tk/extra_f_line.js', 'tk/extra_f_line2.js', 'tk/extra_f_place.js', 'tk/extra_f_ten.js', 'tk/extra_f_array.js', 'tk/extra_e_last.js', ...(GRADE ? [`tk/gaps/${GRADE}.js`, 'tk/gapsteps.js'] : []),
