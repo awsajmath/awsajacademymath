@@ -197,6 +197,7 @@
   "answer": "325,140"
  },
  "wedo-1": {
+   "boxes": ["403,210"],
   "asks": {"n": 3, "1": "Which place is empty in the chart?"},
   "goal": "We decide: is the number 43,210?",
   "steps": [

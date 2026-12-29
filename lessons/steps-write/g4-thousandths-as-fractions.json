@@ -394,23 +394,7 @@
    "It is 6 thousandths."
   ],
   "answer": "6/1000 of the grid is shaded.",
-  "pic": {
-   "fp": "1x7mfm8",
-   "make": [
-    ["Look at the whole square on the card. Cut it into 10 columns. Each is 1 tenth.", {"k": "own", "marks": [["path", "M4,4 h30 v300 h-30 Z", "r"]], "crop": [-6, -6, 320, 320]}],
-    ["Cut 1 column into 10 small boxes. Each is 1 hundredth.", {"k": "own", "marks": [["path", "M4,4 h30 v30 h-30 Z", "r"]], "crop": [-6, -6, 320, 320]}],
-    ["Cut 1 small box into 10 thin parts. Each thin part is 1 thousandth.", {"k": "own", "marks": [["path", "M4,4 h3 v30 h-3 Z", "r"]], "crop": [-4, -2, 58, 42]}],
-    ["Put a counter of 1 thousandth on each blue part. Go on until all are covered.", [{"k": "own", "marks": [], "crop": [-4, -2, 58, 42], "h": 160}, {"k": "pv", "cols": "t h th", "cnt": [{"th": 2}]}]]
-   ],
-   "see": [
-    ["The big square is 1 whole. Find the blue part.", {"k": "own", "marks": [["ring", -2, -2, 32, 42]], "crop": [-6, -6, 320, 320]}],
-    ["Look closer at the first small box. How many thin parts fit in 1 box?", {"k": "own", "marks": [["path", "M4,4 h30 v30 h-30 Z", "r"], ["t", 47, 19, "?", "r", 10]], "crop": [-4, -2, 64, 42]}],
-    ["10 thin parts fit in 1 box. 10 boxes make a column. How many thin parts are in 1 column?", {"k": "own", "marks": [["path", "M4,4 h30 v300 h-30 Z", "r"], ["t", 60, 154, "?", "r", 30]], "crop": [-6, -6, 320, 320], "h": 330}],
-    ["10 × 10 = 100. 1 column is 100 thin parts. There are 10 columns. How many parts are in the whole?", [{"k": "own", "marks": [["path", "M4,4 h300 v300 h-300 Z", "r"], ["t", 50, 340, "", "r", 10]], "crop": [-6, -6, 320, 320], "h": 280}, {"k": "eq", "rows": ["10 × 100 = ?"], "size": 34}]],
-    ["10 × 100 = 1,000. The whole has 1,000 parts. Write 1,000 under the line.", [{"k": "own", "marks": [["path", "M4,4 h300 v300 h-300 Z", "r"]], "crop": [-6, -6, 320, 320], "h": 280}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]],
-    ["So count the blue thin parts. Write this number on top.", [{"k": "own", "marks": [], "crop": [-4, -2, 58, 42], "h": 230}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]]
-   ]
-  },
+  "pic": {"fp": "1x7mfm8", "make": [["Look at the whole square on the card. Cut it into 10 columns. Each is 1 tenth.", {"k": "own", "marks": [["path", "M4,34 h30 v300 h-30 Z", "r"]], "crop": [-6, 24, 320, 320]}], ["Cut 1 column into 10 small boxes. Each is 1 hundredth.", {"k": "own", "marks": [["path", "M4,34 h30 v30 h-30 Z", "r"]], "crop": [-6, 24, 320, 320]}], ["Cut 1 small box into 10 thin parts. Each thin part is 1 thousandth.", {"k": "own", "marks": [["path", "M370,74 h20 v200 h-20 Z", "r"]], "crop": [352, 62, 236, 220]}], ["Put a counter of 1 thousandth on each blue part. Go on until all are covered.", [{"k": "own", "marks": [], "crop": [352, 62, 236, 220], "h": 200}, {"k": "pv", "cols": "t h th", "cnt": [{"th": 2}]}]]], "see": [["The big square is 1 whole. Find the blue part.", {"k": "own", "marks": [["ring", -2, 28, 42, 42]], "crop": [-6, 24, 320, 320]}], ["Look closer at the first small box. How many thin parts fit in 1 box?", {"k": "own", "marks": [["path", "M4,34 h30 v30 h-30 Z", "r"], ["path", "M370,74 h200 v200 h-200 Z", "r"]], "crop": [-6, 24, 606, 320]}], ["10 thin parts fit in 1 box. 10 boxes make a column. How many thin parts are in 1 column?", {"k": "own", "marks": [["path", "M4,34 h30 v300 h-30 Z", "r"], ["t", 60, 184, "?", "r", 30]], "crop": [-6, 24, 320, 320], "h": 330}], ["10 × 10 = 100. 1 column is 100 thin parts. There are 10 columns. How many parts are in the whole?", [{"k": "own", "marks": [["path", "M4,34 h300 v300 h-300 Z", "r"]], "crop": [-6, 24, 320, 320], "h": 280}, {"k": "eq", "rows": ["10 × 100 = ?"], "size": 34}]], ["10 × 100 = 1,000. The whole has 1,000 parts. Write 1,000 under the line.", [{"k": "own", "marks": [["path", "M4,34 h300 v300 h-300 Z", "r"]], "crop": [-6, 24, 320, 320], "h": 280}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]], ["So count the blue thin parts. Write this number on top.", [{"k": "own", "marks": [], "crop": [352, 62, 236, 220], "h": 230}, {"k": "eq", "rows": ["?/1,000"], "size": 34}]]]},
   "fill": ["6"]
  },
  "ido-1": {

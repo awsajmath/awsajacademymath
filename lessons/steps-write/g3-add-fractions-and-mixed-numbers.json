@@ -5377,6 +5377,7 @@
   ]
  },
  "youdo-6": {
+   "boxes": ["?", "4", "5", "6", "7", "8"],
   "goal": "We find: all the answers that work.",
   "steps": [
    "Start at 1 and 5 eighths.",

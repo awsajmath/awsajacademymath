@@ -147,6 +147,7 @@
   "answer": "326,158"
  },
  "wedo-1": {
+   "boxes": ["308,105"],
   "asks": {"n": 3, "1": "Which place is empty? What do we write there?"},
   "goal": "We decide: is the number 38,105?",
   "steps": [

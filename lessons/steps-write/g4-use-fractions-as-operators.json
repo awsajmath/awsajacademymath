@@ -468,6 +468,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["1/? of 40 = ? sold ? left"]}]], "write": [{"k": "eq", "rows": ["1/? of 40 = ? sold ? left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold ? left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold 30 left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold 30 left"]}, {"k": "eq", "rows": ["1/4 of 40 = 10 sold 30 left", "1/5 of 40 = 8 sold 32 left", "1/8 of 40 = 5 sold 35 left"]}]}
  },
  "exit-0": {
+   "boxes": ["6", "6", "the numbers stay small"],
   "goal": "We find: 3/5 of 10 and 10 × 3/5. Which way is easier?",
   "steps": [
    "3/5 of 10: split 10 into 5 equal parts. 10 ÷ 5 = 2. 3 parts are 2 × 3 = 6.",

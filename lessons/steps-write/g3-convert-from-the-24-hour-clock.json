@@ -372,13 +372,13 @@
   "goal": "We decide: why ‘always subtract 12’ is wrong.",
   "steps": [
    "Try 09:00. 9 − 12 does not work.",
-   "09 is before 12 noon. The hour stays: 9:00 a.m.",
+   "9 is from 1 to 12. The hour stays: 9:00 a.m.",
    "Subtract 12 only when the hour is 13 or more.",
    "So 09:00 is 9:00 a.m. Subtract 12 only when the hour is 13 or more."
   ],
-  "why": "Hours before 13 are already 12-hour times, so we keep them.",
+  "why": "The hours 1 to 12 are already 12-hour times, so we keep them. 00 is different: 00:45 is 12:45 a.m.",
   "say": [
-   "Before 12, keep the hour.",
+   "From 1 to 12, keep the hour.",
    "09:00 is 9:00 a.m.",
    "Subtract 12 only from 13."
   ],

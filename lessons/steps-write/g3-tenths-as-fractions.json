@@ -252,28 +252,7 @@
   ],
   "answer": "The missing numbers are 4/10, 6/10 and 7/10.",
   "note": "The count is only in the picture; the boxes are taken from the guide and key.",
-  "pic": {
-   "fp": "1w9emhe",
-   "make": [
-    ["Make a floor number line in tenths. Put the cards 2/10, 3/10 and 5/10 on it.", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5]}],
-    ["Stand on 3/10. Take 1 step. 1 step is 1/10. What number is it?", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}],
-    ["Stand on 5/10. Take 1 step. Then take 1 more step. What numbers are they?", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.6, 0.7], "ask": [0.6, 0.7], "jumps": [[0.5, 0.6, "1/10"], [0.6, 0.7, "1/10"]]}]
-   ],
-   "see": [
-    ["Read the numbers. We count in tenths. 3 numbers are missing.", {"k": "own"}],
-    ["Look at 2/10 and 3/10. What changes? What stays the same?", [{"k": "own", "marks": [["ring", 5, 2, 57, 92], ["ring", 104, 2, 57, 92]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]]}]],
-    ["1 more part is colored. The top number goes up by 1. The bottom number stays 10.", [{"k": "own", "marks": [["ring", 16, 8, 35, 38], ["ring", 115, 8, 35, 38]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}]],
-    ["Look at the first box. Jump 1/10 from 3/10.", [{"k": "own", "marks": [["ring", 203, 28, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}]],
-    ["Look at the next 2 boxes. Jump 1/10 from 5/10. Then jump 1/10 again.", [{"k": "own", "marks": [["ring", 134, 132, 34, 42], ["ring", 207, 132, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.6, 0.7], "ask": [0.6, 0.7], "jumps": [[0.5, 0.6, "1/10"], [0.6, 0.7, "1/10"]]}]],
-    ["So write the 3 missing fractions.", {"k": "own"}]
-   ],
-   "write": [
-    [{"k": "own", "marks": [["ring", 16, 8, 35, 38], ["ring", 115, 8, 35, 38]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}],
-    [{"k": "own", "marks": [["ring", 16, 8, 35, 38], ["ring", 115, 8, 35, 38]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}],
-    [{"k": "own", "marks": [["ring", 203, 28, 34, 42]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}],
-    {"k": "own", "marks": [["fill", 203, 26, 33, 44, "w"], ["t", 219.3, 49, "4/10", "b", 50], ["fill", 135, 130, 32, 44, "w"], ["t", 150.8, 153, "6/10", "b", 50], ["fill", 208, 130, 33, 44, "w"], ["t", 224.2, 153, "7/10", "b", 50]]}
-   ]
-  }
+  "pic": {"fp": "1w9emhe", "make": [["Make a floor number line in tenths. Put the cards 2/10, 3/10 and 5/10 on it.", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5]}], ["Stand on 3/10. Take 1 step. 1 step is 1/10. What number is it?", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}], ["Stand on 5/10. Take 1 step. Then take 1 more step. What numbers are they?", {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.6, 0.7], "ask": [0.6, 0.7], "jumps": [[0.5, 0.6, "1/10"], [0.6, 0.7, "1/10"]]}]], "see": [["Read the numbers. We count in tenths. 3 numbers are missing.", {"k": "own"}], ["Look at 2/10 and 3/10. What changes? What stays the same?", [{"k": "own", "marks": [["ring", 30, 26, 80, 112], ["ring", 168, 26, 80, 112]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]]}]], ["1 more part is colored. The top number goes up by 1. The bottom number stays 10.", [{"k": "own", "marks": [["ring", 47, 28, 46, 42], ["ring", 185, 28, 46, 42]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}]], ["Look at the first box. Jump 1/10 from 3/10.", [{"k": "own", "marks": [["ring", 299, 2, 104, 146]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}]], ["Look at the next 2 boxes. Jump 1/10 from 5/10. Then jump 1/10 again.", [{"k": "own", "marks": [["ring", 578, 2, 104, 146], ["ring", 717, 2, 104, 146]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.6, 0.7], "ask": [0.6, 0.7], "jumps": [[0.5, 0.6, "1/10"], [0.6, 0.7, "1/10"]]}]], ["So write the 3 missing fractions.", {"k": "own"}]], "write": [[{"k": "own", "marks": [["ring", 47, 28, 46, 42], ["ring", 185, 28, 46, 42]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}], [{"k": "own", "marks": [["ring", 47, 28, 46, 42], ["ring", 185, 28, 46, 42]], "h": 190}, {"k": "frac", "items": [[2, 10], [3, 10]], "ring": [1]}], [{"k": "own", "marks": [["ring", 299, 2, 104, 146]], "h": 190}, {"k": "line", "lo": 0.1, "hi": 0.8, "step": 0.1, "fmt": "f10", "lab": [0.2, 0.3, 0.5, 0.4], "ask": [0.4], "jumps": [[0.3, 0.4, "1/10"]]}], {"k": "own", "marks": [["t", 351, 76, "4/10", "b", 40], ["t", 630, 76, "6/10", "b", 40], ["t", 769, 76, "7/10", "b", 40]]}]}
  },
  "youdo-6": {
   "goal": "We find: 2 ways that work.",

@@ -25,6 +25,7 @@
   ]
  },
  "exit-1": {
+   "boxes": ["3/5"],
   "asks": {"n": 4, "1": "Which parts are bigger: fifths or sevenths?"},
   "goal": "We find: which is greater, 3/5 or 3/7, and why.",
   "steps": [
@@ -329,6 +330,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["2/9 < 2/? < 2/? < 2/3"]}]], "write": [{"k": "eq", "rows": ["2/9 < 2/? < 2/? < 2/3"]}, {"k": "eq", "rows": ["2/9 < 2/? < 2/? < 2/3"]}, {"k": "eq", "rows": ["2/9 < 2/7 < 2/5 < 2/3"]}, {"k": "eq", "rows": ["2/9 < 2/7 < 2/5 < 2/3", "2/9 < 2/8 < 2/4 < 2/3"]}]}
  },
  "youdo-7": {
+   "boxes": ["5/6"],
   "asks": {"n": 4, "2": "Which parts are bigger: sixths or ninths?"},
   "goal": "We find: which is greater, 5/6 or 5/9, and why.",
   "steps": [

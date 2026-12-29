@@ -382,6 +382,7 @@
   "note": "1 5/4 has the same value as 9/4. The card marks it False because it is not a finished mixed number: 5/4 is more than 1 whole."
  },
  "youdo-6": {
+   "boxes": ["?", "9", "10", "11"],
   "goal": "We find: all the answers that work.",
   "steps": [
    "1 cake is 4 fourths.",

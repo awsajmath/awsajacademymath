@@ -366,20 +366,7 @@
    "The 25 dh coin is worth more."
   ],
   "answer": "25 dh is worth more: its value is more. Size does not matter.",
-  "pic": {
-   "fp": "1tkmpgg",
-   "make": [
-    ["Put 25 cubes next to the 25 dh coin: 2 rods and 5 cubes.", {"k": "gk", "p": [["col", ["row", ["mon", ["c25"]], ["b10", 0, 2, 5]]]]}],
-    ["Put 5 cubes next to the 5 dh coin.", {"k": "gk", "p": [["col", ["row", ["mon", ["c25"]], ["b10", 0, 2, 5]], ["row", ["mon", ["c5"]], ["b10", 0, 0, 5]]]]}],
-    ["Look at the cubes. Which coin has more?", "="]
-   ],
-   "see": [
-    ["Look at the 2 coins. Read the number on each coin.", {"k": "own"}],
-    ["The number tells how much the coin is worth. The size does not.", {"k": "own", "marks": [["ring", 31, 39, 48, 29.5], ["ring", 151, 36, 34, 31.5]]}],
-    ["Draw a bar for each coin. Look at how long they are.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "25 dh", "parts": [[25, "25", "b"]]}, {"lab": "5 dh", "parts": [[5, "5", "r"]]}]}]],
-    ["So circle the coin worth more. Write why.", {"k": "own"}]
-   ]
-  }
+  "pic": {"fp": "1tkmpgg", "make": [["Put 25 cubes next to the 25 dh coin: 2 rods and 5 cubes.", {"k": "gk", "p": [["col", ["row", ["mon", ["c25"]], ["b10", 0, 2, 5]]]]}], ["Put 5 cubes next to the 5 dh coin.", {"k": "gk", "p": [["col", ["row", ["mon", ["c25"]], ["b10", 0, 2, 5]], ["row", ["mon", ["c5"]], ["b10", 0, 0, 5]]]]}], ["Look at the cubes. Which coin has more?", "="]], "see": [["Look at the 2 coins. Read the number on each coin.", {"k": "own"}], ["The number tells how much the coin is worth. The size does not.", {"k": "own", "marks": [["ring", 24, 39, 36, 28], ["ring", 120, 31, 32, 38]]}], ["Draw a bar for each coin. Look at how long they are.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "25 dh", "parts": [[25, "25", "b"]]}, {"lab": "5 dh", "parts": [[5, "5", "r"]]}]}]], ["So circle the coin worth more. Write why.", {"k": "own"}]]}
  },
  "warm-1": {
   "goal": "We find: the 2 missing numbers. Count in 10s: 10, 20, 30, ?, ?",

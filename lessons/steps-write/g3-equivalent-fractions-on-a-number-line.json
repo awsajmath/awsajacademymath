@@ -471,6 +471,7 @@
   }
  },
  "youdo-8": {
+   "boxes": ["same"],
   "asks": {"n": 4, "2": "On equal lines, are 3⁄4 and 5⁄6 at the same point?"},
   "goal": "We decide: is Noor right that 3/4 is equivalent to 5/6?",
   "steps": [

@@ -584,6 +584,7 @@
   "answer": "The missing numbers are 45, 50, 55, 60, 65 and 70."
  },
  "youdo-13": {
+   "boxes": ["10", "20", "30"],
   "asks": {"n": 4, "1": "Which of these numbers do we also say in 2s?"},
   "goal": "We find: the numbers we say in both counts.",
   "steps": [

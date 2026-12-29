@@ -617,6 +617,7 @@
   "ask": "Ali says: “The arrow is on 18.” Sara says: “The arrow is on 12.” // Who is right? Circle the name. {Ali|*Sara} The arrow is closer to [10]."
  },
  "youdo-14": {
+   "boxes": ["66", "67", "68", "69"],
   "asks": {"n": 4, "1": "Which numbers are closer to 70: before 65 or after 65?"},
   "goal": "We find: all the answers that work.",
   "steps": [

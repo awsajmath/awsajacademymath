@@ -267,6 +267,7 @@
   }
  },
  "ido-1": {
+   "boxes": ["2x", "4x + 5"],
   "goal": "We find: double x, and 2x + 5 + x + x in its simplest form.",
   "steps": [
    "Double means 2 times. Double x is 2 cubes: 2x.",
