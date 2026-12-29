@@ -512,8 +512,11 @@
   }
   // the reason (steps-write "why"), the last line of the walk: students see it, one short line (it was only in the Guide)
   const frs = h => h.replace(/(^|[^\d\/.,])(\d{1,3})\/(\d{1,4})(?![\d\/])/g, '$1<span class="ps-fr"><span class="ps-fn">$2</span><span class="ps-fd">$3</span></span>').replace(/(\d+) (<span class="ps-fr"><span class="ps-fn">\d+<\/span><span class="ps-fd">\d+<\/span><\/span>)/g, '<span class="st-mx">$1 $2</span>');
-  function whyH(st) { let w = txt(String((st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
-    return `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
+  // a homework question has its own reason and Class echo (lessons/_kit/homework_why.py) and no Know it card: both come with its answer
+  function paperEcho(st) { const g = ((window.LESSON || {}).guideProblems || {})[(st.it || {}).q]; if (!g || !g.why || !g.echo) return ''; const G = guideEcho(st);
+    return G ? `<span class="cpa-echo-h">Class echo</span>${G.map(x => `<span class="cpa-echo">${x.h}</span>`).join('')}` : ''; }
+  function whyH(st) { const own = (((window.LESSON || {}).guideProblems || {})[(st.it || {}).q] || {}).why; let w = txt(String(own || (st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100 && !own) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
+    return (st.kn ? '' : paperEcho(st)) + `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans, html } = sayOf(st);
