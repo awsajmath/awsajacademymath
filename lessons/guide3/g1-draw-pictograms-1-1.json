@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 1 fewer than 4?",
+   "ask": "How many tally marks for eraser?",
    "look_for": {
     "right": "1: 4 circles · 2: cat 3, dog 5 circles · 3: square 5, triangle 3 circles · 4: pencil 4, eraser 7, ruler 6 circles · 5: a key · 6: Blue 5 · red 3. 6 and 2, 7 and 1, 8 and 0 also work.",
-    "mistake": "Draws 4 circles for daisies, missing 1 fewer."
+    "mistake": "4: Counts a group of 5 tally marks as 1."
    }
   },
   {

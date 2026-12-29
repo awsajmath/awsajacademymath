@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 7 tens and 1 one?",
+   "ask": "How many tens are in 62?",
    "look_for": {
     "right": "1: 6 tens and 2 ones. 62. · 2: 9 in Tens, 4 in Ones. 94. · 3: 3 rods in Tens. 6 cubes in Ones. · 4: 2 tens and 5 ones. The number is 25. Check: more cubes than rods, and 9 cubes or fewer.",
-    "mistake": "Writes 92 for 29, swapping."
+    "mistake": "1: Writes 26 for 62, swapping the digits."
    }
   },
   {

@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Reflect in the y-axis first, then in the x-axis.",
-   "ask": "What are the last vertices?",
+   "say": "Reflect each vertex in the y-axis, then join them.",
+   "ask": "Which sign changes in the y-axis?",
    "look_for": {
-    "right": "y-axis: (−1, 2) (−4, 2) (−4, 5) (−1, 5); then x-axis: (−1, −2) (−4, −2) (−4, −5) (−1, −5)",
-    "mistake": "Doing only one reflection."
+    "right": "(−1, 2) (−4, 2) (−1, 5)",
+    "mistake": "Changes the y-coordinates: reflects in the x-axis."
    }
   },
   {

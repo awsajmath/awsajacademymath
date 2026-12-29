@@ -33,7 +33,7 @@
    "say": "Look at our path: today we multiply a 2-digit number by a 1-digit number.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to compare multiplications and divisions with or =.",
+    "right": "We learned to compare multiplications and divisions with <, > or =.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

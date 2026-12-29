@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we label a 0 to 1 line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.2; 0.5; 0.9",
     "mistake": "Writes 0.10 before 1."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we read an arrow.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.7",
     "mistake": "Writes 0.6."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem the interval is 0.3.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.3; 0.9",
     "mistake": "Writes 0.3 (counted 1 jump)."

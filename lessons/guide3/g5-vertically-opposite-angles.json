@@ -156,7 +156,7 @@
   },
   {
    "n": 18,
-   "say": "2 angles are equal to your angle or opposite to it.",
+   "say": "The angle opposite is equal, and the 2 angles next to it make 180° with it.",
    "ask": "What do 2 angles on a straight line add to?",
    "look_for": {
     "right": "70°, 110°, 70°, 110°. Check: opposite angles are equal. Angles side by side add to 180°.",

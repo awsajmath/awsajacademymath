@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What is the 7 worth in 2,471?",
+   "ask": "What is the 7 worth in problem 2?",
    "look_for": {
     "right": "1: 1,652 · 2: 70 (seven tens) · 3: In 2,745, the 7 is worth 700 · In 5,702, the 7 is worth 700 · In 9,730, the 7 is worth 700. The hundreds digit is always 7.",
-    "mistake": "Writes 3,624: mixes up the tens and the ones."
+    "mistake": "2: Writes 7: reads the digit, not its value."
    }
   },
   {

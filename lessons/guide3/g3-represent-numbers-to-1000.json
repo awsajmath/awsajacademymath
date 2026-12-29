@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we count the candies.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "243",
     "mistake": "Counts each jar as 1 (writing 9)."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we count the candies.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "152",
     "mistake": "Counts each jar as 1 (writing 8)."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "In this problem we count the candies.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "327",
     "mistake": "Counts each jar as 1 (writing 12)."

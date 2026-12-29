@@ -229,7 +229,7 @@
   {
    "n": 26,
    "say": "In this problem we estimate on a 6,000 to 7,000 line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "about 6,250 · about 6,800",
     "mistake": "Reads 250 and 800."

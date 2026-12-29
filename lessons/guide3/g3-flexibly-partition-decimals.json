@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Write the two parts of 0.85.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.85 = 0.7 + 0.15",
     "mistake": "Writes 0.7 + 0.5."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Complete both part-whole models.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.07 and 0.17",
     "mistake": "Writes 0.7 for the second."

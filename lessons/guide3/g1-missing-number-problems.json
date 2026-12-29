@@ -33,7 +33,7 @@
    "say": "Today we find a missing number so both sides of = are equal.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to compare two number sentences with or =.",
+    "right": "We learned to compare two number sentences with <, > or =.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

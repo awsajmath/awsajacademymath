@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 25 ÷ 5?",
+   "ask": "What is 50 riyals shared by 5 children?",
    "look_for": {
     "right": "1: 2 · 2: 6 · 3: 9 · 4: 10 riyals · 5: 15 ÷ 5 = 3 · 25 ÷ 5 = 5 · 35 ÷ 5 = 7. 5 and 45 also work. They have 5 ones.",
-    "mistake": "5: writes 5 stickers, forgetting each child gives 2 away."
+    "mistake": "4: Writes 45 riyals, taking away 5."
    }
   },
   {

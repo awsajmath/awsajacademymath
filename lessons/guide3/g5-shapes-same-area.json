@@ -178,7 +178,7 @@
    "ask": "What is the area of a 6 cm by 4 cm rectangle?",
    "look_for": {
     "right": "1: 12 cm² · 2: 12 cm² · 3: 14 cm² · 4: A and B · 5: 24 cm²",
-    "mistake": "Drawing the same 6 by 4 rectangle for 4."
+    "mistake": "Drawing the same 6 by 4 rectangle for 5."
    }
   },
   {

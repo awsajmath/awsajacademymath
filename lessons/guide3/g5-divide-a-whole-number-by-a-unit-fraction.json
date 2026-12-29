@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How many cups of 1/6 L are in 4 L?",
+   "ask": "How many fourths are in 2 wholes?",
    "look_for": {
     "right": "1: 5 · 2: 8 · 3: 12 · 4: 4 ÷ 1/6 = 24 · 3 ÷ 1/8 = 24 · 12 ÷ 1/2 = 24. Also 6 and 4, 8 and 3, or 2 and 12.",
-    "mistake": "Writes 4/6 for 4: multiplies 4 × 1/6 instead of counting sixths in 4."
+    "mistake": "2: Writes 4: counts the fourths in 1 whole only."
    }
   },
   {

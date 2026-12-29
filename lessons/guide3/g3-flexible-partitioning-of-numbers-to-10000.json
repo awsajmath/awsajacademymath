@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "In this problem we compare with or =.",
-   "ask": "What do you do first?",
+   "say": "In this problem we compare with <, > or =.",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "=, >",
     "mistake": "Writes = for 30 tens + 2 ones and 32."

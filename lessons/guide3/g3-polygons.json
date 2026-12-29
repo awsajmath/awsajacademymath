@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we name a pentagon.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "pentagon",
     "mistake": "Writes hexagon."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we name an L shape.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "hexagon (6 straight sides)",
     "mistake": "Writes L."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we draw 2 quadrilaterals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 2 closed shapes with 4 straight sides that are different (for example a square and a kite).",
     "mistake": "Draws 2 squares the same."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we draw 2 shapes that are not quadrilaterals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 2 polygons that do not have 4 sides (for example a triangle and a pentagon).",
     "mistake": "Draws a rectangle."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: pentagon · 2: No. It has a curved side. · 3: hexagon (6 straight sides) · 4: b) octagon · 5: irregular. The angles are equal but the sides are not. · 6: Any 2 closed shapes with 4 straight sides that are different (for example a square and a kite). · 7: Any 2 polygons that do not have 4 sides (for example a triangle and a pentagon).",
     "mistake": "Writes hexagon."

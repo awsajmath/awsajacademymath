@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we add.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "QR 6 and 80 dh",
     "mistake": "Writes QR 6 and 8 dh."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem the dirhams pass 100.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "QR 6 and 25 dh",
     "mistake": "Writes QR 5 and 125 dh."

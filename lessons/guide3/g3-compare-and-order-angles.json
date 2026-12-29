@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we compare 2 angles.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "A",
     "mistake": "Circles B."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem both angles are obtuse.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "B",
     "mistake": "Circles A."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we order 3 angles.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "B, C, A",
     "mistake": "Puts C first."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we draw an angle.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "an acute angle that turns more than A",
     "mistake": "Draws a right or obtuse angle."

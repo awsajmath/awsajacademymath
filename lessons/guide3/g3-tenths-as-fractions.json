@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we write the fraction that is shaded.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "8/10",
     "mistake": "Writes 8 halves."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we write the fraction for a ten frame.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "6/10",
     "mistake": "Writes 4 tenths (the empty squares)."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we color 3 tenths of the bar.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 3 of the 10 parts colored",
     "mistake": "Coloring 7 parts."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we count in tenths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "4/10 · 6/10 · 7/10",
     "mistake": "Writes 4 elevenths."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 8/10 · 2: 6/10 · 3: Any 3 of the 10 parts colored · 4: 4/10 · 6/10 · 7/10 · 5: Ali 2/10 Sara 5/10 · Ali 6/10 Sara 1/10. The numerators add to 7. There are 6 ways.",
     "mistake": "Writes 8 halves."

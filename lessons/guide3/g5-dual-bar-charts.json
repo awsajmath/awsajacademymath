@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How many chose football in all?",
+   "ask": "How many more Grade 4 than Grade 5 students chose swimming?",
    "look_for": {
     "right": "1: 14 · 2: 12 · 3: 4 · 4: Grade 4: 8 Grade 5: 12. Check: the bars add to 20. Grade 5 is taller.",
-    "mistake": "Says 14 for football: uses only the Grade 4 bar, not both grades."
+    "mistake": "3: Adds the 2 bars, not subtracts."
    }
   },
   {

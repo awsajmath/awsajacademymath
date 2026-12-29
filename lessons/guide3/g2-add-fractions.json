@@ -151,7 +151,7 @@
    "ask": "What is 4 ninths + 3 ninths?",
    "look_for": {
     "right": "1: 2 thirds · 2: 7 ninths · 3: 4/10 + 5/10 = 9/10. The 2 numerators add to 9.",
-    "mistake": "3: writes 11: adds 7 + 4, not finds the missing part."
+    "mistake": "2: Writes 7 eighteenths: adds the denominators too."
    }
   },
   {

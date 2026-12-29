@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we multiply on grid paper.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "42",
     "mistake": "Writes 13 (adding)."

@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "Which ones equal 6?",
+   "ask": "What is 3/4 of 20?",
    "look_for": {
     "right": "1: 8 · 2: 15 (20 ÷ 4 = 5, 3 × 5 = 15) · 3: 2, 3 and 4. 1 fifth of 40 is only 8.",
-    "mistake": "3: misses 3/5 of 10: stops after the first two."
+    "mistake": "2: Writes 5: finds one fourth and stops."
    }
   },
   {

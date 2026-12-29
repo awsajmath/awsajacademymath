@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "We measure to the half inch.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "4 1/2 inches",
     "mistake": "Writes 5."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "We measure to the quarter inch.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 1/2 inches (2 2/4 )",
     "mistake": "Writes 2 2."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Work on your own, then check with a partner.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 1/2 inches",
     "mistake": "Writes 2 1 2 ."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "We measure the crayon.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3 3/4 inches",
     "mistake": "Writes 4 3 4 ."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "We measure the pencil.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "5 1/4 inches",
     "mistake": "Writes 5 1 2 ."

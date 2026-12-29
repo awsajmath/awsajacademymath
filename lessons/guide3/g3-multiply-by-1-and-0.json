@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we find b without working it out.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "b = 0; b = 1",
     "mistake": "b = 37."

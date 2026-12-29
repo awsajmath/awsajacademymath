@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your answers.",
-   "ask": "What is 8 × 4?",
+   "ask": "What is the perimeter in problem 1?",
    "look_for": {
     "right": "1: 18 cm · 2: False, 14 cm · 3: A = 10 cm B = 14 cm. Easy way: make 1 side of A 2 cm longer.",
-    "mistake": "Writes 12 cm for the octagon: adds 8 + 4."
+    "mistake": "1: Writes 14 cm: counts the squares inside and finds the area."
    }
   },
   {
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem we find the perimeter of a square.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3 + 3 + 3 + 3 = 12 cm",
     "mistake": "Writes 9 (squares inside)."

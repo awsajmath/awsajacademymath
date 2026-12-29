@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we keep the whole and add the eighths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 and 6 eighths",
     "mistake": "Writes 6 eighths and losing the whole."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we check if each equation is true.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "True. False (3 + 1 sixth = 3 and 1 sixth). True.",
     "mistake": "Circles True for row 2."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we add a whole number and a fraction.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 and 3 fourths",
     "mistake": "Writes 5 fourths or 2 fourths."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we explain why Ahmed's answer is not finished.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "6 and 3 tenths",
     "mistake": "Writes 5 and 3 tenths (dropping the new whole)."

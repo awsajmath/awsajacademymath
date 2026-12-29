@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we read the mass.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "200 g",
     "mistake": "Reads 300."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 200 g · 2: 750 g · 3: 5 bags of 2 kg and 2 bags of 5 kg · 10 bags of 2 kg and 0 bags of 5 kg. Also 0 small bags and 4 big bags. There are 3 ways.",
     "mistake": "Reads 300."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we read the liquid volume.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "800 mL",
     "mistake": "Reads 700."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem we estimate a big bottle.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 L",
     "mistake": "Chooses 100 L (big bottle, big number)."

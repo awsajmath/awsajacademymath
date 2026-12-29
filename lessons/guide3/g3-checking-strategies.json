@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we check 371 + 465 = 836.",
-   "ask": "What is 371 + 465?",
+   "ask": "What is 836 − 465?",
    "look_for": {
     "right": "371. Correct.",
     "mistake": "Doing 465 − 371."

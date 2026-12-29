@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Look inside the shape at each corner.",
-   "ask": "What is the name of each angle?",
+   "say": "Look at the turn between the 2 lines of each angle.",
+   "ask": "Which angle is greater than 90° and less than 180°?",
    "look_for": {
     "right": "B",
-    "mistake": "Names the angle outside the shape."
+    "mistake": "Circles an angle that is less than 90°."
    }
   },
   {

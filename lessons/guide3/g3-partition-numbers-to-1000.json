@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we break apart 364.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "364 = 300 + 60 + 4",
     "mistake": "Writes 3 + 6 + 4."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we break apart 452.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "452 = 400 + 50 + 2",
     "mistake": "Writes 5 for the tens part."
@@ -229,7 +229,7 @@
   {
    "n": 26,
    "say": "In this problem we break apart 173.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "173 = 100 + 70 + 3",
     "mistake": "Writes 7 for the tens part."

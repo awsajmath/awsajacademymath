@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we write 7, 12 and 23 in Roman numerals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "VII · XII · XXIII",
     "mistake": "IIIIIII for 7."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we write 55, 72 and 41 in Roman numerals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "LV · LXXII · XLI",
     "mistake": "XXXXI for 41."

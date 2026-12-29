@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Let's check your angles.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: acute · 2: right · 3: 2 angles less than a right angle · 4: The shape has 2 right angles, 1 acute and 1 obtuse angle. The last angle must be obtuse.",
     "mistake": "Circles obtuse."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem we name an angle.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "obtuse",
     "mistake": "Circles acute."
@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "In this problem we draw right angles.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 angles of a quarter turn, with the square mark",
     "mistake": "Lines that do not meet."

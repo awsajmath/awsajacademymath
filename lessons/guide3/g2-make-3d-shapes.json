@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "Can Ali make a square-based pyramid?",
+   "ask": "How many straws and clay balls are in problem 2?",
    "look_for": {
     "right": "1: 6 straws; 4 clay balls · 2: 9 straws; 6 clay balls · 3: No. It is the same shape, turned: the edges are the same lengths. · 4: Cube and triangular pyramid: 18 straws · triangular prism and square-based pyramid: 17 straws · triangular prism and triangular prism: 18 straws. Straws: cube 12, triangular prism 9, square pyramid 8, triangular pyramid 6.",
-    "mistake": "Circling No because the numbers are not exact."
+    "mistake": "2: Writes 6 straws: misses the 3 straws that join the triangles."
    }
   },
   {
