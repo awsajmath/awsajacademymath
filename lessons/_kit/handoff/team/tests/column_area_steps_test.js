@@ -29,11 +29,12 @@ let good = 0, bad = 0; const ok = (c, m) => { c ? good++ : (bad++, console.log('
   ok(W[0].digits < W[W.length - 1].digits - 3, '3 ÷ 4: the last 0 is not there at the start');
   await open('0.9 × 0.6', 'col'); W = await walk(); ok(/^0\.9 × 0\.6/.test(W[0].top) && /0\.54/.test(W[W.length - 1].top), '0.9 × 0.6: its own sum on top');
 
-  // Try it: the squares are empty, one right digit is "right so far", a wrong one is red, all of them give the answer on top
+  // Try it: the squares are empty, one right digit is "right. Keep going", a wrong one is red, all of them give the answer on top
   await open('46 + 27', 'col'); await press('Try it'); await p.waitForTimeout(200);
   ok(await p.evaluate(() => { const c = AwsajTK.live().slice(-1)[0]; return c.s.mode === 'manual' && !c.root.querySelector('.cm-ans'); }), 'Try it shows no answer');
   const note = () => p.evaluate(() => { const c = AwsajTK.live().slice(-1)[0]; return { n: c.s.note, bad: c.root.querySelectorAll('.cm-slot.bad').length, top: c.root.querySelector('.wy-eqn').innerText.replace(/\s+/g, ' ') }; });
-  await press('3'); await press('Check'); let N = await note(); ok(/right so far/.test(N.n) && !N.bad, `one right digit: "${N.n}", ${N.bad} red`);
+  await press('3'); await press('Check'); let N = await note(); ok(/right. Keep going/.test(N.n) && !N.bad, `one right digit: "${N.n}", ${N.bad} red`);
+  ok(await p.evaluate(() => { const r = AwsajTK.live().slice(-1)[0].root, a = r.querySelector('.wy-mode').getBoundingClientRect(), c = r.querySelector('.cm-pad').getBoundingClientRect(); return c.top >= a.bottom - 1; }), 'the number keys do not cover Show me and Try it');
   await press('8'); await press('Check'); N = await note(); ok(N.bad === 1 && /1 to fix/.test(N.n), `one wrong digit: "${N.n}", ${N.bad} red`);
   await p.evaluate(() => { const c = AwsajTK.live().slice(-1)[0], m = c._m; c.s.sel = Object.keys(c.s.marks).find(k => c.s.marks[k] === false); c.s.typed = 0; c.draw(); }); await press('7'); await press('Check'); N = await note(); ok(/All right/.test(N.n) && /73/.test(N.top), `all right: "${N.n}", ${N.top}`);
   // long division goes 1 on top, 4 under the 7, 3 left, 5 down

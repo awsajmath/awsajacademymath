@@ -623,7 +623,7 @@
       });
       s.right = !bad && !todo; const el = document.createElement('div'); el.innerHTML = s.right && ctx.dplan && ctx.dplan.tail || '';
       const last = el.textContent.split(/\. (?=So )/).pop();       // 0.9 × 0.6 worked as 9 × 6: the problem's own answer
-      s.note = bad ? `${ok} right. ${bad} to fix (red).` : todo ? (ok ? `${ok} right so far. Keep going.` : 'Write a digit first.') : 'All right! Well done.';
+      s.note = bad ? `${ok} right. ${bad} to fix (red).` : todo ? (ok ? `${ok} right. Keep going.` : 'Write a digit first.') : 'All right! Well done.';
       return { ok, bad, todo, say: bad ? `${ok} right, ${bad} to fix (red)` : s.right && last ? `All right! ${last}` : s.note };
     },
     type(ctx, d) {
