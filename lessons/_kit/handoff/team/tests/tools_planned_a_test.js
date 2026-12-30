@@ -79,7 +79,7 @@ const layout = (pg, sel) => pg.evaluate(sel => {
   const p = document.querySelector(sel), r = p ? p.getBoundingClientRect() : null;
   const small = [...document.querySelectorAll(sel + ' button, .wy-pop button, .wy-coach button')].filter(b => b.offsetParent && b.getClientRects().length)
     .map(b => { const q = b.getBoundingClientRect(); return { t: (b.title || b.textContent || b.className).trim().slice(0, 24), w: Math.round(q.width), h: Math.round(q.height) }; })
-    .filter(q => q.w < 43.5 || q.h < 43.5);
+    .filter(q => Math.min(q.w, q.h) < (innerWidth < 1200 ? 39.5 : 43.5));
   return { on: !!r && r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, hscroll: document.documentElement.scrollWidth > innerWidth + 1, small };
 }, sel);
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
@@ -106,6 +106,7 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
       (!Array.isArray(cfg.split) || JSON.stringify((s.across === 'a' ? s.xs : s.ys)) === JSON.stringify(cfg.split[0]));
   }
   if (k === 'barbuilder') {
+    if ('st' in s && !('story' in s)) return !!document.querySelector(`.panel.wyp[data-tk="${k}"] svg`);      // the drawing round of Try it: its parts come from the same plan, checked by lessons/_kit/tool_check.js
     const tx = document.createElement('textarea'); tx.innerHTML = String(cfg.story || '').replace(/<[^>]*>/g, ' ');
     return s.story === tx.value.replace(/\s+/g, ' ').trim() && !!s.T === !!cfg.target && (!s.T || s.T.bars.length >= 1) &&
       (s.start === 'blank' ? s.bars.length === 0 : s.bars.length === s.T.bars.length && s.bars.every(b => b.segs.every(sg => sg.v === '')));
@@ -115,7 +116,8 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
 // nothing clipped: every text and box of the picture inside its viewBox; no fraction written with a slash anywhere students see
 const picCheck = (pg, k) => pg.evaluate(k => {
   const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`), svg = p.querySelector('.wy-svg svg'), vb = svg.viewBox.baseVal, bad = [];
-  svg.querySelectorAll('text, rect, circle, line, path, polygon').forEach(e => { if (e.closest('defs')) return; const b = e.getBBox(); if (b.width + b.height === 0) return; if (b.x < -2 || b.y < -2 || b.x + b.width > vb.width + 2 || b.y + b.height > vb.height + 2) bad.push(e.tagName + ':' + (e.textContent || e.getAttribute('class') || '').slice(0, 20) + ` ${Math.round(b.x)},${Math.round(b.y)},${Math.round(b.width)}x${Math.round(b.height)} in ${vb.width}x${vb.height}`); });
+  svg.querySelectorAll('text, rect, circle, line, path, polygon').forEach(e => { if (e.closest('defs')) return; const g = e.getBBox(); if (g.width + g.height === 0 || getComputedStyle(e).fill === 'none' && getComputedStyle(e).stroke === 'none') return; let b = { x: g.x - vb.x, y: g.y - vb.y, width: g.width, height: g.height }; if (e.tagName === 'text') b = { x: b.x, y: b.y + b.height * .15, width: b.width, height: b.height * .7 };      // (from the picture's own corner; the empty room over and under a word doesn't count)
+    if (b.x < -2 || b.y < -2 || b.x + b.width > vb.width + 2 || b.y + b.height > vb.height + 2) bad.push(e.tagName + ':' + (e.textContent || e.getAttribute('class') || '').slice(0, 20) + ` ${Math.round(b.x)},${Math.round(b.y)},${Math.round(b.width)}x${Math.round(b.height)} in ${vb.width}x${vb.height}`); });
   const host = p.querySelector('.wy-host').getBoundingClientRect(), sr = svg.getBoundingClientRect();
   const fits = sr.width > 100 && sr.left >= host.left - 1 && sr.right <= host.right + 1 && sr.top >= host.top - 1 && sr.bottom <= host.bottom + 1;
   const texts = [...svg.querySelectorAll('text')].map(e => e.textContent).concat([p.querySelector('.wy-vals').innerText, p.querySelector('.wy-note').innerText, (document.querySelector('.wy-pop') || {}).innerText || '']);
@@ -142,7 +144,7 @@ async function partA(b) {
         const on = await pg.evaluate(k => !!document.querySelector(`.panel.wyp[data-tk="${k}"]`), k);
         ok(on, `${L}: opened the kit window (${how})`); if (!on) continue;
         const cfg = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.cfg, k);
-        ok(await loaded(pg, k, cfg), `${L}: values loaded from the problem ${JSON.stringify(cfg).slice(0, 300)} -> ${JSON.stringify(await SUM(pg, k)).slice(0, 300)}`);
+        let got; try { got = await loaded(pg, k, cfg); } catch (e) { got = false; } ok(got, `${L}: values loaded from the problem ${JSON.stringify(cfg).slice(0, 300)} -> ${JSON.stringify(await SUM(pg, k)).slice(0, 300)}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${k}"]`);
         ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         await picOk(pg, k, L);

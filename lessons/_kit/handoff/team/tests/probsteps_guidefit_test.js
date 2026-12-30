@@ -68,8 +68,8 @@ const LAST = () => {
   const ansRes = ansT.replace(/\([^)]*\)/g, ' ')   // its notes in brackets ("(6 > 5)") are not the answer (S17 fix 4)
     .split(/\s*·\s*/).map(x => /=/.test(x) && !/[<>]/.test(x) ? x.slice(x.lastIndexOf('=') + 1) : x).join(' · ');
   const partial = (it.boxes || []).length ? [] : nums(ansRes).filter(n => !nums(lastShown).some(x => Math.abs(x - n) < 1e-9));
-  // fractions: the card's fractions (not the answer key) stacked in the problem line; the answer's stacked in the last step
-  const cardFr = card.querySelectorAll('.sfrac').length, qFr = layer.querySelectorAll('.ps-q .ps-fr').length;
+  // fractions: the card's fractions (not the answer key, nor the list of steps to finish) stacked in the problem line; the answer's stacked in the last step
+  const cardFr = [...card.querySelectorAll('.sfrac')].filter(f => !f.closest('.ms-ck')).length, qFr = layer.querySelectorAll('.ps-q .ps-fr').length;
   // an answer fraction counts only where the last step names it flattened ("3 3/4" shown as "334"), not where it gives
   // another part of the answer ("30%" for "3/10 = 30%")
   const flat = [...it.el.querySelectorAll('.answer .sfrac')].map(f => f.textContent.replace(/\D/g, '')).filter(x => x.length > 1);

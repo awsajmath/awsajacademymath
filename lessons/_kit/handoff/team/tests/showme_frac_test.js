@@ -213,8 +213,9 @@ const NUM = '(?:\\d+ \\d+\\/\\d+|\\d+\\/\\d+|\\d+(?:,\\d{3})*(?:\\.\\d+)?%?)', S
 const val = t => { const p = /%$/.test(t); t = t.replace(/,/g, '').replace('%', ''); const m = t.match(/^(?:(\d+) )?(\d+)\/(\d+)$/); const v = m ? +(m[1] || 0) + m[2] / m[3] : +t; return p ? v / 100 : v; };
 function side(t) { const L = t.split(/ ([+\-×÷]) /); let v = [val(L[0])], add = []; for (let i = 1; i < L.length; i += 2) { const b = val(L[i + 1]); if (L[i] === '×') v[v.length - 1] *= b; else if (L[i] === '÷') v[v.length - 1] /= b; else v.push(L[i] === '-' ? -b : b); } return v.reduce((a, b) => a + b, 0); }
 function sums(text) { const out = []; text = text.replace(/ of (?=\d+ = )/g, ' × ').replace(/−/g, '-'); for (const m of text.matchAll(SUM)) { const after = text.slice(m.index + m[0].length, m.index + m[0].length + 12); if (/^( (with|is false|[a-z]+(ths?|rds?|half|halves))\b|, \d+ left)/.test(after)) continue; const P = m[0].split(/ ([=<>]) /); for (let i = 1; i < P.length; i += 2) { const a = side(P[i - 1]), b = side(P[i + 1]), r = P[i] === '=' ? Math.abs(a - b) < 1e-6 : P[i] === '<' ? a < b - 1e-9 : a > b + 1e-9; if (!r) out.push(m[0]); } } return out; }
+const { report } = require('./still_there.js'), GONE = [], PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 (async () => {
-  const L = S.filter(x => !ONLY || x.kind === ONLY || x.c.k === ONLY), by = {}; L.forEach(x => (by[x.l] = by[x.l] || []).push(x));
+  const L = S.filter(x => !ONLY || x.kind === ONLY || x.c.k === ONLY).filter(PART), by = {}; L.forEach(x => (by[x.l] = by[x.l] || []).push(x));
   const b = await chromium.launch(); let n = 0;
   for (const l in by) {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = []; await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
@@ -227,10 +228,11 @@ function sums(text) { const out = []; text = text.replace(/ of (?=\d+ = )/g, ' �
       const r = await p.evaluate(async x => {
         const sl = ms => new Promise(r => setTimeout(r, ms)); AwsajTK.live().forEach(c => { const q = c.win && c.win.querySelector('.close,.pclose,.apx,[aria-label="Close"]'); if (q) q.click(); }); await sl(60);
         AwsajPlayer.nav.go(x.s, x.p != null ? x.p : -1); await sl(300); const cp = AwsajPlayer.currentProblem(); if (!cp || cp.key !== x.key) await sl(500);
+        const row = document.querySelector('.gbest-top[data-best]'), flatc = c => JSON.stringify(Object.entries(c).filter(([k]) => k !== 'k').map(String).sort()), here = !!row && AwsajPlayer.bestParse(row).list.some(c => c.k === x.c.k && [c, AwsajPlayer.toolSwap(Object.assign({}, c))].some(d => flatc(d) === flatc(x.c)));   // is this set-up still offered on this problem?
         localStorage.setItem('awsajPlayer:tk:mode', '"show"'); AwsajAplus.openTool(AwsajPlayer.toolSwap(Object.assign({}, x.c))); await sl(600);
-        const c = AwsajTK.live().filter(c => c.root.isConnected).pop(); if (!c) return { none: 'no tool' }; if (!c.dplan) return { none: 'no Show me' };
+        const c = AwsajTK.live().filter(c => c.root.isConnected).pop(); if (!c) return { none: 'no tool', here }; if (!c.dplan) return { none: 'no Show me', here };
         const flat = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.fr').forEach(f => { f.textContent = ' ' + [...f.children].map(k => k.textContent).join('/') + ' '; }); return d.textContent.replace(/\u200a/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,:;)])/g, '$1').trim(); };
-        const own = /^[A-E]$/.test(c.dplan.kind || ''), out = { lands: !own || (c.parts && c.parts.length > 1) /* part 1 of several: its own answer */ ? !own || Math.abs(c.dplan.tr.ans.c / c.dplan.tr.ans.d - c.part.v[0]) < 1e-6 : AwsajTK.FracShow.judge(c.loaded, 'mixedfrac', c.dplan.tr.ans.c / c.dplan.tr.ans.d) !== false, kind: c.dplan.kind || '', own, n: c.dplan.steps.length, eq: flat(c.dplan.eq(true)), steps: [] };
+        const own = /^[A-E]$/.test(c.dplan.kind || ''), out = { here, lands: !own || (c.parts && c.parts.length > 1) /* part 1 of several: its own answer */ ? !own || Math.abs(c.dplan.tr.ans.c / c.dplan.tr.ans.d - c.part.v[0]) < 1e-6 : AwsajTK.FracShow.judge(c.loaded, 'mixedfrac', c.dplan.tr.ans.c / c.dplan.tr.ans.d) !== false, kind: c.dplan.kind || '', own, n: c.dplan.steps.length, eq: flat(c.dplan.eq(true)), steps: [] };
         for (let s = 1; s <= out.n; s++) {
           if (s > 1) { const q = c.v.dm.querySelector('[data-dm="next"]'); if (q) q.click(); } await sl(160);
           if (c.hop && c.hop.stop) c.hop.stop(); await sl(40);
@@ -245,11 +247,11 @@ function sums(text) { const out = []; text = text.replace(/ of (?=\d+ = )/g, ' �
         }
         return out;
       }, x);
-      if (r.none) { no(t, r.none); continue; }
-      const same = r.eq.replace(/\s/g, '') === x.eq.replace(/\s/g, '').replace(/\*/g, '×').replace(/-/g, '−'); if (r.own ? r.lands : same || r.eq.replace(/[\s−-]/g, '') === x.eq.replace(/[\s−-]/g, '').replace(/\*/g, '×').replace(/([\d.]) ?\/ ?(\d)/g, '$1/$2')) yes(); else no(t, `says "${r.eq}", the lesson says "${x.eq}"`);
+      if (r.none) { if (r.here) no(t, r.none); else GONE.push(t.slice(0, -1)); continue; }
+      const same = r.eq.replace(/\s/g, '') === x.eq.replace(/\s/g, '').replace(/\*/g, '×').replace(/-/g, '−'); if (r.own ? r.lands : same || r.eq.replace(/[\s−-]/g, '') === x.eq.replace(/[\s−-]/g, '').replace(/\*/g, '×').replace(/([\d.]) ?\/ ?(\d)/g, '$1/$2')) yes(); else if (!r.here) { GONE.push(t.slice(0, -1)); r.gone = 1; } else no(t, `says "${r.eq}", the lesson says "${x.eq}"`);
       if (r.n >= 3 && r.n <= 6) yes(); else no(t, r.n + ' steps');
       r.steps.forEach((s, i) => {
-        const w = sums(s.say); if (w.length) no(t, `step ${i + 1}: ${w.join(' ; ')}`); else yes();
+        const w = r.gone ? [] : sums(s.say); if (w.length) no(t, `step ${i + 1}: ${w.join(' ; ')}`); else yes();
         if (s.o.length) no(t, `step ${i + 1}: ${s.o.slice(0, 3).join(' | ')}`); else yes();
         if (s.still) no(t, `step ${i + 1}: ${s.still} parts not at their end after stop`); else yes();
         if (new Set(s.E).size > 1) no(t, `step ${i + 1}: wholes of ${s.E.join(', ')} px`); else yes();
@@ -259,5 +261,6 @@ function sums(text) { const out = []; text = text.replace(/ of (?=\d+ = )/g, ' �
     }
     await ctx.close();
   }
+  if (!ONLY && !report(GONE, n)) no('all', 'too few cases are left');
   await b.close(); console.log(`${n} set-ups, ${ok} checks passed, ${bad} failed`); process.exit(bad ? 1 : 0);
 })();
