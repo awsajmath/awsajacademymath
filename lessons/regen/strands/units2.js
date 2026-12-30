@@ -90,9 +90,9 @@
       }
       var pr = pick(r, prs), n = ri(r, t.lo, t.hi), x, f = fac(pr[0], pr[1]);
       if (P.ask === 'mixed') {   // 1 m 5 cm = 150 cm
-        var s = ri(r, 1, Math.min(f - 1, 99)), ok = r() < 0.45, a = n * f + s, w = s < 10 && f === 100 ? n * f + s * 10 : f === 100 && s % 10 === 0 ? n * f + s / 10 : n * 10 + s; if (w === a) return null;
+        var s = ri(r, 1, Math.min(f - 1, 99)), ok = r() < 0.45, a = n * f + s, w = f === 10 ? n + s : s < 10 && f === 100 ? n * f + s * 10 : f === 100 && s % 10 === 0 ? n * f + s / 10 : n * 10 + s; if (w === a) return null;
         c.prompt = 'Tiny says: “' + am(n, pr[0]) + ' ' + am(s, pr[1]) + ' = ' + am(ok ? a : w, pr[1]) + '.” Circle True or False.';
-        c.choices = { items: ['True', 'False'], right: ok ? 0 : 1, why: ok ? ['', am(n, pr[0]) + ' = ' + am(n * f, pr[1])] : ['wrote the digits side by side', ''], style: 'circle' };
+        c.choices = { items: ['True', 'False'], right: ok ? 0 : 1, why: ok ? ['', am(n, pr[0]) + ' = ' + am(n * f, pr[1])] : [f === 10 ? 'added without changing the unit' : 'wrote the digits side by side', ''], style: 'circle' };
         c.steps = [st('Change the bigger unit.', am(n, pr[0]) + ' = ' + am(n * f, pr[1]), '1 ' + U[pr[0]][0] + ' = ' + am(f, pr[1]) + '.'), st('Add the rest.', fmt(n * f) + ' + ' + s + ' = ' + fmt(a) + ': ' + (ok ? 'True' : 'False'), 'It is ' + am(a, pr[1]) + '.')];
         return c;
       }
@@ -175,6 +175,7 @@
     label: 'Add and subtract amounts', grades: ['G2', 'G3', 'G4'],
     tiers: function (P) {
       var k = P.kind || 'one';
+      if (k === 'one' && P.small) return [{ lo: 3, hi: 5 }, { lo: 6, hi: 9 }, P.ten ? { lo: 10, hi: 15 } : { lo: 11, hi: 19 }];
       if (k === 'one') return P.round ? [{ lo: 2, hi: 4 }, { lo: 5, hi: 7 }, { lo: 8, hi: 9 }] : [{ lo: 5, hi: 19 }, { lo: 20, hi: 59 }, { lo: 60, hi: 99 }, { lo: 100, hi: 480 }];
       if (k === 'whole') return [{ g: 100 }, { g: 50 }, { g: 10 }];
       return [{ lo: 2, hi: 3 }, { lo: 4, hi: 6 }, { lo: 7, hi: 9 }];
@@ -184,14 +185,15 @@
       var word = add ? 'Add.' : 'Subtract.';
       if (k === 'one') {
         a = ri(r, t.lo, t.hi); b = ri(r, Math.max(2, Math.floor(t.lo / 3)), add ? t.hi : a - 1); if (P.round) { a *= 100; b *= 100; if (P.round === 50) { a += pick(r, [0, 50]); b += pick(r, [0, 50]); } }
-        if (add && b > a) { s = a; a = b; b = s; if (a > t.hi * (P.round ? 151 : 1)) return null; } if (!add && b >= a) return null; if (P.col && t.lo >= 20 && (add ? a % 10 + b % 10 < 10 : a % 10 >= b % 10)) return null;
+        if (P.ten) { a *= 10; b *= 10; }
+        if (add && b > a) { s = a; a = b; b = s; if (a > t.hi * (P.round ? 151 : P.ten ? 10 : 1)) return null; } if (!add && b >= a) return null; if (P.col && t.lo >= 20 && (add ? a % 10 + b % 10 < 10 : a % 10 >= b % 10)) return null;
         s = add ? a + b : a - b; if (a === b || s === a || s === b) return null;
-        c.prompt = P.q || word; c.frame = am(a, u) + ' ' + op + ' ' + am(b, u) + ' = [] ' + U[u][1]; c.ans = [fmt(s)];
+        c.prompt = P.q || word; c.frame = am(a, u) + ' ' + op + ' ' + am(b, u) + ' = [] ' + U[u][1]; c.ans = [fmt(s)]; if (u === 'QR') c.frame = c.frame.replace('= [] QR', '= QR []');
         if (P.q && /\{/.test(P.q)) c.prompt = ms.say(P.q, { a: add ? a : b, b: add ? b : a });
         if (P.q && /\{/.test(P.q)) c.frame = '[] ' + U[u][1];
         var h = function (x) { return a > 99 || b > 99 ? 100 : 10; }(), o1 = a % 10, o2 = b % 10;
         c.steps = [st('The unit is the same.', U[u][1] + ' and ' + U[u][1], 'So ' + (add ? 'add' : 'subtract') + ' the numbers.'), st('Start with the ones.', add ? o1 + ' + ' + o2 + ' = ' + (o1 + o2) : o1 >= o2 ? o1 + ' ' + MINUS + ' ' + o2 + ' = ' + (o1 - o2) : (o1 + 10) + ' ' + MINUS + ' ' + o2 + ' = ' + (o1 + 10 - o2), add ? (o1 + o2 > 9 ? 'Regroup 10 ones as 1 ten.' : 'Then add the tens.') : o1 < o2 ? 'Regroup 1 ten as 10 ones.' : 'Then subtract the tens.'), st('Finish the calculation.', fmt(a) + ' ' + op + ' ' + fmt(b) + ' = ' + fmt(s), 'The answer is ' + am(s, u) + '.')];
-        if (a % 10 === 0 && b % 10 === 0) c.steps.splice(1, 1);
+        if (a % 10 === 0 && b % 10 === 0 || a < 10 && b < 10) c.steps.splice(1, 1);
         c.mistake = add ? (a - b) + ' = subtracted, not added.' : (a + b) + ' = added, not subtracted.'; return c;
       }
       if (k === 'whole') {

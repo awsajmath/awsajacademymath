@@ -8,6 +8,7 @@ A named group is a number of the lesson's own sentence: "A garden is (?P<L>\\d+)
 the maker puts new numbers in, so a new problem keeps the lesson's own words (params.q). params.q = 0: the maker's own words.
 params may be a function (match, row) -> dict, or None for no match. mx = the lesson problem's biggest number: it picks the level that is Same.
 """
+import measure_params as mp
 import re
 
 INT = re.compile(r"\d[\d,]*(?:\.\d+)?")
@@ -180,7 +181,7 @@ AREA = [
     (r"G4_Perimeter_of_poly", r"^A regular (?P<n>octagon|pentagon|hexagon) has sides of (?P<s>\d+) cm\. Find the perimeter", "ms_poly", lambda m, r: reg(m, r, nopic=1)),
     (r"G4_Perimeter_of_poly", r"^A regular (?P<n>octagon|pentagon|hexagon) has a perimeter of (?P<P>\d+) cm\. How long is 1 side", "ms_poly", lambda m, r: reg(m, r, ask="side")),
     (r"G3_Perimeter_of_(?:reg|poly)", r"[Rr]egular (?P<n>octagon|pentagon|hexagon|triangle)|The (?P<n2>triangle) is regular", "ms_poly", lambda m, r: reg(m, r) if re.search(r"^(?:\| )?(?:Find the perimeter|This is a regular|A regular \w+ has sides)", r["text"]) and "Find the perimeter" in r["text"] + ("Find the perimeter" if "Circle the perimeter" in r["text"] else "") else None),
-    (r"G3_Perimeter_of_reg", r"octagon.* has 8 equal sides\. Each side is (?P<s>\d+) inches\. (?:Find the perimeter|What is the perimeter)", "ms_poly", lambda m, r: dict(kind="reg", n=8, u="inch", fr="the", nopic=1, mx=5, q="An octagon has 8 equal sides. Each side is {s} inches. Find the perimeter.")),
+    (r"G3_Perimeter_of_reg", r"octagon.* has 8 equal sides\. Each side is (?P<s>\d+) inches\. (?:Find the perimeter|What is the perimeter)", "ms_poly", lambda m, r: dict(_t="ms_poly", kind="reg", n=8, u="inch", fr="the", nopic=1, mx=5, q="An octagon has 8 equal sides. Each side is {s} inches. Find the perimeter.")),
     (r"G[34]_Perimeter_of_poly|G2_What_is_per", r"Find the perimeter of the (?P<k>triangle|pentagon)\.|^The perimeter is \d+ cm\. Find the missing side|^Find the perimeter\. (?:Add all the sides\. )?\| Perimeter = cm|^Sides with the same mark|^Find the perimeter\. \|$", "ms_poly", lambda m, r: poly(m, r)),
     (r"G4_Perimeter_of_poly", r"^A triangle has sides of", "ms_poly", lambda m, r: dict(kind="tri", mx=10, q="Find the perimeter of the triangle.")),
     (r"G4_Perimeter_of_rectangles", r"^Circle True or False\. \| 5 cm by 3 cm: perimeter", "ms_rect", rect("rows", mx=6, q=0)),
@@ -603,7 +604,11 @@ def kind_t(w):
 
 def tclock(ask):
     def go(m, r):
-        k = kind_t(m.group(1) if m.lastindex else re.sub(r"^(?:True|False)\.? ?", "", r["answer"]))
+        w = m.group(1) if m.lastindex else re.sub(r"^(?:True|False)\.? ?", "", r["answer"])
+        k = kind_t(w)
+        f = re.search(r"(half past|quarter past|quarter to|o.clock)", r["text"].split(" | ", 1)[-1])
+        if not k and f and ask == "write":
+            k = kind_t(f.group(1) + " 1")
         return dict(kind=k, ask=ask, q=0) if k else None
     return go
 
@@ -656,14 +661,14 @@ TIME = [
     (r".", r"^Circle the clock that shows ([^.]+)\.", "ms_tclock", tclock("clock")),
     (r"time|clock|past|quarter", r"^Circle the time\. \||^\| What time is it\? \[PIC\] quarter|^Circle past or to\. Write", "ms_tclock", tclock("words")),
     (r"[Tt]ime|clock|past|quarter|hour", r"says: “It is .*Circle True or False|draws half past", "ms_tclock", tclock("tf")),
-    (r"hour|clock|past|quarter|Tell", r"^What time is it\? \| (?!.*:)|^\| (?:It is quarter past what|Write the hour)|^Look at the pattern|^Write the time\. \| (?:It is half past|minutes (?:past|to))", "ms_tclock", tclock("write")),
+    (r"hour|clock|past|quarter|Tell", r"^What time is it\? \| (?!.*:)|^\| (?:It is quarter past what|Write the hour)|^Write the time\. \| (?:It is half past|minutes (?:past|to))", "ms_tclock", tclock("write")),
     (r".", r"^Find the duration|gets to the park at|A lesson starts at.*ends at|^\| Find the minutes from|^\| From \d+:\d+ to", "ms_tdur", tdur("dur")),
     (r".", r"Find the end time|Circle the end time", "ms_tdur", tdur("end")),
     (r".", r"Find the start time", "ms_tdur", tdur("start")),
     (r".", r"Circle the longer time\. \|", "ms_tcmp", dict(q=0)),
     (r".", r"^Compare the durations", "ms_tcmp", dict(ask="sign", q=0)),
     (r"[Dd]ay|time", r"^Today is \w+\. (?:Circle|Find) (yesterday|tomorrow)\. (?!Find)", "ms_day", lambda m, r: dict(ask=m.group(1), q=0)),
-    (r".", r"^Which (day|month) is missing\?|^\| Write the missing (month)", "ms_day", lambda m, r: dict(of=m.group(1) or m.group(2), ask="missing", q=0)),
+    (r".", r"^(?:Which|Circle the missing) (day|month)(?: is missing\?|\.)|^\| Write the missing (month)", "ms_day", lambda m, r: dict(of=m.group(1) or m.group(2), ask="missing", q=0)),
     (r".", r"(?:Circle|Find|Write|Which(?: is)?) the (day|month) (after|before) [A-Z]|(?:What|Which) (day|month) (?:comes|is) (after|before) [A-Z]", "ms_day", lambda m, r: dict(of=m.group(1) or m.group(3), ask=m.group(2) or m.group(4), q=0)),
     (r"Minutes_in", r"^How many minutes in (?:a quarter|half|three)", "ms_part", dict(q=0)),
     (r"Minutes_in", r"^Circle the time for", "ms_part", dict(ask="pick", q=0)),
@@ -748,7 +753,7 @@ MONEY = [
     (r"money", r"How much is left\?|How much more does the bat cost", "ms_mbig", big("diff", words=1)),
     (r"money", r"buys 2 drinks for", "ms_mbig", big("2x+y", words=1)),
     (r"change", r"^A \w+(?: \w+)? costs QR \d+ and \d+ dh\. (?:\w+ pays|You pay) (?:with a )?QR 5(?: note)?\. (?:How much change|Circle the change)", "ms_mbig",
-     lambda m, r: dict(e="w-y", ask="pick" if "Circle" in r["text"] else None, q=re.sub(r"QR \d+ and \d+ dh", "{y}", re.sub(r"QR 5(?: note)?\.", "{x}.", parts(r["text"])[0]).replace("with a {x}", "{x}"), count=1))),
+     lambda m, r: dict(e="w-y", ask="pick" if "Circle" in r["text"] else None, q=re.sub(r"QR \d+ and \d+ dh", "{y}", re.sub(r"QR 5(?: note)?\.", "{x}.", parts(r["text"])[0].replace(" Circle the change.", " How much change?")).replace("with a {x}", "{x}"), count=1))),
     (r"change", r"^Dana pays with a QR 5 note\. She gets", "ms_mbig", dict(e="w-y", q="Dana pays {x}. She gets {y} change. How much does the juice cost?")),
 ]
 
@@ -782,7 +787,7 @@ def plot(m, r):
 
 
 PLOT = [
-    (r"line_plot|Line_plot", r"Count the \w+(?: \w+)? that are|Find how many (?:more )?\w+ are|Count all|difference between the|most Xs|most common length|Find the total (?:juice|flour)|Find their total|above 3\.", "ms_plot", lambda m, r: None if r["part"] in ("p", "warmup") and "above" not in r["text"] else plot(m, r)),
+    (r"line_plot|Line_plot", r"Count the \w+(?: \w+)? that are|Find how many (?:more )?\w+ are|Count all|difference between the|most Xs|^Find the most common length|Find the total (?:juice|flour)|Find their total|above 3\.", "ms_plot", lambda m, r: None if r["part"] in ("p", "warmup") and "above" not in r["text"] else plot(m, r)),
     (r"Record_measurement", r"^Circle the (longest|shortest) object in", "ms_ltab", lambda m, r: dict(ask=m.group(1), u="cm" if "cm" in r["answer"] else None, q=0)),
     (r"Record_measurement", r"^Circle the name with the (longest|shortest)", "ms_ltab", lambda m, r: dict(ask=m.group(1), who=1, q=0)),
     (r"Record_measurement", r"^Count the pencils", "ms_ltab", dict(ask="count", q=0)),
@@ -799,7 +804,7 @@ def conv(m, r):
     if not a:
         return None
     u, v = [("QR" if x == "QR" else key(x)) for x in (a.group(1) or a.group(2), a.group(3) or a.group(4))]
-    if not u or not v or u == v or "month" in (u, v) and "year" not in (u, v):
+    if not u or not v or u == v or not mp.factor(u, v) or "month" in (u, v) and "year" not in (u, v):
         return None
     return dict(pairs=[[u, v]], ask="convert", q=0)
 
@@ -847,7 +852,51 @@ CONV = [
     (r"Units_of_time", r"^Order the times\. Start with the shortest", "ms_ord", lambda m, r: dict(pair=(compared(m, r) or {}).get("pair") or ["h", "min"], first="shortest", q="Order the times. Start with the shortest.", mx=2)),
     (r"Units_of_time", r"^Circle the longest time", "ms_circle", dict(pair=["h", "min"], say="longer", of="time", q="Circle the longer time.", mx=1)),
 ]
-RULES = AREA + UNIT_RULES + SCALE_RULES + THING_RULES + TIME + MONEY + PLOT + CONV
+# ---------------------------------------------------------------- small families, and problems that borrow an older maker's type
+def borrow(text=None):
+    """the older type reads its parameters from the lesson's words (coverage_strands.params_for); text: simpler words for it"""
+    return lambda m, r: dict(_text=text(m, r) if callable(text) else text or r["text"], q=0)
+
+
+MORE = [
+    (r"PK_|K_", r"^(?:\| )?Circle the (big|small|biggest) (?!car)|^Which (?:cup|plate|spoon) is for the (big|small) bear", "ms_size", lambda m, r: dict(small=int("small" in (m.group(1), m.group(2))), q=0)),
+    (r"PK_Compare_size", r"^This bear is small", "ms_size", dict(small=1, q=0)),
+    (r"am_and_pm", r"^Circle the (earli|late)", "ms_ampm", lambda m, r: dict(ask="latest" if m.group(1) == "late" else None, q=0)),
+    (r"am_and_pm", r"^Order the times", "ms_ampm", dict(ask="order", q=0)),
+    (r"am_and_pm|analogue|24_hour", r"^(?:\| )?(?:School ends|Sara eats lunch|Noor goes to bed|You eat lunch|It is dark outside)", "time_ampm", borrow("Noor goes to bed in the evening. Circle a.m. or p.m. | a.m. p.m.")),
+    (r"week|year|day|hour|Hour|Day|month|Year|seconds", r"says: “(?:A year has \d+ months|A day is \d+ hours|There are \d+ minutes in an hour)|^Circle True or False\. 1 day is|^A leap year has", "ms_tfact", dict(ask="tf", q=0)),
+    (r"week|year|day|hour|Hour|Day|month|Year|seconds|am_and_pm", r"^(?:\| )?(?:How many (?:days|months|minutes) (?:are )?in (?:a week|a year|1 hour)|Circle the (?:hours|minutes) in 1 (?:day|hour)|Start on Wednesday)", "ms_tfact", dict(ask="pick", q=0)),
+    (r"Hours_in|month|am_and_pm", r"^Count the months|^\| Write the hours in 1 day", "ms_tfact", dict(q=0)),
+    (r"change", r"costs QR \d+\. (?:\w+ pays|You pay) (?:with a )?QR 10", "ms_change", dict(mx=1, q=0)),
+    (r"change", r"costs \d+ dh\. You pay", "ms_change", dict(dh=1, q=0)),
+    (r"Pounds_tens", r"\d+ notes of QR 1 and", "ms_notes", dict(q=0)),
+    (r"money|change", r"^\| (?:QR \d+|\d+ dh) ([+−]) (?:QR \d+|\d+ dh) =", "ms_sum", lambda m, r: None if "QR" in r["text"] and "dh" in r["text"] else dict(kind="one", u="QR" if "QR" in r["text"] else "dh", op=m.group(1), small=1, ten=int("dh" in r["text"]), q=0)),
+    (r"Subtract_money|Calculate", r"^Subtract in columns\. 85", "ms_sum", dict(kind="one", u="dh", op="−", col=1, mx=85, q=0)),
+    (r"Add_lengths|Subtract_lengths", r"\d+ (?:cm|m) [+−] \d+ (?:cm|mm) = \d.*True False.*True False", "ms_claim", dict(ask="sums", pairs=[["cm", "mm"], ["m", "cm"]], mx=6, q=0)),
+    (r"capacity_and_volume", r"says: “\d+ mL is more than", "ms_claim", dict(ask="one", pairs=[["L", "mL"]], box=1, mx=3, q=0)),
+    (r"centimetres_and_mill|metres", r"^Circle the length that is the same as|^Is 85 mm", "ms_claim", dict(ask="mixed", pairs=[["cm", "mm"]], mx=5, q=0)),
+    (r"Add_and_subtract_mass", r"^Find the total mass\. \| kg g$", "ms_sum", dict(kind="two", pair=["kg", "g"], mx=3, q=0)),
+    (r"Add_and_subtract_mass", r"^Find the (total mass|difference in mass)\. \| (g|kg)$", "ms_sum", lambda m, r: dict(kind="one", u=m.group(2), op="+" if "total" in m.group(1) else "−", round=0 if m.group(2) == "kg" else 50, mx=6, q=0)),
+    (r"Add_and_subtract_cap", r"^Pitcher A has", "ms_sum", dict(kind="one", u="mL", round=50, mx=6, q=0)),
+    (r"Add_and_subtract_mass|Solve_|bar_models", r"^Find how much longer the \w+ is than the", "ms_ltab", dict(ask="diff", q=0)),
+    # older types
+    (r"K_Measure_length_in|G2_Measure_in_centimetres_and|Record_measurement|G2_Measure_in", r"^(?:How long is the \w+(?: \w+)?|Find the length of the \w+)\?? ?\.? ?\| (?:The \w+ is )?(cm|inches)\b(?: long)?\.?$", "rj_ruler",
+     borrow(lambda m, r: "How long is the pencil? | " + m.group(1))),
+    (r"K_Measure_length_in|Subtract_lengths", r"does not start at 0", "rj_ruler", borrow("The pencil does not start at 0. Find its length. | cm")),
+    (r"Record_measurement|Show_measurement", r"^\| (?:Find the length to|How long is the pencil)", "rj_ruler", borrow("How long is the pencil? | inches")),
+    (r"Add_and_subtract_cap", r"^\| Read the pitcher", "rj_jug", borrow("Read the pitcher. | mL")),
+    (r"Measure_mass_in", r"^\| Write the mass", "rj_scale", borrow("Read the mass. | g")),
+    (r"[Mm]oney|pence", r"^Count the money\.? \| (?:riyals|QR)|^How much money\? \| QR and dh$|^Count the coins in dirhams|^Find the total\. 50 dh", "money_count",
+     borrow(lambda m, r: "How much money? | dh" if "50 dh, 25" in r["text"] else "How much money? | QR and dh" if "Count the coins" in r["text"] else r["text"])),
+    (r"decimals", r"^Count the money\. Write the amount\. \| QR$", "money_count", borrow()),
+    (r"PK_Explore_length", r"^Which object is (long|short)", "cmp_length", borrow(lambda m, r: "Circle the %s ribbon." % m.group(1))),
+    (r"PK_Compare_height", r"^(?:Find|Circle) the (taller|shorter) (?:animal|one)", "cmp_height", borrow(lambda m, r: "Circle the %s tower." % m.group(1))),
+    (r"lengths_and_heights", r"^Circle the taller one|^\| Circle the taller one", "cmp_height", borrow("Circle the taller tower. | A B")),
+    (r"Explore_capacity", r"^Which pitcher holds more", "cmp_capacity", borrow("Which bottle holds more?")),
+    (r"volume_and_capacity", r"^Circle the one with the greater capacity", "cmp_capacity", borrow("Circle the one that holds more. | A B")),
+    (r"in_centimetres", r"^\| Circle the longer pencil", "cmp_length", borrow("Circle the longer pencil.")),
+]
+RULES = AREA + UNIT_RULES + SCALE_RULES + THING_RULES + TIME + MONEY + PLOT + CONV + MORE
 _C = [(re.compile(a), re.compile(b), t, p) for a, b, t, p in RULES]
 
 
@@ -866,12 +915,37 @@ def match(r):
         t = P.pop("_t", t)
         if "q" not in P:
             P["q"] = own_words(m, r["text"])
+        if "_text" in P:
+            return t, {"_text": P["_text"], "grade": r["grade"]}
         P = {k: v for k, v in P.items() if v not in (None, "", 0) or k in ("mx",)}
+        if "q" in P:
+            P["q"] = P["q"].strip("| ").strip()
+        P.update(own_size(t, P, r["text"]))
         if "mx" in P:
             P["mx"] = int(P["mx"]) if P["mx"] == int(P["mx"]) else round(P["mx"], 2)
         P["grade"] = r["grade"]
         return t, P
     return None
+
+
+def own_size(t, P, text):
+    """measure.js ladders: the step of the lesson's own amount, so that Same stays its size (a warm-up fact: the smallest)"""
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", text)]
+    if t == "measure_convert":
+        a, b = P["pairs"][0]
+        w = re.search(r"([\d,]+) \w+ = [a-zA-Z]+$|QR ([\d,]+) = dh$", text) or re.search(r"(\d+) (?:day|week|minute|year)", text)
+        n = int((w.group(1) or w.groups()[-1]).replace(",", "")) if w else 1
+        s = mp.conv_class(n if mp.FACT.get((a, b)) or not n % mp.factor(a, b) == 0 else n // mp.factor(a, b))
+        return dict(s=s, tier=s)
+    if t == "measure_join":
+        m = re.search(r"(\d+) (?:[a-zA-Z]+ )?(?:and )?\d+", text)
+        a = int(m.group(1)) if m else 1
+        return dict(s=3, tier=2) if a >= 10 else dict(s=1, tier=1) if a >= 4 else dict(s=0, tier=0)
+    if t == "measure_split":
+        a = max(ns) // mp.factor(*P["pair"])
+        s = 2 if a >= 10 else 1 if a >= 4 else 0
+        return dict(s=s, af="box", tier=3 * s + 1)
+    return {}
 
 
 def own_words(m, text):
@@ -899,8 +973,15 @@ def warm(r, cs, rules, classify, pic=()):
     """(type, text) of the number strands for one warm-up row, or None; rules: the rule files loaded once"""
     if r["part"] not in ("p", "warmup", "prereq") or re.search(r"QR|dh\b|minutes|o.clock|days|11\?|yes or no", r["text"]):
         return None
-    t = classify(r["text"], r["grade"], r["pic"])
+    t = classify(r["text"], r["grade"], r.get("answer", ""))
     for name, ny, ru in () if t else rules:
         if name != "measurement" and not t:
             t = cs.classify(r["text"], r["grade"], ny, ru, r["answer"] or "")
     return t if t in WARM else None
+
+
+def finish(t, P, r, cs):
+    """the parameters of a borrowed type (match gave "_text"), as the older strands' rules make them"""
+    if "_text" not in P:
+        return P
+    return cs.params_for(t, P["_text"], r["grade"], r.get("answer", ""), r.get("pic", ()))
