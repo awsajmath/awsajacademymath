@@ -1,3 +1,11 @@
+# Drive export
+
+**Updated 30 Dec 2026.** The block folder names now come from the real school Drive, and every PDF on the site has a place: 6,368 files, 400 MB, 1,090 lessons.
+Papers that the site makes only when somebody prints (slides, homework, Advanced Practice, keys, group packets) are made by
+`lessons/_kit/drive_papers.js` and `drive_split.py`. The steps are at the top of each file. The report of 4 Dec is below.
+
+---
+
 # Drive export: report (4 Dec)
 
 Branch `drive-export`. Run on main at `0aa726716` ("Commas in joined boxes must be big"). Nothing was uploaded to Drive and no existing file was changed.

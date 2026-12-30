@@ -10,7 +10,13 @@ Drive root: Awsaj Elementary Curriclum Hub > Math Curriculum PK-5 > White Rose M
   Training/Assessments 2026-27/Strand placement/<NN Strand>/      strand placement assessments and keys
   Training/Assessments 2026-27/Diagnostic/                        diagnostic checks and keys
   Intervention pathway/<NN Strand>/<NN Grade rung>/               the rung's step list (CSV, made here)
-  Weekly quizzes/<NN Grade>/<NN Unit>/<Week WNN>/                 weekly quizzes and keys (when on main)
+  Weekly quizzes/<NN Grade>/<Pacing>/                             grade-level weekly quizzes and keys
+  Intervention pathway/<NN Strand>/<NN Grade rung>/Weekly quizzes/  the pathway's review-day quizzes and keys
+  Family pages/, Challenge problems/, Printable materials/        the site's other papers
+  Training/Assessments 2026-27/Skills trackers/                   skills trackers
+
+Papers the site only makes when somebody prints (Lesson slides, Homework, Advanced Practice, answer keys, Group
+packets) are made by lessons/_kit/drive_papers.js and drive_split.py; --papers DIR files them with the lesson.
 
 Sources: lessons/*/index.html (window.LESSON: title, grade, "WRM Year N · Season Block K · Step S"),
 lessons/tests/index.json and lessons/tests/*/, lessons/intervention/pathways.json, and the block map
@@ -18,7 +24,7 @@ lessons/_kit/drive_blocks.json.
 
 Usage (from the repo root):
   python3 lessons/_kit/drive_export.py --manifest handoff/drive-export/drive_manifest.csv
-  python3 lessons/_kit/drive_export.py --stage /some/dir/outside/the/repo
+  python3 lessons/_kit/drive_export.py --papers /tmp/papers --stage /some/dir/outside/the/repo
   python3 lessons/_kit/drive_export.py --check
 """
 import argparse
@@ -45,27 +51,35 @@ LESSONS_TOP = 'Lessons'
 ASSESS_TOP = 'Training/Assessments 2026-27'
 PATHWAY_TOP = 'Intervention pathway'
 QUIZ_TOP = 'Weekly quizzes'
+FAMILY_TOP = 'Family pages'
+CHALLENGE_TOP = 'Challenge problems'
+MATERIALS_TOP = 'Printable materials'
 
-# Lesson PDFs: file in the lesson folder -> (label in the Drive name, kind). Order = order in the folder.
-# Warm-up, homework and exit-ticket PDFs are not built yet (warmup-audit is JSON only on 4 Dec); the names
-# below are the expected ones, so they are picked up as soon as they land on main.
+# Lesson PDFs: file -> (label in the Drive name, as on the site's own buttons, and kind). Order = order in the folder.
+# These are kept in the lesson's folder on the site; PAPER_FILES come from --papers DIR/<slug>/.
 LESSON_FILES = [
-    ('warmup.pdf', 'Warm-up', 'lesson-warmup'),
-    ('warmup-key.pdf', 'Warm-up key', 'lesson-warmup-key'),
-    ('sheet.pdf', 'Practice sheet', 'lesson-sheet'),
-    ('sheet-key.pdf', 'Practice sheet key', 'lesson-sheet-key'),
-    ('extra.pdf', 'Extra practice', 'lesson-extra'),
-    ('extra-key.pdf', 'Extra practice key', 'lesson-extra-key'),
-    ('exit.pdf', 'Exit ticket', 'lesson-exit'),
-    ('exit-key.pdf', 'Exit ticket key', 'lesson-exit-key'),
+    ('sheet.pdf', 'Lesson PDF', 'lesson-sheet'),
+    ('extra.pdf', 'Extra Practice', 'lesson-extra'),
+    ('cards.pdf', 'No writing access cards', 'lesson-cards'),
+    ('answers.pdf', 'Answers', 'lesson-answers'),
+]
+PAPER_FILES = [
+    ('slides.pdf', 'Lesson slides', 'lesson-slides'),
+    ('sheet-key.pdf', 'Lesson PDF key', 'lesson-sheet-key'),
+    ('extra-key.pdf', 'Extra Practice key', 'lesson-extra-key'),
+    ('advanced.pdf', 'Advanced Practice', 'lesson-advanced'),
+    ('advanced-key.pdf', 'Advanced Practice key', 'lesson-advanced-key'),
     ('homework.pdf', 'Homework', 'lesson-homework'),
     ('homework-key.pdf', 'Homework key', 'lesson-homework-key'),
-    ('cards.pdf', 'No writing access cards', 'lesson-cards'),
+    ('g2-students.pdf', '2 groups, student packet', 'lesson-groups'),
+    ('g2-teacher.pdf', '2 groups, teacher set', 'lesson-groups'),
+    ('g3-students.pdf', '3 groups, student packet', 'lesson-groups'),
+    ('g3-teacher.pdf', '3 groups, teacher set', 'lesson-groups'),
 ]
 KNOWN_LESSON_PDFS = {f for f, _, _ in LESSON_FILES}
 
 WRM_RE = re.compile(r'^WRM (Reception|Year \d) · (Autumn|Spring|Summer) Block (\d+) · Step (\d+)')
-CUSTOM_RE = re.compile(r'^Custom (CCSS|end-of-year) lesson')
+CUSTOM_RE = re.compile(r"^Custom (CCSS lesson|end-of-year lesson|lesson\b)")
 REVIEW_RE = re.compile(r'^Review lesson \(Preskills\) · ([^·]+)')
 
 # Characters Google Drive (and the Windows / Mac sync clients) handle badly in names.
@@ -125,7 +139,8 @@ def read_lesson(index_html):
 
 
 class Export:
-    def __init__(self, root=DEFAULT_ROOT, blocks=None):
+    def __init__(self, root=DEFAULT_ROOT, blocks=None, papers=None):
+        self.papers = os.path.abspath(papers) if papers else None
         self.root = os.path.abspath(root)
         self.blocks = blocks if blocks is not None else load_blocks()
         self.rows = []              # manifest rows (dicts with COLUMNS + internal keys)
@@ -195,6 +210,12 @@ class Export:
                     rec['how'] = 'custom'
                     rec['nn'] = int(n.group(1)) if n else None
                     rec['mapped'] = True
+                elif L.get('review') and re.search(r'mixed-review-(\d+)$', slug):
+                    rec['block'] = 'Mixed review'
+                    rec['block_folder'] = self.blocks['review_folder']['folder']
+                    rec['how'] = 'mixed review'
+                    rec['nn'] = int(slug.rsplit('-', 1)[1])
+                    rec['mapped'] = True
                 elif r:
                     rec['block'] = 'Review: ' + r.group(1).strip()
                     rec['how'] = 'review'
@@ -226,7 +247,7 @@ class Export:
                 lf = title
             else:
                 parent = '%s/%s/%s' % (LESSONS_TOP, rec['year'], rec['block_folder'])
-                lf = '%02d %s' % (rec['nn'], title)
+                lf = '%02d %s' % (rec['nn'], title) if rec['how'] != 'mixed review' else '%02d Mixed review' % rec['nn']
                 if rec['year'] != gy.get(rec['grade']):
                     lf += ' (%s)' % GRADE_NAME.get(rec['grade'], rec['grade'])
             rec['lesson_folder'] = lf
@@ -259,6 +280,11 @@ class Export:
             for fname, label, kind in LESSON_FILES:
                 if self.exists('%s/%s' % (d, fname)):
                     self.add('%s/%s' % (d, fname), folder, '%s - %s.pdf' % (rec['lesson_folder'], label), kind,
+                             rec['grade'], rec['year'], rec['block'], rec['step'])
+            for fname, label, kind in PAPER_FILES if self.papers else []:
+                p = os.path.join(self.papers, rec['slug'], fname)
+                if os.path.isfile(p):
+                    self.add(p, folder, '%s - %s.pdf' % (rec['lesson_folder'], label), kind,
                              rec['grade'], rec['year'], rec['block'], rec['step'])
             for fname in sorted(os.listdir(os.path.join(self.root, d))):
                 if fname.endswith('.pdf') and fname not in KNOWN_LESSON_PDFS:
@@ -322,16 +348,16 @@ class Export:
         for r in idx.get('rung_tests', {}).get('rungs', []):
             g = r['grade']
             rdir = r['items'].split('/')[0]
-            strand = safe_name(r['strand_name'])
+            strand = safe_name(r.get('part') or r['strand_name'])      # Fractions and Decimals are 2 rungs of one strand in G4 and G5
             folder = '%s/%s/Rung assessments' % (ASSESS_TOP, GRADE_FOLDER[g])
-            for when in ('pre', 'post'):
+            for when in ('pre', 'post', 'postb'):
                 for suffix, kind in (('', 'rung-assessment'), ('-key', 'rung-assessment-key')):
                     src = 'lessons/tests/%s/rung-%s%s.pdf' % (rdir, when, suffix)
                     claimed.add(src)
                     if not self.exists(src):
                         self.issues['missing PDF'].append(src + ' (rung listed in lessons/tests/index.json)')
                         continue
-                    name = '%s %s rung - %s-assessment%s.pdf' % (g, strand, when.capitalize(), ' key' if suffix else '')
+                    name = '%s %s rung - %s-assessment%s.pdf' % (g, strand, {'pre': 'Pre', 'post': 'Post', 'postb': 'Post'}[when], (' Form B' if when == 'postb' else '') + (' key' if suffix else ''))
                     self.add(src, folder, name, kind, g, gy[g], r['strand'], '')
 
         # strand placement assessments (PK4 to Grade 5, Forms A and B)
@@ -366,8 +392,8 @@ class Export:
                 else:
                     self.issues['missing PDF'].append(src)
 
-        # weekly quizzes (weekly-quiz-pilot branch: lessons/tests/quiz-<strand>-<unit or rung-grade>/<pacing>-wNN[-key].pdf)
         self.build_quizzes(claimed)
+        self.build_domain_papers(claimed)
 
         # anything else under lessons/tests that is a PDF and was not claimed
         for dp, dns, fns in os.walk(tdir):
@@ -383,45 +409,117 @@ class Export:
                 else:
                     self.issues['unfiled assessment PDF'].append(src)
 
+    def rung_folder(self, sid, g):
+        for i, st in enumerate((self.pathways() or {}).get('strands', []), 1):
+            if st['id'] == sid:
+                for j, rung in enumerate(st['rungs'], 1):
+                    if rung['grade'] == g:
+                        return '%s/%02d %s/%02d %s rung' % (PATHWAY_TOP, i, safe_name(st['name']), j, GRADE_NAME.get(g, g))
+        return None
+
     def build_quizzes(self, claimed):
-        tdir = os.path.join(self.root, 'lessons', 'tests')
-        if not os.path.isdir(tdir):
+        gy, names = self.blocks['grade_to_year'], dict(self.strand_list())
+        p = os.path.join(self.root, 'lessons', 'tests', 'weekly-quizzes.json')
+        if not os.path.isfile(p):
             return
-        gy = self.blocks['grade_to_year']
-        names = dict(self.strand_list())
-        abbr = {'cpv': 'counting-place-value', 'as': 'addition-subtraction', 'mdo': 'multiplication-division-operations',
-                'fdp': 'fractions-decimals-percentages', 'geo': 'geometry', 'meas': 'measurement', 'sd': 'statistics-data'}
-        for d in sorted(os.listdir(tdir)):
-            m = re.match(r'quiz-([a-z]+)-(.+)$', d)
-            if not m or not os.path.isdir(os.path.join(tdir, d)):
-                continue
-            sid = abbr.get(m.group(1), m.group(1))
-            rest = m.group(2)
-            rm = re.match(r'rung-(pk|k|g[1-5])$', rest)
-            if rm:
-                g = rm.group(1).upper()
-                unit_folder = 'Intervention rung - %s' % safe_name(names.get(sid, sid))
-                label = '%s %s rung' % (g, safe_name(names.get(sid, sid)))
-            elif rest in self.unit_folder:
-                g, i, uname = self.unit_folder[rest]
-                unit_folder = '%02d %s' % (i, uname)
-                label = '%s %s' % (g, uname)
+        with open(p, encoding='utf-8') as f:
+            quizzes = json.load(f)['quizzes']
+        for q in quizzes:
+            g, wk = q['grade'], 'W%02d' % q['week']
+            if q['kind'] == 'grade':
+                pac = q['pacing'].capitalize()
+                folder, label = '%s/%s/%s' % (QUIZ_TOP, GRADE_FOLDER[g], pac), '%s %s' % (g, pac)
             else:
-                if any(f.endswith('.pdf') for f in os.listdir(os.path.join(tdir, d))):
-                    self.issues['unfiled assessment PDF'].append('lessons/tests/%s/ (quiz folder with no matching unit)' % d)
-                continue
-            for fn in sorted(os.listdir(os.path.join(tdir, d))):
-                qm = re.match(r'(standard|priority|essential|rung)-w(\d+)(-key)?\.pdf$', fn)
-                if not qm:
+                rf = self.rung_folder(q['strand'], g)
+                if not rf:
+                    self.issues['unfiled assessment PDF'].append(q['files']['paper'] + ' (no rung for this quiz)')
                     continue
-                src = 'lessons/tests/%s/%s' % (d, fn)
+                folder, label = rf + '/Weekly quizzes', '%s %s rung' % (g, safe_name(names[q['strand']]))
+            for key, suffix, kind in (('paper', '', 'weekly-quiz'), ('key', ' key', 'weekly-quiz-key')):
+                src = q['files'].get(key)
                 claimed.add(src)
-                wk = 'W%02d' % int(qm.group(2))
-                pac = '' if qm.group(1) == 'rung' else ' %s' % qm.group(1).capitalize()
-                key = ' key' if qm.group(3) else ''
-                folder = '%s/%s/%s/Week %s' % (QUIZ_TOP, GRADE_FOLDER[g], unit_folder, wk)
-                self.add(src, folder, '%s -%s %s quiz%s.pdf' % (label, pac, wk, key),
-                         'weekly-quiz-key' if key else 'weekly-quiz', g, gy[g], rest, wk)
+                if not src or not self.exists(src):
+                    self.issues['missing PDF'].append('%s (weekly-quizzes.json)' % src)
+                    continue
+                self.add(src, folder, '%s - %s quiz%s.pdf' % (label, wk, suffix), kind, g, gy[g], q.get('strand') or '', wk)
+
+    def build_domain_papers(self, claimed):
+        """Explain your thinking and Minimal help papers (each grade's domains), and the skills trackers."""
+        gy, dom = self.blocks['grade_to_year'], {'cc': 'Counting and Cardinality', 'oa': 'Operations and Algebraic Thinking',
+            'nbt': 'Number and Operations in Base Ten', 'nf': 'Fractions', 'md': 'Measurement and Data', 'g': 'Geometry'}
+        tdir = os.path.join(self.root, 'lessons', 'tests')
+        for d in sorted(os.listdir(tdir)):
+            m = re.match(r'domain-(pk|k|g[1-5])-([a-z]+)$', d)
+            for fn in sorted(os.listdir(os.path.join(tdir, d))) if m or d in ('minimal', 'skills-tracker') else []:
+                src = 'lessons/tests/%s/%s' % (d, fn)
+                e = m and re.match(r'explain-(pre|post)(-key)?\.pdf$', fn)
+                n = d == 'minimal' and re.match(r'(pk|k|g[1-5])-([a-z]+)-([ab])(-key)?\.pdf$', fn)
+                t = d == 'skills-tracker' and re.match(r'(ccss|ee)-(.+)\.pdf$', fn)
+                if e:
+                    g = m.group(1).upper()
+                    self.add(src, '%s/%s/Explain your thinking' % (ASSESS_TOP, GRADE_FOLDER[g]), '%s %s - Explain your thinking %s-assessment%s.pdf' % (
+                        g, dom[m.group(2)], e.group(1), ' key' if e.group(2) else ''), 'explain-assessment', g, gy[g], m.group(2).upper())
+                elif n:
+                    g = n.group(1).upper()
+                    self.add(src, '%s/%s/Minimal help' % (ASSESS_TOP, GRADE_FOLDER[g]), '%s %s - Minimal help Version %s%s.pdf' % (
+                        g, dom[n.group(2)], n.group(3).upper(), ' key' if n.group(4) else ''), 'minimal-help-assessment', g, gy[g], n.group(2).upper())
+                elif t:
+                    part = 'All skills' if t.group(2) == 'tracker' else safe_name(dict(self.strand_list())[t.group(2)])
+                    self.add(src, ASSESS_TOP + '/Skills trackers', '%s skills tracker - %s.pdf' % ({'ccss': 'CCSS', 'ee': 'Essential Elements'}[t.group(1)], part), 'skills-tracker')
+                else:
+                    continue
+                claimed.add(src)
+
+    # ---------- the site's other papers
+    def build_other(self):
+        gy = self.blocks['grade_to_year']
+
+        def index(rel):
+            p = os.path.join(self.root, 'lessons', rel, 'index.json')
+            if not os.path.isfile(p):
+                return {}
+            with open(p, encoding='utf-8') as f:
+                return json.load(f)
+        strands = {sid: '%02d %s' % (i, safe_name(n)) for i, (sid, n) in enumerate(self.strand_list(), 1)}
+        done = set()
+        for key, v in index('family').items():
+            src, title = 'lessons/family/' + v[0], safe_name(v[1])
+            if src in done:
+                continue
+            done.add(src)
+            if not self.exists(src):
+                self.issues['missing PDF'].append(src)
+                continue
+            head = key.replace('/', '.').split('.')[0]
+            if head in GRADES:
+                self.add(src, '%s/%s' % (FAMILY_TOP, GRADE_FOLDER[head]), '%s %s - Family page (%s).pdf' % (head, title, key), 'family-page', head, gy[head])
+            else:
+                g = key.split('/')[1]
+                self.add(src, '%s/Intervention pathway/%s' % (FAMILY_TOP, strands[head]), '%02d %s %s - Family page.pdf' % (GRADES.index(g), g, title), 'family-page', g, gy[g])
+        for key, v in index('challenge').items():
+            head, name = key.split('.')[0], v[0].split('/')[-1]
+            for suffix in ('', '-key'):
+                src = 'lessons/challenge/%s%s.pdf' % (v[0], suffix)
+                if src in done:
+                    continue
+                done.add(src)
+                if not self.exists(src):
+                    self.issues['missing PDF'].append(src)
+                    continue
+                self.add(src, '%s/%s' % (CHALLENGE_TOP, GRADE_FOLDER[head]), '%s %s - Challenge problem%s.pdf' % (
+                    head, safe_name(name.replace('-', ' ')).capitalize(), ' key' if suffix else ''), 'challenge', head, gy[head])
+        for rel in ('lessons/materials/print', 'lessons/cards'):
+            d = os.path.join(self.root, rel)
+            for fn in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+                if fn.endswith('.pdf'):
+                    self.add(rel + '/' + fn, MATERIALS_TOP + ('/No writing cards' if rel.endswith('cards') else ''),
+                             safe_name(fn[:-4].replace('_', ' ')).capitalize() + '.pdf', 'material')
+        for rel in ('lessons/family', 'lessons/challenge'):
+            for dp, _, fns in os.walk(os.path.join(self.root, rel)):
+                for fn in fns:
+                    src = self.rel(os.path.join(dp, fn))
+                    if fn.endswith('.pdf') and src not in done:
+                        self.issues['unfiled other PDF'].append(src)
 
     # ---------- intervention pathway
     def pathways(self):
@@ -481,6 +579,7 @@ class Export:
         self.build_lessons()
         self.build_assessments()
         self.build_pathway()
+        self.build_other()
         # duplicate Drive paths
         seen = Counter((r['Drive folder path'], r['Drive file name']) for r in self.rows)
         for (fo, fn), n in seen.items():
@@ -542,7 +641,7 @@ class Export:
         out.append('Files %d, %.1f MB, folders %d; lessons %d, mapped %d' % (
             s['files'], s['bytes'] / 1e6, s['folders'], s['lessons'], s['lessons_mapped']))
         for k in ['no WRM footer', 'unmapped block', 'missing PDF', 'duplicate Drive name', 'duplicate lesson folder',
-                  'unsafe Drive name', 'off-grade', 'shared WRM step', 'unrecognized lesson PDF', 'unfiled assessment PDF']:
+                  'unsafe Drive name', 'off-grade', 'shared WRM step', 'unrecognized lesson PDF', 'unfiled assessment PDF', 'unfiled other PDF']:
             v = self.issues.get(k, [])
             out.append('%s: %d' % (k, len(v)))
             for x in v:
@@ -558,11 +657,12 @@ def main(argv=None):
     ap.add_argument('--root', default=DEFAULT_ROOT, help='repo root (default: this checkout)')
     ap.add_argument('--blocks', default=BLOCKS_FILE, help='block map JSON')
     ap.add_argument('--manifest', help='write the manifest CSV here')
+    ap.add_argument('--papers', help='folder of the papers made by drive_papers.js and drive_split.py (<slug>/homework.pdf ...)')
     ap.add_argument('--stage', help='copy the files into the Drive folder tree under this folder (outside the repo)')
     ap.add_argument('--check', action='store_true', help='report missing footers, missing PDFs, duplicates and unmapped blocks')
     ap.add_argument('--json', action='store_true', help='print the summary as JSON')
     a = ap.parse_args(argv)
-    ex = Export(a.root, load_blocks(a.blocks)).build()
+    ex = Export(a.root, load_blocks(a.blocks), a.papers).build()
     if a.manifest:
         ex.write_manifest(a.manifest)
         print('manifest: %s (%d rows)' % (a.manifest, len(ex.rows)))
