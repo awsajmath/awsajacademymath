@@ -82,6 +82,7 @@ const num = v => typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, 
 function loaded(k, s, c) {      // on a problem's own Show me plan its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
   if (k === 'pvchart') { const d = digitsOf(c.digits != null ? c.digits : c.n != null ? c.n : c.value); return !!d && Object.keys(d).every(p => (s.n[p] || 0) === d[p]) && (c.show !== 'hidden' || s.show === 'hidden'); }
   if (k === 'tenframe') { const t = s.f.filter(Boolean).length, want = Math.min(100, (num(c.count != null ? c.count : c.n) || 0) + (num(c.count2) || 0)); return t === want || (c.count2 != null && num(c.count) <= 10 && t === num(c.count) + Math.min(10, num(c.count2))); }
+  if (k === 'fractionbar' && s.m) s = s.m[0];      // several bars now: the first is the problem's
   if (k === 'fractionbar') return s.d === Math.min(100, Math.round(num(c.den)) || 4) && s.on.split('').filter(x => x === '1').length === (c.shaded === '?' ? 0 : Math.round(num(c.shaded)) || 0);
   if ((k === 'partwhole' || k === 'factfamily') && !c.parts) return s.parts.length >= 2 && (k !== 'factfamily' || s.facts >= 4);
   if (k === 'partwhole' || k === 'factfamily') return JSON.stringify(s.whole) === JSON.stringify(c.whole != null ? c.whole : 10) && JSON.stringify(s.parts) === JSON.stringify((c.parts || []).slice(0, 4)) && (k !== 'factfamily' || s.facts >= 4);

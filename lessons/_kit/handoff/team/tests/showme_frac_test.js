@@ -160,7 +160,7 @@ const S = [
   {"l": "g2-understand-the-whole", "s": 18, "p": 1, "key": "youdo-1", "c": {"k": "partition", "shape": "rectangle", "parts": 3, "shade": 1}, "kind": "make-whole", "eq": "1/3 + 2/3 = 1", "a": "Shade 2 more. 1 third and 2 thirds make 1 whole."},
   {"l": "g1-recognise-three-quarters", "s": 7, "p": null, "key": "ido-0", "c": {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 3}, "kind": "name", "eq": "Shaded = 3/4", "a": "4 equal parts. 3 parts are shaded: three fourths."},
   {"l": "g1-equal-and-unequal-parts", "s": 12, "p": null, "key": "wedo-2", "c": {"k": "partition", "shape": "rectangle", "parts": 3}, "kind": "parts", "eq": "Equal parts = 3", "a": "3 equal parts."},
-  {"l": "g2-understand-the-whole", "s": 21, "p": null, "key": "youdo-4", "c": {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 4}, "kind": "to-improper", "eq": "1 = 4/4", "a": "4 fourths; 3 thirds"},
+  {"l": "g2-understand-the-whole", "s": 21, "p": null, "key": "youdo-4", "c": {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 4}, "kind": "to-improper", "eq": "1 whole = 4 fourths", "a": "4 fourths; 3 thirds"},
   {"l": "g3-understand-the-numerators-of-non-unit-fractions", "s": 9, "p": null, "key": "ido-2", "c": {"k": "partition", "shape": "rectangle", "parts": 6, "shade": 4}, "kind": "unit", "eq": "Non-unit fractions:4/6 , 5/8", "a": "4/6 and 5/8"},
   {"l": "g4-equivalent-fractions-decimals-and-percentages", "s": 20, "p": null, "key": "youdo-7", "c": {"k": "percentgrid", "shaded": 25}, "kind": "claim", "eq": "1/4<0.4", "a": "No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5 ."},
   {"l": "g4-percentages-as-fractions", "s": 16, "p": 1, "key": "youdo-3", "c": {"k": "percentgrid", "shaded": 50}, "kind": "compare", "eq": "50%>5/10025%<50/100", "a": "50% > 5/100 . 25% < 50/100 . 40/100 = 40%."},
@@ -227,7 +227,8 @@ const { report } = require('./still_there.js'), GONE = [], PART = (([i, n]) => (
       const t = `${x.c.k} ${x.kind} ${l} ${x.key}:`; n++;
       const r = await p.evaluate(async x => {
         const sl = ms => new Promise(r => setTimeout(r, ms)); AwsajTK.live().forEach(c => { const q = c.win && c.win.querySelector('.close,.pclose,.apx,[aria-label="Close"]'); if (q) q.click(); }); await sl(60);
-        AwsajPlayer.nav.go(x.s, x.p != null ? x.p : -1); await sl(300); const cp = AwsajPlayer.currentProblem(); if (!cp || cp.key !== x.key) await sl(500);
+        const TC = typeof AwsajNav.toc === 'function' ? AwsajNav.toc() : AwsajNav.toc, at = TC.flatMap(t => t.items).find(i => i.key === x.key) || { slide: x.s, pick: x.p };      // where the problem is today, slides move
+        AwsajPlayer.nav.go(at.slide, at.pick != null ? at.pick : -1); await sl(300); const cp = AwsajPlayer.currentProblem(); if (!cp || cp.key !== x.key) await sl(500);
         const row = document.querySelector('.gbest-top[data-best]'), flatc = c => JSON.stringify(Object.entries(c).filter(([k]) => k !== 'k').map(String).sort()), here = !!row && AwsajPlayer.bestParse(row).list.some(c => c.k === x.c.k && [c, AwsajPlayer.toolSwap(Object.assign({}, c))].some(d => flatc(d) === flatc(x.c)));   // is this set-up still offered on this problem?
         localStorage.setItem('awsajPlayer:tk:mode', '"show"'); AwsajAplus.openTool(AwsajPlayer.toolSwap(Object.assign({}, x.c))); await sl(600);
         const c = AwsajTK.live().filter(c => c.root.isConnected).pop(); if (!c) return { none: 'no tool', here }; if (!c.dplan) return { none: 'no Show me', here };
