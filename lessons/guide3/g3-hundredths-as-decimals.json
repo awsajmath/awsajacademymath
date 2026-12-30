@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "In this problem we write 0.4 as hundredths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "40",
     "mistake": "Writes 4."

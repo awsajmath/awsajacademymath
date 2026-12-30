@@ -462,7 +462,7 @@
    "Start with the arrow up.",
    "Do a half turn. It points down.",
    "Do 1 more half turn. It points up.",
-   "So 2 half turns end where they started. Now find another way."
+   "So 2 half turns end where they started. There are other ways too."
   ],
   "why": "2 half turns make a full turn.",
   "say": [

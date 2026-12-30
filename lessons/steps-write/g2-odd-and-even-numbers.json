@@ -352,7 +352,7 @@
    "Pick 16.",
    "16 is more than 13 and less than 21.",
    "16 makes 2 equal parts: 8 and 8.",
-   "So I could be 16. 16 = 8 + 8. Now find another way."
+   "So I could be 16. 16 = 8 + 8. There are other ways too."
   ],
   "why": "Every even number is a double.",
   "say": [
@@ -481,7 +481,7 @@
    "Draw 5 pairs. That is 10 dots.",
    "Draw 1 more dot with no partner.",
    "10 + 1 = 11.",
-   "So 11 is odd: 5 pairs and 1 left over. Now find another way."
+   "So 11 is odd: 5 pairs and 1 left over. There are other ways too."
   ],
   "why": "An odd number always has 1 left over.",
   "say": [

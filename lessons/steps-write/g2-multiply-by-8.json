@@ -366,7 +366,7 @@
    "Pick 3 bags.",
    "Count in 8s: 8, 16, 24.",
    "24 is less than 40.",
-   "So 3 bags have 24 dates. Now find another way."
+   "So 3 bags have 24 dates. There are other ways too."
   ],
   "why": "Each new bag adds 8 dates.",
   "say": [
@@ -416,16 +416,16 @@
   "steps": [
    "Pick a 4s fact: 6 × 4 = 24.",
    "Double 24 is 48.",
-   "So 6 × 8 = 48. Now find another way."
+   "So 6 × 8 = 48. There are other ways too."
   ],
   "why": "8 is double 4, so the answer doubles.",
   "say": [
    "Start with a 4s",
    "fact you know.",
    "6 × 4",
-   "= 24 6 × 8 = 48"
+   "= 24", "6 × 8 = 48"
   ],
   "answer": "6 × 4 = 24 6 × 8 = 48 · 2 × 4 = 8 2 × 8 = 16. The last answer is double the first answer.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = ?"]}]], "write": [{"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = ?"]}, {"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = 48"]}, {"k": "eq", "rows": ["6 × 4 = 24 6 × 8 = 48", "2 × 4 = 8 2 × 8 = 16"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = ?"]}]], "write": [{"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = ?"]}, {"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = 48"]}, {"k": "eq", "rows": ["6 × 4 = 24", "6 × 8 = 48", "2 × 4 = 8", "2 × 8 = 16"]}]}
  }
 }

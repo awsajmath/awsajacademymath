@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we circle all the factors of 8.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1, 2, 4 and 8",
     "mistake": "Circles only 2 and 4."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we find all the factor pairs of 15.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 and 15, 3 and 5",
     "mistake": "Writes 2 in a box."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem 36 children stand in equal rows.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 3 of: 1 row of 36, 2 rows of 18, 3 rows of 12, 4 rows of 9, 6 rows of",
     "mistake": "Writes 5 rows of 7."

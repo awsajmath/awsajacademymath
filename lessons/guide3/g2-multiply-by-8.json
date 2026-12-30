@@ -168,7 +168,7 @@
    "say": "Start with a 4s fact you know.",
    "ask": "What is double your first answer?",
    "look_for": {
-    "right": "6 × 4 = 24 6 × 8 = 48 · 2 × 4 = 8 2 × 8 = 16. The last answer is double the first answer.",
+    "right": "6 × 4 = 24, 6 × 8 = 48 · 2 × 4 = 8, 2 × 8 = 16. The last answer is double the first answer.",
     "mistake": "Doubles both numbers: 12 × 8."
    }
   },
@@ -177,7 +177,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "Is 6 × 8 = 42 true?",
    "look_for": {
-    "right": "1: 16 · 2: 24 · 3: 16. 32. · 4: True. True. False (6 × 8 = 48). · 5: 6 × 4 = 24 6 × 8 = 48 · 2 × 4 = 8 2 × 8 = 16. The last answer is double the first answer.",
+    "right": "1: 16 · 2: 24 · 3: 16. 32. · 4: True. True. False (6 × 8 = 48). · 5: 6 × 4 = 24, 6 × 8 = 48 · 2 × 4 = 8, 2 × 8 = 16. The last answer is double the first answer.",
     "mistake": "Circles True for 6 × 8 = 42: mixes it up with 6 × 7 = 42."
    }
   },

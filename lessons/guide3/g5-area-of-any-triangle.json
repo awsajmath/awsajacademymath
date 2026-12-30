@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the height when the area is 24 and the base is 12?",
+   "ask": "How big is the rectangle around a triangle with area 18?",
    "look_for": {
     "right": "1: 6 × 4 ÷ 2 = 12 square cm · 2: 12 × 5 ÷ 2 = 30 square cm · 3: 9 × 4 ÷ 2 = 18 · 12 × 3 ÷ 2 = 18 · 6 × 6 ÷ 2 = 18. Check: base × height is 36.",
-    "mistake": "Writing 2 by dividing 24 by 12."
+    "mistake": "3: Uses numbers that multiply to 18, not 36."
    }
   },
   {

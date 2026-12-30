@@ -707,7 +707,7 @@
    "4,003 has 0 tens and 0 hundreds. I must exchange.",
    "Subtract 4 from both numbers.",
    "4,003 − 4 = 3,999 and 1,256 − 4 = 1,252.",
-   "So 3,999 − 1,252 = 2,747, with no exchange. Now find another way."
+   "So 3,999 − 1,252 = 2,747, with no exchange. There are other ways too."
   ],
   "why": "The difference stays the same when both numbers change the same way.",
   "say": [
@@ -3027,7 +3027,7 @@
    "Break apart 12 into 7 and 5.",
    "7 less than 4,000 is 3,993.",
    "5 more than 4,000 is 4,005.",
-   "So 4,005 − 3,993 = 12. Now find another way."
+   "So 4,005 − 3,993 = 12. There are other ways too."
   ],
   "why": "The 2 jumps, to 4,000 and past it, add to 12.",
   "say": [

@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is a shape with 8 vertices called?",
+   "ask": "How many sides does each hexagon have?",
    "look_for": {
     "right": "1: A square, like 3 by 3: 4 sides, 4 vertices · 2: Two squares, like 2 by 2 and 4 by 4 · 3: any two different 6-sided shapes. Each has 6 sides and 6 vertices.",
-    "mistake": "Calls an 8-sided shape a hexagon."
+    "mistake": "3: Draws 2 hexagons that are the same."
    }
   },
   {

@@ -384,7 +384,7 @@
    "Put 4 in for s: 3 × 4 = 12.",
    "c must be 20.",
    "20 − 12 = 8.",
-   "So c = 3s + 8. Now find another way."
+   "So c = 3s + 8. There are other ways too."
   ],
   "why": "3s means 3 times s.",
   "say": [

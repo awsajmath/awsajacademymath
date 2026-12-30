@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check our answers.",
-   "ask": "Which object is heavier?",
+   "ask": "Which scale is level?",
    "look_for": {
     "right": "1: 2 · 2: the bottom scale (level) · 3: 4 · 4: The cup can have 5 cubes. 4 or 6 cubes also work. More than 3.",
-    "mistake": "Circles the apple: thinks fewer cubes means heavier."
+    "mistake": "2: Picks a scale with one side down."
    }
   },
   {

@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we count money.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "QR 6.62",
     "mistake": "Writes QR 6.26."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we write from words.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "QR 4.38. QR 12.09",
     "mistake": "Writes QR 12.9."

@@ -549,7 +549,7 @@
    "Pick ÷ 100. The digits move 2 places right.",
    "Work backward: move 0.47 2 places left.",
    "That is 47.",
-   "So 47 ÷ 100 = 0.47. Now find another way."
+   "So 47 ÷ 100 = 0.47. There are other ways too."
   ],
   "why": "Dividing makes each digit worth less.",
   "say": [
@@ -566,7 +566,7 @@
    "Make 608.",
    "÷ 100: every digit moves 2 places right.",
    "6 ones, 0 tenths, 8 hundredths.",
-   "So 608 ÷ 100 = 6.08. Now find another way."
+   "So 608 ÷ 100 = 6.08. There are other ways too."
   ],
   "why": "A 0 in the middle keeps the other digits in their places.",
   "say": [

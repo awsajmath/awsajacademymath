@@ -387,7 +387,7 @@ const VIEW = () => {
     ok(L && L.st.goal === 'We find: 4 + 4 + 4 = ?' && /So 4 \+ 4 \+ 4 = 12\.$/.test(L.st.steps[L.st.steps.length - 1]), `main idea: "We find: 4 + 4 + 4 = ?", then "So 4 + 4 + 4 = 12." (${L && L.st.goal} / ${L && L.st.steps[L.st.steps.length - 1]})`);
     // column addition as atoms (batch 3): one move per step, the exchange in its own step, "exchange" not "carry"
     ({ v, errs } = await runIn('g2-collect-and-represent-data', 'warm-3')); L = v[v.length - 1];
-    ok(L && L.st.visual === 'column' && L.st.steps.length >= 5 && L.st.steps.some(t => /^Exchange 10 ones for 1 ten\. Write 3\./.test(t)) && L.st.steps.some(t => /^Write the new 1 above the tens\./.test(t)) && !L.st.steps.some(t => /carry|borrow/i.test(t)) && L.filled.join() === '73', `column atoms: 46 + 27 in 5 moves, the exchange its own step, 73 written (${L && L.st.steps.join(' / ')})`);
+    ok(L && L.st.visual === 'column' && L.st.steps.length >= 5 && L.st.steps.some(t => /^Exchange 10 ones for 1 ten\. Write 3\./.test(t)) && L.st.steps.some(t => /^Write a small 1 under the tens\./.test(t)) && !L.st.steps.some(t => /carry|borrow/i.test(t)) && L.filled.join() === '73', `column atoms: 46 + 27 in 5 moves, the exchange its own step, 73 written (${L && L.st.steps.join(' / ')})`);
     ok(!errs.length, `column atoms: no page errors (${errs.slice(0, 3).join(' | ')})`);
     ok(L && L.st.why === 'Why? Point to the 1 we wrote above the tens.', `why: the column run ends with a pointing Why prompt (${L && L.st.why})`);
     // count on from the larger number (Tim, 6 Dec): 7 + 9 starts at 9

@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Let's circle groups of 5.",
-   "ask": "How many groups of 5 are there?",
+   "say": "Let's circle groups of 3.",
+   "ask": "How many groups of 3 are there?",
    "look_for": {
     "right": "4",
-    "mistake": "Rings 10 as 1 group."
+    "mistake": "Puts 4 in one group."
    }
   },
   {

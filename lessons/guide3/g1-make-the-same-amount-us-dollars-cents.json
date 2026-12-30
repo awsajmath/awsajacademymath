@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 25 + 25 + 10 + 10 + 10?",
+   "ask": "What goes with 50 to make 60?",
    "look_for": {
     "right": "1: 2 · 2: 10 dh · 3: 25 + 10 = 35 dh · 25 + 5 + 5 = 35 dh · 10 + 10 + 10 + 5 = 35 dh. You do not have to use every kind of coin.",
-    "mistake": "Writes 3 coins that do not make 80 dh."
+    "mistake": "2: Writes 110."
    }
   },
   {

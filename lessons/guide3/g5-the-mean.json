@@ -18,7 +18,7 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the total, and how many numbers?", "look_for": {"right": "60 ÷ 3 = 20", "mistake": "Stops at 60: does not divide."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the total of the 4 glasses?", "look_for": {"right": "800 ÷ 4 = 200 mL", "mistake": "Divides by 2, not 4."}},
   {"n": 17, "say": "Find the total first: 3 × 8.", "ask": "What do all 3 numbers add to?", "look_for": {"right": "10, 6, 8 · 10, 4, 10 · 10, 11, 3. The other 2 numbers add to 14.", "mistake": "Makes the 3 numbers add to 8."}},
-  {"n": 18, "say": "Check your answers and fix any mistakes.", "ask": "What is the total if the mean of 3 numbers is 8?", "look_for": {"right": "1: 4 · 2: 60 ÷ 3 = 20 · 3: 800 ÷ 4 = 200 mL · 4: 10, 6, 8 · 10, 4, 10 · 10, 11, 3. The other 2 numbers add to 14.", "mistake": "Writing 16 for 4: forgets to find the total first."}},
+  {"n": 18, "say": "Check your answers and fix any mistakes.", "ask": "What do the 3 numbers in problem 4 add to?", "look_for": {"right": "1: 4 · 2: 60 ÷ 3 = 20 · 3: 800 ÷ 4 = 200 mL · 4: 10, 6, 8 · 10, 4, 10 · 10, 11, 3. The other 2 numbers add to 14.", "mistake": "4: Makes the 3 numbers add to 8."}},
   {"n": 19, "say": "Do the exit ticket on your own, then check how you feel.", "ask": "What is 11 × 4?", "look_for": {"right": "1: 24 ÷ 4 = 6 · 2: 44", "mistake": "Writing 24 for 1: forgets to divide."}},
   {"n": 20, "say": "Add the 4 numbers, then share.", "ask": "What is 24 ÷ 4?", "look_for": {"right": "24 ÷ 4 = 6", "mistake": "Writing 24: stops at the total."}},
   {"n": 21, "say": "Add the 3 weeks, then share.", "ask": "What is 3 + 5 + 4?", "look_for": {"right": "QR 12 ÷ 3 = QR 4", "mistake": "Writing QR 12: stops at the total."}},

@@ -393,7 +393,7 @@
    "Pick QR 10 and QR 5: QR 15.",
    "50 dh + 50 dh = QR 1.",
    "15 + 1 = 16.",
-   "So the total is QR 16. Now find another way."
+   "So the total is QR 16. There are other ways too."
   ],
   "why": "2 coins of 50 dh are QR 1.",
   "say": [
@@ -498,7 +498,7 @@
    "Use a QR 5 note and a QR 1 note: QR 6.",
    "I need QR 1 more.",
    "50 dh + 50 dh = 100 dh. That is QR 1.",
-   "So QR 5, QR 1, 50 dh and 50 dh make QR 7. Now find another way."
+   "So QR 5, QR 1, 50 dh and 50 dh make QR 7. There are other ways too."
   ],
   "why": "100 dh is the same as QR 1.",
   "say": [

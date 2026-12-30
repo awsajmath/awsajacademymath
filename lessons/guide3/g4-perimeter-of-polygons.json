@@ -130,19 +130,19 @@
   {
    "n": 15,
    "say": "Check off each side as you add it.",
-   "ask": "What is the perimeter of the triangle?",
+   "ask": "What is the perimeter of the hexagon?",
    "look_for": {
     "right": "24 cm",
-    "mistake": "Writes 16 or 18: misses a side."
+    "mistake": "Writes 20: misses 1 of the 6 sides."
    }
   },
   {
    "n": 16,
    "say": "Check off each side as you add it.",
-   "ask": "What is the perimeter of the triangle?",
+   "ask": "What is the perimeter of the square?",
    "look_for": {
     "right": "24 cm",
-    "mistake": "Writes 16 or 18: misses a side."
+    "mistake": "Writes 18: misses 1 of the 4 sides."
    }
   },
   {

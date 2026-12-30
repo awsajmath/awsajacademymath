@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we add 427 and 355.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "782",
     "mistake": "Writes 12 in the ones."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we add on grid paper.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "847",
     "mistake": "Digits not lined up."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 782 · 2: 437 · 3: 847 · 4: 874 books · 5: 365 + 273 (6 + 7 = 13 tens) = 638 · 6: True (ones 15: exchange) · 7: 315 + 428 = 743 · 264 + 428 = 692 · 264 + 173 = 437. 428 + 173 needs 2 exchanges. The other pairs need none.",
     "mistake": "Writes 12 in the ones."

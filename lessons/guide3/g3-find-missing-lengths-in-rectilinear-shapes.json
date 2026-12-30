@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we use opposite sides.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "15 m",
     "mistake": "Writes 6."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem the whole is missing.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "13 cm",
     "mistake": "Writes 1."

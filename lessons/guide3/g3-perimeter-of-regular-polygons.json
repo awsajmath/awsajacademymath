@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem a sign is an octagon.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "40 inches",
     "mistake": "Writes 13."

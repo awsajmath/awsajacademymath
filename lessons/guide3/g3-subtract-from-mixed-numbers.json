@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we take 2 wholes from 4 and 1 third.",
-   "ask": "What is 3 − 2?",
+   "ask": "What is 4 − 2?",
    "look_for": {
     "right": "2 1/3",
     "mistake": "Changing the fraction part (taking 2 thirds)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we take 2 wholes from 2 and 5 eighths.",
-   "ask": "What is 8 − 2?",
+   "ask": "What is left when you take 2 wholes?",
    "look_for": {
     "right": "5/8",
     "mistake": "Writes 2 and 3 eighths (taking 2 eighths)."

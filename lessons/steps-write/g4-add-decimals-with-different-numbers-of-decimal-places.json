@@ -388,7 +388,7 @@
    "Pick a number with 1 decimal place: 4.3.",
    "The other number has the 5 hundredths.",
    "4.30 + 2.45 = 6.75.",
-   "So 4.3 + 2.45 = 6.75. Now find another way."
+   "So 4.3 + 2.45 = 6.75. There are other ways too."
   ],
   "why": "4.3 is the same as 4.30.",
   "say": [
@@ -405,7 +405,7 @@
    "Choose ones that add to 7: 3 and 4.",
    "Use 1, 2 and 5 after the points.",
    "3.10 + 4.25 = 7.35.",
-   "So 3.1 + 4.25 = 7.35. Now find another way."
+   "So 3.1 + 4.25 = 7.35. There are other ways too."
   ],
   "why": "The ones make 7, and the other parts make less than 1.",
   "say": [

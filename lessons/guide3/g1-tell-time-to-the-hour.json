@@ -178,7 +178,7 @@
    "ask": "How many minutes from 8 to 12?",
    "look_for": {
     "right": "1: 10 minutes to 4 · 2: 12 · 3: minute hand on 12; hour hand on 7 · 4: 20 minutes to 10 · 5: 20 minutes to 5 · 5 minutes to 5. 25, 15 and 10 minutes to 5 also work.",
-    "mistake": "2: writes 20 minutes to 9: uses the hour it passed."
+    "mistake": "4: Writes 20 minutes to 9, using the hour it passed."
    }
   },
   {

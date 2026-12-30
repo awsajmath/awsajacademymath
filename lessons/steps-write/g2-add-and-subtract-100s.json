@@ -218,7 +218,7 @@
    "From 434 to 634 is 200 more.",
    "Add too much: 434 + 300 = 734.",
    "Go back 100: 734 − 100 = 634.",
-   "So add 300, then subtract 100. Now find another way."
+   "So add 300, then subtract 100. There are other ways too."
   ],
   "why": "Only the hundreds digit changes.",
   "say": [

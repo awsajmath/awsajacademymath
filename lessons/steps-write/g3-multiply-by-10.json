@@ -229,7 +229,7 @@
    "240 is 24 tens.",
    "3 × 8 = 24.",
    "3 tens × 8 = 24 tens.",
-   "So 30 × 8 = 240. Now find another way."
+   "So 30 × 8 = 240. There are other ways too."
   ],
   "why": "3 tens × 8 is 24 tens.",
   "say": [
@@ -316,7 +316,7 @@
    "400 is 40 tens, so I need a number greater than 40.",
    "Pick 4 and 7: 47.",
    "47 × 10 = 470.",
-   "So 47 × 10 is greater than 400. Now find another way."
+   "So 47 × 10 is greater than 400. There are other ways too."
   ],
   "why": "Times 10 moves each digit 1 place to the left.",
   "say": [

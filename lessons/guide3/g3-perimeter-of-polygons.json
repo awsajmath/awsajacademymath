@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we find the perimeter of a triangle.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "5 + 7 + 7 = 19 cm",
     "mistake": "Writes 12 (5 + 7)."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we use equal-side marks.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "12 + 4 + 4 + 12 + 7 = 39 cm",
     "mistake": "Adds only 12 + 4 + 7 = 23."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we find a missing side.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "34 − (8 + 5 + 6 + 3 + 9) = 34 − 31 = 3 cm",
     "mistake": "Writes 65 (34 + 31)."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we choose the perimeter.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "c) 45 cm",
     "mistake": "Circles 36 cm (4 sides)."

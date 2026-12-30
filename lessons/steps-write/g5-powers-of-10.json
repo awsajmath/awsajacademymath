@@ -644,7 +644,7 @@
    "Pick a number more than 1,000: 3,600.",
    "Multiply by 10: every digit moves 1 place left.",
    "We get 36,000. It is less than 100,000.",
-   "So 3,600 is one-tenth the size of 36,000. Now find another way."
+   "So 3,600 is one-tenth the size of 36,000. There are other ways too."
   ],
   "why": "÷ 10 undoes × 10.",
   "say": [
@@ -657,7 +657,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}]], "write": [{"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of ?."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of 36,000."]}, {"k": "eq", "rows": ["3,600 is one-tenth the size of 36,000.", "1,250 is one-tenth the size of 12,500."]}]}
  },
  "youdo-13": {
-  "goal": "We find: all the answers that work.",
+  "boxes": ["41", "42", "43", "44"], "goal": "We find: all the answers that work.",
   "steps": [
    "4,000 ÷ 100 = 40 and 4,500 ÷ 100 = 45.",
    "The km in 1 week are between 40 and 45.",

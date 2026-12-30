@@ -58,10 +58,10 @@
   {
    "n": 7,
    "say": "Find the first answer, then use it.",
-   "ask": "What is QR 10 + QR 5 − QR 3?",
+   "ask": "What is QR 3 + QR 4?",
    "look_for": {
-    "right": "QR 12.",
-    "mistake": "Stops at QR 15."
+    "right": "QR 7. Then QR 7 − QR 2 = QR 5.",
+    "mistake": "Stops at QR 7."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 9 + 7?",
+   "ask": "What is QR 20 − QR 16?",
    "look_for": {
     "right": "1: QR 25; QR 15 · 2: b) 25 dh · 3: QR 16 is the total cost. The change is QR 4. · 4: 20 − 8 − 7 = 5 · 20 − 12 − 3 = 5. Check: the 2 toys cost QR 15 in all.",
-    "mistake": "Writes QR 63 for 47 + 26, forgetting the ten."
+    "mistake": "3: Agrees with Bilal: QR 16 is the cost, not the change."
    }
   },
   {

@@ -128,7 +128,8 @@ const sums = t => { const bad = []; t.replace(/\d+\s*\/\s*\d+|½/g, 'x').replace
     return { bad, blue: !!card.querySelector('.dm-a') || [...svg.querySelectorAll('.atxt')].some(t => getComputedStyle(t).display !== 'none'), text: q.textContent.replace(/\s+/g, ' '), all: card.textContent + ' ' + T.map(x => x.t).join(' '), w: R.width, h: R.height }; });
   for (const key of Object.keys(S)) { if (only && only !== key) continue; const f0 = fail, p0 = pass;
     for (const [lesson, pk, kind, ans] of S[key].filter(PART)) { const nm = `${key} ${kind} ${lesson} ${pk}`, { p, ctx } = await open(lesson);
-      try { const n = await tap(p, pk, key); ok(typeof n === 'number' && n >= 2 && n <= 6, `${nm}: ${n} steps`); if (typeof n !== 'number') { await ctx.close(); continue; }
+      // the Area model works one part at a time: 936 ÷ 4 has 8 steps
+      try { const n = await tap(p, pk, key); ok(typeof n === 'number' && n >= 2 && n <= (key === 'areamodel' ? 12 : 6), `${nm}: ${n} steps`); if (typeof n !== 'number') { await ctx.close(); continue; }
         // two answers (area and perimeter, a and b, true or false for each) come one at a time
         const two = /multi|both|miss|multi|tell|all|area|compare|side|parts/.test(kind); let last;
         for (let i = 1; i <= n; i++) { if (i > 1) { await p.evaluate(() => document.querySelector('.dm-next').click()); await p.waitForTimeout(120); } last = await look(p);

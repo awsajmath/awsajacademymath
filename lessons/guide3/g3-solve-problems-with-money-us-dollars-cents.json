@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we find a total.",
-   "ask": "What do you do first?",
+   "ask": "How much do the juice and the bag cost in all?",
    "look_for": {
     "right": "QR 5 and 75 dh",
     "mistake": "Writes QR 1 and 25 dh (subtracts)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we find a difference.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "QR 7 and 30 dh",
     "mistake": "Writes QR 7 and 70 dh."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: QR 5 and 75 dh · 2: QR 7 and 30 dh · 3: Juice, juice and cake: QR 8 and 25 dh · juice, cake and cake: QR 9 and 0 dh. 1 of each costs QR 10 and 50 dh. Too much.",
     "mistake": "Writes QR 1 and 25 dh (subtracts)."

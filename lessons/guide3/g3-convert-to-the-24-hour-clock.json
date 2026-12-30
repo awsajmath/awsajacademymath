@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we write a p.m.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "16:00",
     "mistake": "Writes 04:00."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we write an a.m.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "09:30",
     "mistake": "Writes 21:30."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we read a clock in the evening.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "18:20",
     "mistake": "Writes 06:20."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we choose the 24-hour time.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "c) 14:35",
     "mistake": "Circles 12:35."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we write a time just after noon.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "12:15 (just after noon)",
     "mistake": "Writes 24:15."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we check Mo.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "False. Midnight is 00:00.",
     "mistake": "Circles True."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "In this problem Sara is wrong.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "08:00; p.m.",
     "mistake": "Writes 20:00."

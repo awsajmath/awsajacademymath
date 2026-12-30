@@ -254,7 +254,7 @@
    "A multiple of 10 ends in 0.",
    "Put the 0 card last.",
    "Put 2 and 5 in front: 250.",
-   "So 250 = 25 × 10. Now find another way."
+   "So 250 = 25 × 10. There are other ways too."
   ],
   "why": "A number that ends in 0 is made of tens only.",
   "say": [

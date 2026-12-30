@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "What is the volume in problem 4?",
+   "ask": "What is the volume in problem 2?",
    "look_for": {
     "right": "1: 300 mL · 2: 800 mL · 3: 500 mL · 4: 10 intervals of 100 mL · 5 intervals of 200 mL. 4 intervals of 250 mL, or 2 of 500 mL, work too.",
-    "mistake": "Writes 450 for 4: thinks halfway is 50 more, not 100 more."
+    "mistake": "2: Writes 8 mL: counts the marks, not the mL they show."
    }
   },
   {

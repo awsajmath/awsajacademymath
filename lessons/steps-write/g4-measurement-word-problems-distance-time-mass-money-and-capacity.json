@@ -328,7 +328,7 @@
    "Pick 2 things: book and cap.",
    "7.50 + 8.00 = 15.50.",
    "20 − 15.50 = 4.50. That is less than QR 5.",
-   "So Omar can buy the book and the cap. Now find another way."
+   "So Omar can buy the book and the cap. There are other ways too."
   ],
   "why": "The change is less than QR 5 when Omar spends more than QR 15.",
   "say": [
@@ -435,7 +435,7 @@
    "Pick a cup: 100 mL.",
    "3 × 100 = 300 mL.",
    "1,000 − 300 = 700.",
-   "So 700 mL is left. Now find another way."
+   "So 700 mL is left. There are other ways too."
   ],
   "why": "The 3 cups and the juice left make 1 L.",
   "say": [

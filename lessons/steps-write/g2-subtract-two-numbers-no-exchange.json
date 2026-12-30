@@ -70,7 +70,7 @@
    "Try 685 − 432.",
    "Ones: 5 − 2 = 3. Tens: 8 − 3 = 5.",
    "Hundreds: 6 − 4 = 2.",
-   "So 685 − 432 = 253. Now find another way."
+   "So 685 − 432 = 253. There are other ways too."
   ],
   "why": "No exchange is needed when every top digit is big enough.",
   "say": [
@@ -449,7 +449,7 @@
    "Pick the second number: 222.",
    "Ones: 2 + 1 = 3. Tens: 2 + 2 = 4.",
    "Hundreds: 2 + 3 = 5.",
-   "So 543 − 222 = 321. Now find another way."
+   "So 543 − 222 = 321. There are other ways too."
   ],
   "why": "With no exchange, we subtract each column by itself.",
   "say": [

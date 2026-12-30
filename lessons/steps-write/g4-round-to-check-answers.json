@@ -266,7 +266,7 @@
    "Find 2 tens that make 70: 30 and 40.",
    "Pick a number that rounds to 30: 32.",
    "Pick a number that rounds to 40: 41.",
-   "So 32 + 41 is about 70. Now find another way."
+   "So 32 + 41 is about 70. There are other ways too."
   ],
   "why": "Many numbers round to the same ten.",
   "say": [
@@ -552,7 +552,7 @@
    "Pick 2 thousands: 4,000 + 5,000 = 9,000.",
    "3,912 rounds to 4,000.",
    "5,104 rounds to 5,000.",
-   "So 3,912 + 5,104 is about 9,000. Now find another way."
+   "So 3,912 + 5,104 is about 9,000. There are other ways too."
   ],
   "why": "Rounded numbers make a quick check.",
   "say": [

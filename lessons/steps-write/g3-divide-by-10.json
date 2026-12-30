@@ -259,17 +259,17 @@
    "Put 0 in the ones: 690.",
    "690 is 69 tens. 690 ÷ 10 = 69.",
    "69 ÷ 3 = 23.",
-   "So 690 ÷ 10 = 69 and 69 ÷ 3 = 23. Now find another way."
+   "So 690 ÷ 10 = 69 and 69 ÷ 3 = 23. There are other ways too."
   ],
   "why": "A number with 0 ones is a number of tens.",
   "say": [
    "To divide by 10,",
    "put 0 in the ones.",
    "690 ÷ 10",
-   "= 69 69 ÷ 3 = 23"
+   "= 69", "69 ÷ 3 = 23"
   ],
   "answer": "690 ÷ 10 = 69 69 ÷ 3 = 23 · 930 ÷ 10 = 93 93 ÷ 3 = 31. Also 360, 390, 630 and 960. The ones digit is 0.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ? ? ÷ 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ? ? ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69 69 ÷ 3 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69 69 ÷ 3 = 23", "930 ÷ 10 = 93 93 ÷ 3 = 31"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ?", "? ÷ 3 = ?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = ?", "? ÷ 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69", "69 ÷ 3 = ?"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["690 ÷ 10 = 69", "69 ÷ 3 = 23", "930 ÷ 10 = 93", "93 ÷ 3 = 31"]}]]}
  },
  "youdo-6": {
   "asks": {"n": 4, "2": "After the exchange, how many notes and coins are there?"},
@@ -278,7 +278,7 @@
    "3 notes make 300 dh. 40 dh is 4 coins.",
    "Exchange 1 note for 10 coins.",
    "Now there are 2 notes and 14 coins.",
-   "So 2 notes and 14 coins make QR 3 and 40 dh. Now find another way."
+   "So 2 notes and 14 coins make QR 3 and 40 dh. There are other ways too."
   ],
   "why": "100 ÷ 10 = 10, so QR 1 is 10 coins.",
   "say": [

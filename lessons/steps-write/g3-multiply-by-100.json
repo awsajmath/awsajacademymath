@@ -1477,7 +1477,7 @@
    "Pick a number: 40.",
    "40 × 100 = 4,000.",
    "4,000 is 400 tens, so 400 × 10 = 4,000.",
-   "So 40 × 100 = 400 × 10. Now find another way."
+   "So 40 × 100 = 400 × 10. There are other ways too."
   ],
   "why": "1 hundred is 10 tens.",
   "say": [

@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 31 + 14?",
    "look_for": {
-    "right": "1: 32 + 15 = · 2: 34 · 49 · 3: No. 31 + 14 · 4: tens make 6, 52 + 13",
+    "right": "1: 32 + 15 = 47 · 2: 34 · 49 · 3: No. 31 + 14 = 45 · 4: tens make 6, 52 + 13",
     "mistake": "Writes 54, swapping tens and ones."
    }
   },

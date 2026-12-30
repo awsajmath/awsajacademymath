@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we compare 5 eighths and 3 eighths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "5/8 > 3/8",
     "mistake": "Writes <."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we compare 2 sixths and 5 sixths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2/6 < 5/6",
     "mistake": "Writes >."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "In this problem we write <, > or =.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3/6 < 4/6 and 5/8 = 5/8",
     "mistake": "Writes < or > for 5 eighths and 5 eighths."

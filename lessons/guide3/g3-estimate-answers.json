@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we estimate, then find the exact number.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1,500 + 2,300 = 3,800. Exact: 3,794 books.",
     "mistake": "Doing only the estimate."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we round 682.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "700",
     "mistake": "Circles 600."

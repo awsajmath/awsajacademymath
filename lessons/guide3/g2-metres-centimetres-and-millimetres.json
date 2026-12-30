@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "A football field is very long.",
-   "ask": "What is the best unit for the field?",
+   "say": "A door is taller than you.",
+   "ask": "What is the best unit for the door?",
    "look_for": {
     "right": "m",
-    "mistake": "Circles cm: does not see the field is far longer than a ruler."
+    "mistake": "Circles cm: does not see the door is far longer than a ruler."
    }
   },
   {
@@ -192,8 +192,8 @@
   },
   {
    "n": 22,
-   "say": "A crayon is small but not tiny, so we use cm.",
-   "ask": "What is the best unit for the crayon?",
+   "say": "An eraser is small but not tiny, so we use cm.",
+   "ask": "What is the best unit for the eraser?",
    "look_for": {
     "right": "cm",
     "mistake": "Circling mm because it is small."

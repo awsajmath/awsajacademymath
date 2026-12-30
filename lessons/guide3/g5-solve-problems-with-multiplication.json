@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much less than QR 2,000 is each laptop?",
+   "ask": "What is 12 × 100?",
    "look_for": {
     "right": "1: 5,140 · 2: 12 · 3: 12 × 99 = 1,188 · 18 × 99 = 1,782. The numbers 11 to 20 work.",
-    "mistake": "Writing QR 5,999 for 3: takes away only QR 1."
+    "mistake": "3: Subtracts 1, not 12, and gets 1,199."
    }
   },
   {

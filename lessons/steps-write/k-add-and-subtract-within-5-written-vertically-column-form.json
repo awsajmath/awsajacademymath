@@ -593,7 +593,7 @@
    "Write 5 on top.",
    "Take away 3. 2 are left.",
    "Write 3 under the 5.",
-   "So 5 − 3 = 2. Now find another way."
+   "So 5 − 3 = 2. There are other ways too."
   ],
   "why": "Different take aways can leave the same number.",
   "say": [
@@ -667,7 +667,7 @@
    "Write 2 on top.",
    "Count on to 5: 3, 4, 5. That is 3 more.",
    "Write 3 under the 2.",
-   "So 2 + 3 = 5. Now find another way."
+   "So 2 + 3 = 5. There are other ways too."
   ],
   "why": "Different numbers can make the same total.",
   "say": [

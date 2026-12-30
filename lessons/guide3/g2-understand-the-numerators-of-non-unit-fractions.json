@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Let's check your You Do answers.",
-   "ask": "Which fraction is shaded in problem 6?",
+   "ask": "What fraction is shaded in problem 2?",
    "look_for": {
     "right": "1: 5 out of 8 · 2: 2/5 · 3: 4 and 3 · 4: Any 2 of the 5 parts shaded in each shape. · 5: 4/7 , 3/10 and 6/9 · 6: 2/6 4/6 5/6. The numerators can be 2, 3, 4, 5 or 6. Not 1.",
-    "mistake": "Circles 3/5 for 6: uses the white parts as the bottom number."
+    "mistake": "2: Writes 2/3: shaded over white."
    }
   },
   {

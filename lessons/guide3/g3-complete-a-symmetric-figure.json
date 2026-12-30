@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we reflect squares.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "The mirror image on the right: 3 more squares.",
     "mistake": "Sliding."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem the line is horizontal.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "The mirror image below the line: 5 more squares.",
     "mistake": "Shades the same rows."
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How do we reflect over a diagonal line?",
+   "ask": "How far is each square from the mirror line?",
    "look_for": {
     "right": "1: 3 more squares on the right · 2: 5 more squares below · 3: 4 more squares are shaded, and both sides match. Check: 8 squares in all. Fold on the line: they match.",
-    "mistake": "Reflects straight across for box 3, not over the diagonal."
+    "mistake": "3: Slides the squares. Does not reflect them."
    }
   },
   {

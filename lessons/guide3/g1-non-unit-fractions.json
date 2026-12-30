@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many parts are shaded?",
+   "ask": "How many equal parts are there in problem 1?",
    "look_for": {
     "right": "1: 5 equal parts. 3 shaded. 3/5 · 2: 3/4 , 2/3 and 4/5 · 3: False. 3/3 is a fraction: 3 of 3 equal parts, the whole. · 4: 2/3 · 3/4 · 2/4. There are 3 ways. Card 1 does not fit on top.",
-    "mistake": "Circles 1/4 as non-unit."
+    "mistake": "1: Writes 3 halves (shaded and white)."
    }
   },
   {

@@ -138,7 +138,7 @@
   },
   {
    "n": 16,
-   "say": "Use the area model and the multiples list.",
+   "say": "Write easy multiples of 27 first. Then use the area model.",
    "ask": "How many 27s fit in 3,348?",
    "look_for": {
     "right": "124 (100 + 20 + 4)",
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Use the area model and the multiples list.",
+   "say": "Write easy multiples of 54 first. Then use the area model.",
    "ask": "How many 54s fit in 1,296?",
    "look_for": {
     "right": "24 (20 + 4)",
@@ -210,7 +210,7 @@
   },
   {
    "n": 24,
-   "say": "Use the area model and the multiples list.",
+   "say": "Write easy multiples of 45 first. Then use the area model.",
    "ask": "How many 45s fit in 2,385?",
    "look_for": {
     "right": "53 (50 + 3)",
@@ -228,7 +228,7 @@
   },
   {
    "n": 26,
-   "say": "Use the area model and the multiples list.",
+   "say": "Write easy multiples of 25 first. Then use the area model.",
    "ask": "How many 25s fit in 4,350?",
    "look_for": {
     "right": "174 (100 + 70 + 4)",

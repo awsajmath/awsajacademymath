@@ -327,7 +327,7 @@
    "Pick the number of intervals: 10.",
    "1,000 ÷ 10 = 100.",
    "Check: 10 × 100 = 1,000.",
-   "So 10 intervals are 100 each. Now find another way."
+   "So 10 intervals are 100 each. There are other ways too."
   ],
   "why": "Equal intervals must make 1,000 in all.",
   "say": [
@@ -551,7 +551,7 @@
    "Start at 750. Go back 50 to 700.",
    "Go forward the same: 50 to 800.",
    "750 is in the middle.",
-   "So 750 is halfway between 700 and 800. Now find another way."
+   "So 750 is halfway between 700 and 800. There are other ways too."
   ],
   "why": "The midpoint is the same distance from both ends.",
   "say": [

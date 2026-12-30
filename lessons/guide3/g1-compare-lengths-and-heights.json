@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "Which one is the tallest?",
+   "ask": "Which numbers are between 8 and 12?",
    "look_for": {
     "right": "1: > · 2: = · 3: 9, 10 and 11. Do not count 8 and 12.",
-    "mistake": "Writes > when the lengths are the same."
+    "mistake": "3: Writes 8 and 12 too."
    }
   },
   {
