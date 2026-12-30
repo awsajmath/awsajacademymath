@@ -1,5 +1,5 @@
 // Show me in the part and whole tools, on real problems (22 Dec): node showme_part_test.js <port> [tool]
-// Each row is a problem on the site: [lesson, problem, tool, the answer the last step shows (null = no Show me here)].
+// Each row is a problem on the site: [lesson, problem, tool, the answer the last step shows (null = no Show me here), 'boxes' = the slide has a box for each step's number too].
 // Checks: opens with Show me, 2 to 6 steps, every sum on every step is right, the blue answer only on the last step (the fact
 // family finds its missing number first), nothing out of the picture or the step card, the steps move, and stopping a motion
 // leaves the picture that is drawn without motion.
@@ -60,8 +60,8 @@ const { keyed, report } = require('./still_there.js'), GONE = []; let cases = 0;
         if (!s.same) no(r, `step ${i + 1}: stop does not leave the end picture `);
         if (s.left) no(r, `step ${i + 1}: ${s.left} still moving after stop`);
         if (i < n - 1 && s.blue) no(r, `step ${i + 1}: the answer shows early`);
-        if (i < n - 1 && s.ansCard && k !== 'factfamily' && !/ /.test(String(ans))) no(r, `step ${i + 1}: blue answer in the words early (${s.ansCard})`);
-        if (i && !s.moved && !(i === n - 1 && /^\s*From (smallest|greatest) to/.test(s.say))) no(r, `step ${i + 1} does not move`);      // (the closing line of an order only says it)
+        if (i < n - 1 && s.ansCard && k !== 'factfamily' && r[4] !== 'boxes' && !/ /.test(String(ans))) no(r, `step ${i + 1}: blue answer in the words early (${s.ansCard})`);
+        if (i && !s.moved && !(i === n - 1 && /^\s*From (smallest|greatest) to|Circle [A-D]\./.test(s.say))) no(r, `step ${i + 1} does not move`);      // (the closing line of an order or a choice only says it)
       });
       if (!/Class echo/.test(S[n - 1].say) || !/Why\?/.test(S[n - 1].say)) no(r, 'no Why or Class echo');
       if (res.eqa.replace(/,/g, '') !== String(ans).replace(/,/g, '')) if (await keyed(p, [res.eqa])) GONE.push(r.slice(0, 3).join(' ')); else no(r, `the answer is "${res.eqa}", not "${ans}"`);
