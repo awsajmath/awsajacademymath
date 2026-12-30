@@ -4345,5 +4345,13 @@
 "h82w09": {"pt": "150 people come to a party. Each table seats 8 people. How many tables are needed?", "ans": "150 ÷ 8 = 18 r 6, so 19 tables", "b": [[0, "18 r 6"], [1, "19"]]},
 "1314gqt": {"pt": "Round both numbers to the nearest 1,000. The estimate is 8,000. Find all the missing digits.", "ans": "5, 6, 7, 8 and 9. With 4, the estimate is 7,000.", "b": [[0, "6"], [1, "5, 6, 7, 8, 9"]]},
 "1no0w3s": {"pt": "Match. Write the letter.", "ans": "1 circle face: C (cone) · 2 circle faces: A (cylinder) · no faces: B (sphere)", "b": [[0, "C"], [1, "A"], [2, "B"]]},
-"fz83fs": {"pt": "Shade more squares to make a square. Then find its area.", "ans": "4 more squares. The 3 by 3 square has an area of 9 square units.", "b": [[0, "4"], [1, "9"]]}
+"fz83fs": {"pt": "Shade more squares to make a square. Then find its area.", "ans": "4 more squares. The 3 by 3 square has an area of 9 square units.", "b": [[0, "4"], [1, "9"]]},
+"3swh1e": {"pt": "Each jar holds 1,000 candies. How many candies are there?", "ans": "7,000 candies · seven thousand", "b": [[0, "7,000"], [1, "seven"]]},
+"rkfxis": {"pt": "Rania says: “I measure a can of juice in liters.” Circle True or False.", "ans": "small · False", "b": [[0, "small"]], "r": [1]},
+"1m0q6f7": {"pt": "Write the fraction and the decimal.", "ans": "36/100 = 0.36", "b": [[0, "36"], [1, "0.36"]]},
+"t90m19": {"pt": "Write the shaded part 3 ways.", "ans": "56% = 56/100 = 0.56", "b": [[0, "56"], [1, "56"], [2, "0.56"]]},
+"7nbtd8": {"pt": "Write the shaded part 3 ways.", "ans": "31% = 31/100 = 0.31", "b": [[0, "31"], [1, "31"], [2, "0.31"]]},
+"1pn1i06": {"pt": "What fraction of the flowers are blue?", "ans": "3/10. There are 10 flowers. 3 are blue.", "b": [[0, "10"], [1, "3"], [2, "3/10"]]},
+"1ei7zpi": {"pt": "Work in order to find all the factors of 24. Stop when the pairs meet.", "ans": "2 × 12, 3 × 8, 4 × 6. Factors: 1, 2, 3, 4, 6, 8, 12, 24.", "b": [[0, "12"], [1, "8"], [2, "6"]]},
+"160wnfu": {"pt": "1 bottle holds 710 of a liter. How many liters do 3 bottles hold?", "ans": "21/10 = 2 1/10 liters", "b": [[0, "21"], [1, "10"], [2, "2"], [3, "1"], [4, "10"]]}
 }
