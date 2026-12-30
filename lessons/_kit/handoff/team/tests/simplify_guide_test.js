@@ -92,7 +92,7 @@ async function run(b, base, ap) {
       ok(s.ask && s.askVis && /\?/.test(s.ask), `${tag}: ASK shows a question (${s.ask})`);
       ok(s.ok && s.no && s.lookVis, `${tag}: LOOK FOR shows the right answer and the mistake (${s.ok} | ${s.no})`);
       ok(!WORDS.test(s.say + s.ask + s.ok + s.no), `${tag}: wording (no em dash, "test", "TA")`);
-      if (/^g3-/.test(slug)) ok(/add tens to 6,058/.test(s.say) && /5 tens \+ 5 tens/.test(s.ask), `${tag}: the lines come from lessons/guide3/${slug}.json (${s.say} | ${s.ask})`);
+      if (/^g3-/.test(slug)) { const J = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons', 'guide3', slug + '.json'), 'utf8')).slides.find(x => x.n === slide), T1 = t => String(t).replace(/[“”"\s]+/g, ' ').trim(); ok(J && T1(s.say).includes(T1(J.say)) && T1(s.ask).includes(T1(J.ask)), `${tag}: the lines come from lessons/guide3/${slug}.json (${s.say} | ${s.ask})`); }
       if (ap) {                                     // A+ (Tim, 15 Dec): Best tools, (More tools), Materials, one Teach it box
         const A = await pg.evaluate(() => { const gb = document.getElementById('guideBody'), top = gb.querySelector(':scope > .gbest-top'), c = gb.querySelector(':scope > .g3');
           return { best: !!top && !!top.querySelector('.gbb') && !!c && !!(top.compareDocumentPosition(c) & 4), pt: [...c.querySelectorAll('.tws-pt, .g3t-point')].some(e => e.getBoundingClientRect().height > 0),
@@ -174,7 +174,7 @@ async function run(b, base, ap) {
     else { await pg.click('#dockCfg'); await pg.waitForTimeout(300); }
     const set = ap ? '#apSet [data-g3np]' : '#dockMenu [data-g3np]';
     ok(await pg.evaluate(shown(set)), `${L}: Settings has an "Always show" row for No writing access`);
-    ok(await pg.evaluate(ap => document.querySelectorAll(ap ? '#apSet [data-g3sec]' : '#dockMenu [data-g3sec]').length, ap) === 13, `${L}: Settings has one "Always show" row per section (13)`);
+    ok(await pg.evaluate(ap => document.querySelectorAll(ap ? '#apSet [data-g3sec]' : '#dockMenu [data-g3sec]').length, ap) === (ap ? 13 : 12), `${L}: Settings has one "Always show" row per section (A+ 13; classic 12, its Best tools always show)`);
     await pg.click(set); await pg.waitForTimeout(250);
     if (ap) await pg.click('#apSet [data-x]').catch(() => { }); else await pg.mouse.click(400, 400);
     await pg.waitForTimeout(200);

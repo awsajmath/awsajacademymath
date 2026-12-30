@@ -42,8 +42,8 @@ async function lyLayout(p, tag) {
   // the rail: the pens (Pen, Magic color), Board, zoom, Undo, Redo and Full screen, each with its word under it
   ok(L.rail.map(x => x.w).join() === 'Pointer,Pen,Highlight,Magic,Board,In,Out,Focus,Undo,Redo,Full screen', `${tag}: the rail reads Pointer, Pen, Highlight, Magic, Board, In, Out, Focus, Undo, Redo, Full screen (${L.rail.map(x => x.w)})`);
   // the top bar: Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; every button has a word
-  ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,lyHow,sbMoreBtn', `${tag}: top bar: Back, the VIEW switch (Slides | PDF | Both), the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, How this works, More (${L.top.map(x => x.id)})`);
-  ok(L.top.every(x => x.w.length > 1) && /^Back to /.test(L.top[0].w), `${tag}: every top-bar button has a word; Back names its target (${L.top.map(x => x.w).join(' | ')})`);
+  ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,apHl,lyHow,sbMoreBtn', `${tag}: top bar: Back, the VIEW switch (Slides | PDF | Both), the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, the little highlight button (Ana, 28 Dec), How this works, More (${L.top.map(x => x.id)})`);
+  ok(L.top.every(x => x.w.length > 1 || x.id === 'apHl') && /^Back to /.test(L.top[0].w), `${tag}: every top-bar button has a word; Back names its target (${L.top.map(x => x.w).join(' | ')})`);
   // big: the teaching buttons (bottom bar and rail) 44 px or more each way (the site's touch size; the old simple bar was
   // 48 px tall). The top bar's buttons are built 38-40 px tall in a 64 px bar (design 44a): kept at 38 px or more
   const small = [...L.bot, ...L.rail].filter(x => x.bh < 44 || x.bw < 44), smallTop = L.top.filter(x => x.bh < 38 || x.bw < 44);
@@ -154,7 +154,8 @@ async function lesson(b, slug, layout) {
   if (ly) ok(menu.items.includes('mgans'), `${tag}: Magic answer is in More`);
   const SKIP = new Set(['colors', 'fs', 'sheet', 'guide', 'settings', 'lesson', 'fb', 'print', 'notes', 'big', 'stems', 'ican', 'sayit', 'regen']);   // (Full screen, Slides and PDF are on the bar now)   // these open dialogs or change the view: checked by click only
   // items added later with their own action and no old button (AwsajBar.add run: Board, M21; Stations timer): what they open
-  const RUN = { tour: { did: () => { const t = document.getElementById('flTour'); return !!t && !t.hidden; }, undo: () => window.AwsajTour.stop(), what: 'starts the tour' },
+  const RUN = { group: { did: () => window.AwsajShort.on() || !!document.querySelector('#shStart, .sh-start'), undo: () => window.AwsajShort.setOn(false), what: 'starts the Group lesson' },
+    tour: { did: () => { const t = document.getElementById('flTour'); return !!t && !t.hidden; }, undo: () => window.AwsajTour.stop(), what: 'starts the tour' },
     board: { did: () => !!(window.AwsajBoard && window.AwsajBoard.isOpen()), undo: () => window.AwsajBoard.close(), what: 'opens the blank board' },
     stimer: { did: () => { const T = window.AwsajStationTimer, P = document.getElementById('stPanel'); return !!T && T.state().shown && !!P && !P.hidden; },
       undo: () => { const c = document.querySelector('#stPanel [data-st-act=close]'); if (c) c.click(); else window.AwsajStationTimer.setVis('closed'); }, what: 'opens the Stations timer' } };
