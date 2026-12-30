@@ -309,7 +309,7 @@
     build: function (v) {
       var n = SIDES[v.k], Q = points({ k: v.k, v: 0 }, 260, 220, 34), lo = Q.map(function (p, i) { var q = Q[(i + 1) % n]; return [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; }).sort(function (a, b) { return b[1] - a[1]; })[0], a = n * v.s;
       return { prompt: 'A ' + (v.k === 'square' ? '' : 'regular ') + v.k + ' has sides of ' + v.s + ' cm. Find the perimeter.', picture: svgWrap(260, 220, poly(Q, v.c) + txt(lo[0], lo[1] + 26, v.s + ' cm', { s: 24 }), 'a regular polygon'), frame: '[] cm', ans: [String(a)],
-        steps: [{ text: 'Count the sides.', change: n + ' sides', say: 'A ' + v.k + ' has ' + n + ' sides.' }, { text: 'Regular: every side is the same.', change: v.s + ' cm each', say: 'All the sides are ' + v.s + ' centimeters.' }, { text: 'Multiply the sides by the length.', change: n + ' × ' + v.s + ' = ' + a + ' cm', say: 'The perimeter is ' + a + ' centimeters.' }], mistake: (n + v.s) + ' cm: added the 2 numbers.', meta: { format: 'number', max: a } };
+        steps: [{ text: 'Count the sides.', change: n + ' sides', say: (/^o/.test(v.k) ? 'An ' : 'A ') + v.k + ' has ' + n + ' sides.' }, { text: 'Regular: every side is the same.', change: v.s + ' cm each', say: 'All the sides are ' + v.s + ' centimeters.' }, { text: 'Multiply the sides by the length.', change: n + ' × ' + v.s + ' = ' + a + ' cm', say: 'The perimeter is ' + a + ' centimeters.' }], mistake: (n + v.s) + ' cm: added the 2 numbers.', meta: { format: 'number', max: a } };
     }
   });
 

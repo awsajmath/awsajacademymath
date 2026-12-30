@@ -89,7 +89,7 @@ const solve = {
   geo_drawangle(p, H) {
     const w = 'geo_drawangle', q = +/(\d+)° angle/.exec(p.prompt)[1], a = lines(p.meta.keyPicture, 'arm'), x = dir(a[0]), y = dir(a[1]), d = Math.round(Math.min((y - x + 360) % 360, (x - y + 360) % 360));
     H.ok(d === q && lines(p.picture, 'arm').length === 1, w + ': the key shows the angle, the student page one arm');
-    return { answer: [], key: 'a ' + d + '° angle', score: [round([d])] };
+    return { answer: [], key: (/^(8|11$|18)/.test(String(d)) ? 'an ' : 'a ') + d + '° angle', score: [round([d])] };
   },
   geo_turndeg(p, H) {
     const w = 'geo_turndeg'; let d;

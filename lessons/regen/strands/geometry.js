@@ -324,9 +324,9 @@
     build: function (v, P) {
       var V = [v.flip ? 300 : 160, 204], b = v.flip ? 180 : 0, a = v.flip ? 180 - v.d : v.d, body = line(V, pol(V[0], V[1], 150, b), { w: 5, at: ' data-arm="1"' }) + dot(V, 7, RED), pic = svgWrap(460, 226, body, 'a line and a point'), k = kindOf(v.d);
       return { prompt: 'Draw ' + (/^(8|11$|18)/.test(String(v.d)) ? 'an ' : 'a ') + v.d + '° angle. The vertex is the red dot.', picture: pic, ans: [], 
-        steps: [{ text: 'Put the protractor center on the red dot.', change: 'line up 0 with the line', say: 'The line must point to 0.' }, { text: 'Count up from that 0.', change: k + ', ' + RULEK[k], say: SAYK[k] + ' Use the scale that starts at 0 on the line.' }, { text: 'Make a mark. Join it to the dot.', change: 'a ' + v.d + '° angle', say: 'Use a ruler to draw the second arm.' }],
+        steps: [{ text: 'Put the protractor center on the red dot.', change: 'line up 0 with the line', say: 'The line must point to 0.' }, { text: 'Count up from that 0.', change: k + ', ' + RULEK[k], say: SAYK[k] + ' Use the scale that starts at 0 on the line.' }, { text: 'Make a mark. Join it to the dot.', change: (/^(8|11$|18)/.test(String(v.d)) ? 'an ' : 'a ') + v.d + '° angle', say: 'Use a ruler to draw the second arm.' }],
         mistake: (180 - v.d) + '° angle: used the wrong scale.',
-        meta: { check: 'teacher', d: v.d, answerText: 'a ' + v.d + '° angle', checkNote: 'Teacher check: the angle is ' + v.d + '° (2° more or less is fine).', max: 180,
+        meta: { check: 'teacher', d: v.d, answerText: (/^(8|11$|18)/.test(String(v.d)) ? 'an ' : 'a ') + v.d + '° angle', checkNote: 'Teacher check: the angle is ' + v.d + '° (2° more or less is fine).', max: 180,
           keyPicture: addTo(pic, line(V, pol(V[0], V[1], 150, a), { c: RED, w: 5, at: ' data-arm="2"' }) + arc(V[0], V[1], 44, b, v.flip ? -v.d : v.d, { c: RED })) } };
     }
   });

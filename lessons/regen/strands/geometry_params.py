@@ -245,7 +245,10 @@ def match(text, answer="", svg=""):
         return "geo_measure", P
     if re.match(r"\w+ says: “(?:This|The) angle is \d+°\.”", q) and {"170", "10"} <= set(labels(svg)) and "What mistake" not in q:
         return "geo_measure", {"tf": 1, "tier": 0}
-    if re.search(r"Circle the best estimate\.$|^Circle the size of angle", q):
+    if re.match(r"Circle the size of angle a\.$", q):  # 25° is given on a straight line: the other part is worked out, not estimated
+        d = [int(x) for x in re.findall(r">(\d+)°<", svg or "")]
+        return ("geo_angle", {"k": "line", "L": "a", "tier": 1}) if len(d) == 1 and 180 - d[0] in nums(ans) else None
+    if re.search(r"Circle the best estimate\.$", q):
         return "geo_estimate", {"tier": 1}
     m = re.match(r"(?:Use a protractor\. )?Draw a (\d+)° angle(?: on the line)?\.", q)
     if m and "scale" not in q:
