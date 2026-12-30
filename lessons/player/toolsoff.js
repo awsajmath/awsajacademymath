@@ -371,7 +371,6 @@ window.AwsajToolsOff = {
 "g4-multiples": {"1dcdmfy":["xzhba7u"],"kq17gp":["x1j4qjnc"],"1729mhw":["x1n8hcd4"],"1vk87af":["xy76i7x","xf93k85","x1hjbgpd"]},
 "g4-multiples-of-10-100-and-1000": {"1nmw78s":["xy76ifu"],"15nlaih":["xy76igr"],"mrtj0w":["xy76ifu"],"46avd2":["xy76i7x"],"u6sg6h":["x1hv6418"],"nvns98":["x17x424d"]},
 "g4-multiplicative-comparison-times-as-many": {"19ia4vd":["xqdu21z"]},
-"g4-multiply-a-2-digit-number-by-a-2-digit-number": {"15okwjc":[2]},
 "g4-multiply-a-3-digit-number-by-a-2-digit-number": {"zxtacu":["xy76ifu"],"5kkue9":["xgw6uby"],"1f8i6rk":["xe17zui"]},
 "g4-multiply-a-4-digit-number-by-a-2-digit-number": {"53egb0":["xotgz9u"]},
 "g4-multiply-a-mixed-number-by-an-integer": {"w3qq0l":["x1psfrij"],"1umr3yn":["xjrfwuj"],"lnaaxa":["x2g48gb"],"1qzndtr":["xdtrnv"],"1n948lh":["x1dxpai3"],"1pc0nip":["xie1kcr"],"puu64y":["x1rd7lxn"],"15fdmo0":["x7dd62z"],"b1gbra":["xmblpxn"],"14ozps8":["xj36w2r"]},

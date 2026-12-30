@@ -2035,7 +2035,7 @@
         "4.NBT.B.5"
        ],
        "prompt": "Find 13 × 24. Complete the area model.",
-       "form_prompt": "Find 13 × 24. Complete the area model. Total: ___",
+       "form_prompt": "Find 13 × 24. Complete the area model. 13 × 24 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2049,7 +2049,7 @@
        "help": "Find 13 × 24. Complete the area model.",
        "read_aloud": "Find 13 × 24. Complete the area model.",
        "model_boxes": false,
-       "answer_line": "Total: ___",
+       "answer_line": "13 × 24 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,

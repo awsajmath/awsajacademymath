@@ -46,6 +46,7 @@
     const at = (r, q) => { const x = q.left + q.width / 2, y = q.top + q.height / 2; return x > r.left + 1 && x < r.right - 1 && y > r.top + 1 && y < r.bottom - 1; };
     const light = e => LIGHT.test(e.getAttribute('fill') || (e.closest('g[fill]') || { getAttribute: () => '' }).getAttribute('fill') || 'black');
     const cand = shapes.filter(e => {
+      if (e.hasAttribute('data-an')) return false;      // it holds its own answer: player/sheetkey.js fills it
       if (e.closest('defs, clipPath, mask, pattern, marker, symbol') || e.getAttribute('data-cell') === '0' || e.getAttribute('opacity') === '0' || !light(e)) return false;
       if ((e.getAttribute('stroke') || (e.closest('g[stroke]') ? 'x' : 'none')) === 'none') return false;
       const r = R(e); if (r.width < 13 || r.height < 13 || r.width / r.height > 6 || r.height / r.width > 2.6) return false;
