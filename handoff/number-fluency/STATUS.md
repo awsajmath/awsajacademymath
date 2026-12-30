@@ -60,3 +60,9 @@ Not in Phase 1: new skills beyond the ladders (time, money, measures), the 22 pr
   and a hard shadow. The open list has a black bar; a checked skill is gold. Grade colors are `GCOL`; a strand's color and sign are `BCOL` and `BSIGN`.
 - For strands, and for every list on screens up to 1400 px wide, the "checked" chip sits under the name, so the name is never squeezed.
 - The Dark rules come from `lessons/_kit/build_looks.py`: change them there and run it, never by hand in `looks.css`. Test: `nf_lists_test.js`.
+
+## Class goal with thumbs, a chime and confetti (Ana, 30 Dec)
+- Settings, "Class goal and confetti": off by default. On: 7, 8, 9 or 10 of 10 (the same share for 15 or 20 problems). Only for the whole class, one at a time (on paper) and Say it, around the class.
+- On paper: after each answer the class shows thumbs and the teacher taps Most got it or Not yet, on the big card or in the bar under the boxes. In Say it, Right and Wrong do the same work.
+- Thumbs up: a chime and a little confetti. The end: "We met our goal!" with more confetti and a tune, or "6 of 10 today" and the facts to practice. Nothing is kept after the round. The old count of hands and the fixed "Goal: 90%" are gone; Move up to the next level still shows at 90%.
+- Test: node lessons/_kit/handoff/team/tests/nf_goal_test.js PORT
