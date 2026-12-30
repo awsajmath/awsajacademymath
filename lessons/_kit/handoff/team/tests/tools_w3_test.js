@@ -42,7 +42,7 @@ const LESSONS = {
   unitmeasure: ['k-compare-groups-by-matching', 'g1-10-more-10-less', 'pk-conceptual-subitising-to-10'],
   datatable: ['g1-block-diagrams', 'g3-draw-line-graphs', 'g5-line-graphs'],
   scale: ['g1-compare-mass', 'g3-multiply-a-3-digit-number-by-a-1-digit-number', 'k-count-objects-from-a-larger-group'],
-  balance: ['g1-compare-mass', 'k-compare-mass', 'pk-represent-1-2-and-3'],
+  balance: ['g1-compare-mass', 'k-compare-mass', 'pk-find-a-balance'],
   gridmap: ['g1-describe-movement-and-turns', 'g3-translate-on-a-grid', 'g5-form-ordered-pairs-from-corresponding-terms'],
   coordgrid: ['g3-describe-position-using-coordinates', 'g4-reflection-in-horizontal-and-vertical-lines', 'g4-draw-line-graphs'],
   patternblocks: ['pk-composition', 'k-number-bonds-to-10', 'g4-perimeter-of-polygons'],
@@ -105,14 +105,15 @@ const layout = (pg, sel) => pg.evaluate(sel => {
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own summary)
 const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg, T]) => {
-  const p = document.querySelector(`.panel.wyp[data-tk="${T}"]`), t = p._tk, s = t.s, m = t.summary();
+  const p = document.querySelector(`.panel.wyp[data-tk="${T}"]`), t = p._tk; if (t.dplan) return true;      // it opened on the problem's own Show me plan: its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
+  const s = t.s, m = t.summary();
   const n = (v, d) => { const x = window.AwsajTK.util.parseNum(typeof v === 'string' ? v.replace(/,/g, '') : v); return Number.isFinite(x) ? x : d; }, L = v => Array.isArray(v) ? v : v == null ? [] : [v];
   const fr = v => v && typeof v === 'object' ? (v.at != null ? n(v.at, NaN) : n(v.num, NaN) / n(v.den, 1)) : n(v, NaN);
   if (k === 'convert') { const rows = Array.isArray(cfg.rows) ? cfg.rows.map(Number).filter(Number.isFinite).slice(0, 8) : [1, 2, 3, 4]; return JSON.stringify(m.rows) === JSON.stringify(rows.length ? rows : [1, 2, 3, 4]) && (cfg.factor == null || m.factor === n(cfg.factor)) && (!cfg.pair || cfg.from || m.pair === cfg.pair); }
   if (k === 'fractionlines') { const d = L(cfg.dens).map(x => Math.round(n(x, 2))).slice(0, 5); return JSON.stringify(m.dens) === JSON.stringify(d.length ? d : [2, 4, 8]) && m.values.length === L(cfg.marks).filter(x => fr(x) <= n(cfg.to, 1)).length && L(cfg.marks).slice(0, 1).every(x => Math.abs(m.values[0] - fr(x)) < 1e-4); }
   if (k === 'shapes3d') return m.shapes.length >= 1 && m.shapes.length <= 8 && (cfg.shape ? m.shapes[0] === cfg.shape : true) && (!L(cfg.show).includes('net') || m.ex === 'net') && (!L(cfg.show).includes('faces2d') || m.ex === 'faces2d') && !!cfg.hideNames === !s.rev.n;
   if (k === 'ruler') { const cm = /^c/i.test(cfg.unit || ''); return m.unit === (cm ? 'cm' : 'in') && m.len === Math.min(cm ? 30 : 12, Math.max(2, Math.round(n(cfg.length, cm ? 30 : 12)))) && (cfg.start == null || cfg.end == null || Math.abs(m.length - (n(cfg.end) - n(cfg.start))) < 1e-6) && (!cfg.mm || m.marks === 10); }
-  if (k === 'mixedfrac') { const d = Math.round(n(cfg.den, 4)), w = n(cfg.whole, NaN), nu = n(cfg.num, NaN), c = Number.isFinite(w) && Number.isFinite(nu) ? w * d + nu : Number.isFinite(nu) ? nu : null; return m.den === d && (c == null || m.shaded === c) && m.shape === (cfg.shape === 'circle' ? 'circle' : 'square'); }
+  if (k === 'mixedfrac') { const d = Math.round(n(cfg.den, 4)), w = n(cfg.whole, NaN), nu = n(cfg.num, NaN), c = Number.isFinite(w) && Number.isFinite(nu) ? w * d + nu : Number.isFinite(nu) ? nu : null; return m.den === d && (c == null || m.shaded === c) && m.shape === (cfg.shape === 'circle' ? 'circle' : cfg.shape === 'square' ? 'square' : 'bar'); }
   if (k === 'fractioncircles') return m.den === Math.round(n(cfg.den, 4)) && m.shaded === Math.round(n(cfg.shaded, 1)) && m.shape === 'circle';
   if (k === 'angle' || k === 'protractor') return m.deg === Math.round(n(cfg.deg, 60)) && (cfg.split == null || m.split === Math.round(n(cfg.split))) && m.pro === (cfg.protractor != null ? !!cfg.protractor : k === 'protractor') && !!s.rev.d === !cfg.hideDeg;
   if (k === 'jug') return cfg.scale === false ? m.plain && JSON.stringify(m.levels) === JSON.stringify(L(cfg.jugs).slice(0, 3).map(Number)) : (cfg.value == null || m.levels[0] === n(cfg.value)) && (cfg.max == null || m.max === n(cfg.max)) && (cfg.unit == null || m.unit === cfg.unit);

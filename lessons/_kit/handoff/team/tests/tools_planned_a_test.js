@@ -85,7 +85,9 @@ const layout = (pg, sel) => pg.evaluate(sel => {
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
 const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
-  const t = document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk, s = t.s, PA = window.AwsajPA, n = v => PA.num(v), near = (a, b) => Math.abs(a - b) < 1e-6;
+  const t0 = document.querySelector(`.panel.wyp[data-tk="${k}"]`);
+  if (t0 && t0._tk && t0._tk.dplan) return true;      // it opened on the problem's own Show me plan: its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
+  const t = t0._tk, s = t.s, PA = window.AwsajPA, n = v => PA.num(v), near = (a, b) => Math.abs(a - b) < 1e-6;
   if (k === 'doublenumberline') {
     const ok1 = L => c => !c || ((c.from == null || near(L.a, n(c.from))) && (c.to == null || near(L.b, n(c.to))) && (c.label == null || L.lab === String(c.label)));
     return ok1(s.top)(cfg.top) && ok1(s.bot)(cfg.bottom) && s.pairs.length === Math.min(8, (cfg.pairs || []).filter(p => Array.isArray(p) && p.length >= 2).length) &&

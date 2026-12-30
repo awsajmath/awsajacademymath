@@ -89,7 +89,9 @@ const probRect = pg => pg.evaluate(() => { const el = document.querySelector('#s
 
 // loaded values: the state matches the problem's set-up (checked in the page, with the tool's own name reading)
 const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
-  const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`), t = p._tk, s = t.s, d = t.def;
+  const t0 = document.querySelector(`.panel.wyp[data-tk="${k}"]`);
+  if (t0 && t0._tk && t0._tk.dplan) return true;      // it opened on the problem's own Show me plan: its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
+  const p = t0, t = p._tk, s = t.s, d = t.def;
   const n = v => typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, '')), q = v => typeof v === 'string' && v.trim() === '?';
   if (k === 'multchart') {
     const N = cfg.upTo != null ? Math.min(20, Math.max(1, Math.round(n(cfg.upTo)))) : 12, hit = cfg.hit != null ? [].concat(cfg.hit).map(n) : [];
@@ -120,6 +122,7 @@ const brief = (pg, k) => pg.evaluate(k => { const s = document.querySelector(`.p
   return k === 'multchart' ? { N: s.N, hit: s.hit, hc: s.hc, hr: s.hr } : k === 'array' ? { r: s.r, c: s.c, split: s.split } : k === 'equalgroups' ? { G: s.G, n: s.items.length, mode: s.mode } : { shapes: s.shapes.map(x => x.n) }; }, k);
 const SEEN = {};
 /* ================================================================ A. real lessons: open from the guide */
+const ALIAS = { array: ['grid'] };      // the dots of an array open in the Area model grid when the problem splits it
 async function partA(b) {
   for (const [W, H, theme] of [[1920, 1080, 'light'], [1366, 768, 'dark']]) {
     const pg = await page(b, W, H, theme);
@@ -133,8 +136,8 @@ async function partA(b) {
         await pg.waitForTimeout(450);
         const L = `${slug} ${W} ${k}`;
         const info = await pg.evaluate(k => { const p = document.querySelector(`.panel[data-tool="${k}"], .panel.wyp[data-tk="${k}"]`); return p ? { wy: p.classList.contains('wyp'), cfg: p._tool && p._tool.cfg, tk: p.dataset.tk } : null; }, k);
-        ok(info && info.wy && info.tk === k, `${L}: opened the kit window (${how}) ${JSON.stringify(info)}`);
-        if (!info || !info.wy) continue;
+        ok(info && info.wy && (info.tk === k || !!ALIAS[k] && ALIAS[k].includes(info.tk)), `${L}: opened the kit window (${how}) ${JSON.stringify(info)}`);
+        if (!info || !info.wy || info.tk !== k) continue;
         SEEN[k + W] = (SEEN[k + W] || 0) + 1;
         const cfg = await pg.evaluate(k => document.querySelector(`.panel.wyp[data-tk="${k}"]`)._tk.cfg, k);
         ok(await loaded(pg, k, cfg), `${L}: values loaded from the problem ${JSON.stringify(cfg)} -> ${JSON.stringify(await brief(pg, k))}`);

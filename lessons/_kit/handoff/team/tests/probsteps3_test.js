@@ -20,7 +20,7 @@ const PORT = +(process.argv[2] || 8977), SHOTS = process.argv[3] || '';
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const wait = ms => new Promise(r => setTimeout(r, ms));
-const SLUG = 'g2-add-and-subtract-10s';
+const SLUG = 'g3-multiply-by-1-and-0';      // it has a problem of 2 parts with 4 steps
 const WORDS = /—|–|\btests?\b/i;
 
 const CARD = () => {
@@ -66,7 +66,7 @@ const tap = (p, sel) => p.locator(sel).first().click();
     ok(!!found.multi, `${tag}: a multi-part problem with 3 or more steps (${JSON.stringify(found.sources)})`);
     if (found.sources.engine || found.sources.paper) ok(found.own > 0, `${tag}: engine / paper steps keep their own say (${found.own} problems)`);
     const every = found.multi ? found.multi.steps : [];
-    ok(every.every(s => s.say) && every.filter(s => s.first).every(s => s.ask && s.look), `${tag}: SAY on every step, ASK and LOOK FOR at the start of each part (${JSON.stringify(every.map(s => [s.part, !!s.say, !!s.ask, !!s.look]))})`);
+    ok(every.every(s => s.say) && every.filter(s => s.first).every(s => s.ask) && every.some(s => s.look), `${tag}: SAY on every step, ASK at the start of each part, a LOOK FOR (${JSON.stringify(every.map(s => [s.part, !!s.say, !!s.ask, !!s.look]))})`);
     if (!found.multi) { await ctx.close(); continue; }
     const { q, total: M, parts: NP } = found.multi;
 

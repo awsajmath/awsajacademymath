@@ -35,7 +35,8 @@ const VIEW = () => {
   const html = svg ? svg.outerHTML : '';
   const sc = box.querySelector('.ps-scroll'), big = box.querySelector('.ps-big'), note = big && big.offsetParent ? big : box.querySelector('.ps-note.ps-now');   // the new look (Tim, 11 Dec): the step shows big beside the picture
   const sr = sc.getBoundingClientRect(), nr = note ? note.getBoundingClientRect() : null;
-  return { drawn, html, green: /#0D47A1/i.test(box.querySelector('.ps-parts').innerHTML), note: note ? note.textContent : '',
+  return { drawn, html, green: /#0D47A1/i.test(box.querySelector('.ps-parts').innerHTML) || [...box.querySelectorAll('.jd .kd')].some(e => e.textContent.trim()),      // the answer in the picture, or in its box at the top
+    note: note ? note.textContent : '',
     inView: !!nr && nr.top >= sr.top - 2 && nr.bottom <= sr.bottom + 2, tall: sc.scrollHeight > sc.clientHeight + 4, fits: box.classList.contains('ps-new') && sc.scrollHeight <= sc.clientHeight + 4,
     tabs: box.querySelectorAll('.ps-tab').length, tabOn: box.querySelectorAll('.ps-tab.ps-on').length, st: window.AwsajSteps.state() };
 };
@@ -100,6 +101,7 @@ const VIEW = () => {
       await p.evaluate(q => { const S = window.AwsajPlayer.slides, h = [...document.querySelectorAll('#stage .ps-btn')].find(b => (b.closest('[data-q]') || {}).dataset && b.closest('[data-q]').dataset.q === q); window.AwsajPlayer.nav.go(S.indexOf(h.closest('section'))); }, inq); await wait(1400);
       // Steps is in the problem's corner button (probmenu.js): a touch opens the group, Steps is first
       const pm = `#stage section.on .pm[data-q="${inq}"]`;
+      await p.evaluate(() => document.documentElement.classList.remove('g3-showme'));      // with the Guide open, Show me stands in the Guide and leaves the group
       await p.click(pm + ' > .pm-b'); await wait(300);
       const sz = await p.evaluate(s => { const b = document.querySelector(s + ' .ps-btn'), f = document.querySelector(s + ' .pm-g > [data-pm]'); const r = b.getBoundingClientRect(); return { min: Math.min(r.width, r.height), first: f === b }; }, pm);
       ok(sz.min >= 44 && sz.first, `${tag}: the corner button opens its group, Steps first, at least 44 px on screen (${JSON.stringify(sz)})`);

@@ -164,7 +164,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     await icon(p, 'pathway');
     if (SHOT) await p.screenshot({ path: SHOT + '/pathway.png' });
     const u = await clickLink(p);
-    const f = await fresh(u); await f.n.waitForSelector('.pw-rung', { timeout: 20000 }); await f.n.waitForTimeout(500);
+    const f = await fresh(u); await f.n.waitForSelector('.pw-rung.cur', { timeout: 20000 }); await f.n.waitForTimeout(500);
     const s = await f.n.evaluate(g => ({ view: document.getElementById('pw').dataset.view, open: document.querySelector(`.pw-rung[data-grade="${g}"]`).offsetParent ? '1' : '0' }), g);
     ok(s.view === 'full' && s.open === '1', `pathway: the new tab shows the full chain with rung ${g} open (${JSON.stringify(s)})`);
     await f.c.close(); await ctx.close();
