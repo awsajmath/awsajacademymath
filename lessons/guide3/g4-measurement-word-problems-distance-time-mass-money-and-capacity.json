@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "Add 30 minutes, then add 1 hour.",
+   "say": "Add 1 hour, then add 30 minutes.",
    "ask": "When does the movie end?",
    "look_for": {
     "right": "5:45 p.m.",

@@ -149,7 +149,7 @@ attach(L, {
           "Point: “start”, “end”, “jumps”.", "Move a clock's hands from 3:06 to 3:45 with the student.",
           "Writing 41 (counts 3:06 to 3:47). Response: “Stop at the end time.”",
           say="“Jump to 3:10 first. Then how much more?”", student="“The duration is 39 minutes.”", tools=[tl("3:06", "3:45")]),
-        N("In this problem we find an end time.", "70 minutes is more than 1 hour: 1 hour and 10 minutes. Add the minutes, then the hour.",
+        N("In this problem we find an end time.", "70 minutes is more than 1 hour: 1 hour and 10 minutes. Add the hour, then the minutes.",
           ["70 = 60 + 10.", "4:10 + 1 hour = 5:10.", "+ 10 minutes = 5:20.", "Short hand just past 5, long hand on 4."],
           "Frame: “70 minutes is 1 hour and ___ minutes.”", "Turn the clock's long hand round once, then 2 more 5s.",
           "Drawing 4:80 or 4:70. Response: “60 minutes make 1 hour.”", tools=[tl("4:10", "5:20")]),
@@ -280,7 +280,7 @@ _add_support(L, {
                  ["Draw 6 boxes for 6 half hours.", "Write QR 12 over the first 2, QR 5 in each other box.", "Add: 12 + 20 = QR 32."], "“Find the hours first. Then the cost.”",
                  [tl("10:30", "1:30"), {"k": "coins", "bills": [10, 1, 1, 5, 5, 5, 5], "coins": [], "price": "QR 32"}])],
     "exit": [DUR("9:45", "10:15", ["10:00"], "“15 to 10:00. Then 15 more.”"),
-             DUR("1:30", "2:45", ["2:30"], "“15 minutes to 1:45. Then 1 hour.”")],
+             DUR("1:30", "2:45", ["2:30"], "“1 hour to 2:30. Then 15 more.”")],
 })
 
 L["warm4_guides"] = [
@@ -370,7 +370,7 @@ for _s, _i in (("ido", 0), ("wedo", 0), ("wedo", 1), ("youdo", 2), ("exit", 0), 
     if _m:
         _li = re.findall(r"<li>(.*?)</li>", _m.group(1), re.S)
         WP.note(L[_s][_i], steps=["Read it two times."] + _li + ["Why? Point to each jump."])
-WP.note(L["ido"][1], steps=["Read it two times.", "Split 70: 60 + 10.", "Add 10 minutes: 4:20.", "Add 1 hour: 5:20.",
+WP.note(L["ido"][1], steps=["Read it two times.", "Split 70: 60 + 10.", "Add 1 hour: 5:10.", "Add 10 minutes: 5:20.",
                             "Draw the short hand just past 5.", "Draw the long hand on 4.", "Why? Point to the 1 hour jump."])
 WP.note(L["wedo"][2], steps=["Read it two times.", "Step 1: jump from 3:45 to 4:00.", "Jump 35 more: 4:35.",
                              "Step 2: jump from 4:35 to 5:00.", "Jump 15 more: 5:15.", "Add the TV jumps: 25 + 15 = 40.",

@@ -3,20 +3,20 @@
   "goal": "We find: when the bus arrives.",
   "steps": [
    "Start at 8:45.",
-   "Jump on 15 minutes to 9:00.",
-   "Jump on 10 more minutes to 9:10.",
-   "Jump on 1 hour. Where do you land?",
+   "Jump on 1 hour to 9:45.",
+   "Jump on 15 minutes to 10:00.",
+   "Jump on 10 more minutes. Where do you land?",
    "So the bus arrives at 10:10."
   ],
   "why": "From 8:45 to 10:10 is 1 hour and 25 minutes.",
   "say": [
    "Start at 8:45.",
-   "Jump the minutes first.",
-   "It arrives at 10:10."
+   "Jump the hours first.",
+   "It ends at 10:10."
   ],
   "answer": "The bus arrives at 10:10.",
-  "keep": [{"k": "open", "stops": ["8:45", "", "", "?"], "at": [0, 20, 40, 100]}, {"k": "open", "stops": ["8:45", "9:00", "", "?"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"]]}, {"k": "open", "stops": ["8:45", "9:00", "9:10", "?"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"], [1, 2, "+10 min"]]}, {"k": "open", "stops": ["8:45", "9:00", "9:10", "?"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"], [1, 2, "+10 min"], [2, 3, "+1 h"]]}, {"k": "open", "stops": ["8:45", "9:00", "9:10", "10:10"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"], [1, 2, "+10 min"], [2, 3, "+1 h"]]}],
-  "makePics": [-1, -1, -1, {"k": "gk", "p": [["row", ["clk", 9, 10, {"lab": "9:10"}], ["t", "1 hour later: ?", "k", 26], {"gap": 40}]]}]
+  "keep": [{"k": "open", "stops": ["8:45", "", "", "?"], "at": [0.0, 59.5, 79.8, 100.0]}, {"k": "open", "stops": ["8:45", "9:45", "", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "10:10"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}],
+  "makePics": [-1, -1, -1, {"k": "clock", "times": ["10:10"], "shade": [0, 10]}]
  },
  "pre-0": {
   "goal": "We find: 1 kg = ? g.",

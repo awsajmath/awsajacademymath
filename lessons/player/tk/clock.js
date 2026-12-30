@@ -225,12 +225,12 @@
     if (new Set(L.map(x => x.v % 720)).size > 2 && cl) return null; if (L.length > 4 && !dura && (!I.opts.length || /bus|train/.test(Q))) return null;
     if (/in digits/.test(Q)) return L.some(x => x.v === t % 720) ? handsPlan(t % 720, I, { w: past(t % 720), dig: clockTxt(t, false) }) : null;
     const H = Math.floor(D / 60), parts = []; let at = t;
-    let r = D - H * 60;   // the minutes first, then the whole hours: the smallest unit goes first
+    if (H) { parts.push({ d: H * 60, turn: H, c: 'p' }); at += H * 60; }
+    let r = D - H * 60;
     if (r) { const to12 = 60 - at % 60, c = 'og'; let i = 0;
       if (r > to12 && at % 60) { parts.push({ d: to12, c: c[i++], to: 12 }); at += to12; r -= to12; }
       const up = (5 - at % 5) % 5; if (up && r > up && parts.length < 2) { parts.push({ d: up, c: c[i++] }); at += up; r -= up; }
       if (r) { parts.push({ d: r, c: c[Math.min(i, 1)] }); at += r; } }
-    if (H) { parts.push({ d: H * 60, turn: H, c: 'p' }); at += H * 60; }
     if (!parts.length || parts.length > 3) return null;
     // the claim: the end time or the number of minutes that was said
     let jd = '', said = '', ok;
@@ -244,7 +244,7 @@
     const nT = /(minutes?|hours?) (after|later)|^\W*[\d:]+ \+/.test(Q) ? 'time' : 'end time', bf = dura && /then/.test(Q) && L[0] && L[0].v % 720 !== t % 720 && +(Q.match(/(\d+) minutes/) || [])[1]; if (bf && (L[0].v + bf) % 720 === t % 720) st[0].say = `First, ${clockTxt(L[0].v, false)} and ${bf} minutes more is ${y(S(t))}. Start there.`;
     let cur = t, sw = [];
     parts.forEach((p, i) => { const f = cur, lst = i === parts.length - 1; cur += p.d; const n = p.turn ? { a: (f % 60) * 6, b: (f % 60) * 6 + 360, c: p.c, d: p.d } : { a: (f % 60) * 6, b: (f % 60) * 6 + p.d * 6, c: p.c, d: p.d }; sw = p.turn ? [n] : sw.filter(x => x.b - x.a < 360).concat([n]);
-      st.push({ say: (p.turn ? `${p.turn} full turn${p.turn > 1 ? 's' : ''} of the long hand: ${col[p.c](`${i ? '+ ' : ''}${one(p.d)}`)}.` : `Turn the long hand ${p.to === 12 ? 'on to 12' : cur % 5 ? `to ${mw(cur % 60)}` : `to ${cur % 60 ? cur % 60 / 5 : 12}`}: ${col[p.c](`${i ? '+ ' : ''}${one(p.d)}`)}.`) + (askEnd && lst ? '' : dot(` It is ${short(cur)}`)),
+      st.push({ say: (p.turn ? `${p.turn} full turn${p.turn > 1 ? 's' : ''} of the long hand: ${col[p.c](one(p.d))}.` : `Turn the long hand ${p.to === 12 ? 'on to 12' : cur % 5 ? `to ${mw(cur % 60)}` : `to ${cur % 60 ? cur % 60 / 5 : 12}`}: ${col[p.c](`${i ? '+ ' : ''}${one(p.d)}`)}.`) + (askEnd && lst ? '' : dot(` It is ${short(cur)}`)),
         D: { hh: cur, mm: cur % 60, on: 'hm', sw: sw.slice(), dig: askEnd && lst ? '?' : short(cur) }, turn: { from: f, to: cur } }); });
     const sum = parts.length > 1 ? parts.map(p => p.d).join(' + ') : '', last = st[st.length - 1], cv = askEnd && ((out24 && !in24) || (out12 && in24));
     const how = cv ? (out24 ? (end % DAY >= 780 ? 'After noon, add 12 to the hour. ' : end % DAY < 60 ? 'The hour after midnight is 00. ' : '') : (end % DAY >= 780 ? 'More than 12: take away 12, p.m. ' : '')) : '';

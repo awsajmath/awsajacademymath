@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "I count on 25 minutes to 1:45, then 1 hour.",
+   "say": "I count on 1 hour to 2:20, then 25 minutes.",
    "ask": "How long is it from 1:20 to 2:45?",
    "look_for": {
     "right": "1 hour and 25 minutes",
@@ -156,10 +156,10 @@
   },
   {
    "n": 18,
-   "say": "Jump 20 minutes. Then jump 1 hour.",
-   "ask": "What time is 20 minutes after your start?",
+   "say": "Jump 1 hour. Then jump 20 minutes.",
+   "ask": "What time is 1 hour after your start?",
    "look_for": {
-    "right": "From 3:00 p.m. to 4:20 p.m · From 5:45 p.m. to 7:05 p.m. Check: count on 20 minutes, then 1 hour.",
+    "right": "From 3:00 p.m. to 4:20 p.m · From 5:45 p.m. to 7:05 p.m. Check: count on 1 hour, then 20 minutes.",
     "mistake": "Adds 120 minutes, not 1 hour and 20 minutes."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "How long is it from 7:40 to 8:15?",
    "look_for": {
-    "right": "1: 30 · 2: 45 · 3: 35 (20 + 15) · 4: From 3:00 p.m. to 4:20 p.m · From 5:45 p.m. to 7:05 p.m. Check: count on 20 minutes, then 1 hour.",
+    "right": "1: 30 · 2: 45 · 3: 35 (20 + 15) · 4: From 3:00 p.m. to 4:20 p.m · From 5:45 p.m. to 7:05 p.m. Check: count on 1 hour, then 20 minutes.",
     "mistake": "3: Writes 75: takes 740 from 815 like whole numbers."
    }
   },
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Jump to 3:00, then to 3:35. Then jump 1 hour to 4:35.",
+   "say": "Jump 1 hour to 3:50 first, then count on to 4:35.",
    "ask": "How long is Omar at the park?",
    "look_for": {
     "right": "1 hour and 45 minutes",

@@ -3,18 +3,18 @@
   "goal": "We find: the end time.",
   "steps": [
    "Start at 4:15 p.m.",
-   "Jump on 30 minutes to 4:45 p.m.",
-   "Jump on 1 hour. Where do you land?",
+   "Jump on 1 hour to 5:15 p.m.",
+   "Jump on 30 minutes. Where do you land?",
    "So the movie ends at 5:45 p.m."
   ],
   "why": "From 4:15 p.m. to 5:45 p.m. is 1 hour and 30 minutes.",
   "say": [
    "Start at 4:15 p.m.",
-   "Jump the minutes first.",
+   "Jump the hours first.",
    "It ends at 5:45 p.m."
   ],
   "answer": "The movie ends at 5:45 p.m.",
-  "keep": [{"k": "open", "stops": ["4:15", "", "?"], "at": [0, 33.3, 100]}, {"k": "open", "stops": ["4:15", "4:45", "?"], "at": [0, 33.3, 100], "jumps": [[0, 1, "+30 min"]]}, {"k": "open", "stops": ["4:15", "4:45", "?"], "at": [0, 33.3, 100], "jumps": [[0, 1, "+30 min"], [1, 2, "+1 h"]]}, {"k": "open", "stops": ["4:15", "4:45", "5:45"], "at": [0, 33.3, 100], "jumps": [[0, 1, "+30 min"], [1, 2, "+1 h"]]}]
+  "keep": [{"k": "open", "stops": ["4:15", "", "?"], "at": [0.0, 66.7, 100.0]}, {"k": "open", "stops": ["4:15", "5:15", "?"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["4:15", "5:15", "?"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+30 min"]]}, {"k": "open", "stops": ["4:15", "5:15", "5:45"], "at": [0.0, 66.7, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+30 min"]]}]
  },
  "youdo-3": {
   "goal": "We find: how long lunch is.",
@@ -38,18 +38,18 @@
   "goal": "We find: the end time.",
   "steps": [
    "Start at 8:20 a.m.",
-   "Jump on 35 minutes to 8:55 a.m.",
-   "Jump on 1 hour. Where do you land?",
+   "Jump on 1 hour to 9:20 a.m.",
+   "Jump on 35 minutes. Where do you land?",
    "So the trip ends at 9:55 a.m."
   ],
   "why": "From 8:20 a.m. to 9:55 a.m. is 1 hour and 35 minutes.",
   "say": [
    "Start at 8:20 a.m.",
-   "Jump the minutes first.",
+   "Jump the hour first.",
    "It ends at 9:55 a.m."
   ],
   "answer": "The trip ends at 9:55 a.m.",
-  "keep": [{"k": "open", "stops": ["8:20", "", "?"], "at": [0, 35, 95]}, {"k": "open", "stops": ["8:20", "8:55", "?"], "at": [0, 35, 95], "jumps": [[0, 1, "+35 min"]]}, {"k": "open", "stops": ["8:20", "8:55", "?"], "at": [0, 35, 95], "jumps": [[0, 1, "+35 min"], [1, 2, "+1 h"]]}, {"k": "open", "stops": ["8:20", "8:55", "9:55"], "at": [0, 35, 95], "jumps": [[0, 1, "+35 min"], [1, 2, "+1 h"]]}],
+  "keep": [{"k": "open", "stops": ["8:20", "", "?"], "at": [0, 60, 95], "jumps": []}, {"k": "open", "stops": ["8:20", "9:20", "?"], "at": [0, 60, 95], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["8:20", "9:20", "?"], "at": [0, 60, 95], "jumps": [[0, 1, "+1 h"], [1, 2, "+35 min"]]}, {"k": "open", "stops": ["8:20", "9:20", "9:55"], "at": [0, 60, 95], "jumps": [[0, 1, "+1 h"], [1, 2, "+35 min"]]}],
   "pic": {"first": true, "see": []}
  },
  "pre-0": {
