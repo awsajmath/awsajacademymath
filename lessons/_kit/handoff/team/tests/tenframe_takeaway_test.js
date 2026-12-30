@@ -24,7 +24,7 @@ const CASES = [
   for (const [text, ans, ex, cfg, left, gone, n, bond] of CASES) {
     const r = await p.evaluate(([text, ans, ex, cfg]) => {
       const d = window.AwsajTK.defs.tenframe, S0 = d.init(Object.assign({ k: 'tenframe' }, cfg)); S0.col = {};
-      const plan = d.demo({ start: JSON.stringify(S0) }, { text, ans: [ans], ex });
+      const plan = d.demo({ start: JSON.stringify(S0), s: S0, def: d, key: d.key, loaded: Object.assign({ k: 'tenframe' }, cfg) }, { text, ans: [ans], ex });
       if (!plan) return null;
       const S = JSON.parse(JSON.stringify(S0)); plan.steps.forEach(st => st.run(S));
       return { n: plan.steps.length, left: S.f.filter(Boolean).length, gone: Object.keys(S.gone || {}).length, last: plan.steps[plan.steps.length - 1].say.replace(/<[^>]+>/g, ' '),

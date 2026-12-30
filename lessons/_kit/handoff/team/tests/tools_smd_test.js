@@ -9,7 +9,7 @@ const A = process.argv.slice(2), opt = n => { const i = A.indexOf(n); return i <
 const PORT = /^\d+$/.test(A[0]) ? A[0] : 8977, SHOTS = opt('--shots');
 let C = JSON.parse(fs.readFileSync(opt('--list') || path.join(__dirname, 'tools_smd_cases.json')));
 if (opt('--part')) { const [i, n] = opt('--part').split('/').map(Number), L = [...new Set(C.map(c => c.l))]; C = C.filter(c => L.indexOf(c.l) % n === i); }
-let ok = 0, bad = 0; const out = [];
+const { report } = require('./still_there.js'), GONE = []; let ok = 0, bad = 0; const out = [];
 const say = (c, w) => { bad++; console.log('FAIL', c.k, c.l, c.q, w); };
 (async () => {
   const b = await chromium.launch(), by = {}; C.forEach(c => (by[c.l] = by[c.l] || []).push(c));
@@ -33,6 +33,7 @@ const say = (c, w) => { bad++; console.log('FAIL', c.k, c.l, c.q, w); };
           const v = AwsajTK.live().filter(t => t.root && t.root.isConnected), t = v.find(t => !was.has(t)) || v[v.length - 1]; if (!t) return 'did not open'; window.__t = t;
           return { key: t.key, n: t.dplan ? t.dplan.steps.length : 0, mode: t.mode };
         }, c);
+        if (st === 'tool not in the row') { GONE.push(`${c.k} ${c.l} ${c.q}`); continue; }      // its problem has other tools now
         if (typeof st === 'string') { say(c, st); continue; }
         if (!st.n || st.mode !== 'show') { out.push(Object.assign({ st }, c)); if (!c.noplan) say(c, 'no Show me'); else ok++; continue; }
         let still = 0, early = 0, last = '';
@@ -54,5 +55,6 @@ const say = (c, w) => { bad++; console.log('FAIL', c.k, c.l, c.q, w); };
     } catch (e) { by[L].forEach(c => say(c, 'page: ' + String(e).slice(0, 100))); }
     await x.close();
   }
+  if (!report(GONE, C.length)) { bad++; console.log('FAIL too few cases are left'); }
   console.log(ok, 'passed,', bad, 'failed'); await b.close(); process.exit(bad ? 1 : 0);
 })();

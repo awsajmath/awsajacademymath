@@ -21,7 +21,7 @@ const MT = { v: 1, name: 'Ms Noor', grades: ['G3'], groups: [
   { id: 'f1', name: 'Falcons', path: 'iv', strand: 'counting-place-value', start: 'G1', follow: 'G3', since: '2026-12-01' }] };
 const LES = 'lessons/g3-fractions-on-a-number-line/index.html?layout=aplus&bar=simple';
 const CATCH = 'lessons/g4-factors/index.html?layout=aplus&bar=simple#slides&pw=multiplication-division-operations&catch=multiplication-division-operations';
-const shut = async p => { await p.waitForSelector('#partbar .g-cu'); await wait(p, 1500); await p.evaluate(() => window.AwsajSteps && window.AwsajSteps.close()); await wait(p, 300); };
+const shut = async p => { await p.waitForSelector('#partbar .g-cu'); await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.state().open, null, { timeout: 8000 }).catch(() => { }); await wait(p, 500); await p.evaluate(() => window.AwsajSteps && window.AwsajSteps.close()); await wait(p, 300); };
 const wait = (p, n) => p.waitForTimeout(n);
 const route = r => p => p.addInitScript(r => { if (!sessionStorage.getItem('hr')) { sessionStorage.setItem('hr', 1); localStorage.setItem('awsaj_route', JSON.stringify(r)); } }, r);
 const nx = n => async p => { for (let i = 0; i < n; i++) { await p.click('#lyBot [data-sb=next]'); await wait(p, 350); } };

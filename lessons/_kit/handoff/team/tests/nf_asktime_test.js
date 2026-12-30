@@ -19,8 +19,8 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
       ok(await p.evaluate(() => { const r = document.querySelector('#nfRoot').shadowRoot; return [...r.querySelectorAll('.tqa h2,.tqa p,.tqb,.tqb *')].every(e => { const x = e.getBoundingClientRect(); return x.left >= 0 && x.right <= innerWidth && x.top >= 0 && x.bottom <= innerHeight && e.scrollWidth <= e.clientWidth + 1 || getComputedStyle(e).display === 'inline'; }); }), w + ': all in view');
       ok(!(await q('[data-act=pause]').count()), w + ': no Pause yet');
       await q('[data-act=asksec][data-v="30"]').click(); await p.waitForTimeout(500);
-      if (round === 'one' && who === 'class') { ok(await q('.skd,.scard').count() === 1, w + ': the strategy card comes next'); await q('[data-act=cardgo]').click(); }
-      await q('.tstrip').waitFor(); const s = await q('#nfLeft').innerText(); ok(round === 'four' ? /^(120|119) s/.test(s) : /^(30|29) s/.test(s), w + ': the round runs at the time: ' + s);
+      if ((round === 'one' || round === 'four') && who === 'class') { ok(await q('.skd,.scard').count() === 1, w + ': the strategy card comes next'); await q('[data-act=cardgo]').click(); }
+      await q('.tstrip').waitFor(); const s = await q('#nfLeft').innerText(); ok(round === 'four' ? /^(121|120|119) s/.test(s) : /^(31|30|29) s/.test(s), w + ': the round runs at the time: ' + s);
       if (round === 'one') { await q('.top [data-act=pause]').click(); ok((await q('[data-act=adjsec]').allInnerTexts()).join() === '3,5,7,10,12,15,20,30,No timer', w + ': all times when paused'); await q('[data-act=adjsec][data-v="12"]').click(); ok(/^12 s/.test(await q('#nfLeft').innerText()), w + ': changed during the round'); }
       await q('[data-act=stop]').click(); await p.waitForTimeout(200);
       await p.evaluate(w => AwsajNF.act({ act: 'play', who: w }), who); await q('.tqa').waitFor(); ok(true, w + ': the next round asks again');

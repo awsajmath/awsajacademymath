@@ -52,7 +52,7 @@ function skillFit() {
   const K = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/player/xpsheet_skills.json'), 'utf8'));
   let lessons = 0, shown = 0, none = 0, probs = 0, off = 0;
   for (const [id, ms] of Object.entries(d.lessons)) {
-    if (!XP.taught(ms, 3).length) continue;
+    if (/_Mixed_review_\d+$/.test(id) || !XP.taught(ms, 3).length) continue;      // a mixed review day has many skills and no Extra Practice
     lessons++;
     const rec = K.lessons[id];
     if (!rec) { ok(false, `${id}: no skill record in xpsheet_skills.json (run lessons/regen/build_xpskills.js)`); continue; }
