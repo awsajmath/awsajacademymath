@@ -52,9 +52,9 @@
         pick: function (r, t) { return { s: Math.floor(r() * 1e9), t: t.k }; },
         build: function (v, P) {
           var r = K.mulberry(v.s), t = tiers(P)[v.t], c;
-          for (var i = 0; i < 400; i++) { c = def.make(r, t, P, ms); if (c) break; }
+          for (var i = 0; i < 4000; i++) { c = def.make(r, t, P, ms); if (c) break; }
           if (!c) throw new Error(type + ': no problem at this size ' + JSON.stringify(P));
-          c.meta = Object.assign({}, c.meta); c.ans = c.ans || [];
+          c.meta = Object.assign({}, c.meta); c.ans = c.ans || []; c.prompt = c.prompt.replace(/([ap]\.m\.)\.(?!\.)/g, '$1');
           return c;
         }
       });

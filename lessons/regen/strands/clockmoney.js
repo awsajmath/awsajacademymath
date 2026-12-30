@@ -865,4 +865,5 @@
   };
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
+  Regen.moneyPic = moneyPic;   // money2.js draws the same coins and notes
 })(typeof window !== 'undefined' ? window : this);
