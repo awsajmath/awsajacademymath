@@ -12,7 +12,7 @@ co = lambda n: f'{n:,}'
 f1 = lambda v: f'{v:.1f}'.rstrip('0').rstrip('.')
 pl = lambda n, w: f'{co(n)} {w}' + ('' if n == 1 else 's')
 cap = lambda s: s[0].upper() + s[1:]
-rect_ = lambda x, y, w, h, f='#fff', s='#222', k=2, r=0: f'<rect x="{f1(x)}" y="{f1(y)}" width="{f1(w)}" height="{f1(h)}" rx="{r}" fill="{f}" stroke="{s}" stroke-width="{k}"/>'
+rect_ = lambda x, y, w, h, f='#fff', s='#222', k=2, r=0: f'<rect x="{f1(x)}" y="{f1(y)}" width="{f1(w)}" height="{f1(h)}" rx="{r}" fill="{f}" stroke="{s}" stroke-width="{k}"/>' if w > 0 and h > 0 else ''
 ln = lambda x1, y1, x2, y2, c='#222', k=2, e='': f'<path d="M{f1(x1)} {f1(y1)}L{f1(x2)} {f1(y2)}" stroke="{c}" stroke-width="{k}" {e}/>'
 def big(t, z=34, y=56, c='#111'):
     """a big answer in yellow"""
