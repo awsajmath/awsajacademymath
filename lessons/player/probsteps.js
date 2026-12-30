@@ -63,6 +63,9 @@
   const NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?';
   const NUM_RE = new RegExp(NUM, 'g');
   const nums = s => (String(s || '').match(NUM_RE) || []).map(x => +x.replace(/,/g, ''));
+  // the same numbers with their minus sign: "−18, −12" and "(4, −3)", not "7 − 3" or "5-10" (a minus right before a number, after a space or a bracket)
+  const SNUM_RE = new RegExp('(^|[\\s(\\[,:;=<>])[−-](?=\\d)|(?:' + NUM + ')', 'g');
+  const snums = s => { const out = []; let neg = false; String(s || '').replace(SNUM_RE, (m) => { if (/\d/.test(m)) { const n = +m.replace(/,/g, ''); out.push(neg && n ? -n : n); neg = false; } else neg = true; return m; }); return out; };
   const fmt = n => { if (n == null || isNaN(n)) return ''; const r = Math.round(n * 1000) / 1000, s = String(Math.abs(r)), [w, d] = s.split('.');
     return (r < 0 ? '−' : '') + w.replace(/\B(?=(\d{3})+(?!\d))/g, ',') + (d ? '.' + d : ''); };
   const normOps = s => String(s || '').replace(/[−–]/g, '-').replace(/×/g, '*').replace(/÷/g, '/').replace(/(\d)\s*[xX]\s*(\d)/g, '$1 * $2');
@@ -844,17 +847,20 @@
     // more / less than
     const ml = /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(P) || /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(S);
     if (ml) { const d = nv(ml[1]), s0 = nv(ml[3]), op = /more/i.test(ml[2]) ? '+' : '-'; return { kind: 'parts', parts: [partOf({ a: s0, op, b: d, r: calc(s0, op, d) }, type, colSteps)] }; }
-    const pn = nums(P), an = nums(A);
+    // a problem with a number below 0 keeps every minus sign ("Count on in 6s": the 6 is the jump, not one of the numbers)
+    const signed = snums(P).some(x => x < 0), pn = signed ? snums(P.replace(/\b(?:in|by) \d+s\b/g, '')) : nums(P), an = signed ? snums(A) : nums(A);
     // a counting sequence: equal jumps between the numbers shown
-    if (pn.length >= 3) { const d = pn[1] - pn[0]; if (d && pn.every((x, i) => !i || near(x - pn[i - 1], d)) && Math.abs(d) <= 1000 && pn.length <= 12)
-      return { kind: 'parts', parts: [{ vis: 'hops', start: pn[0], hops: pn.slice(1).map((x, i) => ({ from: pn[i], to: x, size: d })), ans: pn[pn.length - 1] + d, seq: true, op: d > 0 ? '+' : '-' }] }; }
+    if (pn.length >= 3) { const d = pn[1] - pn[0];
+      if (signed && an.length === 1 && near(an[0], pn[pn.length - 1] + d)) pn.push(an[0]);   // the last jump lands on the answer, on its own step
+      if (d && pn.every((x, i) => !i || near(x - pn[i - 1], d)) && Math.abs(d) <= 1000 && pn.length <= 12)
+      return { kind: 'parts', parts: [{ vis: 'hops', start: pn[0], hops: pn.slice(1).map((x, i) => ({ from: pn[i], to: x, size: d })), ans: pn[pn.length - 1] + d, seq: true, signed, op: d > 0 ? '+' : '-' }] }; }
     // compare / order: the numbers in a place-value chart
     const ints = arr => [...new Set(arr.filter(x => Number.isInteger(x) && x < 1e6))];
     let cmpNums = ints(pn).filter(x => x >= 10); if (cmpNums.length < 2) cmpNums = ints(nums(A + ' ' + S)).filter(x => x >= 10).slice(0, 4);
-    if (/compare|greater|less|smallest|greatest|largest|order|<|>/.test(low) && cmpNums.length >= 2 && cmpNums.length <= 4 && cmpNums.every(x => x >= 10))
+    if (!signed && /compare|greater|less|smallest|greatest|largest|order|<|>/.test(low) && cmpNums.length >= 2 && cmpNums.length <= 4 && cmpNums.every(x => x >= 10))
       return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
     // place value: one number (tens and ones, partition, digit value, write the number)
-    if (/tens|ones|hundreds|thousands|digit|value|(?:partition|break (?:it |them )?apart)|write the number|place/.test(allLow)) {
+    if (!signed && /tens|ones|hundreds|thousands|digit|value|(?:partition|break (?:it |them )?apart)|write the number|place/.test(allLow)) {
       if (src.from === 'write') { const w = pvWrite(src, P, A); if (w && (src.pvType || !w.none)) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
       const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
@@ -871,7 +877,7 @@
     if (src.pic) return picM();
     // otherwise: the problem's numbers as boxes, each lit when its step uses it
     const chips = ints(pn.length ? pn : nums(S)).slice(0, 8);
-    return { kind: 'chips', list: chips, ans: A || (last.length ? fmt(last[last.length - 1]) : '') };
+    return { kind: 'chips', signed, list: chips, ans: A || (last.length ? fmt(last[last.length - 1]) : '') };
   }
   // a coordinate pair "(3, 2)" (or "(−3, 2)") with plane words: the point, its name, the plane's range (from the card's own
   // grid when it has one: src.grid {x: [lo, hi], y: [lo, hi]})
@@ -2213,9 +2219,9 @@
   /* ---------------------------------------------------------------- which step shows which change */
   // each picture has an ordered list of events (one change each) with the numbers or words that name it; a step that
   // names an event shows it; events no step names are spread between their neighbors; the answer is always last
-  function mentions(st) {
+  function mentions(st, signed) {
     const t = (st.text || '') + ' ' + (st.change || '');
-    return { n: nums(t), w: words(t), t: t.toLowerCase() };
+    return { n: (signed === true ? snums : nums)(t), w: words(t), t: t.toLowerCase() };
   }
   function assign(events, M, ms) {
     let cur = 0;
@@ -2254,7 +2260,7 @@
       const evs = sub.evs.filter(e => !e.final).concat([{ part: oc, what: 'whole', keys: [], i: 'whole', step: M - 2 }, { part: oc, what: 'check', keys: [], i: 'check', step: M - 1 }, { part: oc, what: 'answer', keys: [], final: true, step: M - 1 }]);
       return { model, parts: model.parts, evs, ms: steps.map(mentions), M };
     }
-    const M = steps.length, ms = steps.map(mentions), evs = [];
+    const M = steps.length, sg = !!(model.signed || (model.parts || []).some(p => p && p.signed)), ms = steps.map(s => mentions(s, sg)), evs = [];
     const add = (part, what, keys, extra) => evs.push(Object.assign({ part, what, keys: keys.filter(x => x != null && x !== '') }, extra || {}));
     const parts = model.kind === 'parts' ? model.parts : [model];
     parts.forEach((p, pi) => {
@@ -5634,7 +5640,8 @@
     let t = '';
     if (words) { t = words.textContent.trim().replace(/[.:!]+$/, ''); words.remove(); }
     else if (part) t = `Part ${part}`;
-    else { const x = m.textContent; t = /\b(true|false)\b/i.test(x) && /^\s*so\b/i.test(x) ? 'Answer' : /\b(true|false)\b/i.test(x) || /^\s*check\b/i.test(x) ? 'Check' : /^\s*so\b/i.test(x) && m.classList.contains('ps-so') ? 'Answer' : /[<>]/.test(x) ? 'Compare' : /×|\d\s*(?:[a-z²]+\s+)?by\s+\d/.test(x) ? 'Multiply' : /÷/.test(x) ? 'Divide' : /\+/.test(x) ? 'Add' : /−|\d\s*-\s*\d/.test(x) ? 'Subtract' : ''; }
+    else { const x = m.textContent.replace(/(^|[\s(,=<>])[−-](?=\d)/g, '$1');   // the minus of −3 is a sign, not "Subtract"
+      t = /\b(true|false)\b/i.test(x) && /^\s*so\b/i.test(x) ? 'Answer' : /\b(true|false)\b/i.test(x) || /^\s*check\b/i.test(x) ? 'Check' : /^\s*so\b/i.test(x) && m.classList.contains('ps-so') ? 'Answer' : /[<>]/.test(x) ? 'Compare' : /×|\d\s*(?:[a-z²]+\s+)?by\s+\d/.test(x) ? 'Multiply' : /÷/.test(x) ? 'Divide' : /\+/.test(x) ? 'Add' : /−|\d\s*-\s*\d/.test(x) ? 'Subtract' : ''; }
     if (t) w.insertAdjacentHTML('afterbegin', `<span class="ps-st">${esc(t)}</span>`);
   }
   // the last step ends in a "So" sentence (clarity idea 9): built from the goal ("We find the area." gives "So the area is
