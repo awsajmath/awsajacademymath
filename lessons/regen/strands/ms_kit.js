@@ -54,7 +54,7 @@
           var r = K.mulberry(v.s), t = tiers(P)[v.t], c;
           for (var i = 0; i < 400; i++) { c = def.make(r, t, P, ms); if (c) break; }
           if (!c) throw new Error(type + ': no problem at this size ' + JSON.stringify(P));
-          c.meta = Object.assign({}, c.meta);
+          c.meta = Object.assign({}, c.meta); c.ans = c.ans || [];
           return c;
         }
       });

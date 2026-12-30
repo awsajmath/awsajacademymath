@@ -515,7 +515,81 @@ UNIT_RULES = [
     (r"metric_and_imperial", r"1 mile ≈ 1\.6 km", "ms_rate", rate("mile")),
     (r"Miles_and_kilometres", r"Convert \d+ (?:km|miles)|\d+ miles ≈ km|\d+ km ≈ miles", "ms_rate", rate("m58")),
 ]
-RULES = AREA + UNIT_RULES
+# ---------------------------------------------------------------- scales, rulers, cubes and the things to compare
+def svg_of(r):
+    return getattr(r.get("pic"), "svg", "") or ""
+
+
+def low(ask, pic, **k):
+    return dict(ask=ask, pic=pic, q=0, **k)
+
+
+SCALE_RULES = [
+    (r"Use_scales", r"^Find what each interval is worth", "ms_scale", dict(ask="worth", q=0)),
+    (r"Use_scales", r"^Write the numbers the arrows point to", "ms_scale", dict(ask="two", q=0)),
+    (r"Use_scales", r"^Find 1 interval", "ms_scale", dict(ask="both", q=0)),
+    (r"Use_scales", r"^Write the numbers on the marks", "ms_scale", dict(ask="fill", q=0)),
+    (r"Use_scales", r"^Write the number the arrow points to", "ms_scale", dict(ask="read", q=0)),
+    (r"Measure_mass_in_kilo", r"^Find what each interval is worth", "ms_scale", dict(ask="worth", q=0)),
+    (r"Measure_mass_in_kilo", r"^Write the mass\. \| kg$", "ms_dial", dict(kind="kg", q=0)),
+    (r"Measure_mass_in_kilo", r"^Write the mass\. \| (Each interval is g\. )?kg g$", "ms_dial", lambda m, r: dict(kind="kgg", q=0) if "<circle" in svg_of(r) else dict(_t="ms_scale", ask="both" if m.group(1) else "read", u="kg", q=0)),
+    (r"Measure_in_grams", r"^Read the scale\. \| g$", "ms_dial", dict(kind="g", q=0)),
+    (r"Measure_in_grams", r"^Add the weights", "ms_weights", lambda m, r: dict(q=0, bare=0 if "+" in r["text"] else 1)),
+    (r"Measure_in_millilitres", r"^Read the volume\. \| mL$", "ms_pitcher", dict(kind="ml", q=0)),
+    (r"Measure_capacity_and_volume", r"^(?:Write|Find) the volume\. \| (Each interval is mL\. )?(?:The volume is )?(L )?mL\.?$", "ms_pitcher",
+     lambda m, r: dict(kind="L2" if m.group(2) else "L1", both=1 if m.group(1) else 0, half=0 if m.group(2) or "500 mL" not in (r.get("pictext") or "") + svg_of(r) else 1, q=0)),
+    (r"Temperature", r"^Read the thermometer\. \| 1 mark|^Each mark is worth the same", "ms_therm", dict(q=0)),
+    (r"Temperature", r"^Read the thermometer", "ms_therm", dict(bare=1, q=0)),
+    (r"Temperature", r"^Which is (warmer|colder)\?", "ms_therm", lambda m, r: dict(ask="warm", cold=int(m.group(1) == "colder"), q=0)),
+    (r"inch", r"nearest (half|quarter) inch.*\| inches$|^\| Find the length to the nearest (half) inch", "ms_inch", lambda m, r: dict(d=4 if m.group(1) == "quarter" else 2, q=0)),
+    (r"inch", r"^Write the mark the arrow points to", "ms_inch", dict(ask="mark", d=4, q=0)),
+    (r"Measure_in_millimetres", r"arrow A points to", "ms_inch", dict(ask="mm", one=1, q=0)),
+    (r"Measure_in_millimetres", r"^Find the lengths that the arrows", "ms_inch", dict(ask="mm", q=0)),
+    (r"length_using_objects", r"says: .*Yes or No", "ms_cubelen", lambda m, r: None if re.search(r"gaps|different obj", r["answer"]) else dict(ask="claim", off=1 if "start" in r["answer"] else 0, q=0)),
+    (r"length_using_objects", r"^Count the paper clips|^Now measure the same pencil with paper clips", "ms_cubelen", dict(unit="clips", q="Count the paper clips. How long is the {x}?")),
+    (r"length_using_objects", r"^Count the cubes\. How long", "ms_cubelen", dict(q="Count the cubes. How long is the {x}?")),
+    (r"G1_Measure_in_centimetres", r"starts over cube", "ms_cubelen", dict(look="g1", off=1, q=0)),
+    (r"G1_Measure_in_centimetres|K_Measure_length_in", r"How many cubes long", "ms_cubelen", dict(look="g1", q=0)),
+    (r"G1_Measure_in_centimetres", r"How tall is the tower", "ms_cubelen", dict(tall=1, q=0)),
+    (r"PK_Compare_height", r"^Count the cubes in the tower", "ms_cubelen", dict(tall=1, q=0)),
+    (r"on_a_number_line", r"^Find \d+ ([+−]) \d+\.|^\d+ ([+−]) \d+ = \?", "ms_jumps", lambda m, r: dict(op=m.group(1) or m.group(2), tens=int(bool(re.search(r"[+−] \d0\b", r["text"]))), q=0)),
+    (r"on_a_number_line", r"^Write the number sentence for these jumps\. \| ([+−])", "ms_jumps", lambda m, r: dict(ask="write", op=m.group(1), q=0)),
+    (r"on_a_number_line", r"^\w+ has (?P<a>\d+) riyals\. \w+ gets (?P<b>\d+) riyals more\. Draw", "ms_jumps",
+     lambda m, r: dict(tens=1, u="riyals", q=re.sub(r"\d+", "{b}", re.sub(r"\d+", "{a}", r["text"].split(" Draw")[0], count=1), count=1) + " How many riyals now?")),
+]
+THING_RULES = [
+    (r"Order_lengths", r"^Order the (bars|lines|towers)\b.*?(?:Start with the|from) (\w+)", "ms_abc", lambda m, r: low("order", {"bars": "bar", "lines": "line", "towers": "tower"}[m.group(1)], down=int(m.group(2) in ("tallest", "longest")), lab=int(" cm" in svg_of(r)))),
+    (r"Order_lengths|objects|Compare_height", r"^(?:\| )?Circle the (taller|tallest) tower", "ms_abc", lambda m, r: low("most", "tower", n3=int(m.group(1) == "tallest"))),
+    (r"Compare_lengths_and_heights", r"^Order the lengths\. Start with the (\w+)\. \|$", "ms_abc", lambda m, r: low("order", "bar", down=int(m.group(1) == "longest"), lab=1)),
+    (r"with_a_string", r"^Order the lengths\. Start with the (\w+)", "ms_abc", lambda m, r: low("order", "bar", down=int(m.group(1) == "longest"))),
+    (r"Compare_lengths_and_heights", r"^Circle the word\. \| (?:A|B) is (?:___ than|longer shorter than|shorter longer than)", "ms_abc", lambda m, r: low("word", "bar", lab=int(r["grade"] == "G1"))),
+    (r"Compare_lengths_and_heights", r"^Measure both.*Write <", "ms_both", dict(q=0)),
+    (r"in_centimetres", r"^Which (?:line|ribbon) is longer", "ms_both", dict(ask="longer", q=0)),
+    (r"bar_models", r"^\| Circle the longer bar", "ms_abc", low("most", "bar")),
+    (r"Compare_lengths", r"^\| Circle the longer bar", "ms_abc", low("most", "bar")),
+    (r"objects|Compare_length", r"^\| Circle the longer (?:ribbon|one)|^Circle the longer one", "ms_abc", low("most", "bar")),
+    (r"with_a_string", r"The string is as long as.*Which is (longer|shorter)|^Which is (longer|shorter), the.*string", "ms_string", lambda m, r: dict(ask=m.group(1) or m.group(2), same=int(bool(m.group(1))), q=0)),
+    (r"[Vv]olume|[Cc]apacity", r"^(?:Glass|Bottle|Pitcher) [AB] has ___ water|^Circle the word\. \| The volume in A", "ms_abc", low("word", "water")),
+    (r"[Vv]olume|[Cc]apacity", r"^(?:\| )?Circle the glass with (the most|the least|more|less)", "ms_abc", lambda m, r: low("least" if "l" == m.group(1).split()[-1][0] else "most", "water", n3=int("the" in m.group(1)))),
+    (r"[Vv]olume|[Cc]apacity", r"^Order (?:from (least|most)|the glasses\. Start with the (least|most))", "ms_abc", lambda m, r: low("order", "water", down=int("most" in (m.group(1), m.group(2))))),
+    (r"G1_Compare_volume", r"^Write <, > or =\. \| A B$", "ms_abc", low("sign", "water")),
+    (r"[Vv]olume|[Cc]apacity|empty", r"^(?:\| )?Circle the (?:glass that is|full|empty|nearly full|nearly empty) ?(?:glass)?", "ms_full", dict(ask="which", q=0)),
+    (r"[Vv]olume|[Cc]apacity|empty", r"^(?:\| )?Circle the words?\. (?:\| )?(?:\[PIC\] )?(.*(?:full|empty))$", "ms_full", lambda m, r: dict(q=0, nohalf=int("half" not in m.group(1)))),
+    (r"Measure_capacity", r"^Count the full cups(?: that fill the \w+)?\. \| (.*)", "ms_cups", lambda m, r: dict(q=0, cap=int("capacity" in m.group(1)))),
+    (r"Compare_capacity|Measure_capacity", r"Count the cups\. Write <", "ms_cups", dict(ask="sign", q=0)),
+    (r"Compare_capacity|Measure_capacity", r"greater capacity|(greatest) capacity", "ms_cups", lambda m, r: dict(ask="more", q=0, n=3 if m.group(1) else 0)),
+    (r"Compare_capacity|Measure_capacity", r"smaller capacity", "ms_cups", dict(ask="less", q=0)),
+    (r"PK_Compare_capacity_spring|K_Compare_capacity", r"^(?:\| )?How many cups (?:of water )?fill the", "ms_cups", dict(q=0)),
+    (r"PK_Compare_capacity_spring", r"holds the most", "ms_cups", dict(ask="more", n=3, q=0)),
+    (r"Sort_count", r"^Count each .*Find the total", "ms_groups", dict(q=0)),
+    (r"Sort_count", r"^Count each group\. Circle the group with (more|fewer)", "ms_groups", lambda m, r: dict(ask=m.group(1), q=0)),
+    (r"Compare_mass", r"^How much heavier", "ms_bal", dict(fr=1, q=0)),
+    (r"Compare_mass", r"^Count the cubes\. Circle the (heavier|lighter) one", "ms_bal", lambda m, r: dict(ask=m.group(1), q=0)),
+    (r"Compare_mass", r"^Order from lightest", "ms_bal", dict(ask="order", q=0)),
+    (r"Compare_mass", r"balances? \d+ cubes\. .*Circle the (heavier|lighter)", "ms_bal", lambda m, r: dict(ask=m.group(1), words=1, q=0)),
+    (r"Measure_mass", r"^Circle the heavier one", "ms_bal", dict(ask="heavier", q=0)),
+]
+RULES = AREA + UNIT_RULES + SCALE_RULES + THING_RULES
 _C = [(re.compile(a), re.compile(b), t, p) for a, b, t, p in RULES]
 
 
