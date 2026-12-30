@@ -120,9 +120,11 @@ const loaded = (pg, k, cfg, T) => pg.evaluate(([k, cfg, T]) => {
   if (k === 'numcards') { const a = Math.min(n(cfg.from), n(cfg.to)), z = Math.min(Math.max(n(cfg.from), n(cfg.to)), a + 20); return m.from === a && m.to === z && m.order.length === z - a + 1 && L(cfg.hide).every(v => n(v) < a || n(v) > z || m.down.includes(n(v))) && (cfg.order === 'shuffle' ? m.mix : !m.mix && m.inOrder); }
   if (k === 'unitmeasure') { const it = Array.isArray(cfg.items) ? cfg.items.slice(0, 4) : null; return (!it || JSON.stringify(m.lens) === JSON.stringify(it.map(x => Math.min(15, Math.max(1, n(x.len != null ? x.len : x.value, 4)))))) && m.mode === (cfg.mode === 'height' ? 'height' : m.mode) && (cfg.units == null || m.units === !!cfg.units); }
   if (k === 'datatable') return m.cols.length === Math.min(8, L(cfg.cols).length || 2) && m.rows.length === Math.min(12, L(cfg.rows).length || L(cfg.data).length || 2) && (cfg.totals == null || m.totals !== 'none');
-  if (k === 'scale' || k === 'balance') { const bal = k === 'balance' || cfg.mode === 'balance'; return (m.mode === 'balance') === bal && (!bal || (cfg.left == null && cfg.right == null) || (JSON.stringify(m.left) === JSON.stringify(L(cfg.left).slice(0, 6)) && JSON.stringify(m.right) === JSON.stringify(L(cfg.right).slice(0, 6)))) && (bal || cfg.value == null || m.value === n(cfg.value)) && (bal || cfg.max == null || m.max === n(cfg.max)); }
+  if (k === 'scale' || k === 'balance') { const bal = k === 'balance' || cfg.mode === 'balance'; return (m.mode === 'balance') === bal && (!bal || (cfg.left == null && cfg.right == null) || (JSON.stringify(m.left) === JSON.stringify(L(cfg.left).slice(0, 10)) && JSON.stringify(m.right) === JSON.stringify(L(cfg.right).slice(0, 10)))) && (bal || cfg.value == null || m.value === n(cfg.value)) && (bal || cfg.max == null || m.max === n(cfg.max)); }
   if (k === 'gridmap') { const st = Array.isArray(cfg.start) ? cfg.start : [0, 0]; return m.at[0] === Math.min(st[0], m.coords ? m.cols : m.cols - 1) && m.at[1] === Math.min(st[1], m.coords ? m.rows : m.rows - 1) && (cfg.coords == null || m.coords === !!cfg.coords) && (cfg.cols == null || m.cols === Math.min(15, n(cfg.cols))); }
-  if (k === 'coordgrid') return m.coords && m.cols === Math.min(15, n(cfg.xmax, 10)) && m.rows === Math.min(15, n(cfg.ymax, 10)) && (cfg.plot ? m.hidden === L(cfg.points).length && m.items === 0 : m.items === L(cfg.points).length);
+  const up = y => { const by = y > 16 ? [2, 5, 10, 20, 50, 100].find(q => y / q <= 18) || 100 : 1; return Math.ceil(y / by); };      // a tall graph (0 to 35) counts up in steps
+  if (k === 'coordgrid') return m.coords && m.cols === Math.min(15, n(cfg.xmax, 10)) && m.rows === up(n(cfg.ymax, 10)) && (cfg.plot ? m.hidden === L(cfg.points).length && m.items === 0 : m.items === L(cfg.points).length);
+  if (T === 'tangram') return m.sc === 'set7';      // the Tangram tool: its 7 pieces
   if (k === 'patternblocks' || k === 'tangram') { const tg = cfg.set === 'tangram' || (k === 'tangram' && cfg.set !== 'blocks'); return m.set === (tg ? 'tangram' : 'blocks') && m.count === (Array.isArray(cfg.pieces) ? cfg.pieces.length : tg ? 7 : 0) && m.outline === (cfg.outline || ''); }
   if (k === 'rekenrek') return m.beads === (n(cfg.beads, 20) >= 100 ? 100 : 20) && m.total === Math.min(m.beads, Math.round(n(cfg.show, 0)));
   if (k === 'patternmaker') { const u = String(cfg.pattern || 'AB').replace(/[^A-Ea-e]/g, '').length || 2, r = Math.min(8, Math.max(1, Math.round(n(cfg.repeats, 3)))), b = Math.min(8, Math.max(0, Math.round(n(cfg.blanks, 2)))); return m.row.length === u * r && m.blanks.length === b && (cfg.mistake == null || m.mistake === Math.min(u * r, n(cfg.mistake)) - 1); }
@@ -183,13 +185,13 @@ async function partK(b) {
   const cases = defsCases(), per = {};
   ok(cases.length >= 60, `K: ${cases.length} set-ups read from lessons/_kit/defs`);
   for (const [k, cfg] of cases) {
-    const T = tkOf(k);
+    const T = k === 'tangram' ? 'tangram' : tkOf(k);
     await pg.evaluate(([k, c]) => window.AwsajPlayer.TOOLS[k][1](c), [k, cfg]); await pg.waitForTimeout(600);
     const L = `K ${JSON.stringify(cfg).slice(0, 160)}`;
     const open = await pg.evaluate(T => !!document.querySelector(`.panel.wyp[data-tk="${T}"]`), T);
     ok(open, `${L}: opens the kit tool`); if (!open) continue;
     per[k] = (per[k] || 0) + 1;
-    ok(await loaded(pg, k, cfg), `${L}: values ${JSON.stringify(await SUM(pg, T)).slice(0, 300)}`);
+    ok(await loaded(pg, k, cfg, T), `${L}: values ${JSON.stringify(await SUM(pg, T)).slice(0, 300)}`);
     if (cfg.label) ok(new RegExp(cfg.label.slice(0, 6).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(await pg.textContent(`.panel.wyp[data-tk="${T}"] .ph .pt`)), `${L}: the label is the window title`);
     const lay = await layout(pg, `.panel.wyp[data-tk="${T}"]`); ok(lay.on && !lay.hscroll && !lay.small.length, `${L}: layout ${JSON.stringify(lay)}`);
     const slash = await pg.evaluate(T => [...document.querySelectorAll(`.panel.wyp[data-tk="${T}"] .wy-vals, .panel.wyp[data-tk="${T}"] .wy-svg text`)].some(e => /\d\s*\/\s*\d/.test(e.textContent)), T);

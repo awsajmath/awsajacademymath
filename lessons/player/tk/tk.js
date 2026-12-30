@@ -415,7 +415,11 @@
     const row = v0(ctx.v.mrow) ? ctx.v.mrow.offsetHeight : 0;
     // A+: words a little smaller in the column before the column is given up (under the picture they took its height)
     const bad = () => ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx);
-    if (on && z > 1 && bad()) { let q = z - 0.05; for (; q > 0.95; q -= 0.05) { ctx._colZ = [z, q.toFixed(2)]; barRow(ctx); stackRow(ctx); if (!bad()) break; } if (q <= 0.95) { ctx._colZ = null; barRow(ctx); stackRow(ctx); } }
+    const lay = () => { barRow(ctx); stackRow(ctx); };
+    const smaller = () => { if (!(z > 1 && bad())) return; let q = z - 0.05; for (; q > 0.95; q -= 0.05) { ctx._colZ = [z, q.toFixed(2)]; lay(); if (!bad()) break; } if (q <= 0.95) { ctx._colZ = null; lay(); } };
+    if (on) smaller();
+    // still too full: a tall picture gives the column some of its own width, before the controls go under it
+    if (on && tall && !wide && bad()) { const most = Math.min(sw + 100, r.clientWidth * 0.5), set = w => { r.style.setProperty('--wy-sw', w + 'px'); lay(); }; for (let w = sw + 20; w <= most && bad(); w += 20) { set(w); smaller(); } if (bad()) set(sw); }
     if (on && (bad() || (!wide /* the old picture is still there while the window grows */ && r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
       ctx._sideNo = z + ':' + nCtl(ctx) + (wide ? 'w' + Math.round(r.clientHeight / 20) : ''); r.classList.remove('wy-side'); return true;
     }
