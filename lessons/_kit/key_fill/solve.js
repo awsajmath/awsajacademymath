@@ -16,7 +16,8 @@ const srv = http.createServer((q, r) => { const p = path.join(ROOT, decodeURICom
       await p.evaluate(() => { window.LESSON = {}; window.AwsajPlayer = { nav: { mode: () => 'sheet', cur: () => 0, toast() { } }, hist: { push() { } }, answer: { sync() { } }, tool: () => 'point', setTool() { } }; });
       await p.evaluate(x => { window.KEY_FIXES = x; }, FIX); for (const s of SRC) await p.evaluate(s);
       R[f] = await p.evaluate(D => window.keyFill().map(r => { const c = document.querySelector(`[data-q="${r.q}"]`); if (!r.ans || !c || c.querySelector('[data-kf]')) return r;
-        const d = keyDraw(c, r.pt, r.ans, D[r.sig]).d; if (d.length) r.d = d; return r; }), DRAW);
+        let f = D[r.sig]; const w = typeof f === 'string' && /(^|;)\s*w /.test(f); if (w && (r.c.length || (r.m || []).length)) f = f.split(';').filter(p => !/^\s*w /.test(p)).join(';'); else if (w) r.open = [];      // the boxes in the picture: once
+        const d = keyDraw(c, r.pt, r.ans, f).d; if (d.length) r.d = d; return r; }), DRAW);
     } catch (e) { bad++; console.error(f, String(e).slice(0, 300)); }
   }));
   fs.writeFileSync(out, JSON.stringify(R)); await b.close(); srv.close(); process.exit(bad ? 1 : 0);
