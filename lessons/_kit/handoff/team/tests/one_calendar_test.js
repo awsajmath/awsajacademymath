@@ -122,7 +122,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   // ---- the lesson player and the End of lesson card
   await p.goto(BASE + 'lessons/' + LESSON + '/?layout=aplus&bar=simple&pw=grade'); await p.waitForSelector('#aphdr .ly-k', { timeout: 30000 });
   await p.waitForFunction(() => window.AwsajSeq && window.AwsajSeq.ready, null, { timeout: 30000 }); await p.waitForTimeout(1200);
-  const PL = await p.evaluate(() => ({ k: document.querySelector('#aphdr .ly-k').textContent, u: (document.querySelector('.ly-left b') || {}).textContent }));
+  const PL = await p.evaluate(() => ({ k: document.querySelector('#aphdr .ly-k').textContent, u: (document.querySelector('#lyUnit b') || {}).textContent }));
   ok(PL.k === 'Week 15 · lesson 38 of 40', 'player header: ' + PL.k);
   ok(PL.u === 'Operations and Algebra · lesson 2 of 4', 'player unit bar: ' + PL.u);
   await p.evaluate(() => window.AwsajEndLesson && AwsajEndLesson.open(true)); await p.waitForSelector('#flEnd .fe-meta', { timeout: 10000 });

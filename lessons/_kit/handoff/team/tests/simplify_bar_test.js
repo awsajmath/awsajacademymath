@@ -5,7 +5,7 @@
 // The A+ player now opens in the one-top-bar layout ("ly44", design review 44a, Tim 19 Dec; lessons/player/coach.js). There
 // the same buttons live in named places, each with its word: the bottom bar (Back, the count, Next, Clear, Show answer, and
 // the pins), the pen rail (Pointer, Pen, Highlight, Magic, Board, zoom, Undo, Redo, Full screen; Eraser in the Pen's flyout), the top
-// bar (Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; Magic answer in
+// bar (Back to..., TOOLS Number Fluency, Resources, Print, How this works, More; Magic answer in
 // More). Each check below says what it protects and checks it on that layout (W3 Fixes, 20 Dec); classic keeps the 7.
 //   node lessons/_kit/handoff/team/tests/simplify_bar_test.js PORT [slug ...]
 require('./teacher_view.js');
@@ -41,8 +41,8 @@ async function lyLayout(p, tag) {
   ok(/Slide \d+ of \d+/.test(L.count), `${tag}: the count between Back and Next (${L.count.replace(/\s+/g, ' ')})`);
   // the rail: the pens (Pen, Magic color), Board, zoom, Undo, Redo and Full screen, each with its word under it
   ok(L.rail.map(x => x.w).join() === 'Pointer,Pen,Highlight,Magic,Board,In,Out,Focus,Undo,Redo,Full screen', `${tag}: the rail reads Pointer, Pen, Highlight, Magic, Board, In, Out, Focus, Undo, Redo, Full screen (${L.rail.map(x => x.w)})`);
-  // the top bar: Back to..., VIEW Slides | PDF | Both, TOOLS Number Fluency, Resources, Print, How this works, More; every button has a word
-  ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,apHl,lyHow,sbMoreBtn', `${tag}: top bar: Back, the VIEW switch (Slides | PDF | Both), the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, the little highlight button (Ana, 28 Dec), How this works, More (${L.top.map(x => x.id)})`);
+  // the top bar: Back to..., TOOLS Number Fluency, Resources, Print, How this works, More; every button has a word
+  ok(L.top.map(x => x.id).join() === 'apBack,lesson,nf,apRes,apHdrPrint,apHl,lyHow,sbMoreBtn', `${tag}: top bar: Back, the Lesson | Number Fluency switch (wave 3 puts it after Back), Resources, Print, the little highlight button (Ana, 28 Dec), How this works, More (${L.top.map(x => x.id)})`);
   ok(L.top.every(x => x.w.length > 1 || x.id === 'apHl') && /^Back to /.test(L.top[0].w), `${tag}: every top-bar button has a word; Back names its target (${L.top.map(x => x.w).join(' | ')})`);
   // big: the teaching buttons (bottom bar and rail) 44 px or more each way (the site's touch size; the old simple bar was
   // 48 px tall). The top bar's buttons are built 38-40 px tall in a 64 px bar (design 44a): kept at 38 px or more
@@ -63,7 +63,7 @@ async function lesson(b, slug, layout) {
   await p.waitForTimeout(800);
   const tag = `${slug} ${layout}`;
   const ly = await p.evaluate(() => document.documentElement.classList.contains('ly44'));
-  const S = ly ? { pen: '#apPen [data-rk=pen]', point: '#apPen [data-rk=point]', mgcolor: '#apPen [data-rk=color]', fs: '#apPen [data-pa=fs]', pdf: '#aphdr [data-lv=pdf]', slides: '#aphdr [data-lv=slides]', view: '#aphdr .ly-view' }
+  const S = ly ? { pen: '#apPen [data-rk=pen]', point: '#apPen [data-rk=point]', mgcolor: '#apPen [data-rk=color]', fs: '#apPen [data-pa=fs]', pdf: '#lyBot [data-lv=pdf]', slides: '#lyBot [data-lv=slides]', view: '#lyBot .ly-view' }
     : { pen: '#sbar [data-sb=pen]', mgcolor: '#sbar [data-sb=mgcolor]', fs: '#sbar [data-sb=fs]', pdf: '#sbView [data-v=pdf]', slides: '#sbView [data-v=slides]', view: '#sbView' };
   if (layout === 'aplus') ok(ly, `${tag}: the A+ player opens in the one-top-bar layout (ly44)`);
   if (ly) await lyLayout(p, tag);
@@ -230,7 +230,7 @@ async function lesson(b, slug, layout) {
     r: Math.max(...[...document.querySelectorAll('#sbar .sb-b')].map(x => x.getBoundingClientRect().right)) }));
   ok(pinned.ids.join() === (ly ? 'xp' : 'hl,undo,xp'), `${tag}: 3 pins kept after reload (${pinned.ids})`);
   if (!ly) ok(pinned.sw <= pinned.cw && pinned.r <= 1366, `${tag}: with 3 pins nothing is cut off at 1366 px`);
-  else ok(await p.evaluate(() => { const bs = [...document.querySelectorAll('#lyBot .sb-b, #lyBot #sbCount, #lyBot #lyUnit, #lyBot #coachBarF')].filter(x => x.offsetWidth).map(x => x.getBoundingClientRect());
+  else ok(await p.evaluate(() => { const bs = [...document.querySelectorAll('#lyBot .sb-b, #lyBot #sbCount, #lyBot .ly-view, #lyBot #coachBarF')].filter(x => x.offsetWidth).map(x => x.getBoundingClientRect());
     return bs.every(b => b.left >= 0 && b.right <= innerWidth + 0.5) && bs.every((a, i) => bs.every((c, j) => i === j || !(a.left < c.right - 1 && c.left < a.right - 1))); }),
     `${tag}: with 3 pins nothing is cut off or overlapping in the bottom bar at 1366 px`);
   await p.evaluate(() => window.__hit = new Set()); await p.evaluate(() => document.addEventListener('click', e => window.__hit.add(e.target), true));

@@ -36,7 +36,7 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     if (!ly) ok(hdr.join() === 'apBack,coachChip,apHdrPrint', `${tag}: top bar Back, title, the timer chip, Print (${hdr})`);
     else {
       const T = await p.evaluate(() => ({ title: !![...document.querySelectorAll('#aphdr b')].find(b => b.offsetWidth && b.textContent.trim().length > 3 && !b.closest('button')), chip: !!document.querySelector('#coachRow #coachChip') }));
-      ok(hdr.join() === 'apBack,lesson,nf,slides,pdf,both,apRes,apHdrPrint,apHl,lyHow,sbMoreBtn' && T.title && T.chip, `${tag}: top bar Back, title, VIEW, TOOLS with Print and the highlight button; the timer chip in the lesson-parts row (${hdr}; title ${T.title}, chip in the row ${T.chip})`);
+      ok(hdr.join() === 'apBack,lesson,nf,apRes,apHdrPrint,apHl,lyHow,sbMoreBtn' && T.title && T.chip, `${tag}: top bar Back, title, TOOLS with Print and the highlight button; the timer chip in the lesson-parts row (${hdr}; title ${T.title}, chip in the row ${T.chip})`);
     }
     const BAR = ly ? '#lyBot' : '#sbar';   // the toolbar: ly44's bottom bar (its #sbar is display: contents)
     const H = await box(p, '#aphdr'), R = await box(p, '#coachRow'), PB = await box(p, '#coachRow #partbar'), D = await box(p, '#apdeck'), S = await box(p, '#stage'), B = await box(p, BAR), RL = ly ? await box(p, '#apPen') : null;
@@ -54,9 +54,9 @@ const box = (p, s) => p.evaluate(s => { const e = document.querySelector(s); if 
     if (!ly) ok((await p.$$eval('#sbar .sb-in > .sb-b', x => x.length)) === 9, `${tag}: 9 buttons (7 + Full screen + Magic color) and the Slides | PDF switch`);
     else {
       const N = await p.evaluate(() => ({ bar: [...document.querySelectorAll('#lyBot .sb-in > .sb-b')].filter(x => x.offsetWidth).map(x => x.dataset.sb), rail: [...document.querySelectorAll('#apPen > button')].filter(x => x.offsetWidth).map(x => x.dataset.rk || x.dataset.pa),
-        view: [...document.querySelectorAll('#aphdr [data-lv]')].map(x => x.dataset.lv) }));
+        view: [...document.querySelectorAll('#lyBot [data-lv]')].map(x => x.dataset.lv) }));
       ok(N.bar.join() === 'back,next,clear,answer' && N.rail.join() === 'point,pen,hl,color,board,zin,zout,focus,undo,redo,fs' && N.view.join() === 'slides,pdf,both',
-        `${tag}: the buttons: bottom bar Back, Next, Clear, Show answer; rail Pointer, Pen, Highlight, Magic color, Board, zoom, Undo, Redo, Full screen; Slides | PDF | Both in the top bar (${N.bar} / ${N.rail} / ${N.view})`);
+        `${tag}: the buttons: bottom bar Back, Next, Clear, Show answer; rail Pointer, Pen, Highlight, Magic color, Board, zoom, Undo, Redo, Full screen; Slides | PDF | Both in the bottom bar (${N.bar} / ${N.rail} / ${N.view})`);
     }
     // resize: drag the edge, the slide refits
     const e0 = await box(p, '#apEdge');

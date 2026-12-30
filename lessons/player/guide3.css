@@ -398,6 +398,9 @@ html[data-look=dark] #guide .g3must .g3lab{color:#8FB8F0}
 #guide .g3mtb{display:flex;align-items:center;gap:6px;min-width:0;min-height:44px;padding:3px 12px 3px 6px;border:2px solid #1A1614;border-radius:22px;background:#fff;color:#1A1614;font:700 15px/1.1 Lexend,sans-serif;text-align:left;cursor:pointer}
 #guide .g3mti{flex:none}
 #guide .g3mtr:is([data-n="3"],[data-n="6"])>button,#guide .g3mtr[data-n="5"]>button:nth-child(-n+3){gap:4px;padding:3px 6px 3px 4px;font-size:14px}
+/* a narrow panel (Both): one tool on each line, so the names do not run over each other */
+#guide .g3mt{container-type:inline-size}
+@container (max-width:235px){#guide .g3mtr[data-n]>button.g3mtb:nth-child(n){grid-column:1/-1}}
 #guide .g3mtb:hover{background:#F6EEDC}
 #guide .g3mtb:focus-visible{outline:3px solid #F2B705;outline-offset:1px}
 #guide .g3mtn{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#F6C96A;color:#1A1614;font-weight:800;font-size:14px}

@@ -223,13 +223,15 @@
 /* The one-top-bar lesson screen (Tim, 19 Dec: design review 44, "Option A, One strong top bar", picture
    ux-audit/mockups/44a-player-option-a.png). It regroups the Coach layout's own buttons; nothing is rebuilt, every button
    still presses the one it pressed before, so every feature and key works as it did.
-   - Top bar (black): "‹ Back to <where you came from>" and the kicker + title | VIEW: Slides · PDF · Both | TOOLS: Number
+   - Top bar (black): "‹ Back to <where you came from>" and the kicker + title | TOOLS: Number
      Fluency · Resources · Print · How this works · More (the toolbar's More menu, Settings and Feedback in it).
    - The lesson-parts row under it (partbar.js), with the lesson clock, the Stations timer and the fold button at its end.
    - The pen rail with a word under every button, in groups PENS / ZOOM / UNDO (aplus.js), Full screen at its foot.
    - The Guide on the right with a black heading bar; Best tools, Materials and Teach it as shaded boxes (coach.css).
-   - The bottom bar: Unit (the lesson sequence timeline, seqbar.js, in a pop-up), big Back and Next with the slide count
-     between, Clear and Answer (simplebar.js's row, moved here).
+   - The bottom bar: VIEW: Slides · PDF · Both (Ana, 30 Dec: at the left end, it was in the top bar), big Back and Next with
+     the slide count between, Clear and Answer (simplebar.js's row, moved here).
+   - Under the Guide, at the foot of its panel: Unit (the lesson sequence timeline, seqbar.js, in a pop-up; Ana, 30 Dec: it
+     was in the bottom bar). It stays while the Guide scrolls; with the panel folded it is an icon.
    - Both: the slide and the student sheet side by side; the Guide slims to its Teach it strip ("Open the full Guide").
    - How this works: a labeled map of the screen (window.AwsajLayoutMap: the parts are data, a later tour can reuse them).
    Off on this device: localStorage awsajPlayer:ly44 = off (or ?ly=old). */
@@ -283,13 +285,13 @@
     const hdr = $('#aphdr'), back = $('#apBack'), ttl = hdr.querySelector('.ttl');
     const gl = el('div', 'ly-g ly-gl'); hdr.insertBefore(gl, hdr.firstChild); gl.appendChild(back); if (ttl) { gl.appendChild(ttl); ttl.insertBefore(el('small', 'ly-k'), ttl.firstChild); }
     const has = !!(L.sheet || L.sheetHtml);
-    const gv = el('div', 'ly-g ly-view', `<i class="ly-gh">View</i><div class="ly-seg" role="group" aria-label="View">` +
+    const gv = el('div', 'ly-g ly-view', `<div class="ly-seg" role="group" aria-label="View">` +
       `<button type="button" data-lv="slides" title="Slides: one slide at a time">${icon('presentation')}<span>Slides</span></button>` +
       `<button type="button" data-lv="pdf" class="pdf" title="${has ? 'PDF: the student sheet here in the player, with the same pens (S)' : 'This lesson has no student sheet yet'}"${has ? '' : ' disabled'}>${icon('file-text')}<span>PDF</span></button>` +
       `<button type="button" data-lv="both" title="${has ? 'Both: the slide and the student sheet side by side' : 'This lesson has no student sheet yet'}"${has ? '' : ' disabled'}>${icon('columns-2')}<span>Both</span></button></div>`);
-    gl.after(gv);
+    const bot = $('#lyBot'), left = el('div', 'ly-left'); left.appendChild(gv); bot.insertBefore(left, bot.firstChild);
     const gt = el('div', 'ly-g ly-tools', '<i class="ly-gh">Tools</i><div class="ly-tb"></div>');
-    gv.after(gt); tools = gt.querySelector('.ly-tb');
+    gl.after(gt); tools = gt.querySelector('.ly-tb');
     const pr = $('#apHdrPrint'); if (pr) tools.appendChild(pr);
     const how = el('button', 'ap-btn', `${icon('circle-help')}<span class="bl">Help</span>`); how.type = 'button'; how.id = 'lyHow'; how.dataset.help = '';
     how.title = 'Help: see how this screen works, or how to do a job'; how.setAttribute('aria-haspopup', 'dialog'); tools.appendChild(how);   // opens home/help.js (data-help)
@@ -326,7 +328,7 @@
   function curView() { return both ? 'both' : sheetView() ? 'pdf' : 'slides'; }
   function syncView() {
     const v = curView();
-    $$('#aphdr [data-lv]').forEach(b => { const on = b.dataset.lv === v; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+    $$('#lyBot [data-lv]').forEach(b => { const on = b.dataset.lv === v; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
   }
   function setView(v) {
     try { localStorage.setItem(VK, v === 'both' ? 'both' : ''); } catch (e) { }
@@ -378,14 +380,14 @@
     if (f && box) { const r = f.getBoundingClientRect(), b = box.getBoundingClientRect(); box.scrollTop += (r.top + r.height / 2) - (b.top + b.height / 2); }
   }
 
-  /* ---------------------------------------------------------------- the bottom bar: Unit, Back / Next, Clear / Answer */
-  let unitB, unitPop;
+  /* ---------------------------------------------------------------- the bottom bar: View, Back / Next, Clear / Answer; Unit under the Guide */
+  let unitB, unitBox, unitPop;
   function buildBottom() {
     const bot = $('#lyBot'); if (!bot) return;
     unitB = el('button', 'ly-unit', `${icon('list')}<span class="ly-ut"><small>Unit</small><b></b></span>${icon('chevron-up')}`); unitB.type = 'button'; unitB.id = 'lyUnit';
     unitB.setAttribute('aria-haspopup', 'dialog'); unitB.setAttribute('aria-expanded', 'false'); unitB.hidden = true;
     unitB.onclick = e => { e.stopPropagation(); openUnit(unitPop.hidden); };
-    const left = el('div', 'ly-left'); left.appendChild(unitB); bot.insertBefore(left, bot.firstChild);
+    unitBox = el('div', 'ly-ub ap-ui'); unitBox.id = 'lyUb'; unitBox.hidden = true; unitBox.appendChild(unitB); $('#apdeck').appendChild(unitBox);
     const lab = el('span', 'ly-this', 'This slide'); bot.appendChild(lab);
     unitPop = el('div', 'ly-unitpop ap-ui', '<div class="ly-uph"><b>Unit</b><span></span><button type="button" class="ly-x" aria-label="Close">' + icon('x') + '</button></div><div class="ly-upb"></div>');
     unitPop.id = 'lyUnitPop'; unitPop.hidden = true; unitPop.setAttribute('role', 'dialog'); unitPop.setAttribute('aria-label', 'Every lesson and assessment of the unit');
@@ -398,7 +400,7 @@
     if (!unitB) return;
     const S = window.AwsajSeq, w = S && S.where ? S.where() : null;
     const row = $('#seqbar');
-    unitB.hidden = !(w && row);
+    unitB.hidden = unitBox.hidden = !(w && row); root.classList.toggle('ly-hasub', !unitB.hidden);
     if (!w) return;
     const name = w.kind === 'grade' ? (w.unit ? w.unit : w.grade) : [w.strand, w.rung].filter(Boolean).join(' · ');
     const t = (name || 'This unit') + (w.n ? ' · lesson ' + w.n + ' of ' + w.N : '');
@@ -417,7 +419,7 @@
   // walk the same list (window.AwsajLayoutMap.items, .rect(item), .open(), .close()).
   const ITEMS = [
     { id: 'back', sel: '#apBack', t: 'Back', d: 'Back to the page you came from.', at: 'below' },
-    { id: 'view', sel: '#aphdr .ly-view', t: 'View', d: 'Slides, the PDF sheet, or Both side by side.', at: 'below' },
+    { id: 'view', sel: '#lyBot .ly-view', t: 'View', d: 'Slides, the PDF sheet, or Both side by side.', at: 'above' },
     { id: 'tools', sel: '#aphdr .ly-tools', t: 'Tools', d: 'Number Fluency, Resources, Print, this map. More has every other button, Settings and Feedback.', at: 'below' },
     { id: 'nf', sel: '#nfRoot', t: 'Number Fluency', d: 'Tap the problem to pause and change the seconds or the level. Tap Lesson at the top to go back to your slide.', at: 'center' },
     { id: 'parts', sel: '#coachRow .pb-track', t: 'Lesson parts', d: 'Whole class shows every slide. 2 groups and 3 groups show the short lesson. Tap any part, gray ones too.', at: 'below' },
@@ -432,7 +434,7 @@
   ];
   let map;
   function rect(it) {
-    if (root.classList.contains('nf-over') && !['back', 'view', 'tools', 'nf'].includes(it.id)) return null;   // under Number Fluency: only what shows
+    if (root.classList.contains('nf-over') && !['back', 'tools', 'nf'].includes(it.id)) return null;   // under Number Fluency: only what shows
     let e = $(it.sel); if (it.id === 'nf' && e && e.shadowRoot) e = e.shadowRoot.querySelector('.nf'); if (!e) return null;
     const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return null;
     const r = e.getBoundingClientRect(); if (r.width < 4 || r.height < 4) return null;
