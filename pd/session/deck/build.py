@@ -63,12 +63,12 @@ slide('0', 'Leave with 3 things', 'ready to use',
       '<div class="b3 g"><u>Session 2</u><b>3</b><h2>Your first lesson</h2><p>Opened, one We Do taught, one tool and one support chosen.</p></div></div>'
       '<p class="tip"><b>How we work:</b> one partner is on the computer. The other reads the steps. <b>Both write, each in your own book.</b> Swap at every new number.</p>',
       notes='Say: "Students start on Monday, January 4. Everything you do today is real, and you will use it this week." Point to the 3 things. Explain how partners work, and that each person keeps their own book.')
-slide('0', 'Open the site', 'in its own tab', two(
-      steps(['Open <b>Ma3loomat</b>: Elementary, then <b>Elementary Math</b>. Or type <b>awsajmath.cultivatingthedigital.org</b>', 'Inside Ma3loomat? Tap the <b>full screen button</b>, bottom left. The site opens in its own tab.',
-             'Check the address, then <b>bookmark it</b>: Ctrl+D. Always use this bookmark.', 'Second tab: the <b>pair page</b>. Add <b>/pd/session/</b> to the address. Tap your grade.'])
-      + '<p class="tip"><b>Your groups are saved in this tab’s address.</b> Inside Ma3loomat you will not see them.</p>',
-      shot('home', 740, [('2', 20, 712, 44, 44)], alt='Home, with the full screen button at the bottom left')), secs=90, who='Pairs', team=True,
-      notes='Walk around and check two things: the address, and the bookmark. Groups are saved in one browser at one address. Inside Ma3loomat the site runs in a frame, and the frame does not share what is saved. If the network is slow, start with the site only.', cut='Skip the pair page and use the book.')
+slide('0', 'Open the site', 'and bookmark it', two(
+      steps(['Open a new tab. Type <b>awsajmath.cultivatingthedigital.org</b>', '<b>Bookmark it:</b> Ctrl+D. Always open the site from this bookmark. Your groups are saved here.',
+             'Second tab: the <b>pair page</b>. The same address, then <b>/pd/session/</b>', 'Tap your grade there. It has your own links.'])
+      + '<p class="tip"><b>Inside Ma3loomat?</b> The site is there too, but groups you make there may not show here.</p>',
+      shot('home', 740, alt='Home, with the yellow Set up my groups bar at the top')), secs=90, who='Pairs', team=True,
+      notes='Walk around and check two things: the address, and the bookmark. Groups are saved in one browser at one address. Inside Ma3loomat the site runs in a frame, and a frame can keep its own separate groups. If the network is slow, start with the site only.', cut='Skip the pair page and use the book.')
 # ---------------------------------------------------------------- 1 Pathways and paces
 slide('1', 'Two pathways', 'first choice',
       '<div class="paths"><div class="pw"><h2>Grade level pathway</h2><p>Your grade, unit by unit. New grade level work, with support for students who need it.</p>'
@@ -166,7 +166,7 @@ slide('4', 'Tool hunt', 'on your own first lesson', two(
       '<div class="hunt">' + ''.join(f'<label><input type="checkbox"><i class="n">{i}</i><span>{t}</span></label>' for i, t in enumerate((
       '<b>Guide:</b> go to <b>We Do 2</b>. Read the <b>SAY</b> line to your partner.', '<b>Show me:</b> tap it in the Guide. How many steps?', '<b>Class echo:</b> say it together.',
       '<b>The +</b> on the problem: make it <b>Harder</b>, then <b>Easier</b>.'), 1)) + '</div>',
-      '<div class="side"><p class="tip"><b>No + on the problem?</b> Try the next slide. Some problems do not have it.<br><br><b>Grade 3, Standard or Priority:</b> open <b>Factor pairs</b> from the pair page for number 4.</p>'
+      '<div class="side"><p class="tip"><b>No + on your We Do 2?</b> Some problems do not have it. Open one of these from the pair page and go to We Do 2:<br><b>PK4 to Grade 2:</b> 1 more<br><b>Grades 3 to 5:</b> Factor pairs</p>'
       '<p class="tip w"><b>Done early?</b> Tap <b>PDF</b>, then <b>Both</b>, at the bottom left. What changes?</p></div>'), secs=180, who='Pairs', lab='4a',
       notes='Use We Do 2, not We Do 1: We Do 1 is a partner talk, with the same SAY line in every lesson. Swap who is on the computer after number 2. Tap each line on the board as most pairs finish it.', cut='Do 1 and 4.')
 slide('4', 'Show me, Play, Try it', 'inside a tool', two(
@@ -277,7 +277,7 @@ open(os.path.join(HERE, 'run-sheet.html'), 'w', encoding='utf-8').write(f'''<!do
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #D6CDBD;padding:5px 6px;vertical-align:top;text-align:left}}td:first-child{{white-space:nowrap;width:18mm}}td:nth-child(2){{width:42mm}}td:nth-child(4){{width:36mm;color:#6B6158}}
 .p td{{background:#F6C96A;border-bottom:2px solid #1A1614}}tr{{break-inside:avoid}}li{{margin:2px 0}}@media print{{body{{margin:0}}}}</style></head><body>
 <h1>Run sheet: Ready to teach</h1><p>Two sessions of 45 minutes. The minutes are only on this sheet, for the presenter. The slides, the pair page and the book do not show them. Open the slides from PD mode (<b>pd-mode.html</b>), so Alt+S switches between the slides and the site.</p>
-<ul><li><b>Before:</b> a PD book for each person, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d). Check the full screen button inside Ma3loomat on a teacher’s computer.</li>
+<ul><li><b>Before:</b> a PD book for each person, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d).</li>
 <li><b>Partners:</b> one is on the computer, one reads the steps, both write in their own book. They swap at every new number.</li>
 <li><b>Links:</b> the site is {SITE.replace("https://", "")}. The pair page is {SITE.replace("https://", "")}/pd/session/</li>
 <li><b>Keys:</b> arrows move, T starts the timer, N shows these notes on the slide.</li></ul>
@@ -287,7 +287,7 @@ S2 = [s['cls'] == 'cover' for s in S].index(True, 1) + 1
 print(len(S), 'slides; Session 2 starts at slide', S2, '; timers', [sum(s['secs'] for s in S if R[s['sec']][1] == n) // 60 for n in (1, 2)], 'of 45 min each')
 
 # ---------------------------------------------------------------- the pair page: one grade, the real links, 9 short tasks
-TASKS = [(['Open the site in its own tab, not inside Ma3loomat. Bookmark it: Ctrl+D.', 'Tap your grade above.'], 'index.html', 'Open the site'),
+TASKS = [(['Open the site in its own tab. Bookmark it: Ctrl+D.', 'Tap your grade above.'], 'index.html', 'Open the site'),
  (['1a. Grade level or Intervention? Sort Amal, Yousef, Noor and Hamad.', '1b. Open your grade page. Tap each pace. Write the 3 lesson numbers.', '1c. Your own class: 3 students, a pathway and a pace for each. No names.'], 'index.html', 'Open Home, then tap your grade'),
  (['Home: tap Start. Make 1 to 3 groups, each with a name. Tap Save and start teaching.', 'Already have groups? My Teaching, then My groups: check them.', 'My Teaching: find your groups and your next assessment.', 'Tap Use on another computer, then Email it to myself.'], 'index.html', 'Open Home'),
  (['3b. Where do they start? Read the 3 results in your book.', '3c. Open the paper. Find the first question for your grade.', 'Open the key.', 'Write: which day, who gives it, who marks it.'], 'tests', ''),
@@ -323,8 +323,9 @@ gs.innerHTML=D.grades.map(function(g){{return '<button type="button" data-g="'+g
 function iv(){{var s=D.iv[o.s||0];return '<select aria-label="Strand" id="st">'+D.iv.map(function(x,i){{return '<option value="'+i+'"'+(i==(o.s||0)?' selected':'')+'>'+esc(x.s)+'</option>'}}).join('')+'</select><b>Starting grade:</b>'+s.g.map(function(x){{return a(x.u,nm(x.k)+': '+x.t)}}).join('')}}
 function draw(){{$('[data-g]').forEach(function(b){{b.setAttribute('aria-pressed',b.dataset.g===o.g)}});var g=D.grades.find(function(x){{return x.k===o.g}}),T=$('[data-l=tests]')[0],L=$('[data-l=less]')[0];
 if(o.g==='Int'){{T.innerHTML='<p>Give the strand assessment for your group’s strand. Find it on the Assessments page, under Intervention pathway.</p>'+a('index.html','Open the site');L.innerHTML=iv()}}
-else if(!g)T.innerHTML=L.innerHTML='<p>Tap your grade at the top.</p>';
-else{{T.innerHTML='<p><b>'+esc(g.gv)+'</b></p>'+g.tests.map(function(t){{return '<b>'+esc(t.t)+', Form A</b>'+a(t.paper,'Paper')+a(t.key,'Key','k')}}).join('');L.innerHTML=g.less.map(function(l){{return a(l.u,l.p+': '+l.t+' ('+l.d+')')}}).join('')}}
+var plus='<b>No + on your We Do 2? Use this one:</b>'+a(/^[345]$/.test(o.g)?'lessons/g3-factor-pairs/':'lessons/pk-1-more/',/^[345]$/.test(o.g)?'Factor pairs':'1 more');
+if(o.g==='Int');else if(!g)T.innerHTML=L.innerHTML='<p>Tap your grade at the top.</p>';
+else{{T.innerHTML='<p><b>'+esc(g.gv)+'</b></p>'+g.tests.map(function(t){{return '<b>'+esc(t.t)+', Form A</b>'+a(t.paper,'Paper')+a(t.key,'Key','k')}}).join('');L.innerHTML=g.less.map(function(l){{return a(l.u,l.p+': '+l.t+' ('+l.d+')')}}).join('')+plus}}
 $('input').forEach(function(i){{i.checked=!!(o.c||{{}})[i.dataset.c]}});$('.t').forEach(function(t){{t.classList.toggle('done',$('input',t).every(function(i){{return i.checked}}))}})}}
 document.addEventListener('click',function(e){{var b=e.target.closest('[data-g]');if(b){{o.g=b.dataset.g;save();draw()}}}});
 document.addEventListener('change',function(e){{if(e.target.id==='st')o.s=+e.target.value;else if(e.target.dataset.c){{o.c=o.c||{{}};o.c[e.target.dataset.c]=e.target.checked}}save();draw()}});draw()}})();
