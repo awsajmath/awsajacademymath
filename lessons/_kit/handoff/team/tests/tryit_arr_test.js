@@ -75,7 +75,7 @@ const CASES = [
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${L}/index.html?layout=aplus&bar=simple`);
       await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 60000 });
       await p.evaluate(q => { const T = AwsajNav.toc, t = (typeof T === 'function' ? T() : T).flatMap(t => t.items).find(i => i.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, Q); await p.waitForTimeout(800);
-      await p.evaluate(k => { [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(); }, K); await p.waitForTimeout(1100);
+      await p.evaluate(k => { [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(); }, K); await p.waitForTimeout(1100);
       let n = 0; const shot = async () => { if (!SHOT) return; const r = await C('c=>{const r=c.root.getBoundingClientRect();return {x:Math.max(0,r.x),y:r.y,width:r.width,height:Math.min(r.height,innerHeight-r.y)}}'); await p.screenshot({ path: `${SHOT}${++n}.png`, clip: r }); };
       const at = s => C('(c,s)=>{const e=[...c.root.querySelectorAll(s)].find(x=>{const r=x.getBoundingClientRect();return r.width&&r.height});if(!e)return null;const r=e.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,r.width,r.height]}', s);
       const tap = async s => { const q = await at(s); if (!q) throw Error('nothing to tap: ' + s); if (q[1] > VH || q[0] > VW) throw Error('off the screen: ' + s); await p.mouse.click(q[0], q[1]); await p.waitForTimeout(40); return q; };

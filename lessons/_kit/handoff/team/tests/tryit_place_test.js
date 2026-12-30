@@ -61,8 +61,8 @@ const T = (c, m) => { if (c) ok++; else { bad++; console.log('   FAIL ' + m); } 
     try {
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${les}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 60000 });
       await p.evaluate(q => { const N = AwsajNav.toc, t = (typeof N === 'function' ? N() : N).flatMap(x => x.items).find(x => x.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, key); await ms(800);
-      if (!await p.evaluate(k => [...document.querySelectorAll('.gbb')].some(x => x.dataset.k === k), tool)) { GONE.push(nm); await p.close(); continue; }
-      await p.evaluate(k => [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(), tool); await ms(1000); await click('[data-mode="try"]'); await ms(400);
+      if (!await p.evaluate(k => [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].some(x => x.dataset.k === k), tool)) { GONE.push(nm); await p.close(); continue; }
+      await p.evaluate(k => [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(), tool); await ms(1000); await click('[data-mode="try"]'); await ms(400);
       let end = false, mv = 0;
       for (let g = 0; g < 14 && !end; g++) {
         const t = await C(`c=>c.tr&&{k:c.tr.k,n:c.stp.list.length,read:c.tr.read,move:c.tr.move,slots:c.tr.slots.map(s=>({a:s.a,opts:s.opts,say:s.say})),kind:c.s.tm&&c.s.tm.t}`); if (!t) { T(false, `${nm}: no step to try`); break; }
