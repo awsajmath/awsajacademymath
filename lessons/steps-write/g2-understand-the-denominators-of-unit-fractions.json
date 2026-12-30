@@ -471,6 +471,7 @@
   "answer": "64 − 23 = 41."
  },
  "youdo-8": {
+   "boxes": ["equal"],
   "asks": {"n": 5, "3": "The parts are not equal. Can they make a fraction?"},
   "goal": "We decide: is Maryam right that the denominator is 4?",
   "steps": [

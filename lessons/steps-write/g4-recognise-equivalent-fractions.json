@@ -632,7 +632,7 @@
    "Pick 1 half.",
    "1 × 4 = 4 and 2 × 4 = 8.",
    "The top and the bottom are both × 4.",
-   "So 1 half = 4 eighths. Now find another way."
+   "So 1 half = 4 eighths. There are other ways too."
   ],
   "why": "Both fractions name the same part of the whole.",
   "say": [
@@ -748,7 +748,7 @@
    "Pick 3 for the first numerator: 3 fourths.",
    "3 × 4 = 12, so the top is × 4.",
    "The bottom is also × 4: 4 × 4 = 16.",
-   "So 3 fourths = 12 sixteenths. Now find another way."
+   "So 3 fourths = 12 sixteenths. There are other ways too."
   ],
   "why": "× the same number on top and bottom keeps the size.",
   "say": [

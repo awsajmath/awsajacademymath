@@ -288,7 +288,7 @@
    "I know 24 ÷ 4 = 6.",
    "240 is 24 tens.",
    "24 tens ÷ 4 = 6 tens.",
-   "So 240 ÷ 4 = 60. Now find another way."
+   "So 240 ÷ 4 = 60. There are other ways too."
   ],
   "why": "240 is 10 times as big as 24.",
   "say": [
@@ -395,7 +395,7 @@
    "120 is 12 tens.",
    "I know 12 ÷ 4 = 3.",
    "12 tens ÷ 4 = 3 tens.",
-   "So 4 boxes hold 30 pencils each. Now find another way."
+   "So 4 boxes hold 30 pencils each. There are other ways too."
   ],
   "why": "A fact with ones helps us with tens.",
   "say": [

@@ -361,7 +361,7 @@
    "Pick the blue length: 30 cm.",
    "The red ribbon is 15 cm longer.",
    "30 + 15 = 45.",
-   "So red is 45 cm and blue is 30 cm. Now find another way."
+   "So red is 45 cm and blue is 30 cm. There are other ways too."
   ],
   "why": "The difference is the extra part of the longer bar.",
   "say": [
@@ -459,7 +459,7 @@
    "Start with the shortest rope: 28.",
    "28 + 17 = 45.",
    "There is a 45 card.",
-   "So 45 − 28 = 17. Now find another way."
+   "So 45 − 28 = 17. There are other ways too."
   ],
   "why": "Longer minus shorter gives the difference.",
   "say": [

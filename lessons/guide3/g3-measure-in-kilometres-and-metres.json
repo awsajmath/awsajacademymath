@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "In this problem we convert.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "5,000 m; 6 km",
     "mistake": "Writes 500."
@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we write a distance in meters.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2,400 m",
     "mistake": "Writes 2,004 or 600."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we compare.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "<, =",
     "mistake": "Writes > for 3 km (3 > 3,100?)."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 5,000 m; 6 km · 2: 2,400 m · 3: <, = · 4: 4 km 300 m = 4,300 m · 5 km 400 m = 5,400 m. Also 4 km 500 m and 5 km 300 m.",
     "mistake": "Writes 500."

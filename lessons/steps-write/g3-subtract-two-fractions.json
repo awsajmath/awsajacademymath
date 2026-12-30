@@ -547,7 +547,7 @@
    "Shade 7 parts of the first bar.",
    "3 parts must be left.",
    "7 − 3 = 4, so cross out 4 parts.",
-   "So 7 eighths − 4 eighths = 3 eighths. Now find another way."
+   "So 7 eighths − 4 eighths = 3 eighths. There are other ways too."
   ],
   "why": "The parts are all eighths, so subtract the numerators.",
   "say": [
@@ -564,7 +564,7 @@
    "1 whole is 4 fourths.",
    "The numerators must differ by 4: 9 and 5.",
    "9 fourths − 5 fourths = 4 fourths.",
-   "So the answer is 1. Now find another way."
+   "So the answer is 1. There are other ways too."
   ],
   "why": "4 fourths are 1 whole.",
   "say": [

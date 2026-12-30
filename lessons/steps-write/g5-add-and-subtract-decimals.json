@@ -337,7 +337,7 @@
    "Try 3 ones: 3.15.",
    "8.4 is 8.40.",
    "8.40 − 3.15 = 5.25.",
-   "So 5.25 is less than 6. 3.15 works. Now find another way."
+   "So 5.25 is less than 6. 3.15 works. There are other ways too."
   ],
   "why": "Taking away more leaves less.",
   "say": [
@@ -389,7 +389,7 @@
    "Write 8.5 as 8.50.",
    "Pick the first number: 5.25.",
    "8.50 − 5.25 = 3.25.",
-   "So 5.25 + 3.25 = 8.5. Now find another way."
+   "So 5.25 + 3.25 = 8.5. There are other ways too."
   ],
   "why": "A 0 at the end does not change the value.",
   "say": [

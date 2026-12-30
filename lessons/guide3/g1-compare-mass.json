@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 7 − 4?",
+   "ask": "Which numbers are between 3 and 7?",
    "look_for": {
     "right": "1: melon · 2: the same mass · 3: 4, 5 and 6 cubes. Do not count 3 and 7.",
-    "mistake": "Writes 11 more cubes, adding 7 and 4."
+    "mistake": "3: Writes 3 and 7 too."
    }
   },
   {

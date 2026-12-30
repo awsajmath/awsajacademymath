@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Complete the number line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 1/5 , 1 2/5 , 1 3/5 , 1 4/5",
     "mistake": "Writes 1 fifth after 1."
@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "Fill in the missing numbers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 4/5 and 2 1/5",
     "mistake": "Writes 1 and 5 fifths."

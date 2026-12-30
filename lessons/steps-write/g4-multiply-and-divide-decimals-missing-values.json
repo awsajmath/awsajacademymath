@@ -462,7 +462,7 @@
    "Try × 100: 4.6 × 100 = 460.",
    "I need 46.",
    "460 ÷ 10 = 46.",
-   "So 4.6 × 100 ÷ 10 = 46. Now find another way."
+   "So 4.6 × 100 ÷ 10 = 46. There are other ways too."
   ],
   "why": "The digits move left, then move right.",
   "say": [
@@ -478,7 +478,7 @@
    "Pick × 10.",
    "I need a number that makes 52 when it is × 10.",
    "52 ÷ 10 = 5.2.",
-   "So 5.2 × 10 = 52. Now find another way."
+   "So 5.2 × 10 = 52. There are other ways too."
   ],
   "why": "Division undoes multiplication.",
   "say": [

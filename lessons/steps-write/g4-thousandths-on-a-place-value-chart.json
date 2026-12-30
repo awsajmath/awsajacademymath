@@ -1163,7 +1163,7 @@
    "Less than 1 means no counters in the ones.",
    "Put 2 counters in the tenths.",
    "Put 0 in the hundredths and 1 in the thousandths.",
-   "So the number is 0.201. Now find another way."
+   "So the number is 0.201. There are other ways too."
   ],
   "why": "0 holds the empty place.",
   "say": [
@@ -1523,7 +1523,7 @@
    "The ones digit is 3.",
    "0 tenths: write 0 after the point.",
    "Pick a hundredths digit: 1. Then write 4.",
-   "So the number is 3.014. Now find another way."
+   "So the number is 3.014. There are other ways too."
   ],
   "why": "0 holds the empty tenths place.",
   "say": [

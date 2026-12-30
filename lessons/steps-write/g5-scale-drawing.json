@@ -167,7 +167,7 @@
    "60 ÷ 5 = 12, so the perimeter is 12 squares.",
    "1 length and 1 width are half of 12: 6 squares.",
    "4 + 2 = 6.",
-   "So draw 4 squares by 2 squares. Now find another way."
+   "So draw 4 squares by 2 squares. There are other ways too."
   ],
   "why": "Each square is 5 cm of the real shape.",
   "say": [
@@ -422,7 +422,7 @@
    "Choose 2 m for 1 square.",
    "Divide the real length: 12 ÷ 2.",
    "12 ÷ 2 = 6.",
-   "So draw a line 6 squares long. Now find another way."
+   "So draw a line 6 squares long. There are other ways too."
   ],
   "why": "The squares × the meters for 1 square make the real length.",
   "say": [

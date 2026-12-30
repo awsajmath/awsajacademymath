@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we read the bars two ways.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 2/3 = 8/3",
     "mistake": "Writes 8 ninths (all parts as the bottom)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we use the number line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 2/4 = 10/4 , 3 3/4 = 15/4",
     "mistake": "Counts from 0 each time, or counting marks."
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How many eighths is 1 more whole?",
+   "ask": "How many thirds are in 2 2/3?",
    "look_for": {
     "right": "1: 2 2/3 = 8/3 · 2: 10/4, 15/4 · 3: 2 3/5 = 13/5 · 3 2/5 = 17/5 · 5 2/3 = 17/3. These are the only 3 ways.",
-    "mistake": "Writes 38 eighths for 5 5/8: adds 1, not 8."
+    "mistake": "1: Writes 8 ninths: counts all the parts as the denominator."
    }
   },
   {

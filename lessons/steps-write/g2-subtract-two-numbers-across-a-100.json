@@ -88,7 +88,7 @@
    "Ones: 5 − 0 = 5.",
    "Tens: exchange a hundred. 12 − 5 = 7. Hundreds: 3 − 2 = 1.",
    "175 is between 150 and 200.",
-   "So the shop can sell 250 dates. Now find another way."
+   "So the shop can sell 250 dates. There are other ways too."
   ],
   "why": "The dates sold and the dates left make 425.",
   "say": [
@@ -509,7 +509,7 @@
    "528 has 2 tens.",
    "Put 4 in the tens. 2 is not enough, so exchange a hundred.",
    "8 − 6 = 2, 12 − 4 = 8, 4 − 1 = 3.",
-   "So 528 − 146 = 382. Now find another way."
+   "So 528 − 146 = 382. There are other ways too."
   ],
   "why": "We exchange a hundred when the tens are not enough.",
   "say": [

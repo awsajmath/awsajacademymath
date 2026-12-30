@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we read ones and tenths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 one and 4 tenths. The number is 1.4.",
     "mistake": "Writes 4.1."

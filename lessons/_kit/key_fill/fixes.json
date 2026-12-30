@@ -4336,5 +4336,12 @@
 "5"
 ]
 ]
-}
+},
+"1rrqukw": {"pt": "The letters show 36, 63 and 84. Match them.", "ans": "36 is C · 63 is A · 84 is B", "b": [[0, "C"], [1, "A"], [2, "B"]]},
+"osx7a1": {"pt": "Find 3 ÷ 10 on the place value chart.", "ans": "3 tenths", "c": [[5, "0"], [7, "3"]]},
+"1ws9gb7": {"pt": "Find 7 ÷ 10 on the place value chart.", "ans": "0.7", "c": [[5, "0"], [7, "7"]]},
+"30male": {"pt": "Find 6 ÷ 10 on the chart.", "ans": "0.6", "c": [[5, "0"], [7, "6"]]},
+"dpeywh": {"pt": "A bus holds 40 people. 130 people go on a trip. How many buses are needed?", "ans": "130 ÷ 40 = 3 r 10. Round up: 4 buses.", "b": [[0, "3 r 10"], [1, "4"]]},
+"h82w09": {"pt": "150 people come to a party. Each table seats 8 people. How many tables are needed?", "ans": "150 ÷ 8 = 18 r 6, so 19 tables", "b": [[0, "18 r 6"], [1, "19"]]},
+"1314gqt": {"pt": "Round both numbers to the nearest 1,000. The estimate is 8,000. Find all the missing digits.", "ans": "5, 6, 7, 8 and 9. With 4, the estimate is 7,000.", "b": [[0, "6"], [1, "5, 6, 7, 8, 9"]]}
 }

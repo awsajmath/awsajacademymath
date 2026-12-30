@@ -516,7 +516,7 @@
    "42 is 4 tens and 2 ones.",
    "Break 1 ten into 10 ones.",
    "Now there are 3 tens and 12 ones.",
-   "So 42 = 3 tens and 12 ones. Now find another way."
+   "So 42 = 3 tens and 12 ones. There are other ways too."
   ],
   "why": "1 ten is the same as 10 ones.",
   "say": [

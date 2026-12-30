@@ -406,6 +406,7 @@
   "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["x + ? = ?"]}]], "write": [{"k": "eq", "rows": ["x = 6", "6 + ? = ?"]}, {"k": "eq", "rows": ["6 + 5 = 11"]}, {"k": "eq", "rows": ["6 + 5 = 11", "6 − 2 = 4", "3 × 6 = 18"]}, {"k": "eq", "rows": ["x + 5 = 11", "x − 2 = 4", "3x = 18"]}]}
  },
  "youdo-12": {
+   "boxes": ["24, 28, 32, 36"],
   "goal": "We find: all the answers that work.",
   "steps": [
    "x can be 6, 7, 8 or 9.",

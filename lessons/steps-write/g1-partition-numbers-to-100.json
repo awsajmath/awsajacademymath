@@ -608,7 +608,7 @@
    "Pick a number: 44.",
    "It has 4 tens and 4 ones.",
    "4 tens is 40. 4 ones is 4.",
-   "So 44 = 40 + 4. Now find another way."
+   "So 44 = 40 + 4. There are other ways too."
   ],
   "why": "The tens digit tells how many tens. The ones digit tells how many ones.",
   "say": [

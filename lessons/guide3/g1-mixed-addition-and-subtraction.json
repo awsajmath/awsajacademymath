@@ -151,7 +151,7 @@
    "ask": "What is 56 − 23?",
    "look_for": {
     "right": "1: 39 · 41 · 2: 56 − 23 = 33 · 3: 38 + 12 = 50 · 64 − 14 = 50. Check with base 10. Both answers are 50.",
-    "mistake": "Writes 41 for 34 + 17, forgetting to exchange."
+    "mistake": "2: Writes 56 + 23 = 79: adds, but the whole is 56."
    }
   },
   {

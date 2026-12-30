@@ -447,7 +447,7 @@
    "Pick 65°.",
    "90 − 65 = 25. There is a 25° card.",
    "180 − 65 = 115. There is a 115° card.",
-   "So 65° works with 25° and with 115°. Now find another way."
+   "So 65° works with 25° and with 115°. There are other ways too."
   ],
   "why": "2 angles that fit together make 1 bigger angle.",
   "say": [
@@ -465,7 +465,7 @@
    "Angles around a point add to 360°.",
    "Pick 110° and 120°. They add to 230°.",
    "360 − 230 = 130.",
-   "So the angles are 110°, 120° and 130°. Now find another way."
+   "So the angles are 110°, 120° and 130°. There are other ways too."
   ],
   "why": "A full turn is 360°.",
   "say": [

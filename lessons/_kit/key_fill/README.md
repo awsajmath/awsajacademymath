@@ -12,6 +12,7 @@ The red answer line stays only where the page can't say all of it (a drawing, a 
 | `apply.py` | writes them in the assessment keys (`lessons/tests/**/*-key.html`) |
 | `lessons.py` | writes them for the lesson keys in `../key_fills.json`; `add_keys.py` puts them in the page, `player/sheetkey.js` draws them when `?key` is open |
 | `box_digits.py`, `box_small.json` | assessments: a digit box for each digit instead of one wide box; the size where the full one does not fit |
+| `../key_boxes.py` | the check (also in `before_publish.py`): the number in each box is the one in the answer line, every sum with its boxes is true |
 | `sheet_digits.py`, `sheet_small.json` | the same for lesson sheets and Extra Practice |
 
 ## After a change to a problem or its answer

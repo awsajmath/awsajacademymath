@@ -473,7 +473,7 @@
    "4 × 2 = 8 and 4 × 3 = 12.",
    "Pick a decimal between 8 and 12: 8.4.",
    "8 ÷ 4 = 2 and 0.4 ÷ 4 = 0.1.",
-   "So 8.4 ÷ 4 = 2.1. Now find another way."
+   "So 8.4 ÷ 4 = 2.1. There are other ways too."
   ],
   "why": "Multiplying checks dividing.",
   "say": [

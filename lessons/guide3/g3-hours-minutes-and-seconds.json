@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 120 · 2: 5 · 3: 190 seconds · 200 seconds · 225 seconds. Any number from 181 to 239 works.",
     "mistake": "Writes 62."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we check Hamad's idea.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "False. 1 hour = 60 minutes.",
     "mistake": "Circles True."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem we change days to hours.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "72",
     "mistake": "Writes 27."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "In this problem we choose a sensible time.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 minutes",
     "mistake": "Circles 2 hours."
@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "In this problem we draw the time 49 minutes later.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "9:36: hour hand between 9 and 10, closer to 10. Minute hand just past 7 (36 minutes).",
     "mistake": "Hour hand on 8."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "In this problem we compare 2 times.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "< (4 minutes = 240 seconds)",
     "mistake": "Writes > (4 > 250 is not compared)."

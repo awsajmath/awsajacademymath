@@ -370,7 +370,7 @@
    "27 + 3 = 30.",
    "30 + 2 = 32.",
    "3 + 2 = 5.",
-   "So 27 + 5 = 32. Now find another way."
+   "So 27 + 5 = 32. There are other ways too."
   ],
   "why": "One jump makes 30. Then 2 more makes 32.",
   "say": [
@@ -492,7 +492,7 @@
    "Make 26. Add 8.",
    "26 + 4 = 30.",
    "30 + 4 = 34. That is past 30.",
-   "So 26 + 8 = 34. Now find another way."
+   "So 26 + 8 = 34. There are other ways too."
   ],
   "why": "Make the ten first. Then add the rest.",
   "say": [

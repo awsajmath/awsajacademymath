@@ -489,7 +489,7 @@
    "Start at 3.",
    "Count back: 2, 1, 0, −1, −2.",
    "That is 5 jumps.",
-   "So I start at 3 and land on −2. Now find another way."
+   "So I start at 3 and land on −2. There are other ways too."
   ],
   "why": "After 0, we count −1, −2, −3.",
   "say": [
@@ -507,7 +507,7 @@
    "Start below 0: −3.",
    "Count on in 1s: −2, −1, 0, 1.",
    "0 is not first and not last.",
-   "So the count is −3, −2, −1, 0, 1. Now find another way."
+   "So the count is −3, −2, −1, 0, 1. There are other ways too."
   ],
   "why": "Counting on moves right, through 0.",
   "say": [

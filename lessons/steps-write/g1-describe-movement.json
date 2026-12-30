@@ -462,7 +462,7 @@
    "Move 2 squares right.",
    "Move 1 square up.",
    "The counter is on the star.",
-   "So one way is 2 right, then 1 up. Now find another way."
+   "So one way is 2 right, then 1 up. There are other ways too."
   ],
   "why": "You can do the 2 moves in a different order.",
   "say": [

@@ -130,10 +130,10 @@
   {
    "n": 15,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 1/4 of 20?",
+   "ask": "What is 5/6 of 12?",
    "look_for": {
     "right": "10. 10.",
-    "mistake": "Writes 80: multiplies 4 × 20."
+    "mistake": "Writes 2: finds 1/6 of 12 and stops."
    }
   },
   {

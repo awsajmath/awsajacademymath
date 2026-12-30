@@ -549,7 +549,7 @@
    "Pick 2 odd numbers: 3 and 5.",
    "3 × 5 = 15.",
    "15 ends in 5, so it is odd.",
-   "So 3 × 5 has an odd product. Now find another way."
+   "So 3 × 5 has an odd product. There are other ways too."
   ],
   "why": "Odd × odd is odd. An even number makes the product even.",
   "say": [

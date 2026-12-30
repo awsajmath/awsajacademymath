@@ -786,7 +786,7 @@
    "Try 4 balls: 4 × 8 = 32.",
    "50 − 32 = 18.",
    "18 ÷ 6 = 3 books, with no remainder.",
-   "So Omar can buy 4 balls and 3 books. Now find another way."
+   "So Omar can buy 4 balls and 3 books. There are other ways too."
   ],
   "why": "The money left must divide by 6.",
   "say": [
@@ -2963,7 +2963,7 @@
    "Pick 5 tables.",
    "5 × 8 = 40 seats.",
    "3 seats are empty: 40 − 3 = 37.",
-   "So there are 37 people. Now find another way."
+   "So there are 37 people. There are other ways too."
   ],
   "why": "The people and the empty seats make all the seats.",
   "say": [

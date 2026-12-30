@@ -552,7 +552,7 @@
    "A cube needs 12 straws.",
    "18 − 12 = 6 straws are left.",
    "A triangular pyramid needs 6 straws.",
-   "So he can make a cube and a triangular pyramid. Now find another way."
+   "So he can make a cube and a triangular pyramid. There are other ways too."
   ],
   "why": "Each straw is one edge of the shape.",
   "say": [
@@ -569,7 +569,7 @@
    "Make 1 row of 4 cubes.",
    "Make 1 more row of 4 next to it.",
    "4 + 4 = 8 cubes.",
-   "So it is 4 long, 2 wide and 1 tall. Now find another way."
+   "So it is 4 long, 2 wide and 1 tall. There are other ways too."
   ],
   "why": "The same number of cubes can make different shapes.",
   "say": [

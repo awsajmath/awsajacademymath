@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we count on a grid.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "14 cm",
     "mistake": "Misses a 1 cm side."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem the unit is meters.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "26 m",
     "mistake": "Writes cm."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we find Saad's mistake.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Saad missed a 3 cm side; 24 cm",
     "mistake": "Writes 21."

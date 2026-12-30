@@ -380,7 +380,7 @@
    "700 is 7 hundreds.",
    "Write 7 in the hundreds.",
    "Pick the other digits: 2, 4 and 5.",
-   "So in 2,745, the 7 is worth 700. Now find another way."
+   "So in 2,745, the 7 is worth 700. There are other ways too."
   ],
   "why": "The place of a digit tells its value.",
   "say": [

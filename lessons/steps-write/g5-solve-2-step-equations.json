@@ -500,7 +500,7 @@
    "Choose x = 6.",
    "3 × 6 = 18.",
    "18 + 2 = 20.",
-   "So 3x + 2 = 20 has the answer x = 6. Now find another way."
+   "So 3x + 2 = 20 has the answer x = 6. There are other ways too."
   ],
   "why": "Working backward makes the equation true.",
   "say": [

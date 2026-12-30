@@ -270,7 +270,7 @@
    "Pick 3 cards: QR 1, 50 dh and 25 dh.",
    "50 + 25 = 75 dh. That is QR 1 and 75 dh.",
    "QR 1 = 100 dh. 100 + 75 = 175.",
-   "So 175 dh = QR 1 and 75 dh. Now find another way."
+   "So 175 dh = QR 1 and 75 dh. There are other ways too."
   ],
   "why": "100 dh make QR 1.",
   "say": [
@@ -426,7 +426,7 @@
    "Make a number: 308.",
    "300 dh = QR 3.",
    "8 dh are left.",
-   "So 308 dh = QR 3 and 8 dh. Now find another way."
+   "So 308 dh = QR 3 and 8 dh. There are other ways too."
   ],
   "why": "Each 100 dh makes QR 1.",
   "say": [

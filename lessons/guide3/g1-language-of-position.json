@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "Which color is on top?",
+   "ask": "Which side of the square is the circle in problem 3?",
    "look_for": {
     "right": "1: the apple · 2: above · 3: False. The circle is to the right of the square. · 4: The last way is green on top: green, blue, red. Red can be just below blue, or lower down.",
-    "mistake": "Colors the tower from the bottom with yellow."
+    "mistake": "3: Circles True."
    }
   },
   {

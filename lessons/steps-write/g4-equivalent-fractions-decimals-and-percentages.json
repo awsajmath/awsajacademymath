@@ -178,7 +178,7 @@
    "3 tenths = 30%.",
    "0.5 = 50%.",
    "30% + 50% = 80%, so 20% is left.",
-   "So 3 tenths + 0.5 + 20% = 100%. Now find another way."
+   "So 3 tenths + 0.5 + 20% = 100%. There are other ways too."
   ],
   "why": "A fraction, a decimal and a percentage can show the same amount.",
   "say": [
@@ -415,7 +415,7 @@
    "1 fourth = 25%.",
    "1 half = 50%.",
    "30% is between 25% and 50%.",
-   "So 30% works, and 30% = 0.3. Now find another way."
+   "So 30% works, and 30% = 0.3. There are other ways too."
   ],
   "why": "Percent means out of 100.",
   "say": [

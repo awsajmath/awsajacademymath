@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Work on your own, then check with a partner.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "377 cars",
     "mistake": "Subtracting."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "304 seats, 178 people.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "126 seats",
     "mistake": "Writes 274."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 377 cars · 2: 126 seats · 3: Monday 200, Tuesday 150 · Monday 125, Tuesday 225. Check: the 2 days add to 350.",
     "mistake": "Subtracting."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "690 seats, 250 full.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "440 seats",
     "mistake": "Writes 940 (adds)."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Work on your own, then check with a partner.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "500 + 400 = 900. 807 does not make sense. 523 + 384 = 907.",
     "mistake": "Subtracting."

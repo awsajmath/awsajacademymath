@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 3 × 5?",
+   "ask": "How many fives make 1 ten?",
    "look_for": {
     "right": "1: 40 · 80 · 2: 1 · 10 · 3: 4 pens and 2 books = 40 dh · 2 pens and 3 books = 40 dh. 6 pens and 1 book also works.",
-    "mistake": "Leaves out 50 as a multiple of 5."
+    "mistake": "2: Writes 5 for the second: copies the 5."
    }
   },
   {

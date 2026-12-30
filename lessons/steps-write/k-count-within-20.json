@@ -194,7 +194,7 @@
    "Write 15 in box 3.",
    "Count back: after 15 comes 14.",
    "Boxes 1 and 2 are 17 and 16.",
-   "So the track is 17, 16, 15, 14. Now find another way."
+   "So the track is 17, 16, 15, 14. There are other ways too."
   ],
   "why": "Counting back is 1 less each time.",
   "say": [

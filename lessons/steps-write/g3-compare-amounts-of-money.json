@@ -255,6 +255,7 @@
   "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and ? dh"]}], {"k": "own"}, [{"k": "own"}, {"k": "eq", "rows": ["QR 6 and 50 dh", "QR 6 and 25 dh", "QR 6 and 10 dh"]}]]}
  },
  "youdo-7": {
+   "boxes": ["3", "0", "3", "50", "4", "0"],
   "asks": {"n": 4, "2": "Is QR 4 and 50 dh too big?"},
   "goal": "We find: all the answers that work.",
   "steps": [

@@ -340,7 +340,7 @@
    "Start at 42.",
    "Jump back 2 to 40.",
    "Jump back 3 more to 37.",
-   "So 42 − 5 = 37. Now find another way."
+   "So 42 − 5 = 37. There are other ways too."
   ],
   "why": "We go back to 40 first, then jump the rest.",
   "say": [
@@ -374,7 +374,7 @@
    "34 − 4 = 30.",
    "He must eat more than 4. Pick 6.",
    "6 is 4 and 2. 30 − 2 = 28.",
-   "So 34 − 6 = 28. Now find another way."
+   "So 34 − 6 = 28. There are other ways too."
   ],
   "why": "When the ones run out, we take from a ten.",
   "say": [

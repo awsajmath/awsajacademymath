@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "Which ones equal 5 cm?",
+   "ask": "How many mm is 7 cm 5 mm?",
    "look_for": {
     "right": "1: 60 mm · 2: 75 · 3: 5 cm 3 mm = 53 mm · 5 cm 8 mm = 58 mm · 8 cm 3 mm = 83 mm. Also 8 cm 5 mm = 85 mm.",
-    "mistake": "Circles 5 mm: sees the 5 and forgets the units."
+    "mistake": "2: Writes 705: puts a 0 between 7 and 5."
    }
   },
   {

@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we draw a shape with an area of 6.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 6 whole squares joined side to side.",
     "mistake": "Corners only."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "In this problem we draw 2 rectangles with an area of 12.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Two of: 2 rows of 6, 3 rows of 4, 1 row of 12.",
     "mistake": "Draws a non-rectangle shape."

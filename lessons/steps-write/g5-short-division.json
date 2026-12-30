@@ -490,7 +490,7 @@
    "Choose an answer: 26.",
    "Multiply: 26 × 6 = 156.",
    "Add the remainder: 156 + 4 = 160.",
-   "So 160 ÷ 6 = 26 r 4. Now find another way."
+   "So 160 ÷ 6 = 26 r 4. There are other ways too."
   ],
   "why": "The remainder is what is left after full groups of 6.",
   "say": [
@@ -507,7 +507,7 @@
    "Divide by 4. The cards left are 2, 3 and 5.",
    "The number must be even, so 2 goes last: 352.",
    "Find 352 ÷ 4 with short division.",
-   "So 352 ÷ 4 = 88. Now find another way."
+   "So 352 ÷ 4 = 88. There are other ways too."
   ],
   "why": "An odd number never divides by 2 or 4 with no remainder.",
   "say": [

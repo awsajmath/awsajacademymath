@@ -287,7 +287,7 @@
    "The time must be after 9:30 in the morning.",
    "11:00 in the morning is after 9:30.",
    "11:00 is before noon, so write a.m.",
-   "So 11:00 a.m. can come between. Now find another way."
+   "So 11:00 a.m. can come between. There are other ways too."
   ],
   "why": "The day goes from a.m. to p.m. at noon.",
   "say": [

@@ -144,11 +144,12 @@
   }
 
   // the first and last words of a sum worked with easier numbers: 1.2 ÷ 0.4 as 12 ÷ 4, 0.9 × 0.6 as 9 × 6
+  const big = v => fix(v).replace(/^\d{4,}/, w => w.replace(/\B(?=(\d{3})+$)/g, ','));      // 1,500
   function of(c, z) {
-    const m = String(c.of || '').match(/^([\d.]+) ([×÷]) ([\d.]+)$/); if (!m) return {}; const v = +calc[OP[m[2]]](+m[1], +m[3]).toFixed(6), n = dec(m[1]) + dec(m[3]), a = `<span class="dm-a">${fix(v)}</span>`;
-    if (m[2] === '÷' && +m[3] === z.b) { const p = ['tenths', 'hundredths', 'thousandths'][String(Math.round(z.a / +m[1])).length - 2]; return { lead: `${m[1]} is ${z.a} ${p}. Work out ${z.a} ÷ ${z.b} first.`, tail: `${fix(z.a / z.b)} ${p} is ${fix(v)}. So ${c.of} = ${a}.`, why: `We share ${p} the same way as ones.` }; }
-    if (m[2] === '÷') { const up = z.a / +m[1], left = z.a % z.b; return { lead: up > 1 ? `Make both numbers ${fix(up)} times as large: ${c.of} is the same as ${fix(z.a)} ÷ ${fix(z.b)}.` : `Make both numbers ${fix(1 / up)} times smaller: ${c.of} is the same as ${fix(z.a)} ÷ ${fix(z.b)}.`, tail: left ? '' : `${c.of} = ${a}.`, why: 'Both numbers change the same number of times, so the answer stays the same.' }; }
-    return { lead: `Work out ${fix(z.a)} × ${fix(z.b)} first, with no decimal points.`, tail: `The two numbers have ${n} digit${n > 1 ? 's' : ''} after the point in all. So ${c.of} = ${/0$/.test(v.toFixed(n)) ? `${v.toFixed(n)}, the same as ` : ''}${a}.`, why: 'Each digit after a point makes the answer 10 times smaller.' };
+    const m = String(c.of || '').match(/^([\d.]+) ([×÷]) ([\d.]+)$/); if (!m) return {}; const v = +calc[OP[m[2]]](+m[1], +m[3]).toFixed(6), n = dec(m[1]) + dec(m[3]), of = [m[1], m[3], fix(v)], a = `<span class="dm-a">${fix(v)}</span>`;
+    if (m[2] === '÷' && +m[3] === z.b) { const p = ['tenths', 'hundredths', 'thousandths'][String(Math.round(z.a / +m[1])).length - 2]; return { of, lead: `${m[1]} is ${big(z.a)} ${p}. Work out ${big(z.a)} ÷ ${z.b} first.`, tail: `${fix(z.a / z.b)} ${p} is ${fix(v)}. So ${c.of} = ${a}.`, why: `We share ${p} the same way as ones.` }; }
+    if (m[2] === '÷') { const up = z.a / +m[1], left = z.a % z.b; return { of, lead: up > 1 ? `Make both numbers ${fix(up)} times as large: ${c.of} is the same as ${big(z.a)} ÷ ${big(z.b)}.` : `Make both numbers ${fix(1 / up)} times smaller: ${c.of} is the same as ${big(z.a)} ÷ ${big(z.b)}.`, tail: left ? '' : `${c.of} = ${a}.`, why: 'Both numbers change the same number of times, so the answer stays the same.' }; }
+    return { of, lead: `Work out ${big(z.a)} × ${big(z.b)} first, with no decimal points.`, tail: `The two numbers have ${n} digit${n > 1 ? 's' : ''} after the point in all. So ${c.of} = ${/0$/.test(v.toFixed(n)) ? `${v.toFixed(n)}, the same as ` : ''}${a}.`, why: 'Each digit after a point makes the answer 10 times smaller.' };
   }
 
   /* ---------- on the page ---------- */

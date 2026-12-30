@@ -30,10 +30,10 @@
   },
   {
    "n": 4,
-   "say": "Today we read and write Roman numerals from we to XII.",
+   "say": "Today we read and write Roman numerals from I to XII.",
    "ask": "What will we learn today?",
    "look_for": {
-    "right": "We will learn to read and write Roman numerals from we to XII.",
+    "right": "We will learn to read and write Roman numerals from I to XII.",
     "mistake": "Talks about the warm-up, not today’s lesson."
    }
   },

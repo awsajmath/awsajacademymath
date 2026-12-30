@@ -340,7 +340,7 @@
   "steps": [
    "The first number is more than 99,000 and has 5 digits: 99,500.",
    "The second has 6 digits and is less than 101,000: 100,200.",
-   "So 99,000 < 99,500 < 100,200 < 101,000. Now find another way."
+   "So 99,000 < 99,500 < 100,200 < 101,000. There are other ways too."
   ],
   "why": "More digits means a greater whole number.",
   "say": [
@@ -482,7 +482,7 @@
    "The second number is less than 370,000, so the digit is not 7 or more.",
    "It is greater than 360,000, so the digit is 6.",
    "The first number must be less than 365,900.",
-   "So 363,400 < 365,900 works. Now find another way."
+   "So 363,400 < 365,900 works. There are other ways too."
   ],
   "why": "The first different digit from the left tells which is greater.",
   "say": [

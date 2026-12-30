@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "How long is Yusuf's ribbon?",
+   "ask": "How far does Ali run?",
    "look_for": {
     "right": "1: 15 − 8 = ? · ? = 7 cm · 2: 6 − 2 = ? · ? = 4 inches · 3: 17 + ? = 54 · 54 − 17 = 37 · Ali runs 37 m · 4: Red 45 cm blue 30 cm · red 60 cm blue 45 cm · red 27 cm blue 12 cm. Check: red − blue = 15 cm.",
-    "mistake": "Writing 56: adding."
+    "mistake": "3: Writes 71 m: adds 17 + 54, not finding the gap."
    }
   },
   {

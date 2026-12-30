@@ -457,7 +457,7 @@
    "Start at 98.",
    "Count on: 99, 100, 101, 102, 103.",
    "That is 5 jumps.",
-   "So start at 98 and count on 5. Now find another way."
+   "So start at 98 and count on 5. There are other ways too."
   ],
   "why": "Each jump is 1 more.",
   "say": [
@@ -678,7 +678,7 @@
  },
  "youdo-13": {
   "asks": {"n": 4, "2": "Does 120 have 11 tens or 12 tens?"},
-  "goal": "We find: all the answers that work.",
+  "boxes": ["115", "116", "117", "118", "119"], "goal": "We find: all the answers that work.",
   "steps": [
    "11 tens is 110.",
    "Count on after 114: 115, 116, 117, 118, 119.",

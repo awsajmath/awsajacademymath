@@ -462,7 +462,7 @@
    "Try 345 and 21. The estimate is 300 × 20 = 6,000.",
    "345 × 1 = 345. 345 × 20 = 6,900.",
    "345 + 6,900 = 7,245.",
-   "So 345 × 21 = 7,245 works. Now find another way."
+   "So 345 × 21 = 7,245 works. There are other ways too."
   ],
   "why": "An estimate shows if the product is the right size.",
   "say": [

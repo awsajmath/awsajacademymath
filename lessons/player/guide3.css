@@ -42,7 +42,8 @@ html.aplus :is(#guide,#apSupport) details.gsplit:not(.g3x){display:block!importa
 #guide.g3act .gbest-top .gbh2{display:block;font:700 15px Lexend,sans-serif;margin:0 0 5px}
 #guide.g3act .gbest-top .gbrow{gap:6px}
 #guide.g3act .gbest-top .gbb{min-height:46px;padding:3px 12px 3px 5px;font-size:15.5px}
-#guide.g3act .gbest-top .gbsub,#guide.g3act .gbest-top .gbs{display:none}
+#guide.g3act .gbest-top .gbsub:not(.gbtell),#guide.g3act .gbest-top .gbs{display:none}
+.g3mtb .g3tell{display:block;font:500 .86em/1.15 Andika,sans-serif;opacity:.85}
 :is(#guide,#apSupport) .g3-say p,:is(#guide,#apSupport) .g3-ask p{font-size:19.5px}
 html.aplus :is(#guide,#apSupport) .g3-say p,html.aplus :is(#guide,#apSupport) .g3-ask p{font-size:22px}
 :is(#guide,#apSupport) .g3l .g3lab{display:inline;margin-left:8px;font:700 12.5px Lexend,sans-serif;letter-spacing:.04em;text-transform:none;color:#1F5FA8}

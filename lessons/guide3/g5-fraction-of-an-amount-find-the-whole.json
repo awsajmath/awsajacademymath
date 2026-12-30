@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much is the book?",
+   "ask": "If 4 parts are 32, how much is 1 part?",
    "look_for": {
     "right": "1: 36 · 2: 60 · 3: 56 (32 ÷ 4 = 8, 8 × 7 = 56) · 4: 2/3 of 15 = 10 · 2/5 of 25 = 10 · 2/7 of 35 = 10. The whole is 5 times the denominator.",
-    "mistake": "Writing QR 15 by finding 3/8 of 40."
+    "mistake": "3: Multiplies 32 by 7 and stops."
    }
   },
   {

@@ -403,7 +403,7 @@
    "Draw 4 dots.",
    "Join them with 4 straight lines.",
    "Check: it is not a square or a rectangle.",
-   "So a kite is one answer. Now find another way."
+   "So a kite is one answer. There are other ways too."
   ],
   "why": "Any closed shape with 4 straight sides works.",
   "say": [

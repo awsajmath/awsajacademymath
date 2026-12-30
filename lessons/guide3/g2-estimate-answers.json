@@ -195,7 +195,7 @@
    "say": "Estimate the toy and the book, then check exactly.",
    "ask": "Does Sara have enough for both?",
    "look_for": {
-    "right": "140 + 80 = 220 · Exact: 213 riyals · No, 213 is more than 200",
+    "right": "140 + 80 = 220 · Exact: 213 dirhams · No, 213 is more than 200",
     "mistake": "Using 100 + 100 = 200 and saying yes."
    }
   },
