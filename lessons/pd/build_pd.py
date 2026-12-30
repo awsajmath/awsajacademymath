@@ -150,7 +150,11 @@ def main():
     rtiles = ''.join(f'<a class="tile" href="../../pd/guides/{slug}.html" data-ref="{n}"><b>{n}. {html.escape(fun)}</b><span>{html.escape(t)} · web page and PDF</span></a>' for n, slug, fun, t in RG)
     idx = ('<h1>Professional development</h1><p class="sub">Short guides for teachers and instructional assistants. '
            'The curriculum lead runs the PD sessions; these pages are what the sessions point to.</p>'
-           '<div class="tiles" style="margin-top:18px"><a class="tile" href="../../pd/leaders/" data-pd="leaders" style="background:#FDEDEA;border-color:#E86A5C">'
+           '<div class="tiles" style="margin-top:18px"><a class="tile" href="../../pd-mode.html" data-pd="session" style="background:#F6C96A;border-color:#1A1614">'
+           '<b>45-minute PD: Ready to teach</b><span>The interactive slides, beside the site. For the presenter.</span></a>'
+           '<a class="tile" href="../../pd/session/" data-pd="pair"><b>Pair page</b><span>For each pair: your grade, your first assessment, your first lesson and 9 short tasks.</span></a>'
+           '<a class="tile" href="../../pd/session/deck/run-sheet.html" data-pd="runsheet"><b>Run sheet</b><span>For the presenter: what to say on each slide, and what to skip. Prints on A4.</span></a>'
+           '<a class="tile" href="../../pd/leaders/" data-pd="leaders" style="background:#FDEDEA;border-color:#E86A5C">'
            '<b>Teacher leader PD: Lesson Player Pro</b><span>45 minutes of hands-on missions on your own laptop, with badges. The presenter screen: add ?board to the link.</span></a></div>'
            '<h2 style="margin-top:22px">Reference guides: one page each, to read, print or keep</h2>'
            '<p class="sub"><a class="b" href="../../pd/guides/awsaj-math-reference-guides.pdf" target="_blank" rel="noopener"><b>All 10 guides in one PDF</b>&nbsp;(11 pages, with contents)</a> '

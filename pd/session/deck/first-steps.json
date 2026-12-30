@@ -1,0 +1,287 @@
+{
+ "note": "From the school calendar on the site, for 3 January 2027. Assessment = what Set up my groups step 3 names.",
+ "grades": [
+  {
+   "grade": "PK4",
+   "assessments": [
+    {
+     "name": "Counting and Place Value strand assessment, Form A",
+     "paper": "lessons/tests/strand-counting-place-value/A.pdf"
+    }
+   ],
+   "first": {
+    "Standard": {
+     "day": "2027-01-10",
+     "title": "Represent 6, 7 and 8",
+     "link": "lessons/pk-represent-6-7-and-8/"
+    },
+    "Priority": {
+     "day": "2027-01-10",
+     "title": "1 more",
+     "link": "lessons/pk-1-more/"
+    },
+    "Essential": {
+     "day": "2027-01-10",
+     "title": "Represent 6, 7 and 8",
+     "link": "lessons/pk-represent-6-7-and-8/"
+    }
+   }
+  },
+  {
+   "grade": "Kindergarten",
+   "assessments": [
+    {
+     "name": "Measurement strand assessment, Form A",
+     "paper": "lessons/tests/strand-measurement/A.pdf"
+    }
+   ],
+   "first": {
+    "Standard": {
+     "day": "2027-01-03",
+     "title": "Measure mass",
+     "link": "lessons/k-measure-mass/"
+    },
+    "Priority": {
+     "day": "2027-01-03",
+     "title": "Heavier and lighter",
+     "link": "lessons/k-heavier-and-lighter/"
+    },
+    "Essential": {
+     "day": "2027-01-03",
+     "title": "Measure mass",
+     "link": "lessons/k-measure-mass/"
+    }
+   }
+  },
+  {
+   "grade": "Grade 1",
+   "assessments": [
+    {
+     "name": "Measurement strand assessment, Form A",
+     "paper": "lessons/tests/strand-measurement/A.pdf"
+    },
+    {
+     "name": "Statistics and Data strand assessment, Form A",
+     "paper": "lessons/tests/strand-statistics-data/A.pdf"
+    }
+   ],
+   "first": {
+    "Standard": {
+     "day": "2027-01-06",
+     "title": "Measure length using objects",
+     "link": "lessons/k-measure-length-using-objects/"
+    },
+    "Priority": {
+     "day": "2027-01-06",
+     "title": "Measure length with cubes",
+     "link": "lessons/g1-measure-in-centimetres/"
+    },
+    "Essential": {
+     "day": "2027-01-06",
+     "title": "Measure length using objects",
+     "link": "lessons/k-measure-length-using-objects/"
+    }
+   }
+  },
+  {
+   "grade": "Grade 2",
+   "assessments": [
+    {
+     "name": "Measurement strand assessment, Form A",
+     "paper": "lessons/tests/strand-measurement/A.pdf"
+    },
+    {
+     "name": "Statistics and Data strand assessment, Form A",
+     "paper": "lessons/tests/strand-statistics-data/A.pdf"
+    }
+   ],
+   "first": {
+    "Standard": {
+     "day": "2027-01-03",
+     "title": "Measure and estimate in inches and feet",
+     "link": "lessons/g2-measure-and-estimate-in-inches-and-feet/"
+    },
+    "Priority": {
+     "day": "2027-01-03",
+     "title": "Solve 'longer by' problems using bar models",
+     "link": "lessons/g2-solve-longer-by-problems-using-bar-models/"
+    },
+    "Essential": {
+     "day": "2027-01-03",
+     "title": "Show measurement data on a line plot",
+     "link": "lessons/g2-show-measurement-data-on-a-line-plot/"
+    }
+   }
+  },
+  {
+   "grade": "Grade 3",
+   "assessments": [
+    {
+     "name": "Fractions, Decimals and Percentages strand assessment, Form A",
+     "paper": "lessons/tests/strand-fractions-decimals-percentages/A.pdf"
+    }
+   ],
+   "first": {
+    "Standard": {
+     "day": "2027-01-03",
+     "title": "Find the rule in an input-output table",
+     "link": "lessons/g3-find-the-rule-in-an-input-output-table/"
+    },
+    "Priority": {
+     "day": "2027-01-03",
+     "title": "Properties of multiplication: commutative, identity and distributive",
+     "link": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/"
+    },
+    "Essential": {
+     "day": "2027-01-03",
+     "title": "Factor pairs",
+     "link": "lessons/g3-factor-pairs/"
+    }
+   }
+  },
+  {
+   "grade": "Grade 4",
+   "assessments": [
+    {
+     "name": "Fractions, Decimals and Percentages strand assessment, Form A",
+     "paper": "lessons/tests/strand-fractions-decimals-percentages/A.pdf"
+    }
+   ],
+   "first": {
+    "Standard": {
+     "day": "2027-01-03",
+     "title": "Subtract two mixed numbers",
+     "link": "lessons/g4-subtract-two-mixed-numbers/"
+    },
+    "Priority": {
+     "day": "2027-01-03",
+     "title": "Subtract two fractions",
+     "link": "lessons/g3-subtract-two-fractions/"
+    },
+    "Essential": {
+     "day": "2027-01-03",
+     "title": "Add two mixed numbers",
+     "link": "lessons/g4-add-two-mixed-numbers/"
+    }
+   }
+  },
+  {
+   "grade": "Grade 5",
+   "assessments": [
+    {
+     "name": "Measurement strand assessment, Form A",
+     "paper": "lessons/tests/strand-measurement/A.pdf"
+    }
+   ],
+   "first": {
+    "Standard": {
+     "day": "2027-01-03",
+     "title": "Divide a whole number by a unit fraction",
+     "link": "lessons/g5-divide-a-whole-number-by-a-unit-fraction/"
+    },
+    "Priority": {
+     "day": "2027-01-06",
+     "title": "Metric measures",
+     "link": "lessons/g5-metric-measures/"
+    },
+    "Essential": {
+     "day": "2027-01-03",
+     "title": "Equivalent fractions and simplifying",
+     "link": "lessons/g5-equivalent-fractions-and-simplifying/"
+    }
+   }
+  }
+ ],
+ "intervention": {
+  "Counting and Place Value": {
+   "PK4": {
+    "title": "Match objects",
+    "link": "lessons/pk-match-objects/"
+   },
+   "Kindergarten": {
+    "title": "Sort objects",
+    "link": "lessons/k-sort-objects/"
+   },
+   "Grade 1": {
+    "title": "Numbers to 20",
+    "link": "lessons/g1-numbers-to-20/"
+   },
+   "Grade 2": {
+    "title": "Hundreds",
+    "link": "lessons/g2-hundreds/"
+   },
+   "Grade 3": {
+    "title": "Represent numbers to 1,000",
+    "link": "lessons/g3-represent-numbers-to-1000/"
+   },
+   "Grade 4": {
+    "title": "Thousands",
+    "link": "lessons/g3-thousands/"
+   },
+   "Grade 5": {
+    "title": "Numbers to 10,000,000",
+    "link": "lessons/g5-numbers-to-10000000/"
+   }
+  },
+  "Measurement": {
+   "PK4": {
+    "title": "Compare size",
+    "link": "lessons/pk-compare-size/"
+   },
+   "Kindergarten": {
+    "title": "Sort into categories, count each group and find the total",
+    "link": "lessons/k-sort-into-categories-count-each-group-and-find-the-total/"
+   },
+   "Grade 1": {
+    "title": "Measure length using objects",
+    "link": "lessons/k-measure-length-using-objects/"
+   },
+   "Grade 2": {
+    "title": "Measure length in centimeters",
+    "link": "lessons/k-measure-length-in-centimetres/"
+   },
+   "Grade 3": {
+    "title": "What is area?",
+    "link": "lessons/g3-what-is-area/"
+   },
+   "Grade 4": {
+    "title": "Perimeter of rectangles",
+    "link": "lessons/g4-perimeter-of-rectangles/"
+   },
+   "Grade 5": {
+    "title": "Convert metric measures",
+    "link": "lessons/g5-convert-metric-measures/"
+   }
+  },
+  "Fractions, Decimals and Percentages": {
+   "PK4": {
+    "title": "Explore sharing",
+    "link": "lessons/pk-explore-sharing/"
+   },
+   "Kindergarten": {
+    "title": "Equal parts",
+    "link": "lessons/k-equal-parts/"
+   },
+   "Grade 1": {
+    "title": "Introduction to parts and whole",
+    "link": "lessons/g1-introduction-to-parts-and-whole/"
+   },
+   "Grade 2": {
+    "title": "Recognize a third",
+    "link": "lessons/g1-recognise-a-third/"
+   },
+   "Grade 3": {
+    "title": "Understand the denominators of unit fractions",
+    "link": "lessons/g2-understand-the-denominators-of-unit-fractions/"
+   },
+   "Grade 4": {
+    "title": "Find fractions equivalent to a unit fraction",
+    "link": "lessons/g4-find-fractions-equivalent-to-a-unit-fraction/"
+   },
+   "Grade 5": {
+    "title": "Equivalent fractions and simplifying",
+    "link": "lessons/g5-equivalent-fractions-and-simplifying/"
+   }
+  }
+ }
+}
