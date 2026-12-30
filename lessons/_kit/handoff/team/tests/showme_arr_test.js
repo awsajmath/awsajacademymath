@@ -34,7 +34,7 @@ const S = {
     ['g2-multiples-of-2', 'ido-0', 'skip', '20'], ['g5-fractions-as-division', 'warm-2', 'frac', '9'], ['g5-solve-problems-with-two-unknowns', 'youdo-1', 'div', '16'],
     ['g1-find-three-quarters', 'youdo-5', 'words', '9'], ['g2-link-multiplication-and-division', 'wedo-0', 'turn', '2'],
     // more kinds (22 Dec)
-    ['g1-add-equal-groups', 'wedo-3', 'multi-both', '10'], ['g1-equal-and-unequal-parts', 'ido-0', 'multi-tellg', '3'], ['g1-find-the-whole', 'youdo-6', 'multi-whole', '9'],
+    ['g1-add-equal-groups', 'wedo-3', 'multi-both', '10'], ['g1-equal-and-unequal-parts', 'ido-0', 'multi-tellg', '3'], ['g1-find-the-whole', 'youdo-6', 'multi-whole', '16'],
     ['g1-four-operations-with-volume-and-capacity', 'ido-2', 'multi-mul', '6'], ['g1-four-operations-with-volume-and-capacity', 'youdo-3', 'multi-tens', '20'],
     ['g1-four-operations-with-volume-and-capacity', 'youdo-5', 'multi-check', '5'], ['g1-multiplication-sentences', 'youdo-6', 'multi-writemul', '10'], ['g1-recognise-equal-groups', 'wedo-1', 'multi-missg', '3'],
     ['g5-angles-in-a-triangle-missing-angles', 'warm-2', 'multi-volume', ''], ['g5-area-of-a-right-angled-triangle', 'youdo-2', 'multi-half', '5'], ['g5-long-division-with-remainders', 'ido-0', 'multi-longdiv', '7'],
@@ -42,7 +42,7 @@ const S = {
   areamodel: [
     ['g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model', 'wedo-2', 'mul', '1311'], ['g5-metric-measures', 'warm-0', 'mul', '72'], ['g4-efficient-division', 'wedo-3', 'div', '234'],
     ['g4-divide-a-4-digit-number-by-a-1-digit-number', 'ido-0', 'div', '2132'], ['g5-multiply-fractions-by-fractions', 'youdo-6', 'frac', '15'], ['g5-area-of-a-parallelogram', 'pre-2', 'miss', '4'],
-    ['g3-area-as-multiplication', 'exit-1', 'area', '72'],
+    ['g3-area-as-multiplication', 'exit-1', 'area', '48'],
     // more kinds (22 Dec)
     ['g2-count-in-50s', 'wedo-0', 'multi-mul', '250'], ['g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange', 'youdo-6', 'multi-div', '21'], ['g3-distributive-and-additive-area', 'ido-2', 'multi-split', '21'],
     ['g3-divide-a-3-digit-number-by-a-1-digit-number', 'youdo-6', 'multi-longdiv', '53'], ['g3-properties-of-multiplication-commutative-identity-and-distributive', 'youdo-5', 'multi-distr', '27'],

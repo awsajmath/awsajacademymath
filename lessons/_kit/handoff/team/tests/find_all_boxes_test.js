@@ -23,12 +23,12 @@ let passes = 0, fails = 0; const ok = (c, m) => { if (c) passes++; else { fails+
       const wait = n => new Promise(r => setTimeout(r, n)), out = [], M = AwsajMagic, S = AwsajPlayer.slides, LIST = /\d, \d.*, |^\d+, \d+$|\d to \d/;
       for (const k of keys) {
         const i = S.findIndex(x => x.querySelector('.answer') && M.slideKey(x) === k); if (i < 0) { out.push([k, 'no slide has this key']); continue; }
-        AwsajPlayer.nav.go(i); await wait(500); const x = S[i], look = () => [...x.querySelectorAll('.frame, .sbox')].flatMap(e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round); }).join(), was = look();
+        AwsajPlayer.nav.go(i); await wait(500); const x = S[i], look = () => [...x.querySelectorAll('.frame, .sbox')].flatMap(e => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map(Math.round); }).join(); let was = look(); for (let n = 0, same = 0; n < 40 && same < 4; n++) { await wait(150); const now = look(); same = now === was ? same + 1 : 0; was = now; }      // the key words' colors and the "I can" line come a moment after the slide
         const low = () => { const f = x.querySelector('.frame'); if (!f) return 0; const r = document.createRange(); r.selectNodeContents(f); return r.getBoundingClientRect().bottom; }, low0 = low();
         M.ans.toggle(); await wait(300); const sl = x.getBoundingClientRect(), T = [...x.querySelectorAll('.sbox .mg-a')].filter(e => LIST.test(e.textContent)), bad = [];
         for (const t of T) { const r = document.createRange(); r.selectNodeContents(t); const a = r.getBoundingClientRect(), c = t.parentNode.getBoundingClientRect(); if (a.left < c.left - 1 || a.right > c.right + 1) bad.push('the answers stand out of their box'); if (a.height < 9) bad.push('the answers are too small to read'); }
         const f = x.querySelector('.frame'); if (f && T.length) { const r = document.createRange(); r.selectNodeContents(f); const a = r.getBoundingClientRect(); if (a.right > sl.right - 4 || a.left < sl.left + 4 || a.bottom > Math.max(low0, sl.bottom) + 6) bad.push('the line runs off the slide'); }
-        M.ans.toggle(); for (let n = 0; n < 20 && look() !== was; n++) await wait(60); if (look() !== was) bad.push('the slide did not go back as it was'); out.push([k, bad.join('; '), i + 1]);
+        M.ans.toggle(); for (let n = 0; n < 80 && look() !== was; n++) await wait(60); if (look() !== was) bad.push('the slide did not go back as it was'); out.push([k, bad.join('; '), i + 1]);
       }
       return out; }, keys).catch(e => [['', String(e).slice(0, 120)]]);
     R.forEach(([k, bad, n]) => ok(!bad, `${s} slide ${n || ''} ${k}: ${bad}`));
