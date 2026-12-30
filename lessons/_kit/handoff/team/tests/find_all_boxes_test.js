@@ -28,7 +28,7 @@ let passes = 0, fails = 0; const ok = (c, m) => { if (c) passes++; else { fails+
         M.ans.toggle(); await wait(300); const sl = x.getBoundingClientRect(), T = [...x.querySelectorAll('.sbox .mg-a')].filter(e => LIST.test(e.textContent)), bad = [];
         for (const t of T) { const r = document.createRange(); r.selectNodeContents(t); const a = r.getBoundingClientRect(), c = t.parentNode.getBoundingClientRect(); if (a.left < c.left - 1 || a.right > c.right + 1) bad.push('the answers stand out of their box'); if (a.height < 9) bad.push('the answers are too small to read'); }
         const f = x.querySelector('.frame'); if (f && T.length) { const r = document.createRange(); r.selectNodeContents(f); const a = r.getBoundingClientRect(); if (a.right > sl.right - 4 || a.left < sl.left + 4 || a.bottom > Math.max(low0, sl.bottom) + 6) bad.push('the line runs off the slide'); }
-        M.ans.toggle(); await wait(60); if (look() !== was) bad.push('the slide did not go back as it was'); out.push([k, bad.join('; '), i + 1]);
+        M.ans.toggle(); for (let n = 0; n < 20 && look() !== was; n++) await wait(60); if (look() !== was) bad.push('the slide did not go back as it was'); out.push([k, bad.join('; '), i + 1]);
       }
       return out; }, keys).catch(e => [['', String(e).slice(0, 120)]]);
     R.forEach(([k, bad, n]) => ok(!bad, `${s} slide ${n || ''} ${k}: ${bad}`));

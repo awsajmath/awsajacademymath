@@ -38,7 +38,7 @@ const CASES = [
   ["numberline", "far", "g4-find-the-difference:pre-1", ["4"]],
   ["numberline", "land", "g2-tell-the-time-to-the-minute:wedo-2", ["19"]],
   ["numberline", "land", "g4-add-and-subtract-decimals-across-1:youdo-6", ["0.3"]],
-  ["numberline", "up", "g2-solve-shorter-by-problems-using-bar-models:youdo-7", ["10"]],
+  ["numberline", "told", "g2-solve-shorter-by-problems-using-bar-models:youdo-7", ["crayon 11 cm: 8 cm shorter"]],
   ["numberline", "up", "g5-multiply-fractions-by-fractions:warm-2", ["3,350"]],
   ["numberline", "part", "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models:exit-1", ["375"]],
   ["numberline", "part", "g5-solve-problems-with-coordinates:warm-2", ["40"]],

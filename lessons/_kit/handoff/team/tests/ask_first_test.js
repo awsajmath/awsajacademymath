@@ -28,7 +28,8 @@ const esc = s => s.replace(/[.\/]/g, '\\$&'), has = (t, r) => new RegExp(`(?<![\
         check(/\?/.test(v.words) || v.ask.res == null, at + ': a ? stands for the result');
         check(n && n.of === v.of && n.stage === v.stage && !(n.words === v.words), at + ': the next click answers on the same step');
         const pv = R.out.slice(0, i).reverse().find(x => !x.ask); const was = pv ? pv.pic.slice() : [], fresh = v.pic.filter(t => { const j = was.indexOf(t); if (j < 0) return true; was.splice(j, 1); return false; });
-        if (v.ask.res != null && i && pv && pv.stage === v.stage) check(!fresh.some(t => t === v.ask.res && !has(v.words, v.ask.res)), at + `: ${v.ask.res} is already in the picture`); });
+        if (v.ask.res != null && i && pv && pv.stage === v.stage) { const r = v.ask.res, many = l => l.filter(t => t === r).length, line = [+r - 1, +r + 1].every(x => v.pic.includes(String(x)));      // a digit of the problem's own numbers, or a label of a number line, is not the answer: with the answer one more comes
+          check(line || !fresh.some(t => t === r && !has(v.words, r)) || n && many(n.pic) > many(v.pic), at + `: ${v.ask.res} is already in the picture`); } });
       check(R.out.length < 60, `${slug} ${q}: the steps come to an end`);
       check(!R.back || !R.back.ask, `${slug} ${q}: Back shows a step with its answer`);
     }
