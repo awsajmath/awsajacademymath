@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "Count on 1 hour, then the minutes.",
+   "say": "Count on the minutes, then 1 hour.",
    "ask": "How long does the trip to the Museum take?",
    "look_for": {
     "right": "1 hour 6 minutes",
@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Count on 2 hours to 14:15, then the minutes.",
+   "say": "Count on 16 minutes to 12:31, then 2 hours.",
    "ask": "How long does the trip take?",
    "look_for": {
     "right": "2 hours 16 minutes",
