@@ -220,7 +220,7 @@
   {
    "n": 25,
    "say": "1/3 is not enough to take 2/3, so break a whole.",
-   "ask": "How much dog food is left?",
+   "ask": "How much cat food is left?",
    "look_for": {
     "right": "2 2/3",
     "mistake": "Takes 1 from 2: writes 3 1/3."
