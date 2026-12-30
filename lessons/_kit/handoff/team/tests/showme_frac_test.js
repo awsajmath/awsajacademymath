@@ -151,9 +151,9 @@ const S = [
   {"l": "g4-convert-mixed-numbers-to-improper-fractions", "s": 19, "p": 1, "key": "youdo-1", "c": {"k": "mixedfrac", "whole": 2, "num": 3, "den": 8}, "kind": "to-improper", "eq": "2 3/8 = 19/8", "a": "19/8"},
   {"l": "g4-add-two-mixed-numbers", "s": 4, "p": 2, "key": "pre-2", "c": {"k": "mixedfrac", "num": 13, "den": 9, "shape": "square"}, "kind": "to-mixed", "eq": "13/9 = 1 4/9", "a": ""},
   {"l": "g3-subtract-from-mixed-numbers", "s": 24, "p": null, "key": "youdo-7", "c": {"k": "mixedfrac", "whole": 3, "num": 8, "den": 16}, "kind": "took", "eq": "3 8/16 - 9/16 = 2 15/16", "a": "9/16"},
-  {"l": "g2-understand-the-whole", "s": 23, "p": null, "key": "youdo-7", "c": {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 4}, "kind": "claim", "eq": "4/4=1", "a": "No. 4 fourths = 1 whole."},
+  {"l": "g2-understand-the-whole", "s": 23, "p": null, "key": "youdo-7", "c": {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 4}, "kind": "claim", "eq": "No. 4 fourths = 1 whole", "a": "No. 4 fourths = 1 whole."},
   {"l": "g2-understand-the-whole", "s": 22, "p": null, "key": "youdo-5", "c": {"k": "partition", "shape": "rectangle", "parts": 4, "shade": 1}, "kind": "compare", "eq": "1/4<1/3", "a": "False. One is 1 fourth. One is 1 third."},
-  {"l": "g3-partition-shapes-into-equal-areas", "s": 18, "p": 2, "key": "youdo-3", "c": {"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, "kind": "each-part", "eq": "Each part = 1/3", "a": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the are"},
+  {"l": "g3-partition-shapes-into-equal-areas", "s": 18, "p": 2, "key": "youdo-3", "c": {"k": "partition", "shape": "rectangle", "parts": 2, "ways": 2}, "kind": "each-part", "eq": "Equal: 4 squares each, 1/3", "a": "Equal: 4 squares each. 3 equal parts: each is 1/3 of the are"},
   {"l": "g3-understand-the-numerators-of-non-unit-fractions", "s": 8, "p": null, "key": "ido-1", "c": {"k": "partition", "shape": "rectangle", "parts": 5, "shade": 2}, "kind": "groups", "eq": "2/5 = 2 * 1/5", "a": "2/5 . 2/5 is 2 groups of 1/5 ."},
   {"l": "g1-recognise-a-half", "s": 7, "p": null, "key": "ido-0", "c": {"k": "partition", "shape": "rectangle", "parts": 2, "shade": 1}, "kind": "is-shaded", "eq": "Shaded = 1/2", "a": "Yes. 1 of 2 equal parts."},
   {"l": "g2-fractions-on-a-number-line", "s": 18, "p": 2, "key": "youdo-3", "c": {"k": "partition", "shape": "rectangle", "parts": 6}, "kind": "lines", "eq": "6 equal parts = 5lines inside", "a": "5 lines"},
@@ -193,7 +193,7 @@ const S = [
   {"l": "g3-convert-improper-fractions-to-mixed-numbers", "s": 10, "p": null, "key": "wedo-0", "c": {"k": "fractionbar", "den": 5, "shaded": 12, "bars": 3}, "kind": "group-fifths", "eq": "12/5 =2 2/5", "a": "12/5 =2 2/5"},
   {"l": "g3-compare-and-order-mixed-numbers", "s": 4, "p": 2, "key": "pre-2", "c": {"k": "fractionstrips", "dens": [1, 4], "line": "2 1/4", "labels": "fraction"}, "kind": "arrow", "eq": "Arrow=2 1/4", "a": "Arrow=2 1/4"},
   {"l": "g3-compare-and-order-mixed-numbers", "s": 11, "p": null, "key": "wedo-1", "c": {"k": "fractionlines", "dens": [9], "to": 7, "marks": ["6 7/9", "6 2/9"]}, "kind": "true-false", "eq": "6 7/9 >6 2/9", "a": "6 7/9 >6 2/9"},
-  {"l": "g3-equivalent-fractions-on-a-number-line", "s": 4, "p": 0, "key": "pre-0", "c": {"k": "fractionstrips", "dens": [1, 5]}, "kind": "count-in", "eq": "Count in fifths: 2/5 4/5", "a": "Count in fifths: 2/5 4/5"},
+  {"l": "g3-equivalent-fractions-on-a-number-line", "s": 4, "p": 0, "key": "pre-0", "c": {"k": "fractionstrips", "dens": [1, 5]}, "kind": "count-in", "eq": "Missing: 2/5 and 4/5", "a": "Count in fifths: 2/5 4/5"},
   {"l": "g3-equivalent-fractions-on-a-number-line", "s": 18, "p": 0, "key": "exit-0", "c": {"k": "fractionlines", "dens": [3, 12], "to": 1, "marks": ["1/3"]}, "kind": "line-pick", "eq": "1/3 = 4/12", "a": "1/3 = 4/12"},
   {"l": "g3-partition-a-mixed-number", "s": 9, "p": null, "key": "ido-2", "c": {"k": "mixedfrac", "whole": 4, "num": 2, "den": 5, "show": "mixed"}, "kind": "two-ways", "eq": "4 2/5 =4 + 2/5 =3 + 1 2/5", "a": "4 2/5 =4 + 2/5 =3 + 1 2/5"},
   {"l": "g4-subtract-from-a-mixed-number", "s": 17, "p": 2, "key": "youdo-6", "c": {"k": "mixedfrac", "whole": 4, "num": 5, "den": 8, "shape": "square"}, "kind": "take-two", "eq": "4 5/8 −1 = 3 5/8", "a": "4 5/8 −1 = 3 5/8"},
@@ -215,7 +215,7 @@ function side(t) { const L = t.split(/ ([+\-×÷]) /); let v = [val(L[0])], add 
 function sums(text) { const out = []; text = text.replace(/ of (?=\d+ = )/g, ' × ').replace(/−/g, '-'); for (const m of text.matchAll(SUM)) { const after = text.slice(m.index + m[0].length, m.index + m[0].length + 12); if (/^( (with|is false|[a-z]+(ths?|rds?|half|halves))\b|, \d+ left)/.test(after)) continue; const P = m[0].split(/ ([=<>]) /); for (let i = 1; i < P.length; i += 2) { const a = side(P[i - 1]), b = side(P[i + 1]), r = P[i] === '=' ? Math.abs(a - b) < 1e-6 : P[i] === '<' ? a < b - 1e-9 : a > b + 1e-9; if (!r) out.push(m[0]); } } return out; }
 const { report } = require('./still_there.js'), GONE = [], PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
 (async () => {
-  const L = S.filter(x => !ONLY || x.kind === ONLY || x.c.k === ONLY).filter(PART), by = {}; L.forEach(x => (by[x.l] = by[x.l] || []).push(x));
+  const L = S.filter(x => !ONLY || x.kind === ONLY || x.l === ONLY || x.c.k === ONLY).filter(PART), by = {}; L.forEach(x => (by[x.l] = by[x.l] || []).push(x));
   const b = await chromium.launch(); let n = 0;
   for (const l in by) {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = []; await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
