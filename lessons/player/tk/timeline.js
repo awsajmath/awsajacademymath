@@ -14,7 +14,7 @@
      D  start time    ("ends at 4:10, lasts 45 minutes"): count back from the end, the arrows point left
      E  read a clock  ("half past 9", "quarter to 9", "25 minutes past 4"): a big clock and the hour as a short line
    Whole hours are one jump each (up to 3; more are one jump "6 hours"). A trip of an hour or more whose end minutes are not
-   less than its start minutes jumps the hours first (09:10 -> 10:10 -> 10:31). A plan is offered only when it lands on the
+   less than its start minutes jumps the minutes first (09:10 -> 09:31 -> 10:31): the smallest unit goes first. A plan is offered only when it lands on the
    problem: the given times and minutes in its words agree with the set-up, and its answers (when it has any) hold the
    answer the plan finds (45 for 45 minutes; 1 and 15 for 1 hour 15 minutes; 12 and 30 for 12:30). Otherwise a problem
    that asks how long gets the plain how-long plan when its answers agree, and anything else has no Show me.
@@ -110,19 +110,20 @@
   const durS = (d, mins) => mins || d < 60 ? `${d} min` : d % 60 ? `${Math.floor(d / 60)} h ${d % 60} min` : plural(d / 60, 'hour');
   const jumpS = d => d % 60 === 0 && d >= 60 ? plural(d / 60, 'hour') : d > 60 ? durS(d) : `${d} min`;
 
-  /* ---------------- the jumps. segs: from a to b, to the next o'clock first ('clock') or the whole hours first ('hours');
+  /* ---------------- the jumps. segs: from a to b, to the next o'clock first ('clock') or the minutes first, then the whole hours ('mins');
      back: from b down to a, to the o'clock before b first. Each { x1, x2 (minutes), k: 's' small | 'h' hours } */
   function hoursFrom(out, x, n, dir) { if (n <= 0) return x; if (n <= 3) { for (let i = 0; i < n; i++) { out.push({ x1: x, x2: x + dir * 60, k: 'h' }); x += dir * 60; } } else { out.push({ x1: x, x2: x + dir * 60 * n, k: 'h' }); x += dir * 60 * n; } return x; }
   function segs(a, b, mode) {
     const out = []; let x = a;
-    if (mode === 'hours') x = hoursFrom(out, x, Math.floor((b - a) / 60), 1);
-    else { const nx = Math.ceil(x / 60) * 60; if (nx > x && nx < b) { out.push({ x1: x, x2: nx, k: 's' }); x = nx; } x = hoursFrom(out, x, Math.floor((b - x) / 60), 1); }
-    if (b > x) { const nx = Math.floor(x / 60) * 60 + 60; if (mode === 'hours' && x % 60 && nx < b) { out.push({ x1: x, x2: nx, k: 's' }); x = nx; } out.push({ x1: x, x2: b, k: 's' }); }
+    if (mode === 'mins') { const m = a + (b - a) % 60, nx = Math.floor(a / 60) * 60 + 60; if (a % 60 && nx < m) { out.push({ x1: a, x2: nx, k: 's' }); x = nx; } if (m > x) out.push({ x1: x, x2: m, k: 's' }); hoursFrom(out, m, Math.floor((b - m) / 60), 1); return colour(out); }
+    { const nx = Math.ceil(x / 60) * 60; if (nx > x && nx < b) { out.push({ x1: x, x2: nx, k: 's' }); x = nx; } x = hoursFrom(out, x, Math.floor((b - x) / 60), 1); }
+    if (b > x) out.push({ x1: x, x2: b, k: 's' });
     return colour(out);
   }
   function segsBack(a, b) {
     const out = []; let x = b; const po = Math.floor(x / 60) * 60;
     if (po < x && po > a) { out.push({ x1: x, x2: po, k: 's' }); x = po; }
+    else if (po === x && b - a > 60 && (b - a) % 60) { out.push({ x1: x, x2: x - (b - a) % 60, k: 's' }); x -= (b - a) % 60; }   // from an o'clock: the minutes first
     x = hoursFrom(out, x, Math.floor((x - a) / 60), -1);
     if (x > a) out.push({ x1: x, x2: a, k: 's' });
     return colour(out);
@@ -418,7 +419,7 @@
   const groupsOf = J => { const out = []; J.forEach(j => { const p = out[out.length - 1]; if (j.k === 'h' && p && p[0].k === 'h') p.push(j); else out.push([j]); }); return out; };
   // A / C: how long
   function planLong(R0, s) {
-    const M = R0.M, F = M.F, mins = !!R0.mins, mode = M.D >= 60 && M.b % 60 >= M.a % 60 && M.a % 60 ? 'hours' : 'clock';
+    const M = R0.M, F = M.F, mins = !!R0.mins, mode = M.D >= 60 && M.b % 60 >= M.a % 60 && !(mins && M.a % 60 === 0) ? 'mins' : 'clock';
     const J = segs(M.a, M.b, mode), V = base(R0, s, { tt: ttOf(R0.text, M) }), st = [], fa = fmt(M.a, F, F.ap), fb = fmt(M.b, F, F.ap);
     const lab = j => j.k === 'h' && mins ? `${j.d} min` : jumpS(j.d);
     const hop = j => ({ id: j.id, x1: j.x1, x2: j.x2, c: j.c, lab: lab(j) });
@@ -426,23 +427,24 @@
     // the jumps added: "35 + 10", "60 + 20", "10 min + 1 hour + 5 min"
     const G = groupsOf(J), gsum = gp => gp.reduce((a, j) => a + j.d, 0);
     const parts = mins || J.every(j => j.k === 's') ? J.map(j => String(j.d)).join(' + ') : G.map(gp => gp[0].k === 'h' ? plural(gsum(gp) / 60, 'hour') : `${gsum(gp)} min`).join(' + ');
-    const allH = J.every(j => j.k === 'h'), hFirst = mode === 'hours' || J[0].k === 'h';
+    const allH = J.every(j => j.k === 'h'), mFirst = mode === 'mins' && !allH;
     V.note = { t: 'Start at the orange dot. Jump to the end.', c: 'm' };
     st.push({ say: `Start at ${Yy(fa)}. End at ${Yy(fb)}.`, D: cp(V) });
     const ocW = mode === 'clock' && J[0].k === 's' && J.length > 1;
     const why = J.length === 1 ? (J[0].k === 'h' && M.D === 60 ? 'The long hand goes all the way around once: 1 hour is 60 minutes.' : 'Count on from the start time to the end time.')
-      : allH ? 'Each hour is 60 minutes. Add the hours.' : hFirst ? 'Jump the whole hours first, then the minutes.' : 'Jump to the o\'clock first, then add the jumps.';
-    const echo = J.length === 1 ? (J[0].k === 'h' && M.D === 60 ? '1 hour is 60 minutes.' : 'Count on from the start to the end.') : allH ? '1 hour is 60 minutes.' : J.some(j => j.k === 'h') && J.filter(j => j.k === 's').length === 2 ? 'Small jump, hour jump, small jump.' : hFirst ? 'Jump the hours, then the minutes.' : 'Jump to the next o\'clock, then on.';
+      : allH ? 'Each hour is 60 minutes. Add the hours.' : mFirst ? 'Jump the minutes first, then the whole hours.' : 'Jump to the o\'clock first, then add the jumps.';
+    const echo = J.length === 1 ? (J[0].k === 'h' && M.D === 60 ? '1 hour is 60 minutes.' : 'Count on from the start to the end.') : allH ? '1 hour is 60 minutes.' : mFirst ? 'Jump the minutes, then the hours.' : J.some(j => j.k === 'h') && J.filter(j => j.k === 's').length === 2 ? 'Small jump, hour jump, small jump.' : 'Jump to the next o\'clock, then on.';
     const shown = [];
     G.forEach((gp, gi) => {
       gp.forEach(j => shown.push(hop(j)));
       const j0 = gp[0], jl = gp[gp.length - 1], last = gi === G.length - 1, from = fmt(j0.x1, F), to = fmt(jl.x2, F), d = gp.reduce((a, j) => a + j.d, 0);
       let say;
-      if (j0.k === 'h') say = J.length === 1 ? `Jump ${plural(d / 60, 'hour')}: ${from} to ${to} is ${Aa(plural(d, 'minute'))}.` : `Jump ${plural(d / 60, 'hour')} to ${to}${mins && !last ? ': ' + Jsp('b', plural(d, 'minute')) : ''}.`;
+      if (j0.k === 'h') say = J.length === 1 ? `Jump ${plural(d / 60, 'hour')}: ${from} to ${to} is ${Aa(plural(d, 'minute'))}.` : `${mFirst ? 'Then jump' : 'Jump'} ${plural(d / 60, 'hour')} to ${to}${mins && !last ? ': ' + Jsp('b', plural(d, 'minute')) : ''}.`;
       else if (gi === 0 && ocW) say = `Jump to ${to} first: ${Jsp(j0.c, plural(d, 'minute'))}.`;
       else if (J.length === 1) say = `${from} to ${to} is ${Aa(tot)}.`;
+      else if (gi === 0) say = `Jump ${Jsp(j0.c, plural(d, 'minute'))} to ${to}.`;
       else say = `Then ${Jsp(j0.c, G[gi - 1][0].k === 'h' ? plural(d, 'minute') : d + ' more')} to ${to}.`;
-      const V1 = cp(V, { hops: shown.slice(), note: { t: gi === 0 && ocW ? 'Jump to the next o\'clock first.' : 'Then jump on.', c: 'm' } });
+      const V1 = cp(V, { hops: shown.slice(), note: { t: gi === 0 && ocW ? 'Jump to the next o\'clock first.' : gi === 0 && mFirst ? 'Jump the minutes first.' : 'Then jump on.', c: 'm' } });
       if (last) {
         if (J.length > 1) say += J.length === 2 || mins || J.every(j => j.k === 's') ? ` ${parts} = ${Aa(tot)}.` : ` Total: ${Aa(tot)}.`;
         V1.note = { t: J.length > 1 ? `${parts} = ${tot}` : `${fa} to ${fb} is ${tot}`, c: 'b' };
@@ -478,18 +480,18 @@
   }
   // B: end time (+), D: start time (count back)
   function planEnd(R0, s) {
-    const M = R0.M, F = M.F, mode = R0.gh ? 'hours' : 'clock';
+    const M = R0.M, F = M.F, mode = R0.gh || M.a % 60 === 0 ? 'mins' : 'clock';
     const J = segs(M.a, M.b, mode), V = base(R0, s), st = [], fa = R0.oc ? endStr(R0, M.a) : fmt(M.a, F, F.ap), ans = endStr(R0, M.b), gdS = durS(R0.gd), fbA = fmt(M.b, F, F.ap);
     V.pins = pinsWith(V, 'b', { show: 'n' }); if (V.clocks) V.clocks[1] = { m: M.b, q: true };
     V.note = { t: `Start at ${fa}. Add ${durL(R0.gd)}.`, c: 'm' };
     st.push({ say: `Start at ${Yy(fa)}. Add ${Yy(durL(R0.gd))}.`, D: cp(V) });
     const hop = j => ({ id: j.id, x1: j.x1, x2: j.x2, c: j.c, lab: '+' + jumpS(j.d) });
-    const G = groupsOf(J), shown = [], nn = noonNote(R0, M.b);
+    const G = groupsOf(J), shown = [], nn = noonNote(R0, M.b), allH = J.every(j => j.k === 'h');
     G.forEach((gp, gi) => {
       gp.forEach(j => shown.push(hop(j)));
       const j0 = gp[0], jl = gp[gp.length - 1], d = gp.reduce((a, j) => a + j.d, 0), last = gi === G.length - 1;
       const from = fmt(j0.x1, F), to = fmt(jl.x2, F), toT = last && ans === to ? Aa(to) : esc(to);
-      const V1 = cp(V, { hops: shown.slice(), note: { t: gi === 0 && jl.x2 % 60 === 0 && !last ? 'Make the hour first.' : 'Then add the rest.', c: 'm' } });
+      const V1 = cp(V, { hops: shown.slice(), note: { t: gi === 0 && !last ? jl.x2 % 60 === 0 && j0.k === 's' ? 'Make the hour first.' : 'Add the minutes first.' : 'Then add the rest.', c: 'm' } });
       let say = j0.k === 'h' ? `Add ${Jsp('b', plural(d / 60, 'hour'))}: ${from} + ${plural(d / 60, 'hour')} = ${toT}.`
         : `${from} + ${Jsp(j0.c, String(d))} = ${toT}.${gi === 0 && jl.x2 % 60 === 0 && !last ? ' That makes the hour.' : ''}`;
       if (last) {
@@ -500,8 +502,8 @@
         const apA = /[ap]\.m\.$/.test(ans) ? ans : `${ans}${F.h24 ? '' : /midnight/.test(nn) ? ' a.m.' : ' p.m.'}`;
         V1.note = { t: R0.ask24 || (ans !== fbA && ans.indexOf(fbA) !== 0 && !nn) ? `${fbA} = ${ans}` : nn ? `${apA} (after ${/midnight/.test(nn) ? 'midnight' : 'noon'})` : `${fa} + ${gdS} = ${ans}`, c: 'b' };
         if (R0.oc) V1.note.t = `${fa} + ${gdS} = ${ans}`;
-        const why = J.length === 1 ? `Count on ${durL(R0.gd)} from the start time.` : mode === 'hours' ? 'Add the hours first, then the minutes.' : 'Make the hour, then add the rest.';
-        say += TK.EQ.end(why, J.length === 1 ? 'Start time, count on, end time.' : mode === 'hours' ? 'Add the hours, then the minutes.' : 'Make the hour, then add the rest.');
+        const why = J.length === 1 ? `Count on ${durL(R0.gd)} from the start time.` : mode === 'mins' && !allH ? 'Add the minutes first, then the hours.' : 'Make the hour, then add the rest.';
+        say += TK.EQ.end(why, J.length === 1 ? 'Start time, count on, end time.' : mode === 'mins' && !allH ? 'Add the minutes, then the hours.' : 'Make the hour, then add the rest.');
       }
       st.push({ say, D: V1 });
     });

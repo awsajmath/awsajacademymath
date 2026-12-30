@@ -52,38 +52,38 @@
   "goal": "We find: the end time.",
   "steps": [
    "Start at 6:45 p.m.",
-   "Jump on 1 hour to 7:45 p.m.",
-   "Jump on 15 minutes to 8:00 p.m.",
-   "Jump on 8 more minutes. Where do you land?",
+   "Jump on 15 minutes to 7:00 p.m.",
+   "Jump on 8 more minutes to 7:08 p.m.",
+   "Jump on 1 hour. Where do you land?",
    "So the movie ends at 8:08 p.m."
   ],
   "why": "From 6:45 p.m. to 8:08 p.m. is 1 hour and 23 minutes.",
   "say": [
    "Start at 6:45 p.m.",
-   "Jump the hours first.",
+   "Jump the minutes first.",
    "It ends at 8:08 p.m."
   ],
   "answer": "The movie ends at 8:08 p.m.",
-  "keep": [{"k": "open", "stops": ["6:45", "", "", "?"], "at": [0.0, 60.1, 80.0, 100.0]}, {"k": "open", "stops": ["6:45", "7:45", "", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "?"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+8 min"]]}, {"k": "open", "stops": ["6:45", "7:45", "8:00", "8:08"], "at": [0.0, 60.1, 80.0, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+8 min"]]}],
-  "makePics": [-1, -1, -1, {"k": "gk", "p": [["row", ["clk", 8, 0, {"a": [0, 8]}], ["t", "8 minutes later: ?", "k", 26], {"gap": 40}]]}]
+  "keep": [{"k": "open", "stops": ["6:45", "", "", "?"], "at": [0, 20, 40, 100]}, {"k": "open", "stops": ["6:45", "7:00", "", "?"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"]]}, {"k": "open", "stops": ["6:45", "7:00", "7:08", "?"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"], [1, 2, "+8 min"]]}, {"k": "open", "stops": ["6:45", "7:00", "7:08", "?"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"], [1, 2, "+8 min"], [2, 3, "+1 h"]]}, {"k": "open", "stops": ["6:45", "7:00", "7:08", "8:08"], "at": [0, 20, 40, 100], "jumps": [[0, 1, "+15 min"], [1, 2, "+8 min"], [2, 3, "+1 h"]]}],
+  "makePics": [-1, -1, -1, {"k": "gk", "p": [["row", ["clk", 7, 8, {"lab": "7:08"}], ["t", "1 hour later: ?", "k", 26], {"gap": 40}]]}]
  },
  "ido-2": {
   "goal": "We find: the start time.",
   "steps": [
    "Start at 8:45 p.m. Count back.",
-   "Jump back 1 hour to 7:45 p.m.",
-   "Jump back 30 minutes. Where do you land?",
+   "Jump back 30 minutes to 8:15 p.m.",
+   "Jump back 1 hour. Where do you land?",
    "So it starts at 7:15 p.m."
   ],
   "why": "From 7:15 p.m. to 8:45 p.m. is 1 hour and 30 minutes.",
   "say": [
    "Count back from 8:45 p.m.",
-   "Jump the hours first.",
+   "Jump the minutes first.",
    "It starts at 7:15 p.m."
   ],
   "answer": "It starts at 7:15 p.m.",
-  "keep": [{"k": "open", "stops": ["?", "", "8:45"], "at": [0.0, 33.3, 100.0]}, {"k": "open", "stops": ["?", "7:45", "8:45"], "at": [0.0, 33.3, 100.0], "jumps": [[2, 1, "−1 h"]]}, {"k": "open", "stops": ["?", "7:45", "8:45"], "at": [0.0, 33.3, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−30 min"]]}, {"k": "open", "stops": ["7:15", "7:45", "8:45"], "at": [0.0, 33.3, 100.0], "jumps": [[2, 1, "−1 h"], [1, 0, "−30 min"]]}],
-  "makePics": [-1, {"k": "gk", "p": [["row", ["clk", 7, 45, {"lab": "7:45"}], ["t", "1 hour back", "k", 26], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 7, 45, {"lab": "7:45"}], ["turn", 270, -180, "30 minutes back: ?"], {"gap": 40}]]}]
+  "keep": [{"k": "open", "stops": ["?", "", "8:45"], "at": [0, 66.7, 100]}, {"k": "open", "stops": ["?", "8:15", "8:45"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−30 min"]]}, {"k": "open", "stops": ["?", "8:15", "8:45"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−30 min"], [1, 0, "−1 h"]]}, {"k": "open", "stops": ["7:15", "8:15", "8:45"], "at": [0, 66.7, 100], "jumps": [[2, 1, "−30 min"], [1, 0, "−1 h"]]}],
+  "makePics": [-1, {"k": "gk", "p": [["row", ["clk", 8, 15, {"lab": "8:15"}], ["t", "30 minutes back", "k", 26], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 8, 15, {"lab": "8:15"}], ["t", "1 hour back: ?", "k", 26], {"gap": 40}]]}]
  },
  "wedo-0": {
   "goal": "We find: the end time.",
@@ -140,8 +140,8 @@
   "steps": [
    "A clock has no 5:75. An hour has 60 minutes.",
    "75 minutes is 60 + 15: 1 hour and 15 minutes.",
-   "Start at 5:00 p.m. Jump on 1 hour to 6:00.",
-   "Jump on 15 minutes. Where do you land?",
+   "Start at 5:00 p.m. Jump on 15 minutes to 5:15.",
+   "Jump on 1 hour. Where do you land?",
    "So circle False. It ends at 6:15 p.m."
   ],
   "why": "After 60 minutes a new hour starts, so 75 minutes after 5:00 is 6:15.",
@@ -151,7 +151,7 @@
    "It ends at 6:15 p.m."
   ],
   "answer": "False. It ends at 6:15 p.m.",
-  "keep": [1, {"k": "gk", "p": [["bar", [["", [[60, "60 = 1 hour", "r"], [15, "15", "y"]]]], {"top": "75 minutes"}]]}, {"k": "open", "stops": ["5:00", "6:00", ""], "at": [0, 60, 75], "jumps": [[0, 1, "1 hour"]]}, {"k": "open", "stops": ["5:00", "6:00", "?"], "at": [0, 60, 75], "jumps": [[0, 1, "1 hour"], [1, 2, "15 min"]]}, {"k": "gk", "p": [["clk", 6, 15, {"lab": "6:15", "r": 80}], ["opt", ["True", ["False", "now"]]]]}]
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[60, "60 = 1 hour", "r"], [15, "15", "y"]]]], {"top": "75 minutes"}]]}, {"k": "open", "stops": ["5:00", "5:15", ""], "at": [0, 15, 75], "jumps": [[0, 1, "15 min"]]}, {"k": "open", "stops": ["5:00", "5:15", "?"], "at": [0, 15, 75], "jumps": [[0, 1, "15 min"], [1, 2, "1 hour"]]}, {"k": "gk", "p": [["clk", 6, 15, {"lab": "6:15", "r": 80}], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: the end time.",
@@ -225,23 +225,23 @@
   "keep": [{"k": "open", "stops": ["3:40", "", "?"], "jumps": [], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "?"], "jumps": [[0, 1, "+20 min"]], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "?"], "jumps": [[0, 1, "+20 min"], [1, 2, "+25 min"]], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "4:25"], "jumps": [[0, 1, "+20 min"], [1, 2, "+25 min"]], "at": [0, 20, 45]}]
  },
  "exit-1": {
-  "asks": {"n": 4, "1": "What time is 1 hour before 5:50 p.m.?"},
+  "asks": {"n": 4, "1": "What time is 20 minutes before 5:50 p.m.?"},
   "goal": "We find: the start time.",
   "steps": [
    "Start at 5:50 p.m. Count back.",
-   "Jump back 1 hour to 4:50 p.m.",
-   "Jump back 20 more minutes.",
+   "Jump back 20 minutes to 5:30 p.m.",
+   "Jump back 1 hour more.",
    "So the game starts at 4:30 p.m."
   ],
   "why": "From 4:30 p.m. to 5:50 p.m. is 1 hour and 20 minutes.",
   "say": [
    "Count back from 5:50 p.m.",
-   "Jump the hours first.",
+   "Jump the minutes first.",
    "It starts at 4:30 p.m."
   ],
   "answer": "The game starts at 4:30 p.m.",
   "note": "Exit answer key is empty; 4:30 p.m. is from the guide.",
-  "keep": [{"k": "open", "stops": ["?", "", "5:50"], "jumps": [], "at": [0, 28, 80]}, {"k": "open", "stops": ["?", "4:50", "5:50"], "jumps": [[2, 1, "−1 hour"]], "at": [0, 28, 80]}, {"k": "open", "stops": ["?", "4:50", "5:50"], "jumps": [[2, 1, "−1 hour"], [1, 0, "−20 min"]], "at": [0, 28, 80]}, {"k": "open", "stops": ["4:30", "4:50", "5:50"], "jumps": [[2, 1, "−1 hour"], [1, 0, "−20 min"]], "at": [0, 28, 80]}]
+  "keep": [{"k": "open", "stops": ["?", "", "5:50"], "at": [0, 60, 80], "jumps": []}, {"k": "open", "stops": ["?", "5:30", "5:50"], "at": [0, 60, 80], "jumps": [[2, 1, "−20 min"]]}, {"k": "open", "stops": ["?", "5:30", "5:50"], "at": [0, 60, 80], "jumps": [[2, 1, "−20 min"], [1, 0, "−1 hour"]]}, {"k": "open", "stops": ["4:30", "5:30", "5:50"], "at": [0, 60, 80], "jumps": [[2, 1, "−20 min"], [1, 0, "−1 hour"]]}]
  },
  "youdo-1": {
   "goal": "We find: the time 20 minutes after 3:10.",
@@ -314,18 +314,18 @@
   "goal": "We decide: does the show end at 4:30?",
   "steps": [
    "90 minutes is 60 + 30: 1 hour and 30 minutes.",
-   "Start at 3:00 p.m. Jump on 1 hour to 4:00.",
-   "Jump on 30 minutes. Where do you land?",
+   "Start at 3:00 p.m. Jump on 30 minutes to 3:30.",
+   "Jump on 1 hour. Where do you land?",
    "So circle Yes. 90 minutes after 3:00 is 4:30."
   ],
   "why": "60 + 30 = 90, so 90 minutes after 3:00 is 4:30.",
   "say": [
    "90 minutes is 1 hour and 30.",
-   "3:00 + 1 hour is 4:00.",
+   "3:00 + 30 minutes is 3:30.",
    "Omar is right."
   ],
   "answer": "Yes. 90 minutes after 3:00 is 4:30.",
-  "keep": [-1, {"k": "gk", "p": [["bar", [["", [[60, "60 = 1 hour", "r"], [30, "30", "y"]]]], {"top": "90 minutes"}]]}, {"k": "open", "stops": ["3:00", "4:00", ""], "at": [0, 60, 90], "jumps": [[0, 1, "1 hour"]]}, {"k": "open", "stops": ["3:00", "4:00", "?"], "at": [0, 60, 90], "jumps": [[0, 1, "1 hour"], [1, 2, "30 min"]]}, {"k": "gk", "p": [["clk", 4, 30, {"lab": "4:30", "r": 80}], ["opt", [["Yes", "now"], "No"]]]}],
+  "keep": [-1, {"k": "gk", "p": [["bar", [["", [[60, "60 = 1 hour", "r"], [30, "30", "y"]]]], {"top": "90 minutes"}]]}, {"k": "open", "stops": ["3:00", "3:30", ""], "at": [0, 30, 90], "jumps": [[0, 1, "30 min"]]}, {"k": "open", "stops": ["3:00", "3:30", "?"], "at": [0, 30, 90], "jumps": [[0, 1, "30 min"], [1, 2, "1 hour"]]}, {"k": "gk", "p": [["clk", 4, 30, {"lab": "4:30", "r": 80}], ["opt", [["Yes", "now"], "No"]]]}],
   "seePics": [-1, -1, -1, {"k": "gk", "p": [["clk", 4, 30, {"r": 80, "lab": "Omar: 4:30"}]]}, -1]
  },
  "warm-3": {
@@ -432,8 +432,8 @@
   "steps": [
    "A clock has no 4:80. An hour has 60 minutes.",
    "80 minutes is 60 + 20: 1 hour and 20 minutes.",
-   "Start at 4:00 p.m. Jump on 1 hour to 5:00.",
-   "Jump on 20 minutes. Where do you land?",
+   "Start at 4:00 p.m. Jump on 20 minutes to 4:20.",
+   "Jump on 1 hour. Where do you land?",
    "So circle False. It ends at 5:20 p.m."
   ],
   "why": "After 60 minutes a new hour starts, so 80 minutes after 4:00 is 5:20.",
@@ -444,7 +444,7 @@
   ],
   "answer": "False. It ends at 5:20 p.m.",
   "ask": "A show starts at 4:00 p.m. It lasts 80 minutes. Amna says: “It ends at 4:80.” Circle True or False. Explain why. {True|*False} It ends at [5:20] p.m.",
-  "pic": {"fp": "2ti9gx", "first": true, "make": [["Set a clock to 4:00.", {"k": "gk", "p": [["clk", 4, 0, {"r": 88, "lab": "4:00"}]]}], ["Turn the minute hand all the way around: 60 minutes. Now it is 5:00.", {"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["clk", 5, 0, {"r": 88, "lab": "5:00"}]]]}], ["The show lasts 80 minutes. How many more minutes must you turn?", {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "?", "y"]]}]}], ["Turn the minute hand 20 more minutes. What time is it?", {"k": "gk", "p": [["row", ["clk", 5, 0, {"r": 88, "lab": "5:00"}], ["clk", 5, 0, {"r": 88, "a": [0, 20], "lab": "?"}]]]}]], "see": [["Draw a time line. Start at 4:00.", {"k": "open", "stops": ["4:00", "", ""], "at": [0, 60, 80], "jumps": []}], ["Jump 60 minutes. That is 1 hour. You land on 5:00.", {"k": "open", "stops": ["4:00", "5:00", ""], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"]]}], ["80 is 60 and 20. Jump 20 more minutes.", {"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}], ["So write the time you land on. Is it 4:80? Circle True or False.", [{"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["t", "1 hour = 60 minutes", "k", 26]]]}, {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "20", "y"]]}]}, {"k": "open", "stops": ["4:00", "5:00", ""], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"]]}, {"k": "open", "stops": ["4:00", "5:00", "?"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, [{"k": "open", "stops": ["4:00", "5:00", "5:20"], "at": [0, 60, 80], "jumps": [[0, 1, "60 min"], [1, 2, "20 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
+  "pic": {"fp": "2ti9gx", "first": true, "make": [["Set a clock to 4:00.", {"k": "gk", "p": [["clk", 4, 0, {"r": 88, "lab": "4:00"}]]}], ["The show lasts 80 minutes. 60 minutes is 1 hour. How many more minutes are there?", {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "?", "y"]]}]}], ["Turn the minute hand 20 minutes. Now it is 4:20.", {"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["clk", 4, 20, {"r": 88, "a": [0, 20], "lab": "4:20"}]]]}], ["Turn the minute hand all the way around: 60 minutes. What time is it?", {"k": "gk", "p": [["row", ["clk", 4, 20, {"r": 88, "lab": "4:20"}], ["t", "1 hour later: ?", "k", 26]]]}]], "see": [["Draw a time line. Start at 4:00.", {"k": "open", "stops": ["4:00", "", ""], "at": [0, 60, 80], "jumps": []}], ["80 is 60 and 20. Jump 20 minutes. You land on 4:20.", {"k": "open", "stops": ["4:00", "4:20", ""], "at": [0, 20, 80], "jumps": [[0, 1, "20 min"]]}], ["Jump 60 more minutes. That is 1 hour.", {"k": "open", "stops": ["4:00", "4:20", "?"], "at": [0, 20, 80], "jumps": [[0, 1, "20 min"], [1, 2, "60 min"]]}], ["So write the time you land on. Is it 4:80? Circle True or False.", [{"k": "open", "stops": ["4:00", "4:20", "?"], "at": [0, 20, 80], "jumps": [[0, 1, "20 min"], [1, 2, "60 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "gk", "p": [["row", ["clk", 4, 0, {"r": 88, "lab": "4:00"}], ["t", "1 hour = 60 minutes", "k", 26]]]}, {"k": "bar", "rows": [{"top": "80 minutes", "parts": [[60, "60 = 1 hour", "r"], [20, "20", "y"]]}]}, {"k": "open", "stops": ["4:00", "4:20", ""], "at": [0, 20, 80], "jumps": [[0, 1, "20 min"]]}, {"k": "open", "stops": ["4:00", "4:20", "?"], "at": [0, 20, 80], "jumps": [[0, 1, "20 min"], [1, 2, "60 min"]]}, [{"k": "open", "stops": ["4:00", "4:20", "5:20"], "at": [0, 20, 80], "jumps": [[0, 1, "20 min"], [1, 2, "60 min"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
  },
  "youdo-10": {
   "asks": {"n": 4, "2": "How long is it from 4:30 to 5:00?"},
