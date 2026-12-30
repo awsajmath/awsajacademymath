@@ -591,7 +591,7 @@ def next_levels(fam, g):
 def family(t):
     if t.startswith(("measure_", "rj_", "tt_", "clock_", "time_", "money_")):
         return "measure"
-    if t.startswith(("stats_", "chart_")):
+    if t.startswith(("stats_", "chart_", "data_")):
         return "stats"
     if t.startswith("addsub_") or t in ("check_addsub", "checkall_addsub"):
         return "addsub"

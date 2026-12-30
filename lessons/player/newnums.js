@@ -195,6 +195,7 @@
     [/^(?:round|digitvalue|pv|partition|numwords|sort|est|rd|qk|cb|tf|checkall)(?:_|$)/, 'place'],
     [/^(?:tensones|compare|order|moreless|numberline|nl|num|tiny|match|sequence|story)(?:_|$)/, 'numbers'],
     [/^(?:count|pk|cmp|fl|hv)(?:_|$)/, 'count'],
+    [/^data_/, 'data'],
     [/^(?:measure|chart|clock|tt|ml|time|money|rj|wp|bal|stats)(?:_|$)/, 'measure']
   ];
   const KITS = {};
@@ -652,7 +653,7 @@
   function load(list) {
     const want = uniq(list.filter(m => /^(?:warm|pre|prereq|ido|wedo|youdo|exit)$/.test(m.part)).map(m => kitName(m.type)).filter(k => k && !KITS[k]));
     if (want.length && !FIN) want.unshift('finish');
-    return DIR && !L.paper ? Promise.all(want.map(k => new Promise(done => { const s = document.createElement('script'); s.src = DIR + 'newnums/' + k + '.js'; s.onload = done; s.onerror = done; document.head.appendChild(s); }))) : Promise.resolve();
+    return DIR && !L.paper ? Promise.all(want.map(k => new Promise(done => { const s = document.createElement('script'); s.src = DIR + 'newnums/' + k + '.js'; s.onload = () => Promise.resolve((KITS[k] || {}).ready).then(done); s.onerror = done; document.head.appendChild(s); }))) : Promise.resolve();
   }
   const ownKey = D => D.K ? D.key || 'own' : D.kind === 'plain' ? D.rows.map(r => r.v.join(r.op)).join('|') : D.v.a + '|' + D.v.b;
 
