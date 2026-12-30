@@ -17,7 +17,7 @@ SHORT = {'PK4': 'PK4', 'Kindergarten': 'K', 'Grade 1': '1', 'Grade 2': '2', 'Gra
 PARTS = ['Welcome', 'Pathways and paces', 'Make your groups', 'Your first assessment', 'Your first lesson', 'Lesson and group options', 'Number Fluency', 'Help and feedback', 'Ready check']
 # the run of the two sessions: (id, session, number on the slide, name, minutes); each session is 45 minutes
 RUN = [('0', 1, '0', PARTS[0], 4), ('1', 1, '1', PARTS[1], 15), ('2', 1, '2', PARTS[2], 11), ('3', 1, '3', PARTS[3], 12), ('c1', 1, '✓', 'Session 1 check', 3),
-       ('r2', 2, '↺', 'Welcome back', 3), ('4', 2, '4', PARTS[4], 24), ('5', 2, '5', PARTS[5], 8), ('6', 2, '6', PARTS[6], 4), ('7', 2, '7', PARTS[7], 3), ('8', 2, '8', PARTS[8], 3)]
+       ('r2', 2, '↺', 'Welcome back', 3), ('4', 2, '4', PARTS[4], 27), ('5', 2, '5', PARTS[5], 6), ('6', 2, '6', PARTS[6], 4), ('7', 2, '7', PARTS[7], 2), ('8', 2, '8', PARTS[8], 3)]
 R = {r[0]: r for r in RUN}
 assert all(sum(r[4] for r in RUN if r[1] == n) == 45 for n in (1, 2))
 SCHOOL = '2027-01-04'  # the first day with students (Ana): a lesson dated before it is taught on it
@@ -63,21 +63,21 @@ slide('0', 'Leave with 3 things', 'ready to use',
       '<div class="b3 g"><u>Session 2</u><b>3</b><h2>Your first lesson</h2><p>Opened, one We Do taught, one tool and one support chosen.</p></div></div>'
       '<p class="tip"><b>How we work:</b> one partner is on the computer. The other reads the steps. <b>Both write, each in your own book.</b> Swap at every new number.</p>',
       notes='Say: "Students start on Monday, January 4. Everything you do today is real, and you will use it this week." Point to the 3 things. Explain how partners work, and that each person keeps their own book.')
-slide('0', 'Open the site', 'every pair', two(
-      steps(['Open <b>awsajmath.cultivatingthedigital.org</b>', 'On <b>Home</b>, find the yellow bar: <b>Set up my groups</b>. Do not tap it yet.',
-             'Open the <b>pair page</b> in a second tab: <b>/pd/session/</b> after the same address. It has the links for your grade.', 'Tap your grade there.'])
-      + '<p class="tip">Your groups are saved in the browser you use. Use the same address each time.</p>',
-      shot('home', 800, [('1', 40, 85, 1286, 74)], alt='Home, with the yellow Set up my groups bar at the top')), secs=90, who='Pairs', team=True,
-      notes='Walk around. Each pair needs two tabs: the site and the pair page. If the network is slow, start with the site only.', cut='Skip the pair page and use the book.')
+slide('0', 'Open the site', 'in its own tab', two(
+      steps(['Open <b>Ma3loomat</b>: Elementary, then <b>Elementary Math</b>. Or type <b>awsajmath.cultivatingthedigital.org</b>', 'Inside Ma3loomat? Tap the <b>full screen button</b>, bottom left. The site opens in its own tab.',
+             'Check the address, then <b>bookmark it</b>: Ctrl+D. Always use this bookmark.', 'Second tab: the <b>pair page</b>. Add <b>/pd/session/</b> to the address. Tap your grade.'])
+      + '<p class="tip"><b>Your groups are saved in this tab’s address.</b> Inside Ma3loomat you will not see them.</p>',
+      shot('home', 740, [('2', 20, 712, 44, 44)], alt='Home, with the full screen button at the bottom left')), secs=90, who='Pairs', team=True,
+      notes='Walk around and check two things: the address, and the bookmark. Groups are saved in one browser at one address. Inside Ma3loomat the site runs in a frame, and the frame does not share what is saved. If the network is slow, start with the site only.', cut='Skip the pair page and use the book.')
 # ---------------------------------------------------------------- 1 Pathways and paces
 slide('1', 'Two pathways', 'first choice',
       '<div class="paths"><div class="pw"><h2>Grade level pathway</h2><p>Your grade, unit by unit. New grade level work, with support for students who need it.</p>'
       '<p class="sm">Then you choose 1 of 3 paces.</p></div>'
       '<div class="pw iv"><h2>Intervention pathway</h2><p>8 strands. Each one climbs from PK4 to Grade 5. A group starts where the strand assessment says.</p>'
-      '<p class="sm">Then you choose the short path or the full path.</p></div></div>'
+      '<p class="sm">The site suggests a path: <b>catch-up, short or full</b>.</p></div></div>'
       '<div class="rule"><b>A good fit for Intervention:</b> more than 2 years behind <b>and</b> cannot access grade level lessons, even with help.</div>'
       '<p class="gorow">' + go('index.html', 'Show Home on the board') + '</p>',
-      notes='Show both panels on Home: Grade level on top, Intervention below. Read the yellow rule aloud together. Stress the word "and": both parts must be true.')
+      notes='Show both panels on Home: Grade level on top, Intervention below. Read the yellow rule aloud together. Stress the word "and": both parts must be true. If someone asks about a student 1 or 2 grades behind who cannot access the lessons: the catch-up path has short lessons for that. The site suggests the path after the strand assessment.')
 STU = [('Amal', 'Grade 4', 'On grade level. Finishes work fast.', 0, 'Grade level. Give Advanced Practice.'),
        ('Yousef', 'Grade 3', 'New to English. Understands with pictures.', 0, 'Grade level. English is the need, not the math.'),
        ('Noor', 'Grade 5', 'Starts at Grade 2 in fractions. Cannot do Grade 5 fraction lessons, even with help.', 1, 'Intervention. Both parts of the rule are true.'),
@@ -112,15 +112,16 @@ slide('2', '4 short steps', 'to your groups', two(
       shot('set4', 800, [('4', 76, 338, 677, 430)], alt='Step 4 of the set-up: two groups, one on each pathway')),
       notes='Do it once on the board, quickly, with a pretend group. Point at the 4 numbered steps along the top of the screen.')
 slide('2', 'Make your groups', 'your real class', two(
-      steps(['On <b>Home</b>, tap <b>Start</b>.', 'Do steps 1 and 2. At step 3, tap <b>Make my groups now</b>.', '<b>Add a group.</b> Give it a name. Choose the <b>pathway</b>, then the <b>pace</b> or the <b>strand</b>.',
-             'Look at your 3 students in the book. Need a second group? Add it.', 'Tap <b>Save and start teaching</b>.']) + '<p class="tip">Not sure yet? Make one group: Grade level, Standard. You can change it any time.</p>',
-      shot('set1', 700, [('1', 88, 411, 712, 124)], alt='Step 1 of the set-up: name and grades')), secs=270, who='Pairs',
-      notes='Teaching together? Pairs make the groups they share. Different classes? Make one partner’s now and the other’s straight after. Groups can change after the strand assessment, so today is a first try. Early finishers help the next pair.', cut='Make one group only.')
+      steps(['On <b>Home</b>, tap <b>Start</b>. Do steps 1 and 2.', 'At step 3, tap <b>Make my groups now</b>.', '<b>Give each group a name.</b> Choose the <b>pathway</b>, then the <b>pace</b> or the <b>strand</b>. Your 3 students in the book help you.',
+             'Tap <b>Save and start teaching</b>. Gray? A group has no name yet.']) + '<p class="tip"><b>Already have groups?</b> No Start button. Open <b>My Teaching</b>, then <b>My groups</b>, and check them.</p>',
+      '<div class="side wide"><p class="tip w"><b>Same class?</b> Make the groups together.</p><p class="tip w"><b>Different classes?</b> Make Partner A’s groups now. Partner B writes a plan in the book, then makes them on their own computer before Monday.</p>'
+      '<p class="rule sm2"><b>Save today.</b> Groups made after today can show another first lesson. Made them later? Teach the lesson on your grade page first.</p></div>'), secs=270, who='Pairs',
+      notes='One computer keeps one set of groups, so do not mix two classes in it. Not sure yet? One group, Grade level, Standard. Groups can change after the strand assessment, so today is a first try. Early finishers help the next pair.', cut='Make one group only.')
 slide('2', 'Check it', 'My Teaching', two(
-      steps(['Tap <b>My Teaching</b>. Find your group names.', 'Find your <b>Upcoming assessment</b> and, below it, <b>today’s lesson</b>.', 'Tap <b>Use on another computer</b>, then <b>Email it to myself</b>. Now your partner can have the groups too.'])
-      + '<p class="tip"><b>Thumbs up</b> when both of you can see your groups.</p>',
+      steps(['Tap <b>My Teaching</b>. Find your group names.', 'Find your <b>Upcoming assessment</b> and, below it, <b>today’s lesson</b>.', 'Tap <b>Use on another computer</b>, then <b>Email it to myself</b>. Open that link on your classroom computer.'])
+      + '<p class="tip"><b>Careful:</b> the link replaces any groups already on that computer.</p>',
       shot('mt', 760, [('1', 116, 518, 1136, 127), ('2', 223, 721, 573, 166), ('3', 891, 352, 189, 40)], crop=(80, 110, 1210, 860), alt='My Teaching: the groups, the next assessment and the link for another computer')), secs=75, who='Pairs', team=True,
-      notes='The groups live on that one computer. The link carries them to the other partner, or to the classroom computer.')
+      notes='Thumbs up when a pair can see its groups. They live on that one computer. The link carries them to the classroom computer, or to a partner who shares the class. Partner B with another class does not open it: it would replace their own groups.')
 # ---------------------------------------------------------------- 3 Assessment
 QS = [('Strand assessment, before a strand is first taught', 0), ('Unit pre and post assessments', 1), ('Domain assessment, at the end of a domain', 0), ('Weekly quiz', 1)]
 slide('3', 'Required or suggested?', 'stand up for required', '<div class="rs">' + ''.join(
@@ -163,57 +164,54 @@ slide('4', 'One screen', '6 things to know', '<div class="map"><div class="hs">'
       notes='Tap each number. Ask the room what they think it does before you tap. One sentence each: they try it next.')
 slide('4', 'Tool hunt', 'on your own first lesson', two(
       '<div class="hunt">' + ''.join(f'<label><input type="checkbox"><i class="n">{i}</i><span>{t}</span></label>' for i, t in enumerate((
-      'Go to a <b>We Do</b>. Read the <b>SAY</b> line in the Guide to your partner.', 'Find <b>Class echo</b>. Say it together.', 'Find <b>Common mistake</b>. Do your students do that?',
-      'Tap the <b>+</b> on a problem. Make it <b>Harder</b>, then <b>Easier</b>.', 'Tap <b>Show answer</b>. Tap <b>Clear</b>.'), 1)) + '</div>',
+      '<b>Guide:</b> go to <b>We Do 2</b>. Read the <b>SAY</b> line to your partner.', '<b>Show me:</b> tap it in the Guide. How many steps?', '<b>Class echo:</b> say it together.',
+      '<b>The +</b> on the problem: make it <b>Harder</b>, then <b>Easier</b>.'), 1)) + '</div>',
       '<div class="side"><p class="tip"><b>No + on the problem?</b> Try the next slide. Some problems do not have it.<br><br><b>Grade 3, Standard or Priority:</b> open <b>Factor pairs</b> from the pair page for number 4.</p>'
       '<p class="tip w"><b>Done early?</b> Tap <b>PDF</b>, then <b>Both</b>, at the bottom left. What changes?</p></div>'), secs=180, who='Pairs', lab='4a',
-      notes='Swap who is on the computer after number 3. Tap each line on the board as most pairs finish it.', cut='Do 1, 2 and 4.')
-slide('4', 'Show me, Play, Try it', 'inside every tool', two(
-      steps(['On a We Do, tap <b>Best tool 1</b>. It opens with your problem.', '<b>Show me:</b> ask “What comes next?” <b>Then</b> tap <b>Next step</b>.', '<b>Play steps:</b> the tool plays all the steps. Tap <b>Pause</b> to talk.', '<b>Try it:</b> a student does each step. The tool checks it.',
-             'In your book: which one for <b>I Do</b>? <b>We Do</b>? A student who is <b>stuck</b>?']),
-      shot('play', 800, [('2', 676, 216, 141, 50), ('4', 818, 216, 90, 50), ('3', 634, 643, 352, 51)], crop=(70, 150, 985, 575), alt='The Ruler tool with Show me, Try it, Next step and Play steps')), secs=180, who='Pairs', lab='4b',
-      notes='Model step 2 first: ask, wait, and only then tap. If you tap first, the tool does the thinking. One good answer: I Do = Show me with Next step. We Do = Try it together. Stuck = Play steps, then Try it. Listen for reasons, not one right answer. Show me in the Guide does the same job without opening a tool.', cut='Skip step 5 and talk about it together.')
-SUP = [('Concrete/visual', 'needs to touch it or see it'), ('ELL access', 'is new to English and needs words to say'), ('Tier 2-3 access', 'needs a smaller step first'), ('No writing access', 'knows it but cannot write it yet <small>PK4 to Grade 2 lessons</small>'), ('If stuck', 'has stopped and needs one good question <small>on some slides</small>')]
+      notes='Use We Do 2, not We Do 1: We Do 1 is a partner talk, with the same SAY line in every lesson. Swap who is on the computer after number 2. Tap each line on the board as most pairs finish it.', cut='Do 1 and 4.')
+slide('4', 'Show me, Play, Try it', 'inside a tool', two(
+      steps(['On We Do 2, tap <b>Best tool 1</b>. It opens with your problem.', '<b>Show me:</b> ask “What comes next?” <b>Then</b> tap <b>Next step</b>.', '<b>Play steps:</b> the tool plays all the steps. Tap <b>Pause</b> to talk.', '<b>Try it:</b> a student does each step. The tool checks it.',
+             'In your book: which one for <b>I Do</b>? <b>We Do</b>? A student who is <b>stuck</b>?'])
+      + '<p class="tip"><b>Two Show me buttons:</b> in the Guide, you see the steps. In a tool, the picture moves.</p>',
+      shot('play', 740, [('2', 676, 216, 141, 50), ('4', 818, 216, 90, 50), ('3', 634, 643, 352, 51)], crop=(70, 150, 985, 575), alt='The Ruler tool with Show me, Try it, Next step and Play steps')), secs=210, who='Pairs', lab='4b',
+      notes='One tool only. Best tool 2 is for pairs who finish early. Swap after step 3. Model step 2 first: ask, wait, and only then tap. If you tap first, the tool does the thinking. One good answer: I Do = Show me with Next step. We Do = Try it together. Stuck = Play steps, then Try it. Listen for reasons, not one right answer.', cut='Skip step 5 and talk about it together.')
+SUP = [('Concrete/visual', 'needs to touch it or see it'), ('ELL access', 'is new to English and needs words to say'), ('Tier 2-3 access', 'needs a smaller step first'), ('No writing access', 'knows it but cannot write it yet <small>PK4 to 2: every part. Grades 3 to 5: Homework</small>'), ('If stuck', 'has stopped and needs one good question <small>on some slides</small>')]
 slide('4', 'Support', 'the right help for one student', two(
       '<div class="sup"><p class="hd">Tap <b>Support</b>, next to Guide. For a student who…</p>' + ''.join(f'<p><b>{a}</b><span>{b}</span></p>' for a, b in SUP) + '</div>'
       + steps(['Go back to <b>Student 2 or 3</b> in your book, from Session 1.', '<b>Choose one support</b> for that student on this slide. Write it in your book, and why.']),
-      shot('support', 560, [('1', 1002, 116, 107, 42)], crop=(935, 100, 431, 440), alt='The Support tab: Concrete/visual, ELL access, Tier 2-3 access and No writing access')), secs=150, who='Pairs', lab='4c',
+      shot('support', 560, [('1', 1002, 116, 107, 42)], crop=(935, 100, 431, 440), alt='The Support tab: Concrete/visual, ELL access, Tier 2-3 access and No writing access')), secs=120, who='Pairs', lab='4c',
       notes='The support changes with every slide, so teachers do not need to plan it from zero. Push for a match: "Why this one, and not the others?" One support used well is better than five.', cut='Teams choose one support for one student together.')
 slide('4', 'No writing access', 'show it without a pencil', two(
       steps(['In <b>Support</b>, go down to <b>No writing access</b>. Tap <b>On the board</b>.', 'Read the line. Your partner answers with <b>fingers, a card, or by pointing</b>.', 'Read <b>Correct when</b> in Support to check it.', '<b>Answer cards:</b> print a set for each student who needs it.'])
-      + '<p class="tip"><b>Grades 3 to 5:</b> try it in a Grade 1 lesson. ' + go('lessons/k-measure-length-using-objects/', 'Measure length using objects') + '</p>',
+      + '<p class="tip"><b>Grades 3 to 5:</b> it is on the Homework problems. In your lesson, tap <b>Homework</b>, <b>Show</b>, then <b>Support</b>.</p>',
       shot('nwboard', 760, crop=(75, 200, 1215, 480), alt='No writing access on the board: hold up 3, 4 or 5')), secs=90, who='Pairs', lab='4c',
-      notes='Say why it matters: a student who cannot write yet can still show the math. Every student can use it, not only one. For the student in Intervention in Grades 3 to 5, the lower grade lessons have it too.', cut='Show it on the board with the whole room holding up fingers.')
+      notes='Say why it matters: a student who cannot write yet can still show the math. Every student can use it, not only one. An Intervention group in Grades 3 to 5 that uses a PK4 to Grade 2 lesson has it on every part.', cut='Show it on the board with the whole room holding up fingers.')
 slide('4', 'Watch one', 'then teach one', two(
       '<div class="hunt"><p class="lead sm3">Tick what you see and hear:</p>' + ''.join(f'<label><input type="checkbox"><i class="n">{i}</i><span>{t}</span></label>' for i, t in enumerate((
-      'Reads the <b>SAY</b> line.', '<b>Asks, then waits.</b> Nobody calls out.', 'Partners talk before anyone answers.', '<b>Class echo:</b> everyone says it.', '<b>Show answer</b> comes last.'), 1)) + '</div><p class="gorow">' + go('lessons/g2-measure-and-estimate-in-inches-and-feet/', 'Open the lesson on the board') + '</p>',
-      shot('wedo', 780, [('1', 942, 340, 412, 38), ('4', 942, 472, 412, 56)], alt='A Grade 2 We Do: find the length of the crayon')), secs=120, who='Everyone', lab='4d',
-      notes='You teach this one: Grade 2, We Do 1, Find the length of the crayon. The room is your class. Really wait about 5 seconds after you ask. Practise it once before the PD. Then ask: "What did you see me do before I showed the answer?"', cut='Do not skip this. Make the tool hunt shorter instead.')
+      'Reads the <b>SAY</b> line.', '<b>Asks, then waits.</b> Nobody calls out.', 'Uses <b>one tool or one support</b>.', '<b>Class echo:</b> everyone says it.', '<b>Show answer</b> comes last.'), 1)) + '</div><p class="gorow">' + go('lessons/g2-measure-and-estimate-in-inches-and-feet/', 'Open the lesson on the board') + '</p>',
+      shot('wedo', 780, [('1', 942, 340, 412, 37), ('2', 942, 380, 412, 37), ('4', 942, 462, 412, 56), ('5', 1147, 719, 159, 44)], alt='A Grade 2 We Do: find the length of the key')), secs=120, who='Everyone', lab='4d',
+      notes='You teach this one: Grade 2, We Do 2, Find the length of the key. Use the Ruler tool. The room is your class. Really wait about 5 seconds after you ask. Practise it once before the PD. Then ask: "What did you see me do before I showed the answer?"', cut='Do not skip this. Make the tool hunt shorter instead.')
 slide('4', 'Teach one We Do', 'your partner is the class', two(
-      steps(['Pick one <b>We Do</b> slide in your first lesson.', '<b>Say</b> it. <b>Ask</b> it. <b>Wait.</b>', 'Use <b>one tool or one support</b>.', 'Your partner answers as a student. Make one mistake!', '<b>Class echo</b>. Then <b>Show answer</b>. <b>Swap.</b>']).replace('class="steps"', 'class="steps big"'),
-      shot('regen', 440, crop=(937, 172, 427, 440), alt='The Guide: SAY, ASK, LOOK FOR, CLASS ECHO and COMMON MISTAKE') + '<div class="side nar"><div class="talk"><span>Tell your partner</span><b>“I liked how you ____.”</b><b>“Next time, try ____.”</b></div><p class="tip w">Look at <b>Common mistake</b> in the Guide. It tells you what students often do.</p></div>'), secs=300, who='Pairs', team=True, lab='4d',
-      notes='This is the most important activity of the day. Call the swap when half the time is gone. Walk around and listen for the wait after the question. Both partners must teach.', cut='Keep it. Skip Show or Print instead.')
+      steps(['<b>Plan.</b> Partner A: We Do 2. Partner B: We Do 3. Read the Guide. Choose <b>one tool or one support</b>.', '<b>Teach.</b> Say it. Ask it. <b>Wait.</b> Class echo. Show answer last.', 'Your partner is a student and makes <b>the common mistake</b> in the Guide.', '<b>Feedback.</b> Then swap.']).replace('class="steps"', 'class="steps big"'),
+      shot('wedo', 440, crop=(937, 172, 427, 440), alt='The Guide: SAY, ASK, LOOK FOR, CLASS ECHO and COMMON MISTAKE') + '<div class="side nar"><div class="talk"><span>Tell your partner</span><b>“I liked how you ____.”</b><b>“Next time, try ____.”</b></div><p class="tip w"><b>Time left?</b> Teach it again, with the “next time” idea.</p></div>'), secs=120, who='Pairs', team=True, lab='4d',
+      notes='The most important activity of the day: 8 minutes in all. Tap the timer three times: once to plan, once for Partner A, once for Partner B. After each turn give one minute for feedback. Listen for the wait after the question. Both partners must teach.', cut='Keep it whole. Shorten activity 5 instead.')
 # ---------------------------------------------------------------- 5 Options
-OPT = [('Three students finish early and need a stretch.', ('Extra Practice', 'Advanced Practice', 'Homework'), 1, 'Advanced Practice: harder work, on their own.'),
-       ('Six students need more of the same.', ('Extra Practice', 'Advanced Practice', 'Show answer'), 0, 'Extra Practice: more problems of the same kind.'),
-       ('You want to teach half the class at a time.', ('Whole class', '2 groups', 'Homework'), 1, '2 groups: tap it at the top left of the lesson.'),
-       ('You want only the We Do on paper.', ('Resources', 'Print', 'Finish'), 1, 'Print: the part on your screen is already checked.')]
-slide('5', 'What would you tap?', '4 classrooms', '<div class="opts">' + ''.join(
-      f'<div class="op" data-a="{a}"><b>{q}</b><span class="ch">' + ''.join(f'<button type="button" data-i="{i}">{c}</button>' for i, c in enumerate(cs)) + f'</span><small>{w}</small></div>' for q, cs, a, w in OPT) + '</div>', secs=60, who='Teams', lab='5a',
-      notes='Teams answer out loud. Tap their choice.')
-slide('5', 'Show or Print', 'the same 2 buttons everywhere', '<div class="pair2">' + shot('groups', 700, [('1', 64, 69, 63, 34), ('2', 8, 112, 332, 158)], crop=(0, 0, 780, 470), alt='Tapping 2 groups opens Show or Print') +
-      shot('print', 700, [('3', 18, 100, 360, 640)], crop=(0, 0, 1366, 768), alt='The Print screen: choose, see the pages, print') + '</div>' +
-      '<p class="tip"><b>Try it:</b> tap <b>2 groups</b>, <b>3 groups</b>, <b>Extra Practice</b> or <b>Homework</b>. Each asks <b>Show</b> or <b>Print</b>. Tap Print and look at the pages. Then close it.</p>', secs=75, who='Pairs', lab='5a',
-      notes='They look, they do not print today. Point out: Choose, See the pages, Print. The answer key switch is on the right.', cut='Show it on the board only.')
+OPT = [('Three students finish early and need a stretch.', ('Extra Practice', 'Advanced Practice'), 1, 'Advanced Practice: harder work, on their own.'),
+       ('Six students need more of the same.', ('Extra Practice', 'Advanced Practice'), 0, 'Extra Practice: more problems of the same kind.')]
 WAY = [('Whole class', 'Everyone together. The assistant sits with students who need help.'), ('2 groups', 'One learns with you. One reviews with the assistant. Then swap. <b>No assistant?</b> They review on their own.'), ('3 groups', 'One with you, one reviews, one practices. Then rotate.')]
+slide('5', 'What would you tap?', '2 classrooms', '<div class="opts">' + ''.join(
+      f'<div class="op" data-a="{a}"><b>{q}</b><span class="ch">' + ''.join(f'<button type="button" data-i="{i}">{c}</button>' for i, c in enumerate(cs)) + f'</span><small>{w}</small></div>' for q, cs, a, w in OPT) + '</div>'
+      + two('<p class="tip"><b>The same 2 buttons everywhere.</b> Tap 2 groups, 3 groups, Extra Practice, Advanced Practice or Homework. Each one asks: <b>Show</b> on the board, or <b>Print</b>?</p>',
+            shot('groups', 700, [('1', 64, 69, 63, 34), ('2', 8, 112, 332, 158)], crop=(0, 50, 780, 330), alt='Tapping 2 groups opens Show or Print')), secs=45, who='Teams',
+      notes='Teams answer out loud. Tap their choice. Then point at Show and Print: they use both on the next slide.', cut='Go straight to the next slide.')
 slide('5', 'Your first lesson', 'your way', two(
-      '<div class="sup way">' + ''.join(f'<p><b>{a}</b><span>{b}</span></p>' for a, b in WAY) + '</div>' + steps(['In your first lesson, tap your choice, then <b>Show</b>.', 'Chose groups? Tap <b>Who does what</b>.', 'In your book: my choice, <b>who leads each group</b>, and what the others do.']),
-      shot('who', 740, [('2', 886, 69, 80, 34)], crop=(5, 60, 965, 610), alt='Who does what for 3 groups: with you, practice, review')), secs=150, who='Pairs', team=True, lab='5b',
-      notes='In the 3 group plan, the group that needs the most help is with the teacher first. For a first week, whole class is a good choice: say so. Teams with an assistant decide who leads each table.', cut='Choose together as a team, and write it.')
+      '<div class="sup way">' + ''.join(f'<p><b>{a}</b><span>{b}</span></p>' for a, b in WAY) + '</div>' + steps(['In your lesson, tap your choice. Groups? Tap <b>Show</b>, then <b>Who does what</b>.', 'In your book: my choice, and <b>who leads each group</b>.', 'Tap <b>Print</b>. Look at the pages. Close it.']),
+      shot('who', 740, [('1', 886, 69, 80, 34)], crop=(5, 60, 965, 610), alt='Who does what for 3 groups: with you, practice, review')), secs=210, who='Pairs', team=True,
+      notes='They look at Print, they do not print today. In the 3 group plan, the group that needs the most help is with the teacher first. For a first week, whole class is a good choice: say so. Teams with an assistant decide who leads each table.', cut='Choose together as a team, and write it.')
 # ---------------------------------------------------------------- 6 Number Fluency
 slide('6', 'Run one drill', 'every day, a few minutes', two(
       steps(['Open <b>Number Fluency</b>. Tap your grade.', 'Tap <b>Settings</b>. Turn on <b>Class goal and confetti</b>.', 'Tap <b>Start: 10 problems</b>. Pick <b>5 s</b>. Write the answers on paper.', 'Tap <b>Show the answer</b>. Thumbs up? Tap <b>Most got it</b>. If not, tap <b>Not yet</b>.'])
-      + '<p class="tip"><b>Did you make the goal?</b> Your whole team cheers.</p>',
+      + '<p class="tip"><b>Made the goal?</b> Your team cheers. <b>Done early?</b> Swap the teacher and run one more.</p>',
       shot('nfset', 760, [('2', 700, 520, 652, 50), ('3', 97, 675, 1258, 80)], alt='Number Fluency settings with the class goal turned on')), secs=180, who='Teams, one computer', team=True,
       notes='One computer for each team this time. One person is the teacher, the rest are the class. Sound on. The class goal stays off until a teacher turns it on.', cut='Run one drill on the board with everyone.')
 # ---------------------------------------------------------------- 7 Help and feedback
@@ -279,7 +277,7 @@ open(os.path.join(HERE, 'run-sheet.html'), 'w', encoding='utf-8').write(f'''<!do
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #D6CDBD;padding:5px 6px;vertical-align:top;text-align:left}}td:first-child{{white-space:nowrap;width:18mm}}td:nth-child(2){{width:42mm}}td:nth-child(4){{width:36mm;color:#6B6158}}
 .p td{{background:#F6C96A;border-bottom:2px solid #1A1614}}tr{{break-inside:avoid}}li{{margin:2px 0}}@media print{{body{{margin:0}}}}</style></head><body>
 <h1>Run sheet: Ready to teach</h1><p>Two sessions of 45 minutes. The minutes are only on this sheet, for the presenter. The slides, the pair page and the book do not show them. Open the slides from PD mode (<b>pd-mode.html</b>), so Alt+S switches between the slides and the site.</p>
-<ul><li><b>Before:</b> a PD book for each person, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d).</li>
+<ul><li><b>Before:</b> a PD book for each person, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d). Check the full screen button inside Ma3loomat on a teacher’s computer.</li>
 <li><b>Partners:</b> one is on the computer, one reads the steps, both write in their own book. They swap at every new number.</li>
 <li><b>Links:</b> the site is {SITE.replace("https://", "")}. The pair page is {SITE.replace("https://", "")}/pd/session/</li>
 <li><b>Keys:</b> arrows move, T starts the timer, N shows these notes on the slide.</li></ul>
@@ -289,12 +287,12 @@ S2 = [s['cls'] == 'cover' for s in S].index(True, 1) + 1
 print(len(S), 'slides; Session 2 starts at slide', S2, '; timers', [sum(s['secs'] for s in S if R[s['sec']][1] == n) // 60 for n in (1, 2)], 'of 45 min each')
 
 # ---------------------------------------------------------------- the pair page: one grade, the real links, 9 short tasks
-TASKS = [(['Open the site in another tab.', 'Tap your grade above.'], 'index.html', 'Open the site'),
+TASKS = [(['Open the site in its own tab, not inside Ma3loomat. Bookmark it: Ctrl+D.', 'Tap your grade above.'], 'index.html', 'Open the site'),
  (['1a. Grade level or Intervention? Sort Amal, Yousef, Noor and Hamad.', '1b. Open your grade page. Tap each pace. Write the 3 lesson numbers.', '1c. Your own class: 3 students, a pathway and a pace for each. No names.'], 'index.html', 'Open Home, then tap your grade'),
- (['Home: tap Start. Make 1 to 3 groups. Tap Save and start teaching.', 'My Teaching: find your groups.', 'Tap Use on another computer, then Email it to myself.'], 'index.html', 'Open Home'),
+ (['Home: tap Start. Make 1 to 3 groups, each with a name. Tap Save and start teaching.', 'Already have groups? My Teaching, then My groups: check them.', 'My Teaching: find your groups and your next assessment.', 'Tap Use on another computer, then Email it to myself.'], 'index.html', 'Open Home'),
  (['3b. Where do they start? Read the 3 results in your book.', '3c. Open the paper. Find the first question for your grade.', 'Open the key.', 'Write: which day, who gives it, who marks it.'], 'tests', ''),
- (['4a. Open your lesson, at the pace of your group. Tool hunt: Guide, Class echo, Common mistake, the + on a problem, Show answer.', '4b. Open Best tool 1. Try Show me, Play steps and Try it.', '4c. Open Support. Choose one support for Student 2 or 3.', '4c. Try No writing access with your partner.', '4d. Teach one We Do to your partner. Then swap.'], 'less', ''),
- (['5a. In your lesson, tap 2 groups. Look at Show and Print.', '5b. Your first lesson, your way: whole class, 2 groups or 3 groups. Write who leads each group.'], '', ''),
+ (['4a. Open your lesson, at the pace of your group. Go to We Do 2. Find: Guide, Show me, Class echo, the +.', '4b. Open Best tool 1. Try Show me, Play steps and Try it.', '4c. Open Support. Choose one support for Student 2 or 3.', '4c. Try No writing access with your partner.', '4d. Plan and teach: Partner A We Do 2, Partner B We Do 3.'], 'less', ''),
+ (['Your first lesson, your way: whole class, 2 groups or 3 groups. Groups? Tap Show, then Who does what.', 'Write who leads each group.', 'Tap Print. Look at the pages. Close it.'], '', ''),
  (['Settings: turn on Class goal and confetti.', 'Start: 10 problems. Run one drill with your team.'], 'number-fluency.html', 'Open Number Fluency'),
  (['Tap Help, then Show me this page.', 'Send one real note with Feedback.'], '', ''),
  (['We both have our groups.', 'Our first assessment has a day.', 'We each taught one We Do.', 'Write your own exit ticket in your book.'], '', '')]
