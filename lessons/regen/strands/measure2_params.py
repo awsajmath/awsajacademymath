@@ -384,7 +384,7 @@ def story(names, e, u=None, bar=0, **k):
 
 
 def best(k, ask):
-    return lambda m, r: dict(k=k, ask=ask, q=0, mx=0)
+    return lambda m, r: dict(fact=k, ask=ask, q=0, mx=0)
 
 
 def kind_of(t):
@@ -405,7 +405,7 @@ def kind_of(t):
 def best_any(m, r):
     p, f = parts(r["text"])
     est = len(re.findall(r"\d", f)) > 0 and not re.search(r"___", p)
-    return dict(k=kind_of(p + " | " + f), ask="est" if est else "unit", q=0)
+    return dict(fact=kind_of(p + " | " + f), ask="est" if est else "unit", q=0)
 
 
 def sumf(**k):
@@ -456,7 +456,7 @@ def rate(k):
         back = bool(re.search(r"cm to inches|km (?:≈|to) ?miles|km is about miles|lb to kg|cm is about inches", p + " " + f))
         a = ams(f) or ams(re.sub(r"\d+ \w+ ≈ [\d.]+ \w+", "", p))
         n = re.search(r"(\d+) (?:miles|km|cm|inches|kg)", f) or re.search(r"(?:Convert|[.] )\s*(\d+)", p)
-        return dict(k=k, back=int(back), q=0, mx=0)
+        return dict(fact=k, back=int(back), q=0, mx=0)
     return go
 
 
@@ -972,7 +972,9 @@ def match(r):
             return t, {"_text": P["_text"], "grade": r["grade"]}
         P = {k: v for k, v in P.items() if v not in (None, "", 0) or k in ("mx",)}
         if "q" in P:
-            P["q"] = P["q"].strip("| ").strip()
+            P["q"] = re.sub(r"\. minutes$", ".", P["q"].strip("| ").strip())
+            if t == "ms_tdur" and re.fullmatch(r"From \{s\} to \{e\} is minutes\.", P["q"]):
+                P["q"] = "Find the minutes from {s} to {e}."
         if t.startswith("measure_"):
             P.update(own_size(t, P, r["text"]))
         if "mx" in P:
@@ -986,21 +988,21 @@ def own_size(t, P, text):
     """measure.js ladders: the step of the lesson's own amount, so that Same stays its size (a warm-up fact: the smallest)"""
     ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", text)]
     if P.pop("small", 0):
-        return dict(s=0, tier=0)
+        return dict(tier=0)
     if t == "measure_convert":
         a, b = P["pairs"][0]
         w = re.search(r"([\d,]+) \w+ = [a-zA-Z]+$|QR ([\d,]+) = dh$", text) or re.search(r"(\d+) (?:day|week|minute|year)", text)
         n = int((w.group(1) or w.groups()[-1]).replace(",", "")) if w else 1
         s = mp.conv_class(n if mp.FACT.get((a, b)) or not n % mp.factor(a, b) == 0 else n // mp.factor(a, b))
-        return dict(s=s, tier=s)
+        return dict(tier=s)
     if t == "measure_join":
         m = re.search(r"(\d+) (?:[a-zA-Z]+ )?(?:and )?\d+", text)
         a = int(m.group(1)) if m else 1
-        return dict(s=3, tier=2) if a >= 10 else dict(s=1, tier=1) if a >= 4 else dict(s=0, tier=0)
+        return dict(tier=2) if a >= 10 else dict(tier=1) if a >= 4 else dict(tier=0)
     if t == "measure_split":
         a = max(ns) // mp.factor(*P["pair"])
         s = 2 if a >= 10 else 1 if a >= 4 else 0
-        return dict(s=s, af="box", tier=3 * s + 1)
+        return dict(tier=3 * s + 1)
     return {}
 
 

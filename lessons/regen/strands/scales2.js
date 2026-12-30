@@ -185,7 +185,7 @@
       else {
         if (n === 1 && !cl) return null; if (P.half && n % 2) return null;
         var tot = n + off + (P.off || P.more ? ri(r, 0, 2) : 0); b = lie(th, x0 + off * w, x0 + (off + n) * w, 8, 26) + dash(x0 + off * w, 4, 46) + dash(x0 + (off + n) * w, 4, 46) + ms.part('units', each(tot, function (i) { return cl ? clip(x0 + i * w, 48, w) : ms.rect(x0 + i * w, 46, w, 40, g1 && (i < off || i >= off + n) ? '#e8e8e8' : col) + (g1 ? '' : '<circle cx="' + (x0 + i * w + w / 2) + '" cy="66" r="9" fill="none" stroke="#c98d00" stroke-width="1.6"/>'); }));
-        c.picture = ms.svg(x0 * 2 + tot * w, 90, b, 'a ' + th + ' and ' + u + 's');
+        c.picture = ms.svg(x0 * 2 + tot * w, 90, b, 'a thing and ' + u + 's');
         if (P.ask === 'claim') {
           var say = P.gap ? n : off ? n + off : r() < 0.4 ? n : n + pick(r, [-1, 1]); if (off && r() < 0.4) say = n; c.prompt = 'Tiny says: “The ' + th + ' is ' + say + ' ' + u + (say === 1 ? '' : 's') + ' long.” Is Tiny right? Circle Yes or No.'; c.choices = { items: ['Yes', 'No'], right: say === n ? 0 : 1, why: say === n ? ['', 'count only the ' + u + 's under the ' + th] : ['counted ' + u + 's that are not under it', ''], style: 'circle' };
           c.steps = [st('Look at both ends of the ' + th + '.', off ? 'It starts at ' + u + ' ' + (off + 1) + '.' : 'It starts at the first ' + u + '.', 'Count only the ' + u + 's under it.'), st('Count.', n + ' ' + us + ': ' + (say === n ? 'Yes' : 'No'), 'The ' + th + ' is ' + n + ' ' + us + ' long.')]; return c;

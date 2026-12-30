@@ -40,7 +40,7 @@
     label: 'The best unit and the best estimate', grades: ['G1', 'G2', 'G3', 'G4', 'G5'],
     tiers: [{ n: 2 }, { n: 3 }, { n: 4 }],
     make: function (r, t, P) {
-      var k = P.k || 'len', b = THINGS[k], x = pick(r, b), th = x[0], n = x[1], u = x[2], us = UNITS[k], c = { ans: [] }, w = WORD[k], tall = /door|teacher$/.test(th) && w === 'length' ? 'height' : w;
+      var k = P.fact || 'len', b = THINGS[k], x = pick(r, b), th = x[0], n = x[1], u = x[2], us = UNITS[k], c = { ans: [] }, w = WORD[k], tall = /door|teacher$/.test(th) && w === 'length' ? 'height' : w;
       if (P.ask === 'unit') {
         // the units of the other kinds fill the row when a kind has only 2
         var pool = us.filter(function (y) { return y !== u; }).concat({ len: [], mass: ['mL', 'cm'], cap: ['kg', 'cm'], clen: ['lb', 'cup'], cmass: ['ft', 'cup'], time: ['day'] }[k]);
@@ -282,14 +282,14 @@
   var RATE = { inch: { a: 'inch', b: 'cm', f: 2.5, m: [2, 4, 6, 8, 10, 12, 14, 16, 20], say: '1 inch ≈ 2.5 cm' }, kg: { a: 'kg', b: 'lb', f: 2.2, m: [2, 3, 4, 5, 6, 7, 8, 9, 10, 20], say: '1 kg ≈ 2.2 lb', B: 'lb' }, mile: { a: 'miles', b: 'km', f: 1.6, m: [2, 3, 4, 5, 6, 10, 15, 20, 30], say: '1 mile ≈ 1.6 km' }, m58: { a: 'miles', b: 'km', f: 1.6, m: [10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 80, 100, 200], say: '5 miles ≈ 8 km' } };
   ms.fam('ms_rate', {
     label: 'Metric and customary units', grades: ['G4', 'G5'],
-    tiers: function (P) { var m = RATE[P.k || 'inch'].m, n = m.length; return P.k === 'm58' ? [{ lo: 10, hi: 20 }, { lo: 25, hi: 40 }, { lo: 45, hi: 100 }, { lo: 200, hi: 200 }].slice(0, 3) : [{ lo: 2, hi: 4 }, { lo: 5, hi: 10 }, { lo: 12, hi: 30 }]; },
+    tiers: function (P) { var m = RATE[P.fact || 'inch'].m, n = m.length; return P.fact === 'm58' ? [{ lo: 10, hi: 20 }, { lo: 25, hi: 40 }, { lo: 45, hi: 100 }, { lo: 200, hi: 200 }].slice(0, 3) : [{ lo: 2, hi: 4 }, { lo: 5, hi: 10 }, { lo: 12, hi: 30 }]; },
     make: function (r, t, P) {
-      var R = RATE[P.k || 'inch'], back = !!P.back, pool = []; for (var i = t.lo; i <= t.hi; i++) if ((P.k !== 'm58' || i % 5 === 0) && (P.k !== 'inch' && P.k || i % (back ? 1 : 1) === 0)) pool.push(i);
-      var n = pick(r, pool), x = Math.round(n * R.f * 10) / 10, c = {}, a = R.a === 'inch' ? 'inches' : R.a, b = R.b; if (back && x % 1 && P.k !== 'mile' ) { if (P.k === 'inch' || !P.k) { n = n % 2 ? n + 1 : n; if (n > t.hi) return null; x = n * 2.5; } else return null; }
-      if (back && P.k === 'kg') return null;
-      c.prompt = P.k === 'm58' ? (back ? '5 miles ≈ 8 km. Convert ' + x + ' km to miles.' : '5 miles ≈ 8 km. Convert ' + n + ' miles to km.') : 'Use the fact: ' + R.say + '. ' + (back ? 'Convert ' + b + ' to ' + a + '.' : 'Convert.');
-      c.frame = back ? fmt(x) + ' ' + b + ' is about [] ' + a : n + ' ' + a + ' is about [] ' + b; c.ans = [back ? String(n) : (x % 1 ? x.toFixed(1) : fmt(x))]; if (c.ans[0] === '5' || c.ans[0] === '8' && P.k === 'm58') return null; if (/[.]/.test(c.ans[0]) && P.k === 'm58') return null;
-      if (P.k === 'm58') { var g = n / 5; c.steps = [st(back ? 'Find how many 8s are in ' + x + '.' : 'Find how many 5s are in ' + n + '.', back ? x + ' ÷ 8 = ' + g : n + ' ÷ 5 = ' + g, '5 miles goes with 8 km.'), st(back ? 'Multiply 5 by ' + g + '.' : 'Multiply 8 by ' + g + '.', back ? g + ' × 5 = ' + n : g + ' × 8 = ' + x, back ? x + ' km is about ' + n + ' miles.' : n + ' miles is about ' + x + ' km.')]; c.mistake = back ? x * 8 / 5 + ' = went the wrong way.' : 'Used 5 and 8 the wrong way around.'; }
+      var R = RATE[P.fact || 'inch'], back = !!P.back, pool = []; for (var i = t.lo; i <= t.hi; i++) if ((P.fact !== 'm58' || i % 5 === 0) && (P.fact !== 'inch' && P.fact || i % (back ? 1 : 1) === 0)) pool.push(i);
+      var n = pick(r, pool), x = Math.round(n * R.f * 10) / 10, c = {}, a = R.a === 'inch' ? 'inches' : R.a, b = R.b; if (back && x % 1 && P.fact !== 'mile' ) { if (P.fact === 'inch' || !P.fact) { n = n % 2 ? n + 1 : n; if (n > t.hi) return null; x = n * 2.5; } else return null; }
+      if (back && P.fact === 'kg') return null;
+      c.prompt = P.fact === 'm58' ? (back ? '5 miles ≈ 8 km. Convert ' + x + ' km to miles.' : '5 miles ≈ 8 km. Convert ' + n + ' miles to km.') : 'Use the fact: ' + R.say + '. ' + (back ? 'Convert ' + b + ' to ' + a + '.' : 'Convert.');
+      c.frame = back ? fmt(x) + ' ' + b + ' is about [] ' + a : n + ' ' + a + ' is about [] ' + b; c.ans = [back ? String(n) : (x % 1 ? x.toFixed(1) : fmt(x))]; if (c.ans[0] === '5' || c.ans[0] === '8' && P.fact === 'm58') return null; if (/[.]/.test(c.ans[0]) && P.fact === 'm58') return null;
+      if (P.fact === 'm58') { var g = n / 5; c.steps = [st(back ? 'Find how many 8s are in ' + x + '.' : 'Find how many 5s are in ' + n + '.', back ? x + ' ÷ 8 = ' + g : n + ' ÷ 5 = ' + g, '5 miles goes with 8 km.'), st(back ? 'Multiply 5 by ' + g + '.' : 'Multiply 8 by ' + g + '.', back ? g + ' × 5 = ' + n : g + ' × 8 = ' + x, back ? x + ' km is about ' + n + ' miles.' : n + ' miles is about ' + x + ' km.')]; c.mistake = back ? x * 8 / 5 + ' = went the wrong way.' : 'Used 5 and 8 the wrong way around.'; }
       else { c.steps = [st('Start with the fact.', R.say, 'Is the answer bigger or smaller?'), st(back ? 'Divide by ' + R.f + '.' : 'Multiply by ' + R.f + '.', back ? fmt(x) + ' ÷ ' + R.f + ' = ' + n : n + ' × ' + R.f + ' = ' + c.ans[0], 'It is about, not exact.')]; c.mistake = back ? 'Multiplied, not divided.' : 'Used the number without the fact.'; }
       return c;
     }

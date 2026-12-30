@@ -41,7 +41,7 @@
     fam: function (type, def) {
       var tiers = function (P) { return (typeof def.tiers === 'function' ? def.tiers(P) : def.tiers).map(function (t, i) { return Object.assign({ simple: 1, k: i }, t); }); };
       Regen.register(type, {
-        label: def.label, grades: def.grades, defaults: {},
+        label: def.label, grades: def.grades, defaults: {}, ownOrder: 'all', formLadder: 1,
         tiers: tiers,
         defaultTier: function (P, list) {
           var i = 0;
