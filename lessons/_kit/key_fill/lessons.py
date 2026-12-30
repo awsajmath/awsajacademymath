@@ -10,7 +10,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'key_fills.
 
 
 def one(r):
-    d = {'b': [x[:2] for x in r['b'] if len(x) < 3 or not x[2]], 'c': r['c'], 'r': r['r'], 'o': r.get('o'), 'x': r.get('x'), 'w': r.get('w')}
+    d = {'b': [x[:2] for x in r['b'] if len(x) < 3 or not x[2]], 'c': r['c'], 'r': r['r'], 'o': r.get('o'), 'x': r.get('x'), 'd': r.get('d'), 'w': r.get('w')}
     d = {k: v for k, v in d.items() if v}
     if d: d['n'] = r['n']
     if r['open'] or r.get('bopen'): d['u'] = 1                          # some boxes stay empty: the red answer line stays

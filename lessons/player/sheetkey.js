@@ -95,20 +95,22 @@ window.AwsajKeyMark = function (e, v) {
     if (z <= .44) box.querySelectorAll('.qtxt,.qh').forEach(function (e) { e.style.zoom = .8; });
   }
   // the answers written in the boxes, so the page looks finished (Ana, 29 Dec 2026). f, from _kit/key_fills.json: b, c boxes and drawn
-  // boxes [place, value], r choices, o drawn boxes to circle, x and w words of the picture to take out or add to, u some box stays empty.
+  // boxes [place, value], r choices, o drawn boxes to circle, x and w words of the picture to take out or add to, d clock hands, points and shapes to draw, u some box stays empty.
   // Returns true when the finished page says all of the answer: then it needs no red answer line.
   var CH = '.choices .ch, .pick, .lch .lc, .frame span[style*="border:1px solid #8a939d"], .frame span[style*="border:1px solid #7a8794"]';
   function words(t) { return (t.toLowerCase().replace(/[−–]/g, '-').replace(/’/g, "'").match(/\d[\d,]*\d(?:\.\d+)?|\d(?:\.\d+)?|[a-z]+|[<>=+×÷-]/g) || []).filter(function (w) { return !/^(and|the|is|or|a|an|so|answer|by|in|of|to)$/.test(w); }); }
   function put(b, v) {
     var dc = b.querySelectorAll('.dc'), ds = v.replace(/\D/g, ''), i;
-    if (dc.length && dc.length === ds.length && /^[\d.,:]+$/.test(v)) {
-      for (i = 0; i < dc.length; i++) dc[i].innerHTML = '<span class="kd">' + ds[i] + '</span>';
+    if (dc.length && (dc.length === ds.length || (dc.length > ds.length && /^\d+\.\d+$/.test(v))) && /^[\d.,:]+$/.test(v)) {      // 0.8 in the strip of 0.82: the last box stays empty
+      for (i = 0; i < ds.length; i++) dc[i].innerHTML = '<span class="kd">' + ds[i] + '</span>';
       var p = b.querySelectorAll('.dpt'), k = v.split('.')[0].replace(/\D/g, '').length; if (v.indexOf('.') > 0 && p[k - 1]) p[k - 1].classList.add('on');
     } else { var s = document.createElement('span'), m = /^(\d+ )?(\d+)\/(\d+)$/.exec(v), H = b.clientHeight, w = b.clientWidth; s.className = 'kan';
       if (m) s.innerHTML = (m[1] ? m[1].trim() : '') + '<i class="kfr"><i>' + m[2] + '</i><i>' + m[3] + '</i></i>'; else s.textContent = v;
       b.classList.add('kbx'); if (getComputedStyle(b).position === 'static') b.style.position = 'relative'; b.appendChild(s);
       var z = Math.min(m ? H * .42 : H * .66, 40); s.style.fontSize = z + 'px';
-      var k = Math.min(1, w * .92 / Math.max(1, s.offsetWidth), H * .98 / Math.max(1, s.offsetHeight)); if (k < 1) s.style.fontSize = Math.max(7, z * k).toFixed(1) + 'px'; }
+      var k = Math.min(1, w * .92 / Math.max(1, s.offsetWidth), H * .98 / Math.max(1, s.offsetHeight)); if (k < 1) s.style.fontSize = (z * k).toFixed(1) + 'px';
+      if (z * k < 8.5) { s.remove(); b.classList.remove('kbx'); return false; } }      // too long for the box: the red answer line says it
+    return true;
   }
   function unit(c, v) { var m = /^([\d.,\/ ]*\d) ([a-z][a-z ]+)$/i.exec(v); return m && c.textContent.indexOf(m[2]) >= 0 ? m[1] : v; }      // the page prints the unit itself
   function fill(c, f, a) {
@@ -117,9 +119,11 @@ window.AwsajKeyMark = function (e, v) {
     if (f.n && f.n.join() !== n.join()) { f = {}; left = true; }      // the page changed since: only its own boxes
     (f.b || []).forEach(function (x) { V[x[0]] = x[1]; });
     var S = [].slice.call(sh);
-    bx.forEach(function (b, i) { if (b.textContent.replace(/[,.:\s]/g, '')) return; var v = V[i] || b.getAttribute('data-an'); if (!v) { left = true; return; } v = unit(c, String(v)); put(b, v); said.push(v); any = 1; });
+    bx.forEach(function (b, i) { if (b.textContent.replace(/[,.:\s]/g, '')) return; var v = V[i] || b.getAttribute('data-an'); if (!v) { left = true; return; } v = unit(c, String(v)); if (!put(b, v)) { left = true; return; } said.push(v); any = 1; });
     (f.c || []).forEach(function (x) { S[x[0]].insertAdjacentHTML('afterend', window.AwsajKeyMark(S[x[0]], x[1])); said.push(x[1]); any = 1; });
     (f.o || []).forEach(function (i) { S[i].insertAdjacentHTML('afterend', window.AwsajKeyMark(S[i], 'ring')); });
+    var vs = [].filter.call(c.querySelectorAll('svg'), function (s) { return !s.parentNode.closest('svg'); });
+    (f.d || []).forEach(function (x) { if (x[0] < 0) vs[-1 - x[0]].insertAdjacentHTML('beforeend', x[1]); else tx[x[0]].insertAdjacentHTML('beforebegin', x[1]); });
     (f.x || []).forEach(function (i) { tx[i].remove(); });
     (f.w || []).forEach(function (x) { var t = tx[x[0]]; if (x[2]) t.textContent = ''; else said.push(t.textContent); t.insertAdjacentHTML('beforeend', '<tspan fill="#C62828" font-weight="700"></tspan>'); t.lastChild.textContent = (x[2] ? '' : ' ') + x[1]; said.push(x[1]); });
     (f.r || []).forEach(function (i) { ch[i].classList.add('kring'); said.push(ch[i].textContent + ' ' + [].map.call(ch[i].querySelectorAll('.sfrac'), function (s) { return s.textContent; }).join(' ')); any = 1; });

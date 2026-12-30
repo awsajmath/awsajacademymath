@@ -2111,11 +2111,11 @@
 "b": [
 [
 0,
-"80"
+"10"
 ],
 [
 1,
-"10"
+"80"
 ],
 [
 2,
@@ -2878,29 +2878,1462 @@
 "18k5o6d": {
 "pt": "Khadija asks: “Why are the cube and the rectangular prism always in the same group?” Complete.",
 "ans": "They both have 6 faces and 8 vertices (and 12 edges).",
-"b": []
+"b": [
+[
+0,
+"6"
+],
+[
+1,
+"8"
+]
+]
 },
 "f6g6km": {
 "pt": "Write 2 facts with a 9. Make 10 to add.",
 "ans": "More than one answer. One way: 9 + 2 = 11 and 9 + 8 = 17.",
-"b": []
+"b": [
+[
+0,
+"2"
+],
+[
+1,
+"11"
+],
+[
+2,
+"8"
+],
+[
+3,
+"17"
+]
+]
 },
 "xxgard": {
 "pt": "Draw 2 polygons. Together they have 9 sides. Write the names. Find 2 ways.",
 "ans": "Triangle and hexagon · quadrilateral and pentagon. These are the only 2 ways: 3 + 6 and 4 + 5.",
-"b": []
+"b": [
+[
+0,
+"triangle"
+],
+[
+1,
+"hexagon"
+],
+[
+2,
+"quadrilateral"
+],
+[
+3,
+"pentagon"
+]
+]
 },
 "4scotm": {
 "pt": "Choose 2 arms. One arm must be A or D. Find all the obtuse angles.",
 "ans": "A and C: 110° · B and D: 140°. Only 2 ways. The other angles are 40° and 70°.",
 "b": [
 [
+0,
+"A"
+],
+[
+1,
+"C"
+],
+[
 2,
 "110"
 ],
 [
+3,
+"B"
+],
+[
+4,
+"D"
+],
+[
 5,
 "140"
+]
+]
+},
+"1mjsxuo": {
+"b": [
+[
+0,
+"4",
+0
+],
+[
+1,
+"8",
+0
+],
+[
+2,
+"4",
+0
+],
+[
+3,
+"0",
+0
+],
+[
+4,
+"−4",
+0
+],
+[
+5,
+"6",
+0
+],
+[
+6,
+"6",
+0
+],
+[
+7,
+"0",
+0
+],
+[
+8,
+"−6",
+0
+],
+[
+9,
+"−12",
+0
+]
+]
+},
+"11adv2s": {
+"b": [
+[
+0,
+"3",
+0
+],
+[
+1,
+"−9",
+0
+]
+]
+},
+"10nuemo": {
+"b": [
+[
+0,
+"3",
+0
+],
+[
+1,
+"−2",
+0
+],
+[
+2,
+"1",
+0
+],
+[
+3,
+"−4",
+0
+],
+[
+4,
+"4",
+0
+],
+[
+5,
+"−1",
+0
+]
+]
+},
+"1hdx6f7": {
+"pt": "Maha says: “To find 2 + 47, count on from 2.” Explain a better way.",
+"ans": "Start at 47. Count on 2: 48, 49. 2 + 47 = 49.",
+"b": [
+[
+0,
+"47"
+],
+[
+1,
+"2"
+]
+]
+},
+"1ie83wn": {
+"pt": "Ali says: “I have more beads. 7 is more than 4.” Circle True or False.",
+"ans": "False. Dana has 44, Ali has 37. Dana has more.",
+"b": [
+[
+0,
+"Dana"
+]
+]
+},
+"p00cmf": {
+"pt": "Sara and Yousef have shells. Who has fewer shells? Circle the name.",
+"ans": "Yousef. Sara has 50, Yousef has 47. 47 is less than 50.",
+"b": [
+[
+0,
+"Yousef"
+]
+]
+},
+"15cjr9u": {
+"pt": "Find all the numbers that make it true.",
+"ans": "0, 1 and 2. 3 tens 8 ones is 38.",
+"b": [
+[
+0,
+"0, 1 and 2"
+]
+]
+},
+"2l4hx8": {
+"pt": "My shape has more than 8 edges. Circle all the shapes it could be.",
+"ans": "It could be A, C or D. A has 12, C has 9, D has 12 edges.",
+"b": [
+[
+0,
+"A, C or D"
+]
+]
+},
+"1yzdhnv": {
+"pt": "50 dh, 10 dh and 10 dh make 70 dh. Show 70 dh a different way. Write the coins.",
+"ans": "e.g. 25 dh, 25 dh, 10 dh, 10 dh (or 7 coins of 10 dh)",
+"b": [
+[
+0,
+"25, 25, 10, 10 dh"
+]
+]
+},
+"piilkl": {
+"pt": "Name 2 different shapes with the same number of vertices. Find 2 ways.",
+"ans": "Cube and rectangular prism: 8 vertices · sphere and cylinder: 0 vertices. 8 and 8, or 0 and 0. Check: both numbers match.",
+"b": [
+[
+0,
+"cube"
+],
+[
+1,
+"rectangular prism"
+],
+[
+2,
+"8"
+],
+[
+3,
+"sphere"
+],
+[
+4,
+"cylinder"
+],
+[
+5,
+"0"
+]
+]
+},
+"1ujzbmh": {
+"pt": "Amir shades 1 part. Write the fraction that is shaded.",
+"ans": "4 equal parts. 1 part shaded. 1/4 is shaded.",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"1"
+],
+[
+2,
+"4"
+]
+]
+},
+"trgjam": {
+"pt": "Write the fraction that is shaded.",
+"ans": "2 equal parts. 1 part shaded. 1/2 is shaded.",
+"b": [
+[
+0,
+"2"
+],
+[
+1,
+"1"
+],
+[
+2,
+"2"
+]
+]
+},
+"2eyajh": {
+"pt": "Write the fraction that is circled.",
+"ans": "4 equal parts. 1/4 is circled.",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"4"
+]
+]
+},
+"1qwt5s7": {
+"pt": "1 group is circled. Write the fraction that is circled.",
+"ans": "3 equal groups. 1/3 is circled (the first group).",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"3"
+]
+]
+},
+"i65g8d": {
+"pt": "Which is longer: 120 cm or 2 m?",
+"ans": "200 cm · 120 cm < 2 m",
+"b": [
+[
+0,
+"200"
+],
+[
+1,
+"<"
+]
+]
+},
+"12bm0wf": {
+"pt": "Write g or kg in each box. Make it true. Find all 3 ways.",
+"ans": "500 g > 3 g · 500 kg > 3 kg · 500 kg > 3 g. Not 500 g > 3 kg. 3 kg is 3,000 g.",
+"b": [
+[
+0,
+"g"
+],
+[
+1,
+"g"
+],
+[
+2,
+"kg"
+],
+[
+3,
+"kg"
+],
+[
+4,
+"kg"
+],
+[
+5,
+"g"
+]
+]
+},
+"i04dlf": {
+"pt": "Use 1, 10 or 100. Write more or less. The answer must be 297. Find 3 ways.",
+"ans": "10 more than 287 is 297 · 100 less than 397 is 297 · 1 less than 298 is 297. Also 296 (1 more), 197 (100 more) and 307 (10 less).",
+"b": [
+[
+0,
+"10"
+],
+[
+1,
+"more"
+],
+[
+2,
+"287"
+],
+[
+3,
+"100"
+],
+[
+4,
+"less"
+],
+[
+5,
+"397"
+],
+[
+6,
+"1"
+],
+[
+7,
+"less"
+],
+[
+8,
+"298"
+]
+]
+},
+"142b3q5": {
+"pt": "Circle the multiples of 10.",
+"ans": "50, 700, 120, 510",
+"b": [
+[
+0,
+"50"
+]
+]
+},
+"te0kbk": {
+"pt": "Circle the multiples of 10. How do you know?",
+"ans": "70 and 300. They end in 0 (they are made of only tens)",
+"b": [
+[
+0,
+"70"
+]
+]
+},
+"1hxwpzz": {
+"pt": "Find the missing digit. Explain how you know.",
+"ans": "3. 20 × 3 = 60, so the ones give 9: 3 × 3 = 9.",
+"b": [
+[
+0,
+"3"
+]
+]
+},
+"18nm1kp": {
+"pt": "Name the shape. Count.",
+"ans": "rectangular prism; 6 faces, 12 edges, 8 vertices",
+"b": [
+[
+0,
+"rectangular prism"
+],
+[
+1,
+"6"
+],
+[
+2,
+"12"
+],
+[
+3,
+"8"
+]
+]
+},
+"q7g56n": {
+"pt": "Complete the sentences.",
+"ans": "Denominator 6. 1 sixth",
+"b": [
+[
+0,
+"6"
+],
+[
+1,
+"sixth"
+]
+]
+},
+"egrokx": {
+"pt": "Complete the sentences.",
+"ans": "3 equal parts. Denominator 3. 1 third",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"third"
+]
+]
+},
+"dgzxse": {
+"pt": "Write + or − in the first 2 boxes. Then work it out. Find 3 different answers.",
+"ans": "50 + 20 − 15 = 55 · 50 − 20 + 15 = 45 · 50 + 20 + 15 = 85. Also 50 − 20 − 15 = 15.",
+"b": [
+[
+0,
+"+"
+],
+[
+1,
+"−"
+],
+[
+2,
+"55"
+],
+[
+3,
+"−"
+],
+[
+4,
+"+"
+],
+[
+5,
+"45"
+],
+[
+6,
+"+"
+],
+[
+7,
+"+"
+],
+[
+8,
+"85"
+]
+]
+},
+"18u0kan": {
+"pt": "Maha has 92 dirhams. Maha spends 39 dirhams. Find how much is left.",
+"ans": "Subtract: 53 dirhams (92 − 40 = 52, + 1 = 53)",
+"b": [
+[
+0,
+"−"
+],
+[
+1,
+"53"
+]
+]
+},
+"8q391j": {
+"pt": "Measure each crayon to the nearest half inch.",
+"ans": "A: 2 1/2 in · B: 3 in · C: 2 1/2 in",
+"b": [
+[
+0,
+"2 1/2"
+],
+[
+1,
+"3"
+],
+[
+2,
+"2 1/2"
+]
+]
+},
+"7kx4uy": {
+"pt": "Add. QR 3 and 19 dh + QR 1 and 54 dh",
+"ans": "QR 4 and 73 dh",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"73"
+],
+[
+2,
+"4"
+],
+[
+3,
+"73"
+]
+]
+},
+"rkykcz": {
+"pt": "Subtract. QR 4 and 80 dh − QR 1 and 30 dh",
+"ans": "QR 3 and 50 dh · Majid is right",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"50"
+],
+[
+2,
+"3"
+],
+[
+3,
+"50"
+]
+]
+},
+"zcm9aj": {
+"pt": "Noor has only 50 dh coins. Find all 3 amounts Noor could have.",
+"ans": "QR 3, QR 3 and 50 dh, and QR 4.",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"50"
+]
+]
+},
+"1fwptt": {
+"pt": "Compare 4,751 and 4,758.",
+"ans": "<: the thousands, hundreds and tens are the same; 1 one < 8 ones",
+"b": [
+[
+0,
+"<"
+]
+]
+},
+"ui512t": {
+"pt": "A trip takes 25 minutes. It starts before 3:00 p.m. and ends after 3:00 p.m. Find 3 ways.",
+"ans": "2:50 p.m. to 3:15 p.m · 2:40 p.m. to 3:05 p.m · 2:45 p.m. to 3:10 p.m. Any start from 2:36 to 2:59 works.",
+"b": [
+[
+0,
+"2:50"
+],
+[
+1,
+"3:15"
+],
+[
+2,
+"2:40"
+],
+[
+3,
+"3:05"
+],
+[
+4,
+"2:45"
+],
+[
+5,
+"3:10"
+]
+]
+},
+"132pxsk": {
+"pt": "Plan your day. Choose the times. Write each time in both ways.",
+"ans": "Breakfast: 7:15 a.m. = 07:15 · Homework: 4:30 p.m. = 16:30 · Bedtime: 8:45 p.m. = 20:45. Check: a.m. hours stay the same. p.m. hours add 12.",
+"b": []
+},
+"ra2zdw": {
+"pt": "A meal has 1 bread, 1 filling and 1 drink. Omar wants egg. Find all his meals.",
+"ans": "Omar has 2 × 2 = 4 meals. white, egg, milk; white, egg, juice; brown, egg, milk; brown, egg, juice.",
+"b": []
+},
+"qkj6z0": {
+"pt": "A number rounds to 2,600 to the nearest 100. It rounds to 3,000 to the nearest 1,000. What could the number be?",
+"ans": "Any number from 2,550 to 2,649, e.g. 2,600",
+"b": [
+[
+0,
+"2,600"
+]
+]
+},
+"uzj830": {
+"pt": "Round 703 to the nearest 10.",
+"ans": "703 is between 700 and 710. It is closer to 700. 703 rounds to 700.",
+"b": [
+[
+0,
+"700"
+],
+[
+1,
+"710"
+],
+[
+2,
+"700"
+]
+]
+},
+"1kkif02": {
+"pt": "Round 78 to the nearest 10.",
+"ans": "78 is between 70 and 80. It is closer to 80. 78 rounds to 80.",
+"b": [
+[
+0,
+"70"
+],
+[
+1,
+"80"
+],
+[
+2,
+"80"
+]
+]
+},
+"1yw5s7y": {
+"pt": "Round 384 to the nearest 100.",
+"ans": "384 is between 300 and 400. It is closer to 400. 384 rounds to 400.",
+"b": [
+[
+0,
+"300"
+],
+[
+1,
+"400"
+],
+[
+2,
+"400"
+]
+]
+},
+"3qzwc1": {
+"pt": "Make a bus schedule. The trip from School to the Library takes 1 h 15 min.",
+"ans": "School 08:10 Park 08:40 Library 09:25. Check: School to Library is 1 h 15 min.",
+"b": [
+[
+0,
+"08:10"
+],
+[
+1,
+"08:40"
+],
+[
+2,
+"09:25"
+]
+]
+},
+"1puau2x": {
+"pt": "Write the value of the 4 in each number.",
+"ans": "4 ones (4). 4 hundredths (0.04). 4 tens (40).",
+"b": [
+[
+0,
+"4"
+],
+[
+1,
+"0.04"
+],
+[
+2,
+"40"
+]
+]
+},
+"1ob19e3": {
+"pt": "Choose bags that make 2 kg exactly. In each way, use a card only once. Find 3 ways.",
+"ans": "750 g + 1,250 g = 2 kg · 1 kg + 750 g + 250 g = 2 kg · 250 g + 500 g + 1,250 g = 2 kg. These are the only 3 ways. Order does not matter.",
+"b": [
+[
+0,
+"750"
+],
+[
+1,
+"1,250"
+],
+[
+2,
+"1 kg"
+],
+[
+3,
+"750"
+],
+[
+4,
+"250"
+],
+[
+5,
+"250"
+],
+[
+6,
+"500"
+],
+[
+7,
+"1,250"
+]
+]
+},
+"y4493t": {
+"pt": "Jassim and Badr work out 3,500 ÷ 70. Circle who is right.",
+"ans": "Badr: 50. Jassim multiplied by 7 instead of dividing.",
+"b": []
+},
+"1d7bsrt": {
+"pt": "Label the marks.",
+"ans": "250; 4,250, 4,500, 4,750",
+"b": [
+[
+0,
+"250"
+]
+]
+},
+"1x4himl": {
+"pt": "Khadija says: “The number is 43,210.” Circle True or False.",
+"ans": "False: 403,210. The ten thousands place is empty, so write 0.",
+"b": [
+[
+0,
+"403,210"
+]
+]
+},
+"13p1suw": {
+"pt": "True or False? In 578,620 the 8 has a greater value than the 7.",
+"ans": "False. The 8 is worth 8,000. The 7 is worth 70,000.",
+"b": [
+[
+0,
+"8,000"
+],
+[
+1,
+"70,000"
+]
+]
+},
+"1c5qicj": {
+"pt": "Order from smallest to greatest. Change each to a percent first.",
+"ans": "0.03 (3%), 13%, 30%, 0.33 (33%).",
+"b": [
+[
+0,
+"0.03"
+],
+[
+1,
+"13%"
+],
+[
+2,
+"30%"
+],
+[
+3,
+"0.33"
+]
+]
+},
+"13ebojt": {
+"pt": "Fatima says: “3 tenths is 3%.” Is Fatima right?",
+"ans": "No. 3/10 = 30/100 = 30%.",
+"b": [
+[
+0,
+"30"
+]
+]
+},
+"1c20ug": {
+"pt": "Draw 3 points: A, B and C. Join them with 1 line, 1 ray and 1 line segment. Name each one.",
+"ans": "Line AB · ray BC · line segment AC. Arrows: line 2, ray 1, line segment 0.",
+"b": [
+[
+0,
+"AB"
+],
+[
+1,
+"BC"
+],
+[
+2,
+"AC"
+]
+]
+},
+"mel48x": {
+"pt": "Estimate each shop's total. Round to the nearest 1,000. Which shop made the most money?",
+"ans": "A: 7,000 + 9,000 = 16,000. B: 3,000 + 15,000 = 18,000. C: 5,000 + 12,000 = 17,000. Shop B.",
+"b": [
+[
+0,
+"B"
+]
+]
+},
+"1t0ysck": {
+"pt": "Rashid puts 4 candies in each party bag. Rashid has 615 candies. How many bags can Rashid fill?",
+"ans": "615 ÷ 4 = 153 r 3, so 153 bags (3 candies left over)",
+"b": [
+[
+0,
+"153 r 3"
+],
+[
+1,
+"153"
+]
+]
+},
+"1k6n910": {
+"pt": "A moves 2 times. The whole translation is 3 squares right and 2 squares down. What could the 2 moves be? Find 2 ways.",
+"ans": "1 right, 1 down. Then 2 right, 1 down · 5 right, 3 down. Then 2 left, 1 up. Many ways. Check: the moves end 3 right and 2 down.",
+"b": []
+},
+"18cuimn": {
+"pt": "Saad says: “−10 is greater than −1, because 10 is greater than 1.” Circle True or False. Explain.",
+"ans": "False. −1 is greater. −10 is further below 0.",
+"b": [
+[
+0,
+"−1"
+]
+]
+},
+"1y1e6oh": {
+"pt": "Which is colder, −1 °C or −6 °C? Circle it. Explain.",
+"ans": "−6 °C. −6 is further below 0.",
+"b": [
+[
+0,
+"−6"
+]
+]
+},
+"ee7rmk": {
+"pt": "Laith counts down: “2, 1, 0, −10.” Circle True or False. Explain.",
+"ans": "False. After 0 comes −1. −10 is 10 below 0.",
+"b": [
+[
+0,
+"−1"
+]
+]
+},
+"5zi52y": {
+"pt": "",
+"ans": "2 and 1 quarter",
+"b": [
+[
+0,
+"2"
+],
+[
+1,
+"1"
+],
+[
+2,
+"4"
+]
+]
+},
+"1twzv89": {
+"pt": "Sami says: “The 7 in the tenths place is 10 times the 7 in the ones place.” Circle right or wrong. Complete the sentence.",
+"ans": "Sami is wrong. 7 is 10 times 0.7 (0.7 is 1/10 of 7).",
+"b": [
+[
+0,
+"10"
+]
+]
+},
+"ug5mv6": {
+"pt": "Write 2 units to make it true. Find 3 ways.",
+"ans": "3 km = 3,000 m · 3 kg = 3,000 g · 3 L = 3,000 mL. Also 3 m = 3,000 mm and 3 t = 3,000 kg.",
+"b": [
+[
+0,
+"km"
+],
+[
+1,
+"m"
+],
+[
+2,
+"kg"
+],
+[
+3,
+"g"
+],
+[
+4,
+"L"
+],
+[
+5,
+"mL"
+]
+]
+},
+"7pbodv": {
+"pt": "In which months is the difference between adults and children 200? Find all 3.",
+"ans": "Jan: 500 − 300 = 200 · Mar: 600 − 400 = 200 · May: 1,000 − 800 = 200. In March there are more children than adults.",
+"b": [
+[
+0,
+"Jan"
+],
+[
+1,
+"500"
+],
+[
+2,
+"300"
+],
+[
+3,
+"Mar"
+],
+[
+4,
+"600"
+],
+[
+5,
+"400"
+],
+[
+6,
+"May"
+],
+[
+7,
+"1,000"
+],
+[
+8,
+"800"
+]
+]
+},
+"bl2ywb": {
+"pt": "Dana says: “x + 3 is 3 groups of x.” True or False? Explain.",
+"ans": "False. x + 3 is x add 3. 3 groups of x is 3x.",
+"b": [
+[
+0,
+"3x"
+]
+]
+},
+"127kjct": {
+"pt": "1 cube is x. 1 counter is 1. Write the expression.",
+"ans": "2x + 3",
+"b": [
+[
+0,
+"2x + 3"
+]
+]
+},
+"476f1c": {
+"pt": "Write the expression for the cubes.",
+"ans": "3 cubes and 3 ones. 3x + 3",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"3"
+],
+[
+2,
+"3x + 3"
+]
+]
+},
+"19mllcw": {
+"pt": "Simplify. Put cubes with cubes and ones with ones.",
+"ans": "5y + 4",
+"b": [
+[
+0,
+"5y + 4"
+]
+]
+},
+"fv75we": {
+"pt": "Simplify. Use the cubes to help.",
+"ans": "6b + 1",
+"b": [
+[
+0,
+"6b + 1"
+]
+]
+},
+"1fhp9ju": {
+"pt": "Simplify.",
+"ans": "5a + 2",
+"b": [
+[
+0,
+"5a + 2"
+]
+]
+},
+"1hm4xg8": {
+"pt": "The perimeter of the rectangle is 8a. What could the length and the width be? Find 2 ways.",
+"ans": "Length 3a and width a · length 2a and width 2a. 1 length and 1 width always make 4a.",
+"b": [
+[
+0,
+"a"
+],
+[
+1,
+"2a"
+],
+[
+2,
+"2a"
+]
+]
+},
+"1b5tlkp": {
+"pt": "A gym costs QR 10 to join. Then it costs QR 3 for each visit (v). Write a formula for the cost (c). Then find c when v = 8.",
+"ans": "3v + 10; QR 34",
+"b": [
+[
+0,
+"3v + 10"
+],
+[
+1,
+"34"
+]
+]
+},
+"1ez67f6": {
+"pt": "A phone card costs QR 5. Then it costs QR 2 for each day (d). Write a formula for the cost (c).",
+"ans": "2d + 5",
+"b": [
+[
+0,
+"2d + 5"
+]
+]
+},
+"oaphdw": {
+"pt": "A taxi costs QR 3. Then it costs QR 2 for each km (k). Write a formula for the cost (c).",
+"ans": "2k + 3",
+"b": [
+[
+0,
+"2k + 3"
+]
+]
+},
+"1733xbr": {
+"pt": "Do not multiply. Circle the greater product. Explain.",
+"ans": "B; greater (1/2 is greater than 1/4, so 4/5 × 1/2 is greater)",
+"b": [
+[
+0,
+"greater"
+]
+]
+},
+"due148": {
+"pt": "Write 10¹, 10² or 10³ in each box. Find both ways.",
+"ans": "2.5 × 10² ÷ 10¹ = 25 · 2.5 × 10³ ÷ 10² = 25. The first exponent is 1 more than the second.",
+"b": [
+[
+0,
+"10²"
+],
+[
+1,
+"10¹"
+],
+[
+2,
+"10³"
+],
+[
+3,
+"10²"
+]
+]
+},
+"jo640i": {
+"pt": "The temperature is 9 °C. At night it is −4 °C. Find the difference. Explain.",
+"ans": "13 degrees. 9 to 0 is 9, 0 to −4 is 4.",
+"b": [
+[
+0,
+"13"
+]
+]
+},
+"txji31": {
+"pt": "It is 7 °C in the day. It is −3 °C at night. Find the difference. Explain.",
+"ans": "10 degrees. 7 to 0 is 7, 0 to −3 is 3.",
+"b": [
+[
+0,
+"10"
+]
+]
+},
+"1w8sky4": {
+"pt": "Label the marks.",
+"ans": "1,250,000; 6,250,000, 7,500,000, 8,750,000",
+"b": [
+[
+0,
+"1,250,000"
+]
+]
+},
+"1yfkyy1": {
+"pt": "Draw an arrow at 6,000,000.",
+"ans": "2,000,000; the arrow is at the 3rd mark after 0",
+"b": [
+[
+0,
+"2,000,000"
+]
+]
+},
+"wc0dex": {
+"pt": "Majid says: “The number is 38,105.” Circle True or False.",
+"ans": "False: 308,105. The ten thousands place is empty, so write 0.",
+"b": [
+[
+0,
+"308,105"
+]
+]
+},
+"w503fw": {
+"pt": "Use each card once. Make numbers between 0.4 and 0.9 with 3 decimal places. Find all.",
+"ans": "0.538, 0.583, 0.835 and 0.853. There are 4.",
+"b": [
+[
+0,
+"0.538, 0.583, 0.835, 0.853"
+]
+]
+},
+"1dbmqjs": {
+"pt": "Use 2 different cards for each point. All the points are in the 4th quadrant. Find all of them.",
+"ans": "(1, −1), (1, −2), (2, −1) and (2, −2). There are 4.",
+"b": [
+[
+0,
+"(1, −1), (1, −2), (2, −1), (2, −2)"
+]
+]
+},
+"1s3t7n4": {
+"pt": "Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number.",
+"ans": "False: 1,070,012. Seventy thousand is 070 in the thousands part.",
+"b": [
+[
+0,
+"1,070,012"
+]
+]
+},
+"tq2c0j": {
+"pt": "2 whole numbers have a product of 36. Their sum is odd. Count 3 × 4 and 4 × 3 as 1 pair. Find all.",
+"ans": "1 and 36, 3 and 12, 4 and 9. There are 3.",
+"b": [
+[
+0,
+"1 and 36, 3 and 12, 4 and 9"
+]
+]
+},
+"18abvck": {
+"pt": "Round 6,420,000 to the nearest 1,000,000. Explain how you know.",
+"ans": "6,000,000. It is before the midpoint, 6,500,000.",
+"b": [
+[
+0,
+"6,000,000"
+]
+]
+},
+"1jvzpe9": {
+"pt": "Round 4,712,300 to the nearest 1,000,000. Explain how you know.",
+"ans": "5,000,000: the hundred thousands digit is 7, past the midpoint.",
+"b": [
+[
+0,
+"5,000,000"
+]
+]
+},
+"xcafqw": {
+"pt": "Ebtisam solves 2x + 6 = 20: “20 ÷ 2 = 10. 10 − 6 = 4. So x = 4.” Circle True or False. Explain.",
+"ans": "False. Subtract 6 first: 2x = 14, x = 7. Check: 2 × 4 + 6 = 14, not 20.",
+"b": [
+[
+0,
+"14"
+],
+[
+1,
+"7"
+]
+]
+},
+"1v0y4ee": {
+"pt": "532 people go on a trip. 1 bus holds 24 people. Amir says: “532 ÷ 24 = 22 r 4, so 22 buses.” Explain why Amir is wrong.",
+"ans": "528; 4 people are left. They need a bus too: 23 buses.",
+"b": [
+[
+0,
+"528"
+],
+[
+1,
+"528"
+],
+[
+2,
+"4"
+],
+[
+3,
+"23"
+]
+]
+},
+"mv5ou1": {
+"pt": "A bus holds 40 people. 130 people go on a trip. How many buses are needed?",
+"ans": "3 r 10. 4 buses: the 10 people need a bus too.",
+"b": [
+[
+0,
+"3"
+],
+[
+1,
+"10"
+],
+[
+2,
+"4"
+]
+]
+},
+"zztt1x": {
+"pt": "The 2 numbers in each point add to 5. Find all the points. Plot them. Use whole numbers.",
+"ans": "There are 6 points: (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0). (0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0).",
+"b": [
+[
+0,
+"(0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)"
+]
+]
+},
+"gtqen5": {
+"pt": "One more frog jumps in. How many on the log now?",
+"ans": "3 on the log, 2 in the pool. “3 is a part and 2 is a part. The whole is 5.”",
+"b": [
+[
+0,
+"3"
+]
+]
+},
+"1msx38c": {
+"pt": "Count each picture. Write the smallest number and the greatest number.",
+"ans": "23, 45, 55, 18. Smallest: 18 (D). Greatest: 55 (C).",
+"b": [
+[
+0,
+"18"
+],
+[
+1,
+"55"
+]
+]
+},
+"1hfyvoa": {
+"pt": "There were 38 cars. More cars came. Now there are 60 cars. How many came? Circle all the number sentences that match.",
+"ans": "38 + ? = 60 and 60 − 38 = ? · ? = 22",
+"b": [
+[
+0,
+"22"
+]
+]
+},
+"1v99umh": {
+"pt": "A show starts between 6:00 p.m. and 9:00 p.m. The minutes are 45. Find all the 24-hour times.",
+"ans": "18:45, 19:45 and 20:45.",
+"b": [
+[
+0,
+"18:45, 19:45 and 20:45"
+]
+]
+},
+"1az2x90": {
+"pt": "Find all the bonds to 4. Write how many.",
+"ans": "5 bonds: 4 + 0, 3 + 1, 2 + 2, 1 + 3, 0 + 4",
+"b": [
+[
+0,
+"5"
 ]
 ]
 }

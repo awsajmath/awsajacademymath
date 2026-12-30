@@ -2,8 +2,9 @@
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), http = require('http');
 const ROOT = path.join(__dirname, '../../..'), out = process.argv[2]; let files = process.argv.slice(3);
 if (files[0] && files[0][0] === '@') files = fs.readFileSync(files[0].slice(1), 'utf8').trim().split('\n');
-const SRC = [ROOT + '/lessons/player/magic.js', ROOT + '/lessons/player/sheetkey.js', __dirname + '/page.js'].map(f => fs.readFileSync(f, 'utf8'));
+const SRC = [ROOT + '/lessons/player/magic.js', ROOT + '/lessons/player/sheetkey.js', __dirname + '/page.js', __dirname + '/draw.js'].map(f => fs.readFileSync(f, 'utf8'));
 const FIX = fs.existsSync(__dirname + '/fixes.json') ? JSON.parse(fs.readFileSync(__dirname + '/fixes.json', 'utf8')) : {};
+const DRAW = JSON.parse(fs.readFileSync(__dirname + '/draws.json', 'utf8'));
 const TYPE = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.svg': 'image/svg+xml' };
 const srv = http.createServer((q, r) => { const p = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); fs.readFile(p, (e, d) => { r.writeHead(e ? 404 : 200, { 'Content-Type': TYPE[path.extname(p)] || 'application/octet-stream' }); r.end(d || ''); }); });
 (async () => {
@@ -14,7 +15,8 @@ const srv = http.createServer((q, r) => { const p = path.join(ROOT, decodeURICom
       await p.goto(`http://127.0.0.1:${port}/${f}`, { waitUntil: 'load' });
       await p.evaluate(() => { window.LESSON = {}; window.AwsajPlayer = { nav: { mode: () => 'sheet', cur: () => 0, toast() { } }, hist: { push() { } }, answer: { sync() { } }, tool: () => 'point', setTool() { } }; });
       await p.evaluate(x => { window.KEY_FIXES = x; }, FIX); for (const s of SRC) await p.evaluate(s);
-      R[f] = await p.evaluate(() => window.keyFill());
+      R[f] = await p.evaluate(D => window.keyFill().map(r => { const c = document.querySelector(`[data-q="${r.q}"]`); if (!r.ans || !c || c.querySelector('[data-kf]')) return r;
+        const d = keyDraw(c, r.pt, r.ans, D[r.sig]).d; if (d.length) r.d = d; return r; }), DRAW);
     } catch (e) { bad++; console.error(f, String(e).slice(0, 300)); }
   }));
   fs.writeFileSync(out, JSON.stringify(R)); await b.close(); srv.close(); process.exit(bad ? 1 : 0);

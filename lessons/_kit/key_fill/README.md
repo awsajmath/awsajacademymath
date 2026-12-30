@@ -6,6 +6,7 @@ The red answer line stays only where the page can't say all of it (a drawing, a 
 | File | What it does |
 |---|---|
 | `page.js` | runs on a key page, returns for each problem what goes in which box (`b`), drawn box (`c`), choice (`r`), word of a picture (`w`, `x`) |
+| `draw.js` | works out what is drawn (`d`): the hands of a clock, points, lines and shapes on a coordinate grid; `draws.json`: the times or points where it can't read them |
 | `solve.js` | runs `page.js` on a list of pages |
 | `fixes.json` | right values, checked by eye, for the problems `page.js` would get wrong or can't read; `skip` keeps the red line |
 | `apply.py` | writes them in the assessment keys (`lessons/tests/**/*-key.html`) |

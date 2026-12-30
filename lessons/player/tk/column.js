@@ -417,8 +417,15 @@
       return { eq: M.eq, steps };
     } catch (e) { return null; }
   }
+  /* a set-up that was read from the problem itself (tk/always.js: sure): its sum is worked through even when it is only a part of the
+     problem (6 × 47 of 6 × 47 + 55; 20 + 9 of 20 + 9 = 25 + ?). of: the sum it stands for (1.2 ÷ 0.4 worked as 12 ÷ 4) */
+  function sureOf(c, S0, P) {
+    if (!c || !c.sure) return null; const z = mk(S0.op, S0.a, S0.b); if (!z) return null; if (z.op !== 'x') { z.a = numV(S0.a); z.b = numV(S0.b); }
+    if (c.of) return Object.assign(z, window.AwsajAlways.of(c, z));
+    const ans = ((P && P.ans) || []).filter(Number.isFinite); if (ans.length && !ans.some(x => eqN(x, z.r))) z.tail = 'Now use it to finish the problem.'; return z;
+  }
   function demoN(ctx, P, S0) {
-    const N = numsOf(S0), z = sumN({ nums: N }, P); if (!z || z.nums.length !== N.length || z.nums.some((v, i) => !eqN(+v, numV(N[i])))) return null; z.nums = N.map(dgt);
+    const N = numsOf(S0), c = ctx.loaded || {}, z = sumN({ nums: N }, P) || (c.sure ? { op: '+', nums: N.map(dgt), r: +N.reduce((t, v) => t + numV(v), 0).toFixed(6) } : null); if (!z || z.nums.length !== N.length || z.nums.some((v, i) => !eqN(+v, numV(N[i])))) return null; z.nums = N.map(dgt);
     const m = model({ s: Object.assign({}, S0, { mode: 'steps' }) }), L = splitEx(m && movesN(z, m)); if (!L || numV(m.answer) !== z.r) return null;
     const E = E0(), R = sh(clean(z.r)), n = N.map(sh), last = m.steps.length - 1, dec = m.pv[m.pv.length - 1] < 0;
     const steps = L.map((st, i) => ({ say: st.say, run: S => { S.mode = 'steps'; S.k = st.k; S.vals = {}; S.sel = null; S.hid = {}; }, anim: c => animate(c, i ? L[i - 1].k : -1, st) }));
@@ -431,8 +438,8 @@
   function demo0(ctx, P) {
     if (!ctx.start || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // missing digits: the set-up has them filled in, so there is nothing to show
     const S0 = JSON.parse(ctx.start); if (S0.more && S0.more.length) return demoN(ctx, P, S0);
-    const z = sumOf(ctx.loaded || S0, P || {}); if (!z) return null;
-    if (S0.op !== z.op || numV(S0.a) !== z.a && !(z.op === 'x' && numV(S0.a) === z.b) || (z.op !== 'x' && numV(S0.b) !== z.b)) return null;
+    const fits = z => z && !(S0.op !== z.op || numV(S0.a) !== z.a && !(z.op === 'x' && numV(S0.a) === z.b) || (z.op !== 'x' && numV(S0.b) !== z.b));
+    let z = (ctx.loaded || {}).of ? null : sumOf(ctx.loaded || S0, P || {}); if (!fits(z)) z = sureOf(ctx.loaded, S0, P); if (!fits(z)) return null;
     const c1 = { s: Object.assign({}, S0, { mode: 'steps' }) }, m = model(c1); if (!m) return null;
     const L0 = moves(z, m, S0); if (!L0 || !L0.length || L0.length > 22) return null; const L = splitEx(L0);
     const last = m.steps.length - 1, E = E0(), re = z.op === '÷' && !m.DD ? z.a % z.b : 0, R = sh(clean(z.r)) + (re ? ` r ${re}` : ''), a = sh(S0.a), b = sh(S0.b), sg = SYM[z.op];

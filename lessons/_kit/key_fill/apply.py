@@ -31,7 +31,7 @@ def finish(c, r):
     """one question with its answers written in"""
     n = r['n']; sh = inside(c, r'<(rect|circle)\b[^>]*?(?:/>|>\s*</\1>|>.*?</\1>)'); tx = inside(c, r'<text\b[^>]*>.*?</text>'); bs = FT.boxes(c); ch = list(CH.finditer(c))
     got = [len(bs), len(sh), len(ch), len(tx)]
-    for k, need in enumerate((r['b'], r.get('m'), r['r'], r.get('w') or r.get('x'))):
+    for k, need in enumerate((r['b'], r.get('m'), r['r'], r.get('w') or r.get('x') or r.get('d'))):
         if need and got[k] != n[k]: raise ValueError(f'{r["q"]}: found {got}, the page has {n}')
     ed = []                                                            # (from, to, new)
     for i, s in r.get('m') or []: at = sh[i][0] + len(sh[i][1].group(0)); ed.append((at, at, s))
@@ -40,6 +40,8 @@ def finish(c, r):
         s = tx[w[0]][1].group(0); v = H.escape(w[1], quote=False)
         s2 = re.sub(r'>[^<]*</text>$', f'>{v}</text>', s) if len(w) > 2 else s[:-7].rstrip() + f' <tspan fill="{RED}" font-weight="700">{v}</tspan></text>'
         ed.append((tx[w[0]][0], tx[w[0]][0] + len(s), s2))
+    vs = [v for v in FT.SVG.finditer(c)]
+    for i, s in r.get('d') or []: at = tx[i][0] if i >= 0 else vs[-1 - i].end() - 6; ed.append((at, at, s))      # clock hands, points, shapes
     for i in r['r']:
         m = ch[i]; t = m.group(0)
         if 'pick' in t and 'style=' not in t: t2 = re.sub(r'class="([^"]*)"', r'class="\1 kc"', t)
@@ -69,7 +71,7 @@ def main(argv):
         ids = [re.match(r'<div data-q="([^"]*)"', h[a:]).group(1) for a, z in at]
         for i in range(len(K[f]) - 1, -1, -1):
             r = K[f][i]
-            if not (r['b'] or r.get('m') or r['r'] or r.get('w')): continue
+            if not (r['b'] or r.get('m') or r['r'] or r.get('w') or r.get('d')): continue
             j = [k for k, q in enumerate(ids) if q == r['q']]
             if len(j) != 1: print(f, r['q'], 'is on the page', len(j), 'times'); bad += 1; continue
             a, z = at[j[0]]

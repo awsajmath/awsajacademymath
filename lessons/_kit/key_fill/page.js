@@ -189,6 +189,18 @@
     return { all, right: r.map(x => all.indexOf(x.e)) };
   }
 
+  // "(−3, 2)": the solver reads 3 and 2, so the minus goes back in. When the numbers don't follow the answer in order, the box stays empty.
+  const signs = (o, bx, ans) => {
+    if (!o.b.length || !/(^|[(,;·:→]|and|to|or|is)\s*[−-]\d/.test(ans)) return;
+    const tok = a => [...a.matchAll(/([−-])?(\d[\d,]*(?:\.\d+)?)/g)].map(m => [m[2].replace(/,$/, ''), m[1] && !/[\w)°?]\s*$/.test(a.slice(0, m.index).replace(/\b(and|to|or|is) $/, '')) ? '−' : '']);
+    const T = tok(ans.split(/\. (?=[A-Z(])/)[0]), all = tok(ans);
+    if (!all.some(t => t[1])) return;
+    const E = bx.map((b, k) => k).filter(k => !bx[k].textContent.replace(/[,.:\s]/g, '')), was = o.b.map(x => x[0] + ':' + x[1]).join(' '), have = new Map(o.b.map(x => [x[0], x]));
+    if (E.length === T.length && o.b.every(x => /^[−-]?\d/.test(x[1]))) { o.b = E.map((k, i) => { const v = T[i][1] + T[i][0], d = bx[k].dataset.an; return [k, v, d === v ? 1 : 0]; }); delete o.bopen; }
+    else o.b = o.b.filter(x => { if (x[2] || !/^\d/.test(x[1])) return true; const m = all.filter(t => t[0] === x[1]); if (m.some(t => !t[1])) return true;
+      if (m.length) { x[1] = '−' + x[1]; return true; } (o.bopen = o.bopen || []).push(x[0]); return false; });
+    const now = o.b.map(x => x[0] + ':' + x[1]).join(' '); if (now !== was) o.sg = [was, now, E.length, E.map(k => bx[k].dataset.an || '_').join(' ')];
+  };
   window.keyFill = function () {
     const K = document.getElementById('aw-key'), Q = K ? JSON.parse(K.textContent).q : {}, out = [];
     [...document.querySelectorAll('[data-q]')].forEach((cell, i) => {
@@ -223,6 +235,12 @@
         const wd = /\bwords?:?$/i.test(before) && /[;·]\s*([a-z][a-z -]+)/i.exec(ans); if (wd && /^\d/.test(x[1])) x[1] = wd[1].trim();
         o.ctx = (o.ctx || []).concat(before.slice(-25) + '[' + x[1] + ']' + after.slice(0, 12));
         const l = /^([A-F]) [a-z]/.exec(x[1]); if (l && new RegExp(l[1] + ' is an? ?$').test(before + ' ')) x[1] = x[1].slice(2); });
+      signs(o, bx, ans);
+      if (K && bx.length === 1 && o.b.length === 1 && /find (all|both)|\ball the\b|which numbers|find all|what could/i.test(pt)) {      // "Find all": the 1 box takes the whole list
+        const N = '(?:QR )?(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)(?: ?(?:°|[a-z]{1,2}|votes|children|eggs|books|more|cups)\\b(?<!and|or))?', m = new RegExp(N + '(?:(?:, (?:and |or )?| and | or )' + N + ')+').exec(ans);
+        if (m) o.b[0] = [0, m[0].replace(/QR |(?<=\d) (?!and|or)[a-z]+/g, ''), 0]; }
+      if (K) o.b.forEach(x => { const m = /^(\d+)\/(\d+)$/.exec(x[1]) && new RegExp('(\\d+) ' + x[1].replace('/', '\\/') + '(?!\\d)').exec(ans); if (m && bx[x[0]].dataset.an !== x[1] && !/(^|[^\d ] ?)\d+\/\d+/.test(ans.slice(0, m.index)) && !/\d\s*$/.test((bx[x[0]].previousSibling || {}).textContent || '') && !bx.some((b, k) => k === x[0] - 1 && o.b.some(y => y[0] === k))) { x[1] = m[1] + ' ' + x[1]; x[2] = 0; }
+        const u = flat((bx[x[0]].nextSibling || {}).textContent); if (/ (m²|ft²|cm²|m)$/.test(x[1]) && u.startsWith(x[1].split(' ').pop())) x[1] = x[1].replace(/ \S+$/, ''); });
       const TX = [...cell.querySelectorAll('svg text')], X = (window.KEY_FIXES || {})[o.sig];
       if (X && X.skip) { o.c = []; o.how = 'skip'; o.open = D.slots.map(e => D.shapes.indexOf(e)); }
       else if (X) { ['b', 'c', 'r', 'o'].forEach(k => { if (X[k]) o[k] = X[k]; }); o.how = 'table'; if (X.c) o.open = []; if (X.b && X.b.length) delete o.bopen; if (X.t) o.w = TX.map((t, i) => t.textContent.trim() === '?' ? i : -1).filter(i => i >= 0).map((i, k) => [i, X.t[k], 1]); }
