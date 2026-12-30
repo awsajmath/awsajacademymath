@@ -73,6 +73,7 @@
     tiers: [{ lo: 1, hi: 2 }, { lo: 3, hi: 5 }, { lo: 6, hi: 9 }, { lo: 10, hi: 15 }],
     make: function (r, t, P) {
       var prs = P.pairs || [['m', 'cm']], c = { ans: [] };
+      if (P.ask === 'sums') return sums(r, t, prs);
       var one = function (pr, n) {
         var f = fac(pr[0], pr[1]), ok = r() < 0.45, v = ok ? n * f : wrongOf(r, n, f), L = am(n, pr[0]), R = am(v, pr[1]);
         return { n: n, f: f, ok: ok, v: v, a: pr[0], b: pr[1], text: r() < 0.7 || P.ask === 'one' ? L + ' = ' + R : R + ' = ' + L };
@@ -103,6 +104,18 @@
       return c;
     }
   });
+
+  // 20 mm + 10 cm = 30 cm: True or False (the wrong ones add the numbers and forget the units)
+  function sums(r, t, prs) {
+    var rows = [], k, i; for (i = 0; i < 2; i++) {
+      var p = prs[i % prs.length], f = fac(p[0], p[1]), n = ri(r, Math.max(2, t.lo), t.hi + 2), a = ri(r, 1, n - 1), add = r() < 0.5, big = f >= 1000 ? pick(r, [100, 200, 500]) : f === 100 ? 10 * ri(r, 1, 9) : 0, ok = r() < 0.5, v;
+      if (f === 10) { v = add ? n + a : n - a; if (v === a) return null; var w = add ? a * 10 + n : Math.abs(a * 10 - n); if (w === v || w === 0) return null; rows.push({ text: (add ? am(a * 10, p[1]) + ' + ' + am(n, p[0]) : am(n, p[0]) + ' ' + MINUS + ' ' + am(a * 10, p[1])) + ' = ' + am(ok ? v : w, p[0]), ok: ok, line: am(a * 10, p[1]) + ' = ' + am(a, p[0]), fix: am(v, p[0]) }); }
+      else { v = add ? n * f + big : n * f - big; var w2 = add ? n + big : Math.max(big - n, 1); rows.push({ text: am(n, p[0]) + ' ' + (add ? '+' : MINUS) + ' ' + am(big, p[1]) + ' = ' + am(ok ? v : w2, p[1]), ok: ok, line: am(n, p[0]) + ' = ' + am(n * f, p[1]), fix: am(v, p[1]) }); }
+    }
+    if (rows[0].ok === rows[1].ok || rows[0].text === rows[1].text) return null;
+    return { prompt: 'Circle True or False for each one.', ans: [], choices: { style: 'rows', items: ['True', 'False'], rows: rows.map(function (x) { return { text: x.text, right: x.ok ? 0 : 1, why: x.ok ? '' : 'the answer is ' + x.fix }; }) },
+      steps: rows.map(function (x, i) { return st('Line ' + (i + 1) + ': use the same unit.', x.line + ': ' + (x.ok ? 'True' : 'False'), 'The answer is ' + x.fix + '.'); }), mistake: 'Used the numbers and forgot the units.' };
+  }
 
   // ================================================================ 3. circle the longer (heavier, greater) amount
   // params.pair [big, small] or one unit in params.u (3 or 4 amounts); say longer | heavier | greater | lighter ...; of: length, mass
@@ -221,7 +234,7 @@
   var SMALL = { n: 1 };
   function near(r, o, k, small) {   // a number like the lesson's own o, at level k (smaller, about the same, bigger)
     if (small) return k === 0 ? ri(r, 2, Math.max(2, Math.min(o, 3))) : k === 1 ? ri(r, Math.max(2, o - 1), o + 1) : ri(r, o + 1, o + 3);
-    var g = o >= 100 && o % 100 === 0 ? (o >= 1000 ? 100 : 50) : o >= 10 && o % 10 === 0 ? (o > 100 ? 10 : 5) : o > 100 ? 1 : 1, R = [[0.35, 0.6], [0.75, 1.35], [1.6, 2.4]][k];
+    var g = o >= 100 && o % 100 === 0 ? (o >= 1000 ? 100 : o <= 300 ? 25 : 50) : o >= 10 && o % 10 === 0 ? (o > 100 ? 10 : 5) : o > 100 ? 1 : 1, R = [[0.35, 0.6], [0.75, 1.35], [1.6, 2.4]][k];
     var lo = Math.ceil(o * R[0] / g), hi = Math.floor(o * R[1] / g); return g * ri(r, Math.max(1, lo), Math.max(1, lo, hi));
   }
   ms.fam('ms_story', {
@@ -231,15 +244,19 @@
       var v = {}, k, c = {}, u = P.u || 'cm', W = P.w || 1000, e = P.e || 'a+b';
       if (!P.q) { P = Object.assign({}, P, { q: 'A red ribbon is {a} cm. A blue ribbon is {b} cm. Find the total length.' }); }
       for (k in (P.v || { a: 26, b: 14 })) v[k] = near(r, (P.v || { a: 26, b: 14 })[k], t.k2, SMALL[k] || (P.sm && P.sm.indexOf(k) >= 0));
+      if (e === 'W-nb') { v.n = [2, ri(r, 3, 4), ri(r, 4, 6)][t.k2]; k = t.k2 ? 50 : 100; v.b = k * ri(r, 1, Math.floor((W - 50) / v.n / k)); }
+      if (P.two) { k = t.k2 ? 1 : 10; for (var z in v) v[z] = k * ri(r, [5, 45, 96][t.k2], [9, 95, 180][t.k2]); }
       if (/b/.test(e) && v.a === v.b) return null;
       var x = EXP[e](v, W), A = x[0]; if (!(A > 0) || A !== Math.floor(A)) return null; if (e === 'a/b' && v.b < 2) return null;
       for (k in v) if (v[k] === A) return null;
-      if (P.max && A > P.max) return null; if (/^W|^kW-/.test(e) && A < 50) return null;
+      if (P.max && A > P.max) return null; if (/^W|^kW-/.test(e) && A < 50) return null; if (e === 'kW-b' && t.k2 === 2 && v.b % 100 === 0) return null;
       c.prompt = ms.say(P.q, v); c.frame = P.f || '[] ' + (P.un || (u === 'none' ? '' : U[u] ? U[u][1] : u)); if (P.f) c.frame = ms.say(P.f, v); c.frame = c.frame.trim(); c.ans = [fmt(A)];
+      if (P.two) { if (A <= 100 || A % 100 === 0) return null; c.frame = '[] cm\n[] cm = [] m and [] cm'; c.ans = [fmt(A), fmt(A), Math.floor(A / 100), A % 100]; c.leak = 'joined'; }
       if (P.dec) { c.frame = '[] ' + u + '\n[] ' + u + ' = [] ' + P.dec; c.ans = [fmt(A), fmt(A), dec(A, W)]; c.leak = 'joined'; if (A % W === 0) return null; }
       var given = Object.keys(v).map(function (z) { return fmt(v[z]); });
       c.steps = [st('Find the numbers in the story.', given.join(' and '), 'What does the story ask?')].concat(x[1].map(function (s, i) { return st(s[0], s[1].indexOf('=') > 0 ? s[1] : s[1] + ' = ' + fmt(A), i === x[1].length - 1 ? 'The answer is ' + fmt(A) + (U[u] ? ' ' + U[u][1] : '') + '.' : 'One step at a time.'); }));
       if (P.dec) c.steps.push(st('Change ' + u + ' to ' + P.dec + '.', fmt(A) + ' ' + u + ' = ' + dec(A, W) + ' ' + P.dec, 'Divide by ' + fmt(W) + '.'));
+      if (P.two) c.steps.push(st('Change cm to m and cm.', A + ' cm = ' + Math.floor(A / 100) + ' m and ' + A % 100 + ' cm', '100 cm = 1 m.'));
       c.mistake = e === 'a+b' ? Math.abs(v.a - v.b) + ' = subtracted, not added.' : /-/.test(e) ? (v.b && v.a ? fmt(v.a + v.b) + ' = added, not subtracted.' : 'Stopped after the first step.') : e === 'n*a' ? (v.n + v.a) + ' = added, not multiplied.' : 'Used the wrong operation.';
       if (P.bar) c.picture = bar(P.bar, v, e, U[u][1]);
       return c;
@@ -248,7 +265,7 @@
   function dec(n, W) { var d = String(W).length - 1, s = String(n); while (s.length <= d) s = '0' + s; return s.slice(0, -d) + '.' + s.slice(-d).replace(/0+$/, ''); }
   // a comparison bar model: 2 bars from the same start; the gap (or the unknown bar) has the ?
   function bar(names, v, e, un) {
-    var add = e === 'a+b', lo = add ? v.a : Math.min(v.a, v.b), hi = add ? v.a + v.b : Math.max(v.a, v.b), d = hi - lo, w = 380, x0 = 96, s = w / hi, b = '', nm = names.slice();
+    var add = e === 'a+b', lo = add ? v.a : Math.min(v.a, v.b), hi = add ? v.a + v.b : Math.max(v.a, v.b), d = hi - lo, w = 380, nm = names.slice(), x0 = Math.max(96, 14 + 9 * Math.max(nm[0].length, nm[1].length)), s = w / hi, b = '';
     // names: [the first number's thing, the second's]; for "n longer" and "n shorter" the 2nd bar is the one to find
     var unk = names[2] === 'find', big, small, tb, ts, gap;
     if (unk) { big = add ? nm[1] : nm[0]; small = add ? nm[0] : nm[1]; tb = add ? '?' : v.a; ts = add ? v.a : '?'; gap = v.b; if (!add) { lo = v.a - v.b; hi = v.a; s = w / hi; d = v.b; } }

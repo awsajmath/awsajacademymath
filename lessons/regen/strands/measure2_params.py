@@ -245,7 +245,277 @@ def poly(m, r):
     return d
 
 
-RULES = AREA
+
+
+# ---------------------------------------------------------------- length, mass, capacity: units, amounts and stories
+UNITS = {"mm": "mm", "cm": "cm", "m": "m", "km": "km", "g": "g", "kg": "kg", "mL": "mL", "L": "L", "dh": "dh", "QR": "QR", "second": "s", "minute": "min", "hour": "h", "day": "day", "week": "week",
+         "month": "month", "year": "year", "inch": "inch", "inches": "inch", "foot": "ft", "feet": "ft", "yard": "yd", "ounce": "oz", "pound": "lb", "cup": "cup", "pint": "pt", "quart": "qt", "gallon": "gal"}
+UW = r"(mm|cm|km|kg|mL|dh|°C|inches|inch|feet|foot|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?|seconds?|minutes?|hours?|days?|weeks?|months?|years?|m|g|L)(?![\w²³])"
+AM = re.compile(r"QR (\d+)(?! and)|(\d[\d,]*(?:\.\d+)?) " + UW)
+SIZE = {"mm": 1, "cm": 10, "m": 1000, "km": 10 ** 6, "g": 1, "kg": 1000, "mL": 1, "L": 1000, "s": 1, "min": 60, "h": 3600, "day": 86400, "week": 604800, "month": 1, "year": 12, "inch": 1, "ft": 12, "yd": 36,
+        "oz": 1, "lb": 16, "cup": 1, "pt": 2, "qt": 4, "gal": 16, "dh": 1, "QR": 100}
+
+
+def key(w):
+    return "C" if w == "°C" else UNITS.get(w) or UNITS.get(w.rstrip("s"))
+
+
+def ams(t):
+    """every amount of a text: [(number, unit)]"""
+    return [(float(a or b.replace(",", "")), "QR" if a else key(u)) for a, b, u in AM.findall(t)]
+
+
+def eqs(t):
+    """the unit pairs of "3 kg = 3,000 g" lines, the bigger unit first, and the biggest number of the bigger unit"""
+    out, mx = [], 1
+    A = [(m.start(), m.end(), "QR" if m.group(1) else key(m.group(3)), float((m.group(1) or m.group(2)).replace(",", ""))) for m in AM.finditer(t)]
+    for x, y in zip(A, A[1:]):
+        if t[x[1]:y[0]].strip() in ("=", "≈") and x[2] != y[2]:
+            b, sm = (x, y) if SIZE[x[2]] > SIZE[y[2]] else (y, x)
+            out.append([b[2], sm[2]])
+            mx = max(mx, b[3])
+    return out, mx
+
+
+def claim(**k):
+    def go(m, r):
+        p, f = parts(r["text"])
+        if len(re.findall("True False", f)) > 1:
+            pr, mx = eqs(f)
+            if len(pr) < 2 or re.search(r"[+−≈]|\d\.\d", f):
+                return None
+            return dict(ask="rows", pairs=pr, mx=mx, q=0)
+        pr, mx = eqs(p + " " + f)
+        if not pr or re.search(r"\d\.\d", p):
+            return None
+        two = re.search(r"\d+ (m|kg|L|cm|km) \d+ (cm|g|mL|mm|m) =", p + " " + f)
+        d = dict(ask="mixed" if two else "one", pairs=[[key(two.group(1)), key(two.group(2))]] if two else pr[:1], mx=mx, q=0)
+        if not two and re.search(r"= ?(?:%s)\s*$" % UW, f):
+            d["box"] = 1
+        d.update(k)
+        return d
+    return go
+
+
+def circle(say=None, of=None, **k):
+    """Circle the longer length: the amounts are the choices"""
+    def go(m, r):
+        p, f = parts(r["text"])
+        whole = (p + " " + f).strip()
+        a = ams(re.sub(r"\d[\d,]* \w+ = \w+|QR \d+ = dh", "", f) or whole)
+        if len(a) < 2 and not f:
+            a = ams(whole)
+        q = re.sub(r"\s*(?:\d+\. )", " ", p).strip()
+        w = re.search(r"(longest|shortest|coldest|longer|shorter|heavier|lighter|greatest|greater|smaller)", whole)
+        us = {u for _, u in a}
+        if not w or len(a) < 2 or None in us or any(x != int(x) for x, _ in a):
+            return None
+        d = dict(say=w.group(1), of=of or ("length" if us & {"mm", "cm", "m", "km", "inch", "ft"} else "mass" if us & {"g", "kg"} else "capacity" if us & {"mL", "L"} else "value" if us & {"dh", "QR"} else "temperature" if "C" in us else "time"))
+        if len(us) == 1:
+            d.update(u=a[0][1], n=min(4, len(a)), mx=max(x for x, _ in a))
+        else:
+            us = sorted(us, key=lambda u: -SIZE[u])
+            if len(us) != 2:
+                return None
+            d.update(pair=us, mx=max(x for x, u in a if u == us[0]))
+            if re.search(r"\d \w+ = \w+|QR \d+ = dh", f):
+                d["box"] = 1
+        d["q"] = "Circle the %s %s." % (d["say"], d["of"])
+        d.update(k)
+        return d
+    return go
+
+
+def ordr(m, r):
+    p, f = parts(r["text"])
+    a = ams(f or p)
+    us = sorted({u for _, u in a}, key=lambda u: -SIZE.get(u, 0))
+    if len(a) != 3 or len(us) > 2 or any(x != int(x) for x, _ in a):
+        return None
+    down = bool(re.search(r"Start with the (?:longest|greatest)|longest to shortest", p))
+    d = dict(q=0, mx=max(x for x, u in a if u == us[0]), down=int(down))
+    d.update({"u": us[0]} if len(us) == 1 else {"pair": us})
+    return d
+
+
+THING = r"(?:The |A |An )?((?:[A-Za-z]+['’]s )?[a-z ]+?) (?:is|has a mass of) \{"
+
+
+def story(names, e, u=None, bar=0, **k):
+    """the lesson's story: its numbers in order get the names (a "." keeps a number as it is)"""
+    def go(m, r):
+        p, f = parts(r["text"])
+        p = re.sub(r"\s*(?:Write the lengths in the bars\.|Draw a bar model\.|Use the column method\.|Subtract in columns\.|Write it in m and cm\.|Write the answer in g\.|Circle it\.|\d\. (?=[A-Z]).*)", "", p).strip()
+        it = list(INT.finditer(p))
+        if len(it) != len(names):
+            return None
+        q, last, v = "", 0, {}
+        for x, nm in zip(it, names):
+            if nm == ".":
+                continue
+            n = float(x.group().replace(",", ""))
+            if n != int(n):
+                return None
+            v[nm] = int(n)
+            q += p[last:x.start()] + "{" + nm + "}"
+            last = x.end()
+        q += p[last:]
+        us = u or next((w for w in (key(y) for y in re.findall(UW + r"\s*$", f)) if w), None) or (ams(p) or [(0, "cm")])[-1][1]
+        ee = e
+        if e == "diff":
+            ee = "a-b" if v["a"] > v["b"] else "b-a"
+        d = dict(q=q, v=v, e=ee, u=us)
+        g = re.match(r"^(\d+)( %s)? ([+−×]) (\d+)( %s)? =" % (UW, UW), f)
+        back = {n: nm for nm, n in v.items()}
+        if g and not bar:
+            x, y = int(g.group(1)), int(g.group(5))
+            if x in back and y in back and x != y:
+                w1, w2 = (g.group(2) or ""), (g.group(6) or "")
+                d["f"] = "{%s}%s %s {%s}%s = [] %s" % (back[x], w1, g.group(4), back[y], w2, {"inch": "inches"}.get(us, us))
+        if bar:
+            n2 = [re.sub(r"(?i)^the ", "", x) for x in re.findall(THING, q)]
+            if len(n2) == 2:
+                d["bar"] = n2 + (["find"] if bar == 2 else [])
+                d["f"] = "? = [] " + {"inch": "inches"}.get(us, us)
+        d.update(k)
+        return d
+    return go
+
+
+def best(k, ask):
+    return lambda m, r: dict(k=k, ask=ask, q=0, mx=0)
+
+
+def kind_of(t):
+    t = t.lower()
+    if re.search(r"inches|feet|foot", t) and not re.search(r"\bcm|meters", t.split("|")[-1]) or re.search(r"inches.*feet", t):
+        return "clen"
+    if re.search(r"ounces|pounds", t):
+        return "cmass"
+    if re.search(r"seconds|minutes|hours", t):
+        return "time"
+    if re.search(r"\bml\b|\bl\b", t):
+        return "cap"
+    if re.search(r"\b(g|kg)\b", t):
+        return "mass"
+    return "len"
+
+
+def best_any(m, r):
+    p, f = parts(r["text"])
+    est = len(re.findall(r"\d", f)) > 0 and not re.search(r"___", p)
+    return dict(k=kind_of(p + " | " + f), ask="est" if est else "unit", q=0)
+
+
+def sumf(**k):
+    """one unit or two, from the numbers of the lesson's calculation"""
+    def go(m, r):
+        p, f = parts(r["text"])
+        t = p + " " + f
+        a = ams(t)
+        d = dict(q=0, op="−" if re.search(r"−|[Ss]ubtract|difference|left", t) else "+")
+        two = re.findall(r"(\d+) (L|kg|m) (\d+) (mL|g|cm)", t)
+        if two:
+            d.update(kind="two", pair=[two[0][1], two[0][3]], mx=max(int(x[0]) for x in two))
+            d["fr"] = "steps" if re.search(r"\d+ (?:L|kg) [+−] \d+ (?:L|kg) =", f) else "line" if re.match(r"\d", f) else None
+        elif len({u for _, u in a}) == 1:
+            u, mx = a[0][1], max(x for x, _ in a)
+            rd = 100 if all(x % 100 == 0 for x, _ in a) else 50 if mx > 100 and all(x % 50 == 0 for x, _ in a) else 0
+            d.update(kind="one", u=u, mx=mx // 100 if rd else mx, round=rd, col=int(bool(re.search("column", t))))
+        elif re.search(r"= (?:mm|cm|m) \d+ (?:mm|cm|m) [+−]|^\d+ (?:mm|cm) [+−]", f) or "Convert first" in p:
+            us = sorted({u for _, u in a}, key=lambda u: -SIZE[u])
+            d.update(kind="mix", pair=us, mx=max(x for x, u in a if u == us[0]))
+        else:
+            return None
+        d.update(k)
+        return d
+    return go
+
+
+def whole(pair, w=1000, **k):
+    def go(m, r):
+        p, f = parts(r["text"])
+        b = [x for x, u in ams(p + " " + f) if u == pair[1] and x < w]
+        if not b:
+            return None
+        x = b[0]
+        # the level of the lesson's own number: whole hundreds, then 50s, then 10s
+        d = dict(kind="whole", op="−", w=w, pair=pair, mx=0, fr=None if re.search(r"−.*=", f) else "abc" if re.search(r"\ba\)", f) else "one", q=0)
+        d.update(k)
+        if d.get("q") == 1:
+            d["q"] = re.sub(r"(?<![\d,])%d(?= %s)" % (int(x), pair[1]), "{b}", p)
+            d["q"] = re.sub(r" Circle it\.", "", d["q"])
+        return d
+    return go
+
+
+def rate(k):
+    def go(m, r):
+        p, f = parts(r["text"])
+        back = bool(re.search(r"cm to inches|km (?:≈|to) ?miles|km is about miles|lb to kg|cm is about inches", p + " " + f))
+        a = ams(f) or ams(re.sub(r"\d+ \w+ ≈ [\d.]+ \w+", "", p))
+        n = re.search(r"(\d+) (?:miles|km|cm|inches|kg)", f) or re.search(r"(?:Convert|[.] )\s*(\d+)", p)
+        return dict(k=k, back=int(back), q=0, mx=0)
+    return go
+
+
+L_ALL = r"."
+UNIT_RULES = [
+    # the best unit and the best estimate
+    (L_ALL, r"Circle the best unit (?:to measure|for)|Circle the better unit for a pencil|___ .*Circle the unit|^Circle the unit\. \| (?:Sleep|Clap|A school)", "ms_best", best_any),
+    (L_ALL, r"[Cc]ircle the bes?t?t?e?r? ?(?:best |better )?estimate for the (?:length|mass|height|capacity|time)|A big bottle of water\. Circle the best estimate|Find the best estimate for the mass|^About how (?:long|tall) is .*Circle|A paper clip has a mass of about|What is the best estimate for a school day|Circle the time (?:it takes to brush|for 5 star)", "ms_best", best_any),
+    (L_ALL, r"Circle g or kg for each", "ms_best", best("mass", "unit")),
+    (L_ALL, r"^Circle the better estimate\. \| A cup of water", "ms_best", best("cap", "est")),
+    # changing units: True or False
+    (L_ALL, r"True False", "ms_claim", claim()),
+    (L_ALL, r"Yes No.*=|Is Tiny right.*Yes No", "ms_claim", claim()),
+    # the longer amount
+    (L_ALL, r"[Cc]ircle the (?:longer|longest|shorter|shortest|heavier|greater|coldest|lighter) (?:length|time|mass|capacity|amount|money|unit|lengths)?.*\d", "ms_circle", circle()),
+    (L_ALL, r"^Circle the longest\.|Which temperature is the coldest", "ms_circle", circle()),
+    (L_ALL, r"Which is longer: \d", "ms_circle", circle()),
+    (L_ALL, r"^Order (?:the lengths|the heights|from shortest|the times)\b.*\d", "ms_ord", ordr),
+    # add and subtract
+    (r"Add_lengths|Subtract_lengths", r"\d+ cm [+−] \d+ cm = cm$|Add the lengths|^Subtract\. \||in columns\.|Convert first|^Add \d+ mm and", "ms_sum", sumf()),
+    (r"Add_lengths", r"Complete the column addition", "ms_sum", dict(kind="one", u="cm", col=1, mx=50, q=0)),
+    (r"Subtract_lengths", r"Complete the column subtraction", "ms_sum", dict(kind="one", u="cm", col=1, op="−", mx=70, q=0)),
+    (r"Subtract_lengths", r"ribbon is 1 m long\. \d+ cm is cut", "ms_sum", whole(["m", "cm"], 100, q=1)),
+    (r"capacity_and_volume", r"^Find 1 L − \d+ mL|Which is the same as 1 L −", "ms_sum", whole(["L", "mL"], q=1)),
+    (r"capacity_and_volume|subtract_mass", r"^(?:Add|Subtract|Complete)\b.*\d+ m?[Lg]|^Find the total mass\. \| \d+ g \+|Find the difference between \d+ g", "ms_sum", sumf()),
+    (r"capacity_and_volume", r"A bottle has 1 L of water\. Ali drinks", "ms_sum", whole(["L", "mL"], q=1)),
+    (r"subtract_mass|capacity_and_volume", r"^(?P<w>A \w+|Flour) (?:is|has) (?P<A>\d+) (kg|L) (?P<a>\d+) (g|mL)(?P<o> of water)?\. (?P<x>A \w+|Sugar|Huda) (?:is|uses) (?P<B>\d+) (?:kg|L) (?P<b>\d+)", "ms_sum",
+     lambda m, r: dict(kind="two", pair=[m.group(3), m.group(5)], op="+" if "total" in r["text"] else "−", fr="abc" if "Circle" in r["text"] else None, mx=max(int(m.group("A")), int(m.group("B"))))),
+    # stories with the lesson's own words
+    (r"bar_models", r"\d+ (?:cm|inches) (?:longer|shorter)\. Find the length", "ms_story", lambda m, r: story("ab", "a+b" if "longer" in m.group() else "a-b", bar=2)(m, r)),
+    (r"bar_models", r"Find how much (?:longer|shorter)", "ms_story", story("ab", "diff", bar=1)),
+    (r"bar_models|Subtract_lengths", r"(?:starts on the|line)", "ms_story", story("ab", "diff", u="m")),
+    (r"Add_lengths", r"^A .*Find the total", "ms_story", lambda m, r: story("ab", "a+b", u="cm", two=1 if "m and cm" in r["text"] else 0)(m, r)),
+    (r"subtract_mass", r"The glass and juice", "ms_story", story("ab", "b-a")),
+    (r"subtract_mass", r"Noor has \d+ g of dates", "ms_story", story("ab", "a-b", u="g")),
+    (r"Measure_and_estimate_mass", r"A bag of rice is|A pitcher has \d+ mL", "ms_story", lambda m, r: story("ab", "a+b" if "total" in r["text"] else "a-b")(m, r)),
+    (r"Measurement_word", r"walks \d+ m to school", "ms_story", story("aa", "2a", u="m")),
+    (r"Measurement_word", r"bus goes \d+ km", "ms_story", story("aa", "2a", u="km")),
+    (r"Measurement_word", r"1 L of (?:water|juice)\. .*Each cup is", "ms_story", story(".nb", "W-nb", u="mL", sm="n")),
+    (r"Measurement_word|metric_measures", r"mass of \d kg\. Sara uses|has \d kg of rice\. Ali uses", "ms_story", story("ab", "kW-b", u="g", sm="a")),
+    (r"Measurement_word", r"holds \d L of water\. Each cup", "ms_story", story("ab", "kW/b", u="none", un="cups", sm="a")),
+    (r"Measurement_word", r"minutes each day", "ms_story", story("an", "n*a", u="min")),
+    (r"Measurement_word", r"^1 apple has", "ms_story", story(".an", "n*a", u="g")),
+    (r"metric_measures", r"A package has a mass of", "ms_story", story("an", "n*a", u="g", dec="kg")),
+    (r"metric_measures", r"bag of apples has a mass", "ms_story", story("an", "n*a", u="g", dec="kg")),
+    (r"metric_measures", r"times as long", "ms_story", story("an", "n*a", u="cm", dec="m", w=100)),
+    (r"metric_measures", r"running track is", "ms_story", story("an", "n*a", u="m", dec="km")),
+    (r"metric_measures", r"swims \d+ lengths", "ms_story", story("an", "n*a", u="m")),
+    (r"Estimate_capacity", r"half full\. \d+ mL is inside\. Estimate", "ms_story", story("a", "half", u="mL")),
+    (r"Estimate_capacity", r"quarter full(?: with|\.) \d+ mL(?: is)? inside\. Estimate", "ms_story", lambda m, r: None if "= L" in r["text"] else story("a", "4a", u="mL")(m, r)),
+    (r"Temperature", r"It gets \d+ °C (?:warmer|colder)", "ms_story", lambda m, r: story("ab", "a+b" if "warmer" in m.group() else "a-b", u="C", un="°C")(m, r)),
+    (r"Measure_capacity", r"cups fill 1 \w+\. How many cups fill \d", "ms_story", story("a.n", "n*a", u="cup", sm="an")),
+    (r"millilitres", r"^1 spoon holds", "ms_story", story(".an", "n*a", u="mL", sm="n")),
+    # metric and customary
+    (r"metric_and_imperial", r"inch(?:es)?\b.*cm|cm to inches", "ms_rate", rate("inch")),
+    (r"metric_and_imperial", r"1 kg ≈ 2\.2 lb.*\d kg is about", "ms_rate", rate("kg")),
+    (r"metric_and_imperial", r"1 mile ≈ 1\.6 km", "ms_rate", rate("mile")),
+    (r"Miles_and_kilometres", r"Convert \d+ (?:km|miles)|\d+ miles ≈ km|\d+ km ≈ miles", "ms_rate", rate("m58")),
+]
+RULES = AREA + UNIT_RULES
 _C = [(re.compile(a), re.compile(b), t, p) for a, b, t, p in RULES]
 
 
