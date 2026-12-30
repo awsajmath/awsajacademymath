@@ -67,7 +67,8 @@ async function pixels(p, x, y) {
 
 async function player(b, A, B) {
   const cmp = await b.newPage(), noPort = s => String(s).replace(/localhost:\d+/g, 'site');
-  const pick = ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5'].map(g => { const l = LESSONS.filter(s => s.startsWith(g + '-')); return l[Math.floor(l.length / 2)]; });
+  const pick = ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5'].map(g => { const l = LESSONS.filter(s => s.startsWith(g + '-')); return l[Math.floor(l.length / 2)]; });      // ONLY=slug,slug: these lessons only
+  if (process.env.ONLY) pick.splice(0, 9, ...process.env.ONLY.split(','));
   const Q = '/index.html?layout=aplus&bar=simple';
   // two loads of the SAME page can differ (Focus settles a little differently; the lesson parts bar is sometimes wider), so
   // a lesson whose pictures differ is loaded again, up to 8 times: a real difference is there every time
@@ -110,6 +111,7 @@ async function readers(b, A, B) {
   console.log('3. readers: ' + out[1].sh + `; Stations ${out[1].st.length} letters, Short lesson ${out[1].short.length} letters`);
   ok(/small group/i.test(out[1].st), 'Stations opened'); ok(out[0].st === out[1].st, 'Stations: same words');
   ok(out[0].sh === out[1].sh, 'lesson read from its page'); ok(/"map":[1-9]/.test(out[1].sh), 'sheet map found');
+  out.forEach(o => { o.short = o.short.split('\n').map(x => x.trim()).filter(Boolean).sort().join('\n'); });      // the ? and Feedback buttons come in either order, whichever file loads first
   let q = 0; while (q < out[0].short.length && out[0].short[q] === out[1].short[q]) q++;
   ok(out[0].short === out[1].short, `Short lesson: same words: "${out[0].short.slice(q - 60, q + 80)}" / "${out[1].short.slice(q - 60, q + 80)}"`); ok(out[0].errs === out[1].errs, 'errors: ' + out[1].errs);
 }
