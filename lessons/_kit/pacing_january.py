@@ -28,7 +28,7 @@ KIND = {'Strand assessment': 'strand', 'Unit pre-assessment': 'upre', 'Unit post
 NAME = {}
 # lessons that join after their unit's last assessment (weeks 1 to 14): they keep their own place on the page (step key "lt")
 LATE = {('G5', 'Equivalent fractions and simplifying')}
-LATER = {('PK', 'W38'), ('G4', 'priority', 'W26'), ('G4', 'priority', 'W38')}
+LATER = {('G2', 'priority', 'W26'), ('G2', 'priority', 'W27'), ('G2', 'priority', 'W36'), ('G2', 'priority', 'W37'), ('G2', 'priority', 'W38'), ('PK', 'W38'), ('G4', 'priority', 'W26'), ('G4', 'priority', 'W38')}
 wn = lambda w: int(w[1:])
 squash = lambda s: re.sub(r'[^a-z0-9]+', '', L.us_sp(s.lower()))
 lesson = lambda s: not L.is_fixed(s)
