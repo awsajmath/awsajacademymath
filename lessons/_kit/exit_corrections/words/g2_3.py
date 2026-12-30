@@ -317,8 +317,8 @@ D['g2-horizontal-and-vertical'] = [Q('Across is horizontal, down is vertical', '
 def mins(end, t, j): return NL(0, end, 5, W=250, t=t, j=j)
 GO4 = mins(45, [(0, '3:40'), (20, '4:00')], [(0, 20, '+ 20')])
 GO425 = mins(45, [(0, '3:40'), (20, '4:00'), (45, '4:25')], [(0, 20, '+ 20'), (20, 45, '+ 25')])
-H1 = NL(0, 80, 10, W=250, t=[(20, '4:50'), (80, '5:50')], j=[(80, 20, '− 1 hour')])
-H2 = NL(0, 80, 10, W=250, t=[(0, '4:30'), (20, '4:50'), (80, '5:50')], j=[(80, 20, '− 1 hour'), (20, 0, '− 20')])
+H1 = NL(0, 80, 10, W=250, t=[(60, '5:30'), (80, '5:50')], j=[(80, 60, '− 20')])
+H2 = NL(0, 80, 10, W=250, t=[(0, '4:30'), (60, '5:30'), (80, '5:50')], j=[(80, 60, '− 20'), (60, 0, '− 1 hour')])
 D['g2-hours-and-minutes-use-durations'] = [Q('3:40 and 45 minutes more is 4:25', '4:25', [
     W('3:85', 'Went past 60 minutes', 'Added **40 + 45 = 85**. An hour has only 60 minutes, so the clock starts a new hour at 4:00.', 'Stop at 4:00. Then add the 25 that are left.', [
         S('Show 3:40', CK((3, 40, '3:40'), five=2), '“How many minutes to 4:00?” (20)'), S('Stop at 4:00', GO4, '“20 minutes are used. **25** are left.”'),
@@ -328,11 +328,11 @@ D['g2-hours-and-minutes-use-durations'] = [Q('3:40 and 45 minutes more is 4:25',
         S('Jump 25 more', GO425, '“20 + 25 = 45. It ends at **4:25**.”')], ('Start 2:50. Add 30 minutes.', '3:20', '3:30'), use=PC)], short='End time'),
     Q('1 hour 20 minutes before 5:50 is 4:30', '4:30', [
     W('7:10', 'Went forward', 'Added 1 hour and 20 minutes to 5:50. But 5:50 is the end, and the start is earlier.', '5:50 is the end. Go back.', [
-        S('Show the end time', CK((5, 50, '5:50')), '“5:50 is the **end**. Is the start before or after?” (Before)'), S('Go back 1 hour', H1, '“1 hour before 5:50 is 4:50.”'),
-        S('Go back 20 minutes', H2, '“20 minutes before 4:50 is 4:30. It started at **4:30**.”')], ('End 3:40. It lasts 1 hour 10 minutes. Start?', '2:30', '4:50'), show=2, use=PC),
-    W('4:50', 'Forgot the 20 minutes', 'Went back 1 hour to 4:50 and stopped. The 20 minutes are not used yet.', 'Go back 1 hour, then 20 minutes more.', [
-        S('Break apart the time', BM([(3, '1 hour', 'b'), (2, '20 min', 'y')], top='1 hour 20 min'), '“2 parts: 1 hour **and** 20 minutes.”'), S('Go back 1 hour', H1, '“Now I am at 4:50. Am I finished?” (No)'),
-        S('Go back 20 minutes', H2, '“20 minutes before 4:50 is 4:30. It started at **4:30**.”')], ('End 3:40. It lasts 1 hour 10 minutes. Start?', '2:30', '2:40'), show=2, use=PC)], short='Start time')]
+        S('Show the end time', CK((5, 50, '5:50')), '“5:50 is the **end**. Is the start before or after?” (Before)'), S('Go back 20 minutes', H1, '“20 minutes before 5:50 is 5:30.”'),
+        S('Go back 1 hour', H2, '“1 hour before 5:30 is 4:30. It started at **4:30**.”')], ('End 3:40. It lasts 1 hour 10 minutes. Start?', '2:30', '4:50'), show=2, use=PC),
+    W('4:50', 'Forgot the 20 minutes', 'Went back 1 hour to 4:50 and stopped. The 20 minutes are not used yet.', 'Go back 20 minutes, then 1 hour more.', [
+        S('Break apart the time', BM([(2, '20 min', 'y'), (3, '1 hour', 'b')], top='1 hour 20 min'), '“2 parts: 1 hour **and** 20 minutes.”'), S('Go back 20 minutes', H1, '“Now I am at 5:30. Am I finished?” (No)'),
+        S('Go back 1 hour', H2, '“1 hour before 5:30 is 4:30. It started at **4:30**.”')], ('End 3:40. It lasts 1 hour 10 minutes. Start?', '2:30', '2:40'), show=2, use=PC)], short='Start time')]
 
 # ---------------------------------------------------------------- 21
 HATS = G(2, 2, 2, 2, 2, 2, w=[f'hat {i}' for i in range(1, 7)], t='heart')
