@@ -4,6 +4,7 @@ const { chromium } = require('playwright'); const path = require('path'), fs = r
 const ROOT = path.join(__dirname, '../../..'), OUT = path.join(__dirname, '../img'), DAY = process.env.DAY || '2027-01-03';
 const TYPE = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', png: 'image/png', jpg: 'image/jpeg', svg: 'image/svg+xml', woff2: 'font/woff2', webp: 'image/webp', pdf: 'application/pdf' };
 const H = 'http://site.test/', LES = H + 'lessons/g3-find-the-rule-in-an-input-output-table/?layout=aplus&bar=simple';
+const LEN = LES.replace('g3-find-the-rule-in-an-input-output-table', 'k-measure-length-using-objects');
 const GROUPS = { name: 'Ms Sara', grades: ['G3'], groups: [{ id: 'g1', name: 'Tigers', path: 'grade', grade: 'G3', pace: 'Standard' }, { id: 'g2', name: 'Falcons', path: 'grade', grade: 'G3', pace: 'Priority' }, { id: 'g3', name: 'Lions', path: 'iv', strand: 'fractions-decimals-percentages', start: 'G1', follow: 'G3' }] };
 // a button by its first words (the k-th that shows)
 const tap = (q, t, k = 0) => q.evaluate(([t, k]) => { const a = [...document.querySelectorAll('button,a,[role=tab]')].filter(e => e.offsetParent && e.innerText.trim().replace(/\s+/g, ' ').startsWith(t)); if (!a[k]) throw Error('no button ' + t); a[k].click(); }, [t, k]);
@@ -29,6 +30,9 @@ const SHOTS = {
   'player': [1, LES, we], 'showme': [1, LES, async q => { await we(q); await tap(q, 'Show me'); await w(q, 2500); }],
   'support': [1, LES, async q => { await we(q); await q.click('.ap-tab[data-id=support]'); await q.mouse.move(700, 800); await w(q, 700); }],
   'plus': [1, LES.replace('g3-find-the-rule-in-an-input-output-table', 'g4-subtract-two-mixed-numbers'), async q => { await we(q); await tap(q, 'Next'); await w(q, 1200); await lab(q, 'More for this problem: '); }],
+  'tool': [1, LES.replace('g3-find-the-rule-in-an-input-output-table', 'g4-subtract-two-mixed-numbers'), async q => { await we(q); await q.click('.ap-tab[data-id=tools]'); await w(q, 900); await tap(q, '1 '); await w(q, 2500); await q.mouse.move(700, 800); }],
+  'npstrip': [1, LEN, async q => { await we(q); await q.click('.ap-tab[data-id=support]'); await w(q, 900); await q.evaluate(() => { const a = [...document.querySelectorAll('button')].filter(e => e.getClientRects().length && /On the board/.test(e.innerText)); a[0].scrollIntoView({ block: 'center' }); }); await q.mouse.move(700, 800); await w(q, 700); }],
+  'npboard': [1, LEN, async q => { await we(q); await q.keyboard.press('w'); await w(q, 900); }],
   'groups3': [1, LES, async q => { await tap(q, '3 groups'); await w(q, 1200); }], 'who': [1, LES, async q => { await tap(q, '3 groups'); await w(q, 1200); await tap(q, 'Who does what'); }],
   'print': [1, LES, async q => { await tap(q, 'Print'); await w(q, 9000); }],
   'nf': [1, H + 'number-fluency.html'], 'nfgoal': [1, H + 'number-fluency.html', async q => { await q.evaluate(() => { localStorage['awsajNF:set'] = '{"cgoal":true}'; }); await q.reload(); await w(q, 2500);

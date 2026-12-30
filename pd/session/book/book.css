@@ -130,7 +130,7 @@ td b{font-weight:700}
 body.solo .obpos{page:land;width:297mm;height:210mm;padding:7mm 7mm 13mm}
 body.solo .obpos .obrot{display:none}
 body.solo .obpos .obflat{display:block;height:186mm;width:auto}
-/* ---- the one-session book (30 Dec 2026) */
+/* ---- the Session 1 and Session 2 book (30 Dec 2026) */
 .act{display:flex;gap:12px;align-items:center}
 .act .n{flex:none;width:58px;height:58px;border-radius:50%;background:var(--blue);color:#fff;font:700 32px/58px Archivo;text-align:center}
 .act h1{margin:0;font-size:31px}
@@ -166,3 +166,5 @@ body.solo .obpos .obflat{display:block;height:186mm;width:auto}
 .mk{width:22px;height:22px;font:700 12.5px/18px Archivo;border-width:2px}
 .fill td.c{height:auto}
 .fill.tight td{height:22px;padding:1px 8px}
+.act .t.s1{background:var(--blue);color:#fff}.act .t.s2{background:var(--green);color:#fff}
+.act .n{letter-spacing:-.03em}
