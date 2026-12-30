@@ -15,6 +15,6 @@ const solve = {
   }
 };
 const params = { ms_plot: [].concat(...['count', 'all', 'longer', 'more', 'most', 'diff', 'total'].map((ask) => [1, 2, 4, 8].map((d) => ({ ask, d })))).concat([{ ask: 'diff', d: 4, u: 'kg', th: 'bag', long: 'heaviest' }, { ask: 'total', d: 4, u: 'liter', th: 'bottle' }]), ms_ltab: [{}, { ask: 'shortest', who: 1 }, { ask: 'count' }, { ask: 'diff' }, { ask: 'diff', who: 1, th: 'ribbon' }, { u: 'cm' }] };
-const strip = (p) => p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, ''), leak = { ms_plot(p) { const t = (p.prompt + ' ' + p.frame + ' ' + strip(p).replace(/<[^>]*>/g, ' ')).match(/\d+/g) || []; return t.includes(p.answer); } };
+const strip = (p) => p.picture.replace(/<text[^>]*data-scale="1"[^>]*>[^<]*<\/text>/g, ''), leak = { ms_plot(p) { const t = (p.prompt + ' ' + p.frame + ' ' + strip(p).replace(/<[^>]*>/g, ' ')).match(/\d+/g) || []; return t.includes(p.answer); } }; leak.ms_ltab = leak.ms_plot;
 module.exports = { leak, strand: 'line2', strandId: 'measurement', solve, params, storyNoName: true };
 if (require.main === module) process.exit(require('child_process').spawnSync('node', [require('path').join(__dirname, '..', 'strands_test.js'), process.argv[2] || '60', 'line2'], { stdio: 'inherit' }).status);

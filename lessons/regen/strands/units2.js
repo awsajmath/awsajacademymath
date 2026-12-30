@@ -108,7 +108,7 @@
   // 20 mm + 10 cm = 30 cm: True or False (the wrong ones add the numbers and forget the units)
   function sums(r, t, prs) {
     var rows = [], k, i; for (i = 0; i < 2; i++) {
-      var p = prs[i % prs.length], f = fac(p[0], p[1]), n = ri(r, Math.max(2, t.lo), t.hi + 2), a = ri(r, 1, n - 1), add = r() < 0.5, big = f >= 1000 ? pick(r, [100, 200, 500]) : f === 100 ? 10 * ri(r, 1, 9) : 0, ok = r() < 0.5, v;
+      var p = prs[i % prs.length], f = fac(p[0], p[1]), n = ri(r, [2, 4, 6, 10][t.k], [3, 5, 9, 15][t.k]), a = ri(r, 1, n - 1), add = r() < 0.5, big = f >= 1000 ? pick(r, [100, 200, 500]) : f === 100 ? 10 * ri(r, 1, 9) : 0, ok = r() < 0.5, v;
       if (f === 10) { v = add ? n + a : n - a; if (v === a) return null; var w = add ? a * 10 + n : Math.abs(a * 10 - n); if (w === v || w === 0) return null; rows.push({ text: (add ? am(a * 10, p[1]) + ' + ' + am(n, p[0]) : am(n, p[0]) + ' ' + MINUS + ' ' + am(a * 10, p[1])) + ' = ' + am(ok ? v : w, p[0]), ok: ok, line: am(a * 10, p[1]) + ' = ' + am(a, p[0]), fix: am(v, p[0]) }); }
       else { v = add ? n * f + big : n * f - big; var w2 = add ? n + big : Math.max(big - n, 1); rows.push({ text: am(n, p[0]) + ' ' + (add ? '+' : MINUS) + ' ' + am(big, p[1]) + ' = ' + am(ok ? v : w2, p[1]), ok: ok, line: am(n, p[0]) + ' = ' + am(n * f, p[1]), fix: am(v, p[1]) }); }
     }

@@ -589,7 +589,265 @@ THING_RULES = [
     (r"Compare_mass", r"balances? \d+ cubes\. .*Circle the (heavier|lighter)", "ms_bal", lambda m, r: dict(ask=m.group(1), words=1, q=0)),
     (r"Measure_mass", r"^Circle the heavier one", "ms_bal", dict(ask="heavier", q=0)),
 ]
-RULES = AREA + UNIT_RULES + SCALE_RULES + THING_RULES
+# ---------------------------------------------------------------- time
+def kind_t(w):
+    """the kind of clock time of the words "quarter to 6", "25 minutes past 3", "4 o'clock" (time2.js KINDS)"""
+    if re.search(r"o.clock", w):
+        return "hour"
+    for a, b in (("half past", "half"), ("quarter past", "qp"), ("quarter to", "qt")):
+        if a in w:
+            return b
+    m = re.search(r"(\d+) minutes? (past|to) \d+", w)
+    return (("" if int(m.group(1)) % 5 == 0 else "m") + (m.group(2) if int(m.group(1)) % 5 == 0 else m.group(2)[0])) if m else None
+
+
+def tclock(ask):
+    def go(m, r):
+        k = kind_t(m.group(1) if m.lastindex else re.sub(r"^(?:True|False)\.? ?", "", r["answer"]))
+        return dict(kind=k, ask=ask, q=0) if k else None
+    return go
+
+
+TM = r"\d{1,2}:\d\d"
+
+
+def tdur(ask):
+    """the start, the length and the end of the lesson's own problem: its size and its words"""
+    def go(m, r):
+        p, f = parts(r["text"])
+        t = p + " " + f
+        tt = re.findall(r"(?<!\d)" + TM + r"(?: [ap]\.m\.)?", t)
+        ap = re.search(r"[ap]\.m\.", t)
+        svg = svg_of(r)
+        dig = re.findall(r">(%s)<" % TM, svg)
+        d = dict(ask=ask, ap=ap.group(0) if ap else None, q=0)
+        mn = lambda x: int(x.split(":")[0]) % 12 * 60 + int(x.split(":")[1][:2])
+        if ask == "dur":
+            if not tt:
+                d["pic"] = "digital" if len(dig) == 2 and "clock showing" not in svg else "clocks"
+                x = [int(v) for v in re.findall(r"\d+", r["answer"])]
+                d["mx"] = 3 if "hour" in r["answer"] else 2 if len(x) > 2 else 1
+                return d
+            if len(tt) != 2:
+                return None
+            a, b = mn(tt[0]), mn(tt[1])
+            ln = (b - a) % 720
+            d["pic"] = "line" if "time line" in p else "clocks" if "<circle" in svg else None
+            if not re.search(r"Find the duration", p):
+                d["q"] = p.replace(tt[0], "{s}", 1).replace(tt[1], "{e}", 1)
+        else:
+            L = re.search(r"(?:(\d+) hours?)?(?: and )?(?:(\d+) minutes)?(?=\. (?:Find|It ends|Circle))|lasts (?:(\d+) hours?)?(?: and )?(?:(\d+) minutes)?", p)
+            L = re.search(r"(?:lasts|reads for) ((?:(\d+) hours?)?(?: and )?(?:(\d+) minutes)?)", p)
+            if not L or len(tt) != 1:
+                return None
+            ln = 60 * int(L.group(2) or 0) + int(L.group(3) or 0)
+            a = mn(tt[0]) - (ln if ask == "start" else 0)
+            d["q"] = p.replace(L.group(1), "{d}", 1).replace(tt[0], "{s}" if ask == "end" else "{e}", 1)
+            if "Circle" in p:
+                d["abc"] = 1
+                d["q"] = re.sub(r"Circle the (end|start) time", r"Circle the \1 time", d["q"])
+        o = a % 60 + ln % 60
+        d["mx"] = (3 if o < 60 else 4) if ln >= 60 else 2 if o > 60 else 0 if a % 10 == 0 and ln % 10 == 0 else 1
+        return d
+    return go
+
+
+TIME = [
+    (r".", r"^Circle the clock that shows ([^.]+)\.", "ms_tclock", tclock("clock")),
+    (r"time|clock|past|quarter", r"^Circle the time\. \||^\| What time is it\? \[PIC\] quarter|^Circle past or to\. Write", "ms_tclock", tclock("words")),
+    (r"[Tt]ime|clock|past|quarter|hour", r"says: “It is .*Circle True or False|draws half past", "ms_tclock", tclock("tf")),
+    (r"hour|clock|past|quarter|Tell", r"^What time is it\? \| (?!.*:)|^\| (?:It is quarter past what|Write the hour)|^Look at the pattern|^Write the time\. \| (?:It is half past|minutes (?:past|to))", "ms_tclock", tclock("write")),
+    (r".", r"^Find the duration|gets to the park at|A lesson starts at.*ends at|^\| Find the minutes from|^\| From \d+:\d+ to", "ms_tdur", tdur("dur")),
+    (r".", r"Find the end time|Circle the end time", "ms_tdur", tdur("end")),
+    (r".", r"Find the start time", "ms_tdur", tdur("start")),
+    (r".", r"Circle the longer time\. \|", "ms_tcmp", dict(q=0)),
+    (r".", r"^Compare the durations", "ms_tcmp", dict(ask="sign", q=0)),
+    (r"[Dd]ay|time", r"^Today is \w+\. (?:Circle|Find) (yesterday|tomorrow)\. (?!Find)", "ms_day", lambda m, r: dict(ask=m.group(1), q=0)),
+    (r".", r"^Which (day|month) is missing\?|^\| Write the missing (month)", "ms_day", lambda m, r: dict(of=m.group(1) or m.group(2), ask="missing", q=0)),
+    (r".", r"(?:Circle|Find|Write|Which(?: is)?) the (day|month) (after|before) [A-Z]|(?:What|Which) (day|month) (?:comes|is) (after|before) [A-Z]", "ms_day", lambda m, r: dict(of=m.group(1) or m.group(3), ask=m.group(2) or m.group(4), q=0)),
+    (r"Minutes_in", r"^How many minutes in (?:a quarter|half|three)", "ms_part", dict(q=0)),
+    (r"Minutes_in", r"^Circle the time for", "ms_part", dict(ask="pick", q=0)),
+    (r"Minutes_in", r"^Write <, > or =", "ms_part", dict(ask="sign", q=0)),
+    (r"24_hour|24", r"^Which is \d+:\d\d p|^Which is the same as \d\d:", "ms_t24", lambda m, r: dict(dir="from24" if "same as" in m.group(0) else None, ask="pick", q=0)),
+    (r"24_hour|24", r"True False", "ms_t24", lambda m, r: dict(dir="from24" if "from_the" in r["lesson"] else None, ask="tf", q=0) if ".m." in r["text"] else None),
+]
+# ---------------------------------------------------------------- money
+QD = r"QR \d+ and \d+ dh"
+
+
+def cash_lv(r):
+    a = r["answer"]
+    return 2 if "QR" in a or "150" in a else 0 if r["grade"] == "K" else 1
+
+
+def big(e, **k):
+    """riyals and dirhams: the lesson's words with {x} {y} for its amounts, in order"""
+    def go(m, r):
+        p, f = parts(r["text"])
+        p = re.sub(r" (?:Circle it\.|Count (?:on|up) to (?:find the difference|subtract)\.)", "", p)
+        a = [x.group() for x in re.finditer(r"QR \d+(?: and \d+ dh)?", p)]
+        d = dict(e=e, q=0)
+        c = [int(re.search(r"QR (\d+)", x).group(1)) * 100 + int((re.search(r"and (\d+) dh", x) or [0, 0])[1]) for x in a]
+        if e == "diff":
+            if len(c) != 2 or c[0] == c[1]:
+                return None
+            up = c[1] > c[0]
+            e2 = "w-y" if max(c) % 100 == 0 else "x-y"
+            d.update(e=e2)
+            if k.get("words"):
+                d["q"] = p.replace(a[0], "{y}" if up else "{x}", 1).replace(a[1], "{x}" if up else "{y}", 1)
+        elif k.get("words"):
+            q = p
+            for x, nm in zip(a, "xy"):
+                q = q.replace(x, "{" + nm + "}", 1)
+            q = re.sub(r"(?<=cost of )\d(?= )", "{n}", q)
+            if re.search(r"\d", re.sub(r"\{\w\}", "", q.replace("buys 2 drinks", "buys drinks"))) or len(a) > 2:
+                return None
+            d["q"] = q
+        if d["e"] in ("x+y", "x-y") and len(c) == 2:
+            carry = c[0] % 100 + c[1] % 100 >= 100 if d["e"] == "x+y" else max(c) % 100 < min(c) % 100
+            d["easy"] = 0 if carry else 1
+        d.update({x: y for x, y in k.items() if x != "words"})
+        return d
+    return go
+
+
+MONEY = [
+    (r"Recognise_coins", r"^(?:Name each coin\. )?Circle the \d+ dh coin|^\| Circle the number", "ms_coin", lambda m, r: None if "number" in m.group(0) else dict(q=0)),
+    (r"Count_in_coins", r"^\| Circle the 5 dh coin", "ms_coin", dict(q=0)),
+    (r"coins|money|pence", r"^Circle the coin (?:with the (greatest|smallest) value|worth the most)", "ms_coin", lambda m, r: dict(ask="least" if m.group(1) == "smallest" else "most", q=0)),
+    (r"pence", r"^\| Circle the coin with the greater value", "ms_coin", dict(ask="most", q=0)),
+    (r"coins", r"^How many \d+ dh coins\?", "ms_coin", dict(ask="count", q=0)),
+    (r"coins", r"^Coins and notes\. How many", "ms_coin", dict(ask="kinds", q=0)),
+    (r"Count_in_coins", r"^Count the (\d+) dh coins|^Count in (\d+)s\. Find the total", "ms_same", lambda m, r: dict(d=int(m.group(1) or m.group(2)), mx=int(re.findall(r"(\d+) dirhams", r["answer"])[-1]) // int(m.group(1) or m.group(2)), q=0)),
+    (r"Count_in_coins", r"costs (\d+) dirhams\. How many 10 dh coins", "ms_same", lambda m, r: dict(d=10, ask="need", mx=int(m.group(1)) // 10, q=0)),
+    (r"Count_money_pence", r"^How much money\? \| (?:4 coins of 10 dh )?dh$", "ms_same", lambda m, r: same_coins(r)),
+    (r"Count_in_coins", r"^Which is more\?", "ms_cash", dict(q=0)),
+    (r"pence|money", r"^Who has more money\?|^Which is more money: \d", "ms_cash", dict(lv=2, q=0)),
+    (r"money", r"^Count each box\. Then write|^Write <, > or =\. \| A B$", "ms_cash", dict(lv=2, ask="sign", q=0)),
+    (r"Pounds_and_pence", r"^Circle the money with the greater value", "ms_circle", dict(pair=["QR", "dh"], say="greater", of="value", q="Circle the money with the greater value.", mx=5)),
+    (r"Compare_amounts", r"^Order from (smallest|greatest)", "ms_mord", lambda m, r: dict(n=4, down=int(m.group(1) == "greatest"), big=int("55" in r["answer"]), q=0)),
+    (r"Compare_amounts", r"^Which amount is the greatest", "ms_mord", dict(n=4, ask="most", big=1, q=0)),
+    (r"Estimate_with", r"^Round QR .* nearest riyal", "ms_mround", dict(q=0)),
+    (r"Estimate_with", r"^Round \d+ dh to the nearest 10", "ms_mround", dict(to=10, q=0)),
+    (r"Estimate_with", r"^Estimate the total cost", "ms_mround", dict(ask="sum", q=0)),
+    (r"Estimate_with", r"^Estimate(?: the total\.|:)", "ms_mround", dict(ask="sum", one=1, q=0)),
+    (r"Estimate_with", r"^What is the best estimate", "ms_mround", dict(ask="sum", abc=1, q=0)),
+    (r"Estimate_with", r"^Sara has QR 10.*enough", "ms_mround", dict(ask="enough", q=0)),
+    (r"decimals", r"^Write QR \d+ and \d+ dh as a decimal|^There is QR|^Write each amount as a decimal", "ms_mdec", dict(q=0)),
+    (r"decimals", r"^Which shows QR", "ms_mdec", dict(ask="pick", q=0)),
+    (r"pence", r"^Which is equal to (QR)?", "ms_msame", lambda m, r: dict(back=int(bool(m.group(1))), q=0)),
+    # add, subtract, change, stories
+    (r"money", r"^Complete the bar model\. Write the (total|missing part)|^Find the missing part\. \| QR", "ms_mbig", lambda m, r: dict(e="x+y" if m.group(1) == "total" else "x-y", bar=1, q=0)),
+    (r"money|change", r"^QR \d+ and \d+ dh ([+−]) QR.*Circle the (?:total|answer)|^QR 10 − QR 4 and 35 dh\. Circle", "ms_mbig", lambda m, r: dict(e={"+": "x+y", "−": "x-y"}.get(m.group(1), "w-y"), ask="pick", q=0)),
+    (r"money", r"^True or false\? QR \d+ and \d+ dh ([+−])", "ms_mbig", lambda m, r: dict(e="x+y" if m.group(1) == "+" else "x-y", ask="tf", easy=1, q=0)),
+    (r"money|change", r"^Subtract\. QR \d+ −|^Count (?:on to find the difference|back on the number line\. Write the answer|up to subtract)\. QR \d+ −", "ms_mbig", dict(e="w-y", q=0)),
+    (r"money", r"^Find the total cost|^\w+ buys 2 books\. How much|^Pencils cost", "ms_mbig", lambda m, r: big("nx", words=1)(m, r) if "Pencils" in m.group(0) else dict(e="x+y", easy=1, q=0)),
+    (r"money", r"^Find the difference between QR", "ms_mbig", big("diff", words=1)),
+    (r"money", r"altogether\?|Find the total\. \||more than the pen\. How much is the book", "ms_mbig", big("x+y", words=1)),
+    (r"money", r"How much is left\?|How much more does the bat cost", "ms_mbig", big("diff", words=1)),
+    (r"money", r"buys 2 drinks for", "ms_mbig", big("2x+y", words=1)),
+    (r"change", r"^A \w+(?: \w+)? costs QR \d+ and \d+ dh\. (?:\w+ pays|You pay) (?:with a )?QR 5(?: note)?\. (?:How much change|Circle the change)", "ms_mbig",
+     lambda m, r: dict(e="w-y", ask="pick" if "Circle" in r["text"] else None, q=re.sub(r"QR \d+ and \d+ dh", "{y}", re.sub(r"QR 5(?: note)?\.", "{x}.", parts(r["text"])[0]).replace("with a {x}", "{x}"), count=1))),
+    (r"change", r"^Dana pays with a QR 5 note\. She gets", "ms_mbig", dict(e="w-y", q="Dana pays {x}. She gets {y} change. How much does the juice cost?")),
+]
+
+
+def same_coins(r):
+    v = [int(x) for x in re.findall(r">(\d+) dh<", svg_of(r))]
+    if len(set(v)) == 1 and len(v) > 1 and v[0] in (1, 5, 10):
+        return dict(d=v[0], dh=1, mx=len(v), q=0)
+    return dict(_t="money_count", kind="dhs", s=1 if len(v) > 3 else 0, af="box", ask="How much money?") if v else None
+
+
+# ---------------------------------------------------------------- line plots and tables of lengths
+def plot(m, r):
+    t, a = r["text"], r["answer"]
+    p = parts(t)[0]
+    g = {"G2": 1, "G3": 4, "G4": 8, "G5": 4}[r["grade"]]
+    ds = re.findall(r"/(\d)", (t + " " + a).replace("¼", "1/4").replace("¾", "3/4").replace("½", "1/2").replace("⅛", "1/8").replace("⅜", "3/8").replace("⅝", "5/8"))
+    d = max([int(x) for x in ds if x in "248"] or [g])
+    th = re.search(r"\b(crayon|pencil|ribbon|shell|stick|straw|leaf|leave|spoon|bag|bottle|lace|bug|eraser|paper strip)s?\b", p)
+    w = {"leave": "leaf", "bug": "stick", "lace": "ribbon"}.get(th.group(1), th.group(1)) if th else None
+    k = dict(d=d if r["grade"] != "G2" else 1, th=w if w != "leaf" else "stick", q=0)
+    if "½-kg" in p or "bag" in p:
+        k.update(u="kg", long="heaviest", th="bag")
+    if "liter" in p:
+        k.update(u="liter", th="bottle")
+    if re.search(r"^\d\.|Draw|Show the data", p):
+        return None
+    ask = "diff" if re.search(r"difference between", p) else "longer" if "longer than" in p else "more" if "how many more" in p else "most" if re.search(r"most Xs|most common", p) else "all" if re.search(r"Count all", p) else "total" if "total" in p else "count"
+    k["ask"] = ask
+    return k
+
+
+PLOT = [
+    (r"line_plot|Line_plot", r"Count the \w+(?: \w+)? that are|Find how many (?:more )?\w+ are|Count all|difference between the|most Xs|most common length|Find the total (?:juice|flour)|Find their total|above 3\.", "ms_plot", lambda m, r: None if r["part"] in ("p", "warmup") and "above" not in r["text"] else plot(m, r)),
+    (r"Record_measurement", r"^Circle the (longest|shortest) object in", "ms_ltab", lambda m, r: dict(ask=m.group(1), u="cm" if "cm" in r["answer"] else None, q=0)),
+    (r"Record_measurement", r"^Circle the name with the (longest|shortest)", "ms_ltab", lambda m, r: dict(ask=m.group(1), who=1, q=0)),
+    (r"Record_measurement", r"^Count the pencils", "ms_ltab", dict(ask="count", q=0)),
+    (r"Record_measurement", r"^Find how much longer", "ms_ltab", dict(ask="diff", who=1, th="ribbon", q=0)),
+]
+# ---------------------------------------------------------------- changing units (measure.js)
+PN = r"(QR|seconds?|minutes?|hours?|days?|weeks?|months?|years?|mm|cm|m|km|g|kg|mL|L|inch(?:es)?|feet|foot|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?|dh)"
+
+
+def conv(m, r):
+    """one line "3 kg = [] g", "QR 4 = [] dh", "49 days = [] weeks": the 2 units"""
+    p, f = parts(r["text"])
+    a = re.fullmatch(r"(?:(QR) [\d,]+|[\d,]+ %s) = (?:(QR)|%s)" % (PN, PN), f.strip())
+    if not a:
+        return None
+    u, v = [("QR" if x == "QR" else key(x)) for x in (a.group(1) or a.group(2), a.group(3) or a.group(4))]
+    if not u or not v or u == v or "month" in (u, v) and "year" not in (u, v):
+        return None
+    return dict(pairs=[[u, v]], ask="convert", q=0)
+
+
+def fact(u, v):
+    return lambda m, r: dict(pairs=[[u, v]], ask="convert", q=0)
+
+
+def joined(m, r):
+    t = r["text"]
+    a = re.search(r"(?:QR \d+|\d+ (minutes?|m|kg|L|cm|hours?|weeks?|days?)) (?:and )?\d+ (dh|seconds?|cm|g|mL|mm|minutes?|days?|hours?)\b", t)
+    if not a:
+        return None
+    return dict(pair=[key(a.group(1)) if a.group(1) else "QR", key(a.group(2))], ask="change", q=0)
+
+
+def split(m, r):
+    a = re.search(r"\d+ (dh|cm|mm|minutes?|seconds?|g|mL|days?)\b.*?= (?:QR and dh|(\w+) (?:and )?(\w+)$)|^Convert \d+ dh to riyals", r["text"])
+    if not a:
+        return None
+    pr = [key(a.group(2)), key(a.group(3))] if a.group(2) else ["QR", "dh"]
+    return dict(pair=pr, ask="bare", q=0) if None not in pr and SIZE[pr[0]] > SIZE[pr[1]] else None
+
+
+def compared(m, r):
+    t = r["text"] + " " + " ".join(re.findall(r">([^<]*\d[^<]*)<", svg_of(r)))
+    a = [(x, u) for x, u in ams(t) if u]
+    us = sorted({u for _, u in a}, key=lambda u: -SIZE.get(u, 0))
+    if len(a) < 2 or len(us) != 2 or "month" in us and "year" not in us:
+        return None
+    return dict(pair=us, q=0)
+
+
+CONV = [
+    (r".", r"\| (?:QR )?\d[\d,]*(?: \w+)? = (?:QR|\w+)$", "measure_convert", conv),
+    (r"Years", r"^Write the months in 1 year", "measure_convert", fact("year", "month")),
+    (r"Years|weeks", r"^Find the days in \d weeks", "measure_convert", fact("week", "day")),
+    (r"weeks", r"for 49 days\. How many weeks", "measure_convert", fact("day", "week")),
+    (r"Days_and_hours|Hours_in", r"^Find the hours in \d day", "measure_convert", fact("day", "h")),
+    (r"seconds", r"^Change 2 minutes to seconds|^Write the seconds in 1 minute", "measure_convert", fact("min", "s")),
+    (r"minutes|seconds|hour", r"^\| (?:How many minutes in 1 hour|Write the minutes in 1 hour)", "measure_convert", fact("h", "min")),
+    (r".", r"^(?:Change|Convert) (?:QR \d+|\d+ \w+) and \d+ \w+ to \w+|\d+ m (?:and )?\d+ cm = cm$|^\w+ goes to camp for 2 weeks and 3 days", "measure_join", joined),
+    (r".", r"\d+ (?:dh|cm|mm|minutes?|seconds?|g|mL) = (?:QR and dh|\w+ (?:and )?\w+)$|^Convert \d+ dh to riyals and", "measure_split", split),
+    (r"Units_of_time|Years|seconds|Convert|metre|weeks", r"^(?:Compare\. |\d\. )?Write <, > or =\.|^Compare .*Write <", "measure_compare", compared),
+    (r"Units_of_time", r"^Order the times\. Start with the shortest", "ms_ord", lambda m, r: dict(pair=(compared(m, r) or {}).get("pair") or ["h", "min"], first="shortest", q="Order the times. Start with the shortest.", mx=2)),
+    (r"Units_of_time", r"^Circle the longest time", "ms_circle", dict(pair=["h", "min"], say="longer", of="time", q="Circle the longer time.", mx=1)),
+]
+RULES = AREA + UNIT_RULES + SCALE_RULES + THING_RULES + TIME + MONEY + PLOT + CONV
 _C = [(re.compile(a), re.compile(b), t, p) for a, b, t, p in RULES]
 
 
@@ -631,3 +889,18 @@ def own_words(m, text):
         return None
     q = re.sub(r" (?:Circle it|Write (?:them|it) on the shape)\.", "", q)
     return None if re.search(r"\d", KEEP.sub("", re.sub(r"\{\w+\}", "", q))) else q
+
+
+# warm-up problems (part p) of the skills that come before the lesson: they borrow the number strands' own problems
+WARM = {"compare", "sequence", "cmp_most", "addsub_bond", "addsub_missing", "addsub_diffis", "addsub_fill", "multdiv_lines", "multdiv_array", "digitvalue", "round", "fractions_shaded", "pv_half", "count", "order"}
+
+
+def warm(r, cs, rules, classify, pic=()):
+    """(type, text) of the number strands for one warm-up row, or None; rules: the rule files loaded once"""
+    if r["part"] not in ("p", "warmup", "prereq") or re.search(r"QR|dh\b|minutes|o.clock|days|11\?|yes or no", r["text"]):
+        return None
+    t = classify(r["text"], r["grade"], r["pic"])
+    for name, ny, ru in () if t else rules:
+        if name != "measurement" and not t:
+            t = cs.classify(r["text"], r["grade"], ny, ru, r["answer"] or "")
+    return t if t in WARM else None
