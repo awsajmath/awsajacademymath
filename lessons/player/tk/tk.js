@@ -413,7 +413,10 @@
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
     // (the switch row is in the column too when it shows: Try it of a tool with Show me, or the sister tool's button)
     const row = v0(ctx.v.mrow) ? ctx.v.mrow.offsetHeight : 0;
-    if (on && (ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx) || (!wide /* the old picture is still there while the window grows */ && r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
+    // A+: words a little smaller in the column before the column is given up (under the picture they took its height)
+    const bad = () => ctrlH(ctx) + row > r.clientHeight + 1 || cutBtn(ctx);
+    if (on && z > 1 && bad()) { let q = z - 0.05; for (; q > 0.95; q -= 0.05) { ctx._colZ = [z, q.toFixed(2)]; barRow(ctx); stackRow(ctx); if (!bad()) break; } if (q <= 0.95) { ctx._colZ = null; barRow(ctx); stackRow(ctx); } }
+    if (on && (bad() || (!wide /* the old picture is still there while the window grows */ && r.parentElement && r.parentElement.scrollHeight > r.parentElement.clientHeight + 2))) {
       ctx._sideNo = z + ':' + nCtl(ctx) + (wide ? 'w' + Math.round(r.clientHeight / 20) : ''); r.classList.remove('wy-side'); return true;
     }
     if (!on && ctx._sideNo === z + ':' + nCtl(ctx) + (wide ? 'w' + Math.round(r.clientHeight / 20) : '')) return false;   // tried at this size with these controls: they did not fit
@@ -478,11 +481,19 @@
   }
   // the readings and the tool's buttons in as few rows as they can take: when they wrap, each stepper's label goes over
   // it (narrower), kept only when that saves a row
+  // the size of the words of the bar and the readings: the tool's own (A+), or a smaller one kept for the column beside the picture
+  function colZ(ctx, el) {
+    const c = ctx._colZ; if (c && c[0] === ctx.z && ctx.root.classList.contains('wy-side')) el.style.setProperty('--z', c[1]); else el.style.removeProperty('--z');
+  }
   function stackRow(ctx) {
     const V = ctx.v.vals; if (!V.isConnected || !V.clientWidth) return;
     const rows = () => new Set([...V.querySelectorAll('.wy-fields > *, .wy-right > *')].filter(e => e.offsetParent).map(e => Math.round(e.offsetTop / 12))).size;
-    V.classList.remove('wy-stack'); const r1 = rows(); if (r1 < 2) return;
-    V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack');
+    colZ(ctx, V); V.classList.remove('wy-stack'); const r1 = rows(); if (r1 < 2) return;
+    V.classList.add('wy-stack'); if (rows() >= r1) V.classList.remove('wy-stack'); else return;
+    // A+: as the bar below, these words stop growing where they would take one more row off the picture
+    if (ctx.root.classList.contains('wy-side')) return;
+    for (let z = Math.min(ctx.z, 1.45) - 0.05; z > 0.95; z -= 0.05) { V.style.setProperty('--z', z.toFixed(2)); if (rows() < r1) return; }
+    colZ(ctx, V);
   }
   const ctlList = ctx => { try { return (ctx.def.controls(ctx) || []).filter(Boolean); } catch (e) { return []; } };
   // the tool's own Clear (Tim, 4 Dec: "every tool needs a clear button", on the bottom bar, never behind the gear): a
@@ -597,12 +608,15 @@
     const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
     const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
       const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
-    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short3c', 'wy-short4'); if (one()) return;
+    colZ(ctx, bar); bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short3c', 'wy-short4'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
     bar.classList.add('wy-short2'); if (one()) return;
     bar.classList.add('wy-short3b'); if (one()) return;      // the left buttons' icons give their room back first (the word Feedback stays)
     bar.classList.add('wy-short3'); if (one()) return;
-    bar.classList.add('wy-short3c'); if (one()) return; bar.classList.remove('wy-short3c');      // a few px short: smaller gaps before a second row
+    bar.classList.add('wy-short3c'); if (one()) return;
+    // A+: the bar's own words stop growing where they would take a second row, for that row comes off the picture (it got smaller with A+)
+    for (let z = Math.min(ctx.z, 1.2) - 0.05; z > 0.95; z -= 0.05) { bar.style.setProperty('--z', z.toFixed(2)); if (one()) return; }
+    colZ(ctx, bar); bar.classList.remove('wy-short3c');      // a few px short: smaller gaps before a second row
     bar.classList.add('wy-short4');
   }
   const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +

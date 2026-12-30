@@ -31,7 +31,8 @@
 .wyt .eg-plate.eg-out { stroke: #1857b8; stroke-width: 10; }
 .wyt .eg-big { fill: var(--ink); font-weight: 800; pointer-events: none; }
 /* every label at least 16 px at normal size, growing with A+ (tool audit: small text) */
-.wyt[data-tool="equalgroups"] .wy-tb, html.aplus .wyt[data-tool="equalgroups"].narrow .wy-f, .wyt[data-tool="equalgroups"] .wy-f, .wyt[data-tool="equalgroups"] .wy-note, .wyt[data-tool="equalgroups"] .wy-c .wy-cl.wy-cl { font-size: max(16px, calc(16px * var(--z, 1))); }`;
+.wyt[data-tool="equalgroups"] .wy-tb, html.aplus .wyt[data-tool="equalgroups"].narrow .wy-f, .wyt[data-tool="equalgroups"] .wy-f, .wyt[data-tool="equalgroups"] .wy-note, .wyt[data-tool="equalgroups"] .wy-c .wy-cl.wy-cl { font-size: max(16px, calc(18px * var(--z, 1))); }
+.wyt[data-tool="equalgroups"] .wy-bar :is(.wy-b, .wy-eye) { font-size: max(16px, calc(19px * min(var(--z, 1), 1.2))); }`;
     document.head.appendChild(st);
   }
   const RED = '#e63946', W = 1200, PILE = { x: 30, y: 8, w: W - 60 }, IR = 15, ISP = 40, PER_ROW = 26;
@@ -443,7 +444,7 @@
       HT = rm.w > 40 && rm.h > 40 ? W * rm.h / rm.w : 0;
       LBL = 22; const H0 = lay(s).H, kPx = k0 > 0 ? Math.min(k0, rm.h > 40 ? rm.h / H0 : k0) : 0;
       LBL = kPx > 0 ? Math.round(clamp(want * 1.08 / kPx, 22, 60)) : 22;
-      const L = lay(s), P = posOf(s, L), nfs = kPx > 0 ? clamp(want / kPx, 20, 64) : 20;
+      const L = lay(s), P = posOf(s, L), nfs = kPx > 0 ? clamp(want * 1.12 / kPx, 20, 64) : 20;
       if (s.dmA && !s.dmHide) L.H += nfs;      // the big answer under the last plates
       const Q = L.pile;
       if (s.big) return def.drawBig(ctx, lay(Object.assign({}, s, { E: 1 })), nfs);   // plates sized for the room, not for 43 counters

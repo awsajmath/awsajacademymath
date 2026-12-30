@@ -3159,7 +3159,14 @@
   }
   // the problem's numbers as boxes: the ones the step uses lit, the answer box filled on the last step
   function drawChips(p, st) {
-    if (p.fig) return p.fig[st.final ? 1 : 0].replace('<svg', '<svg class="ps-svg ps-chips" role="img"');
+    if (p.fig) {
+      let f = p.fig[st.final ? 1 : 0]; const pl = !st.final && /count (\d+) from the right/i.exec(st.text || '');
+      if (pl) {   // "Find the place: count 2 from the right": that place of the chart is lit, as on the last step
+        const R = [...f.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" fill="none" stroke="#444"[^>]*>/g)].sort((a, b) => b[1] - a[1]), c = R[pl[1] - 1];
+        if (c) f = f.slice(0, c.index) + `<rect x="${+c[1] + 1}" y="${+c[2] + 1}" width="${c[3] - 2}" height="${c[4] - 2}" rx="5" fill="#FFE45C"/>` + f.slice(c.index);
+      }
+      return f.replace('<svg', '<svg class="ps-svg ps-chips" role="img"');
+    }
     const n = p.list.length + 1, cw = Math.min(200, 940 / n), H = 150; let s = svgOpen(H, 'ps-chips', 'numbers');
     p.list.forEach((x, i) => { const cx = 500 - n * cw / 2 + cw * i + cw / 2, now = st.now.includes(i) || st.lit.some(y => near(y, x)), done = st.done.includes(i);
       s += `<rect x="${cx - cw / 2 + 8}" y="30" width="${cw - 16}" height="86" rx="14" fill="${now ? C.nowFill : '#fff'}" stroke="${now ? C.now : done ? C.done : C.given}" stroke-width="${now ? 6 : 3}"/>` + T(cx, 90, fmt(x), ` text-anchor="middle" font-size="${Math.min(44, cw / (String(x).length * 0.62 + 0.5))}"` + roleTxt(now ? 'now' : 'given')); });
@@ -3828,7 +3835,9 @@
     const big = n => Math.abs(n) > 12;
     const all = [...new Set(nums(steps.map(s => s.text).join(' ')))].filter(big), bad = all.filter(n => !fits(n));
     const lastT = steps[steps.length - 1].text, lastBad = [...lastT.matchAll(/(?:=|\bwrite\b|:)\s*(\d[\d,]*(?:\.\d+)?)/gi)].map(m => +m[1].replace(/,/g, '')).filter(n => big(n) && !fits(n));
-    if (lastBad.length || (bad.length >= 3 && bad.length * 3 > all.length * 2)) return 'numbers';
+    // Advanced Practice and homework steps are written with their problem, so a number the card does not show is their own working
+    // ("6 yards = 18 feet", "7/20 = 35/100", the primes from 40 to 50), never another problem's
+    if (!(card.own && /^(guide|paper)$/.test(src.from)) && (lastBad.length || (bad.length >= 3 && bad.length * 3 > all.length * 2))) return 'numbers';
     let pic = ''; try { pic = guideMisfit(steps, card, true); } catch (e) { }
     return pic === 'picture' ? 'picture' : '';
   }
@@ -4029,7 +4038,7 @@
     // the sources in turn (engine, paper, guide, the problem itself); one whose steps do not fit the card (another problem's
     // numbers, an answer that is not the card's) is skipped; when none fits the problem has no Steps and is listed to fix
     // (S.hidden). One whose picture does not fit keeps its steps in words, with the card's own picture (Tim, 11 Dec: split)
-    const card = { el: from, tpl, ans };
+    const card = { el: from, tpl, ans, own: /^(mastery|hw)-/.test(it.q) };
     const cands = [
       async () => { const w = await writeOf(it.q); return w && (w.steps || []).length ? { from: 'write', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: w.steps.map(t => { const p = String(t).split(/\s*\|\|\s*/); return p.length > 1 ? { text: p.join(' '), split: p[0] } : { text: t }; }), type: it.m ? it.m.type : '', write: w } : null; },
       async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
