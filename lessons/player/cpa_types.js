@@ -9316,7 +9316,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // Write it for a division: the picture follows the words of each step (short division, rows, parts, area model, groups, jumps, halves).
   // What the words have done so far is drawn; the answer is written, in blue, only on the last step
   function dvWrite(C) {
-    const { N, d, D, r, parts, given, blk } = C, HI = '#FFE08A', LO = '#E8F0FB', Q = '#6E4300', n = D.hi + 1, nm = dvPl;
+    const { N, d, D, r, given, blk } = C, HI = '#FFE08A', LO = '#E8F0FB', Q = '#6E4300', n = D.hi + 1, nm = dvPl; let parts = C.parts;
     const size = p => { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p) || [0, 600, 240]; return [+m[1], +m[2]]; };
     // a picture with a second one under it, both centered
     const stack = (p, W2, H2, s) => { if (!s) return p; const [w, h] = size(p), W = Math.max(w, W2); return svg(W, h + H2, `<g transform="translate(${(W - w) / 2} 0)">${fdpIn(p)}</g><g transform="translate(${(W - W2) / 2} ${h})">${s}</g>`); };
@@ -9396,6 +9396,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
 
     return (said, now, o0) => {
       const o = Object.assign({ all: [], k: 0, last: false }, o0), a = o.all.join(' ');
+      // "639 is 600, 30 and 9." names the parts when the card has none: the same part-whole picture as a card with them
+      if (!C.parts) { const m = /^\W*([\d,]+) is ([\d,]+(?:, [\d,]+)*),? and ([\d,]+)\./.exec(o.all[0] || ''), L = m && [...m[2].split(', '), m[3]].map(pnum); parts = L && pnum(m[1]) === N && L.reduce((x, y) => x + y, 0) === N ? L : null; }
       const f = /÷ \d (?:means|is) half|use a fact you know|is 10 hundreds/i.test(a) ? half : /\babove\b|under the (?:division )?bar|start with|small before/i.test(a) ? bus : /area model|on the side and/i.test(a) ? area : SMALL && /\b(?:rings?|jumps?|dots)\b/i.test(a) ? small : /\binto \d+ rows/i.test(a) ? rows : parts && parts.length > 1 && /part is|share (?:them|\d+ of)|count in/i.test(a) ? pw : new RegExp(`\\d ÷ ${d} = \\d\\.`).test(a) ? bus : null;
       const p = f ? f(o.all.slice(0, o.k + 1).join(' '), now, o) : ''; if (!p || f === bus || !r || !/Add 1 more/i.test(a)) return p;
       const ex = new RegExp(`(?:^|\\s)${fmt(D.q + 1)} ([a-z]+)`).exec(o.all[o.all.length - 1] || ''), on = o.last || /Add 1 more/i.test(now); if (!ex) return p;   // rings or jumps of a story that needs one more: the same answer line
@@ -28570,11 +28572,11 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     for (let j = 0; j <= K; j++) { const N = S.N = {}, t0 = all[j]; if (o.write && j === all.length - 1) { S.g = n; S.cntW = S.tog = S.ans = true; if (C.nd2 >= C.b) S.ring = S.more = true; S.res = ftqRes(Object.assign({ all: '' }, C), t0).slice(-1); S.L = ftqTok(`${W} × ${n} = ${W * n}`); const q = C.nd2, d = C.b; S.R = ftqTok(`${C.a}/${d} × ${n} = ${q}/${d}` + (q > d ? ` = ${Math.floor(q / d)}${q % d ? ` ${q % d}/${d}` : ''}` : '')); S.chain = null; break; }
       for (const t of efwSay(t0)) { let m;
         if (/^(?:Partition|Break (?:it |them )?apart)/.test(t)) { if (!S.g) S.g = 1; N.part = true; }
-        if (/groups of|sets like this|^Multiply each part/.test(t) && S.g < n) { N.from = N.part && !j && S.g === 1 ? 1 : S.g; S.g = n; N.grp = true; }
-        if (/^Multiply the wholes|^Wholes:|whole strips together|Count the wholes|^Multiply each part.*add/.test(t)) { S.cntW = true; N.cntW = true; if (o.write && (m = /\d+ × \d+(?: = \d+)?/.exec(t))) S.L = ftqTok(m[0]); }
-        if (/^Multiply the fraction|together, bar after bar|pieces together|^(?!Wholes)[A-Z][a-z]+s: \d+\/\d+ ×/.test(t)) { if (!S.tog) N.tog = true; S.tog = true; if (o.write && (m = /\d+\/\d+ × \d+(?: = \d+\/\d+)?/.exec(t))) S.R = ftqTok(m[0]); }
-        if (/make 1 (?:more )?whole|^Ring each/.test(t)) { if (!S.ring) N.ring = true; S.ring = true; if (o.write && (m = /\d+\/\d+ = \d+(?: \d+\/\d+)?/.exec(t))) S.R = ftqTok(m[0]); }
-        if (/^Add the|and the pieces|Then add/.test(t)) { N.add = true; if (S.ring) S.more = true; if (o.write && (m = /: (\d+ \+ [\d \/]*\d)\.?$/.exec(t))) { S.chain = ftqTok(m[1]); S.open = false; } }
+        if (/groups of|sets like this|^Multiply each part|^Wholes first/.test(t) && S.g < n) { N.from = N.part && !j && S.g === 1 ? 1 : S.g; S.g = n; N.grp = true; }
+        if (/^Multiply the wholes|^Wholes(?: first)?:|whole strips together|Count the wholes|^Multiply each part.*add/.test(t)) { S.cntW = true; N.cntW = true; if (o.write && (m = /\d+ × \d+(?: = \d+)?/.exec(t))) S.L = ftqTok(m[0]); }
+        if (/^Multiply the fraction|^Fraction next|together, bar after bar|pieces together|^(?!Wholes)[A-Z][a-z]+s: \d+\/\d+ ×/.test(t)) { if (!S.tog) N.tog = true; S.tog = true; if (o.write && (m = /\d+\/\d+ × \d+(?: = (?:\d+ )?\d+(?:\/\d+)?)?/.exec(t))) S.R = ftqTok(m[0]); }
+        if (/make 1 (?:more )?whole|^Ring each/.test(t) || (/^Fraction next/.test(t) && C.nd2 >= C.b)) { if (!S.ring) N.ring = true; S.ring = true; if (o.write && (m = /\d+\/\d+ = \d+(?: \d+\/\d+)?/.exec(t))) S.R = ftqTok(m[0]); }
+        if (/^Add (?:the|both)|and the pieces|Then add/.test(t)) { N.add = true; if (S.ring) S.more = true; if (o.write && (m = /: (\d+ \+ [\d \/]*\d)\.?$/.exec(t))) { S.chain = ftqTok(m[1]); S.open = false; } }
         if (/^So write/.test(t)) N.end = true; } }
     return S; }
   function ftqMixPic(C, S) { const { W, a, b, n } = C, P = efwPad(), N = S.N, kit = C.kit, GX = 14, BW = Math.min(200, (644 - W * GX) / (W + 1)), x0 = 330 - ((W + 1) * BW + W * GX) / 2, X = i => x0 + i * (BW + GX), cw = BW / b, BH = efwH(n > 4 ? 26 : n > 3 ? 30 : n > 2 ? 34 : 42, BW, [b]), G = 10, y0 = 50, Y = r => y0 + r * (BH + G), N0 = a * n, nb = Math.ceil(N0 / b), full = Math.floor(N0 / b), yT = Y(n) + 12, TX = i => X(i % (W + 1)), TY = i => yT + Math.floor(i / (W + 1)) * (BH + 16), yb = TY(nb - 1) + BH, gc = g => FTQ_C[g % 2], T = {};
@@ -28675,6 +28677,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (!/^G[45]$/.test(G) || !quick && !FTW_L.test(L)) return null;
     const tagEl = el && el.querySelector ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
     let w = String(t || '');
+    // a "Finish it" problem of Advanced Practice with a mixed number: its steps and its picture are not part of the question
+    let fin = false; if (el && el.querySelector && el.matches('[data-ms="finish"]')) { const q = el.querySelector('.prompt'), c = q && q.cloneNode(true); if (c) { c.querySelectorAll('.sfrac').forEach(f => { f.textContent = ` ${f.querySelector('.fn').textContent}/${f.querySelector('.fd').textContent}`; }); if (/^\D*\d+\s+\d+\/\d+\s*×\s*\d+\D*$/.test(c.textContent)) { w = c.textContent; fin = true; } } }
     if (tag && w.startsWith(tag)) w = w.slice(tag.length);
     w = w.replace(/^[\s★]+/, '').replace(/\s+([.,!?:])(?!\d)/g, '$1').replace(/\s+/g, ' ').trim();
     if (/True|False|\bYes\b|\bNo\b|Explain|Circle|Which|\bsays?\b|missing|number line|Jump|agree|right\?|wrong|easier|different|before|Compare|greater|less|[()<>%]|\d\.\d|−/i.test(w.replace(/ \(quarters?\)/g, ''))) return null;
@@ -28715,7 +28719,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       // instructions only, with the product in the words or in the card's own picture
       const ex = [...w.matchAll(RE)].map(z => ({ a: ftwTerm(z[1]), b: ftwTerm(z[2]) }));
       if (ex.some(e => !e.a || !e.b)) return null;
-      const pics = ftwSvgExprs(el); if (pics === null) return null;
+      const pics = fin ? [] : ftwSvgExprs(el); if (pics === null) return null;
       const all = ex.concat(pics); if (!all.length) return null;
       const main = all.find(e => e.a.k === 'm' || e.b.k === 'm') || all[0];
       for (const e of all) {   // every product is the main one, or a part of a mixed number times the same number
@@ -28751,7 +28755,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     }
     if (kind === 'operator') { if (A.k !== 'f' || B.k !== 'w' || !ok(A) || A.n >= A.d || B.v % A.d || B.v > 24 || B.v < A.d) return null; }
     else if (kind === 'frac-whole') { if (!ok(F) || F.n >= F.d || n < 2 || n > 12 || F.n * n > 60 || Math.ceil(F.n * n / F.d) > 12) return null; }
-    else if (kind === 'mixed-whole') { if (!ok(F) || F.n >= F.d || F.w < 1 || F.w > 3 || n < 2 || n > 5 || F.n * n > 40) return null; M = F; }
+    else if (kind === 'mixed-whole') { if (!ok(F) || F.n >= F.d || F.w < 1 || F.w > 3 && F.w * n > 20 || F.w > 5 || n < 2 || n > 5 || F.n * n > 40) return null; M = F; }
     else {   // frac-frac, area
       const imp = f => f.k === 'm' ? { n: f.w * f.d + f.n, d: f.d } : f.k === 'f' ? { n: f.n, d: f.d } : null;
       P = imp(A); Q = imp(B); if (!P || !Q || !ok(A) || !ok(B) || A.d > 10 || B.d > 10 || A.n >= A.d || B.n >= B.d) return null;
