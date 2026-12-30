@@ -4,6 +4,28 @@
    With ?key: the header says TEACHER ANSWER KEY (no Name/Date lines), each problem gets its answer in red at the
    bottom of its box (a warm-up calculation box: under its question), and a bar (not printed) gives Print or save as PDF
    and the lesson's other keys: Student sheet, Extra Practice, Homework (the paper player's key view). */
+/* AwsajKeyMark(box, value): what a finished page has in one drawn answer box (Ana, 29 Dec: "a key looks like a finished student
+   page"), as svg to put right after the box's <rect> or <circle>. The assessment keys use it too (_kit/key_fill).
+   value: "24", "1 3/4" (written as a fraction), "tally:8", "ring" (the box is circled). */
+window.AwsajKeyMark = function (e, v) {
+  var n = function (a) { return parseFloat(e.getAttribute(a)) || 0; }, C = e.tagName === 'circle', r = n('r'), F = '#C62828', d = function (x) { return +x.toFixed(2); };
+  var w = C ? 2 * r : n('width'), h = C ? 2 * r : n('height'), x = C ? n('cx') : n('x') + w / 2, y = C ? n('cy') : n('y') + h / 2;
+  var T = e.getAttribute('transform'), G = function (s) { return '<g class="kf"' + (T ? ' transform="' + T + '"' : '') + '>' + s + '</g>'; };
+  var line = function (a, b, c, f, t) { return '<line x1="' + d(a) + '" y1="' + d(b) + '" x2="' + d(c) + '" y2="' + d(f) + '" stroke="' + F + '" stroke-width="' + d(t) + '" stroke-linecap="round"/>'; };
+  var text = function (t, a, b, s) { return '<text x="' + d(a) + '" y="' + d(b + s * .36) + '" font-size="' + d(s) + '" font-family="Andika, sans-serif" font-weight="700" fill="' + F + '" text-anchor="middle">' + t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</text>'; };
+  var wide = function (t) { return t.replace(/[^,.: ]/g, '').length * .32 + t.replace(/[,.: ]/g, '').length * .6; };
+  if (C) { w *= .88; }
+  if (v === 'ring') { var g = Math.min(w, h) * .06; return G(C ? '<circle cx="' + x + '" cy="' + y + '" r="' + d(r + g) + '" fill="none" stroke="' + F + '" stroke-width="' + d(g * 1.2) + '"/>'
+    : '<rect x="' + d(x - w / 2 - g) + '" y="' + d(y - h / 2 - g) + '" width="' + d(w + 2 * g) + '" height="' + d(h + 2 * g) + '" rx="' + d(Math.min(w, h) * .3) + '" fill="none" stroke="' + F + '" stroke-width="' + d(g * 1.2) + '"/>'); }
+  var m = /^tally:(\d+)$/.exec(v), s = '', i;
+  if (m) { var k = +m[1], u = Math.min(w * .84 / (k + Math.floor((k - 1) / 5) * .8), h * .3), H = h * .62, at = x - u * (k - 1 + Math.floor((k - 1) / 5) * .8) / 2, X0 = 0;
+    for (i = 0; i < k; i++) { if (i % 5 === 0) X0 = at; if (i % 5 === 4) s += line(X0 - u * .5, y + H * .34, X0 + u * 3.5, y - H * .34, u * .22); else s += line(at, y - H / 2, at, y + H / 2, u * .22); at += u * (i % 5 === 4 ? .8 : 1); }
+    return G(s); }
+  m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(v);
+  if (m) { var L = Math.max(m[2].length, m[3].length) * .6, z = Math.min(h * .4, w * .86 / (L + .2 + (m[1] ? m[1].length * .84 + .1 : 0))), fw = z * (L + .2), W = m[1] ? wide(m[1]) * z * 1.4 : 0, fx = x + W / 2;
+    return G((m[1] ? text(m[1], x - fw / 2, y, z * 1.4) : '') + text(m[2], fx, y - z * .56, z) + line(fx - fw / 2, y, fx + fw / 2, y, z * .08) + text(m[3], fx, y + z * .56, z)); }
+  return G(text(v, x, y, Math.min(h * .62, w * .9 / Math.max(.6, wide(v)))));
+};
 (function () {
   if (!/[?&]key\b/.test(location.search)) return;
   var el = document.getElementById('aw-key'); if (!el) return;
@@ -20,6 +42,9 @@
     '.awkey .cell > .vis, .awkey .cell > .ans{zoom:.86}.awkey .wcell > .vis{zoom:.8}' +
     '.awkey .page{contain:size}' +   // printed as one whole piece, so the boxes print the way they were fitted on the screen (an answer lay over the next problem)
     '.awk-h{color:' + RED + ';font:800 4.2mm Lexend,Andika,sans-serif;letter-spacing:.04em}' +
+    '.kd,.kan{color:#C62828;font-weight:700;-webkit-print-color-adjust:exact;print-color-adjust:exact}.box .kd{display:block;text-align:center;font-size:calc(var(--dsq,12mm)*.68);line-height:calc(var(--dsq,12mm) - 5px)}' +
+    '.box.kbx>.kan{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;line-height:1}.kfr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-style:normal;margin:0 .1em}.kfr i{font-style:normal;padding:0 .12em}.kfr i:first-child{border-bottom:.07em solid}' +
+    '.kring{outline:.9mm solid #C62828!important;outline-offset:.5mm;border-radius:2mm;color:#C62828!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}' +
     '#awk-bar{position:sticky;top:0;z-index:50;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;background:#FBF7EF;' +
     'border-bottom:1px solid #D6CDBD;font:15px Archivo,Lexend,sans-serif;color:#1A1614}' +
     '#awk-bar a,#awk-bar button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px;border:1px solid #D6CDBD;' +
@@ -69,12 +94,55 @@
     for (z = .86; z > .44; z -= .06) { k.forEach(function (e) { e.style.zoom = z; }); if (low(box, a) <= a.getBoundingClientRect().top - 4) break; }
     if (z <= .44) box.querySelectorAll('.qtxt,.qh').forEach(function (e) { e.style.zoom = .8; });
   }
+  // the answers written in the boxes, so the page looks finished (Ana, 29 Dec 2026). f, from _kit/key_fills.json: b, c boxes and drawn
+  // boxes [place, value], r choices, o drawn boxes to circle, x and w words of the picture to take out or add to, d clock hands, points and shapes to draw, u some box stays empty.
+  // Returns true when the finished page says all of the answer: then it needs no red answer line.
+  var CH = '.choices .ch, .pick, .lch .lc, .frame span[style*="border:1px solid #8a939d"], .frame span[style*="border:1px solid #7a8794"]';
+  function words(t) { return (t.toLowerCase().replace(/[−–]/g, '-').replace(/’/g, "'").match(/\d[\d,]*\d(?:\.\d+)?|\d(?:\.\d+)?|[a-z]+|[<>=+×÷-]/g) || []).filter(function (w) { return !/^(and|the|is|or|a|an|so|answer|by|in|of|to)$/.test(w); }); }
+  function put(b, v) {
+    var dc = b.querySelectorAll('.dc'), ds = v.replace(/\D/g, ''), i;
+    if (dc.length && (dc.length === ds.length || (dc.length > ds.length && /^\d+\.\d+$/.test(v))) && /^[\d.,:]+$/.test(v)) {      // 0.8 in the strip of 0.82: the last box stays empty
+      for (i = 0; i < ds.length; i++) dc[i].innerHTML = '<span class="kd">' + ds[i] + '</span>';
+      var p = b.querySelectorAll('.dpt'), k = v.split('.')[0].replace(/\D/g, '').length; if (v.indexOf('.') > 0 && p[k - 1]) p[k - 1].classList.add('on');
+    } else { var s = document.createElement('span'), m = /^(\d+ )?(\d+)\/(\d+)$/.exec(v), H = b.clientHeight, w = b.clientWidth; s.className = 'kan';
+      if (m) s.innerHTML = (m[1] ? m[1].trim() : '') + '<i class="kfr"><i>' + m[2] + '</i><i>' + m[3] + '</i></i>'; else s.textContent = v;
+      b.classList.add('kbx'); if (getComputedStyle(b).position === 'static') b.style.position = 'relative'; b.appendChild(s);
+      var z = Math.min(m ? H * .42 : H * .66, 40); s.style.fontSize = z + 'px';
+      var k = Math.min(1, w * .92 / Math.max(1, s.offsetWidth), H * .98 / Math.max(1, s.offsetHeight)); if (k < 1) s.style.fontSize = (z * k).toFixed(1) + 'px';
+      if (z * k < 8.5) { s.remove(); b.classList.remove('kbx'); return false; } }      // too long for the box: the red answer line says it
+    return true;
+  }
+  function unit(c, v) { var m = /^([\d.,\/ ]*\d) ([a-z][a-z ]+)$/i.exec(v); return m && c.textContent.indexOf(m[2]) >= 0 ? m[1] : v; }      // the page prints the unit itself
+  function fill(c, f, a) {
+    var bx = [].filter.call(c.querySelectorAll('.box'), function (b) { return !b.parentNode.closest('.box'); }), sh = c.querySelectorAll('svg rect, svg circle'), ch = c.querySelectorAll(CH), tx = [].slice.call(c.querySelectorAll('svg text'));
+    var n = [bx.length, sh.length, ch.length, tx.length], said = [], any = 0, left = !!f.u, V = {};
+    if (f.n && f.n.join() !== n.join()) { f = {}; left = true; }      // the page changed since: only its own boxes
+    (f.b || []).forEach(function (x) { V[x[0]] = x[1]; });
+    var S = [].slice.call(sh);
+    bx.forEach(function (b, i) { if (b.textContent.replace(/[,.:\s]/g, '')) return; var v = V[i] || b.getAttribute('data-an'); if (!v) { left = true; return; } v = unit(c, String(v)); if (!put(b, v)) { left = true; return; } said.push(v); any = 1; });
+    (f.c || []).forEach(function (x) { S[x[0]].insertAdjacentHTML('afterend', window.AwsajKeyMark(S[x[0]], x[1])); said.push(x[1]); any = 1; });
+    (f.o || []).forEach(function (i) { S[i].insertAdjacentHTML('afterend', window.AwsajKeyMark(S[i], 'ring')); });
+    var vs = [].filter.call(c.querySelectorAll('svg'), function (s) { return !s.parentNode.closest('svg'); });
+    (f.d || []).forEach(function (x) { if (x[0] < 0) vs[-1 - x[0]].insertAdjacentHTML('beforeend', x[1]); else tx[x[0]].insertAdjacentHTML('beforebegin', x[1]); });
+    (f.x || []).forEach(function (i) { tx[i].remove(); });
+    (f.w || []).forEach(function (x) { var t = tx[x[0]]; if (x[2]) t.textContent = ''; else said.push(t.textContent); t.insertAdjacentHTML('beforeend', '<tspan fill="#C62828" font-weight="700"></tspan>'); t.lastChild.textContent = (x[2] ? '' : ' ') + x[1]; said.push(x[1]); });
+    (f.r || []).forEach(function (i) { ch[i].classList.add('kring'); said.push(ch[i].textContent + ' ' + [].map.call(ch[i].querySelectorAll('.sfrac'), function (s) { return s.textContent; }).join(' ')); any = 1; });
+    if (!any || left) return false;
+    var W = {}; words(said.join(' ')).forEach(function (w) { W[w] = 1; });
+    var miss = words(a).filter(function (w) { return !W[w]; }); if (!miss.length) return true;
+    // "8 eyes" where the page prints "There are [8] eyes": the words are already there
+    var k = c.cloneNode(true); [].forEach.call(k.querySelectorAll('svg,style,.awk,.kan,.kd,' + CH), function (e) { e.remove(); });
+    var t = k.textContent, P = {}; if ((ch.length && !(f.r || []).length) || /\b(draw|color|shade|explain|why|who|right|mistake|wrong)\b/i.test(t)) return false;
+    words(t).forEach(function (w) { P[w] = 1; });
+    return miss.every(function (w) { return /^[a-z]+$/.test(w) && P[w]; });
+  }
   function go() {
     document.body.classList.add('awkey');
     document.querySelectorAll('.phead .hdr').forEach(function (h) {
       var pn = h.querySelector('.pn'); h.innerHTML = '<div class="awk-h">TEACHER ANSWER KEY</div>'; if (pn) h.appendChild(pn); });
     Object.keys(D.q || {}).forEach(function (q) {
       var a = D.q[q]; document.querySelectorAll('[data-q="' + q + '"]').forEach(function (c) {
+        var done = fill(c, (D.f || {})[q] || {}, a); if (done) return;
         var d = document.createElement('div'); d.className = 'awk' + (a.length > 90 ? ' l' : a.length > 40 ? ' m' : '');
         d.textContent = a; (c.querySelector('.cband + .cgrid') || c.querySelector(':scope > .mleft') || c).appendChild(d); }); });
     // measure only when the sheet's shared style and its fonts are in

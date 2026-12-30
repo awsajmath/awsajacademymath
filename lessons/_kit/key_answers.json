@@ -342,5 +342,21 @@
  "k-subtract-ones-using-number-bonds/extra/youdo-6": {
   "a": "8 − 5 = 3 · 18 − 5 = 13. The ones are the same in both facts.",
   "p": "writeafactuseittofindateenfact−1−1"
+ },
+ "g2-add-money-us-dollars-cents/extra/youdo-8": {
+  "a": "QR 3 and 50 dh + QR 2 and 30 dh = QR 5 and 80 dh · QR 4 and 20 dh + QR 1 and 60 dh = QR 5 and 80 dh. Check: add the dirhams. Then add the riyals.",
+  "p": "2toyscostqr5and80dhinallwhatcouldeachpricebefind2waysqranddh+qranddhqr5and80dhqranddh+qranddhqr5and80dh"
+ },
+ "g2-unit-fractions-of-a-set-of-objects/extra/youdo-7": {
+  "a": "1/3 of 12 = 4, 1/4 of 12 = 3 · 1/3 of 24 = 8, 1/4 of 24 = 6. 8 does not share by 3. 15 does not share by 4.",
+  "p": "useacard2timesbothanswersmustbewholenumbersfind2ways13of14of13of14of"
+ },
+ "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/extra/youdo-7": {
+  "a": "200 mL + 300 mL + 500 mL = 1,000 mL. Example: 100, 400 and 500. Each pitcher has some water.",
+  "p": "pour1000mlofwaterinto3pitcherseachpitcherhasadifferentamountcolorthepitchersml+ml+ml1000ml"
+ },
+ "g5-convert-customary-units-of-weight-and-capacity/extra/youdo-8": {
+  "a": "4 pints = 8 cups, 2 quarts = 4 pints · 2 quarts = 8 cups, 2 pounds = 32 ounces. 1 gallon has no equal card. It is 4 quarts.",
+  "p": "pick2cardsthatareequalfindall4ways"
  }
 }
