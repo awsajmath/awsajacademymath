@@ -177,7 +177,7 @@ module.exports = {
       else if (op === '×') r = [x[0] * y[0], x[1] * y[1]];
       else r = [x[0] * y[1], x[1] * y[0]];
       const truth = r[0] * z[1] === z[0] * r[1];
-      const k = / /.test(m[1]) ? 4 : op === '÷' ? 5 : op === '×' ? 1 : x[1] === y[1] ? 0 : op === '+' ? 2 : 3;
+      const k = / /.test(m[1]) ? 4 : op === '÷' ? 5 : op === '×' ? 1 : x[1] === y[1] ? (op === '+' ? 0 : 6) : op === '+' ? 2 : 3;
       return verdict(truth, [k], p, H, 'check_fraction');
     }
   },

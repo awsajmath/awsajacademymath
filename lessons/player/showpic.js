@@ -93,7 +93,10 @@
     if (!S.width || !off()) return;
     const own = parseFloat(getComputedStyle(s).fontSize), k = (s.offsetWidth || 1) / (s.getBoundingClientRect().width || 1);
     s.style.whiteSpace = 'normal'; s.style.textAlign = 'left';
-    for (const f of [1, .85, .72, .62, .54, .46, .4]) { s.style.fontSize = own * f + 'px'; for (const w of [.85, .75, .65, .55, .45]) { s.style.maxWidth = S.width * w * k + 'px'; if (!off()) return; } }
+    const fit = () => { for (const f of [1, .85, .72, .62, .54, .46, .4]) { s.style.fontSize = own * f + 'px'; for (const w of [.85, .75, .65, .55, .45, .35]) { s.style.maxWidth = S.width * w * k + 'px'; if (!off()) return true; } } return false; };
+    if (fit()) return;
+    // the empty line itself runs past the edge: a shorter line first
+    const L = s.parentElement, room = S.right - pad - L.getBoundingClientRect().left; if (room > S.width * .2) { L.style.maxWidth = room * k + 'px'; fit(); }
   }
 
   // the "?" of the question's pictures ("? cm", "b = ?"): Show answer writes the number there in red.
