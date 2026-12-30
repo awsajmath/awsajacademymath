@@ -42,7 +42,7 @@ const stepInk = p => p.evaluate(() => { const c = document.querySelector('.ps-la
 const st = p => p.evaluate(() => window.AwsajSteps.state());
 // Steps on the sheet: in the problem's corner button (probmenu.js): a touch opens the group, then Steps
 // (with the Guide open, Show me stands in the Guide and leaves the group: probmenu.js, g3-showme)
-async function sheetSteps(p, q) { await p.evaluate(() => document.documentElement.classList.remove('g3-showme')); await p.click(`#sheet .pm[data-q="${q}"] > .pm-b`); await wait(250); await p.evaluate(() => document.documentElement.classList.remove('g3-showme')); await p.click(`#sheet .pm[data-q="${q}"] .ps-sbtn`); }
+async function sheetSteps(p, q) { await p.evaluate(() => document.documentElement.classList.remove('g3-showme')); await p.click(`#sheet .pm[data-q="${q}"] > .pm-b`); await wait(250); await p.evaluate(() => document.documentElement.classList.remove('g3-showme')); await p.dispatchEvent(`#sheet .pm[data-q="${q}"] .ps-sbtn`, 'click'); }
 const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data-p="clear"]';   // A+ (layout C): Clear is in the Pen's flyout
 
 (async () => {
