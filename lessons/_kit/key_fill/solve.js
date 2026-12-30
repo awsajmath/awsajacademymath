@@ -15,9 +15,10 @@ const srv = http.createServer((q, r) => { const p = path.join(ROOT, decodeURICom
       await p.goto(`http://127.0.0.1:${port}/${f}`, { waitUntil: 'load' });
       await p.evaluate(() => { window.LESSON = {}; window.AwsajPlayer = { nav: { mode: () => 'sheet', cur: () => 0, toast() { } }, hist: { push() { } }, answer: { sync() { } }, tool: () => 'point', setTool() { } }; });
       await p.evaluate(x => { window.KEY_FIXES = x; }, FIX); for (const s of SRC) await p.evaluate(s);
-      R[f] = await p.evaluate(D => window.keyFill().map(r => { const c = document.querySelector(`[data-q="${r.q}"]`); if (!r.ans || !c || c.querySelector('[data-kf]')) return r;
-        let f = D[r.sig]; const w = typeof f === 'string' && /(^|;)\s*w /.test(f); if (w && (r.c.length || (r.m || []).length)) f = f.split(';').filter(p => !/^\s*w /.test(p)).join(';'); else if (w) r.open = [];      // the boxes in the picture: once
-        const d = keyDraw(c, r.pt, r.ans, f).d; if (d.length) r.d = d; return r; }), DRAW);
+      R[f] = await p.evaluate(([D, f0]) => window.keyFill().map(r => { const c = document.querySelector(`[data-q="${r.q}"]`); if (!r.ans || !c || c.querySelector('[data-kf]')) return r;
+        let f = D[f0 + '#' + r.q] || D[r.sig]; const w = typeof f === 'string' && /(^|;)\s*w /.test(f); if (w && (r.c.length || (r.m || []).length)) f = f.split(';').filter(p => !/^\s*w /.test(p)).join(';'); else if (w) r.open = [];      // the boxes in the picture: once
+        const { d, bad } = keyDraw(c, r.pt, r.ans, f); if (d.length) r.d = d; if (bad && bad.length) r.dbad = bad.join(' '); return r; }), [DRAW, f.replace(/^lessons\/|\.html$/g, '')]);
+      for (const r of R[f]) if (r.dbad) { console.error(f, r.q, r.sig, 'the drawing does not fit the picture:', r.dbad); delete r.dbad; }      // the picture changed since draws.json was written: look at it, write it again
     } catch (e) { bad++; console.error(f, String(e).slice(0, 300)); }
   }));
   fs.writeFileSync(out, JSON.stringify(R)); await b.close(); srv.close(); process.exit(bad ? 1 : 0);
