@@ -106,7 +106,7 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
       (!Array.isArray(cfg.split) || JSON.stringify((s.across === 'a' ? s.xs : s.ys)) === JSON.stringify(cfg.split[0]));
   }
   if (k === 'barbuilder') {
-    if ('st' in s && !('story' in s)) return !!document.querySelector(`.panel.wyp[data-tk="${k}"] svg`);      // the drawing round of Try it: its parts come from the same plan, checked by lessons/_kit/tool_check.js
+    if (!('start' in s) || !s.bars) return !!document.querySelector(`.panel.wyp[data-tk="${k}"] svg`);      // the drawing round of Try it: its parts come from the same plan, checked by lessons/_kit/tool_check.js
     const tx = document.createElement('textarea'); tx.innerHTML = String(cfg.story || '').replace(/<[^>]*>/g, ' ');
     return s.story === tx.value.replace(/\s+/g, ' ').trim() && !!s.T === !!cfg.target && (!s.T || s.T.bars.length >= 1) &&
       (s.start === 'blank' ? s.bars.length === 0 : s.bars.length === s.T.bars.length && s.bars.every(b => b.segs.every(sg => sg.v === '')));
@@ -116,8 +116,9 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
 // nothing clipped: every text and box of the picture inside its viewBox; no fraction written with a slash anywhere students see
 const picCheck = (pg, k) => pg.evaluate(k => {
   const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`), svg = p.querySelector('.wy-svg svg'), vb = svg.viewBox.baseVal, bad = [];
-  svg.querySelectorAll('text, rect, circle, line, path, polygon').forEach(e => { if (e.closest('defs')) return; const g = e.getBBox(); if (g.width + g.height === 0 || getComputedStyle(e).fill === 'none' && getComputedStyle(e).stroke === 'none') return; let b = { x: g.x - vb.x, y: g.y - vb.y, width: g.width, height: g.height }; if (e.tagName === 'text') b = { x: b.x, y: b.y + b.height * .15, width: b.width, height: b.height * .7 };      // (from the picture's own corner; the empty room over and under a word doesn't count)
-    if (b.x < -2 || b.y < -2 || b.x + b.width > vb.width + 2 || b.y + b.height > vb.height + 2) bad.push(e.tagName + ':' + (e.textContent || e.getAttribute('class') || '').slice(0, 20) + ` ${Math.round(b.x)},${Math.round(b.y)},${Math.round(b.width)}x${Math.round(b.height)} in ${vb.width}x${vb.height}`); });
+  svg.querySelectorAll('text, rect, circle, line, path, polygon').forEach(e => { if (e.closest('defs')) return; const g = e.getBBox(); if (g.width + g.height === 0 || getComputedStyle(e).fill === 'none' && getComputedStyle(e).stroke === 'none') return;
+    const q = e.getBoundingClientRect(), v = svg.getBoundingClientRect(), c = e.tagName === 'text' ? q.height * .15 : 0;      // on the screen, so a part that was moved counts where it is; the empty room over and under a word doesn't count
+    if (q.left < v.left - 2 || q.right > v.right + 2 || q.top + c < v.top - 2 || q.bottom - c > v.bottom + 2) bad.push(e.tagName + ':' + (e.textContent || e.getAttribute('class') || '').slice(0, 20) + ` ${Math.round(q.left - v.left)},${Math.round(q.top - v.top)},${Math.round(q.width)}x${Math.round(q.height)} in ${Math.round(v.width)}x${Math.round(v.height)}`); });
   const host = p.querySelector('.wy-host').getBoundingClientRect(), sr = svg.getBoundingClientRect();
   const fits = sr.width > 100 && sr.left >= host.left - 1 && sr.right <= host.right + 1 && sr.top >= host.top - 1 && sr.bottom <= host.bottom + 1;
   const texts = [...svg.querySelectorAll('text')].map(e => e.textContent).concat([p.querySelector('.wy-vals').innerText, p.querySelector('.wy-note').innerText, (document.querySelector('.wy-pop') || {}).innerText || '']);
