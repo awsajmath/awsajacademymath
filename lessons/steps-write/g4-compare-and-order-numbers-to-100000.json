@@ -536,7 +536,7 @@
    "The ten thousands digit must be 5.",
    "The thousands digit must be less than 6: use 2.",
    "Put 0, 6 and 8 in the other places.",
-   "So 52,068 works. Now find another way."
+   "So 52,068 works. There are other ways too."
   ],
   "why": "We compare from the left, one place at a time.",
   "say": [

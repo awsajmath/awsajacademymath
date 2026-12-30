@@ -178,7 +178,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 70,000 + 4,000 + 100 + 80 + 2 · 2: 300,000 + 50,000 + 1,000 + 600 + 40 · 3: 1,400 · 4: 5,240 = 5,000 + 200 + 40 · 5,240 = 4,000 + 1,200 + 40 · 5,240 = 5,000 + 100 + 140. There are many ways. Check: the 3 parts add to 5,240.",
-    "mistake": "Writes 2 and 1 for problem 3: writes the digits, not their values."
+    "mistake": "Writes 1,000 for problem 3: does not count the 400 too."
    }
   },
   {

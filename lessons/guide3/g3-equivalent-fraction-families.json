@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we shade the bottom bar.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3/6",
     "mistake": "Shades 1 small part."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we use the fraction wall.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1/2 = 2/4 = 4/8",
     "mistake": "Writes 1 4 and 1 8 (copying the numerator)."

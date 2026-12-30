@@ -457,7 +457,7 @@
    "Draw a long side at the bottom.",
    "Draw a shorter side above it.",
    "Join the ends with a ruler.",
-   "So the shape has 4 sides, and it is not a rectangle. Now find another way."
+   "So the shape has 4 sides, and it is not a rectangle. There are other ways too."
   ],
   "why": "Any closed shape with 4 straight sides has 4 vertices.",
   "say": [

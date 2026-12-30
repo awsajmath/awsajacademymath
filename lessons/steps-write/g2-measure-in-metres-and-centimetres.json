@@ -210,7 +210,7 @@
    "Pick a start: 2 cm.",
    "Count on 9 cm: 2 + 9 = 11.",
    "11 is on the ruler.",
-   "So the straw goes from 2 cm to 11 cm. Now find another way."
+   "So the straw goes from 2 cm to 11 cm. There are other ways too."
   ],
   "why": "The length is the end minus the start.",
   "say": [

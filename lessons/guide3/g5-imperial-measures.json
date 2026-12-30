@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How many pints are in the tank?",
+   "ask": "How many pints are in 26 gallons?",
    "look_for": {
     "right": "1: 12 · 2: 16 · 3: 24 · 4: 6 · 5: 240 · 6: > (26 gallons = 208 pints) · 7: 3 pounds 4 ounces = 52 ounces · 3 pounds 7 ounces = 55 ounces · 3 pounds 10 ounces = 58 ounces. All of them have 3 pounds and 3 to 11 ounces.",
-    "mistake": "Changing all 16 gallons to pints."
+    "mistake": "6: Writes 26 gallons < 200 pints: compares the numbers, not the units."
    }
   },
   {

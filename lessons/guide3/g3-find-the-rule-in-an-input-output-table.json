@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "We find an add rule.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "add 2. 6",
     "mistake": "Writes add 1 (reads the Out row)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "We use the rule add 5.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "11, 13",
     "mistake": "Writes 11, 13 in the wrong cells."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "We find a subtract rule.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "subtract 2. 5",
     "mistake": "Writes add 2."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "We find a multiply rule.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "multiply by 5. 25",
     "mistake": "Writes 25 from counting on 5 in the Out row: right answer, wrong reason."

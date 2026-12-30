@@ -315,7 +315,7 @@
    "Pick a move: 3 right and 4 up.",
    "Go back 3 left: 8 − 3 = 5.",
    "Go back 4 down: 6 − 4 = 2.",
-   "So it started at (5, 2). Now find another way."
+   "So it started at (5, 2). There are other ways too."
   ],
   "why": "Right changes x. Up changes y.",
   "say": [
@@ -577,7 +577,7 @@
    "A is at (1, 1).",
    "Go 4 right: 1 + 4 = 5.",
    "Go 2 up: 1 + 2 = 3.",
-   "So A is at (5, 3). Now find another way."
+   "So A is at (5, 3). There are other ways too."
   ],
   "why": "Every vertex moves the same distance the same way.",
   "say": [

@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many dates are there in all?",
+   "ask": "How many rings are there in problem 1?",
    "look_for": {
     "right": "1: 2 equal groups of 5 · 2: 5 equal groups of 2 · 3: There are 4 equal groups of 3 · There are 2 equal groups of 6. 3 groups of 4 and 6 groups of 2 also work.",
-    "mistake": "Circles only A: stops after finding one picture of 4 groups of 3."
+    "mistake": "1: Writes 5 equal groups of 2, swapping."
    }
   },
   {

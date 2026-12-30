@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "Which digit changes when we add 2,000 to 5,378?",
+   "ask": "What is 5,378 + 700?",
    "look_for": {
     "right": "1: 3,428 · 2: 7,378 · 5,078 · 6,078 · 5,288 · 3: 3,625 + 400 = 4,025 · 3,625 + 500 = 4,125 · 3,625 + 700 = 4,325. 400, 500, 600, 700, 800 and 900 work.",
-    "mistake": "Writes 4,212 for 3,812 + 1,400: does not exchange 12 hundreds."
+    "mistake": "2: Writes 5,078 for 5,378 + 700: loses the new thousand."
    }
   },
   {
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we add 100 and find when the thousands change.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3,928 (4,028), 5,905 (6,005) and 972 (1,072)",
     "mistake": "Misses 972."

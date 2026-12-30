@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we complete two part-whole models.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1/2 and 1",
     "mistake": "Writes 3 and 1 half again."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we find the missing whole or fraction.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "7 and 2/9",
     "mistake": "Writes 2 for the second."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we take 3 wholes from 5 and 7 ninths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 7/9",
     "mistake": "Writes 7 ninths or 2."

@@ -486,7 +486,7 @@
    "Count in 5s to the 4: 5, 10, 15, 20.",
    "The minutes are 20.",
    "Pick any hour: 3.",
-   "So it could be 3:20. Now find another way."
+   "So it could be 3:20. There are other ways too."
   ],
   "why": "Each number on the clock is 5 more minutes.",
   "say": [

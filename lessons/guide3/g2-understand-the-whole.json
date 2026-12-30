@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "How many thirds have no olives?",
+   "ask": "How many more thirds do you shade in problem 2?",
    "look_for": {
     "right": "1: 2 halves = 1 whole · 2: Shade 2 more. 1 third and 2 thirds make 1 whole. · 3: 1 and 1 (1 fourth; 1 half) · 4: Olives: 1 fourth no olives: 3 fourths · olives: 2 fourths no olives: 2 fourths · olives: 3 fourths no olives: 1 fourth. If all 4 fourths have olives, 0 have no olives.",
-    "mistake": "Writes 3 thirds for 4: counts the olive third too."
+    "mistake": "2: Shades 3 more: thinks 3 more thirds fill the whole."
    }
   },
   {

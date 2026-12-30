@@ -147,6 +147,7 @@
   "answer": "326,158"
  },
  "wedo-1": {
+   "boxes": ["308,105"],
   "asks": {"n": 3, "1": "Which place is empty? What do we write there?"},
   "goal": "We decide: is the number 38,105?",
   "steps": [
@@ -541,7 +542,7 @@
    "70,000 is in the ten thousands column. Put 7 there.",
    "300 is in the hundreds column. Put 3 there.",
    "Put 2, 0, 1 and 8 in the empty columns.",
-   "So 270,318 is one number. Now find another way."
+   "So 270,318 is one number. There are other ways too."
   ],
   "why": "The place of a digit gives its value.",
   "say": [
@@ -559,7 +560,7 @@
    "Pick 3 digits that are not 0: 5, 3 and 9.",
    "Put 5 in the hundred thousands, 3 in the thousands, 9 in the hundreds.",
    "Put 0 in the 3 empty columns.",
-   "So 503,900 = 500,000 + 3,000 + 900. Now find another way."
+   "So 503,900 = 500,000 + 3,000 + 900. There are other ways too."
   ],
   "why": "0 in a column is worth 0, so it adds nothing.",
   "say": [

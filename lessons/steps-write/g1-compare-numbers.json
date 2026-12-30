@@ -576,6 +576,7 @@
   "ask": "Find 62 and 57 on the number line. Compare them. // 62 is {less than|*greater than|equal to} 57."
  },
  "youdo-14": {
+   "boxes": ["6, 7, 8, 9"],
   "asks": {"n": 4, "1": "Is 62 greater or less than 58?"},
   "goal": "We find: all the answers that work.",
   "steps": [

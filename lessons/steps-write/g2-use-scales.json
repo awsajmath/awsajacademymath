@@ -231,7 +231,7 @@
    "There are 4 equal intervals.",
    "Pick 200 for the end: 200 ÷ 4 = 50.",
    "The arrow is at the 3rd mark: 50, 100, 150.",
-   "So the arrow points to 150. Now find another way."
+   "So the arrow points to 150. There are other ways too."
   ],
   "why": "The same place has a new value when the end changes.",
   "say": [
@@ -514,7 +514,7 @@
    "Pick 4 equal intervals.",
    "Draw 3 marks between 0 and 200.",
    "200 ÷ 4 = 50.",
-   "So each interval is worth 50. Now find another way."
+   "So each interval is worth 50. There are other ways too."
   ],
   "why": "The intervals together make 200.",
   "say": [

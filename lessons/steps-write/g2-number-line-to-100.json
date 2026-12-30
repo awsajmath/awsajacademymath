@@ -319,7 +319,7 @@
    "67, 68 or 69."
   ],
   "answer": "66, 67, 68 and 69. 65 is exactly halfway.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]], "write": [[{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["t", 406.7, 57.3, "65", "k", 30]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["t", 382.6, 59, "65", "k", 30], ["arrow", 411, 66.1, 490.9, 66.1, "o"]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["line", 435.1, 75, 435.1, 110.5, "o"], ["t", 387.9, 57.3, "65", "k", 30], ["t", 457.2, 57.3, "70", "k", 30]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 411.52, 92, 428.68, 92, "r"], ["path", "M411.52 80V60H428.68V80", "r"], ["t", 420.1, 36, "66, 67, 68, 69", "r", 28]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be at ?."]}]]], "write": [[{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["t", 406.7, 57.3, "65", "k", 30]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["t", 382.6, 59, "65", "k", 30], ["arrow", 411, 66.1, 490.9, 66.1, "o"]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 406.7, 75, 406.7, 110.5, "o"], ["line", 435.1, 75, 435.1, 110.5, "o"], ["t", 387.9, 57.3, "65", "k", 30], ["t", 457.2, 57.3, "70", "k", 30]]}, {"k": "eq", "rows": ["The arrow could be at ?."]}], [{"k": "own", "marks": [["line", 411.52, 92, 428.68, 92, "r"], ["path", "M411.52 80V60H428.68V80", "r"], ["t", 420.1, 36, "66, 67, 68, 69", "r", 28]]}, {"k": "eq", "rows": ["The arrow could be at 66, 67, 68 or 69."]}]]}
  },
  "youdo-7": {
   "asks": {"n": 4, "2": "Which two tens is 79 between? Which one is closer?"},
@@ -500,7 +500,7 @@
    "Count the intervals: 5.",
    "Pick 50 for the end.",
    "50 ÷ 5 = 10.",
-   "So each interval is worth 10. Now find another way."
+   "So each interval is worth 10. There are other ways too."
   ],
   "why": "All the intervals are worth the same.",
   "say": [

@@ -75,11 +75,11 @@
   },
   {
    "n": 9,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "I write both decimals in hundredths.",
+   "ask": "How many hundredths is 0.3?",
    "look_for": {
     "right": "False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths.",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says True: compares 25 and 3, not hundredths."
    }
   },
   {
@@ -129,29 +129,29 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Try 3 even numbers and look at the last digit.",
+   "ask": "Can an even number end in 5?",
    "look_for": {
     "right": "always",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles sometimes: tries only 2-digit numbers."
    }
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Write both fractions in twelfths.",
+   "ask": "How many twelfths is 3/4?",
    "look_for": {
     "right": "True. 3/4 = 9/12 and 2/3 = 8/12 .",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Says False: thinks thirds are bigger, so 2/3 is greater."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Try 3 pairs of even numbers.",
+   "ask": "What factor is in every even number?",
    "look_for": {
     "right": "always (each even number has a factor 2, so 2 × 2 = 4 is a factor)",
-    "mistake": "Guesses without looking at the picture."
+    "mistake": "Circles sometimes: tries 2 × 5, but 5 is odd."
    }
   },
   {

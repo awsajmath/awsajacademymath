@@ -252,7 +252,7 @@
    "Pick a temperature below 0: −2 °C.",
    "Count 2 degrees up to 0.",
    "Count 4 more. That is 6 degrees.",
-   "So −2 °C and 4 °C are 6 degrees apart. Now find another way."
+   "So −2 °C and 4 °C are 6 degrees apart. There are other ways too."
   ],
   "why": "We count across 0 on the number line.",
   "say": [
@@ -492,7 +492,7 @@
    "Pick 2 temperatures below 0: −2 and −7.",
    "−7 is farther below 0, so it is colder.",
    "Pick 1 above 0: 3.",
-   "So the order is −7 °C, −2 °C, 3 °C. Now find another way."
+   "So the order is −7 °C, −2 °C, 3 °C. There are other ways too."
   ],
   "why": "Negative numbers get smaller as we go away from 0.",
   "say": [

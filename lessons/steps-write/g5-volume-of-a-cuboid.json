@@ -406,7 +406,7 @@
    "The first box is 10 × 6 × 5 = 300 cm³.",
    "600 is 2 times 300.",
    "Make 1 length 2 times as long: 10 becomes 20.",
-   "So 20 × 6 × 5 = 600 cm³. Now find another way."
+   "So 20 × 6 × 5 = 600 cm³. There are other ways too."
   ],
   "why": "2 times 1 length gives 2 times the volume.",
   "say": [
@@ -451,7 +451,7 @@
   }
  },
  "youdo-8": {
-  "goal": "We find: all the answers that work.",
+  "boxes": ["4", "5", "6"], "goal": "We find: all the answers that work.",
   "steps": [
    "1 layer is 4 × 3 = 12 m³.",
    "3 layers: 36. This is too small.",

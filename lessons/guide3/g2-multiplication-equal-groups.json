@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your You Do answers.",
-   "ask": "How many are on 5 plates of 0?",
+   "ask": "How many groups are in problem 2, and how many in each?",
    "look_for": {
     "right": "1: 4 equal groups of 3 · 2: 4 equal groups of 5 · 3: 2 coins in each group · 4: 3 equal groups of 4 · 2 equal groups of 6. 4 groups of 3 and 6 groups of 2 also work.",
-    "mistake": "Circling 5: the number of groups."
+    "mistake": "2: Writes 20 in the first box: gives the total, not the groups."
    }
   },
   {

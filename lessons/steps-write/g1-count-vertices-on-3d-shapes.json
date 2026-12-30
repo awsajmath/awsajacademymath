@@ -688,7 +688,7 @@
   "steps": [
    "A cube has 8 vertices.",
    "A rectangular prism has 8 vertices too.",
-   "So a cube and a rectangular prism have the same number. Now find another way."
+   "So a cube and a rectangular prism have the same number. There are other ways too."
   ],
   "why": "Different shapes can have the same number of vertices.",
   "say": [

@@ -294,7 +294,7 @@
    "Start at the end: 3.",
    "Double 3 = 6.",
    "Double 6 = 12.",
-   "So half of 12 is 6, and half of 6 is 3. Now find another way."
+   "So half of 12 is 6, and half of 6 is 3. There are other ways too."
   ],
   "why": "Doubling undoes halving.",
   "say": [

@@ -495,6 +495,7 @@
   "answer": "nine million, eighty thousand, eight hundred"
  },
  "youdo-8": {
+   "boxes": ["1,070,012"],
   "asks": {"n": 4, "1": "Look at 1,700,012. How much is Ali's 7 worth?"},
   "goal": "We decide: is one million, seventy thousand, twelve written 1,700,012?",
   "steps": [
@@ -608,7 +609,7 @@
    "Use 2 words for the millions: three million.",
    "Use 2 more words: two hundred.",
    "Write 3 in the millions and 2 in the hundreds. Put 0 in all the other columns.",
-   "So three million, two hundred is 3,000,200. Now find another way."
+   "So three million, two hundred is 3,000,200. There are other ways too."
   ],
   "why": "We do not say the columns that have 0.",
   "say": [
@@ -626,7 +627,7 @@
    "Half a million is 500,000.",
    "Choose 600 thousands. It is more than 500 thousands.",
    "Twelve needs 3 digits after the comma: 012.",
-   "So six hundred thousand, twelve is 600,012. Now find another way."
+   "So six hundred thousand, twelve is 600,012. There are other ways too."
   ],
   "why": "The ones part has 3 places, so we need a 0.",
   "say": [

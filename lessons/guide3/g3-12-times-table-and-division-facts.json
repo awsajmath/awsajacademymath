@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How many 12s are in 36?",
+   "ask": "How many boxes for 36 eggs?",
    "look_for": {
     "right": "1: 60 · 2: 3 boxes · 3: Sara: 12 eggs Omar: 60 eggs · Sara: 24 eggs Omar: 48 eggs · Sara: 36 eggs Omar: 36 eggs. Also 48 and 24, or 60 and 12.",
-    "mistake": "Writes 130 + 2 for 13 × 12: forgets 13 × 2."
+    "mistake": "2: Writes 12: gives the eggs in a box."
    }
   },
   {

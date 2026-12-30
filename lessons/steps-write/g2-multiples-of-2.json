@@ -587,7 +587,7 @@
    "Pick an odd number: 3.",
    "Count on from 3 to 20. That is 17.",
    "17 is odd too.",
-   "So 3 + 17 = 20. Now find another way."
+   "So 3 + 17 = 20. There are other ways too."
   ],
   "why": "2 odd numbers always make a multiple of 2.",
   "say": [

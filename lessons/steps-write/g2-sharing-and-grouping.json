@@ -266,7 +266,7 @@
    "Put 3 dates in each of the 4 bags.",
    "Count all: 3, 6, 9, 12.",
    "12 dates are shared and none are left.",
-   "So 12 ÷ 4 = 3. Now find another way."
+   "So 12 ÷ 4 = 3. There are other ways too."
   ],
   "why": "Equal sharing gives every bag the same number.",
   "say": [

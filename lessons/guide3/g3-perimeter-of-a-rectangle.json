@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem the rectangle is a garden.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "42 m",
     "mistake": "Writes 21 m."
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How did you find the width?",
+   "ask": "What is 6 + 2 + 6 + 2?",
    "look_for": {
     "right": "1: 16 cm · 2: 42 m · 3: 6 cm by 2 cm · 5 cm by 3 cm. Also 7 by 1 and 4 by 4.",
-    "mistake": "Writes 8 cm for the width: forgets to halve 8."
+    "mistake": "1: Writes 8 cm: adds only 2 of the 4 sides."
    }
   },
   {

@@ -288,6 +288,7 @@
   "keep": [0, {"k": "line", "lo": 0, "hi": 24, "step": 3, "lab": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"], [21, 24, "+3"]]}, [{"k": "arr", "r": 3, "c": 8, "as": "sq", "top": "8 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 8 = 24", "Side = 8 cm"], "size": 32}]]
  },
  "youdo-7": {
+   "boxes": ["6", "7", "8"],
   "goal": "We find: all the answers that work.",
   "steps": [
    "Area = 4 × length.",

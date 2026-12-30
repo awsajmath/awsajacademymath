@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we count in 6s.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "18, 24, 36",
     "mistake": "Writes 13."

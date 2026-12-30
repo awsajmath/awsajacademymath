@@ -598,13 +598,17 @@
             // clicked (its own slide), else the problem's own one-problem slide (You Do 1, not the You Do slide of all three)
             const pk = window.AwsajParts && window.AwsajParts.pickedSlide ? window.AwsajParts.pickedSlide(q) : -1;
             const own = pk >= 0 ? pk : ownSlide(it);
-            if (own >= 0) N.go(own); else if (it && it.slide != null) N.go(it.slide, it.pick != null ? it.pick : -1); else P.setMode('slides');
+            // the problem the teacher came with is still in focus: back to the very slide they came from
+            if (cameFrom && cameFrom.q === q && pk < 0) N.go(cameFrom.slide); else if (own >= 0) N.go(own); else if (it && it.slide != null) N.go(it.slide, it.pick != null ? it.pick : -1); else P.setMode('slides');
           }
         } else {
-          const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
-          const C = camFor(v); setFree(C, false); C.overview = true;
+          const C = camFor(v), slide = N.cur(); setFree(C, false); C.overview = true;
+          const open = () => { const m = (from === 'slides' ? sheetEntry(cp) : N.sheetQ()) || (P.sheetMap || [])[0] || null;
           // the same problem in focus on the sheet (nav.sheet waits for the pages and draws its frame)
           if (m) N.sheet(m); else if (N.mode() !== 'sheet') P.setMode('sheet');
+          if (from === 'slides') cameFrom = { slide, q: m }; };
+          // the first time, the Extra Practice problems join the map only once the pages are in (player.js loadHtmlSheet)
+          if (from === 'slides' && !P.sheetPages().length) { P.setMode("sheet"); waitSheet(open, -90); } else open();
           waitSheet(() => { C.fit(false); camHTML(); });
         }
         renderBits(); layout(false);
@@ -612,6 +616,7 @@
         save();
       }, from === v ? 0 : 110);
     }
+    let cameFrom = null;
     const waitSheet = (fn, t = 0) => { if (P.sheetPages().length || t > 60) fn(); else setTimeout(() => waitSheet(fn, t + 1), 100); };
     // S9: a problem's own slide: in its part, the slide with ONE problem whose number is the problem's number ("You Do 1": the
     // slide with badge 1 alone). -1 when the problem only sits on a slide of several (the warm-up: its slide and pick stay).

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "ask": "Will 47 be in the pattern, and why?",
    "look_for": {
     "right": "1: 6, 8, 10. All even. · 2: 13, 17, 21. All odd. · 3: No. Every number is even (units 2, 6, 0, 4, 8), and 47 is odd. · 4: Start at 2. Add 6 · Start at 4. Add 10 · Start at 8. Add 2. Start at an even number. Add an even number.",
-    "mistake": "Circles 15 and 20: thinks every number with 5 or 0 in it is in the pattern."
+    "mistake": "3: Circles Yes: thinks the pattern could reach any number."
    }
   },
   {
@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "Keep adding 4 and watch the units digits.",
-   "ask": "What units digit comes next?",
+   "ask": "Which units digits do you see?",
    "look_for": {
     "right": "12, 16, 20. Units 4, 8, 2, 6, 0: then they repeat.",
-    "mistake": "Writes 3 for 30: reads the tens digit, not the units digit."
+    "mistake": "Writes the tens digits: 1 for 12, not 2."
    }
   },
   {

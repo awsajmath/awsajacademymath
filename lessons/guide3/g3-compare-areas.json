@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we find the greater area.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "B (8 squares; A has 6)",
     "mistake": "Circles A."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we find the smaller area.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "B (5 squares; A has 7)",
     "mistake": "Circles the greater one."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we find the area of a shaded shape.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "30 square units",
     "mistake": "Misses a row."

@@ -266,7 +266,7 @@
     {"k": "bar", "rows": [{"top": "90", "parts": [[50, "50", "o"], [40, "40", "g"]]}]},
     {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", ""], "cells": [["50", "40"]], "hi": [[0, 0]]},
     {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "?"], "cells": [["50", "40"]], "hi": [[0, 1]]},
-    [{"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "8"], "cells": [["50", "40"]], "hi": []}, {"k": "eq", "rows": ["10 + 8 = ?"]}]
+    [{"k": "area", "w": [10, 8], "h": [5], "wl": ["10", "8"], "cells": [["50", "40"]], "hi": []}, {"k": "eq", "rows": ["10 + 8 = 18"]}]
    ]
   }
  },
@@ -420,7 +420,7 @@
    "Find a number in the 4s and the 6s: 24.",
    "Square: 24 ÷ 4 = 6 cm.",
    "Hexagon: 24 ÷ 6 = 4 cm.",
-   "So the sides are 6 cm and 4 cm. Now find another way."
+   "So the sides are 6 cm and 4 cm. There are other ways too."
   ],
   "why": "Perimeter is 1 side × the number of sides.",
   "say": [
@@ -438,7 +438,7 @@
    "The number of sides × 1 side = 30.",
    "5 × 6 = 30.",
    "A regular pentagon has 5 equal sides.",
-   "So it can have 5 sides of 6 cm. Now find another way."
+   "So it can have 5 sides of 6 cm. There are other ways too."
   ],
   "why": "Equal sides mean we can multiply.",
   "say": [

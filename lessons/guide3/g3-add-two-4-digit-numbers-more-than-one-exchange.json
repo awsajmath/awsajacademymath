@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we add 679 and 248.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "927",
     "mistake": "Writes 17 in the ones."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we add on grid paper.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "831",
     "mistake": "Digits not lined up."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem the answer has zeros.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "905",
     "mistake": "Writes 95."
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your answers.",
-   "ask": "Why does 905 have a 0 in the tens?",
+   "ask": "Which 2 cards make 10 or more?",
    "look_for": {
     "right": "1: 822 · 2: 927 · 3: 831 · 4: 905 · 5: 157 + 268 = 425 · 165 + 278 = 443. Check: the ones and the tens both make 10 or more.",
-    "mistake": "Writes 631 books: stops before adding the June books."
+    "mistake": "5: Puts 1 and 2 in the ones, so there is no exchange."
    }
   },
   {

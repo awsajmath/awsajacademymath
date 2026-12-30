@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Let's count each plate.",
+   "say": "Let's count the groups.",
    "ask": "Are these fourths?",
    "look_for": {
-    "right": "No. The groups are not equal.",
-    "mistake": "Circles Yes: sees 4 groups but does not check equal."
+    "right": "No. 2 groups are halves, not fourths.",
+    "mistake": "Circles Yes: does not count the groups."
    }
   },
   {

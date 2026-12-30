@@ -301,7 +301,7 @@
    "Try 8 and 3.",
    "8 × 3 = 24.",
    "24 ÷ 2 = 12.",
-   "So 12 is between 10 and 20. 8 and 3 work. Now find another way."
+   "So 12 is between 10 and 20. 8 and 3 work. There are other ways too."
   ],
   "why": "The triangle is half of the rectangle.",
   "say": [
@@ -601,7 +601,7 @@
    "The triangle is half of a rectangle.",
    "The rectangle is 2 × 6 = 12 squares.",
    "4 × 3 = 12, so draw sides 4 and 3 at the right angle.",
-   "So the area is 12 ÷ 2 = 6 squares. Now find another way."
+   "So the area is 12 ÷ 2 = 6 squares. There are other ways too."
   ],
   "why": "2 equal right triangles make a rectangle.",
   "say": [

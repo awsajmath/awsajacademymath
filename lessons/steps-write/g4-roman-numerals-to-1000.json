@@ -444,7 +444,7 @@
    "Start with D. That is 500.",
    "Add C. That is 100 more.",
    "Add L. That is 50 more.",
-   "So DCL = 650. Now find another way."
+   "So DCL = 650. There are other ways too."
   ],
   "why": "Symbols from big to small are added.",
   "say": [
@@ -493,7 +493,7 @@
    "XC is 10 before 100, so it is 90.",
    "CX is 100 + 10 = 110.",
    "I need a number between 90 and 110: 100.",
-   "So C works. Now find another way."
+   "So C works. There are other ways too."
   ],
   "why": "A smaller symbol before a bigger one is taken away.",
   "say": [

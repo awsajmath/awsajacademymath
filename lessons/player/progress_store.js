@@ -27,7 +27,7 @@
 (function () {
   if (window.AWSAJ_TRACKING === true) return;
   var add = function () { if (document.getElementById('awpOff') || !document.head) return; var st = document.createElement('style'); st.id = 'awpOff';
-    st.textContent = '.awp-t,.pg-top,[data-nav="progress"],[data-pw-glance]{display:none!important}'; document.head.appendChild(st); };
+    st.textContent = '.awp-t,.pg-top,[data-nav="progress"],[data-pw-glance],details.pw-map{display:none!important}'; document.head.appendChild(st); };
   if (document.head) add(); else document.addEventListener('DOMContentLoaded', add);
 })();
 

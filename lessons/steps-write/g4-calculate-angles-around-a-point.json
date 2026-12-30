@@ -268,7 +268,7 @@
    "Angle m is 165 degrees."
   ],
   "answer": "m = 165°.",
-  "pic": {"first": true, "make": [["Take a paper circle. Mark 85°. Color it.", {"k": "angle", "parts": [[85, "85°", "o"], [275, "", "w"]], "turn": 360}], ["Mark 110° next to it. Color it.", {"k": "angle", "parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "turn": 360}], ["The white part is angle m. Take away the 2 colored parts to find it.", {"k": "angle", "parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "turn": 360}]], "see": [["Look at the picture. 85°, 110° and m make a full turn.", {"k": "own", "marks": []}], ["Draw a bar for 360°. Mark 85° and 110°.", {"k": "bar", "rows": [{"parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "top": "360°"}]}], ["Join the parts we know. 85 + 110 = 195.", [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["85 + 110 = 195"]}]], ["So take 195 away from 360. Write angle m.", [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}]]], "write": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "top": "360°"}]}, [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}], [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}]]}
+  "pic": {"first": true, "make": [["Take a paper circle. Mark 85°. Color it.", {"k": "angle", "parts": [[85, "85°", "o"], [275, "", "w"]], "turn": 360}], ["Mark 110° next to it. Color it.", {"k": "angle", "parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "turn": 360}], ["The white part is angle m. Take away the 2 colored parts to find it.", {"k": "angle", "parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "turn": 360}]], "see": [["Look at the picture. 85°, 110° and m make a full turn.", {"k": "own", "marks": []}], ["Draw a bar for 360°. Mark 85° and 110°.", {"k": "bar", "rows": [{"parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "top": "360°"}]}], ["Join the parts we know. 85 + 110 = 195.", [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["85 + 110 = 195"]}]], ["So take 195 away from 360. Write angle m.", [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}]]], "write": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "top": "360°"}]}, [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}], [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = 165"]}]]}
  },
  "youdo-6": {
   "goal": "We find: 3 ways that work.",
@@ -276,7 +276,7 @@
    "Around a point is 360°.",
    "360 − 150 = 210.",
    "Break 210 into 100 and 110.",
-   "So the other angles can be 100° and 110°. Now find another way."
+   "So the other angles can be 100° and 110°. There are other ways too."
   ],
   "why": "A full turn is 360°.",
   "say": [
@@ -486,7 +486,7 @@
    "Angle d is 235 degrees."
   ],
   "answer": "d = 235°.",
-  "pic": {"first": true, "make": [["Take a paper circle. It is a full turn: 360°.", {"k": "angle", "parts": [[360, "360°", "w"]], "turn": 360}], ["Mark 125°. Color it.", {"k": "angle", "parts": [[125, "125°", "o"], [235, "d", "w"]], "turn": 360}], ["Cut out the white part. It is angle d. How big is it?", {"k": "angle", "parts": [[125, "125°", "o"], [235, "d", "w"]], "turn": 360}]], "see": [["Look at the picture. 125° and d make a full turn.", {"k": "own", "marks": []}], ["Draw a bar for the full turn, 360°. Mark 125°. The rest is d.", {"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}], ["So take 125 away from 360. Write angle d.", [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}]]], "write": [{"k": "own", "marks": []}, [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}]]}
+  "pic": {"first": true, "make": [["Take a paper circle. It is a full turn: 360°.", {"k": "angle", "parts": [[360, "360°", "w"]], "turn": 360}], ["Mark 125°. Color it.", {"k": "angle", "parts": [[125, "125°", "o"], [235, "d", "w"]], "turn": 360}], ["Cut out the white part. It is angle d. How big is it?", {"k": "angle", "parts": [[125, "125°", "o"], [235, "d", "w"]], "turn": 360}]], "see": [["Look at the picture. 125° and d make a full turn.", {"k": "own", "marks": []}], ["Draw a bar for the full turn, 360°. Mark 125°. The rest is d.", {"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}], ["So take 125 away from 360. Write angle d.", [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}]]], "write": [{"k": "own", "marks": []}, [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = 235"]}]]}
  },
  "youdo-9": {
   "goal": "We find: the missing angle.",
@@ -509,7 +509,7 @@
    "All the angles make 360°.",
    "Pick 4 equal angles.",
    "360 ÷ 4 = 90.",
-   "So 4 angles of 90° go around a point. Now find another way."
+   "So 4 angles of 90° go around a point. There are other ways too."
   ],
   "why": "Equal angles share 360° equally.",
   "say": [

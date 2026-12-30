@@ -345,7 +345,7 @@
    "Start on 5.",
    "Make 2 jumps: 6, 7.",
    "I land on 7.",
-   "So 5 + 2 = 7. Now find another way."
+   "So 5 + 2 = 7. There are other ways too."
   ],
   "why": "Each jump adds 1 more.",
   "say": [
@@ -491,7 +491,7 @@
    "Try 1 jump. End on 9.",
    "1 before 9 is 8.",
    "Count on 1 from 8: 9.",
-   "So 8 + 1 = 9. Now find another way."
+   "So 8 + 1 = 9. There are other ways too."
   ],
   "why": "More jumps means we start further back.",
   "say": [

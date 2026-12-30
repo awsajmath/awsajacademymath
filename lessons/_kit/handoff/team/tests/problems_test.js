@@ -32,10 +32,13 @@ async function lesson(p, slug) {
         bs.length && s.querySelectorAll('.wp-b i').forEach(e => { if (!/^(none|normal)$/.test(getComputedStyle(e, '::after').content)) out.push('extra words on a button'); });
         a.querySelectorAll('svg rect,svg circle,svg image,svg path,img,.jbox,.sbox').forEach(e => { if (!e.closest('.wp-bs,.pm,.answer')) hit(e.getBoundingClientRect(), e.tagName); }); return [...new Set(out)]; };
       const o = { a: cut() }, [en, ar] = s.querySelectorAll('.wp-b'); said.length = played.length = 0;
-      en.click(); for (let n = 0; n < 20 && (await w(250), en.classList.contains('on')); n++); o.said = said.slice(); ar.click(); await w(400); for (let n = 0; n < 20 && !played.length; n++) await w(250);      // the lesson's sounds load at the first tap
+      en.click(); for (let n = 0; n < 20 && (await w(250), en.classList.contains('on')); n++); o.said = said.slice(); if (ar.hidden) { o.claim = 1; return o; } ar.click(); await w(400); for (let n = 0; n < 20 && !played.length; n++) await w(250);      // the lesson's sounds load at the first tap
       o.b = cut(); o.ar = (s.querySelector('.wp-ar') || {}).textContent; o.px = s.querySelector('.wp-ar') ? parseFloat(getComputedStyle(s.querySelector('.wp-ar')).fontSize) * s.getBoundingClientRect().width / s.offsetWidth : 0; o.played = played.length; o.on = P.slides.indexOf(s) === P.slides.findIndex(x => x.classList.contains('on')); return o;
     }, [i, t]);
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/${slug}-${i}.png` });
+    // what someone says ("Is Omar right?"): no Arabic yet, so the English button alone
+    if (!D[t]) { const n = `${slug} slide ${i + 1}`; ok(r.claim, `${n}: no Arabic button`); ok(!r.a.length, `${n}: English alone, ${r.a.slice(0, 3).join('; ')}`); ok(r.said.length && r.said.every(x => x.startsWith('0.75 ')), `${n}: English ${JSON.stringify(r.said)}`); continue; }
+    ok(!r.claim, `${slug} slide ${i + 1}: an Arabic button`); if (r.claim) continue;
     const again = await p.evaluate(async i => { const s = [...document.querySelectorAll('#stage section[data-sec]')][i]; const b = s.querySelectorAll('.wp-b')[1], w = () => new Promise(r => setTimeout(r, 300)), gone = () => !s.querySelector('.wp-ar') && !s.querySelector('.wp-b.on'), x = s.querySelector('.wp-x'), q = x.getBoundingClientRect(); x.click(); await w(); const one = gone() && Math.min(q.width, q.height) >= 28; b.click(); await w(); const back = !!s.querySelector('.wp-ar'); b.click(); await w(); return one && back && gone(); }, i);
     const n = `${slug} slide ${i + 1}`;
     ok(!r.a.length, `${n}: before, ${r.a.slice(0, 3).join('; ')}`); ok(!r.b.length, `${n}: with Arabic, ${r.b.slice(0, 3).join('; ')}`);

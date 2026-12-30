@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem the point moves right.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "4 squares right",
     "mistake": "Writes 6 (the coordinate)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem the point moves down.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3 squares down",
     "mistake": "Circles up."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem the point moves 2 ways.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 squares right and 3 squares up",
     "mistake": "Only one direction."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem the point moves left and down.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "4 squares left and 2 squares down",
     "mistake": "Says right."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "Let's check your translations.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 4 squares right · 2: 3 squares down · 3: 2 squares right and 3 squares up · 4: 4 squares left and 2 squares down · 5: A (6, 1) B (2, 3) · A (7, 4) B (3, 6). Check: count 4 left and 2 up from A.",
     "mistake": "Writes 6 (the coordinate)."

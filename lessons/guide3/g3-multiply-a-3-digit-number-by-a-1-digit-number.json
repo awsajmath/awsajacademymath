@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How far does the bus go in 3 days?",
+   "ask": "What is 163 × 5?",
    "look_for": {
     "right": "1: 936 · 2: 815 · 3: 5, 6, 7, 8 and 9. With 4, the product is 568.",
-    "mistake": "Adds 156 + 3 for the bus: 3 days means multiply."
+    "mistake": "2: Writes 515 for 163 × 5: forgets the 3 exchanged hundreds."
    }
   },
   {

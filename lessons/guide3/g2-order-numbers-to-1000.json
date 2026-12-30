@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "Which number is smallest?",
+   "ask": "Which number is greatest in problem 1?",
    "look_for": {
     "right": "1: 438, 384, 348 · 2: 258 , 528 , 852. The numbers are 258, 285, 528, 582, 825 and 852.",
-    "mistake": "Puts 152 before 125: does not compare the tens."
+    "mistake": "1: Writing the smallest first."
    }
   },
   {

@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Look at the tens digit, then the hundreds digit.",
-   "ask": "How many tens does 832 have?",
+   "ask": "Which digit is in the tens place of 832?",
    "look_for": {
     "right": "3 · 4",
     "mistake": "Writes 8 for the tens: reads the first digit."

@@ -549,7 +549,7 @@
    "Try 3,997. To the nearest 10, it rounds to 4,000.",
    "To the nearest 100, it rounds to 4,000.",
    "To the nearest 1,000, it rounds to 4,000.",
-   "So 3,997 works. Now find another way."
+   "So 3,997 works. There are other ways too."
   ],
   "why": "A number this close to 4,000 rounds to it each time.",
   "say": [

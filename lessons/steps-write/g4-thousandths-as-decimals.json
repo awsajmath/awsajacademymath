@@ -176,17 +176,17 @@
  "youdo-2": {
   "goal": "We find: each sum as a decimal.",
   "steps": [
-   "0.5 + 0.06 + 0.008: write 5 in the tenths, 6 in the hundredths, 8 in the thousandths.",
+   "0.5 + 0.06 + 0.008: write 8 in the thousandths, 6 in the hundredths, 5 in the tenths.",
    "No whole ones: write 0 in the ones. Put the decimal point after the ones.",
-   "0.004 + 0.3: start with the biggest place. Write 3 in the tenths.",
-   "No hundredths: write 0. The 0 holds the place. Write 4 in the thousandths.",
+   "0.004 + 0.3: start with the smallest place. Write 4 in the thousandths.",
+   "No hundredths: write 0. The 0 holds the place. Write 3 in the tenths.",
    "Write 0 in the ones. Put the decimal point after the ones.",
    "So 0.5 + 0.06 + 0.008 = 0.568 and 0.004 + 0.3 = 0.304."
   ],
   "why": "Each part is one digit in its column.",
   "say": [
    "One digit in each column.",
-   "Start with the biggest place.",
+   "Start with the smallest place.",
    "0.568 and 0.304."
   ],
   "answer": "0.568 and 0.304."
@@ -491,7 +491,7 @@
    "Write 4 in the hundredths place.",
    "Pick a tenths digit: 1.",
    "The thousandths digit is 2 more: 3.",
-   "So the decimal is 0.143. Now find another way."
+   "So the decimal is 0.143. There are other ways too."
   ],
   "why": "The places after the point are tenths, hundredths and thousandths.",
   "say": [
@@ -509,7 +509,7 @@
    "5 tenths or 7 tenths is too much.",
    "Use 2 for the tenths.",
    "Use 5 for the hundredths and 7 for the thousandths.",
-   "So the sum is 0.257. Now find another way."
+   "So the sum is 0.257. There are other ways too."
   ],
   "why": "Tenths, hundredths and thousandths each have their own place.",
   "say": [

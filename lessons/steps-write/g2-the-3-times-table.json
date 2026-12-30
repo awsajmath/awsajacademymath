@@ -495,7 +495,7 @@
    "I know 6 × 3 = 18.",
    "Use the cards 6, 3 and 18.",
    "18 shared into 3 equal groups is 6.",
-   "So 18 ÷ 3 = 6. Now find another way."
+   "So 18 ÷ 3 = 6. There are other ways too."
   ],
   "why": "Each × fact gives division facts.",
   "say": [
@@ -511,7 +511,7 @@
    "Pick 15 groups of 3.",
    "15 is 3 more groups than 12.",
    "3 more groups of 3 is 9.",
-   "So 15 × 3 = 36 + 9 = 45. Now find another way."
+   "So 15 × 3 = 36 + 9 = 45. There are other ways too."
   ],
   "why": "Each new group of 3 adds 3.",
   "say": [

@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we find a rectangle's perimeter.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "20 cm",
     "mistake": "Writes 10."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem all sides are equal.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "20 cm",
     "mistake": "Writes 5."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem 1 side is missing.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "40 cm (right side 3 cm)",
     "mistake": "37 (left out a side)."
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "How many sides does the U shape have?",
+   "ask": "How did you find the missing side in problem 3?",
    "look_for": {
     "right": "1: 20 cm · 2: 20 cm · 3: 40 cm · 4: The perimeter is 20 units. The longest width and the longest height add to 10.",
-    "mistake": "Writes 29 for box 4: misses the sides inside the U."
+    "mistake": "3: Writes 37 cm: leaves out the 3 cm side."
    }
   },
   {

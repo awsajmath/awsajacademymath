@@ -346,7 +346,7 @@
    "There are 10 intervals of 50.",
    "10 intervals of 50 make 500.",
    "Pick a start: 200. Count on 500.",
-   "So the line goes from 200 to 700. Now find another way."
+   "So the line goes from 200 to 700. There are other ways too."
   ],
   "why": "The intervals add to the length of the line.",
   "say": [
@@ -510,7 +510,7 @@
    "Start at 500.",
    "Go back 100: 400.",
    "Go forward 100: 600.",
-   "So 500 is halfway from 400 to 600. Now find another way."
+   "So 500 is halfway from 400 to 600. There are other ways too."
   ],
   "why": "Halfway is the same distance from both ends.",
   "say": [

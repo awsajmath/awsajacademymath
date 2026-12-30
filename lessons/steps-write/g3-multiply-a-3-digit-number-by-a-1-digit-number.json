@@ -251,7 +251,7 @@
    "200 × 5 = 1,000, so the number is less than 200.",
    "Pick an even ones digit: 124.",
    "4 × 5 = 20, 20 × 5 = 100, 100 × 5 = 500.",
-   "So 124 × 5 = 620. Now find another way."
+   "So 124 × 5 = 620. There are other ways too."
   ],
   "why": "An even number times 5 ends in 0.",
   "say": [

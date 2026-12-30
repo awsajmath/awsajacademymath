@@ -338,7 +338,7 @@
    "Pick 2 cookies.",
    "Start on 9.",
    "Count back 2: 8, 7.",
-   "So 9 − 2 = 7. 7 cookies are left. Now find another way."
+   "So 9 − 2 = 7. 7 cookies are left. There are other ways too."
   ],
   "why": "Each cookie eaten is 1 step back.",
   "say": [
@@ -431,7 +431,7 @@
    "Start on 7.",
    "Jump back: 6, 5, 4.",
    "That is 3 jumps.",
-   "So 7 − 3 = 4. Now find another way."
+   "So 7 − 3 = 4. There are other ways too."
   ],
   "why": "More jumps are needed when the start is greater.",
   "say": [

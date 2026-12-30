@@ -174,7 +174,7 @@
    "1 whole is 8 eighths.",
    "The numerators must add to 8.",
    "1 + 2 + 5 = 8, and they are all different.",
-   "So 1 eighth + 2 eighths + 5 eighths = 1. Now find another way."
+   "So 1 eighth + 2 eighths + 5 eighths = 1. There are other ways too."
   ],
   "why": "Add the numerators. The denominator stays the same.",
   "say": [

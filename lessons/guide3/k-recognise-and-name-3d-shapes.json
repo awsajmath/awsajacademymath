@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "ask": "Which shapes have only square faces?",
    "look_for": {
     "right": "1: A and C · 2: B · 3: cube · 4: blue: A, C, E · 5: The ball is a sphere. The can is a cylinder. Sphere: ball, orange. Cylinder: can, roll of tape.",
-    "mistake": "3: colors the cube F blue: sees only the square face."
+    "mistake": "1: Misses the small cube."
    }
   },
   {

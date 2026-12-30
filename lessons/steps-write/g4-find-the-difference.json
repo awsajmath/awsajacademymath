@@ -296,7 +296,7 @@
    "Pick a number below 0: −3.",
    "From −3 to 0 is 3 jumps.",
    "8 − 3 = 5, so 5 more jumps go to 5.",
-   "So the numbers are −3 and 5. Now find another way."
+   "So the numbers are −3 and 5. There are other ways too."
   ],
   "why": "The jumps to 0 and from 0 add to the difference.",
   "say": [
@@ -504,7 +504,7 @@
    "Start at −3.",
    "Jump 3 right to 0. Jump 3 more to 3.",
    "That is 6 jumps.",
-   "So one number is 3. Now find another way."
+   "So one number is 3. There are other ways too."
   ],
   "why": "The difference is the number of jumps, in both directions.",
   "say": [

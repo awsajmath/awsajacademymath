@@ -390,7 +390,7 @@
    "A pair is 2 shoes, so the number is even.",
    "Draw 6 pairs. Count in 2s: 12.",
    "12 is in the numbers from 11 to 19.",
-   "So there could be 12 shoes. Now find another way."
+   "So there could be 12 shoes. There are other ways too."
   ],
   "why": "An even number makes groups of 2 with none left.",
   "say": [

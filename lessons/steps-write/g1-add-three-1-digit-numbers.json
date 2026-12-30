@@ -473,7 +473,7 @@
   "steps": [
    "Pick a bond to 10: 6 and 4.",
    "10 + 7 = 17. The last number is 7.",
-   "So 6 + 4 + 7 = 17. Now find another way."
+   "So 6 + 4 + 7 = 17. There are other ways too."
   ],
   "why": "Make 10 first. Then add 7.",
   "say": [

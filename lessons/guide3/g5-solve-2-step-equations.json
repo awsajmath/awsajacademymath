@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 10g if 10g − 2 = 46?",
+   "ask": "What do you undo first in 3x + 2 = 14?",
    "look_for": {
     "right": "1: 12 · 2: 12 · 3: 15 · 4: 48 · 5: 3x + 2 = 20, so x = 6 · 3x + 5 = 20, so x = 5 · 3x + 8 = 20, so x = 4. Also 11 and x = 3, 14 and 2, 17 and 1.",
-    "mistake": "Missing 4x − 6 = 10 for 5: does not check each equation."
+    "mistake": "1: Divides by 3 before taking away the 2."
    }
   },
   {

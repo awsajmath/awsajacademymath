@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem the hour is 07.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "7:20 a.m.",
     "mistake": "Writes 19:20."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem the hour is 23.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "11:05 p.m.",
     "mistake": "Writes 11:17."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "In this problem we check Joud.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "False. 07 is before 12: 7:00 a.m.",
     "mistake": "Circles True."
@@ -175,7 +175,7 @@
   {
    "n": 20,
    "say": "In this problem we draw the hands.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2:25 p.m.: minute hand on 5, hour hand just past 2.",
     "mistake": "Hour hand on 14 (no 14 on the clock)."

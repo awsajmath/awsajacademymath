@@ -303,7 +303,7 @@
    "Make a number: 1.46 m.",
    "1 m = 100 cm, so multiply by 100.",
    "1.46 × 100 = 146.",
-   "So 1.46 m = 146 cm. Now find another way."
+   "So 1.46 m = 146 cm. There are other ways too."
   ],
   "why": "Meters to centimeters is × 100.",
   "say": [
@@ -550,7 +550,7 @@
    "3 × 1,000 = 3,000.",
    "Find 2 units with 1,000 between them.",
    "1 km = 1,000 m.",
-   "So 3 km = 3,000 m. Now find another way."
+   "So 3 km = 3,000 m. There are other ways too."
   ],
   "why": "A smaller unit needs a greater number.",
   "say": [

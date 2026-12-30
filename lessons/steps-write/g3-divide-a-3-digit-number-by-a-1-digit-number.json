@@ -339,7 +339,7 @@
    "Make a number: 639.",
    "600 ÷ 3 = 200.",
    "30 ÷ 3 = 10 and 9 ÷ 3 = 3.",
-   "So 639 ÷ 3 = 213. Now find another way."
+   "So 639 ÷ 3 = 213. There are other ways too."
   ],
   "why": "We can divide each part and add the answers.",
   "say": [
@@ -372,16 +372,16 @@
    "400 ÷ 4 = 100.",
    "56 is left. Break it apart into 40 and 16.",
    "40 ÷ 4 = 10 and 16 ÷ 4 = 4.",
-   "So 456 ÷ 4 = 100 + 10 + 4 = 114. Now find another way."
+   "So 456 ÷ 4 = 100 + 10 + 4 = 114. There are other ways too."
   ],
   "why": "The parts can change, but the answer stays the same.",
   "say": [
    "The answer",
    "is the same both times: 114.",
    "400 + 40 + 16",
-   "= 456 456 ÷ 4 = 114"
+   "= 456", "456 ÷ 4 = 114"
   ],
   "answer": "400 + 40 + 16 = 456 456 ÷ 4 = 114 · 200 + 200 + 56 = 456 456 ÷ 4 = 114. Check: 4 divides each part with nothing left over.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["400 + ? + ? = 456 456 ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["400 + ? + ? = 456 456 ÷ 4 = ?"]}, {"k": "eq", "rows": ["400 + 40 + 16 = 456 456 ÷ 4 = ?"]}, {"k": "eq", "rows": ["400 + 40 + 16 = 456 456 ÷ 4 = ?"]}, {"k": "eq", "rows": ["400 + 40 + 16 = 456 456 ÷ 4 = 114", "200 + 200 + 56 = 456 456 ÷ 4 = 114"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["400 + ? + ? = 456", "456 ÷ 4 = ?"]}]], "write": [{"k": "eq", "rows": ["400 + ? + ? = 456", "456 ÷ 4 = ?"]}, {"k": "eq", "rows": ["400 + 40 + 16 = 456", "456 ÷ 4 = ?"]}, {"k": "eq", "rows": ["400 + 40 + 16 = 456", "456 ÷ 4 = ?"]}, {"k": "eq", "rows": ["400 + 40 + 16 = 456", "456 ÷ 4 = 114", "200 + 200 + 56 = 456", "456 ÷ 4 = 114"]}]}
  }
 }

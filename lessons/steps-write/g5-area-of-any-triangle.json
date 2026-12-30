@@ -133,7 +133,7 @@
    "The rectangle is 2 × 18 = 36 square cm.",
    "9 × 4 = 36.",
    "36 ÷ 2 = 18.",
-   "So base 9 cm and height 4 cm works. Now find another way."
+   "So base 9 cm and height 4 cm works. There are other ways too."
   ],
   "why": "A triangle is half of base × height.",
   "say": [
@@ -469,7 +469,7 @@
    "6 × height ÷ 2 = 12, so 6 × height = 24.",
    "6 × 4 = 24, so the height is 4.",
    "Draw a base of 6. Put the top point 4 squares up.",
-   "So any top point 4 squares up works. Now find another way."
+   "So any top point 4 squares up works. There are other ways too."
   ],
   "why": "The area depends only on the base and the height.",
   "say": [

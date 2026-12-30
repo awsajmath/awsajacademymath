@@ -1864,7 +1864,7 @@
    "Pick a multiple of 10: 60. Find the other part: 65 − 60.",
    "Pick a different multiple of 10: 50. Find the other part: 65 − 50.",
    "Look at the ones. 65 has 5 ones. 60 and 50 have 0 ones. Each other part ends in 5.",
-   "So 5 + 60 = 65 and 15 + 50 = 65. Now find another way."
+   "So 5 + 60 = 65 and 15 + 50 = 65. There are other ways too."
   ],
   "why": "A number ending in 5 and a number ending in 0 add to a number ending in 5.",
   "say": [

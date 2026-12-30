@@ -266,7 +266,7 @@
    "Multiply to find the combinations.",
    "Find 2 numbers that multiply to 18.",
    "6 × 3 = 18.",
-   "So 6 sandwiches and 3 drinks work. Now find another way."
+   "So 6 sandwiches and 3 drinks work. There are other ways too."
   ],
   "why": "Each sandwich goes with each drink, so we multiply.",
   "say": [

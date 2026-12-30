@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we find 1,000 more and 1,000 less than 4,523.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "5,523 · 3,523",
     "mistake": "Changing the hundreds (4,623)."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we find 10 less and 100 less.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "5,803 · 9,001",
     "mistake": "Writes 9,1 or 911."

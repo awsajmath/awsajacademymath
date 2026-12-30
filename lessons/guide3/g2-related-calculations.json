@@ -213,7 +213,7 @@
    "say": "Start with a small division fact.",
    "ask": "What is 8 tens ÷ 2?",
    "look_for": {
-    "right": "8 ÷ 2 = 4 80 ÷ 2 = 40 · 15 ÷ 3 = 5 150 ÷ 3 = 50. Check: the first and last numbers are 10 times bigger.",
+    "right": "8 ÷ 2 = 4, 80 ÷ 2 = 40 · 15 ÷ 3 = 5, 150 ÷ 3 = 50. Check: the first and last numbers are 10 times bigger.",
     "mistake": "Makes all 3 numbers tens: 80 ÷ 20 = 40."
    }
   }
