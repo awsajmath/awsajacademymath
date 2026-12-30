@@ -30,10 +30,12 @@
   //   "12 = × 12 is times as many as 3" is 12 = ? × ? and 12 is ? times as many as 3
   const S1 = '([+−×÷])', same = (o, a, b, r) => { const z = mk(OP[o], a, b); return !!z && near(z.r, r); }, res = (o, a, b) => { const z = mk(OP[o], a, b); return z ? z.r : NaN; };
   const JOINS = [
+    [new RegExp(`${N} ${S1} ${N} = ${N} ${S1} \\1 \\2 \\3(?= =)`), (m, a, o, b, c, q) => `${a} ${o} ${b} = ${c} ${q} ? ; ${a} ${o} ${b}`],
+    [new RegExp(`${N} = ${N}((?: \\+ ${N})+) \\+ \\1(?= =)`), (m, w, a, r) => `${w} = ${a}${r} + ? ; ${w}`],
     [new RegExp(`${N} ${S1} ${N} = ${N} ${S1} ${N}(?= =)`), (m, a, o, b, c, q, d) => (same(q, c, d, res(o, a, b)) ? m : `${a} ${o} ${b} = ? ; ${c} ${q} ${d}`)],
     [new RegExp(`(?<!(?:[+−×÷]|[Dd]ouble|[Hh]alf of|\\d) ?)${N} = ${N} ${S1} ${N}(?= =)`), (m, r, a, o, b) => (same(o, a, b, val(r)) ? m : `${r} = ${a} ${o} ? ; ${b}`)],
     [new RegExp(`(?<![\\d?] ?)${S1} ${N} = ${N} ${S1} ${N}(?= =)`), (m, o, a, r, q, b) => (same(q, r, b, val(a)) ? m : `${o} ${a} = ${r} ; ? ${q} ${b}`)],
-    [new RegExp(`(${S1}(?: \\?)? = )${N} ${S1}(?= (?:\\? )?= ?\\d)`), (m, h, o, r, q) => `${h}${r} ; ? ${q}`],
+    [new RegExp(`((?<!\\d ?)${S1}(?: \\?)? = )${N} ${S1}(?= (?:\\? )?= ?\\d)`), (m, h, o, r, q) => `${h}${r} ; ? ${q}`],
     [new RegExp(`(${N} ${S1}(?: \\?)? = )${N} ${S1} ${N}(?= = ?(\\d[\\d.]*))`), (m, h, a, o, r, q, b, c) => (same(q, r, b, val(c)) ? m : `${h}${r} ; ? ${q} ${b}`)],
     [new RegExp(`(\\bgroups? of )${N} ([×÷])`), (m, h, a, q) => `${h}${a} ; ? ${q}`],
     [new RegExp(`(= (?:\\? )?${S1} )${N}(?= (?:is|are|has|have)\\b)`), (m, h, o, r) => `${h}? ; ${r}`]];
@@ -41,7 +43,7 @@
 
   // every sum a text writes out, in order: 24 + 13 + 5, 6 × 4, ? + 5 = 9, 56 = 7 × ?
   function written(text) {
-    let t = apart(units(tidy(text))); const out = [], open = !/= [\d.]+ [+−×÷] \? ;/.test(t) && /\b(?:\d|two|three|all(?: the)?) (?:different )?ways\b/i.test(t);
+    let t = apart(units(tidy(text).replace(/\( ?[−-]? ?\d+(?:\.\d+)? ?, ?[−-]? ?\d+(?:\.\d+)? ?\)/g, ' ; '))); const out = [], open = !/= [\d.]+(?: [+−×÷] [\d.]+)* [+−×÷] \? ;/.test(t) && /\b(?:\d|two|three|all(?: the)?) (?:different )?ways\b/i.test(t);
     const chain = new RegExp(`${N}((?: ?[+−×÷] ?${N})+)`, 'g'), one = new RegExp(`([+−×÷]) ?${N}`, 'g');
     const scan = s => { for (const m of s.matchAll(chain)) {
       const ns = [m[1]], ops = [], done = /^ ?(?:= ?\d|[+−×÷] ?(?![\d(]))/.test(s.slice(m.index + m[0].length)); for (const p of m[2].matchAll(one)) { ops.push(OP[p[1]]); ns.push(p[2]); }
@@ -67,6 +69,8 @@
     miss(`${N}((?: ?\\+ ?${N})+) ?\\+${Q}?= ?${N}${END}`, m => mk('-', m[4], fix([m[1], ...(m[2].match(/[\d.]+/g) || [])].reduce((a, v) => a + val(v), 0))));
     // 19.175 = 19 + 0.1 + 0.07 + ?
     miss(`(?<![+−×÷] ?)${N} ?= ?${N}((?: ?\\+ ?${N})+) ?\\+(?! ?[\\d(])`, m => mk('-', m[1], fix([m[2], ...(m[3].match(/[\d.]+/g) || [])].reduce((a, v) => a + val(v), 0))));
+    // 738 = 700 + ? + 8: the whole take away all the parts that are there, when one part is missing
+    miss(`(?<![+−×÷] ?)${N} ?= ?((?:(?:\\d[\\d.]*|\\?)? ?\\+ ?)+(?:\\d[\\d.]*|\\?)?)(?! ?[\\d.×÷−+=/])`, m => { const p = m[2].split('+').map(x => x.trim()), n = p.filter(x => /\d/.test(x)); if (p.length < 3 || n.length !== p.length - 1 || n.length < 2) return null; out.splice(0, out.length, ...out.filter(z => z.at < m.index || z.at >= m.index + m[0].length)); return mk('-', m[1], fix(n.reduce((a, v) => a + val(v), 0))); });
     // the missing number that comes first on the page first
     { const f = out.filter(z => z.find).sort((x, y) => x.at - y.at); let i = 0; out.forEach((z, k) => { if (z.find) out[k] = f[i++]; }); }
     // What is 10 more than 44?
@@ -86,7 +90,7 @@
     if (G.length < 2 || G.length > 4 || !A.length) return null;
     const ans = A[0], F = [], left = /\br(?:emainder)? ?\d|left over/i.test(key);
     const times = /each|every|\bper\b|times|groups?|rows?|packs?|boxes|bags?|double|area|\bshares?\b|equal/i.test(words);
-    const two = (a, b, to, more) => { for (const op of ['+', '-', 'x', '÷']) { const [x, y] = op === '-' || op === '÷' ? [Math.max(a, b), Math.min(a, b)] : [a, b], z = mk(op, x, y); if (!z || (y === 1 && op !== '+' && op !== '-')) continue;
+    const two = (a, b, to, more) => { for (const op of ['+', '-', 'x', '÷']) { const [x, y] = op === '-' || op === '÷' ? [Math.max(a, b), Math.min(a, b)] : [a, b], z = mk(op, x, y); if (!z || ((y === 1 || (x === 1 && !more)) && op !== '+' && op !== '-')) continue;
       if (near(z.r, to) || (op === '÷' && !more && Number.isInteger(x) && Number.isInteger(y) && x % y && (times || left) && [Math.floor(x / y), Math.ceil(x / y)].includes(to))) F.push(more ? [more, z] : [z]); } };
     if (G.length === 2) two(G[0], G[1], ans);
     else if (G.length > 2 && near(G.reduce((a, b) => a + b, 0), ans) && (!times || !G.some((a, i) => G.some((b, j) => j > i && near(a * b, ans))))) return [{ op: '+', nums: G.map(fix), r: ans }];
