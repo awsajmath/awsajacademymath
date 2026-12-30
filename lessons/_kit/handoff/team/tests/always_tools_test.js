@@ -12,6 +12,15 @@ const sum = c => !c ? '' : c.nums ? c.nums.join(' + ') : c.mode === 'divide' ? `
   ['? + 5 = 9', '4', '9 − 5', ''], ['? × 7 = 56', '8', '56 ÷ 7', '56 ÷ 7'], ['(3 + 5) × 4 =', '32', '3 + 5', '8 × 4'], ['2.45 + 1.3 =', '', '2.45 + 1.3', ''], ['1.2 ÷ 0.4 =', '3', '12 ÷ 4', '12 ÷ 4'], ['1.5 ÷ 3 = ?', '0.5', '1.5 ÷ 3', '15 ÷ 3'],
   ['Subtract the money. QR 5 and 50 dh − QR 2 and 10 dh = QR and dh', 'QR 3 and 40 dh', '5.50 − 2.10', ''], ['What is 10 less than 44?', '34', '44 − 10', ''], ['What is 10 times the size of 264?', '2,640', '264 × 10', '264 × 10'],
   ['Aisha has 18 shells. Aisha gets 33 more. How many now?', '51', '18 + 33', ''], ['1 box has 10 dates. How many dates in 38 boxes?', '380', '38 × 10', '38 × 10'],
+  // an empty box leaves no mark in the words, so two number sentences run into one (30 Dec 2026)
+  ['Break apart 45 in 2 ways. 45 = 40 + 45 = 30 +', '5 · 15', '45 − 40', ''], ['62 = 50 + 62 = + 32', '12; 30', '62 − 50', ''], ['There are equal groups of . × = 6 + = 6', '2 groups of 3 · 2 × 3 = 6 · 3 + 3 = 6', '2 × 3', '2 × 3'],
+  ['Ali has 3 cards. Bilal has 4 times as many cards as Ali. 12 = × 12 is times as many as 3.', '12 = 4 × 3. 12 is 4 times as many as 3.', '4 × 3', '4 × 3'], ['Complete. + 0.4 = 1 + 0.1 = 1', '0.6 · 0.9', '1 − 0.4', ''],
+  ['Use the fact. 3 + 5 = 8. 83 + 5 = 53 + 5 =', '88; 58', '83 + 5', ''], ['3 × 7 = 9 × 7 =', '21; 63', '3 × 7', '3 × 7'], ['20 + 13 = 30 + ?', '3', '20 + 13', ''],
+  ['Find the missing numbers. 500 + = 900 − 300 = 400', '400. 700.', '900 − 500', ''], ['3 × = 18 ÷ 9 = 5', '6; 45', '18 ÷ 3', '18 ÷ 3'], ['8 boxes. 3 counters in each box. Find how many counters. groups of 3 × 3 =', '8 groups of 3. 8 × 3 = 24', '8 × 3', '8 × 3'],
+  ['Complete. 738 = 700 + + 8', '30', '738 − 708', ''], ['Complete. 124,306 = 100,000 + + 4,000 + 300 + 6', '20,000', '124306 − 104306', ''], ['Use factors. Complete. 36 × 4 = 12 × 36 × 4 =', '12; 144', '36 × 4', '36 × 4'],
+  ['Break apart 0.235 in 2 ways. Complete. 0.235 = 0.2 + 0.03 + 0.235 = 0.2 + + 0.015', '0.005. 0.02.', '0.235 − 0.23', ''],
+  ['One part is 4. The whole is 10 or less. Find 3 bonds. 4 + = 4 + = 4 + =', '0, 1, 4 and 5 also work for the other part.', '', ''],
+  ['(−3, 4) is translated 5 squares right and 6 squares down. Write the new coordinates.', '(2, −2)', '', ''], ['Which is more: 1 or 7?', '7', '', ''],
   // no whole numbers or decimals to line up
   ['1/2 + 3/4 =', '1 1/4', '', ''], ['What time is it? 3:45', '', '', ''], ['Round 345 to the nearest 10', '350', '', ''], ['Circle the shorter straw.', '', '', ''], ['7 − 9 =', '−2', '', '']
 ].forEach(([w, key, col, area]) => { const r = A.read({ words: w, key, row: [] }), sw = s => s.split(/ [×+] /).sort().join(); is(sw(sum(r.col)) === sw(col), `Column method for "${w}"`, r.col); is(sw(sum(r.area)) === sw(area), `Area model for "${w}"`, r.area); });

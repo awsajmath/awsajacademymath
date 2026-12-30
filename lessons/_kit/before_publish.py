@@ -121,7 +121,8 @@ def copies():
 
 def keys():
     import key_boxes as KB
-    n, L = KB.main(); WHY = {'answer': 'a box holds {0}, and the answer line does not', 'false': 'the boxes make a sum that is not true: {0}', 'repeat': 'the box only says the number again: {0}', 'missing': 'the box holds {0}'}
+    n, L = KB.main(); WHY = {'answer': 'a box holds {0}, and the answer line does not', 'false': 'the boxes make a sum that is not true: {0}', 'repeat': 'the box only says the number again: {0}', 'missing': 'the box holds {0}',
+           'sign': 'a number stands where + or − belongs: {0}', 'digit': 'a whole number stands where only its missing digits belong: {0}', 'letter': 'the answer line gives another number for the letter: {0}', 'place': 'the tens and ones do not make the number: {0}'}
     print(f'keys: {n} questions on paper keys read, {len(L)} with a wrong number in a box')
     if not n: return broke('numbers on the paper keys', '', 'no paper key was found')
     return [f'STOPPED. Paper key lessons/{p}.html, {label(p.split("/")[0], q)}: {WHY[k].format(v)}' + (f' ("{a[:120]}")' if a else '') + f'. Put the right number in lessons/_kit/key_fill/fixes.json and make the key again (lessons/_kit/key_fill/README.md), {PUSH}' for p, q, k, v, a in L]
