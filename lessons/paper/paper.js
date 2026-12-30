@@ -1056,7 +1056,7 @@
     let h = `<div class="gq"><div class="gqh">${esc(label)}</div>`;
     h += `<h4>Introduce</h4><p>${esc(T.introduce || 'In this question: ' + o.prompt)}</p>`;
     h += `<h4>Teacher words</h4><p${isKey ? ` class="pp-gsay" data-id="${esc(o.id)}"` : ''}>${esc((o.fact && String(o.read_aloud || '').replace(/^Say:\s*["“](.*)["”]\.?$/, '$1')) || T.say || o.read_aloud || 'Say: "' + o.prompt + '"')}</p>`;
-    h += `<h4>ELL access</h4><p>${esc(T.ell || 'Point to the picture as you read. Students may point, say or write the answer.')}</p>`;
+    h += `<h4>ELL access</h4><p>${esc(o.known && o.echo ? 'Students say: "' + o.echo + '"' : T.ell || 'Point to the picture as you read. Students may point, say or write the answer.')}</p>`;
     h += `<h4>Tier 2-3 access</h4><p>${esc(T.tier2 || 'Read it again, slowly. Cover the other questions on the paper so only this one shows.')}</p>`;
     const ll = lessonLink(o);
     h += `<h4>If stuck</h4><p>${esc(T.if_stuck || K.stuck)}${ll ? ' Reteach: ' + ll + '.' : ''}</p>`;
@@ -1113,7 +1113,7 @@
     const st = Array.isArray(it.steps_detail) && it.steps_detail.length ? it.steps_detail : Array.isArray(it.steps) && it.steps.length ? it.steps : null;
     const ch = Array.isArray(it.choices) ? it.choices : [], ai = typeof it.answer === 'number' ? it.answer : -1;
     const ans = ch[ai] != null && !isSvg(ch[ai]) ? plain(ch[ai]) : plain(it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer == null ? '' : it.answer);
-    return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, ch.length ? { pix: ai } : {}, st ? { psteps: st } : {});
+    return Object.assign(g, { pid: it.id || '', pans: ans, pkind: it.kind || '' }, ch.length ? { pix: ai } : {}, st ? { psteps: st } : {}, it.why ? { why: it.why, echo: it.echo || '' } : {});   // why, echo: the reason and the Class echo of its Steps (homework_why.py)
   }
   /* ---------------------------------------------------------------- 1c. help on an assessment (Tim, 23 Dec: "all assessments should be able
      to use tools, show me, and step by step animations for all problems"), &help=1. lessons/tests/help/<folder>.json names
@@ -1192,6 +1192,7 @@
         // in the lesson: its number as on the lesson's own slides (.badge, which every reader of a slide's words leaves out)
         `${embed ? `<b class="badge pb">${esc(o.n)}</b>` : ''}<div class="pp-body">${embed ? vis.replace(/<span class="pp-n">[^<]*<\/span>/, '') : vis}${isKey ? keyBlock(o) : wuAnswer(A, F.items[i], !!embed)}</div></section>`);
       if (embed) o.known = paperProb(F.items[i], {}).pans;     // the lesson's guide names the answer to look for
+      if (embed) o.echo = F.items[i].echo;       // and says its Class echo
       if (embed && F.items[i].fluency) o.fact = true;       // a quick fact's note names its skill ("Add 2; subtract 2"): the teacher reads the question
       // the question's own teaching card (Best tools, Make it, See it, Write it), when help is on (lessons/tests/help/)
       const H = help && help[o.id];
