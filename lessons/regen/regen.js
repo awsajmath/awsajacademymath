@@ -1488,7 +1488,7 @@
   // a word circled in a sentence (choices.pre / post: "4 is [less than] 5.") is told apart by its sentence, and a drawing the
   // teacher checks (meta.check 'teacher', types/pk.js) by its picture: the things given to copy or count on from
   // a claim to circle with boxes after it (choices.boxes) is told apart by its claim (the story) too
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') + (p.choices.boxes ? '|' + p.story : '') : '') + (!p.choices && p.meta && p.meta.check === 'teacher' ? '|' + p.picture : ''); }
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') + (p.choices.boxes ? '|' + p.story : '') : '') + (!p.choices && p.meta && (p.meta.check === 'teacher' || p.meta.picSig) ? '|' + p.picture : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {

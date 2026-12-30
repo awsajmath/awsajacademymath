@@ -160,6 +160,7 @@ def review_matches():
             r = dict(grade=g, lesson=L["id"], part=part, n=n, text=t, answer="" if p.get("a") is None else html.unescape(str(p["a"])))
             rows.append(dict(r, pic=bool(p.get("svg")) or "[PIC]" in t))
             srows.append(dict(r, pic=pic, pictext=cs.PicText(cs.pic_text(svg), svg)))
+            srows[-1]["pictext"].answer = r["answer"]
     REVIEW_OF.update(old)
     for r in rows:
         k = (r["lesson"], r["part"], r["n"])
@@ -297,6 +298,8 @@ def warm_rows():
             shown = other.get(f"{L['id']}|warm|{i}", {}).get("as")
             if shown:   # the slide shows another problem than the def: matched by the slide's
                 row.update(text=shown[0], answer=shown[1], pic=[])
+            row["pictext"] = cs.PicText("", "")  # no picture is read here; the geometry types read the answer from it
+            row["pictext"].answer = row["answer"]
             out.append(row)
     return out
 
@@ -498,6 +501,7 @@ G6 = {  # Grade 6 CCSS levels: (type, tier, label)
     "multdiv": [("g6_longdiv", 1, "6.NS.B.2 Long division"), ("g6_gcf", 0, "6.NS.B.4 Greatest common factor"), ("g6_exponent", 1, "6.EE.A.1 Exponents")],
     "fractions": [("g6_fracdiv", 1, "6.NS.A.1 Divide fractions by fractions"), ("g6_percent", 0, "6.RP.A.3c Percent of a number"), ("g6_ratio", 0, "6.RP.A.3a Equivalent ratios")],
     "measure": [("g6_ratio", 0, "6.RP.A.3a Equivalent ratios"), ("g6_decimal", 2, "6.NS.B.3 Multiply decimals")],
+    "geo": [("g6_triangle", 0, "6.G.A.1 Area of a triangle"), ("g6_triangle", 1, "6.G.A.1 Area of a triangle")],
     "stats": [("g6_mean", 0, "6.SP.B.5c The mean of a data set"), ("g6_mean", 1, "6.SP.B.5c The mean of a data set")],
 }
 G6_TYPE = {
@@ -565,6 +569,8 @@ FALLBACK = {  # when the chain has no Prerequisite that can be made: (type, para
     "fractions": [("fractions_parts", {"grade": "G1", "tier": 0}, "Equal parts"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
     "measure": [("count", {"grade": "K", "tier": 2}, "Count objects to 10"), ("compare", {"grade": "PK", "tier": 0}, "Which group has more?")],
     "stats": [("addsub_three", {"grade": "G1", "tier": 0}, "Add three numbers"), ("multdiv_share", {"grade": "G2", "tier": 0}, "Share equally")],
+    "geo": [("geo_pick", {"grade": "PK", "t": "circle", "tier": 0}, "Find the circle"), ("geo_pick", {"grade": "PK", "t": "triangle", "tier": 0}, "Find the triangle"),
+            ("geo_sides", {"grade": "K", "tier": 0}, "Count the sides")],
 }
 
 NEXT = {  # PK to Grade 3, when the chain has no harder lesson: the same strand in the next grades (type, params, label); one of each type
@@ -576,6 +582,8 @@ NEXT = {  # PK to Grade 3, when the chain has no harder lesson: the same strand 
     "fractions": [("fractions_compare", {}, "Compare fractions"), ("check_fraction", {}, "Is it right?"), ("fractions_of_amount", {}, "A fraction of an amount"), ("fractions_order", {}, "Order fractions"), ("check_decimal", {}, "Is it right?")],
     "measure": [("compare", {}, "Compare numbers"), ("order", {"dir": "up"}, "Order numbers"), ("addsub_missing", {}, "Find the missing number"), ("check_addsub", {}, "Is it right?")],
     "stats": [("addsub_missing", {}, "Find the missing number"), ("addsub_three", {}, "Add three numbers"), ("check_addsub", {}, "Is it right?"), ("order", {"dir": "up"}, "Order numbers")],
+    "geo": [("geo_sides", {}, "Count the sides"), ("geo_name", {}, "Name the shape"), ("geo_solidcount", {}, "Faces, edges and vertices"), ("geo_pick", {"t": "right angle"}, "Find the right angle"),
+            ("geo_measure", {}, "Measure angles"), ("geo_angle", {"k": "line"}, "Find the missing angle"), ("geo_coord", {}, "Coordinates")],
 }
 
 
@@ -589,6 +597,8 @@ def next_levels(fam, g):
 
 
 def family(t):
+    if t.startswith("geo_"):
+        return "geo"
     if t.startswith(("measure_", "rj_", "tt_", "clock_", "time_", "money_")):
         return "measure"
     if t.startswith(("stats_", "chart_")):
