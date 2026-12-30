@@ -493,7 +493,7 @@
    "Put the units in order: centimeter, inch, foot, yard.",
    "Pick 2 units: foot and inch.",
    "The foot is longer.",
-   "So 1 foot > 1 inch. Now find another way."
+   "So 1 foot > 1 inch. There are other ways too."
   ],
   "why": "Each unit has its own length.",
   "say": [

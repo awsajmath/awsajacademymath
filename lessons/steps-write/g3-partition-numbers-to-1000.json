@@ -559,7 +559,7 @@
    "Pick 3 digits that add to 8: 4, 3 and 1.",
    "Make a number: 431.",
    "It has 4 hundreds, 3 tens and 1 one.",
-   "So 431 = 400 + 30 + 1. Now find another way."
+   "So 431 = 400 + 30 + 1. There are other ways too."
   ],
   "why": "Each digit has a value from its place.",
   "say": [

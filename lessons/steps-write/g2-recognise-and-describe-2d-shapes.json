@@ -533,7 +533,7 @@
    "Pick a triangle. It has 3 sides.",
    "3 + 6 = 9, so I need 6 more sides.",
    "A hexagon has 6 sides.",
-   "So a triangle and a hexagon have 9 sides. Now find another way."
+   "So a triangle and a hexagon have 9 sides. There are other ways too."
   ],
   "why": "The number of straight sides tells the name.",
   "say": [

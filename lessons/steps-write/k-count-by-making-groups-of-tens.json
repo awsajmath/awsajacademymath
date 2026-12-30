@@ -458,7 +458,7 @@
    "Pick card 3 for the tens: 10, 20, 30.",
    "Pick card 5 for the ones.",
    "30 and 5 more is 35.",
-   "So 3 groups of ten and 5 more is 35. Now find another way."
+   "So 3 groups of ten and 5 more is 35. There are other ways too."
   ],
   "why": "The tens and the ones make the number.",
   "say": [

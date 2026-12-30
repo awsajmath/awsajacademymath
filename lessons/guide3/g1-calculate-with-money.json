@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 20 dh + 15 dh?",
+   "ask": "What is 25 + 10 + 5?",
    "look_for": {
     "right": "1: QR 7 · 2: 40 dirhams · 3: Ali QR 15, Lina QR 13. Ali has QR 2 more. · 4: Sara 25 dh · Omar 20 dh · Sara 40 dh · Omar 35 dh. Check: Sara's money − Omar's money = 5 dh.",
-    "mistake": "Writes 30 dh left, taking away only the juice."
+    "mistake": "2: Writes 3 dirhams, counting coins, not their value."
    }
   },
   {

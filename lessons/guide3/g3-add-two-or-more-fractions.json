@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Add 1 fifth + 2 fifths.",
-   "ask": "What is 5 + 2?",
+   "ask": "What is 1 fifth + 2 fifths?",
    "look_for": {
     "right": "3/5",
     "mistake": "Writes 3 tenths."
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "How many walks do we add?",
+   "ask": "What is 14 elevenths as a mixed number?",
    "look_for": {
     "right": "1: 3/5 · 2: 14/11 = 1 3/11 · 3: 1/8 + 2/8 + 5/8 = 1 · 1/8 + 3/8 + 4/8 = 1. These are the only 2 ways. The order can change.",
-    "mistake": "Adds only 2 of the 3 fractions."
+    "mistake": "2: Writes 8 elevenths: adds only 2 of the numerators."
    }
   },
   {

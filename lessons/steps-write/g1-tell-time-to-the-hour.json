@@ -419,7 +419,7 @@
    "After half past, we say minutes to the next hour.",
    "The next hour is 5 o'clock.",
    "Put the minute hand on 8. Count in 5s to 12: 20.",
-   "So it is 20 minutes to 5. Now find another way."
+   "So it is 20 minutes to 5. There are other ways too."
   ],
   "why": "After half past, we count the minutes to the next hour.",
   "say": [
@@ -476,7 +476,7 @@
    "The minute hand is on 10.",
    "Count in 5s to 12: 5, 10. That is 10 minutes to.",
    "We do not know the hour, so pick one: 4.",
-   "So it could be 10 minutes to 4. Now find another way."
+   "So it could be 10 minutes to 4. There are other ways too."
   ],
   "why": "The minute hand tells the minutes and the hour hand tells the hour.",
   "say": [

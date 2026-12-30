@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we circle groups of thirds.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 and 1 third",
     "mistake": "Circles groups of 2 or 4."

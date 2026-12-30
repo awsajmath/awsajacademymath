@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many chose a cat, a dog or a bird?",
+   "ask": "How many more chose a dog than a cat?",
    "look_for": {
     "right": "1: 8 · 2: fish (2) · 3: 4 blocks shaded · 4: 8 − 6 = 2 more · 5: Cat 3 · dog 5. Check: dog has 2 blocks more than cat.",
-    "mistake": "Adds only two of the pets."
+    "mistake": "4: Writes 14, adding 8 and 6 instead of subtracting."
    }
   },
   {

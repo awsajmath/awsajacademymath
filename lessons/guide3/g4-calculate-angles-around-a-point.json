@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "ask": "How did you find angle w in problem 4?",
    "look_for": {
     "right": "1: 300 · 2: 190 · 3: 90 · 4: 145 (145 + 70 = 215; 360 − 215 = 145) · 5: 165 (85 + 110 = 195; 360 − 195 = 165) · 6: 90°, 90°, 180° and 200°, 160° and 120°, 120°, 120° (each sum is 360°) · 7: 150° + 100° + 110° = 360° · 150° + 90° + 120° = 360° · 150° + 60° + 150° = 360°. Check: the other 2 angles add to 210°.",
-    "mistake": "5: Writes 330: takes 30 from 360°, not from the whole 70°."
+    "mistake": "4: Writes 215°: adds 145 + 70 and stops."
    }
   },
   {

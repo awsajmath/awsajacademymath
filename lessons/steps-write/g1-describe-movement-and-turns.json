@@ -351,7 +351,7 @@
    "The token faces up. Move 2 squares forward.",
    "Turn right. Now it faces right.",
    "Move 2 squares forward.",
-   "So the token stops at the house. Now find another way."
+   "So the token stops at the house. There are other ways too."
   ],
   "why": "There is more than 1 way to go.",
   "say": [

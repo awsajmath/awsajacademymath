@@ -426,7 +426,7 @@
    "It is lighter than 3 kg, so it has 2 kg.",
    "The grams must be more than 400.",
    "Pick 500 g.",
-   "So the bag could be 2 kg 500 g. Now find another way."
+   "So the bag could be 2 kg 500 g. There are other ways too."
   ],
   "why": "If the kilograms are the same, compare the grams.",
   "say": [

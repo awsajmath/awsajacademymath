@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we compare two number sentences with or =.",
+   "say": "Look at our path: today we compare two number sentences with <, > or =.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to find the missing number in an add or subtract sentence.",
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 38 + 12?",
+   "ask": "What is 12 + 6?",
    "look_for": {
     "right": "1: 4 + 3 < 4 + 5 · 2: 7 + 22 > 4 + 22 · 3: False. 12 + 6 = 18, and 17 is not 18. · 4: 8 + 3 > 6 + 4 · 8 + 6 > 4 + 3. 8 + 4 > 6 + 3 also works.",
-    "mistake": "Writes < for 38 + 12 and 38 − 12, mixing up the signs."
+    "mistake": "3: Circles True for 17 = 12 + 6 without adding."
    }
   },
   {

@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "In this problem we compare with or =.",
-   "ask": "What do you do first?",
+   "say": "In this problem we compare with <, > or =.",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "=, >",
     "mistake": "Writes = for 30 tens + 2 ones and 32."
@@ -150,7 +150,7 @@
    "say": "In this problem we exchange 1 thousand.",
    "ask": "How many hundreds are in 4,136 after the exchange?",
    "look_for": {
-    "right": "1,100 hundreds",
+    "right": "11 hundreds",
     "mistake": "Writes 100: forgets the 10 new hundreds."
    }
   },

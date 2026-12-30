@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "Which number does the arrow in problem 3 point to?",
+   "ask": "What number does the first jump after 80 land on?",
    "look_for": {
     "right": "1: 33, 34 · 36, 37, 38, 39 · 2: 32: 2 marks after 30. 39: 1 mark before 40. · 3: Between 80 and 90. It is 83. · 4: There are 6 numbers. 67, 68, 69, 71, 72, 73. Check both sides of 70.",
-    "mistake": "Writes 710 after 79."
+    "mistake": "3: Writes 84 for 83, counting the 80 mark as 1."
    }
   },
   {

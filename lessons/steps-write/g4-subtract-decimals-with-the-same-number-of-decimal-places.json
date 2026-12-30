@@ -381,7 +381,7 @@
    "Put 2 in the top tenths and 8 in the bottom tenths.",
    "2 − 8 needs an exchange: 12 − 8 = 4 tenths.",
    "5 ones − 3 ones = 2 ones.",
-   "So 6.2 − 3.8 = 2.4. Now find another way."
+   "So 6.2 − 3.8 = 2.4. There are other ways too."
   ],
   "why": "1 one is 10 tenths.",
   "say": [
@@ -432,7 +432,7 @@
    "1 tenth is not enough. Exchange 1 one for 10 tenths.",
    "Now there are 11 tenths. 7 tenths must be left.",
    "11 − 4 = 7.",
-   "So 7.15 − 2.45 = 4.70. Now find another way."
+   "So 7.15 − 2.45 = 4.70. There are other ways too."
   ],
   "why": "1 one is the same as 10 tenths.",
   "say": [

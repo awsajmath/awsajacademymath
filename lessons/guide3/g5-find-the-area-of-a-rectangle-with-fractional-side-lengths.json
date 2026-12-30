@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the area of the mat?",
+   "ask": "What is 1/2 × 1/4?",
    "look_for": {
     "right": "1: 1/8 square units · 2: 2/9 square units · 3: 2/10 m² (= 1/5 m²) · 4: 2/3 m × 2/5 m = 4/15 m² · 1/3 m × 4/5 m = 4/15 m². Also 4 thirds and 1 fifth. Check: multiply the 2 sides.",
-    "mistake": "Writing 1 1/4 m² by multiplying only the fractions."
+    "mistake": "1: Writes 2/6: adds the tops and the bottoms of 1/2 and 1/4."
    }
   },
   {

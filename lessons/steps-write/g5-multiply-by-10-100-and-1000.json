@@ -549,7 +549,7 @@
    "Choose × 100. The digits move 2 places left.",
    "Pick 2.35.",
    "2.35 × 100 = 235.",
-   "So 235 works. It is between 100 and 500. Now find another way."
+   "So 235 works. It is between 100 and 500. There are other ways too."
   ],
   "why": "Each × 10 moves every digit 1 place left.",
   "say": [
@@ -566,7 +566,7 @@
    "The 5 must end in the tens place.",
    "× 100 moves it 2 places left.",
    "2 places right of tens is tenths. Pick 2.5.",
-   "So 2.5 × 100 = 250. Now find another way."
+   "So 2.5 × 100 = 250. There are other ways too."
   ],
   "why": "Tenths × 100 become tens.",
   "say": [

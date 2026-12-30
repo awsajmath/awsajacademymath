@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Look at the unit first: kilograms are heavier than grams.",
+   "say": "Look at the unit first. 1 kg = 1,000 g.",
    "ask": "Which is heavier, 5 g or 5 kg?",
    "look_for": {
     "right": "5 kg is heavier than 5 g: kilograms are heavier.",

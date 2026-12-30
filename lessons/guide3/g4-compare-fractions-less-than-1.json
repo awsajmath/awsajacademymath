@@ -30,7 +30,7 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we compare two fractions and use or =.",
+   "say": "Look at our path: today we compare two fractions and use <, > or =.",
    "ask": "What did we learn last lesson?",
    "look_for": {
     "right": "We learned to change a mixed number into an improper fraction.",

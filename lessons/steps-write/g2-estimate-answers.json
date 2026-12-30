@@ -107,8 +107,8 @@
   "steps": [
    "607 is close to 600. 192 is close to 200.",
    "Estimate: 600 − 200 = 400.",
-   "Exact: exchange 1 hundred for 10 tens. 10 tens − 9 tens = 1 ten.",
-   "Ones: 7 − 2 = 5. Hundreds: 5 − 1 = 4.",
+   "Exact: ones first. 7 − 2 = 5. Then exchange 1 hundred for 10 tens.",
+   "Tens: 10 − 9 = 1. Hundreds: 5 − 1 = 4.",
    "So 607 − 192 = 415. It is close to 400."
   ],
   "why": "The estimate is close to the exact answer, so 415 is sensible.",
@@ -363,8 +363,8 @@
   "steps": [
    "806 is close to 800. 291 is close to 300.",
    "Estimate: 800 − 300 = 500.",
-   "Exact: exchange 1 hundred for 10 tens. 10 tens − 9 tens = 1 ten.",
-   "Ones: 6 − 1 = 5. Hundreds: 7 − 2 = 5.",
+   "Exact: ones first. 6 − 1 = 5. Then exchange 1 hundred for 10 tens.",
+   "Tens: 10 − 9 = 1. Hundreds: 7 − 2 = 5.",
    "So 806 − 291 = 515. It is close to 500."
   ],
   "why": "The estimate is close to the exact answer, so 515 is sensible.",
@@ -403,7 +403,7 @@
    "Pick a number closest to 300: 312.",
    "Pick a number closest to 200: 195.",
    "300 + 200 = 500.",
-   "So the numbers could be 312 and 195. Now find another way."
+   "So the numbers could be 312 and 195. There are other ways too."
   ],
   "why": "We use the closest hundreds to estimate.",
   "say": [
@@ -421,7 +421,7 @@
    "96 is closest to 100.",
    "198 is closest to 200.",
    "100 + 200 = 300. That is less than 650.",
-   "So Sara can buy the things for QR 96 and QR 198. Now find another way."
+   "So Sara can buy the things for QR 96 and QR 198. There are other ways too."
   ],
   "why": "An estimate shows quickly if the money is enough.",
   "say": [

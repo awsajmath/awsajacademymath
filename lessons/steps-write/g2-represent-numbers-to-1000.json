@@ -548,7 +548,7 @@
    "Count the pieces you see: 230.",
    "Pick 2 hidden pieces: 1 hundred and 1 one.",
    "That is 101 more. 230 + 101 = 331.",
-   "So the number could be 331. Now find another way."
+   "So the number could be 331. There are other ways too."
   ],
   "why": "The same number of pieces can have different values.",
   "say": [

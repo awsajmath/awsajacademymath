@@ -525,7 +525,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "2": "The 4th quadrant is down. Which cards can y be?"},
-  "goal": "We find: all the answers that work.",
+  "boxes": ["(1, −1), (1, −2), (2, −1), (2, −2)"], "goal": "We find: all the answers that work.",
   "steps": [
    "The 4th quadrant is right and down.",
    "x is positive: 1 or 2.",
@@ -541,6 +541,6 @@
    "and (2, −2)."
   ],
   "answer": "(1, −1), (1, −2), (2, −1) and (2, −2). There are 4.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The points are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["(1, −1) and (1, −2)", "(2, −1) and (2, −2)"]}]]}
  }
 }

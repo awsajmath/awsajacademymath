@@ -133,7 +133,7 @@
    "ask": "Is 1 left over?",
    "look_for": {
     "right": "even",
-    "mistake": "Says odd because 10 has a 1."
+    "mistake": "Says odd: counts one dot 2 times."
    }
   },
   {

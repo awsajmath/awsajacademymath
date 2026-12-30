@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we round 3,452 to the nearest 10.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3,450",
     "mistake": "Writes 3,500."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we round 7,329 to the nearest 100.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "7,300",
     "mistake": "Writes 7,330 (nearest 10)."
@@ -220,7 +220,7 @@
   {
    "n": 25,
    "say": "In this problem we round 6,700 to the nearest 1,000.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "7,000",
     "mistake": "Writes 6,000."

@@ -411,7 +411,7 @@
    "Try 4 as the whole number.",
    "1 third × 4 = 4 thirds. That is more than 1.",
    "Add 1 half. It is still more than 1.",
-   "So 2, 3 and 4 in this order work. Now find another way."
+   "So 2, 3 and 4 in this order work. There are other ways too."
   ],
   "why": "We multiply first, then we add.",
   "say": [
@@ -489,7 +489,7 @@
    "Double it: 4 1/2 m."
   ],
   "answer": "Perimeter = 4 1/2 m",
-  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["perimeter = ? m"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1]}]}, {"k": "eq", "rows": ["1 1/2 + 3/4 = 1 2/4 + 3/4 = 2 1/4"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["2 1/4 + 2 1/4 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "gk", "p": [["eq", "perimeter = {b:4 1/2 m}", 36]]}]]
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["perimeter = ? m"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1]}]}, {"k": "eq", "rows": ["1 1/2 + 3/4 = 1", "2/4 + 3/4 = 2 1/4"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["2 1/4 + 2 1/4 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [0, 3]], "sides": ["1 1/2 m", "3/4 m", "1 1/2 m", "3/4 m"], "right": [0, 1, 2, 3], "trace": [0, 1, 2, 3]}]}, {"k": "gk", "p": [["eq", "perimeter = {b:4 1/2 m}", 36]]}]]
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "How much of the perimeter is 1 length and 1 width?"},
@@ -498,7 +498,7 @@
    "The perimeter is 2 lengths and 2 widths: 3 m.",
    "1 length and 1 width are half of 3: 6 fourths.",
    "Break 6 fourths into 5 fourths and 1 fourth.",
-   "So the length is 5 fourths m and the width is 1 fourth m. Now find another way."
+   "So the length is 5 fourths m and the width is 1 fourth m. There are other ways too."
   ],
   "why": "The perimeter is 2 times the length and width together.",
   "say": [

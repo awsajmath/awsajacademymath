@@ -481,12 +481,12 @@
   var pending = null;
   function takeLink() {
     if (/^#setup$/.test(location.hash)) {                 // index.html#setup: open My class (the lesson Guide's "change" link)
-      try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { }
+      try { history.replaceState(history.state, "", location.href.split("#")[0]); } catch (e) { }
       var tries = 0, t = setInterval(function () { if (window.ReactDOM && document.getElementById("maTop") || ++tries > 100) { clearInterval(t); if (window.ReactDOM) openSetup(); } }, 100);
       return;
     }
     var c = fromHash(location.hash); if (!c) return;
-    try { history.replaceState(null, "", location.href.split("#")[0]); } catch (e) { }
+    try { history.replaceState(history.state, "", location.href.split("#")[0]); } catch (e) { }
     var mine = load();
     if (!mine || toHash(mine) === toHash(c)) { save(c); pending = { done: true, c: c }; } else pending = { c: c };
     window.dispatchEvent(new Event("awsaj-setup-link"));
@@ -658,7 +658,7 @@
     window.dispatchEvent(new Event(HVE));
   }
   // a groups entry left behind (Home pressed, or a reload) is wiped first, so Back always lands on the tiles
-  function openGroupsView() { try { if (history.state && history.state.awsajHome) history.replaceState(null, ""); history.pushState({ awsajHome: "groups" }, ""); } catch (e) { } setHomeView("groups"); window.scrollTo(0, 0); }
+  function openGroupsView() { try { if (history.state && history.state.awsajHome) history.replaceState({ maRoute: null }, ""); history.pushState({ awsajHome: "groups", maRoute: null }, ""); } catch (e) { } setHomeView("groups"); window.scrollTo(0, 0); }
   function closeGroupsView() { if (history.state && history.state.awsajHome === "groups") history.back(); else setHomeView(""); window.scrollTo(0, 0); }
   window.addEventListener("popstate", function (e) { setHomeView(e.state && e.state.awsajHome === "groups" ? "groups" : ""); });
   window.addEventListener("awsaj-pathway", function () { setHomeView(""); });   // the top bar's pathway switch shows that panel

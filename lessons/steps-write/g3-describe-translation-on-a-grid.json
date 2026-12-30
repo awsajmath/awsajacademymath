@@ -441,7 +441,7 @@
    "Put A at (6, 1).",
    "Go 4 squares left: 6 − 4 = 2.",
    "Go 2 squares up: 1 + 2 = 3.",
-   "So B is at (2, 3). Now find another way."
+   "So B is at (2, 3). There are other ways too."
   ],
   "why": "Every start point moves in the same way.",
   "say": [
@@ -492,7 +492,7 @@
    "A to B is 6 squares right and 4 squares up.",
    "First go 2 right and 3 up.",
    "6 − 2 = 4 and 4 − 3 = 1. Go 4 right and 1 up.",
-   "So I end at B (7, 5). Now find another way."
+   "So I end at B (7, 5). There are other ways too."
   ],
   "why": "The 2 translations add to make the whole move.",
   "say": [

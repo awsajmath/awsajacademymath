@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many cars are there before the 2 come?",
+   "ask": "What is 9 + 8 as 10 + something?",
    "look_for": {
     "right": "1: 1; 2; 12 · 2: 2; 7 · 3: 9 + 5 is the same as 10 + 4 · 8 + 6 is the same as 10 + 4. 7 + 7 also works.",
-    "mistake": "Stops at 14 and forgets the 2 more cars."
+    "mistake": "2: Writes 10 + 3 for 7 + 5, taking the wrong part from 5."
    }
   },
   {

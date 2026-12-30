@@ -221,7 +221,7 @@
    "Color 2 squares left of the line.",
    "Think: where do they land when I fold?",
    "Color those 2 squares on the right.",
-   "So there are 4 squares and both sides match. Now find another way."
+   "So there are 4 squares and both sides match. There are other ways too."
   ],
   "why": "On a line of symmetry, the 2 sides match when you fold.",
   "say": [
@@ -528,7 +528,7 @@
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Do the dots at the bottom match?"},
-  "goal": "We decide: is the picture symmetrical?",
+  "boxes": ["match"], "goal": "We decide: is the picture symmetrical?",
   "steps": [
    "The shape matches on both sides.",
    "Red is across from red at the top. They match.",

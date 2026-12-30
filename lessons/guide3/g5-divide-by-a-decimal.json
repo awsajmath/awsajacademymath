@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Make the divisor a whole number by multiplying both numbers by 10.",
+   "say": "Make the divisor a whole number. Multiply both numbers by 10 or by 100.",
    "ask": "How many groups of 0.2 fit in 1?",
    "look_for": {
     "right": "5 groups, so 1 ÷ 0.2 = 5.",

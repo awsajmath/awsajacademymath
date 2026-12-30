@@ -344,7 +344,7 @@
    "Pick 25 dh and 25 dh.",
    "25 + 25 = 50. Add 10 more.",
    "Count the coins: 3 coins.",
-   "So 25 + 25 + 10 = 60 dh. Now find another way."
+   "So 25 + 25 + 10 = 60 dh. There are other ways too."
   ],
   "why": "Different coins can make the same amount.",
   "say": [
@@ -389,7 +389,7 @@
   "fill": ["31"]
  },
  "youdo-7": {
-  "goal": "We find: all the answers that work.",
+  "boxes": ["15", "11", "10", "6"], "goal": "We find: all the answers that work.",
   "steps": [
    "QR 10 and QR 5 make QR 15.",
    "QR 10 and QR 1 make QR 11.",
@@ -405,7 +405,7 @@
    "11, 10 or 6."
   ],
   "answer": "QR 15, QR 11, QR 10 and QR 6. 4 totals.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The total could be QR 15, 11, 10 or 6."]}]]}
  },
  "youdo-0": {
   "asks": {"n": 4, "1": "How much more is 15 than 10?"},
@@ -462,7 +462,7 @@
  },
  "youdo-4": {
   "asks": {"n": 4, "2": "How can only 5 dh coins make 20 dh?"},
-  "boxes": ["10", "10", "", "", "5", "5", "5", "5"],
+  "boxes": ["10", "10", "5", "5", "5", "5"],
   "goal": "We find: 2 ways to make 20 dh.",
   "steps": [
    "Way 1: start with 10 dh. 10 more: another 10 dh.",

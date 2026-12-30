@@ -198,7 +198,7 @@
    "The total must round to 5. Choose 5.2.",
    "Pick 1 bag: 2.3 kg.",
    "5.2 − 2.3 = 2.9.",
-   "So the bags could be 2.3 kg and 2.9 kg. Now find another way."
+   "So the bags could be 2.3 kg and 2.9 kg. There are other ways too."
   ],
   "why": "5 tenths or more rounds up. Fewer rounds down.",
   "say": [
@@ -472,7 +472,7 @@
  },
  "youdo-8": {
   "asks": {"n": 4, "1": "Which rounds to 5: 5.46 or 5.64?"},
-  "goal": "We find: all the answers that work.",
+  "boxes": ["4.56", "4.65", "5.46"], "goal": "We find: all the answers that work.",
   "steps": [
    "With 4 ones: 4.56 and 4.65. Both round up to 5.",
    "With 5 ones: 5.46 rounds to 5. 5.64 rounds to 6.",
@@ -486,6 +486,6 @@
    "The numbers are 4.56, 4.65 and 5.46."
   ],
   "answer": "4.56, 4.65 and 5.46. There are 3 numbers.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are ?."]}], [{"k": "own"}, {"k": "eq", "rows": ["The numbers are 4.56, 4.65 and 5.46."]}]]}
  }
 }

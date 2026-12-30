@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "ask": "Which is greater: 2/3 of 30 or 4/5 of 20?",
    "look_for": {
     "right": "1: 12 (18 ÷ 3 = 6, 6 × 2 = 12) · 2: b) 40 (48 ÷ 6 = 8, 8 × 5 = 40) · 3: 2/3 of 30 = 20 and 4/5 of 20 = 16, so 2/3 of 30 is greater. · 4: 5, 6 and 7. With 4, the answer is exactly 20.",
-    "mistake": "Picks a) 8 in problem 2: stops after 48 ÷ 6 and does not multiply by 5."
+    "mistake": "3: Picks 4/5 of 20 because 4/5 is bigger: forgets the wholes are different."
    }
   },
   {

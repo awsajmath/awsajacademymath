@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your answers.",
-   "ask": "Why do we take 2 from 44?",
+   "ask": "What is 44 ÷ 11?",
    "look_for": {
     "right": "1: 30; 3; 33 · 2: 7; 44 · 3: 44, 55, 66 and 77.",
-    "mistake": "Stops at 44 players: forgets that 2 are hurt."
+    "mistake": "2: Writes 15 for 44: adds 11 + 4, not multiplies."
    }
   },
   {

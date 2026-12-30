@@ -364,7 +364,7 @@
    "Pick 3 groups of 4.",
    "3 × 4 = 12.",
    "Add 2 left over: 12 + 2 = 14.",
-   "So 14 ÷ 4 = 3 r 2. Now find another way."
+   "So 14 ÷ 4 = 3 r 2. There are other ways too."
   ],
   "why": "The remainder is what is left after equal groups.",
   "say": [

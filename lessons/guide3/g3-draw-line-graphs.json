@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "In this problem we complete a scale.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "15, 20",
     "mistake": "Writes 11."
@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we plot a table.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Points (0, 2), (1, 4), (2, 6), (3, 8), (4, 10) joined.",
     "mistake": "Going up first."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we choose a scale.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "c) 100s",
     "mistake": "Chooses 10s."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we explain a mistake.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Ali missed 6. The jumps must all be the same: 2s.",
     "mistake": "Says it is right."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "In this problem we plot and join.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Points (1, 3), (2, 5), (3, 4), (4, 8) joined.",
     "mistake": "Plots (3, 1), not (1, 3): goes up first."

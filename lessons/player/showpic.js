@@ -1,7 +1,7 @@
 /* Show answer finishes the picture (Tim, 25 Dec): the hands on the clock, the bars, the lines that match, the shaded parts, and a red
    ring round the right choice. magic.js calls draw() when Show answer opens on a slide and clear() when it closes.
    The marks and choices are made ahead of time by lessons/_kit/show_pics/build_show_pics.js, one file for each grade:
-     showpic/<grade>.json = {lesson id: {key: {m: [marks], n: which picture (0), u: one line-width unit, more: [[picture, marks, unit]] for an exit ticket with 2 pictures, p: [right choices], x: [crossed out], w: [words on the writing lines]}}}
+     showpic/<grade>.json = {lesson id: {key: {m: [marks], n: which picture (0), u: one line-width unit, more: [[picture, marks, unit]] for an exit ticket with 2 pictures, p: [right choices], x: [crossed out], w: [words on the writing lines], q: [what goes in the place of each "?"]}}}
    The key is made from the slide's words, its answer, its choices and its pictures, so a changed slide shows no old marks:
    run the build again. Marks are in the picture's own viewBox units (the "own" marks of cpa_types.js, plus hand, hub and c). */
 'use strict';
@@ -86,6 +86,19 @@
     for (let k = s; ; k = Math.max(least, k * .93)) { v.style.width = w * k + 'px'; v.style.height = h * k + 'px'; if (k === least || clash() <= was + 1) break; }
   }
 
+  // the "?" of the question's pictures ("? cm", "b = ?"): Show answer writes the number there in red.
+  // "" = nothing (the finished picture has it), " " = only the "?" goes, ">3 cm" = starts where the "?" starts, "~4.20" = smaller, for a narrow box
+  const asks = sec => pics(sec).flatMap(v => [...v.querySelectorAll('text')]).filter(t => !t.closest('[data-mg]') && /\?/.test(t.textContent));
+  function fillAsks(sec, vals) {
+    const over = new Map(); asks(sec).forEach((t, i) => { if (vals[i] == null || t.classList.contains('mg-hid')) return; const how = /^[>~]?/.exec(vals[i])[0], val = vals[i].slice(how.length); const g = document.createElementNS(NS, 'g'), f = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(val); g.setAttribute('data-mg', 'pic'); g.setAttribute('pointer-events', 'none');
+      if (f) { const b = t.getBBox(), z = b.height * (how === '~' ? .46 : .62); if (how === '~') b.x -= z * .5; const w = Math.max(f[2].length, f[3].length) * z * .66, x = f[1] ? b.x + z * 1.15 + w / 2 : b.x + b.width / 2, y = b.y + b.height / 2, T = (s, x, y, z) => `<text x="${x}" y="${y}" font-size="${z}" font-family="Andika, sans-serif" font-weight="700" fill="${RED}" text-anchor="middle" dominant-baseline="central">${s}</text>`;
+        g.innerHTML = (f[1] ? T(f[1], x - w / 2 - z * .6, y, z * 1.3) : '') + T(f[2], x, y - z * .62, z) + `<path d="M${x - w / 2} ${y}H${x + w / 2}" stroke="${RED}" stroke-width="${z * .09}"/>` + T(f[3], x, y + z * .66, z); }
+      else { const c = t.cloneNode(true), w = document.createTreeWalker(c, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) n.data = n.data.replace('?', val.trim()); if (how === '>') { c.setAttribute('x', t.getBBox().x); c.style.textAnchor = 'start'; } if (how === '~') c.style.fontSize = parseFloat(getComputedStyle(t).fontSize) * .72 + 'px'; c.style.fill = RED; c.style.fontWeight = '700'; g.appendChild(c); }
+      t.classList.add('mg-hid'); if (!val) return; t.after(g);
+      let v = t.ownerSVGElement; while (v.ownerSVGElement) { if (!v.hasAttribute('data-mg-over')) v.setAttribute('data-mg-over', JSON.stringify([v.getAttribute('style'), v.getAttribute('viewBox')])); v.style.overflow = 'visible'; v = v.ownerSVGElement; } over.set(v, [...(over.get(v) || []), g]); });
+    // an answer wider than its "?" at the edge of the picture
+    over.forEach((G, v) => { if (!v.hasAttribute('data-mg-over')) v.setAttribute('data-mg-over', JSON.stringify([v.getAttribute('style'), v.getAttribute('viewBox')])); v.style.overflow = 'visible'; const k = v.getScreenCTM(); if (!k) return; const I = k.inverse(), B = G.map(g => g.getBoundingClientRect()), x = Math.min(...B.map(r => r.left)) * I.a + I.e, y = Math.min(...B.map(r => r.top)) * I.d + I.f; fit(sec, v, { getBBox: () => ({ x, y, width: Math.max(...B.map(r => r.right)) * I.a + I.e - x, height: Math.max(...B.map(r => r.bottom)) * I.d + I.f - y }) }); });
+  }
   // from: the slide that the marks were made for (a row of the You Do answers slide with the same picture)
   const drawAs = (row, from, slideKey) => draw(row, slideKey, from);
   function draw(sec, slideKey, from) {
@@ -108,6 +121,7 @@
         fit(sec, v, g);
       }
     }
+    (d.q || []).length && fillAsks(sec, d.q);
     // the words on the writing lines ("because ____"), in order
     const lines = [...sec.querySelectorAll('.wline')].filter(e => !e.closest('.answer')); (d.w || []).forEach((w, i) => { if (!w || !lines[i] || lines[i].firstChild) return; const s = document.createElement('span'); s.className = 'mg-word'; s.setAttribute('data-mg', 'word'); try { window.AwsajMagic.ans.fracText(s, w); } catch (e) { s.textContent = w; } lines[i].appendChild(s); });
     const ch = choices(sec);

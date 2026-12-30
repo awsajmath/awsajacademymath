@@ -3686,7 +3686,7 @@
    "Pick a number less than 300 for Hamad: 250.",
    "600 − 250 = 350. Mona has 350.",
    "350 − 250 = 100.",
-   "So Mona has 100 more. Now find another way."
+   "So Mona has 100 more. There are other ways too."
   ],
   "why": "The 2 parts add to 600.",
   "say": [
@@ -4038,7 +4038,7 @@
    "Pick a number for Monday: 500.",
    "Tuesday is 100 more: 600.",
    "Both days: 500 + 600 = 1,100.",
-   "So 2,000 − 1,100 = 900 pens are left. Now find another way."
+   "So 2,000 − 1,100 = 900 pens are left. There are other ways too."
   ],
   "why": "We take away the pens from both days.",
   "say": [
@@ -5379,7 +5379,7 @@
    "Pick the smaller number: 100.",
    "Add 300. The bigger number is 400.",
    "100 + 400 = 500. That is less than 1,000.",
-   "So 100 and 400 work. Now find another way."
+   "So 100 and 400 work. There are other ways too."
   ],
   "why": "The bigger number is the smaller number and 300 more.",
   "say": [

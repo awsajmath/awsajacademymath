@@ -477,7 +477,7 @@
    "Look at the top side. It goes 2 squares out on each side.",
    "Go down 3 squares from each end.",
    "Join the 2 ends at the bottom.",
-   "So the rectangle has 4 sides, and both sides match. Now find another way."
+   "So the rectangle has 4 sides, and both sides match. There are other ways too."
   ],
   "why": "Each corner has a partner the same distance from the line.",
   "say": [

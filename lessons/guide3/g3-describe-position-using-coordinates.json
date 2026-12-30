@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "Write the coordinates of the circle.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "(3, 5)",
     "mistake": "Writes (5, 3)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Write the coordinates of 4 points.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "A (6, 9), B (2, 7), C (2, 1), D (8, 1)",
     "mistake": "Counts squares, not lines."

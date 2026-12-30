@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Let's check your You Do answers.",
-   "ask": "What is 47 + 6?",
+   "ask": "What is 645 + 7?",
    "look_for": {
     "right": "1: 50; 53. 47 + 6 = 53. · 2: +5 to 650, +2 to 652. 652. · 3: 58 + 4 = 62 · 57 + 5 = 62 · 55 + 7 = 62. There are 7 ways, from 53 + 9 to 59 + 3.",
-    "mistake": "Writes 63 dh for 3: stops after adding the 6 dh."
+    "mistake": "2: Writes 6,412: writes 12 ones without making a new ten."
    }
   },
   {

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How do you find two equal angles when one is 90°?",
+   "ask": "How much is left after the right angle in problem 4?",
    "look_for": {
     "right": "1: a = 180° − 110° = 70° · 2: b = 180° − 140° = 40° · 3: d = 180° − 110° = 70° · 4: 90° + 30° + 60° = 180° · 90° + 45° + 45° = 180° · 90° + 20° + 70° = 180°. Check: the other 2 angles add to 90°.",
-    "mistake": "Writing 90° for each of the 2 equal angles."
+    "mistake": "4: Makes the 2 angles add to 180°, and forgets the 90°."
    }
   },
   {

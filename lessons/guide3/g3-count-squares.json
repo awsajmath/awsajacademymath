@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we count a rectangle.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "12 squares",
     "mistake": "Writes 14 (counts edges)."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we find area in square units.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "18 square units",
     "mistake": "Getting 17 or 19."

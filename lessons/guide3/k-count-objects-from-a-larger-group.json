@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Let's learn 3 words: count out, group and left.",
+   "say": "Let's learn 2 words: count out and group.",
    "ask": "What does “count out” mean?",
    "look_for": {
     "right": "Count out means take that many.",
@@ -151,7 +151,7 @@
    "ask": "Which problems did you get right?",
    "look_for": {
     "right": "1: 4 balls circled; 4 · 2: 5 circled. 3 not circled. Check: the 2 numbers make 8 apples.",
-    "mistake": "Writes 8: counts all the cubes."
+    "mistake": "1: Writes 8: counts every ball, not just 4."
    }
   },
   {

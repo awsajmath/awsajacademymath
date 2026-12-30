@@ -301,7 +301,7 @@
    "4 m is 3 m and 1 m more.",
    "1 m = 100 cm.",
    "Write the last meter in cm.",
-   "So 3 m 100 cm = 4 m. Now find another way."
+   "So 3 m 100 cm = 4 m. There are other ways too."
   ],
   "why": "Each meter is 100 cm.",
   "say": [
@@ -332,7 +332,7 @@
    "3 m = 300 cm. 2 m = 200 cm.",
    "Pick a piece longer than 200 cm: 210 cm.",
    "300 − 210 = 90.",
-   "So the pieces are 210 cm and 90 cm. Now find another way."
+   "So the pieces are 210 cm and 90 cm. There are other ways too."
   ],
   "why": "The 2 pieces together make the whole rope.",
   "say": [

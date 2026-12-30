@@ -86,7 +86,7 @@
    "Make 385. The ones: 5 is less than 6. Exchange 1 ten.",
    "15 − 6 = 9 ones.",
    "7 − 4 = 3 tens. 3 − 1 = 2 hundreds.",
-   "So 385 − 146 = 239, with 1 exchange. Now find another way."
+   "So 385 − 146 = 239, with 1 exchange. There are other ways too."
   ],
   "why": "1 ten is 10 ones.",
   "say": [
@@ -444,7 +444,7 @@
   "fill": ["8", "2"]
  },
  "youdo-7": {
-  "goal": "We find: all the answers that work.",
+  "boxes": ["?", "0", "1", "2", "3", "4"], "goal": "We find: all the answers that work.",
   "steps": [
    "Look at the tens. We take away 5 tens.",
    "With 5 or more tens, there is no exchange.",

@@ -280,7 +280,7 @@
    "Try the prime number 7.",
    "30 − 7 = 23.",
    "The factors of 23 are 1 and 23. It is prime.",
-   "So 7 + 23 = 30. Now find another way."
+   "So 7 + 23 = 30. There are other ways too."
   ],
   "why": "Both numbers have only 2 factors.",
   "say": [
@@ -451,7 +451,7 @@
    "Try 1 and 3. That makes 13.",
    "2, 3 and 5 do not divide 13.",
    "The factors of 13 are 1 and 13.",
-   "So 13 is prime. Now find another way."
+   "So 13 is prime. There are other ways too."
   ],
   "why": "A prime number has exactly 2 factors.",
   "say": [

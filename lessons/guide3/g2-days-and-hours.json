@@ -160,7 +160,7 @@
    "ask": "How many days are in 72 hours?",
    "look_for": {
     "right": "1: 24 · 2: 3 · 3: 50 hours · 60 hours · 70 hours. Any whole number from 49 to 71.",
-    "mistake": "3: writes 96: does not subtract the 24 school hours."
+    "mistake": "2: Writes 4: counts one jump of 24 too many."
    }
   },
   {

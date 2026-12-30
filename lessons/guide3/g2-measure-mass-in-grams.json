@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your You Do answers.",
-   "ask": "What is the mass of 1 box?",
+   "ask": "What is the mass of the eraser?",
    "look_for": {
     "right": "1: 200 g · 2: 450 g · 3: 10 g; 60 g · 4: b) 200 g · 5: 210 g, 220 g, 230 g and 240 g.",
-    "mistake": "5: writes 150 g for 1 box: forgets to share by 3."
+    "mistake": "3: Writes 6 g: counts the intervals but forgets each is 10 g."
    }
   },
   {

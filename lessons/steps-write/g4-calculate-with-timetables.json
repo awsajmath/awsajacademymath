@@ -522,7 +522,7 @@
    "Pick a start before 10:00: 09:45.",
    "From 09:45 to 10:00 is 15 minutes.",
    "35 − 15 = 20 more minutes.",
-   "So the trip is 09:45 to 10:20. Now find another way."
+   "So the trip is 09:45 to 10:20. There are other ways too."
   ],
   "why": "1 hour is 60 minutes, so we stop at 10:00.",
   "say": [

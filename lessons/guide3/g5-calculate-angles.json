@@ -58,10 +58,10 @@
   {
    "n": 7,
    "say": "Name the fact: 90°, 180° or 360°.",
-   "ask": "What is angle a?",
+   "ask": "Which fact do we use for angles on a straight line?",
    "look_for": {
-    "right": "a = 180° − 65° = 115°, because the angles are on a straight line.",
-    "mistake": "Says 295°: takes 65 from 360, not 180."
+    "right": "Angles on a straight line add to 180°.",
+    "mistake": "Uses 360° for a straight line."
    }
   },
   {

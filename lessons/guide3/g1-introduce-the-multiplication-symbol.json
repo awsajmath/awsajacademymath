@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 2 × 5?",
+   "ask": "How many groups are there in problem 1?",
    "look_for": {
     "right": "1: 4 groups of 5 · 4 × 5 = 20 · 2: 10 + 10 + 10 · 3: 5 + 5 + 5 = 15 → 3 × 5 = 15 · 2 + 2 + 2 = 6 → 3 × 2 = 6. 3 groups of 10 make 30. That also works.",
-    "mistake": "3: draws 5 groups of 2: swaps the groups and the number in each."
+    "mistake": "1: Writes 4 + 5 for 4 × 5."
    }
   },
   {
