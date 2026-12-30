@@ -69,7 +69,7 @@ class DriveExportTest(unittest.TestCase):
             self.assertEqual(len(parts), 4, r['Drive folder path'])
             self.assertIn(parts[1], ['Reception'] + ['Year %d' % i for i in range(1, 7)])
             self.assertTrue(parts[3][:2].isdigit(), parts[3])
-            self.assertTrue(r['Drive file name'].startswith(parts[3] + ' - '), r['Drive file name'])
+            self.assertTrue(r['Drive file name'].startswith((parts[3][:12], 'Lesson ' + parts[3][:2] + ' - ')), r['Drive file name'])
 
     def test_year3_matches_drive(self):
         y3 = sorted(b['folder'] for k, b in self.ex.blocks['blocks'].items() if k.startswith('Year 3 '))

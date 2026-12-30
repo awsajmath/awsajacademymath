@@ -119,3 +119,9 @@ Only Year 3's folders were seen on Drive; its 12 names in the map match them exa
 2. **Block folder names**: 85 of 97 are guesses. Recommendation: before uploading, the coordinator lists the real block folders in each Year (read only), fixes drive_blocks.json, re-runs the script and the checks. Nothing new is made at block level.
 3. **Lessons with no WRM step (68)**: new folder "90 Awsaj custom lessons" in each Year. Recommendation: yes; one clear folder beats guessing a block for each.
 4. **Intervention pathway folder**: main has no pathway PDFs, so each rung folder gets a "Steps and lessons" list (CSV) pointing to the lesson folders, and the rung assessments sit in Training. Recommendation: also add Drive shortcuts to each rung's assessments in its rung folder, and upload weekly quizzes only if they stay as PDFs.
+
+## Update: names that Windows can open (30 December 2026)
+
+- Google Drive for desktop puts about 94 characters in front of each path, and Windows opens 260 at most. Lesson folder names are now cut at a word (48 characters or fewer), and a file inside a long folder is called "Lesson 07 - Homework.pdf". The longest whole path is 255.
+- Three Grade 1 lessons (Use arrays, The 5 times-table, The 5 and 10 times-tables) name Spring Block 1 (Money) in their own label. They are filed in Spring Block 2 (Multiplication and division) through `lesson_fixes` in `drive_blocks.json`. The labels on the site are not changed.
+- 13,308 files without the group packets.

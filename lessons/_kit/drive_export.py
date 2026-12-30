@@ -51,6 +51,8 @@ LESSONS_TOP = 'Lessons'
 ASSESS_TOP = 'Training/Assessments 2026-27'
 PATHWAY_TOP = 'Intervention pathway'
 QUIZ_TOP = 'Weekly quizzes'
+LONGEST_LABEL = ' - No writing access cards.pdf'
+PATH_MAX = 160       # Windows opens 260 characters at most, and the shared drive's own folders take about 95
 FAMILY_TOP = 'Family pages'
 CHALLENGE_TOP = 'Challenge problems'
 MATERIALS_TOP = 'Printable materials'
@@ -101,6 +103,16 @@ def safe_name(s):
     s = re.sub(r'[\x00-\x1f\x7f]', '', s)
     s = re.sub(r'\s+', ' ', s).strip(' .')
     return s
+
+
+def short_title(s, n):
+    """A title cut at a word to at most n characters, so that Windows can open the file (260 characters for the whole path)."""
+    if len(s) <= n:
+        return s
+    s = s[:n + 1].rsplit(' ', 1)[0].rstrip(' ,-(.')
+    while re.search(r' (a|an|the|of|to|in|on|and|or|is|by|with|for|from|its|when|which|you|that|as)$', s):
+        s = s.rsplit(' ', 1)[0].rstrip(' ,-(.')
+    return s + ')' if s.count('(') > s.count(')') else s
 
 
 def name_problems(name):
@@ -184,6 +196,7 @@ class Export:
             rec = {'slug': slug, 'id': L.get('id', slug), 'grade': grade, 'title': L.get('title', slug),
                    'wrm': wrm, 'year': gy.get(grade, ''), 'block': '', 'step': '', 'folder': None,
                    'mapped': False, 'how': ''}
+            wrm = self.blocks.get('lesson_fixes', {}).get(slug, wrm)    # lessons whose own label names the wrong block
             m = WRM_RE.match(wrm)
             if m:
                 year, season, bn, step = m.group(1), m.group(2), int(m.group(3)), int(m.group(4))
@@ -240,13 +253,15 @@ class Export:
         for rec, _ in recs:
             if not rec['mapped']:
                 continue
-            title = safe_name(rec['title'])
+            title = short_title(safe_name(rec['title']), 48)
             if rec['how'] == 'review':
                 strand = safe_name(rec['strand_name'])
                 parent = '%s/%s/Review lessons' % (PATHWAY_TOP, strand)
                 lf = title
             else:
                 parent = '%s/%s/%s' % (LESSONS_TOP, rec['year'], rec['block_folder'])
+                # Windows: the longest path has to leave room for the files inside
+                title = short_title(title, min(48, PATH_MAX - len(parent) - len(LONGEST_LABEL) - 2 - 3 - len('Lesson 00')))
                 lf = '%02d %s' % (rec['nn'], title) if rec['how'] != 'mixed review' else '%02d Mixed review' % rec['nn']
                 if rec['year'] != gy.get(rec['grade']):
                     lf += ' (%s)' % GRADE_NAME.get(rec['grade'], rec['grade'])
@@ -269,6 +284,12 @@ class Export:
                 continue
             folder = '%s/%s' % (rec['parent'], rec['lesson_folder'])
             rec['folder'] = folder
+            # the file repeats the lesson's name, shorter where the whole path would be too long for Windows
+            room = PATH_MAX - len(folder) - 1 - len(LONGEST_LABEL)
+            name = rec['lesson_folder']
+            if len(name) > room:
+                name = short_title(name, room) if room >= 26 or not rec.get('nn') else 'Lesson %02d' % rec['nn']
+            rec['file_title'] = name
             d = 'lessons/%s' % rec['slug']
             # PDFs the page says it has
             for key in ('sheet', 'extra', 'cards'):
@@ -279,18 +300,18 @@ class Export:
                 self.issues['missing PDF'].append('%s/sheet.pdf (every lesson needs a practice sheet)' % d)
             for fname, label, kind in LESSON_FILES:
                 if self.exists('%s/%s' % (d, fname)):
-                    self.add('%s/%s' % (d, fname), folder, '%s - %s.pdf' % (rec['lesson_folder'], label), kind,
+                    self.add('%s/%s' % (d, fname), folder, '%s - %s.pdf' % (rec['file_title'], label), kind,
                              rec['grade'], rec['year'], rec['block'], rec['step'])
             for fname, label, kind in PAPER_FILES if self.papers else []:
                 p = os.path.join(self.papers, rec['slug'], fname)
                 if os.path.isfile(p):
-                    self.add(p, folder, '%s - %s.pdf' % (rec['lesson_folder'], label), kind,
+                    self.add(p, folder, '%s - %s.pdf' % (rec['file_title'], label), kind,
                              rec['grade'], rec['year'], rec['block'], rec['step'])
             for fname in sorted(os.listdir(os.path.join(self.root, d))):
                 if fname.endswith('.pdf') and fname not in KNOWN_LESSON_PDFS:
                     label = safe_name(fname[:-4].replace('-', ' ').replace('_', ' ').capitalize())
                     self.issues['unrecognized lesson PDF'].append('%s/%s (filed as "%s")' % (d, fname, label))
-                    self.add('%s/%s' % (d, fname), folder, '%s - %s.pdf' % (rec['lesson_folder'], label),
+                    self.add('%s/%s' % (d, fname), folder, '%s - %s.pdf' % (rec['file_title'], label),
                              'lesson-other', rec['grade'], rec['year'], rec['block'], rec['step'])
 
     # ---------- assessments
