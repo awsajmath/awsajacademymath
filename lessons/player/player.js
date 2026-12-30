@@ -3143,10 +3143,10 @@
       if (own.dataset.meta) el.dataset.meta = own.dataset.meta; el.dataset.copy = '1'; }
     else {
       // no tools: the row still comes when the problem has a Class echo script (its button is the row's chip, Tim 14 Dec)
-      const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
-      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
+      const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript()), al = !!(window.AwsajAlways && window.AwsajAlways.any());      // al: the Column method and the Area model are always there (tk/always.js)
+      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo && !al) return;
       let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).map(toolSwap).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
+      l = (Array.isArray(l) ? l : []).map(toolSwap).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo && !al) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
@@ -3178,6 +3178,7 @@
     sc.onload = () => { let n = 0; document.querySelectorAll('.gbest').forEach(el => { if (el.querySelector('.gbrow') && bestOff(el).length) { bestFill(el, el._lbl); n++; } }); if (n) try { window.AwsajStems.chip(); } catch (e) { } if (n) try { window.AwsajGuide3.sched(); } catch (e) { } }; }
   // the tool kit came after the lesson (tk/later.js): the Rounding tool can now join the best tools row of a rounding problem
   window.addEventListener('awsaj:tools', () => { try {
+    if (window.AwsajAlways && window.AwsajAlways.any() && $('guide').classList.contains('open')) { const gb = $('guideBody'), at = gb ? gb.scrollTop : 0; renderGuide(); if (gb) gb.scrollTop = at; return; }
     const R = window.AwsajRounding; if (!R || !TOOLS.rounding || ![...document.querySelectorAll('#guide .gbest')].some(el => bestParse(el).list.some(c => c.k === 'rounding') && !el.querySelector('.gbb[data-k="rounding"]'))) return;
     const gb = $('guideBody'), at = gb ? gb.scrollTop : 0; renderGuide(); if (gb) gb.scrollTop = at;
   } catch (e) { console.error(e); } });

@@ -374,7 +374,7 @@
   }
   // a fraction of a fraction on a unit square: an / ad across (columns), bn / bd down (rows), the parts where they cross; st: the step
   function fracScene(D, w, h) {
-    const fs = clamp(Math.min(w / 22, h / 9), 19, 32), U = Math.ceil(D.an / D.ad), top = fs * 1.35 + 20, capH = D.cap ? fs * 1.35 + 12 : 0, L = chipW(`${D.bn}/${D.bd}`, fs, 'g') + 28;
+    const fs = clamp(Math.min(w / 22, h / 9), 19, 32), U = Math.ceil(D.an / D.ad), top = fs * 1.35 + 20, capH = D.cap ? fs * 1.35 + 12 : 0, bt = D.names ? D.names[1] : `${D.bn}/${D.bd}`, L = chipW(bt, fs, 'g') + 28;
     const sq = Math.min((w - 2 * L - (U - 1) * 6) / U, h - top - capH - 12, 420), W0 = sq * U + (U - 1) * 0, x0 = (w - W0) / 2, y0 = top + 4 + Math.max(0, (h - top - capH - 10 - sq) / 2), cw = sq / D.ad, ch = sq / D.bd, st = D.st || 4;
     let g = '', a = '', b = '', o = '';
     for (let u = 0; u < U; u++) g += `<rect x="${e1(x0 + u * sq)}" y="${e1(y0)}" width="${e1(sq)}" height="${e1(sq)}" fill="#fff"/>`;
@@ -385,9 +385,9 @@
     for (let c = 1; c < D.ad * U; c++) la += ln(x0 + c * cw, y0, x0 + c * cw, y0 + sq, 2); if (st >= 2) for (let r = 1; r < D.bd; r++) lb += ln(x0, y0 + r * ch, x0 + W0, y0 + r * ch, 2);
     let fr = ''; for (let u = 0; u < U; u++) fr += `<rect x="${e1(x0 + u * sq)}" y="${e1(y0)}" width="${e1(sq)}" height="${e1(sq)}" fill="none" stroke="#1d2733" stroke-width="5"/>`;
     g += `<g data-m="fa">${a}</g><g data-m="fb">${b}</g>${o}<g>${la}</g><g data-m="fbl">${lb}</g>${fr}`;
-    const by = y0 - 10, bx = x0 - 12, aw = D.an * cw, bh = D.bn * ch, an = D.an > D.ad ? `${Math.floor(D.an / D.ad)}${D.an % D.ad ? ` ${D.an % D.ad}/${D.ad}` : ''}` : `${D.an}/${D.ad}`;
+    const by = y0 - 10, bx = x0 - 12, aw = D.an * cw, bh = D.bn * ch, an = D.names ? D.names[0] : D.an > D.ad ? `${Math.floor(D.an / D.ad)}${D.an % D.ad ? ` ${D.an % D.ad}/${D.ad}` : ''}` : `${D.an}/${D.ad}`;
     g += `<path data-m="lab" d="M${e1(x0 + 2)} ${e1(by + 5)} V${e1(by)} H${e1(x0 + aw - 2)} V${e1(by + 5)}" fill="none" stroke="#e07a1f" stroke-width="4"/>` + chip('la', x0 + aw / 2, by - 7 - fs * 0.67, an, fs, 'o');
-    if (st >= 2) g += `<path data-m="lbb" d="M${e1(bx + 5)} ${e1(y0 + 2)} H${e1(bx)} V${e1(y0 + bh - 2)} H${e1(bx + 5)}" fill="none" stroke="#1e8a4c" stroke-width="4"/>` + chip('lb', bx - 8, y0 + bh / 2, `${D.bn}/${D.bd}`, fs, 'g', { a: 'end' });
+    if (st >= 2) g += `<path data-m="lbb" d="M${e1(bx + 5)} ${e1(y0 + 2)} H${e1(bx)} V${e1(y0 + bh - 2)} H${e1(bx + 5)}" fill="none" stroke="#1e8a4c" stroke-width="4"/>` + chip('lb', bx - 8, y0 + bh / 2, bt, fs, 'g', { a: 'end' });
     if (D.cap) g += chip('cap', w / 2, y0 + sq + 10 + fs * 0.67, D.cap.t, fs, D.cap.k);
     return { svg: g, W: w, H: h };
   }

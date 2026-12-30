@@ -1347,7 +1347,7 @@
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
     const askH = show && !ctx.tr && (st.ask || st.wait) ? askStep(ctx, st.ask ? i : i - 1) : '';
-    let eq = p.eq ? slideWords(ctx, p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!ctx.s.all)) : '';
+    let eq = p.eq ? slideWords(ctx, p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!(ctx.s.all || ctx.s.right))) : '';
     if (askH && (st.ask ? i + 1 : i) >= n) eq = String(eq).replace(/(<span class="eq-box"[^>]*>)(<\/span>)/, '$1<b class="dm-q">?</b>$2');
     v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
@@ -2388,6 +2388,7 @@
     const real = c => Object.keys(c).some(x => x !== 'k' && x !== 'label');
     const hit = list.find(c => keys.includes(c.k) && real(c));
     if (hit) { const c = Object.assign({}, hit); if (c.k !== key) c.k = key; return c; }
+    { const c = window.AwsajAlways && window.AwsajAlways.setup(def.key); if (c) return Object.assign({}, c, { k: key }); }      // Column method, Area model: the problem's own sum
     if (def.key === 'hundred') {
       const L = window.LESSON || {}, txt = (L.notes || []).join(' ').replace(/&quot;/g, '"');
       const m = txt.match(/"k":\s*"hundred"[^}]*?"multiples":\s*(\d+)/) || String(L.title || '').match(/\bmultiples of (\d+)\b/i);

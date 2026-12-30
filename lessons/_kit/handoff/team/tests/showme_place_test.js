@@ -21,7 +21,7 @@ const CASES = [
   ["column","mul1","g5-area-and-perimeter",1,3,{"op":"x","a":345,"b":6},7,["2,070"]],
   ["column","short","g5-subtract-mixed-numbers",1,3,{"op":"÷","a":"2,016","b":6,"layout":"short"},8,["336"]],
   ["column","long1","g5-circles",4,1,{"op":"÷","a":"74","b":"2"},9,["37"]],
-  ["column","mul2d","g5-introduction-to-long-division",22,7,{"op":"x","a":124,"b":23},11,["2,852"]],
+  ["column","mul2d","g5-introduction-to-long-division",22,7,{"op":"x","a":124,"b":23},15,["2,852"]],
   ["column","long2d","g5-division-using-factors",21,5,{"op":"÷","a":"3,024","b":"36","mode":"steps"},10,["84"]],
   ["column","rem","g5-solve-multi-step-problems",22,-1,{"op":"÷","a":268,"b":6,"mode":"steps","layout":"short"},6,["44 r 4"]],
   ["column","mul4","g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",7,-1,{"op":"×","a":4232,"b":2,"mode":"steps"},6,["8,464"]],
