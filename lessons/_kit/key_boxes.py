@@ -9,6 +9,8 @@ It reads the page with the numbers written in the boxes, and stops at
   false     a sum with the boxes filled in that is not true, for example 7 + 5 = [13]
   repeat    a box that only says again the number printed before it, for example "36 is [36]" where the letter C belongs
   missing   a "Find all" question with one box, and one number in it where the answer line has a list
+  words     a box that holds a piece of the answer line, for example "small · False" or "36/100 ="
+  factor    a pair that does not make the number, for example 4 × [12] for the factors of 24
 Looked at by eye and right: OK in this file."""
 import html as H, json, os, re, sys
 from fractions import Fraction
@@ -84,6 +86,9 @@ def look(c, ans, b, drawn):
         if not ans or not re.fullmatch(NUM, v.strip()) or val(v) in full or val(v) in derived(ans, t, v): continue
         if re.fullmatch(r'\d', v) and v in ''.join(x for x in re.findall(NUM, ans) if len(re.sub(r'\D', '', x)) > 1): continue      # one digit of a longer number, in a column
         bad.append(('answer', v))
+    bad += [('words', v) for v in all_ if ' · ' in v or re.search(r'^\s*%|.=\s*$', v)]
+    m = re.search(r'\bfactors of (\d+)\b', t)
+    if m: bad += [('factor', f'{x} × {y}') for x, y in re.findall(r'(?<![\d×] )(?<!\d)(\d+) × ⟦\s*(\d+)\s*⟧(?!\s*[=×⟦\d])', t) if int(x) * int(y) != int(m[1])]
     for line in t.split('\n'):
         for s, ok in true(line):
             if not ok: bad.append(('false', re.sub(r'[⟦⟧]', '', s)))
