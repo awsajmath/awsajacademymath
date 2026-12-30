@@ -26,7 +26,7 @@ const LESSONS = {
   tenframe: ['pk-1-more', 'k-1-more-1-less', 'g1-10-more-10-less', 'g1-fact-families-addition-and-subtraction-bonds-within-20'],
   fractionbar: ['k-describe-turns', 'g3-understand-improper-fractions', 'g4-add-fractions-with-total-greater-than-1', 'g5-add-and-subtract-any-two-fractions'],
   partwhole: ['k-number-bonds-within-10', 'g1-count-money-pounds-and-pence', 'g1-introduction-to-parts-and-whole', 'g2-add-1s-across-a-10'],
-  factfamily: ['k-fact-families-the-eight-facts', 'g1-subtract-two-2-digit-numbers-across-a-10', 'g3-7-times-table-and-division-facts'],
+  factfamily: ['k-fact-families-the-eight-facts', 'g2-inverse-operations', 'g3-7-times-table-and-division-facts'],
   barmodel: ['g1-block-diagrams', 'g1-divide-by-10', 'g2-add-and-subtract-mass', 'g4-add-and-subtract-fractions-with-the-same-denominator'],
   bar: ['g1-hours-in-a-day', 'g1-minutes-in-an-hour'],
   column: ['g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange', 'g3-divide-a-2-digit-number-by-a-1-digit-number-2', 'g5-add-and-subtract-decimals', 'g1-add-two-2-digit-numbers-across-a-10'],

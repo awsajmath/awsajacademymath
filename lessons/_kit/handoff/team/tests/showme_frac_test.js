@@ -79,7 +79,7 @@ const S = [
   {"l": "g3-add-two-or-more-fractions", "s": 10, "p": null, "key": "wedo-0", "c": {"k": "fractioncircles", "den": 9, "shaded": 6}, "kind": "missing", "eq": "2/9 + 4/9 = 6/9", "a": "4/9"},
   {"l": "g3-add-and-subtract-1s-10s-100s-and-1000s", "s": 1, "p": 2, "key": "warm-2", "c": {"k": "fractioncircles", "den": 5, "shaded": 3}, "kind": "most", "eq": "Greater:3/5", "a": "35"},
   {"l": "g1-count-in-fractions-up-to-a-whole", "s": 9, "p": null, "key": "wedo-0", "c": {"k": "fractioncircles", "den": 3, "shaded": 2}, "kind": "name", "eq": "Shaded = 2/3", "a": "2/3 (2 parts colored)"},
-  {"l": "g2-non-unit-fractions-of-a-set-of-objects", "s": 19, "p": null, "key": "wedo-2", "c": {"k": "fractioncircles", "den": 4, "shaded": 3}, "kind": "of-amount", "eq": "3/4of12 = 9", "a": "Disagree. Divide by 4 (the denominator): 3. Multiply by 3 (t"},
+  {"l": "g2-non-unit-fractions-of-a-set-of-objects", "s": 19, "p": null, "key": "wedo-2", "c": {"k": "fractioncircles", "den": 4, "shaded": 3}, "kind": "of-amount", "eq": "3/4 of 12 = 9: Disagree", "a": "Disagree. Divide by 4 (the denominator): 3. Multiply by 3 (t"},
   {"l": "g2-compare-and-order-non-unit-fractions", "s": 12, "p": null, "key": "wedo-3", "c": {"k": "fractioncircles", "den": 10, "shaded": 3}, "kind": "order", "eq": "Smallest first:1/103/107/109/10", "a": "1/10 , 3/10 , 7/10 , 9/10"},
   {"l": "g2-partition-the-whole", "s": 4, "p": 2, "key": "pre-2", "c": {"k": "fractioncircles", "den": 8, "shaded": 0}, "kind": "parts", "eq": "Equal parts = 8", "a": ""},
   {"l": "g2-compare-and-order-non-unit-fractions", "s": 21, "p": null, "key": "youdo-5", "c": {"k": "fractioncircles", "den": 8, "shaded": 3}, "kind": "pick", "eq": "5/8 , 7/8are greater than3/8", "a": "5/8 and 7/8"},
