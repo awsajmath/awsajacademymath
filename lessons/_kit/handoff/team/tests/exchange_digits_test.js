@@ -16,7 +16,7 @@ const TIMES = { 'g3-multiply-a-2-digit-number-by-a-1-digit-number': [[10, '1'], 
   'g4-multiply-a-3-digit-number-by-a-2-digit-number': [[9, '1,1,1,1'], [17, '1,1']], 'g4-multiply-a-4-digit-number-by-a-2-digit-number': [[9, '1,1,1'], [10, '1,1,1,1,1']],
   'g5-multiply-decimals-by-integers': [[10, '2'], [17, '2,3'], [24, '5']], 'g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number': [[8, '1,1,2,4'], [9, '1,1,2,2,2,2']] };
 // lesson: slides (counted from 1) where Show answer draws the answer into the picture
-const LATE = { 'g4-subtract-from-a-mixed-number': [8, 12, 20], 'g4-subtract-two-mixed-numbers': [8, 14, 25], 'g3-divide-a-2-digit-number-by-a-1-digit-number-1': [8, 9, 10], 'g3-convert-between-pounds-and-pence': [10, 12], 'g3-multiply-by-10': [9, 22],
+const LATE = { 'g4-subtract-from-a-mixed-number': [8, 12, 20], 'g4-subtract-two-mixed-numbers': [8, 14], 'g3-divide-a-2-digit-number-by-a-1-digit-number-1': [8, 9, 10], 'g3-convert-between-pounds-and-pence': [10, 12], 'g3-multiply-by-10': [9, 22],
   'g2-turns-and-angles': [9, 14], 'k-make-equal-groups-grouping': [8], 'g4-recognise-equivalent-fractions': [9, 10], 'g5-factors': [10], 'g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number': [9, 10] };
 
 const dividing = () => {   // in the page: [what the small digits must be, what they are] of the open slide's short division

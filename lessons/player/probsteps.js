@@ -5917,6 +5917,7 @@
     const n = e.target.closest('#next, #apNext, #sbar [data-sb="next"]'), b = !n && e.target.closest('#prev, #apPrev, #sbar [data-sb="prev"], #sbar [data-sb="back"]');
     if (!n && !b) return;
     e.stopPropagation(); e.preventDefault();
+    if (e.target.closest('#sbar') && window.AwsajBar && window.AwsajBar.tapped && window.AwsajBar.tapped()) return;      // one press of the bar's button is one step (30 Dec: it was two)
     if (n) next(); else back();
   }, true);
   // a new slide or the sheet view: the steps close

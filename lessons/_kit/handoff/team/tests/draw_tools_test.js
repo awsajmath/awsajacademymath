@@ -446,7 +446,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
           const bt = document.querySelector('#sbar [data-sb=answer]'); return { key, off: !bt || bt.disabled || bt.hidden }; }, i);
         if (!s.key) continue; pk++; if (s.off) { poff++; continue; }
         await p.click('#sbar [data-sb=answer]'); await wait(300);
-        const look = () => p.evaluate(i => { const d = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe').contentDocument; return d.querySelectorAll('[data-mg-on], .mg-circ, [data-mg=note]').length; }, i);
+        const look = () => p.evaluate(i => { const d = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe').contentDocument; return d.querySelectorAll('[data-mg-on], .mg-circ, [data-mg=note], .mg-note, [data-mg-rev]').length; }, i);
         let n2 = await look(); for (let n = 0; n < 12 && !n2; n++) { await wait(250); n2 = await look(); }      // a long homework page takes a moment
         if (n2 > 0) pw++;
         await p.click('#sbar [data-sb=answer]'); await wait(200);
