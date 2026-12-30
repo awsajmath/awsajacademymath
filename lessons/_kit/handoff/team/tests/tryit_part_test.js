@@ -4,6 +4,7 @@
 'use strict';
 require('./teacher_view.js');
 require('./tools_ready.js');
+const { report } = require('./still_there.js'), GONE = [];      // a tool that its problem does not offer any more is left out and named
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const arg = process.argv.slice(2), PORT = +(arg.find(a => /^\d+$/.test(a)) || 8991), ONLY = arg.find(a => !/^\d+$/.test(a));
@@ -82,6 +83,7 @@ const LIVE = `const c = AwsajTK.live().filter(x => x.root.isConnected).pop();`;
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${L}/index.html?layout=aplus&bar=simple`);
       await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 60000 });
       await p.evaluate(q => { const T = AwsajNav.toc, t = (typeof T === 'function' ? T() : T).flatMap(t => t.items).find(i => i.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, Q); await p.waitForTimeout(800);
+      if (!await p.evaluate(k => [...document.querySelectorAll('.gbb')].some(x => x.dataset.k === k), K)) { GONE.push(`${L} ${Q} ${K}`); await p.close(); continue; }
       await p.evaluate(k => { [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(); }, K); await p.waitForTimeout(1000);
       await click('[data-mode="try"]'); await p.waitForTimeout(400);
       for (;;) {
@@ -110,5 +112,6 @@ const LIVE = `const c = AwsajTK.live().filter(x => x.root.isConnected).pop();`;
     await p.close(); moves[K] = (moves[K] || 0) + nm; if (errs.length) bad++;
     console.log(`${errs.length ? 'FAIL' : 'ok  '} ${K} ${L} ${Q}: ${nm} move${nm === 1 ? '' : 's'}${errs.length ? '\n     ' + errs.join('\n     ') : ''}`);
   }
+  if (!report(GONE, CASES.filter(PART).length)) bad++;
   await b.close(); console.log('moves:', JSON.stringify(moves), bad ? `${bad} FAILED` : 'all passed'); process.exit(bad ? 1 : 0);
 })();

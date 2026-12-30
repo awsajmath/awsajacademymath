@@ -7,6 +7,7 @@
 'use strict';
 require('./teacher_view.js');
 require('./tools_ready.js');
+const { report } = require('./still_there.js'), GONE = [];      // a tool that its problem does not offer any more is left out and named
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW), A = process.argv.slice(2);
 const PART = (([i, n]) => (x, j) => !n || j % n === +i)((process.env.SHARD || '').split('/'));   // SHARD=0/4 runs the first of 4 parts
@@ -60,6 +61,7 @@ const T = (c, m) => { if (c) ok++; else { bad++; console.log('   FAIL ' + m); } 
     try {
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${les}/index.html?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 60000 });
       await p.evaluate(q => { const N = AwsajNav.toc, t = (typeof N === 'function' ? N() : N).flatMap(x => x.items).find(x => x.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, key); await ms(800);
+      if (!await p.evaluate(k => [...document.querySelectorAll('.gbb')].some(x => x.dataset.k === k), tool)) { GONE.push(nm); await p.close(); continue; }
       await p.evaluate(k => [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(), tool); await ms(1000); await click('[data-mode="try"]'); await ms(400);
       let end = false, mv = 0;
       for (let g = 0; g < 14 && !end; g++) {
@@ -85,5 +87,6 @@ const T = (c, m) => { if (c) ok++; else { bad++; console.log('   FAIL ' + m); } 
     } catch (e) { T(false, `${nm}: ${String(e).slice(0, 200)}`); }
     await p.close();
   }
+  if (!report(GONE, L.length)) bad++;
   await b.close(); console.log('moves:', Object.entries(moves).map(x => x.join(' ')).join(', ')); console.log(`${L.length} real problems, ${ok} checks passed, ${bad} failed`); process.exit(bad ? 1 : 0);
 })();
