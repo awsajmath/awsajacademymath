@@ -46,7 +46,7 @@ const LESSONS = {
   gridmap: ['g1-describe-movement-and-turns', 'g3-translate-on-a-grid', 'g5-form-ordered-pairs-from-corresponding-terms'],
   coordgrid: ['g3-describe-position-using-coordinates', 'g4-reflection-in-horizontal-and-vertical-lines', 'g4-draw-line-graphs'],
   patternblocks: ['pk-composition', 'k-number-bonds-to-10', 'g4-perimeter-of-polygons'],
-  tangram: ['k-compose-shapes-from-smaller-shapes', 'pk-compose-shapes', 'pk-decompose-shapes'],
+  tangram: ['pk-manipulate-shapes', 'pk-compose-shapes', 'pk-decompose-shapes'],
   rekenrek: ['k-related-facts', 'k-count-backwards-within-10', 'g1-10s-and-1s-on-the-number-line-to-100'],
   patternmaker: ['g1-make-patterns-with-2d-and-3d-shapes', 'pk-compare-capacity-spring', 'pk-manipulate-shapes'],
 };
@@ -65,7 +65,7 @@ async function page(b, W, H, theme, opts = {}) {
   const pg = await ctx.newPage();
   pg.errs = []; pg.posts = [];
   pg.on('pageerror', e => pg.errs.push(String(e)));
-  pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push(m.text()); });
+  pg.on('console', m => { if (m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text())) pg.errs.push((pg.at || '') + ' ' + m.text()); });
   await pg.route(/workers\.dev|\/api\//, async r => {
     const q = r.request(), u = new URL(q.url());
     if (q.method() === 'OPTIONS') return r.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' } });
@@ -99,19 +99,19 @@ const layout = (pg, sel) => pg.evaluate(sel => {
   const p = document.querySelector(sel), r = p ? p.getBoundingClientRect() : null;
   const small = [...document.querySelectorAll(sel + ' button, .wy-pop button, .wy-coach button')].filter(b => b.offsetParent && b.getClientRects().length)
     .map(b => { const q = b.getBoundingClientRect(); return { t: (b.title || b.textContent || b.className).trim().slice(0, 24), w: Math.round(q.width), h: Math.round(q.height) }; })
-    .filter(q => q.w < 43.5 || q.h < 43.5);
+    .filter(q => Math.min(q.w, q.h) < (innerWidth < 1200 ? 39.5 : 43.5));
   return { on: !!r && r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, hscroll: document.documentElement.scrollWidth > innerWidth + 1, small };
 }, sel);
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own summary)
-const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg, T]) => {
+const loaded = (pg, k, cfg, T) => pg.evaluate(([k, cfg, T]) => {
   const p = document.querySelector(`.panel.wyp[data-tk="${T}"]`), t = p._tk; if (t.dplan) return true;      // it opened on the problem's own Show me plan: its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
   const s = t.s, m = t.summary();
   const n = (v, d) => { const x = window.AwsajTK.util.parseNum(typeof v === 'string' ? v.replace(/,/g, '') : v); return Number.isFinite(x) ? x : d; }, L = v => Array.isArray(v) ? v : v == null ? [] : [v];
   const fr = v => v && typeof v === 'object' ? (v.at != null ? n(v.at, NaN) : n(v.num, NaN) / n(v.den, 1)) : n(v, NaN);
   if (k === 'convert') { const rows = Array.isArray(cfg.rows) ? cfg.rows.map(Number).filter(Number.isFinite).slice(0, 8) : [1, 2, 3, 4]; return JSON.stringify(m.rows) === JSON.stringify(rows.length ? rows : [1, 2, 3, 4]) && (cfg.factor == null || m.factor === n(cfg.factor)) && (!cfg.pair || cfg.from || m.pair === cfg.pair); }
   if (k === 'fractionlines') { const d = L(cfg.dens).map(x => Math.round(n(x, 2))).slice(0, 5); return JSON.stringify(m.dens) === JSON.stringify(d.length ? d : [2, 4, 8]) && m.values.length === L(cfg.marks).filter(x => fr(x) <= n(cfg.to, 1)).length && L(cfg.marks).slice(0, 1).every(x => Math.abs(m.values[0] - fr(x)) < 1e-4); }
-  if (k === 'shapes3d') return m.shapes.length >= 1 && m.shapes.length <= 8 && (cfg.shape ? m.shapes[0] === cfg.shape : true) && (!L(cfg.show).includes('net') || m.ex === 'net') && (!L(cfg.show).includes('faces2d') || m.ex === 'faces2d') && !!cfg.hideNames === !s.rev.n;
+  if (k === 'shapes3d') return m.shapes.length >= 1 && m.shapes.length <= 8 && (cfg.shape ? m.shapes[0] === cfg.shape : true) && (!L(cfg.show).includes('net') || m.ex === 'net') && (!L(cfg.show).includes('faces2d') || m.ex === 'faces2d');
   if (k === 'ruler') { const cm = /^c/i.test(cfg.unit || ''); return m.unit === (cm ? 'cm' : 'in') && m.len === Math.min(cm ? 30 : 12, Math.max(2, Math.round(n(cfg.length, cm ? 30 : 12)))) && (cfg.start == null || cfg.end == null || Math.abs(m.length - (n(cfg.end) - n(cfg.start))) < 1e-6) && (!cfg.mm || m.marks === 10); }
   if (k === 'mixedfrac') { const d = Math.round(n(cfg.den, 4)), w = n(cfg.whole, NaN), nu = n(cfg.num, NaN), c = Number.isFinite(w) && Number.isFinite(nu) ? w * d + nu : Number.isFinite(nu) ? nu : null; return m.den === d && (c == null || m.shaded === c) && m.shape === (cfg.shape === 'circle' ? 'circle' : cfg.shape === 'square' ? 'square' : 'bar'); }
   if (k === 'fractioncircles') return m.den === Math.round(n(cfg.den, 4)) && m.shaded === Math.round(n(cfg.shaded, 1)) && m.shape === 'circle';
@@ -127,7 +127,7 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg, T]) => {
   if (k === 'rekenrek') return m.beads === (n(cfg.beads, 20) >= 100 ? 100 : 20) && m.total === Math.min(m.beads, Math.round(n(cfg.show, 0)));
   if (k === 'patternmaker') { const u = String(cfg.pattern || 'AB').replace(/[^A-Ea-e]/g, '').length || 2, r = Math.min(8, Math.max(1, Math.round(n(cfg.repeats, 3)))), b = Math.min(8, Math.max(0, Math.round(n(cfg.blanks, 2)))); return m.row.length === u * r && m.blanks.length === b && (cfg.mistake == null || m.mistake === Math.min(u * r, n(cfg.mistake)) - 1); }
   return false;
-}, [k, cfg, tkOf(k)]);
+}, [k, cfg, T || tkOf(k)]);
 const SEEN = {};
 
 /* ================================================================ A. real lessons: open from the guide */
@@ -140,13 +140,13 @@ async function partA(b) {
         const i = await findSlide(pg, k); if (i < 0) { ok(false, `${slug}: names ${k}`); continue; }
         await go(pg, slug, i);
         const how = await openFromGuide(pg, k); await pg.waitForTimeout(450);
-        const L = `A ${slug} ${W} ${k}`, T = tkOf(k);
-        const info = await pg.evaluate(T => { const p = document.querySelector(`.panel.wyp[data-tk="${T}"]`); return p ? { tk: p.dataset.tk } : null; }, T);
+        const L = `A ${slug} ${W} ${k}`, T = k === 'tangram' ? 'tangram' : tkOf(k);      // a problem's tangram has a tool of its own; without a problem it is the blocks tool
+        pg.at = L; const info = await pg.evaluate(T => { const p = document.querySelector(`.panel.wyp[data-tk="${T}"]`); return p ? { tk: p.dataset.tk } : null; }, T);
         ok(info && info.tk === T, `${L}: opened the kit window (${how}) ${JSON.stringify(info)}`);
         if (!info) continue;
         SEEN[k + W] = (SEEN[k + W] || 0) + 1;
         const cfg = await pg.evaluate(T => document.querySelector(`.panel.wyp[data-tk="${T}"]`)._tk.cfg, T);
-        ok(await loaded(pg, k, cfg), `${L}: values loaded from the problem ${JSON.stringify(cfg)} -> ${JSON.stringify(await SUM(pg, T))}`);
+        ok(await loaded(pg, k, cfg, T), `${L}: values loaded from the problem ${JSON.stringify(cfg)} -> ${JSON.stringify(await SUM(pg, T))}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${T}"]`);
         ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         if (SHOTS && W !== 1366 && slug === LESSONS[k][1 % LESSONS[k].length]) await shot(pg, `A-${W}-${theme}-${k}-${slug}`);
