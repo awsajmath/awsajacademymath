@@ -1,4 +1,4 @@
-/* The 45-minute PD deck: one slide at a time, scaled to fit. Taps on a slide never move it (the slides have buttons);
+/* The PD deck, Session 1 and Session 2: one slide at a time, scaled to fit. Taps on a slide never move it (the slides have buttons);
    arrows, Page Up / Page Down, Home / End or the bar move. T timer, N presenter notes. Stamps stay on this computer. */
 (function () {
   'use strict';
@@ -10,7 +10,8 @@
   function pd() { try { return window.top !== window && window.top.AwsajPD || null; } catch (e) { return null; } }
   function go(i) {
     i = Math.max(0, Math.min(N - 1, i)); S[cur].classList.remove('on'); cur = i; S[i].classList.add('on');
-    var p = +S[i].dataset.p; $('#dots button').forEach(function (b, k) { b.className = k === p ? 'on' : k < p ? 'past' : ''; });
+    var dd = $('#dots .dot'), at = dd.findIndex(function (b) { return b.dataset.go === S[i].dataset.p; }); dd.forEach(function (b, k) { b.className = 'dot' + (k === at ? ' on' : k < at ? ' past' : ''); });
+    $('#dots .sl').forEach(function (b) { b.classList.toggle('on', b.dataset.ses === S[i].dataset.s); });
     document.getElementById('num').textContent = (i + 1) + ' / ' + N; draw();
     try { history.replaceState(null, '', '#' + (i + 1)); } catch (e) { } var P = pd(); if (P && P.deckAt) P.deckAt(i + 1);
   }
@@ -18,7 +19,7 @@
   var ac; function ding() { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); [660, 880].forEach(function (f, i) { var o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + i * .22; o.frequency.value = f; g.gain.setValueAtTime(.18, t); g.gain.exponentialRampToValueAtTime(.001, t + .5); o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + .5); }); } catch (e) { } }
   function fmt(t) { return Math.floor(t / 60) + ':' + ('0' + t % 60).slice(-2); }
   function chip(b) {
-    var s = +b.dataset.secs; if (b._t) { clearInterval(b._t); b._t = 0; b.className = 'chip'; b.textContent = fmt(s); return; }
+    var s = +b.dataset.secs; if (b._t) { clearInterval(b._t); b._t = 0; b.className = 'chip'; b.textContent = 'Timer'; return; }
     var end = Date.now() + s * 1000; b.className = 'chip run';
     b._t = setInterval(function () { var l = Math.max(0, Math.round((end - Date.now()) / 1000)); b.textContent = fmt(l); if (!l) { clearInterval(b._t); b._t = -1; b.className = 'chip done'; ding(); } }, 250);
   }
@@ -28,9 +29,11 @@
   function draw() {
     var o = load();
     $('.team').forEach(function (t) { $('button', t).forEach(function (b) { var on = (o[t.dataset.act] || []).indexOf(b.dataset.k) >= 0; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.style.background = on ? D.col[b.dataset.k] : ''; }); });
-    var A = $('.team').map(function (t) { return t.dataset.act; }).filter(function (a, i, l) { return l.indexOf(a) === i; }), H = $('#dots button').map(function (b) { return b.querySelector('span').textContent; });
-    document.getElementById('board').innerHTML = '<table><tr><th></th>' + A.map(function (a) { return '<th>' + a + '. ' + esc(H[a]) + '</th>'; }).join('') + '</tr>' + TEAMS.map(function (k) {
-      return '<tr><th style="background:' + D.col[k] + '">' + nm(k) + '</th>' + A.map(function (a) { var on = (o[a] || []).indexOf(k) >= 0; return '<td data-a="' + a + '" data-k="' + k + '" class="' + (on ? 'on' : '') + '">' + (on ? '✓' : '') + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    $('.board').forEach(function (B) {
+      var A = B.dataset.acts.split(',');
+      B.innerHTML = '<table><tr><th></th>' + A.map(function (a) { return '<th>' + a + '. ' + esc(D.acts[a]) + '</th>'; }).join('') + '</tr>' + TEAMS.map(function (k) {
+        return '<tr><th style="background:' + D.col[k] + '">' + nm(k) + '</th>' + A.map(function (a) { var on = (o[a] || []).indexOf(k) >= 0; return '<td data-a="' + a + '" data-k="' + k + '" class="' + (on ? 'on' : '') + '">' + (on ? '✓' : '') + '</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    });
   }
   $('.team').forEach(function (t) { TEAMS.forEach(function (k) { var b = document.createElement('button'); b.type = 'button'; b.dataset.k = k; b.textContent = nm(k); t.appendChild(b); }); });
   // the grade pickers
@@ -39,8 +42,8 @@
     p.innerHTML = '<div class="tiles">' + D.grades.map(function (g, i) { return '<button type="button" data-g="' + i + '" style="background:' + D.col[g.k] + '" aria-pressed="false">' + g.k + '</button>'; }).join('') + '</div><div class="res"><p class="em">Tap a grade.</p></div>';
     p.addEventListener('click', function (e) {
       var b = e.target.closest('[data-g]'); if (!b) return; var g = D.grades[b.dataset.g]; $('[data-g]', p).forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
-      p.querySelector('.res').innerHTML = p.dataset.pick === 'tests' ? g.tests.map(function (t) { return '<div class="row"><small>' + esc(g.name) + '</small><span>' + esc(t.t) + ', Form A</span>' + link(t.paper, 'Paper') + link(t.key, 'Key', 'key') + '</div>'; }).join('')
-        : g.less.map(function (l) { return '<div class="row"><small>' + l.p + '</small><span>' + esc(l.t) + '</span>' + link(l.u, 'Open') + '</div>'; }).join('');
+      p.querySelector('.res').innerHTML = p.dataset.pick === 'tests' ? g.tests.map(function (t) { return '<div class="row"><small>' + esc(g.name) + '</small><span>' + esc(t.t) + ', Form A</span>' + link(t.paper, 'Paper') + link(t.key, 'Key', 'key') + '</div>'; }).join('') + '<p class="gv">' + esc(g.gv) + '</p>'
+        : g.less.map(function (l) { return '<div class="row"><small>' + l.p + '</small><span>' + esc(l.t) + '</span><em>' + l.d + '</em>' + link(l.u, 'Open') + '</div>'; }).join('');
     });
   });
   document.addEventListener('click', function (e) {
@@ -49,9 +52,10 @@
     if ((b = q('.chip'))) return chip(b);
     if ((b = q('.ch button'))) { var c = b.closest('[data-a]'), ok = b.dataset.i === c.dataset.a; b.className = ok ? 'yes' : 'no'; if (ok) c.classList.add('won'); return; }
     if ((b = q('.team button'))) return flip(b.closest('.team').dataset.act, b.dataset.k);
-    if ((b = q('#board td'))) return flip(b.dataset.a, b.dataset.k);
+    if ((b = q('.board td'))) return flip(b.dataset.a, b.dataset.k);
     if ((b = q('.ht'))) { var m = b.closest('.map'), i = +b.dataset.h - 1; b.classList.toggle('on'); [$('.ring', m)[i], $('.mk', m)[i]].forEach(function (x) { x.classList.toggle('show', b.classList.contains('on')); }); return; }
     if (q('#next')) return go(cur + 1); if (q('#back')) return go(cur - 1); if (q('#nb')) return deck.classList.toggle('shownotes');
+    if ((b = q('[data-ses]'))) return go(S.findIndex(function (s) { return s.dataset.s === b.dataset.ses; }));
     if ((b = q('[data-go]'))) go(S.findIndex(function (s) { return s.dataset.p === b.dataset.go; }));
   });
   document.addEventListener('keydown', function (e) {

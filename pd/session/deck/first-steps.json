@@ -1,5 +1,5 @@
 {
- "note": "From the school calendar on the site, for 3 January 2027. Assessment = what Set up my groups step 3 names.",
+ "note": "From the school calendar on the site, for 2027-01-03. day = the date on the site, teach = the first day students are in school for it (school starts 2027-01-04); give = the day for the strand assessment (given: its day was before the holiday, so only a class that has not taken it gives it now). Assessment = what Set up my groups step 3 names.",
  "grades": [
   {
    "grade": "PK4",
@@ -12,16 +12,25 @@
    "first": {
     "Standard": {
      "day": "2027-01-10",
+     "teach": "2027-01-10",
+     "give": "2027-01-04",
+     "given": false,
      "title": "Represent 6, 7 and 8",
      "link": "lessons/pk-represent-6-7-and-8/"
     },
     "Priority": {
      "day": "2027-01-10",
+     "teach": "2027-01-10",
+     "give": "2027-01-04",
+     "given": false,
      "title": "1 more",
      "link": "lessons/pk-1-more/"
     },
     "Essential": {
      "day": "2027-01-10",
+     "teach": "2027-01-10",
+     "give": "2027-01-04",
+     "given": false,
      "title": "Represent 6, 7 and 8",
      "link": "lessons/pk-represent-6-7-and-8/"
     }
@@ -38,16 +47,25 @@
    "first": {
     "Standard": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Measure mass",
      "link": "lessons/k-measure-mass/"
     },
     "Priority": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Heavier and lighter",
      "link": "lessons/k-heavier-and-lighter/"
     },
     "Essential": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Measure mass",
      "link": "lessons/k-measure-mass/"
     }
@@ -68,16 +86,25 @@
    "first": {
     "Standard": {
      "day": "2027-01-06",
+     "teach": "2027-01-06",
+     "give": "2027-01-04",
+     "given": false,
      "title": "Measure length using objects",
      "link": "lessons/k-measure-length-using-objects/"
     },
     "Priority": {
      "day": "2027-01-06",
+     "teach": "2027-01-06",
+     "give": "2027-01-04",
+     "given": false,
      "title": "Measure length with cubes",
      "link": "lessons/g1-measure-in-centimetres/"
     },
     "Essential": {
      "day": "2027-01-06",
+     "teach": "2027-01-06",
+     "give": "2027-01-04",
+     "given": false,
      "title": "Measure length using objects",
      "link": "lessons/k-measure-length-using-objects/"
     }
@@ -98,16 +125,25 @@
    "first": {
     "Standard": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Measure and estimate in inches and feet",
      "link": "lessons/g2-measure-and-estimate-in-inches-and-feet/"
     },
     "Priority": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Solve 'longer by' problems using bar models",
      "link": "lessons/g2-solve-longer-by-problems-using-bar-models/"
     },
     "Essential": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Show measurement data on a line plot",
      "link": "lessons/g2-show-measurement-data-on-a-line-plot/"
     }
@@ -124,16 +160,25 @@
    "first": {
     "Standard": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-12",
+     "given": false,
      "title": "Find the rule in an input-output table",
      "link": "lessons/g3-find-the-rule-in-an-input-output-table/"
     },
     "Priority": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-10",
+     "given": false,
      "title": "Properties of multiplication: commutative, identity and distributive",
      "link": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/"
     },
     "Essential": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-11",
+     "given": false,
      "title": "Factor pairs",
      "link": "lessons/g3-factor-pairs/"
     }
@@ -150,16 +195,25 @@
    "first": {
     "Standard": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Subtract two mixed numbers",
      "link": "lessons/g4-subtract-two-mixed-numbers/"
     },
     "Priority": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Subtract two fractions",
      "link": "lessons/g3-subtract-two-fractions/"
     },
     "Essential": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-04",
+     "given": true,
      "title": "Add two mixed numbers",
      "link": "lessons/g4-add-two-mixed-numbers/"
     }
@@ -176,16 +230,25 @@
    "first": {
     "Standard": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-17",
+     "given": false,
      "title": "Divide a whole number by a unit fraction",
      "link": "lessons/g5-divide-a-whole-number-by-a-unit-fraction/"
     },
     "Priority": {
      "day": "2027-01-06",
+     "teach": "2027-01-06",
+     "give": "2027-01-04",
+     "given": false,
      "title": "Metric measures",
      "link": "lessons/g5-metric-measures/"
     },
     "Essential": {
      "day": "2027-01-03",
+     "teach": "2027-01-04",
+     "give": "2027-01-21",
+     "given": false,
      "title": "Equivalent fractions and simplifying",
      "link": "lessons/g5-equivalent-fractions-and-simplifying/"
     }
