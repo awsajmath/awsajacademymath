@@ -303,7 +303,7 @@ def missing(it):
         else: r = f'The 2 parts make the whole. The whole is {f(C)}, so the other part is {f(C)} − {f(k)} = {f(x)}.', f'The *parts* make the whole. / The whole is {f(C)}.'
     elif op == '−':
         if A is None: x = C + Bb; r = f'Add undoes take away. {f(C)} + {f(Bb)} = {f(x)}, so we start at {f(x)}.', 'Add *undoes* take away.'; s = f'[{f(x)}] − {f(Bb)} = {f(C)}.'
-        else: x = A - C; r = f'{f(A)} is {f(C)} and {f(x)}. {f(C)} is left, so {f(x)} is the part we took away.', f'{f(A)} is *{f(C)} and [{f(x)}]*.'; s = f'{f(A)} − [{f(x)}] = {f(C)}.'
+        else: x = A - C; r = f'{f(A)} is {f(C)} and {f(x)}. {f(C)} is left, so {f(x)} is the part we took away.', f'{f(A)} is *{f(C)}* and [{f(x)}].'; s = f'{f(A)} − [{f(x)}] = {f(C)}.'
     elif op == '×':
         k = A if A is not None else Bb
         if not k: return None

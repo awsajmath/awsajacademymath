@@ -55,6 +55,7 @@ def faults(it):
     if len(w) > WHY: L.append(f'the reason is {len(w)} letters long')
     if e.count('|') != 1: L.append('the echo needs 2 lines')
     if '[' not in e.split('|')[-1]: L.append('the answer is not marked in the echo')
+    if re.search(r'[\[\]*]', re.sub(r'\*[^*\[\]]+\*|\[[^*\[\]]+\]', '', e)): L.append('a mark inside a mark: students would see the brackets')
     for ln in e.split('|'):
         ch = [c for c in ln.split(' / ')]
         if len(ch) > LINE: L.append('too many chunks in a line')

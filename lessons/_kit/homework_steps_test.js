@@ -32,7 +32,7 @@ const total = Q.length, bad = [];
         const F = [];
         if (!r || !r.end) F.push('its Steps never came to the end');
         else {
-          if (!r.why) F.push('no reason'); if (!r.echo) F.push('no Class echo'); if (point) F.push('"' + point.replace(/\s+/g, ' ') + '"'); if (r.clip) F.push('the last step is cut off');
+          if (!r.why) F.push('no reason'); if (!r.echo) F.push('no Class echo'); else if (/[\[\]*]/.test(r.echo)) F.push('a bracket in the Class echo'); if (point) F.push('"' + point.replace(/\s+/g, ' ') + '"'); if (r.clip) F.push('the last step is cut off');
           const has = s => s.toLowerCase().includes(r.ans.toLowerCase());
           if (r.ans && /\d/.test(r.ans) && !/\d(st|nd|rd|th)$/.test(r.ans) && r.ans.length < 14 && !has(r.all)) F.push('the answer ' + r.ans + ' is not in its words');
         }
