@@ -311,7 +311,7 @@ def circle(say=None, of=None, **k):
         us = {u for _, u in a}
         if not w or len(a) < 2 or None in us or any(x != int(x) for x, _ in a):
             return None
-        d = dict(say=w.group(1), of=of or ("length" if us & {"mm", "cm", "m", "km", "inch", "ft"} else "mass" if us & {"g", "kg"} else "capacity" if us & {"mL", "L"} else "value" if us & {"dh", "QR"} else "temperature" if "C" in us else "time"))
+        d = dict(say=w.group(1), of=of or ("length" if us & {"mm", "cm", "m", "km", "inch", "ft"} else "mass" if us & {"g", "kg"} else "amount" if us & {"cup", "pt", "qt", "gal"} else "capacity" if us & {"mL", "L"} else "value" if us & {"dh", "QR"} else "temperature" if "C" in us else "time"))
         if len(us) == 1:
             d.update(u=a[0][1], n=min(4, len(a)), mx=max(x for x, _ in a))
         else:
@@ -838,7 +838,59 @@ def compared(m, r):
     return dict(pair=us, q=0)
 
 
+def unit_words(r):
+    """a row of customary units: the 2 units it names (its question, then its picture's words), big one first"""
+    t = r["text"] + " " + " ".join(re.findall(r">([^<]+)<", svg_of(r))) + " " + (r.get("answer") or "")
+    us = [key(w) for w in re.findall(r"\b(inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)\b", t)]
+    return list(dict.fromkeys(u for u in us if u))
+
+
+def custom(m, r):
+    """"Convert 3 gallons to quarts.", "Convert pounds to ounces.", "How many quarts are in 1 gallon?", a table of 2 units"""
+    us = unit_words(r)[:2]
+    if len(us) < 2 or not mp.factor(*us):
+        return None
+    t, big = r["text"], us if mp.FACT.get(tuple(us)) else us[::-1]
+    a = re.search(r"([Hh]ow many|Circle the) \w+ (?:are )?in 1 ", t)
+    back = not a and "table." not in t.split("|")[0][:20] and us != big and not re.search(r"How many gallons is that", t)
+    pr = us if not a and (us == big or back) else big
+    if re.search(r"holds 12 quarts", t):
+        pr = big[::-1]
+    return dict(pairs=[pr], ask="arein" if a else "convert", q=0)
+
+
+def lines(m, r):
+    """several lines "3 kg = [] g   [] kg = 5,000 g": each line's 2 units"""
+    f = parts(r["text"])[1]
+    ps, n = [], [0]
+    for a in re.finditer(r"([\d,.]+) (%s) = (%s)\b|(?<![\d.] )\b(%s) = ([\d,.]+) (%s)\b" % (PN[1:-1], PN[1:-1], PN[1:-1], PN[1:-1]), f):
+        g = [key(x) for x in a.groups() if x and key(x)]
+        g = g if a.group(1) else g[::-1]
+        if len(g) == 2 and mp.factor(*g) and g not in ps:
+            ps.append(g)
+    return dict(pairs=ps[:3], ask="bare" if "Convert" in r["text"] else "complete", q=0, small=1) if len(ps) > 1 else None
+
+
+def warm_fact(m, r):
+    """a warm-up fact: "How many mm make 1 cm?", "Circle the grams in 1 kg.", "1 L = ? mL": the 2 units"""
+    a = [key({"liter": "L", "riyal": "QR", "milliliters": "mL"}.get(x, x)) for x in m.groups() if x]
+    a = ["dh" if x == "dirhams" else y for x, y in zip([x for x in m.groups() if x], a)]
+    if len(a) != 2 or not a[0] or not a[1] or not mp.factor(*a):
+        return None
+    return dict(pairs=[a if mp.FACT.get(tuple(a)) else a[::-1]], ask="make" if "QR" in a else "arein", q=0)
+
+
 CONV = [
+    (r".", r"^\| (?:How many|Circle the|Write the) (\w+) (?:make|in) 1 (\w+)\b|^\| 1 (L) = \? (mL)", "measure_convert", warm_fact),
+    (r"G[45]_(?:Customary|Convert_customary)", r"Convert (?:\d+ )?\w+ to \w+\.|[Hh]ow many \w+ are in 1 |^Complete the table\. ?\|$|^\| Circle the \w+ in 1 |A water cooler holds", "measure_convert", custom),
+    (r"G[45]_(?:Customary|Convert_customary)", r"^Compare\. Circle >, ", "measure_compare", lambda m, r: dict(pair=unit_words(r)[:2], q=0) if len(unit_words(r)) > 1 and mp.factor(*unit_words(r)[:2]) else None),
+    (r"G4_(?:Kilo|Milli|Convert_units)|G5_Convert_metric", r"^(?:Complete the (?:table|facts)|Convert|Use the ladder\. Convert)\b", "measure_convert", lines),
+    (r"G3_Years|G5_Convert_metric", r"^Write <, > or =", "measure_compare", lambda m, r: dict(pair=["week", "day"] if "week" in r["text"] else ["m", "cm"], q=0)),
+    (r"G5_Convert_metric", r"^Which is greater: ", "ms_circle", dict(pair=["m", "cm"], say="longer", of="length", q="Circle the longer length.", mx=5)),
+    (r"G4_Convert_units_of_length", r"^Order from shortest", "ms_ord", dict(pair=["m", "cm"], first="shortest", q="Order the lengths. Start with the shortest.", mx=2)),
+    (r"G4_Convert_units_of_length", r"^Circle the length that is equal to 2 m", "ms_claim", dict(ask="one", pairs=[["m", "cm"]], mx=3, q=0)),
+    (r"G4_Measurement_word", r"^A (?:movie|class trip) starts at (?P<s>[\d:]+ [ap]\.m\.)", "ms_tdur", dict(ask="end", ap="p.m.", q="A movie starts at {s} It is {d} long. Find the end time.", mx=3)),
+    (r"G4_Measurement_word", r"^Lunch starts at", "ms_tdur", dict(ask="dur", ap="p.m.", q="Lunch starts at {s} It ends at {e} Find how long lunch is.", mx=1)),
     (r".", r"\| (?:QR )?\d[\d,]*(?: \w+)? = (?:QR|\w+)$", "measure_convert", conv),
     (r"Years", r"^Write the months in 1 year", "measure_convert", fact("year", "month")),
     (r"Years|weeks", r"^Find the days in \d weeks", "measure_convert", fact("week", "day")),
@@ -886,6 +938,7 @@ MORE = [
     (r"Record_measurement|Show_measurement", r"^\| (?:Find the length to|How long is the pencil)", "rj_ruler", borrow("How long is the pencil? | inches")),
     (r"Add_and_subtract_cap", r"^\| Read the pitcher", "rj_jug", borrow("Read the pitcher. | mL")),
     (r"Measure_mass_in", r"^\| Write the mass", "rj_scale", borrow("Read the mass. | g")),
+    (r"[Mm]oney|[Pp]ounds|pence|decimals", r"^(?:How much money\?|Count the money\.) Write it 2 ways|^Count the money\. Write the amount\. \| QR and dh QR", "money_count", borrow("How much money? | QR and dh")),
     (r"[Mm]oney|pence", r"^Count the money\.? \| (?:riyals|QR)|^How much money\? \| QR and dh$|^Count the coins in dirhams|^Find the total\. 50 dh", "money_count",
      borrow(lambda m, r: "How much money? | dh" if "50 dh, 25" in r["text"] else "How much money? | QR and dh" if "Count the coins" in r["text"] else r["text"])),
     (r"decimals", r"^Count the money\. Write the amount\. \| QR$", "money_count", borrow()),
@@ -920,7 +973,8 @@ def match(r):
         P = {k: v for k, v in P.items() if v not in (None, "", 0) or k in ("mx",)}
         if "q" in P:
             P["q"] = P["q"].strip("| ").strip()
-        P.update(own_size(t, P, r["text"]))
+        if t.startswith("measure_"):
+            P.update(own_size(t, P, r["text"]))
         if "mx" in P:
             P["mx"] = int(P["mx"]) if P["mx"] == int(P["mx"]) else round(P["mx"], 2)
         P["grade"] = r["grade"]
@@ -931,6 +985,8 @@ def match(r):
 def own_size(t, P, text):
     """measure.js ladders: the step of the lesson's own amount, so that Same stays its size (a warm-up fact: the smallest)"""
     ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", text)]
+    if P.pop("small", 0):
+        return dict(s=0, tier=0)
     if t == "measure_convert":
         a, b = P["pairs"][0]
         w = re.search(r"([\d,]+) \w+ = [a-zA-Z]+$|QR ([\d,]+) = dh$", text) or re.search(r"(\d+) (?:day|week|minute|year)", text)

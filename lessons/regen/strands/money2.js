@@ -50,7 +50,7 @@
   function run(k, d) { var o = []; for (var i = 1; i <= k; i++) o.push(i * d); return o.join(', '); }
   // ================================================================ 2. coins of one kind
   ms.fam('ms_same', {
-    label: 'Coins of one kind', grades: ['K', 'G1', 'G2', 'G3'], tiers: [{ lo: 2, hi: 3 }, { lo: 4, hi: 6 }, { lo: 7, hi: 9 }],
+    label: 'Coins of one kind', grades: ['K', 'G1', 'G2', 'G3'], tiers: [{ lo: 2, hi: 3 }, { lo: 4, hi: 7 }, { lo: 8, hi: 10 }],
     make: function (r, t, P) {
       var d = P.d || pick(r, [5, 10]), k = ri(r, t.lo, t.hi), c = {}, w = P.dh ? 'dh' : 'dirhams';
       if (P.ask === 'need') {

@@ -99,7 +99,7 @@
     b += each(Math.round(o.max / o.step), function (i) { var q = (i + 1) * o.step, big = q % o.big === 0; return ln(x, Y(q), x + (big ? 36 : 20), Y(q), big ? 2.6 : 1.8); });
     for (var k in o.lab) b += ms.num(x - 12, Y(+k) + 8, o.lab[k], 24, B).replace('text-anchor="middle"', 'text-anchor="end"');
     b += '<path d="M' + (x - 9) + ' 6 L' + x + ' 20 V' + (y0 + h) + ' H' + (x + w) + ' V6" fill="none" stroke="#222" stroke-width="3.4"/><path d="M' + (x + w) + ' 60 C' + (x + w + 52) + ' 56 ' + (x + w + 52) + ' 186 ' + (x + w) + ' 182" fill="none" stroke="#222" stroke-width="3"/>';
-    return ms.svg(x + w + 56, y0 + h + 6, b, 'a pitcher');
+    return ms.svg(x + w + 56, y0 + h + 16, b, 'a pitcher');
   }
   ms.fam('ms_pitcher', {
     label: 'Read a pitcher', grades: ['G1', 'G2', 'G3'],
