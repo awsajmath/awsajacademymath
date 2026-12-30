@@ -624,7 +624,7 @@ def family(t):
         return "geo"
     if t.startswith(("ms_", "measure_", "rj_", "tt_", "clock_", "time_", "money_")):
         return "measure"
-    if t.startswith(("stats_", "chart_")):
+    if t.startswith(("stats_", "chart_", "data_")):
         return "stats"
     if t.startswith("addsub_") or t in ("check_addsub", "checkall_addsub"):
         return "addsub"
