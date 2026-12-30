@@ -78,8 +78,10 @@ async function player(b, A, B) {
     const data = await Promise.all(two.map(t => t.p.evaluate(() => JSON.stringify(window.LESSON))));
     ok(data[0] && noPort(data[0]) === noPort(data[1]), s + ': window.LESSON after loading');
     ok(two[0].errs.join() === two[1].errs.join(), `${s}: errors ${two[1].errs}`);
-    const shot = async (tag) => { const im = []; for (const t of two) im.push(await t.p.screenshot({ animations: 'disabled' }));
-      const n = im[0].equals(im[1]) ? 0 : await pixels(cmp, im[0], im[1]), same = !n; ok(same, `${s}: ${tag} looks different (${n})`);
+    const shot = async (tag) => { const im = [];
+      for (const t of two) { let x = null; for (let j = 0; j < 12; j++) { const y = await t.p.screenshot({ animations: 'disabled' }); if (x && x.equals(y)) break; x = y; await t.p.waitForTimeout(250); } im.push(x); }      // still: two pictures in a row are the same
+      const n = im[0].equals(im[1]) ? 0 : await pixels(cmp, im[0], im[1]), same = n <= 20;      // (Focus can stop part of a pixel away: a few points on the edge of one line)
+      ok(same, `${s}: ${tag} looks different (${n})`);
       if (SHOTS && (tag === 'guide' || !same)) { fs.mkdirSync(SHOTS, { recursive: true }); im.forEach((x, i) => fs.writeFileSync(path.join(SHOTS, `${s}-${tag}-${i ? 'packed' : 'plain'}.png`), x)); } };
     await shot('first');
     for (const n of [5, 10]) { for (const t of two) { for (let i = 0; i < 5; i++) { await t.p.keyboard.press('ArrowRight'); await t.p.waitForTimeout(120); } } await two[0].p.waitForTimeout(900); await shot('slide' + n); }

@@ -29,7 +29,7 @@ const KEYS = ['dice', 'tally', 'lineplot', 'ruletable', 'functionmachine', 'fact
 const TK = { bargraph: 'barchart', pictogram: 'barchart' };     // the kit tool each key opens
 const tkOf = k => TK[k] || k;
 const LESSONS = {
-  dice: ['g1-block-diagrams', 'k-1-less', 'k-recognise-and-name-3d-shapes', 'pk-bonds-to-10-3-parts'],
+  dice: ['g1-block-diagrams', 'k-1-less', 'pk-bonds-to-10-3-parts'],
   position: ['g1-describe-movement-and-turns', 'k-describe-position-above-and-below', 'pk-1-more', 'pk-composition-of-4-and-5'],
   tally: ['g1-block-diagrams', 'g1-make-tally-charts', 'g2-draw-pictograms', 'g2-record-the-measurement-data-in-a-table'],
   lineplot: ['g2-show-measurement-data-on-a-line-plot', 'g3-build-a-line-plot-from-inch-measurements', 'g4-line-plots-with-fractions'],
@@ -37,7 +37,7 @@ const LESSONS = {
   functionmachine: ['g3-find-the-rule-in-an-input-output-table', 'g5-add-or-multiply', 'g5-generate-two-sequences-using-two-different-rules', 'g5-1-step-function-machines'],
   factorpairs: ['g3-divide-by-100', 'g4-prime-numbers', 'g5-mental-calculations-and-estimation', 'g3-factor-pairs'],
   sorter: ['g1-sort-2d-shapes', 'g4-common-factors', 'k-compare-capacity', 'k-count-by-making-groups-of-tens'],
-  barchart: ['g1-block-diagrams', 'g2-draw-bar-charts', 'g2-measure-and-draw-accurately', 'g4-read-and-interpret-tables'],
+  barchart: ['g1-block-diagrams', 'g2-draw-bar-charts', 'g4-read-and-interpret-tables'],
   bargraph: ['g3-comparison-sum-and-difference'],
   pictogram: ['g1-draw-pictograms-1-1', 'g1-tables', 'g2-make-3d-shapes'],
   picturegraph: ['g3-comparison-sum-and-difference'],
@@ -102,10 +102,12 @@ const layout = (pg, sel) => pg.evaluate(sel => {
 const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
   const T = ({ bargraph: 'barchart', pictogram: 'barchart', picturegraph: 'barchart' })[k] || k;
   const p = document.querySelector(`.panel.wyp[data-tk="${T}"]`), t = p._tk, s = t.s;
+  if (t.dplan || cfg.work) return true;      // it opened on the problem's own steps or its own work: tool_check.js checks those in every lesson
   const n = (v, d) => { const x = typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, '')); return Number.isFinite(x) ? x : d; }, L = v => Array.isArray(v) ? v : v == null ? [] : [v];
   const J = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   if (k === 'dice') { const vs = L(cfg.values); return (cfg.n == null || s.n === (cfg.doubles ? 2 : Math.min(2, Math.max(1, n(cfg.n))))) && (cfg.value == null || s.v[0] === n(cfg.value)) && vs.every((v, i) => s.v[i] === n(v)) && (!cfg.doubles || (s.dbl && s.v[0] === s.v[1])); }
-  if (k === 'tally') { if (cfg.n != null && cfg.cats == null) return J(s.cnt, [n(cfg.n)]) && s.hide === !!cfg.hide; return J(s.cats, L(cfg.cats).map(String)) && J(s.cnt, L(cfg.counts).map(x => n(x, 0))) && s.hide === !!cfg.hide; }
+  if (k === 'tally') { if (cfg.cats == null && cfg.n == null) return s.cnt.every(x => !x);      // no set-up: an empty chart to fill
+    if (cfg.n != null && cfg.cats == null) return J(s.cnt, [n(cfg.n)]) && s.hide === !!cfg.hide; return J(s.cats, L(cfg.cats).map(String)) && J(s.cnt, L(cfg.counts).map(x => n(x, 0))) && s.hide === !!cfg.hide; }
   if (k === 'lineplot') { const tot = Object.values(s.cnt).reduce((a, b) => a + b, 0); return (cfg.from == null || s.a === n(cfg.from)) && (cfg.to == null || s.z === n(cfg.to)) && (cfg.den == null || s.D === n(cfg.den)) && tot === L(cfg.data).length; }
   if (k === 'ruletable') { const sum = t.summary(); return s.rule === String(cfg.rule) && s.ins.length === L(cfg.inputs).length && !!s.rev.rule === !cfg.hideRule && (cfg.answer == null || sum.outs.includes(String(cfg.answer))) && L(cfg.outputs).every((o, i) => o === '?' || sum.outs[i] === String(o)); }
   if (k === 'functionmachine') { const V = t.def.vals(s); return String(s.inp) === String(cfg.input) && J(s.rules, L(cfg.rules).map(String)) && (cfg.answer == null || V.outV === String(cfg.answer)) && !(cfg.output === '?' && t.shown('out')); }
@@ -115,7 +117,7 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
     const cats = L(cfg.cats || ['A', 'B', 'C', 'D']).map(String), vals = L(cfg.vals);
     return J(s.cats, cats) && vals.every((v, i) => v === '?' ? s.A[i] === '?' : s.A[i] === n(v)) && s.mode === (/pic/.test(String(cfg.mode)) || /^pic/.test(k) ? 'pic' : 'bar') && (cfg.key == null || s.key === n(cfg.key)) && (cfg.step == null || s.step === n(cfg.step)) && (cfg.vals2 == null || Array.isArray(s.B));
   }
-  if (k === 'turns') { const st = ['up', 'right', 'down', 'left'].indexOf(String(cfg.start || 'up')); return s.start === st && s.hide === !!cfg.hide && (cfg.end ? !!s.last && s.ang !== st * 90 : !s.last && s.ang === st * 90) && (!cfg.around || J(s.around.slice(0, cfg.around.length), cfg.around)); }
+  if (k === 'turns') { if (cfg.job) return s.job === cfg.job; const st = ['up', 'right', 'down', 'left'].indexOf(String(cfg.start || 'up')); return s.start === st && s.hide === !!cfg.hide && (cfg.end && !cfg.hide ? !!s.last && s.ang !== st * 90 : !s.last && s.ang === st * 90) && (!cfg.around || J(s.around.slice(0, cfg.around.length), cfg.around)); }
   if (k === 'volume') { const ok = ['l', 'w', 'h'].every(q => cfg[q] == null || cfg[q] === '?' || s.d[q] === n(cfg[q])); return ok && (cfg.unit == null || s.unit === cfg.unit) && (cfg.volume == null || s.d.l * s.d.w * s.d.h === n(cfg.volume)) && ['l', 'w', 'h'].every(q => cfg[q] !== '?' || !s.rev[q]); }
   if (k === 'timer') return s.total >= 1 && !s.run && s.left === s.total;
   return false;

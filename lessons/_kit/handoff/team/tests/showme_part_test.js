@@ -61,7 +61,7 @@ const { keyed, report } = require('./still_there.js'), GONE = []; let cases = 0;
         if (s.left) no(r, `step ${i + 1}: ${s.left} still moving after stop`);
         if (i < n - 1 && s.blue) no(r, `step ${i + 1}: the answer shows early`);
         if (i < n - 1 && s.ansCard && k !== 'factfamily' && r[4] !== 'boxes' && !/ /.test(String(ans))) no(r, `step ${i + 1}: blue answer in the words early (${s.ansCard})`);
-        if (i && !s.moved && !(i === n - 1 && /^\s*From (smallest|greatest) to|Circle [A-D]\./.test(s.say))) no(r, `step ${i + 1} does not move`);      // (the closing line of an order or a choice only says it)
+        if (i && !s.moved && !(i === n - 1 && /^\s*From (smallest|greatest) to|Circle [A-D]\.|^[\d,]+ is [a-z]+ (hundred|thousand)/.test(s.say))) no(r, `step ${i + 1} does not move`);      // (the closing line of an order, a choice or a number name only says it)
       });
       if (!/Class echo/.test(S[n - 1].say) || !/Why\?/.test(S[n - 1].say)) no(r, 'no Why or Class echo');
       if (res.eqa.replace(/,/g, '') !== String(ans).replace(/,/g, '')) if (await keyed(p, [res.eqa])) GONE.push(r.slice(0, 3).join(' ')); else no(r, `the answer is "${res.eqa}", not "${ans}"`);
