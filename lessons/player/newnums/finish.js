@@ -184,7 +184,7 @@
 
   function finish(D, p) {
     const own = D.at.blocks.map(b => b.html), H = p.blocks.map((h, i) => h == null ? own[i] : h), prompt = words(H.join(' ')), boxes = [...H.join(' ').replace(/<svg[\s\S]*?<\/svg>/g, '').matchAll(/data-an="([^"]*)"/g)].map(m => m[1]);
-    if (p.marks && p.marks.pic) return true;
+    if (p.marks && (p.marks.pic || p.marks.own)) return true;      // own: the kit drew it itself (data.js)
     if (D.at.type === 'addsub_tiny' && /Check with/.test(prompt)) { const e = EQ((/[\d,]+ [+−] [\d,]+ = [\d,]+/.exec(prompt) || [''])[0]); if (e && (e.op === '+' ? e.a + e.b : e.a - e.b) !== e.c) return false; }      // the bar shows the 2 numbers that are added
     // a number sentence with its box filled in: what the jumps of a "Yes or No" problem show
     const said = D.at.type === 'check_addsub' ? [...words(H.slice(1).join(' ').replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<span class="jbox" data-an="([^"]*)"[\s\S]*?<\/span><\/span><\/span>/g, '$1').replace(/<br>/g, ' ; ')).matchAll(/([\d,]+ [+−] [\d,]+ = [\d,]+)/g)].map(m => EQ(m[1])).filter(e => e && (e.op === '+' ? e.a + e.b : e.a - e.b) === e.c).pop() : null;

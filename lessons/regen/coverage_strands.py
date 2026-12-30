@@ -30,6 +30,7 @@ import clockmoney_params  # noqa: E402  (clock_read and money_count: the lesson'
 import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson's wording and its ruler, pitcher, dial or thermometer style)
 import compare_params  # noqa: E402  (the PK / K picture comparisons: the lesson's words, objects and Harder kind)
 import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
+import data2_params  # noqa: E402  (the data types: the lesson's own table, line graph or chart, its question and answer form)
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
 import timetable_params  # noqa: E402  (the schedule types: the lesson's own schedule or time line, its question and answer form)
 import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
@@ -296,6 +297,8 @@ def _chart_ok(t, text, pic):
         return timetable_params.ok(t, text, getattr(pic, "svg", ""))  # one of the lessons' schedules, or a time line
     if t.startswith("hv_"):
         return heavy_params.ok(t, text, getattr(pic, "svg", ""))  # no balance; hv_hands: the child holding two things
+    if t.startswith("data_"):
+        return data2_params.ok(t, text, getattr(pic, "svg", ""))  # a table, line graph, chart or group of things of the lessons' own kind
     return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
 
 
@@ -530,6 +533,10 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(multdiv_params.wording(t, text))  # h, m, factor/parts, op, dir and the size class (c, k, big)
     if t.startswith("chart_"):
         P.update(charts_params.wording(t, text, getattr(pic, "svg", ""), answer))  # the chart's look, values' scale, question
+    if t.startswith("data_"):
+        P.update(data2_params.wording(t, text, getattr(pic, "svg", "")))  # the lesson's own table or graph, its question and form
+        P["key"] = None  # Same is always the lesson's level (tier 1)
+        return P
     if t.startswith("measure_") or t == "stats_mean":
         P.update(measure_params.wording(t, text))  # units, question words, kind and the size class (s; af for the ladder types)
     if t in ("clock_read", "money_count", "clock_match", "time_words", "time_digital", "time_ampm"):

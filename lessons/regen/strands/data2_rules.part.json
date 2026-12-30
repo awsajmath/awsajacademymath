@@ -1,0 +1,33 @@
+{
+ "strand": "statistics-data",
+ "about": "Rules for the data types (lessons/regen/strands/data2.js): tables, line graphs, charts and picture graphs the chart types leave out, charts to draw, groups to sort. The picture decides: data2_params.ok reads it and the words, and takes only what the generator can make the same way. Then the short sums at the start of the same lessons, with the types the number lessons use.",
+ "rules": [
+  {"type": "data_read", "grades": "G1 G2 G3 G4 G5", "pattern": ".", "note": "read a table, line graph, chart or picture graph; data2_params.ok reads the picture and the words and decides"},
+  {"type": "data_pick", "grades": "G1 G2 G3 G4 G5", "pattern": ".", "note": "circle the most, the least, a sign, a pair, the time; data2_params.ok reads the picture and the words and decides"},
+  {"type": "data_claim", "grades": "G1 G2 G3 G4 G5", "pattern": ".", "note": "Yes or No, True or False about the picture; data2_params.ok reads the picture and the words and decides"},
+  {"type": "data_fill", "grades": "G1 G2 G3 G4", "pattern": ".", "note": "empty cells of a table, letters, totals of tally marks, things to count; data2_params.ok reads the picture and the words and decides"},
+  {"type": "data_draw", "grades": "G1 G2 G3", "pattern": ".", "note": "draw bars, blocks, icons or tally marks (teacher-checked); data2_params.ok reads the picture and the words and decides"},
+  {"type": "data_groups", "grades": "PK K G1", "pattern": ".", "note": "PK / K: sort, count each group, more or fewer; data2_params.ok reads the picture and the words and decides"},
+  {"type": "data_key", "grades": "G2 G3", "pattern": ".", "note": "how many circles for a number; data2_params.ok reads the picture and the words and decides"},
+  {"type": "count", "grades": "K G1", "pattern": "^\\| (?:Count\\. How many\\?|Count all\\.|Count the (?:circles|blocks|apples)\\.) \\[PIC\\](?: circles)?$", "note": "prerequisite: Count the circles."},
+  {"type": "compare", "grades": "G1", "pattern": "^\\| Circle the bigger number\\. \\d+ \\d+$", "note": "prerequisite: Circle the bigger number. 16 8"},
+  {"type": "compare", "grades": "G3", "pattern": "^\\| \\d+ ○ \\d+ > < =$", "note": "prerequisite: 13 ○ 6"},
+  {"type": "addsub_tens", "grades": "G1", "pattern": "^\\| 1\\d − \\d =$", "note": "prerequisite: 14 − 8 ="},
+  {"type": "addsub_tens", "grades": "G2", "pattern": "^\\| [1-9]0 − [1-9]0 =$", "note": "prerequisite: 50 − 30 ="},
+  {"type": "addsub_objects", "grades": "G1", "pattern": "^\\| \\d − \\d =$", "note": "prerequisite: 9 − 7 ="},
+  {"type": "addsub_double", "grades": "G1", "pattern": "^\\| Double (\\d)\\. \\1 \\+ \\1 =$", "note": "prerequisite: Double 3. 3 + 3 ="},
+  {"type": "multdiv_fact", "grades": "G2 G3 G5", "pattern": "^\\| \\d{1,2} × \\d{1,2} =$", "note": "prerequisite: 5 × 4 ="},
+  {"type": "multdiv_fact", "grades": "G5", "pattern": "^\\| \\d{1,2} ÷ \\d =$", "note": "prerequisite: 15 ÷ 3 ="},
+  {"type": "fractions_of_amount", "grades": "G2 G3", "pattern": "^\\| (?:Half|1 2) of \\d+ =$", "note": "prerequisite: Half of 10 ="},
+  {"type": "sequence", "grades": "G1 G2 G3 G5", "pattern": "^\\| Count in [\\d,]+s\\. [\\d, ]+(?:\\[PIC\\])?$|^\\| Count in 5s\\. Complete\\. \\[PIC\\]$", "note": "prerequisite: Count in 5s. 5, 10, ,"},
+  {"type": "addsub_sub2x", "grades": "G3 G4", "pattern": "^\\| (?=(\\d)(\\d) − (\\d)(\\d) =)(?:\\d0 − \\d[1-9]|\\d1 − \\d[2-9]|\\d2 − \\d[3-9]|\\d3 − \\d[4-9]|\\d4 − \\d[5-9]) =$", "note": "prerequisite: 32 − 14 ="},
+  {"type": "addsub_add2x", "grades": "G4", "pattern": "^\\| [1-9][5-9] \\+ [1-9][5-9] =$", "note": "prerequisite: 45 + 27 ="},
+  {"type": "addsub_add", "grades": "G4", "pattern": "^\\| 1\\d \\+ \\d =$", "note": "prerequisite: 12 + 7 ="},
+  {"type": "addsub_sub", "grades": "G4", "pattern": "^\\| 10 − \\d =$", "note": "prerequisite: 10 − 5 ="},
+  {"type": "addsub_column", "grades": "G4 G5", "pattern": "^\\| 100 − \\d\\d =$|^\\| \\d,\\d00 − \\d,\\d00 =$", "note": "prerequisite: 100 − 66 ="},
+  {"type": "sequence", "grades": "G5", "pattern": "^\\| The scale counts in \\d+s\\. Write the next number\\. [\\d, ]+$|^\\| \\d+, \\d+, , \\d+$", "note": "prerequisite: 5, 10, , 20"},
+  {"type": "fractions_of_amount", "grades": "G3", "pattern": "^\\| [1-9] \\d of \\d+ = \\?(?: \\[PIC\\])?$", "note": "prerequisite: 3/4 of 4 = ?"},
+  {"type": "addsub_column", "grades": "G5", "pattern": "^\\| \\d\\d − \\d\\d =$", "note": "prerequisite: 32 − 18 ="},
+  {"type": "stats_mean", "grades": "G5", "pattern": "^(?:Level the towers\\. Find the mean of \\d+(?:, \\d+)* and \\d+\\.|What is the mean of \\d+(?:, \\d+)* and \\d+\\? Circle\\.) \\|", "note": "the mean of a list, with towers or letters to circle"}
+ ]
+}
