@@ -378,10 +378,10 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .qmf{background:#36302B}
 :host([data-look=dark]) .qmb .big.on{border-color:#8FB8F0;box-shadow:0 0 0 3px #8FB8F0 inset}
 :host([data-look=dark]) .cgbar{background:#3A2F14;border:1.5px solid #5A5048}
-:host([data-look=dark]) .cgbar .cgbest{color:#D2C7B4}
+:host([data-look=dark]) .gth.no{background:#36302B;color:#FFC870}
 :host([data-look=dark]) .cgmsg{background:#36302B}
 :host([data-look=dark]) .cgmsg b{color:#8FB8F0}
-:host([data-look=dark]) .cgmsg span{color:#F6EEDC}
+:host([data-look=dark]) .cgmsg>span{color:#F6EEDC}
 :host([data-look=dark]) .nf .rd{background:#27221F;border:3px solid #A39887;box-shadow:6px 6px 0 #000}
 :host([data-look=dark]) .nf .rdh{border-bottom:3px solid #A39887;color:#1A1614}
 :host([data-look=dark]) .nf .rddot small{color:#D2C7B4}
