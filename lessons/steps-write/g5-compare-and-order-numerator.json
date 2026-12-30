@@ -533,7 +533,7 @@
    "Pick a numerator: 3.",
    "Pick 3 denominators: 10, 7 and 4.",
    "Tenths are the smallest parts. Fourths are the biggest.",
-   "So 3 tenths < 3 sevenths < 3 fourths. Now find another way."
+   "So 3 tenths < 3 sevenths < 3 fourths. There are other ways too."
   ],
   "why": "The same number of smaller parts is a smaller amount.",
   "say": [

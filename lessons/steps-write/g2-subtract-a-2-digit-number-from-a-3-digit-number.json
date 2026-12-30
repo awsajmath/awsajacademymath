@@ -424,7 +424,7 @@
    "Pick a 2-digit number: 24.",
    "Add it to 276: 276 + 24 = 300.",
    "Check in columns: 300 − 24 = 276.",
-   "So 300 − 24 = 276 works. Now find another way."
+   "So 300 − 24 = 276 works. There are other ways too."
   ],
   "why": "Adding undoes subtracting.",
   "say": [
@@ -440,7 +440,7 @@
    "352 has 2 ones.",
    "Put 8 in the ones. 2 is not enough, so exchange.",
    "12 − 8 = 4. Then 4 tens − 1 ten = 3 tens.",
-   "So 352 − 18 = 334. Now find another way."
+   "So 352 − 18 = 334. There are other ways too."
   ],
   "why": "We exchange when there are not enough ones.",
   "say": [

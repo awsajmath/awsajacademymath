@@ -198,7 +198,7 @@
    "Break 6 into 2 moves: 4 right and 2 down.",
    "x: −2 + 4 = 2.",
    "y: 3 − 2 = 1.",
-   "So the new point is (2, 1). Now find another way."
+   "So the new point is (2, 1). There are other ways too."
   ],
   "why": "Moving right adds to x. Moving down subtracts from y.",
   "say": [

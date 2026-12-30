@@ -544,7 +544,7 @@
    "A cube has 8 vertices.",
    "8 + 4 = 12, so I need 4 more.",
    "A triangular pyramid has 4 vertices.",
-   "So a cube and a triangular pyramid have 12. Now find another way."
+   "So a cube and a triangular pyramid have 12. There are other ways too."
   ],
   "why": "The 2 numbers of vertices add to 12.",
   "say": [

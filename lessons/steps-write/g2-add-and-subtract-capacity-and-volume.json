@@ -346,7 +346,7 @@
    "Pick liters that add to 5: 3 and 2.",
    "Pick milliliters that add to 900: 500 and 400.",
    "Check: 3 L 500 mL + 2 L 400 mL.",
-   "So the tanks have 3 L 500 mL and 2 L 400 mL. Now find another way."
+   "So the tanks have 3 L 500 mL and 2 L 400 mL. There are other ways too."
   ],
   "why": "We add liters to liters and milliliters to milliliters.",
   "say": [
@@ -413,7 +413,7 @@
    "1 L = 1,000 mL.",
    "Pick 2 cups: 200 mL and 300 mL. That is 500 mL.",
    "1,000 − 500 = 500.",
-   "So the cups have 200 mL, 300 mL and 500 mL. Now find another way."
+   "So the cups have 200 mL, 300 mL and 500 mL. There are other ways too."
   ],
   "why": "1 L is the same as 1,000 mL.",
   "say": [

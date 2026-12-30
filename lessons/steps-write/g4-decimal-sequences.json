@@ -343,7 +343,7 @@
    "Before 2.5 is 2.5 − 0.3 = 2.2.",
    "Before 2.2 is 2.2 − 0.3 = 1.9.",
    "After 2.5 is 2.8.",
-   "So the pattern is 1.9, 2.2, 2.5, 2.8. Now find another way."
+   "So the pattern is 1.9, 2.2, 2.5, 2.8. There are other ways too."
   ],
   "why": "We subtract the rule to go back.",
   "say": [
@@ -444,7 +444,7 @@
    "Try the rule subtract 0.2.",
    "5 − 0.2 = 4.8.",
    "4.8 − 0.2 = 4.6, and 4.6 − 0.2 = 4.4.",
-   "So 0.2 works: 4.4 is greater than 4. Now find another way."
+   "So 0.2 works: 4.4 is greater than 4. There are other ways too."
   ],
   "why": "3 jumps together must be less than 1.",
   "say": [

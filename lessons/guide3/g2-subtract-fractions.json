@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your You Do answers.",
-   "ask": "What is the missing numerator in problem 3?",
+   "ask": "What is 3/5 − 1/5?",
    "look_for": {
     "right": "1: 2/5 · 2: 1/5 · 3: 7/9 − 4/9 = 3/9 · 5/9 − 2/9 = 3/9 · 9/9 − 6/9 = 3/9. The first numerator is 3 more than the second.",
-    "mistake": "Writes 5 for 3: works out 8 − 3 and misses the + 2/9."
+    "mistake": "1: Writes 4/5: adds instead of taking away."
    }
   },
   {

@@ -358,7 +358,7 @@
    "Pick a start before 38: 30.",
    "Count on 10 intervals of 1. Stop at 40.",
    "38 is between 30 and 40.",
-   "So it starts at 30 and ends at 40. Now find another way."
+   "So it starts at 30 and ends at 40. There are other ways too."
   ],
   "why": "10 intervals of 1 make 10.",
   "say": [
@@ -548,6 +548,6 @@
    "There are 6 numbers."
   ],
   "answer": "There are 6 numbers. 67, 68, 69, 71, 72, 73. Check both sides of 70.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be on ?."]}]]], "write": [[{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"], ["dot", 348.6, 70, "r"], ["dot", 377.2, 70, "r"], ["dot", 405.8, 70, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"], ["dot", 234.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 291.4, 70, "r"], ["dot", 348.6, 70, "r"], ["dot", 377.2, 70, "r"], ["dot", 405.8, 70, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"], ["dot", 234.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 291.4, 70, "r"], ["dot", 348.6, 70, "r"], ["dot", 377.2, 70, "r"], ["dot", 405.8, 70, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["The arrow could be on ?."]}]]], "write": [[{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"], ["dot", 348.6, 70, "r"], ["dot", 377.2, 70, "r"], ["dot", 405.8, 70, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"], ["dot", 234.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 291.4, 70, "r"], ["dot", 348.6, 70, "r"], ["dot", 377.2, 70, "r"], ["dot", 405.8, 70, "r"]]}, {"k": "eq", "rows": ["The arrow could be on ?."]}], [{"k": "own", "marks": [["arrow", 320.0, 12, 320.0, 58, "b"], ["dot", 234.2, 70, "r"], ["dot", 262.8, 70, "r"], ["dot", 291.4, 70, "r"], ["dot", 348.6, 70, "r"], ["dot", 377.2, 70, "r"], ["dot", 405.8, 70, "r"]]}, {"k": "eq", "rows": ["The arrow could be on 67, 68, 69, 71, 72 or 73."]}]]}
  }
 }

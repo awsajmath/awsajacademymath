@@ -2,23 +2,27 @@
 """The last check before the site goes live (27 Dec 2026). Both publish workflows run it BEFORE they publish: when it stops, nothing is
 published and the site keeps its last good version. It says in plain words which page, which question and what is wrong.
 
-  python3 lessons/_kit/before_publish.py               all of it (about 5 minutes; the last part needs Playwright)
+  python3 lessons/_kit/before_publish.py               all of it (about 8 minutes; the last three parts need Playwright)
   python3 lessons/_kit/before_publish.py --no-player   without the browser: run this before each merge
-  python3 lessons/_kit/before_publish.py --only homework,copies     some parts: files, homework, order, copies, publish, player
+  python3 lessons/_kit/before_publish.py --only homework,copies     some parts: files, homework, order, copies, publish, pdf, player, numbers, tools
 
   files      every script can be read, every file that a page needs is there, the packed data opens      player_check.js --files
   homework   every homework, warm-up and Quick Facts answer that can be worked out is right               homework_answers.py
   order      adding and subtracting start with the smallest place in every explanation (15 seconds)       ones_first.py
   copies     every copy of a problem (sheet, key, Steps, Guide, test help, Mastery) says what its slide says   check_copies.py --check
   publish    file count, size, packed files up to date, no marks of an unfinished join                    publish.py --check
-  player     lessons of each grade, the home page, a sheet and a homework open, and Show answer works      player_check.js"""
+  player     lessons of each grade, the home page, a sheet and a homework open, and Show answer works      player_check.js
+The last three came after Audit 3.0 (29 Dec 2026), for serious faults that nothing here had seen:
+  pdf        no two boxes meet in a PDF, and none runs off the page (30 seconds; needs PyMuPDF)                pdf_boxes.py
+  numbers    no old answer stays on the slide after new numbers (Show answer, then Same)                      new_numbers_check.js
+  tools      things in a tool stand where they belong, on a scale each on its own pan                         tool_place_check.js"""
 import csv, json, os, re, subprocess, sys, tempfile, time
 
 B = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(B))
 sys.path.insert(0, B)
 PUSH = 'then push again. The site still shows the last good version.'
-PARTS = ('files', 'homework', 'order', 'copies', 'publish', 'player')
+PARTS = ('files', 'homework', 'order', 'copies', 'publish', 'pdf', 'player', 'numbers', 'tools')
 SECTION = {'warm': 'Warm-up', 'pre': 'Check', 'ido': 'I Do', 'wedo': 'We Do', 'youdo': 'You Do', 'exit': 'Exit ticket', 'mastery': 'Mastery Practice'}
 COPY = {'slide': 'the answer on the slide', 'boxes': 'the answer boxes on the slide', 'sheet': 'the student sheet', 'extra': 'the Extra Practice page', 'key': 'the printed answer key', 'steps': 'Steps', 'guide': 'the Guide note', 'tools': 'a Best tool',
         'help': 'its Show me', 'mastery': 'Mastery Practice', 'reteach': 'the Exit ticket corrections', 'pdf': 'the printed PDF'}
@@ -45,6 +49,28 @@ def node(*a):
 
 def files(): return node('--files')
 def player(): return node()
+
+
+def page_check(what, script, last, mend):
+    """a check that plays lessons in the browser: its lines "FAULT lesson slide n...: what" and its last line, which has to be there"""
+    code, out, err = run('node', os.path.join(B, script)); L = [x for x in out.split('\n') if x.startswith('FAULT ')]
+    print('\n'.join(x for x in out.split('\n') if x.startswith(last)))
+    if not L and (code or not re.search(rf'^{last} [1-9]', out, re.M)): return broke(what, out, err)
+    return [f'STOPPED. Lesson {x[6:].rstrip(".")}. {mend}, {PUSH}' for x in L]
+
+
+def numbers(): return page_check('new numbers', 'new_numbers_check.js', 'numbers:', 'Open that slide, press Show answer, then + and Same, to see it. The code is lessons/player/newnums.js and magic.js. Mend it')
+def tools(): return page_check('things in the tools', 'tool_place_check.js', 'tools:', "Open that problem's tool from Best tools, wait a second and press Next step, to see it. The code is lessons/player/tk/. Mend it")
+
+
+def pdf():
+    import pdf_boxes as PB
+    try: import pymupdf
+    except ImportError: return broke('boxes in the PDFs', '', 'PyMuPDF is not on this computer (pip install pymupdf)')
+    L, n = PB.faults(); N = PB.new(L)
+    print(f'pdf: {n["files"]} PDFs read, {n["pages"]} pages, {len(N)} new faults, {len(L) - len(N)} on the list to mend')
+    if not n['frames']: return broke('boxes in the PDFs', '', 'no box was found in any PDF')
+    return [f'STOPPED. {f}, page {i}: {w}. Print this PDF again so that each box has its own place, {PUSH}' for f, i, w in N]
 
 
 def homework():
@@ -101,7 +127,7 @@ def publish():
 
 
 def main(A):
-    only = A[A.index('--only') + 1].split(',') if '--only' in A else [p for p in PARTS if not (p == 'player' and '--no-player' in A)]
+    only = A[A.index('--only') + 1].split(',') if '--only' in A else [p for p in PARTS if not (p in ('player', 'numbers', 'tools') and '--no-player' in A)]
     if not only or set(only) - set(PARTS): sys.exit(f'there is no part {", ".join(sorted(set(only) - set(PARTS)))}: choose from {", ".join(PARTS)}')
     faults, git = [], 'GITHUB_ACTIONS' in os.environ
     for p in PARTS:

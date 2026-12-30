@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Draw marks to make 3 equal intervals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "2 marks, one at each dot. Each interval is 1/3 .",
     "mistake": "Draws 3 marks."

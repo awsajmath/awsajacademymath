@@ -294,6 +294,7 @@
   "answer": "2 ÷ 10 < 10 ÷ 2 (0.2 is less than 5)."
  },
  "youdo-6": {
+   "boxes": ["?", "4", "5", "6", "7"],
   "goal": "We find: all the answers that work.",
   "steps": [
    "0.3 is 3 ÷ 10 and 0.8 is 8 ÷ 10.",
@@ -352,7 +353,7 @@
    "The 10 equal bags have 0.6 kg each.",
    "6 ÷ 10 = 0.6, so there is 6 kg of rice.",
    "Break apart 6 into 1 and 5.",
-   "So the bags could be 1 kg and 5 kg. Now find another way."
+   "So the bags could be 1 kg and 5 kg. There are other ways too."
   ],
   "why": "6 ones divided by 10 are 6 tenths.",
   "say": [

@@ -666,7 +666,7 @@
    "Pick a prime: 13.",
    "Turn the digits around: 31.",
    "31 has only 2 factors: 1 and 31.",
-   "So 13 and 31 are both prime. Now find another way."
+   "So 13 and 31 are both prime. There are other ways too."
   ],
   "why": "A prime number has exactly 2 factors.",
   "say": [

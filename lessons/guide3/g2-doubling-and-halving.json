@@ -33,7 +33,7 @@
    "say": "Today we double a number (× 2) and halve a number (÷ 2).",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to compare multiplications and divisions with or =.",
+    "right": "We learned to compare multiplications and divisions with <, > or =.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

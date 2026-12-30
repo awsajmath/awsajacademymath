@@ -368,7 +368,7 @@
    "Pick a number of sandwiches: 4.",
    "Count in 5s: 5, 10, 15, 20.",
    "20 dh is less than 30 dh, so Ali can pay.",
-   "So 4 × 5 dh = 20 dh. Now find another way."
+   "So 4 × 5 dh = 20 dh. There are other ways too."
   ],
   "why": "Each sandwich is 1 more group of 5.",
   "say": [

@@ -302,7 +302,7 @@
    "3 balls are out.",
    "Say 2 balls are in the box.",
    "Count on from 3: 4, 5.",
-   "So 3 + 2 = 5. Now find another way."
+   "So 3 + 2 = 5. There are other ways too."
   ],
   "why": "The 2 parts make the whole.",
   "say": [
@@ -370,7 +370,7 @@
    "Start with 8 birds.",
    "Jump back to 5: 7, 6, 5.",
    "That is 3 jumps.",
-   "So 8 − 3 = 5. Now find another way."
+   "So 8 − 3 = 5. There are other ways too."
   ],
   "why": "Different starts can leave the same number.",
   "say": [

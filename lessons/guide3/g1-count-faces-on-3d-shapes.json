@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How many circle faces does a cylinder have?",
+   "ask": "Which shapes have a triangle face?",
    "look_for": {
     "right": "1: A cube has 6 faces. · 2: A rectangular prism has 6 faces. · 3: A triangular pyramid has 4 faces. · 4: No. A rectangular prism has 6 faces too. · 5: B: 5 faces · D: 5 faces · E: 4 faces. B, D and E have triangle faces. A and C do not.",
-    "mistake": "Says cones, which have only 1 circle face each."
+    "mistake": "5: Misses the triangular prism. It has 2 triangle faces."
    }
   },
   {

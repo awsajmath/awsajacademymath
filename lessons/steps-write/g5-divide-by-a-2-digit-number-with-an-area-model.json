@@ -8473,7 +8473,7 @@
    "14 × 20 = 280.",
    "336 − 280 = 56 is left.",
    "14 × 4 = 56.",
-   "So 14 × 20 + 14 × 4 = 336, and 336 ÷ 14 = 24. Now find another way."
+   "So 14 × 20 + 14 × 4 = 336, and 336 ÷ 14 = 24. There are other ways too."
   ],
   "why": "The parts of the area add to the whole area.",
   "say": [
@@ -11936,7 +11936,7 @@
    "32 × 20 = 640. 640 is between 600 and 800.",
    "1 more box: 640 + 32 = 672.",
    "672 = 32 × 20 + 32 × 1.",
-   "So 672 ÷ 32 = 21 boxes. Now find another way."
+   "So 672 ÷ 32 = 21 boxes. There are other ways too."
   ],
   "why": "Multiples of 32 divide by 32 with no remainder.",
   "say": [

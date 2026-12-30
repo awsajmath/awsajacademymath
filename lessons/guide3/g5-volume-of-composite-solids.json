@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How tall is the top prism in 6?",
+   "ask": "What is 4 × 3 × 2?",
    "look_for": {
     "right": "1: 8 + 4 = 12 cubes · 2: 12 + 6 = 18 cm³ · 3: 8 + 8 = 16 cm³ · 4: 60 + 40 = 100 cm³ · 5: 40 + 30 = 70 m³ · 6: B is 5 cm by 3 cm by 2 cm · B is 6 cm by 5 cm by 1 cm. The volume of B is 30 cm³.",
-    "mistake": "Writing 8 cm³ for 3: finds only one prism."
+    "mistake": "6: Makes the volume of B 54 cm³."
    }
   },
   {

@@ -57,10 +57,10 @@
   },
   {
    "n": 7,
-   "say": "Let's learn 3 words: altogether, in total and now.",
-   "ask": "What does “altogether” mean?",
+   "say": "Let's learn 3 words: in all, in total and now.",
+   "ask": "What does “in all” mean?",
    "look_for": {
-    "right": "Altogether means all of them put together.",
+    "right": "In all means all of them put together.",
     "mistake": "Says one part, not all of them put together."
    }
   },

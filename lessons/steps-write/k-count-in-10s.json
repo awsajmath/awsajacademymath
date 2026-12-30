@@ -251,20 +251,7 @@
    "50 is more than 40."
   ],
   "answer": "Yes, Tariq has enough: Tariq has 50 balloons.",
-  "pic": {
-   "fp": "1rup5qm",
-   "make": [
-    ["Take 5 rods. Each rod is a bag of 10.", {"k": "gk", "p": [["b10", 0, 5, 0]]}],
-    ["Touch each rod. Count in 10s.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "10, 20, 30, 40, ?"}]]}],
-    ["Take 4 rods for the 40 balloons Tariq needs. Compare.", {"k": "gk", "p": [["col", ["t", "Tariq has", "k", 24], ["b10", 0, 5, 0], ["t", "Tariq needs 40", "k", 24], ["b10", 0, 4, 0]]]}]
-   ],
-   "see": [
-    ["Read it two times. Teacher reads, class says it back. Point to the bags.", {"k": "own", "crop": [0, 0, 260, 96]}],
-    ["Count the bags in 10s.", {"k": "own", "crop": [0, 0, 260, 96], "marks": [["t", 26, 80, "10", "b", 22], ["t", 78, 80, "20", "b", 22], ["t", 130, 80, "30", "b", 22], ["t", 182, 80, "40", "b", 22], ["t", 234, 80, "?", "b", 22]]}],
-    ["Jump 10 for each bag. Tariq needs 40.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 60, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "ask": [50], "ring": [40]}]],
-    ["So circle Yes or No. Write how many balloons.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "pic": {"fp": "1rup5qm", "make": [["Take 5 rods. Each rod is a bag of 10.", {"k": "gk", "p": [["b10", 0, 5, 0]]}], ["Touch each rod. Count in 10s.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "10, 20, 30, 40, ?"}]]}], ["Take 4 rods for the 40 balloons Tariq needs. Compare.", {"k": "gk", "p": [["col", ["t", "Tariq has", "k", 24], ["b10", 0, 5, 0], ["t", "Tariq needs 40", "k", 24], ["b10", 0, 4, 0]]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the bags.", {"k": "own"}], ["Count the bags in 10s.", {"k": "own", "crop": [104, 40, 660, 196], "marks": [["t", 174, 212, "10", "b", 26], ["t", 304, 212, "20", "b", 26], ["t", 434, 212, "30", "b", 26], ["t", 564, 212, "40", "b", 26], ["t", 694, 212, "?", "b", 26]]}], ["Jump 10 for each bag. Tariq needs 40.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 60, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "ask": [50], "ring": [40]}]], ["So circle Yes or No. Write how many balloons.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "youdo-7": {
   "asks": {"n": 5, "2": "Does Dawood count frames or counters?"},
@@ -509,7 +496,7 @@
    "Start on 10.",
    "10 more is 20.",
    "10 more is 30.",
-   "So I count 10, 20, 30. Now find another way."
+   "So I count 10, 20, 30. There are other ways too."
   ],
   "why": "Each number is 10 more than the last.",
   "say": [

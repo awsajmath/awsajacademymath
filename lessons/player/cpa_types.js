@@ -12909,7 +12909,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const pl = C.dec ? 3 : Math.max(String(C.a).length, String(C.b).length, C.op === '+' ? String(C.a + C.b).length : 0), iO = pl - 1, iT = pl - 2, iH = pl - 3; K.cur = null; K.tour = null; let did = false; sc = 'col';
         if (/10 ones for 1 ten/.test(x)) { K.carry[iT] = 1; if (!/Ones:/.test(x)) { K.cur = iO; } did = true; } if (/10 tens for 1 hundred/.test(x)) { K.carry[iH] = 1; did = true; }
         if (/1 hundred for 10 tens/.test(x)) { K.ex.push(iH); K.cur = iT; did = true; } if (/1 ten for 10 ones/.test(x)) { K.ex.push(iT); K.cur = iO; did = true; }
-        if (/Write the new 1 above/.test(x)) { K.carry[0] = 1; K.cur = 0; did = true; }
+        if (/Write (?:the new 1 above|a small 1 under)/.test(x)) { K.carry[0] = 1; K.cur = 0; did = true; }
         if (/the point straight down/.test(x)) { K.pt = 1; K.cur = null; did = true; }
         [[/Ones:|Add the ones:/, iO], [/Tens:|Add the tens:/, iT], [/Hundreds:/, iH], [/Hundredths/, 2], [/Tenths/, 1], [/Exchange 1 ten for 10 ones: \d+ −/, iO]].forEach(([re, i]) => { const g = re.exec(x); if (!g) return; K.cur = i; did = true; const seg = x.slice(g.index).split(/(?=Tens:|Hundreds:)/).filter(z => re.test(z))[0] || ''; if (/ = \d/.test(seg)) { K.done[i] = 1; if (/Tenths/.test(seg) && /= 1\d/.test(seg)) K.done[i] = 0, eq = [{ t: '7 tenths + 5 tenths = 12 tenths' }]; } });
         if (/Exchange 10 tenths/.test(x)) { K.done[1] = 1; K.cur = 1; }

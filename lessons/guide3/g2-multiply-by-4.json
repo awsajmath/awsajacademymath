@@ -222,7 +222,7 @@
    "say": "First choose how many go in each row.",
    "ask": "How many are in 1 row?",
    "look_for": {
-    "right": "4 × 6 = 24 6 × 4 = 24. Any 4 equal rows are right. Both facts have the same total.",
+    "right": "4 × 6 = 24, 6 × 4 = 24. Any 4 equal rows are right. Both facts have the same total.",
     "mistake": "Makes rows that are not equal."
    }
   }

@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 4 tens shared into 2 groups?",
+   "ask": "What is 20 shared into 5 parts?",
    "look_for": {
     "right": "1: 2 · 2: 5 · 3: 3 · 4: 4 · 5: 12 ÷ 3 = 4 on each plate · 12 ÷ 2 = 6 on each plate · 12 ÷ 6 = 2 on each plate. 4 plates of 3 and 12 plates of 1 also work.",
-    "mistake": "Writes 5 for 20 into 5 parts, giving the number of parts."
+    "mistake": "4: Writes 5, the number of parts."
    }
   },
   {

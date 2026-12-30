@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we draw a line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1 vertical line from the top vertex.",
     "mistake": "Draws a slanted line."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we find all the lines.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3",
     "mistake": "Stops at 1."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we explain.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "diagonal",
     "mistake": "Agrees with Ali."

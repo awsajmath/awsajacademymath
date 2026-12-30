@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "Multiply in a column.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "300",
     "mistake": "Writes 30."

@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "ask": "What is 380 ÷ 100?",
    "look_for": {
     "right": "1: 1 place to the left. × 10. · 2: 100 · 3: b) 3.8 (380 ÷ 100) · 4: True. False (9 ÷ 100 = 0.09). True. · 5: 5.2 × 10 = 52 · 0.52 × 100 = 52 · 5,200 ÷ 100 = 52. Also 0.052 × 1,000, 520 ÷ 10 and 52,000 ÷ 1,000.",
-    "mistake": "5: Writes 65 for ___ × 10 = 6.5: multiplies again instead of dividing."
+    "mistake": "3: Circles 38: that is 380 ÷ 10, and 38 × 100 is 3,800."
    }
   },
   {

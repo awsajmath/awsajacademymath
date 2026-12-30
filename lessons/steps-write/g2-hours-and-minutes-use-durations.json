@@ -194,7 +194,7 @@
    "Pick how long: 45 minutes.",
    "Count back 30 minutes: 5:00.",
    "Count back 15 minutes more: 4:45.",
-   "So the show starts at 4:45 p.m. Now find another way."
+   "So the show starts at 4:45 p.m. There are other ways too."
   ],
   "why": "We count back from the end to find the start.",
   "say": [
@@ -453,7 +453,7 @@
    "From 4:10 to 5:00 is 50 minutes.",
    "Pick 20 minutes to read: 4:30.",
    "4:30 to 5:00 is 30 minutes.",
-   "So he reads 20 minutes and plays 30 minutes. Now find another way."
+   "So he reads 20 minutes and plays 30 minutes. There are other ways too."
   ],
   "why": "The 2 durations together make the whole time.",
   "say": [

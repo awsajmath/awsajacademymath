@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "How much more is in pitcher M?",
+   "ask": "What is 3 L 600 mL − 2 L 400 mL?",
    "look_for": {
     "right": "1: 700 mL · 2: 200 mL · 3: 1 L 200 mL · 4: 3 L 500 mL + 2 L 400 mL = 5 L 900 mL · 4 L 200 mL + 1 L 700 mL = 5 L 900 mL. The liters add to 5. The milliliters add to 900.",
-    "mistake": "4: writes 1,000 mL: adds 700 and 300, not finds how much more."
+    "mistake": "3: Writes 6 L: adds instead of subtracting."
    }
   },
   {

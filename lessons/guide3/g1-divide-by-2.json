@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 18 ÷ 2?",
+   "ask": "How many are in each team in problem 2?",
    "look_for": {
     "right": "1: 6 groups. 12 ÷ 2 = 6. · 2: 3 in each team. 6 ÷ 2 = 3. · 3: Yes. 9 groups of 2 make 18, so 18 in groups of 2 is 9 groups. · 4: 8 ÷ 2 = 4. Any number works if both plates are the same.",
-    "mistake": "Writes 16 ÷ 2 = 14, taking away 2."
+    "mistake": "2: Writes 2, the number of teams."
    }
   },
   {

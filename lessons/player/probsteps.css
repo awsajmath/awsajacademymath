@@ -24,6 +24,8 @@ section.ps-playing>.ps-layer.ps-inplace{top:0;left:0;right:0;bottom:0;border-rad
 .ps-q{display:flex;align-items:center;gap:1em;font-size:calc(var(--psf) * 1.08);margin:0 0 .3em}
 .ps-q .ps-qt{flex:1}
 .ps-q .ps-eqs{display:inline-block;margin-left:1.4em}
+/* a line of the slide stays whole: one after the words, more than one below them with a wide gap */
+.ps-q .ps-qt:not(.ps-ask) .ps-eqs{margin-left:0;max-width:100%}.ps-q .ps-many .ps-eqs{margin-right:1.8em}.ps-eqs>.ps-chs{margin-left:.6em}
 /* the problem's own number sentence, picture or table beside its words (headPics in probsteps.js) */
 .ps-q.ps-qhas{flex-wrap:wrap;gap:.2em .9em;align-items:center}
 .ps-q.ps-qhas .ps-qt{flex:0 1 auto;max-width:100%}

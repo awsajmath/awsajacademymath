@@ -139,10 +139,10 @@
   {
    "n": 16,
    "say": "Mark your work with a colored pen.",
-   "ask": "Which problems did you get right?",
+   "ask": "What is the total in problem 2?",
    "look_for": {
     "right": "1: 5 dirhams · 2: 10, 20, 30 · 3: 5, 10, 15, 20 · 4: 2 coins of 5 dh · 10 coins of 1 dh. 1 coin of 10 dh also works.",
-    "mistake": "Writes 4 for 2: counts the coins, not in 5s."
+    "mistake": "2: Writes 3: counts the coins, not in 10s."
    }
   },
   {

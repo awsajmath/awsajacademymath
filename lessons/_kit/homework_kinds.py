@@ -1011,6 +1011,7 @@ def table(it):
         if 'parts are {3}' in w and g[1] == '1': w = '1 part is {3}, and the whole is {2} parts, so we multiply.'
         if 'start at the same line' in w and re.match(r'\d', answer(it)) and not re.match(ORDP, answer(it)): return None
         if 'hours from' in p: x['a'] = a
+        if 'next hour first' in w and int(g[1].split(':')[1]) + int(g[2]) < 60: w, i = f'{int(g[1].split(":")[1])} and {g[2]} minutes are less than 60 minutes, so the hour stays the same.', 'Add the *minutes*. / The hour stays the same.'
         if 'We put the 2 parts' in str(x.get('ADD')) and re.search(r', \w+ and ', p): x['ADD'] = 'We put all the parts together, so we count every one.'
         if 'not ' in p and 'are left' in r: r = '[{a}] are ' + re.search(r'not \w+', p)[0] + '.'
         if re.match(r'How long is .* in (?:cm|m|mm)\?', p): w, i = 'We change to the smaller unit, so we need more of them.', 'Change to the *same unit*.'

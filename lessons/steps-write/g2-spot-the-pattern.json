@@ -172,7 +172,7 @@
    "Pick 444.",
    "Hundreds: 3 to 4 is 100 more.",
    "Tens: 2 to 4 is 20 more. Ones: 1 to 4 is 3 more.",
-   "So 321 + 100 + 20 + 3 = 444. Now find another way."
+   "So 321 + 100 + 20 + 3 = 444. There are other ways too."
   ],
   "why": "Hundreds, tens and ones each change 1 digit.",
   "say": [
@@ -276,7 +276,7 @@
    "The tens digit is 5.",
    "Add 3 tens: 5 + 3 = 8 tens.",
    "The hundreds and the ones stay the same.",
-   "So 352 + 30 = 382. Now find another way."
+   "So 352 + 30 = 382. There are other ways too."
   ],
   "why": "Adding tens changes the tens digit.",
   "say": [

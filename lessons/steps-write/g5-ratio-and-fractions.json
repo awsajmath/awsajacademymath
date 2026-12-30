@@ -343,7 +343,7 @@
    "Try 1 : 2. There are 1 + 2 = 3 parts.",
    "Share 24 beads into 3 parts: 24 ÷ 3 = 8.",
    "1 part is red.",
-   "So 8 beads are red. Now find another way."
+   "So 8 beads are red. There are other ways too."
   ],
   "why": "The number of parts must divide 24 with nothing left over.",
   "say": [
@@ -567,7 +567,7 @@
    "The bar has 7 parts.",
    "Blue is more than half, so blue is 4 parts or more.",
    "Choose 4 blue. 7 − 4 = 3 red.",
-   "So red : blue = 3 : 4, and blue is 4 sevenths. Now find another way."
+   "So red : blue = 3 : 4, and blue is 4 sevenths. There are other ways too."
   ],
   "why": "The fraction counts all the parts, red and blue.",
   "say": [

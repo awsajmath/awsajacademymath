@@ -490,11 +490,14 @@
     return D && { el: m.slide.el, bl, tag: null, pic: null, D };
   }
   // a cell's part name ("Check 5") and its slide
+  // Show answer's own marks stand in the problem now: the old sign in its box, a ring, a number in a picture (magic.js, showpic.js)
+  const MARKS = '[data-mg-on], [data-mg], .mg-a, .mg-pick, .mg-one, .mg-tok, .mg-circ, .mg-out, .mg-hid', marked = m => !!(m.slide && m.slide.el) && [...m.slide.el.querySelectorAll(MARKS)].some(x => !x.closest('.pm, .answer'));
   function readOf(m) {
     if (READ.has(m.q)) return READ.get(m.q);
+    const now = marked(m);      // read with its answer in it: good for "is there an Easier?", never kept (go() reads it again without the answer)
     let X = null;
     try { const at = partsOf(m), D = at && read(at.els.map(e => e.innerHTML), SLUG, at.pic ? at.pic.outerHTML : ''); if (D) { X = Object.assign(at, { D, was: at.els.map(e => e.innerHTML), picWas: at.pic ? at.pic.outerHTML : '' }, levels(D)); X.lv0 = D.lv; } else { X = kitOf(m); if (X) { Object.assign(X, levels(X.D)); X.lv0 = X.D.lv; if (X.lo === X.hi && !make(X.D, X.lo)) X = null; } } } catch (e) { console.warn('newnums', m.q, e); }
-    READ.set(m.q, X); return X;
+    if (!now) READ.set(m.q, X); return X;
   }
   const can = m => !!m && !!m.slide && !L.paper && /^(?:warm|pre|prereq|ido|wedo|youdo|exit)$/.test(m.part) && !!readOf(m);
   // Easier and Harder: is there one from the numbers shown now?
@@ -533,7 +536,11 @@
   }
   function hideAnswer(m) {
     const A = window.AwsajMagic && window.AwsajMagic.ans; if (!A) return;
-    try { if (m.slide.kind === 'slide') { if (A.shown() && slideAt(m) === P().nav.cur()) A.toggle(); A.cellHide(m.slide.el); } else A.cellHide(m.slide.el); } catch (e) { }
+    m.slide.el.querySelectorAll('[data-mg-on]').forEach(x => x.setAttribute('data-mg-rev', '1'));      // a box filled with Magic answer empties too
+    try { if (m.slide.kind === 'slide') { if (A.shown() && slideAt(m) === P().nav.cur()) A.toggle(); A.cellHide(m.slide.el); } else {
+      // an exit ticket with two problems: its answer line would tell the new answer already, so the whole ticket closes
+      const sec = m.slide.el.closest('section'), line = sec && sec.querySelector(':scope > .answer'); if (line && !line.hidden) { line.hidden = true; A.cellHide(sec); }
+      A.cellHide(m.slide.el); } } catch (e) { }
     // an exit ticket's or a slide's own answer line
     try { if (A.shown() && slideAt(m) === P().nav.cur() && m.slide.kind === 'slide') A.reset(); } catch (e) { }
     m.slide.el.querySelectorAll('.ansoff, .lpoff').forEach(x => x.classList.remove('ansoff', 'lpoff'));
@@ -563,6 +570,8 @@
 
   /* new numbers in the slide: level 'easier' | 'same' | 'harder' from the numbers shown now */
   function go(m, level) {
+    // the answer goes first: read with the answer in it, the old sign came along with the new numbers (37 m > 73 m; Audit 3.0)
+    if (!ON[m.q] && marked(m)) { if (!readOf(m)) return false; hideAnswer(m); }
     const R0 = readOf(m); if (!R0) return false;
     const now = ON[m.q], lv = Math.max(R0.lo, Math.min(R0.hi, (now ? now.p.lv : R0.lv0) + (level === 'easier' ? -1 : level === 'harder' ? 1 : 0)));
     const seen = m.nnSeen || (m.nnSeen = new Set([ownKey(R0.D)])); if (seen.size > 14) { seen.clear(); seen.add(ownKey(R0.D)); }

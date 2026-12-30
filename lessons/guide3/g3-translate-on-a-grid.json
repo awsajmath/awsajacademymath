@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "Why do 2 moves work for 3?",
+   "ask": "Where is (1, 3) after 3 right?",
    "look_for": {
     "right": "1: (4, 3) · 2: (6, 4) · 3: (5, 4) (1, 4) (3, 6) (3, 2). The 4 points can be in any order.",
-    "mistake": "Writes (3, 7) for 2: adds 2 to across and 5 to up."
+    "mistake": "1: Writes (1, 6): adds 3 to the up number, not the across number."
    }
   },
   {

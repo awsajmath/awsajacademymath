@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Look at the turn between the two hands.",
+   "say": "Look at the turn between the 2 lines.",
    "ask": "Is the angle acute or obtuse?",
    "look_for": {
     "right": "acute",
-    "mistake": "Says obtuse: looks at the big gap around the other side of the clock."
+    "mistake": "Says obtuse: looks at the big turn outside the angle."
    }
   },
   {

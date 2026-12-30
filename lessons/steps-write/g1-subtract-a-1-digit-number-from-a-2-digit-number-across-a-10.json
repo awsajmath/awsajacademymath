@@ -366,7 +366,7 @@
    "Take away 3 to land on 40.",
    "You must take away more than 3. Pick 6.",
    "6 is 3 and 3: 43 − 3 = 40, 40 − 3 = 37.",
-   "So 43 − 6 = 37. Now find another way."
+   "So 43 − 6 = 37. There are other ways too."
   ],
   "why": "43 has 3 ones, so taking away more than 3 goes below 40.",
   "say": [
@@ -383,7 +383,7 @@
    "Pick a digit less than 7: 2.",
    "42 has 2 ones. That is not enough to take away 7.",
    "Exchange 1 ten: 12 − 7 = 5 ones. 3 tens are left.",
-   "So 42 − 7 = 35. Now find another way."
+   "So 42 − 7 = 35. There are other ways too."
   ],
   "why": "Less than 7 ones means we need 1 more ten.",
   "say": [

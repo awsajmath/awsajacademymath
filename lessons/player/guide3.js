@@ -541,7 +541,9 @@
   }
   const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const bestTop = () => document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
-  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(b => txt(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
+  // a tool's name without the small line that tells two of the same tool apart (player.js TELL)
+  const toolName = b => { if (!b.querySelector('.gbtell')) return txt(b); const c = b.cloneNode(true); c.querySelectorAll('.gbtell').forEach(x => x.remove()); return txt(c); };
+  const bestNames = () => { const t = bestTop(); return t ? [...t.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(b => toolName(b.querySelector('.gbt') || b).replace(/^\d+\s*/, '')).filter(Boolean) : []; };
 
   /* ---------- Your groups (ELL, Tier 2-3): which group lines go up with "Always show" ---------- */
   const GROUPS = [['ell', 'ELL', 'ELL access'], ['tier23', 'Tier 2-3', 'Tier 2-3 access']];
@@ -617,7 +619,7 @@
     if (k === 'tools') {                           // only tools that are not in Best tools, each once
       const seen = new Set(best.concat(P.offNow ? P.offNow().map(o => o.name) : []).map(norm)), dup = [];      // (a tool the check took off does not come back here)
       // a tool the check took off leaves the row too (player.js extraOff; it stays in the Tools drawer); the check itself sees every set-up of a tool
-      body.querySelectorAll('.gtb, .gbb').forEach(b => { let n = norm(txt(b));
+      body.querySelectorAll('.gtb, .gbb').forEach(b => { let n = norm(toolName(b));
         if (P.extraOff && P.extraOff(b._cfg)) { addCls(b, 'g3hid'); return; }
         if (window.AWSAJ_ALL_TOOLS && b._cfg && !best.some(x => norm(x) === n)) n += JSON.stringify(b._cfg);
         if (seen.has(n)) { addCls(b, 'g3hid'); const nm = txt(b).replace(/^[^A-Za-z0-9]+/, ''); if (best.some(x => norm(x) === n) && !dup.includes(nm)) dup.push(nm); } else seen.add(n); });
@@ -893,9 +895,9 @@
       const big = [sm && { click: () => { const A = stepsApi(); if (stepsOpen()) A.close(); else { const b = showMe(); if (b) b.click(); } } }, echo].filter(Boolean);
       put(two, (sm ? `<button type="button" class="g3show" aria-pressed="${open}" title="${esc(open ? 'Close Show me' : sm.title)}">${PLAY}<span>Show me</span></button>` : '') +
         (echo ? `<button type="button" class="g3echob" aria-pressed="${echo.getAttribute('aria-pressed') === 'true'}" title="${esc(echo.title)}">${(echo.querySelector('svg') || {}).outerHTML || ''}<span>Class echo</span></button>` : ''), () => big);
-      put(row, tools.map((b, i) => { const n = (b.querySelector('.gbt') || b).cloneNode(true); n.querySelectorAll('.gbsub').forEach(x => x.remove());
+      put(row, tools.map((b, i) => { const n = (b.querySelector('.gbt') || b).cloneNode(true); const tell = txt(n.querySelector('.gbtell')); n.querySelectorAll('.gbsub').forEach(x => x.remove());
         const t = txt(n).trim(), ic = (/^[^\p{L}\p{N}]+/u.exec(t) || [''])[0];        // its little picture, then its name
-        return `<button type="button" class="g3mtb" title="${esc(b.title || 'Open it with this problem')}"><span class="g3mtn">${i + 1}</span>${ic ? `<span class="g3mti" aria-hidden="true">${esc(ic)}</span>` : ''}<span>${esc(t.slice(ic.length).trim())}</span></button>`; }).join(''), () => tools);
+        return `<button type="button" class="g3mtb" title="${esc(b.title || 'Open it with this problem')}"><span class="g3mtn">${i + 1}</span>${ic ? `<span class="g3mti" aria-hidden="true">${esc(ic)}</span>` : ''}<span>${esc(t.slice(ic.length).trim())}${tell ? `<small class="g3tell">${esc(tell)}</small>` : ''}</span></button>`; }).join(''), () => tools);
       row.dataset.n = tools.length;          // equal buttons that fill their rows (guide3.css; Tim, 26 Dec: "2x2, not one by itself")
       two.hidden = !big.length; box.hidden = !tools.length;
       // too long for the screen: a little closer together, so nothing scrolls away
@@ -1022,7 +1024,9 @@
     if (AP) {        // the short view beside the full one: the class on #guide shows one or the other
       gHead.before(viewBar(gHead.querySelector('.g3fb'))); gHead.before(mustCard(L, h, lab)); guide.classList.toggle('g3mustv', isMust());
     }
-    if (AP) { teachFill(card, C, best, top, bestUp, L); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label, mat); finish(gb, card, top, guide, SUP, fk); return; }
+    const always = () => { try { if (bestUp && window.AwsajAlways) window.AwsajAlways.join(top); } catch (e) { console.error(e); } };      // Column method and Area model are always there (tk/always.js)
+    if (AP) { teachFill(card, C, best, top, bestUp, L); always(); mustTop(document.querySelector('#guide .g3must'), top); supFill(SUP, C, best, label, mat); finish(gb, card, top, guide, SUP, fk); return; }
+    always();
     // the Guide part: Your groups, then each section switched on
     const up = document.createElement('div'); up.className = 'g3own g3up';
     const has = {};

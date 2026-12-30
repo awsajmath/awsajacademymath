@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check our answers.",
-   "ask": "What is the whole?",
+   "ask": "How many spots did you draw?",
    "look_for": {
     "right": "1: 6 · 2: 2 spots drawn: 5 and 2 make 7 · 3: 4 and 3 make 7. Count all the spots. They match the circled number.",
-    "mistake": "Circles 6 for the second one: misses a spot."
+    "mistake": "2: Draws 7 spots."
    }
   },
   {

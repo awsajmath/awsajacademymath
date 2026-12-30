@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Let's name a group of squares.",
+   "say": "Let's name this group of shapes.",
    "ask": "Which label fits this group?",
    "look_for": {
     "right": "triangles",
-    "mistake": "Circles rectangles: thinks turned squares are not squares."
+    "mistake": "Circles circles: does not look at the straight sides."
    }
   },
   {

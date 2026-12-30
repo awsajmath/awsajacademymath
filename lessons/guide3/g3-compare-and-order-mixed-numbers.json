@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we circle every number greater than 3 and 2 fourths.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3 3/4 and 4 1/4",
     "mistake": "Circles only one, or circling 3 and 1 fourth."

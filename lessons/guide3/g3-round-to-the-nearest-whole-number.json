@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we circle all that round to 5.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "4.6 and 5.4",
     "mistake": "Circles only 5.4."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we find numbers that round to 32.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Any 2 of 31.5, 31.6 … 32.4 (for example 31.8 and 32.3)",
     "mistake": "Writes 32.5."

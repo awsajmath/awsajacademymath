@@ -142,7 +142,7 @@
    "ask": "How do you make 15% from 10% and 5%?",
    "look_for": {
     "right": "30",
-    "mistake": "Writes 45: adds 15 to 30."
+    "mistake": "Writes 15: finds 5% and forgets to add the 10%."
    }
   },
   {
@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How much is left to pay?",
+   "ask": "How do you make 15% from 10% and 5%?",
    "look_for": {
     "right": "1: 100; 350 · 2: 30; 15; 45 · 3: March 50%, April 25% · March 60%, April 15%. The 2 percents add to 75%.",
-    "mistake": "Stopping at QR 900, the amount paid."
+    "mistake": "2: Writes 15: finds 5% and forgets to add the 10%."
    }
   },
   {

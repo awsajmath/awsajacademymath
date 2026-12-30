@@ -581,7 +581,7 @@
    "Numbers from 645 to 654 round to 650.",
    "To round to 700, the number must be 650 or more.",
    "Pick 652.",
-   "So 652 works. Now find another way."
+   "So 652 works. There are other ways too."
   ],
   "why": "650 is halfway between 600 and 700.",
   "say": [
@@ -598,7 +598,7 @@
    "Pick a number close to 300: 298.",
    "Nearest 10: 298 is closer to 300 than to 290.",
    "Nearest 100: 298 is closer to 300 than to 200.",
-   "So both answers are 300. Now find another way."
+   "So both answers are 300. There are other ways too."
   ],
   "why": "Every hundred is also a ten.",
   "say": [

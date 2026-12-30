@@ -641,7 +641,7 @@
    "Try x: Add 2. The terms are 0, 2, 4, 6.",
    "6 is the 4th term. So 12 must be the 4th term of y.",
    "0, 4, 8, 12 is Add 4.",
-   "So the rules are Add 2 and Add 4. Now find another way."
+   "So the rules are Add 2 and Add 4. There are other ways too."
   ],
   "why": "An ordered pair uses 2 terms from the same column.",
   "say": [

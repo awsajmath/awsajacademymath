@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem 5 tenths are shaded.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.5",
     "mistake": "Writes 5."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we change fractions and decimals.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.2 and 9/10",
     "mistake": "Writes 9 over 1."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we read counters 2 ways.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "0.7, 7 tenths",
     "mistake": "Writes 7 tens."

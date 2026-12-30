@@ -279,7 +279,7 @@
    "Draw 4 counters in the ones.",
    "Leave the tenths empty.",
    "Draw 2 counters in the hundredths. That is 6 counters.",
-   "So the number is 4.02. Now find another way."
+   "So the number is 4.02. There are other ways too."
   ],
   "why": "The 0 shows that there are no tenths.",
   "say": [
@@ -422,7 +422,7 @@
    "There are 4 numbers."
   ],
   "answer": "There are 4 numbers. 0.27, 0.72, 2.07 and 2.70.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["?.??"]}], [{"k": "own"}, {"k": "eq", "rows": ["0.27, 0.72", "2.07, 2.70"]}]]}
  },
  "youdo-8": {
   "goal": "We find: the number shown.",

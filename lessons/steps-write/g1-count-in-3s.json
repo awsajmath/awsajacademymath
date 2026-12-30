@@ -355,7 +355,7 @@
   "steps": [
    "Count back in 3s from 30: 27, 24.",
    "That is 2 jumps, so 2 days.",
-   "So Omar starts with 24 stickers. It takes 2 days. Now find another way."
+   "So Omar starts with 24 stickers. It takes 2 days. There are other ways too."
   ],
   "why": "1 day is 1 jump of 3.",
   "say": [
@@ -580,7 +580,7 @@
    "Start with 12.",
    "3 more is 15.",
    "3 more is 18.",
-   "So the cards are 12, 15, 18. Now find another way."
+   "So the cards are 12, 15, 18. There are other ways too."
   ],
   "why": "Each number is 3 more than the one before.",
   "say": [

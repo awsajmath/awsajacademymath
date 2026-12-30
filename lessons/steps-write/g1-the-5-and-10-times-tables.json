@@ -322,7 +322,7 @@
    "Pick 2 books: 2 × 10 = 20 dh.",
    "40 − 20 = 20 dh is left for pens.",
    "4 × 5 = 20, so buy 4 pens.",
-   "So 4 pens and 2 books cost 40 dh. Now find another way."
+   "So 4 pens and 2 books cost 40 dh. There are other ways too."
   ],
   "why": "2 fives make 1 ten.",
   "say": [
@@ -396,7 +396,7 @@
    "Pick 2 tens: 2 × 10 = 20.",
    "Count in 5s to 20: 5, 10, 15, 20.",
    "That is 4 fives.",
-   "So 2 × 10 = 4 × 5. Now find another way."
+   "So 2 × 10 = 4 × 5. There are other ways too."
   ],
   "why": "1 ten is 2 fives, so we need 2 times as many fives.",
   "say": [

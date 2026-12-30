@@ -220,7 +220,7 @@
    "24 × 6 = 144.",
    "24 × 20 = 480.",
    "144 + 480 = 624.",
-   "So 26 rows have 624 chairs. Now find another way."
+   "So 26 rows have 624 chairs. There are other ways too."
   ],
   "why": "We add the ones part and the tens part.",
   "say": [
@@ -327,7 +327,7 @@
    "Make 2 numbers: 35 and 16.",
    "35 × 6 = 210. 35 × 10 = 350.",
    "210 + 350 = 560.",
-   "So 35 × 16 = 560. Now find another way."
+   "So 35 × 16 = 560. There are other ways too."
   ],
   "why": "The ones digits decide the last digit of the product.",
   "say": [

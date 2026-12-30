@@ -498,7 +498,7 @@
    "Pick the first jump: 1,000 more.",
    "The thousands digit goes up 1: 53,300.",
    "Pick the next jump: 100 more.",
-   "So 52,300 goes to 53,300, then 53,400. Now find another way."
+   "So 52,300 goes to 53,300, then 53,400. There are other ways too."
   ],
   "why": "1,000 more is 1 more in the thousands column.",
   "say": [
@@ -514,7 +514,7 @@
    "100 more changes the hundreds digit.",
    "Start with 9 hundreds: 4,950.",
    "9 hundreds and 1 hundred make 1 thousand.",
-   "So 100 more than 4,950 is 5,050. Now find another way."
+   "So 100 more than 4,950 is 5,050. There are other ways too."
   ],
   "why": "10 hundreds are 1 thousand.",
   "say": [

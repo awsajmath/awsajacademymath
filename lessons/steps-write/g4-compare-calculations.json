@@ -477,7 +477,7 @@
    "520 is 10 less than 530.",
    "240 + 10 = 250 makes both sides equal.",
    "The number must be greater than 250.",
-   "So 251 works. Now find another way."
+   "So 251 works. There are other ways too."
   ],
   "why": "If one part goes down 10, the other goes up 10.",
   "say": [
@@ -638,7 +638,7 @@
    "Write the less than sign."
   ],
   "answer": "524 + 260 < 534 + 260.",
-  "pic": {"first": true, "make": [["Build 524 and 534 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 4}, {"H": 5, "T": 3, "O": 4}]}], ["Put 260 with each one. It is the same for both.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 8, "O": 4}, {"H": 7, "T": 9, "O": 4}]}], ["Look at the tens. Which row has fewer counters?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 8, "O": 4}, {"H": 7, "T": 9, "O": 4}], "hl": ["T"]}]], "see": [["Look at the 2 sums. The green part, 260, is the same.", {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}], ["Look at the orange parts. 524 is less than 534.", {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}], ["So which bar is shorter? Write the sign.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "eq", "rows": ["524 + 260 ? 534 + 260"]}]]], "write": [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "eq", "rows": ["524 + 260 ? 534 + 260"]}]]}
+  "pic": {"first": true, "make": [["Build 524 and 534 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 4}, {"H": 5, "T": 3, "O": 4}]}], ["Put 260 with each one. It is the same for both.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 8, "O": 4}, {"H": 7, "T": 9, "O": 4}]}], ["Look at the tens. Which row has fewer counters?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 8, "O": 4}, {"H": 7, "T": 9, "O": 4}], "hl": ["T"]}]], "see": [["Look at the 2 sums. The green part, 260, is the same.", {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}], ["Look at the orange parts. 524 is less than 534.", {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}], ["So which bar is shorter? Write the sign.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "eq", "rows": ["524 + 260 ? 534 + 260"]}]]], "write": [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[524, "524", "o"], [260, "260", "g"]]}, {"lab": "B", "parts": [[534, "534", "o"], [260, "260", "g"]]}]}, {"k": "eq", "rows": ["524 + 260 < 534 + 260"]}]]}
  },
  "youdo-9": {
   "asks": {"n": 4, "2": "Which one takes away the least?"},
@@ -665,7 +665,7 @@
    "Both sides start at 900.",
    "The left side must be smaller.",
    "Take away more on the left: 350 is more than 250.",
-   "So 900 − 350 < 900 − 250. Now find another way."
+   "So 900 − 350 < 900 − 250. There are other ways too."
   ],
   "why": "Taking away more leaves less.",
   "say": [

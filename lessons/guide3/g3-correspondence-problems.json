@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Let's check your answers.",
-   "ask": "How many meals do 2 breads, 3 fillings and 2 drinks make?",
+   "ask": "How many meals?",
    "look_for": {
     "right": "1: 4 · 2: 10 · 3: 12 · 4: 6 × 2 = 12 · 5: 3 · 6: 3 × 6 = 18 · 7: 6 sandwiches × 3 drinks = 18 · 9 sandwiches × 2 drinks = 18 · 3 sandwiches × 6 drinks = 18. Also 2 and 9, 18 and 1, or 1 and 18. · 8: same",
-    "mistake": "Writes 7 for box 7: adds 2 + 3 + 2."
+    "mistake": "4: Writes 8 for 6 × 2: adds, not multiplies."
    }
   },
   {

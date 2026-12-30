@@ -330,7 +330,7 @@
    "The ones must make 10 or more.",
    "Try 5: 5 × 3 = 15. Exchange 10 ones for 1 ten.",
    "20 × 3 = 60, and 60 + 15 = 75.",
-   "So 25 × 3 = 75. Now find another way."
+   "So 25 × 3 = 75. There are other ways too."
   ],
   "why": "10 ones or more make a new ten.",
   "say": [

@@ -208,7 +208,7 @@
    "The hundredths must make 10: 2 and 8.",
    "That is 1 more tenth.",
    "The tenths must make 9: 3 and 6.",
-   "So 0.32 + 0.68 = 1. Now find another way."
+   "So 0.32 + 0.68 = 1. There are other ways too."
   ],
   "why": "100 hundredths make 1.",
   "say": [
@@ -340,7 +340,7 @@
    "Pick a decimal: 0.5.",
    "0.5 more makes 1.",
    "Break 0.5 into 0.25 and 0.25.",
-   "So 0.5 + 0.25 + 0.25 = 1. Now find another way."
+   "So 0.5 + 0.25 + 0.25 = 1. There are other ways too."
   ],
   "why": "The 3 parts make 1 whole.",
   "say": [

@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we fill in fifths after 5.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "5 1/5 and 5 3/5",
     "mistake": "Writes 1 fifth (no whole)."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we circle all the numbers to the right of the midpoint.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "4 9/10 and 4 3/5 (4 1/4 and 4 2/8 are to the left)",
     "mistake": "Circles only one number."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 5 1/5 and 5 3/5 · 2: Arrows at the 1st mark after 3 and the 2nd mark after 4. · 3: 4 9/10 and 4 3/5 (4 1/4 and 4 2/8 are to the left) · 4: 5, 6 and 7. With 8, the number is 5.",
     "mistake": "Writes 1 fifth (no whole)."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem we count on in fourths from 3 to 5.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "3 1/4 , 3 2/4 , 3 3/4 , 4 1/4 , 4 2/4 , 4 3/4",
     "mistake": "Writes 3 and 4 fourths or 3 and 5 fourths."

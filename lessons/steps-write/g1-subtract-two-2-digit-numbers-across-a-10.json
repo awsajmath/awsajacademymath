@@ -350,7 +350,7 @@
    "6 tens take away 2 tens is 4 tens. The answer has 3 tens, so we exchange 1 ten.",
    "Pick 1 for the first digit. After the exchange there are 11 ones.",
    "11 − 3 = 8, so the other digit is 3.",
-   "So 61 − 23 = 38. Now find another way."
+   "So 61 − 23 = 38. There are other ways too."
   ],
   "why": "When we exchange 1 ten, we have 10 more ones and 1 ten less.",
   "say": [
@@ -785,7 +785,7 @@
    "Pick a number to take away: 18.",
    "Add it to 27: 27 + 18 = 45.",
    "5 ones is less than 8 ones, so we exchange 1 ten.",
-   "So 45 − 18 = 27. Now find another way."
+   "So 45 − 18 = 27. There are other ways too."
   ],
   "why": "Adding the part and the answer gives the whole.",
   "say": [

@@ -319,7 +319,7 @@
    "Cut the bar into 3 equal parts.",
    "3 × n = 24.",
    "24 ÷ 3 = 8.",
-   "So n = 8. Check: 3 × 8 = 24. Now find another way."
+   "So n = 8. Check: 3 × 8 = 24. There are other ways too."
   ],
   "why": "× and ÷ are inverses, so we divide the whole.",
   "say": [
@@ -352,7 +352,7 @@
    "Choose how many Ali eats: 5.",
    "n − 5 = 12.",
    "12 + 5 = 17.",
-   "So n = 17. Check: 17 − 5 = 12. Now find another way."
+   "So n = 17. Check: 17 − 5 = 12. There are other ways too."
   ],
   "why": "+ is the inverse of −.",
   "say": [

@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "Which holds the least?",
+   "ask": "Are the water lines at the same height in problem 2?",
    "look_for": {
     "right": "1: B · 2: A = B · 3: B > A and C < A. B is more than half full. C is less than half full.",
-    "mistake": "Orders the largest first."
+    "mistake": "2: Writes >."
    }
   },
   {

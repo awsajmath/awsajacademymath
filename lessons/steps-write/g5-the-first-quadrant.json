@@ -6699,7 +6699,7 @@
    "Start at (4, 4). Choose sides of 3.",
    "Go across 3: (7, 4).",
    "Go up 3: (7, 7).",
-   "So the last corner is (4, 7). Now find another way."
+   "So the last corner is (4, 7). There are other ways too."
   ],
   "why": "A square has 4 equal sides.",
   "say": [
@@ -8738,6 +8738,7 @@
   }
  },
  "youdo-8": {
+   "boxes": ["(0, 5), (1, 4), (2, 3), (3, 2), (4, 1), (5, 0)"],
   "asks": {"n": 4, "1": "Go 1 across. How far up makes 5 in all?"},
   "asks": {
    "n": 4,

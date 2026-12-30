@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "In this problem we draw arrows to 4,000 and 9,000.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "4,000: the 4th mark after 0 · 9,000: the 9th mark",
     "mistake": "Puts 4,000 on the 5th mark (counting 0 as one)."

@@ -4,7 +4,8 @@
    On slides the buttons are in the title bar, after the part's name: the corners of a slide often hold the answer line. In the PDF view they are beside the page, for the picked problem; when the
    problem is magnified, or its Arabic is open, they are in a bar under it and the page is fitted above the bar. Nothing of this prints.
    Data: lessons/papers/<slug>/arabic.json { "<English>": [Arabic, start, length] } and wordproblems/<slug>.bin (the lesson's
-   sounds in one file, loaded on the first tap), both made by lessons/_kit/hearit/problems.py. A problem gets its buttons only
+   sounds in one file, loaded on the first tap), both made by lessons/_kit/hearit/problems.py. A problem that tells what someone
+   says or thinks ("Is Omar right?") and has no Arabic yet gets the English button alone. A problem gets its buttons only
    while its English is exactly the English in the data, so a changed problem never shows old Arabic.
    window.AwsajWordProblem: ready (a promise), stop(), voice(), read(text, when done), hush(). */
 (function () {
@@ -69,7 +70,7 @@
     [/(\d) ?cm([²³])/g, (m, n, k) => n + (k === '²' ? ' square' : ' cubic') + ' centimeters'], [/(\d) ?m([²³])/g, (m, n, k) => n + (k === '²' ? ' square' : ' cubic') + ' meters'],
     [new RegExp('\\b([Aa]|[Tt]he) (\\d[\\d,.]*) ?' + U + '(?= [a-z])(?! (?:of|and|in|is|for)\\b)', 'g'), (m, w, n, u) => w + ' ' + n + ' ' + UNIT[u]],
     [new RegExp('(\\d[\\d,.]*) ?' + U + '\\b', 'g'), (m, n, u) => n + ' ' + UNIT[u] + (n === '1' ? '' : 's')], [/\b(in|and) (mL|ml|L|cm|km|m|kg|g|dh)\b/g, (m, w, u) => w + ' ' + UNIT[u] + 's'], [/\b([a-z]) cm\b/g, '$1 centimeters'], [/\ba km\b/g, 'a kilometer'], [/\bfewer km\b/g, 'fewer kilometers'],
-    [/ ?°C?/g, m => (/C/.test(m) ? ' degrees Celsius' : ' degrees')], [/%/g, ' percent'], [/ × /g, ' times '], [/ = /g, ' equals '], [/ ≈ /g, ' is about '], [/ \+ /g, ' plus '], [/ > /g, ' is more than '], [/ : (?=[a-z\d])/g, ' to ']];
+    [/ ?°C?/g, m => (/C/.test(m) ? ' degrees Celsius' : ' degrees')], [/%/g, ' percent'], [/ × /g, ' times '], [/ = /g, ' equals '], [/ ≈ /g, ' is about '], [/ − /g, ' minus '], [/ ÷ /g, ' divided by '], [/ < /g, ' is less than '], [/_{2,}|□/g, ' blank '], [/ \+ /g, ' plus '], [/ > /g, ' is more than '], [/ : (?=[a-z\d])/g, ' to ']];
   const say = t => SAY.reduce((x, [a, b]) => x.replace(a, b), t);
   // one sentence at a time: Chrome stops a voice that talks for more than about 14 seconds
   function english(t, b) { if (voice()) { begin(b); read(t, stop); } }
@@ -142,6 +143,7 @@
     [['en', 'English', 'Hear the problem in English'], ['ar', 'العربية', 'Hear and see the problem in Arabic']].forEach(([k, w, tip]) => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'wp-b'; b.dataset.wp = k; b.dataset.t = t; b.title = tip; b.setAttribute('aria-label', tip);
       b.innerHTML = spk + '<i class="wp-l"></i><i class="wp-s"></i>'; b.children[1].textContent = w; b.children[2].textContent = k === 'ar' ? 'ع' : 'EN'; if (k === 'ar') b.setAttribute('aria-pressed', 'false'); else b.hidden = !voice();
+      if (k === 'ar' && !D[t]) b.hidden = true;
       d.appendChild(b); });
     return d;
   }
@@ -151,17 +153,26 @@
   // lesson's own problem is back. A fraction's two numbers run together in the page's words, so there the English goes away too
   function same(d, p) {
     const [en, ar] = d.children, t = wordsOf(p), own = !!D[t]; let now = t;
-    if (!own) { const c = p.cloneNode(true); c.querySelectorAll('.wp-ar,svg,style,script,.pm').forEach(x => x.remove()); now = c.querySelector('.sfrac,.frac') ? '' : c.textContent.replace(/★/g, ' ').replace(/\s+/g, ' ').trim(); }
+    if (!t) { const c = p.cloneNode(true); c.querySelectorAll('.wp-ar,svg,style,script,.pm').forEach(x => x.remove()); now = c.querySelector('.sfrac,.frac') ? '' : c.textContent.replace(/★/g, ' ').replace(/\s+/g, ' ').trim(); }
     if (en.dataset.t === now && d._own === own) return;
     if (d._own === undefined && own) { d._own = own; return; }
     if (d.contains(onB) || (shown && d.contains(shown.b))) { stop(); hide(); }
     d._own = own; en.dataset.t = now; if (own) ar.dataset.t = now; ar.hidden = !own; en.hidden = !now || !voice(); d.hidden = !own && !now;
   }
+  // "Omar says 3 × 4 = 14. Is Omar right?", "True or false?": the English button, read from the slide's own words. There is no saved
+  // Arabic for these, so they have no Arabic button. A problem of problems_ar.json keeps both
+  const CLAIM = /\b(?:says|said|thinks|writes|wrote|claims|believes)\b|\bIs (?:he|she|[A-Z][a-z]+) (?:right|correct|finished)\b|\bDo you agree\b|\bmistake\b|\b[Tt]rue or [Ff]alse\?? (?:\S+ ){4}/;
+  function claims() {
+    stage.querySelectorAll('section').forEach(s => { const ps = s.querySelectorAll('.prompt'); if (ps.length !== 1 || wordsOf(ps[0])) return;
+      const c = ps[0].cloneNode(true); c.querySelectorAll('.wp-ar,svg,style,script,.pm').forEach(x => x.remove()); const k = bare(c.textContent); if (!CLAIM.test(c.textContent + ' ')) return;
+      c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); f.replaceWith(' ' + (n ? n.textContent : '') + ' ' + (d ? d.textContent : '') + ' '); }); c.querySelectorAll('br,p,div').forEach(x => x.after(' '));
+      const t = c.textContent.replace(/★/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,?!])/g, '$1').trim(); if (k && t) K[k] = t; });
+  }
   function slides() {
     stage.querySelectorAll('section').forEach(s => {
       const ps = s.querySelectorAll('.prompt'), have = s.querySelector('.wp-bs'); if (have) { if (ps.length === 1) same(have, ps[0]); return; }
       if (ps.length !== 1) return;
-      const t = wordsOf(ps[0]); const bar = s.querySelector(':scope > .bar'), nm = bar && bar.querySelector(':scope > span'); if (D[t] && nm) nm.after(pair(t));
+      const t = wordsOf(ps[0]); const bar = s.querySelector(':scope > .bar'), nm = bar && bar.querySelector(':scope > span'); if (t && nm) nm.after(pair(t));
     });
   }
   // a title bar that also holds the Make it, See it, Write it row: the lesson's name goes first, then the buttons get short names
@@ -194,7 +205,7 @@
 
   const A = window.AwsajWordProblem = { stop: () => { stop(); hide(); }, voice, read: (t, end) => { stop(); return read(t, end); }, hush: () => { if (synth && (synth.speaking || synth.pending)) stop(); } };      // voice, read, hush: for the key word lines (hearit.js)
   A.ready = fetch(DIR + 'index.json').then(r => (r.ok ? r.json() : [])).then(ix => (ix.includes(slug) ? fetch(DIR + '../../papers/' + slug + '/arabic.json').then(r => (r.ok ? r.json() : {})) : {})).then(d => {
-    D = d; Object.keys(D).forEach(t => { K[bare(t)] = t; }); if (!Object.keys(D).length) return;
+    D = d; Object.keys(D).forEach(t => { K[bare(t)] = t; }); claims(); if (!Object.keys(K).length) return;
     slides();
     let was = null, t = 0;
     const look = () => { t = 0; const on = stage.querySelector('section.on'), k = (P.nav && P.nav.mode ? P.nav.mode() : '') + (on ? [...stage.children].indexOf(on) : '') + ((P.currentProblem && P.currentProblem()) || {}).key;

@@ -312,7 +312,7 @@
    "2 kg is 2,000 g.",
    "Pick 1,250 g.",
    "2,000 − 1,250 = 750.",
-   "So 1,250 g + 750 g = 2 kg. Now find another way."
+   "So 1,250 g + 750 g = 2 kg. There are other ways too."
   ],
   "why": "1 kg is 1,000 g.",
   "say": [
@@ -469,7 +469,7 @@
    "Pick the first part: 3 km.",
    "5 − 3 = 2, so 2 km is left.",
    "2 km is 2,000 m.",
-   "So 3 km + 2,000 m = 5 km. Now find another way."
+   "So 3 km + 2,000 m = 5 km. There are other ways too."
   ],
   "why": "Each km is 1,000 m.",
   "say": [

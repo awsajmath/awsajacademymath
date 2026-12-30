@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we find 38 × 6 on the grid.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "228",
     "mistake": "Adds 1 instead of 4 (198)."

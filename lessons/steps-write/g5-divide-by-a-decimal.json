@@ -495,7 +495,7 @@
    "Pick the divisor: 0.2.",
    "6 groups of 0.2 make 1.2.",
    "Check: 1.2 ÷ 0.2 = 12 ÷ 2 = 6.",
-   "So 1.2 ÷ 0.2 = 6. Now find another way."
+   "So 1.2 ÷ 0.2 = 6. There are other ways too."
   ],
   "why": "Dividing asks how many groups there are.",
   "say": [

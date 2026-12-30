@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we divide by 9.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "10",
     "mistake": "Writes 81 (90 − 9)."

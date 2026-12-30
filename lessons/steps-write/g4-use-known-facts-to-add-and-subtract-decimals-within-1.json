@@ -318,17 +318,17 @@
    "Pick a fact: 42 + 36 = 78.",
    "42 hundredths + 36 hundredths = 78 hundredths.",
    "42 hundredths is 0.42. 36 hundredths is 0.36.",
-   "So 0.42 + 0.36 = 0.78. Now find another way."
+   "So 0.42 + 0.36 = 0.78. There are other ways too."
   ],
   "why": "The same fact works for ones and for hundredths.",
   "say": [
    "The digits are the same.",
    "Now they are hundredths.",
    "42 + 36",
-   "= 78 0.42 + 0.36 = 0.78"
+   "= 78", "0.42 + 0.36 = 0.78"
   ],
   "answer": "42 + 36 = 78 0.42 + 0.36 = 0.78 · 50 + 28 = 78 0.50 + 0.28 = 0.78. Check: 42 hundredths is 0.42.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["42 + 36 = 78 ? + ? = 0.78"]}]], "write": [{"k": "eq", "rows": ["42 + 36 = 78 ? + ? = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78 ? + ? = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78 0.42 + 0.36 = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78 0.42 + 0.36 = 0.78", "50 + 28 = 78 0.50 + 0.28 = 0.78"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["42 + 36 = 78", "? + ? = 0.78"]}]], "write": [{"k": "eq", "rows": ["42 + 36 = 78", "? + ? = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78", "? + ? = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78", "0.42 + 0.36 = 0.78"]}, {"k": "eq", "rows": ["42 + 36 = 78", "0.42 + 0.36 = 0.78", "50 + 28 = 78", "0.50 + 0.28 = 0.78"]}]}
  },
  "wedo-1": {
   "goal": "We find: 0.8 − 0.3.",
@@ -466,7 +466,7 @@
    "Pick a fact that makes 35: 75 − 40 = 35.",
    "75 hundredths − 40 hundredths = 35 hundredths.",
    "40 hundredths is 0.4.",
-   "So 0.75 − 0.4 = 0.35. Now find another way."
+   "So 0.75 − 0.4 = 0.35. There are other ways too."
   ],
   "why": "Hundredths subtract like whole numbers.",
   "say": [

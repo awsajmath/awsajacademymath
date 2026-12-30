@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "Which movie is longer?",
+   "ask": "How long is it from 7:40 to 8:15?",
    "look_for": {
     "right": "1: 30 · 2: 45 · 3: 35 (20 + 15) · 4: From 3:00 p.m. to 4:20 p.m · From 5:45 p.m. to 7:05 p.m. Check: count on 1 hour, then 20 minutes.",
-    "mistake": "Choosing Movie A because it ends later."
+    "mistake": "3: Writes 75: takes 740 from 815 like whole numbers."
    }
   },
   {
@@ -201,7 +201,7 @@
   },
   {
    "n": 23,
-   "say": "Count on to 3:00 first, then on to 4:35.",
+   "say": "Jump 1 hour to 3:50 first, then count on to 4:35.",
    "ask": "How long is Omar at the park?",
    "look_for": {
     "right": "1 hour and 45 minutes",

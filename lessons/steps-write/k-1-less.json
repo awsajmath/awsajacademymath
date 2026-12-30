@@ -324,7 +324,7 @@
   "steps": [
    "Look for numbers next to each other: 3 and 4.",
    "4 is more, so 4 goes first.",
-   "So 1 less than 4 is 3. Now find another way."
+   "So 1 less than 4 is 3. There are other ways too."
   ],
   "why": "Numbers next to each other are 1 apart.",
   "say": [
@@ -506,7 +506,7 @@
    "Pick a number: 8.",
    "Go back 1 on the track.",
    "I land on 7.",
-   "So 1 less than 8 is 7. Now find another way."
+   "So 1 less than 8 is 7. There are other ways too."
   ],
   "why": "1 less is the number just before.",
   "say": [
