@@ -117,7 +117,7 @@ page('today', '<div class="kick">Today · one session, 45 minutes</div><h1>Every
      '<table><tr><th></th><th>Activity</th><th>What you do</th><th>Time</th><th>Page</th></tr>' +
      ''.join(f'<tr><td>{m(n)}</td><td><b>{t}</b></td><td>{d}</td><td class="mono">{mi} min</td><td class="mono">p. {pg}</td></tr>' for n, t, d, mi, pg in AG) + '</table>'
      '<div class="card2"><h2>' + m(0) + 'Welcome: open the site (3 min)</h2><div class="cols" style="margin-top:0"><div>' +
-     steps(['Sign in to your school Google account.', 'Open Ma3loomat, Elementary:<br><b style="font-size:11.6px">sites.google.com/edi.qfschools.qa/<br>ma3loomat/elementary</b>', 'In the top menu open <b>Elementary</b>, then <b>Elementary Math</b>.']) +
+     steps(['Sign in to your school Google account.', 'Open Ma3loomat, Elementary:<br><b style="font-size:11.6px">sites.google.com/edi.qfschools.qa/<br>ma3loomat/elementary</b>', 'In the top menu open <b>Elementary</b>, then <b>Elementary Math</b>.', 'In a second tab, open the pair page. It has the links for your grade:<br><b style="font-size:11.6px">awsajmath.cultivatingthedigital.org<br>/pd/session/</b>']) +
      '</div><div>' + shotp(P('home-start'), (0, 0, 1600, 580), [(1, 290, 60), (2, 480, 60), (3, 1040, 60), (4, 1497, 95)]) +
      '<p class="cap" style="font-size:11.5px"><b>1</b> My Teaching <b>2</b> Assessments <b>3</b> Grades <b>4</b> Start: you use this in Activity 2</p></div></div></div>'
      '<div class="cols"><div><div class="lab">How pairs work</div>'
@@ -363,7 +363,7 @@ B = 'style="width:32px;height:32px;font-size:16px"'
 def big(n, t, body): return f'<div style="display:flex;gap:10px;align-items:flex-start;margin:15px 0 6px"><span class="m" {B}>{n}</span><div style="flex:1"><b style="font-size:16px">{t}</b>{body}</div></div>'
 L3 = '<div class="wl" style="margin-left:0;height:29px"></div>' * 3
 page('exit', '<div class="kick">Last page · tear off · hand in at the door</div><h1>Exit ticket</h1>' + row(('Grades I teach', 1), ('Teacher or instructional assistant', 1.5)) +
-     big(1, 'My first assessment and first lesson:', L3[:len(L3) // 3 * 2]) + big(2, 'One thing I will do this week:', L3) + big(3, 'One question I still have:', L3) +
+     big(1, 'My first assessment is on:', row(('Day', 1), ('My first lesson', 2))) + big(2, 'One thing I will try this week:', L3) + big(3, 'One question I still have:', L3) +
      big(4, 'How ready do I feel to teach my first lesson?', '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px">' + ''.join(f'<div style="border:2px solid var(--ink);border-radius:10px;padding:12px 6px;text-align:center;font:600 15px Archivo"><span style="font:700 22px Fraunces;display:block">{n}</span>{t}</div>' for n, t in [(1, 'Not yet'), (2, 'A little'), (3, 'Mostly'), (4, 'Ready')]) + '</div>') +
      big(5, 'What would help me most next?', '<div style="margin-top:6px">' + ''.join(f'<span class="pk" style="font-size:14px;padding:4px 12px;margin:3px">{t}</span>' for t in ['Making groups', 'The lesson screen', 'Tools', 'Teaching in groups', 'Assessments', 'Number Fluency', 'Someone to watch a lesson']) + '</div>') +
      '<div style="margin-top:auto;text-align:center;font:400 italic 22px Fraunces;color:var(--blue)">Thank you. Have a great first week.</div>')
