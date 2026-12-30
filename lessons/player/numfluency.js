@@ -389,12 +389,14 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 .msets{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:6px;font-weight:700}.msets button{min-width:34px;height:32px;border-radius:8px;border:1.5px solid #c9d6ea;background:#fff;font:700 15px Lexend;cursor:pointer}.msets button.on{background:#1F4E8C;color:#fff;border-color:#1F4E8C}
 .svdlg.wide{width:min(760px,94vw);max-height:90vh;overflow:auto}.optl{margin-top:10px;display:flex;flex-direction:column}
 .qmdlg{width:min(1180px,96vw);max-height:92vh;display:flex;gap:22px;overflow:auto}.qmdlg .qml{flex:1 1 0;min-width:0}.qmdlg .qmr{flex:0 0 min(380px,34vw);display:flex;flex-direction:column}.qmpv{flex:1;min-height:420px;border:1px solid #D9D4CA;border-radius:12px;background:#E9E6DF;padding:8px;display:flex}.qmf{flex:1;border:0;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.12);aspect-ratio:210/297;max-height:100%}.qmb{display:flex;gap:12px;margin-top:14px}.qmb .big{flex:1;margin:0}.qmb .big.on{border-color:#1F4E8C;box-shadow:0 0 0 3px #1F4E8C inset;background:#EEF3FA}.seg.qlv{flex-wrap:wrap}.seg.qlv button{min-width:38px;flex:0 0 auto}.seg.qg button{font-size:14px;padding:0 6px}
-.cgbar{display:flex;align-items:center;gap:14px;flex:none;background:#FFF4DC;border:1.5px solid #E8D2A8;border-radius:14px;padding:8px 14px;font:16px Lexend}.cgbar>b{display:flex;align-items:center;gap:6px;font:700 17px Lexend}.cgbar .ic{width:20px;height:20px;color:#C99A2E}.cgbar .cgbest{margin-left:auto;color:#55606C;font-size:15px}
-.cgwin{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:rgba(28,39,51,.35);overflow:hidden}
-.cgconf i{position:absolute;top:-20px;width:12px;height:18px;border-radius:3px;animation:cgfall 2.6s ease-in forward}
-@keyframes cgfall{to{transform:translateY(110vh) rotate(540deg);opacity:.9}}
+.cgbar{display:flex;align-items:center;gap:14px;flex:none;background:#FFF4DC;border:1.5px solid #E8D2A8;border-radius:14px;padding:8px 14px;font:16px Lexend}.cgbar>b{display:flex;align-items:center;gap:6px;font:700 17px Lexend}.cgbar .ic{width:20px;height:20px;color:#C99A2E}
+.gth{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:0 26px;border-radius:14px;font:700 22px Lexend;cursor:pointer;white-space:nowrap}.gth .ic{width:30px;height:30px}.gth.ok{background:#1B6130;border:3px solid #1B6130;color:#fff}.gth.no{background:#fff;border:3px solid #8A4300;color:#8A4300}.gth.on{box-shadow:0 0 0 4px #F6C96A}.gask{font:700 22px Lexend;align-self:center}.cgbar .gth{min-height:48px;padding:0 18px;font-size:18px}.cgbar .gth .ic{width:24px;height:24px;color:inherit}
+.nf .res .nfback{flex:1 1 100% !important;order:-1}
+.nf .grid.tight .box .n{width:30px;height:30px;font-size:16px;line-height:30px;top:5px;left:5px}.nf .grid.tight .box .bf{padding-left:22px}
+.cgwin{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:rgba(28,39,51,.45)}
+.cgconf{position:fixed;inset:0;z-index:2147483600;overflow:hidden;pointer-events:none}.cgconf i{position:absolute;width:12px;height:18px;border-radius:3px}
 .cgmsg{position:relative;background:#fff;border-radius:22px;padding:28px 34px;display:flex;flex-direction:column;align-items:center;gap:10px;box-shadow:0 20px 60px rgba(0,0,0,.3);text-align:center}
-.cgmsg b{font:700 40px Lexend;color:#1F4E8C}.cgmsg span{font:20px Lexend;color:#1C2733}.cgst .ic{width:64px;height:64px;color:#F6C96A;fill:#F6C96A}.cgmsg .go{width:auto;padding:12px 28px}
+.cgmsg b{font:700 40px Lexend;color:#1F4E8C}.cgmsg>span{font:20px Lexend;color:#1C2733}.cgst .ic{width:64px;height:64px;color:#F6C96A;fill:#F6C96A}.cgmsg .go{width:auto;padding:12px 28px}
 `;
 
   const RD_CSS = `
@@ -499,7 +501,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 `;
 
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
-  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8, scard: true, echoEnd: true, tfirst: true, psec: 'skill', reveal: 'big', pkeys: 'each', pweek: false, pqr: false, pbeat: false, psecret: false, pfold: false, cgoal: false };
+  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8, scard: true, echoEnd: true, tfirst: true, psec: 'skill', reveal: 'big', pkeys: 'each', pweek: false, pqr: false, pbeat: false, psecret: false, pfold: false, cgoal: false, goal: 8 };
   let SET = Object.assign({}, DEF);
   try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
   if (!SET.oneBy) { SET.oneBy = 1; SET.reveal = 'big'; }   // Tim 23 Dec: answers one by one on the big screen is the default, also where the old default was saved; a later choice is kept
@@ -707,8 +709,9 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
     count: () => tone(660, 0.22, 'square', 0.25),
     start: () => tone(990, 0.35, 'square', 0.3),
     next: () => SET.beepEach && tone(880, 0.3, 'square', 0.45),
-    right: () => SET.rw && (tone(660, 0.14, 'triangle', 0.5), tone(990, 0.24, 'triangle', 0.5, 0.12)),
+    right: () => SET.rw && [1047, 1319, 1568].forEach((f, i) => { tone(f, 0.55, 'sine', 0.4, i * 0.09); tone(f * 2, 0.3, 'sine', 0.1, i * 0.09); }),   // a bright chime (Ana, 30 Dec)
     wrong: () => SET.rw && (tone(220, 0.18, 'sawtooth', 0.25), tone(165, 0.3, 'sawtooth', 0.25, 0.15)),
+    win: () => { [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => tone(f, 0.24, 'triangle', 0.4, i * 0.11)); [523, 784, 1047, 1319].forEach(f => tone(f, 1.1, 'triangle', 0.22, 0.8)); },
     done: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.25, 'triangle', 0.35, i * 0.12)),
   };
 
@@ -996,8 +999,8 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
        <div class="sub" style="margin-top:8px">Recording paper: answers at the end as boxes. Say it: one seat for each problem, you tap thumbs up or down.</div>
        ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : who === 'class' ? `<div class="sub" style="margin-top:8px">Print the answer sheet: Print, Recording paper, More answer sheets (${rd === 'four' ? 'four boxes' : 'chains'}).</div>` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
       <div style="flex:1;min-width:380px"><div class="lab">Sounds</div>${seg('sound', [['loud', 'Loud'], ['soft', 'Soft'], ['off', 'Off']])}
-       ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A happy sound for thumbs up, a low sound for thumbs down.')}
-       ${who === 'class' ? sw('cgoal', 'Class goal', 'After a round, count the hands and try to beat the class’s best. Kept only while this page is open.') : ''}${TODAY && rd !== 'chain' ? sw('tfirst', 'Today’s skill first', `${TD_N} problems on this lesson’s skill, with no timer. Then the ladder.`) : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'Three steps with pictures: how to do this level’s new skill.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together. On paper, the class marks first.') : ''}
+       ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A bright chime for thumbs up, a low sound for thumbs down.')}
+       ${who === 'class' && rd === 'one' ? sw('cgoal', 'Class goal and confetti', 'Tap thumbs up when most of the class got it. Off: no goal and no confetti.') + (SET.cgoal ? seg('goal', [7, 8, 9, 10].map(x => [x, goalN(SET.count, x) + ' of ' + SET.count])) : '') : ''}${TODAY && rd !== 'chain' ? sw('tfirst', 'Today’s skill first', `${TD_N} problems on this lesson’s skill, with no timer. Then the ladder.`) : ''}${who === 'class' && rd === 'one' ? sw('scard', 'Strategy card before the round', 'Three steps with pictures: how to do this level’s new skill.') + sw('echoEnd', 'Class echo at the end', 'Say the strategy and a fact together. On paper, the class marks first.') : ''}
        ${who === 'class' && rd === 'one' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
       </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
   }
@@ -1435,15 +1438,49 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
       fr.srcdoc = `<!doctype html><html><head><meta charset="utf-8"><style>${css}html,body{background:#fff;margin:0;overflow:hidden;height:100%}.sheet{margin:0;transform-origin:0 0;box-shadow:none}</style></head><body>${sheet}</body></html>`;
     });
   }
-  /* --- Class goal (Tim 19 Dec): count the hands, try to beat the class's best. Kept only while the page is open */
-  let CG_BEST = null;
-  function cgCelebrate(n, best) {
-    const C = ['#F6C96A', '#1F4E8C', '#C8102E', '#3E8E41', '#2F7DD3'], bits = Array.from({ length: 60 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${C[i % 5]};animation-delay:${(i % 12) * 0.06}s"></i>`).join('');
-    root.insertAdjacentHTML('beforeend', `<div class="cgwin"><div class="cgconf">${bits}</div><div class="cgmsg"><span class="cgst">${I('star')}</span><b>${best == null ? 'Class goal set!' : 'New class best!'}</b><span>${n} today${best != null ? ', best before: ' + best : ''}. Can we beat it next time?</span><button class="go" data-act="cgclose"><span>Keep going</span></button></div></div>`);
-    setTimeout(() => { const w = root.querySelector('.cgwin'); if (w) w.remove(); }, 7000);
+  /* --- Class goal and confetti (Ana, 30 Dec): an option for the class drill, off until the teacher turns it on. After each answer
+     the students show their thumbs and the teacher taps once: Most got it / Not yet. Nothing is kept after the round. */
+  const goalN = (n, g) => Math.ceil(n * (g || SET.goal) / 10);
+  const goalOn = () => !!(G && SET.cgoal && G.who === 'class' && (G.mode === 'paper' || G.mode === 'say'));
+  const goalCard = X => goalOn() && G.end && G.mode === 'paper' && X && X.o === G;
+  const thumbB = m => `<button class="gth ok${m === 'r' ? ' on' : ''}" data-act="cgm" data-m="r">${I('tup')} Most got it</button><button class="gth no${m === 'w' ? ' on' : ''}" data-act="cgm" data-m="w">${I('tdown')} Not yet</button>`;
+  // the problem the two buttons are about when no big card is open: the open box, or the first one not marked yet
+  const goalAt = () => G.last != null && !G.marks[G.last] ? G.last : G.list.findIndex((f, i) => !G.marks[i]);
+  // the paper falls in its own layer beside the screen, so the next problem can come while it falls
+  function confetti(n, all) {
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const C = ['#F6C96A', '#1F4E8C', '#C8102E', '#3E8E41', '#2F7DD3'], el = document.createElement('div'), W = innerWidth, H = innerHeight, R = Math.random;
+    el.className = 'cgconf'; el.setAttribute('aria-hidden', 'true'); root.parentNode.appendChild(el);
+    for (let i = 0; i < n; i++) {
+      const b = document.createElement('i'), x = all ? R() * W : W / 2 + (R() - .5) * 80, y = all ? -30 - R() * H * .5 : H * .72, dx = (R() - .5) * (all ? 160 : W * .55), up = all ? 0 : -H * (.25 + R() * .35), t = R() * 900 + 'deg';
+      b.style.cssText = `left:${x}px;top:${y}px;background:${C[i % 5]}`; el.appendChild(b);
+      b.animate(all ? [{ transform: 'none' }, { transform: `translate(${dx}px,${H * 1.6}px) rotate(${t})` }]
+        : [{ transform: 'none', opacity: 1, easing: 'ease-out' }, { transform: `translate(${dx * .8}px,${up}px) rotate(200deg)`, opacity: 1, offset: .4, easing: 'ease-in' }, { transform: `translate(${dx}px,${H * .3}px) rotate(${t})`, opacity: 0 }],
+        { duration: all ? 2600 + R() * 1600 : 1100 + R() * 500, fill: 'both' });
+    }
+    setTimeout(() => el.remove(), all ? 4400 : 1700);
   }
-  function cgBar(n) {
-    return `<div class="cgbar"><b>${I('star')} Class goal</b><span>How many got ${Math.max(1, n - 1)} or more? Count the hands.</span><div class="step"><button data-act="cgn" data-v="-1">−</button><b class="cgv">${G.cg || 0}</b><button data-act="cgn" data-v="1">+</button></div><button class="b pri sm" data-act="cgok">Save</button><span class="cgbest">${CG_BEST == null ? 'First round today' : 'Best today: ' + CG_BEST}</span></div>`;
+  function goalMark(m) {   // a tap on Most got it / Not yet while the answers are checked
+    if (!goalOn() || !G.end || G.busy) return; const big = bigOn() && G.last != null, i = big ? G.last : goalAt(); if (i < 0) return;
+    G.marks[i] = m; G.shown[i] = true; G.busy = 1; if (m === 'r') { SND.right(); confetti(40); } else SND.wrong();
+    root.querySelectorAll('.gth').forEach(b => b.classList.toggle('on', b.dataset.m === m));
+    const g = G; setTimeout(() => {
+      if (G !== g || !root) return; G.busy = 0; const n = G.list.length;
+      if (G.list.every((f, k) => G.marks[k])) { G.last = null; boxes(); return goalEnd(); }
+      G.last = i + 1 < n && !G.marks[i + 1] ? i + 1 : G.list.findIndex((f, k) => !G.marks[k]); boxes();
+    }, 700);
+  }
+  function goalEnd() {   // the end of a class round with a goal: the big celebration, or what to practice
+    const O = G.list.map((f, i) => [f, G.marks[i]]).filter(x => x[0].back == null), n = O.length, r = O.filter(x => x[1] === 'r').length, need = goalN(n), met = r >= need, k = n - r, paper = G.mode === 'paper';
+    const old = root.querySelector('.cgwin'); if (old) old.remove();
+    if (paper) mkEcho();
+    if (met) { SND.win(); confetti(130, true); } else if (!paper) return;
+    root.insertAdjacentHTML('beforeend', `<div class="cgwin"><div class="cgmsg" role="dialog" aria-label="Class goal">${met ? `<span class="cgst">${I('star')}</span><b>We met our goal!</b><span>${paper ? 'Most of us got' : 'We got'} ${r} of ${n} ${paper ? 'problems' : 'right'}. Our goal was ${need}.</span><button class="go" data-act="cgclose"><span>Keep going</span></button>`
+      : `<b>${r} of ${n} today</b><span>Our goal is ${need}. Practice ${k === 1 ? 'this fact' : 'these ' + k + ' facts'}, then play again.</span><button class="go" data-act="cgfacts"><span>See the ${k === 1 ? 'fact' : k + ' facts'}</span></button>`}</div></div>`);
+  }
+  function goalBar() {
+    const i = goalAt(), n = G.list.length, r = G.marks.filter(x => x === 'r').length;
+    return `<div class="cgbar"><b>${I('star')} Class goal: ${goalN(n)} of ${n}</b>${i < 0 ? `<span>Most of us got ${r} of ${n}.</span><span class="sp"></span><button class="b pri sm" data-act="cgsee">See how we did</button>` : `<span>Problem ${i + 1}: Did you get it? Show your thumb.</span><span class="sp"></span>${thumbB()}`}</div>`;
   }
   /* --- Print: sets and where the keys go (Tim 19 Dec) */
 
@@ -1797,7 +1834,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function next() { if (!G || G.paused) return; cancelAnimationFrame(G.raf); G.left = null; G.i++; showProblem(); }
   function mark(m) {
     if (!G || G.end || G.paused) return; cancelAnimationFrame(G.raf); G.left = null;
-    G.marks[G.i] = m; if (m === 'r') SND.right(); else if (m === 'w' || m === 't') SND.wrong();
+    G.marks[G.i] = m; if (m === 'r') { SND.right(); if (goalOn()) confetti(40); } else if (m === 'w' || m === 't') SND.wrong();
     // idea 3: a fact marked Wrong comes back once, 2 problems later (nothing is kept after the round)
     const f = G.list[G.i]; if (m === 'w' && f.back == null) { const at = Math.min(G.list.length, G.i + 3); G.list.splice(at, 0, Object.assign({}, f, { back: G.i })); G.marks.splice(at, 0, null); }
     G.i++; if (G.i >= G.list.length) return finish();
@@ -1809,15 +1846,17 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     redraw();
   }
   function finish() {
-    G.end = true; cancelAnimationFrame(G.raf); SND.done();
+    G.end = true; cancelAnimationFrame(G.raf); if (G.mode === 'paper' || !goalOn()) SND.done();
+    mkEcho(); endView();
+  }
+  function mkEcho() {
     // idea 4: Class echo at the end of a class round (on paper: after marking): the strategy, one fact (a missed one first) and its partner fact
     if (G.who === 'class' && SET.echoEnd) { const st = G.st, ok = x => sayOf(x).replace(/<[^>]+>/g, '').split(' ').length <= 10, miss = G.list.find((x, i) => (G.marks[i] === 'w' || G.marks[i] === 't') && ok(x)),
         f = miss || (G.cd && G.list.find(x => x.s === G.cd.id && ok(x))) || (st && (G.list.find(x => stratOf(x) === st.k && x !== st.f && ok(x)) || st.f)) || G.list.find(ok) || G.list[0];
       G.echo = { k: 0, why: miss ? 'a fact we missed' : 'say it back', lines: [G.cd ? esc(G.cd.echo.replace(' / ', ' ')) : st && esc(ST[st.k].echo), sayOf(f), partner(f)].filter(Boolean) }; }
-    endView();
   }
   // on paper the class marks first: the echo says one answer, so it waits for its button on the marking page (26 Dec audit)
-  const endView = () => { if (G.mode === 'paper') boxes(SET.end === 'all'); else result(); if (G.echo && (G.mode !== 'paper' || G.echo.go)) echoView(); };
+  const endView = () => { if (G.mode === 'paper' && !G.facts) boxes(SET.end === 'all'); else result(); if (G.echo && (G.mode !== 'paper' || G.echo.go)) echoView(); else if (G.mode === 'say' && goalOn() && !G.cel) { G.cel = 1; goalEnd(); } };
   function echoView() {
     const E = G.echo, n = E.lines.length, last = E.k >= n - 1;
     root.insertAdjacentHTML('beforeend', `<div class="escrim"><div class="echo" role="dialog" aria-label="Class echo"><div class="kick">Class echo · say it together</div><div class="esub">I say it, you say it back.</div>
@@ -1833,31 +1872,31 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (!G.opened) { G.opened = 1; if (bigOn() && !all) G.last = 0; }      // start with problem 1, big on the screen
     const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span>${G.shown[i] && G.last === i && !bigOn() ? bpic(f) : ''}<small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
     root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Check it off if right, cross it if not.</span><span class="sp"></span>${revBtn()}<button class="b pri" data-act="shownext" ${G.shown.every(x => x) ? 'disabled' : ''}>${I('eye')} Show next answer</button><button class="b" data-act="showall">${I('eye')} Show all</button><button class="b" data-act="hideall" ${G.shown.some(x => x) ? '' : 'disabled'}>Hide all</button></div>
-      <div class="grid" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${cells}</div>
+      <div class="grid${goalOn() && rows > 2 ? ' tight' : ''}" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${cells}</div>
       ${G.last != null && G.shown[G.last] && !bigOn() && supHTML(G.list[G.last], 1) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(G.list[G.last], 1)}</div>` : ''}
-      <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button><button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button>${G.echo ? `<button class="go" style="flex:1" data-act="esay"><span>Class echo</span><small>after you mark</small></button><button class="b" style="flex:.5;min-height:68px" data-act="done">Done</button>` : '<button class="go" style="flex:1" data-act="done">Done</button>'}</div></div>`;
+      <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button>${goalOn() ? '' : `<button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button>`}${G.echo ? `<button class="go" style="flex:1" data-act="esay"><span>Class echo</span><small>after you mark</small></button><button class="b" style="flex:.5;min-height:68px" data-act="done">Done</button>` : '<button class="go" style="flex:1" data-act="done">Done</button>'}</div></div>`;
     // shrink a long fact to fit its box; words ("Round 629 to the nearest 100") wrap onto two lines before they get small
     const fs = rows > 3 ? 34 : rows > 2 ? 40 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16;
       const hasBox = !!e.querySelector('.ab');   // a long counting list (with its box) wraps after a comma instead of getting tiny
       while (w() && s > (hasBox ? 28 : 30)) { s -= 2; e.style.fontSize = s + 'px'; }
       if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - 96) && s > 16) { s -= 2; e.style.fontSize = s + 'px'; } } });
     BIGX = { o: G, list: G.list, from: 0, to: n, redraw: () => boxes() };
-    if (SET.cgoal && G.who === 'class') root.querySelector('.stage').insertAdjacentHTML('beforeend', cgBar(n));
+    if (goalOn()) root.querySelector('.stage').insertAdjacentHTML('beforeend', goalBar());
     fitPics(); addBig(); keyFn = e => { if (bigKey(e)) return; if (e.key === 'Escape') stopToPanel(); };
   }
   function result() {
     const O = G.list.map((f, i) => [f, G.marks[i], i]).filter(x => x[0].back == null);   // a fact that came back does not count twice
-    const n = O.length, r = O.filter(x => x[1] === 'r').length, pct = Math.round(r / n * 100), met = pct >= 90;
+    const n = O.length, r = O.filter(x => x[1] === 'r').length, pct = Math.round(r / n * 100), high = pct >= 90, goal = goalOn(), need = goalN(n), met = goal ? r >= need : high;
     const miss = O.filter(x => x[1] !== 'r');
     const lp = picks.length === 1 && picks[0].k === 'L' ? picks[0] : null, D = lp && cache[lp.g].v;
-    const up = met && lp && D && lp.id < D.levels.length;
+    const up = high && lp && D && lp.id < D.levels.length;
     root.innerHTML = top(G.mode === 'one' ? 'One student · finished' : 'Whole class · finished') + `<div class="stage"><div class="res"><div class="card" style="width:420px;flex:none;display:flex;flex-direction:column;gap:14px;align-items:flex-start">
       <div class="kick">This round</div><div class="score">${r}<span style="font-size:54px;color:#55606C"> / ${n}</span></div><div style="font:700 28px Lexend">${pct}% right</div>
-      <span class="goal ${met ? 'met' : 'not'}">${met ? I('check') + ' Goal met: 90% or more' : 'Goal: 90% (' + Math.ceil(n * 0.9) + ' right)'}</span>
-      <div class="sub">${met ? (up ? 'Ready for the next level.' : 'Well done. Keep these facts fresh.') : 'Practice the facts below, then play again.'} Nothing is saved: write the score on the recording paper if you want to keep it.</div>
-      ${SET.cgoal ? `<span class="goal ${CG_BEST == null || r > CG_BEST ? 'met' : 'not'}">${I('star')} ${CG_BEST == null ? 'Class goal: ' + r + ' to beat next time' : r > CG_BEST ? 'New class best! Before: ' + CG_BEST : 'Class best today: ' + CG_BEST}</span>` : ''}
+      ${goal ? `<span class="goal ${met ? 'met' : 'not'}">${met ? I('check') + ' Goal met: ' : 'Class goal: '}${need} of ${n}</span>` : ''}
+      <div class="sub">${met ? (up ? 'Ready for the next level.' : 'Well done. Keep these facts fresh.') : 'Practice these facts, then play again.'} Nothing is saved: write the score on the recording paper if you want to keep it.</div>
+      ${G.mode === 'paper' && G.echo ? `<button class="go" data-act="esay"><span>Class echo</span><small>${G.echo.why}</small></button>` : ''}
       <span class="sp"></span>${up ? `<button class="go" data-act="levelup"><span>${I('up')} Move up to Level ${lp.id + 1}</span><small>${GNAME(lp.g)} ladder</small></button>` : ''}
-      <div style="display:flex;gap:10px;width:100%"><button class="b" style="flex:1" data-act="again">${I('redo')} Play again</button><button class="b pri" style="flex:1" data-act="done">Done</button></div></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;width:100%"><button class="b" style="flex:1" data-act="again">${I('redo')} Play again</button><button class="b pri" style="flex:1" data-act="done">Done</button></div></div>
       <div class="card" style="flex:1;overflow:auto"><div class="h2">${miss.length ? 'Facts to practice (' + miss.length + ')' : 'Every answer was right.'}</div>
       <div class="mlist">${miss.map(([f, m, i]) => `<div class="fact"><span class="n">${i + 1}</span>${factHTML(f, true)}<small class="sub" style="margin-left:auto;font-size:13px">${m === 't' ? 'time' : m === 's' ? 'skipped' : ''}</small></div>`).join('')}</div></div></div></div>`;
     keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
@@ -2124,7 +2163,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const X = BIGX, st = root.querySelector('.stage'); if (!X || !st || !bigOn() || X.o.last == null) return;
     const i = X.o.last, f = X.list[i], on = !!X.o.shown[i], s = on ? support(f) : {}, el = document.createElement('div'); el.className = 'bigov';
     el.innerHTML = `<div class="bigc"><span class="n">${i + 1}</span><div class="bigq fact">${factHTML(f, on)}</div>${on && s.pic ? `<div class="bigp">${s.pic}${s.cap ? `<small>${esc(s.cap)}</small>` : ''}</div>` : ''}${on ? supHTML(f, 1) || '' : ''}
-      <div class="bign"><button class="b" data-act="bigp" ${i <= X.from ? 'disabled' : ''}>${I('left')} Back</button>${on ? `<button class="go" data-act="bign"><span>${i >= X.to - 1 ? 'See all the boxes' : 'Next problem'}</span><small>${i >= X.to - 1 ? 'That was the last one' : 'Problem ' + (i + 2)}</small></button>` : `<button class="go" data-act="biga"><span>${I('eye')} Show the answer</span><small>Problem ${i + 1}</small></button>`}${on && i >= X.to - 1 ? '' : '<button class="b" data-act="bigclose">See all the boxes</button>'}</div></div>`;
+      <div class="bign"><button class="b" data-act="bigp" ${i <= X.from ? 'disabled' : ''}>${I('left')} Back</button>${on && goalCard(X) ? `<b class="gask">Did you get it? Show your thumb.</b>${thumbB(G.marks[i])}` : on ? `<button class="go" data-act="bign"><span>${i >= X.to - 1 ? 'See all the boxes' : 'Next problem'}</span><small>${i >= X.to - 1 ? 'That was the last one' : 'Problem ' + (i + 2)}</small></button>` : `<button class="go" data-act="biga"><span>${I('eye')} Show the answer</span><small>Problem ${i + 1}</small></button>`}${on && (i >= X.to - 1 || goalCard(X)) ? '' : '<button class="b" data-act="bigclose">See all the boxes</button>'}</div></div>`;
     st.style.position = 'relative'; st.appendChild(el);
     const c = el.querySelector('.bigc'), q = el.querySelector('.bigq'), pz = el.querySelector('.bigp');
     let fs = on && (s.pic || s.strat) ? 130 : 200; q.style.fontSize = fs + 'px'; while (fs > 40 && q.scrollWidth > el.clientWidth * .84) { fs -= 6; q.style.fontSize = fs + 'px'; }
@@ -2500,8 +2539,9 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'qmgo') { const D = cache[QM.g].v, lv = levelOf(D, QM.lv) || D.levels[0];
       picks = qmPicks(D, lv, QM.kind);
       fresh(); SET.ptype = QM.kind; SET.psec = 'skill'; save(); QM = null; return render(); }
-    if (a === 'cgn') { G.cg = Math.max(0, (G.cg || 0) + (+d.v)); const v = root.querySelector('.cgv'); if (v) v.textContent = G.cg; return; }
-    if (a === 'cgok') { const n = G.cg || 0, best = CG_BEST; if (best == null || n > best) { CG_BEST = n; cgCelebrate(n, best); } const bst = root.querySelector('.cgbest'); if (bst) bst.textContent = 'Best today: ' + CG_BEST; return; }
+    if (a === 'cgm') return goalMark(d.m);
+    if (a === 'cgsee') return goalEnd();
+    if (a === 'cgfacts') { G.facts = 1; return result(); }
     if (a === 'cgclose') { const w = root.querySelector('.cgwin'); if (w) w.remove(); return; }
     if (a === 'psets') { SET.psets = Math.max(1, Math.min(10, (+SET.psets || 1) + (+d.v))); if (SET.psets !== 5) SET.pweek = false; save(); return render(); }
     if (a === 'psave') { const r = curRec(!!d.nod); SV = { rec: r, name: r.title, folder: MS.view && MS.view[0] === 'f' ? MS.view : '', adding: false }; return render(); }
