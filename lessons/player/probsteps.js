@@ -3537,7 +3537,9 @@
     const eq = l => l.line !== keep[0].line && /[=→<>≈□\u000e]/.test(l.t) && l.t.length <= (/\u000e/.test(l.t) ? 90 : 60);
     // two sums on one line ("12 + 15 = 27 50 − 27 = 23") are two pieces
     const two = s => s.replace(/(= (?:QR )?(?:□|[\d,.]*\d)(?: (?:dh|cm|m|g|kg|mL|L))?) (?=(?:□|[\d,.]*\d) [+−×÷] [^=]*=)/g, '$1\u0005 \u0002');
-    return keep.map(l => eq(l) ? `\u0002${two(l.t.replace(/[\s.]+$/, ''))}\u0005` : l.t).join(' ');
+    // one long number sentence alone would take 2 lines there anyway: it runs on, so the cards keep their room
+    const one = keep.filter(eq), on = l => eq(l) && !(one.length === 1 && l.t.length > 42 && !/\u000e/.test(l.t));
+    return keep.map(l => on(l) ? `\u0002${two(l.t.replace(/[\s.]+$/, ''))}\u0005` : l.t).join(' ');
   }
   // the choices of each line as chips, the right one ringed on the last step when the answer names one for each line ("Yes · No (110) · Yes")
   function headChips(h, ans) {
