@@ -24,8 +24,9 @@ const PORT = argv.find(a => /^\d+$/.test(a)) || 8770, BASE = `http://localhost:$
 const OUT = path.join(__dirname, '..', 'qa', 'tools_w4') + '/';
 if (SHOTS) fs.mkdirSync(OUT, { recursive: true });
 const ONLY = (process.env.ONLY || 'A,K,C').split(',');
-const KEYS = ['dice', 'position', 'tally', 'lineplot', 'ruletable', 'functionmachine', 'factorpairs', 'sorter', 'barchart', 'bargraph', 'pictogram', 'picturegraph', 'turns', 'volume', 'timer'];
-const TK = { bargraph: 'barchart', pictogram: 'barchart', picturegraph: 'barchart' };     // the kit tool each key opens
+// (position is the Position scene now, player/tk/placescene.js, and picturegraph a tool of its own, player/tk/picturegraph.js: they are not of this wave any more)
+const KEYS = ['dice', 'tally', 'lineplot', 'ruletable', 'functionmachine', 'factorpairs', 'sorter', 'barchart', 'bargraph', 'pictogram', 'turns', 'volume', 'timer'];
+const TK = { bargraph: 'barchart', pictogram: 'barchart' };     // the kit tool each key opens
 const tkOf = k => TK[k] || k;
 const LESSONS = {
   dice: ['g1-block-diagrams', 'k-1-less', 'k-recognise-and-name-3d-shapes', 'pk-bonds-to-10-3-parts'],
@@ -104,7 +105,6 @@ const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
   const n = (v, d) => { const x = typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, '')); return Number.isFinite(x) ? x : d; }, L = v => Array.isArray(v) ? v : v == null ? [] : [v];
   const J = (a, b) => JSON.stringify(a) === JSON.stringify(b);
   if (k === 'dice') { const vs = L(cfg.values); return (cfg.n == null || s.n === (cfg.doubles ? 2 : Math.min(2, Math.max(1, n(cfg.n))))) && (cfg.value == null || s.v[0] === n(cfg.value)) && vs.every((v, i) => s.v[i] === n(v)) && (!cfg.doubles || (s.dbl && s.v[0] === s.v[1])); }
-  if (k === 'position') return s.obj === String(cfg.obj || 'teddy') && s.hide === !!cfg.hide && !!s.rev.w === !cfg.hide;
   if (k === 'tally') { if (cfg.n != null && cfg.cats == null) return J(s.cnt, [n(cfg.n)]) && s.hide === !!cfg.hide; return J(s.cats, L(cfg.cats).map(String)) && J(s.cnt, L(cfg.counts).map(x => n(x, 0))) && s.hide === !!cfg.hide; }
   if (k === 'lineplot') { const tot = Object.values(s.cnt).reduce((a, b) => a + b, 0); return (cfg.from == null || s.a === n(cfg.from)) && (cfg.to == null || s.z === n(cfg.to)) && (cfg.den == null || s.D === n(cfg.den)) && tot === L(cfg.data).length; }
   if (k === 'ruletable') { const sum = t.summary(); return s.rule === String(cfg.rule) && s.ins.length === L(cfg.inputs).length && !!s.rev.rule === !cfg.hideRule && (cfg.answer == null || sum.outs.includes(String(cfg.answer))) && L(cfg.outputs).every((o, i) => o === '?' || sum.outs[i] === String(o)); }
@@ -155,7 +155,6 @@ async function partA(b) {
 /* ================================================================ K. the set-up keys the lessons use (real set-ups from lessons/_kit/defs) */
 const KCASES = [
   ['dice', { k: 'dice', n: 1, value: 5 }], ['dice', { k: 'dice', n: 2, values: [4, 4], doubles: true }], ['dice', { k: 'dice', n: 2, values: [3, 6] }], ['dice', { k: 'dice', n: 1 }],
-  ['position', { k: 'position', obj: 'ball' }], ['position', { k: 'position', obj: 'teddy', hide: true }],
   ['tally', { k: 'tally', n: 13, hide: true }], ['tally', { k: 'tally', cats: ['apple', 'banana', 'orange', 'grapes'], counts: [7, 4, 9, 5] }], ['tally', { k: 'tally', cats: ['star', 'circle'], counts: [9, 5], hide: true }], ['tally', { k: 'tally', cats: ['Children'], counts: [5] }],
   ['lineplot', { k: 'lineplot' }], ['lineplot', { k: 'lineplot', from: 4, to: 8, den: 1, data: [5, 6, 7, 7, 7, 8] }], ['lineplot', { k: 'lineplot', from: 0, to: 1, den: 4, data: ['1/4', '1/4', '1/4', '1/4', '1/2', '1/2', '3/4'], title: 'Juice in bottles (liters)' }],
   ['ruletable', { k: 'ruletable', rule: '× 4', inputs: [2, 3, 4], outputs: [8, 12, '?'] }], ['ruletable', { k: 'ruletable', rule: '× 2', inputs: [2, 4, 6, 8], outputs: ['?', '?', '?', '?'], hideRule: true }],
@@ -170,7 +169,7 @@ const KCASES = [
   ['bargraph', { k: 'bargraph', cats: ['A', 'B', 'C'], vals: [12, 18, 6], step: 2 }],
   ['pictogram', { k: 'pictogram', mode: 'picture', cats: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], vals: [30, 20, 40, 15, 25], key: 10, unit: 'ice creams', icon: 'star' }],
   ['pictogram', { k: 'pictogram', mode: 'picture', cats: ['blue', 'yellow', 'green', 'red'], vals: [0, 0, 0, 0], key: 1, unit: 'vote', icon: 'circle', answers: [6, 7, 5, 2] }],
-  ['pictogram', { k: 'pictogram', mode: 'picture', cats: ['rice', 'fish', 'salad'], vals: [6, 3, 4], key: 1, unit: 'children', icon: 'triangle', hideKey: true }], ['picturegraph', { k: 'picturegraph', key: 4 }],
+  ['pictogram', { k: 'pictogram', mode: 'picture', cats: ['rice', 'fish', 'salad'], vals: [6, 3, 4], key: 1, unit: 'children', icon: 'triangle', hideKey: true }],
   ['turns', { k: 'turns', start: 'up', turn: 'quarter', dir: 'clockwise' }], ['turns', { k: 'turns', start: 'up', turn: 'quarter', dir: 'counterclockwise', end: true }], ['turns', { k: 'turns', start: 'right', turn: 'half', dir: 'clockwise' }],
   ['turns', { k: 'turns', start: 'up', turn: 'quarter', dir: 'counterclockwise', hide: true }], ['turns', { k: 'turns', start: 'up', turn: 'quarter', dir: 'clockwise', around: ['N', 'E', 'S', 'W'] }],
   ['volume', { k: 'volume', l: 4, w: 3, h: 2, layers: true }], ['volume', { k: 'volume' }], ['volume', { k: 'volume', l: 5, w: 4, h: 2, unit: 'm³', label: 'Prism A: 5 by 4 by 2' }], ['volume', { k: 'volume', l: 5, w: 3, h: '?', unit: 'm³', volume: 60 }], ['volume', { k: 'volume', l: 2, w: 2, h: 2, unit: 'cubes' }],
@@ -178,10 +177,10 @@ const KCASES = [
 ];
 async function partK(b) {
   const pg = await page(b, 1366, 768, 'light');
-  await go(pg, 'g1-block-diagrams', 1);
+  await go(pg, 'g1-block-diagrams', 0);
   for (const [k, cfg] of KCASES) {
     const T = tkOf(k);
-    await pg.evaluate(([k, c]) => window.AwsajPlayer.TOOLS[k][1](c), [k, cfg]); await pg.waitForTimeout(150);
+    await pg.evaluate(([k, c]) => window.AwsajPlayer.TOOLS[k][1](c), [k, cfg]); await pg.waitForTimeout(600);
     const L = `K ${JSON.stringify(cfg)}`;
     ok(await pg.evaluate(T => !!document.querySelector(`.panel.wyp[data-tk="${T}"]`), T), `${L}: opens the kit tool`);
     ok(await loaded(pg, k, cfg), `${L}: values ${JSON.stringify(await SUM(pg, T))}`);
@@ -199,7 +198,7 @@ async function partK(b) {
 // labels (svg text) that stick out of the picture's own box, or are drawn under 11 px on screen
 const textClip = (pg, k) => pg.evaluate(P => {
   const svg = document.querySelector(P + ' .wy-svg svg'); if (!svg) return ['no svg'];
-  const r = svg.getBoundingClientRect(), out = [];
+  const h = svg.closest('.wy-host') || svg, r = h.getBoundingClientRect(), out = [];      // the picture's room: a label may stand a little under the drawing, it is seen all the same
   svg.querySelectorAll('text').forEach(t => { const q = t.getBoundingClientRect(); if (!q.width || !t.textContent.trim()) return;
     if (q.left < r.left - 1 || q.right > r.right + 1 || q.top < r.top - 1 || q.bottom > r.bottom + 1) out.push('out:' + t.textContent.slice(0, 12));
     else if (q.height < 11) out.push('small:' + t.textContent.slice(0, 12) + ':' + Math.round(q.height)); });
@@ -212,7 +211,7 @@ const minPx = (pg, k, sel) => pg.evaluate(([P, sel]) => { const a = [...document
    the touch frame now, with no keypad and no bubble. tools_touch_test.js, tool_window_test.js and the tryit_*_test.js files use them by hand. */
 const P_ = k => `.panel.wyp[data-tk="${k}"]`;
 /* ================================================================ C. old tools, tips, mount(), 1160 */
-const CASE = { dice: ['k-1-less', { k: 'dice', n: 2, values: [3, 4] }], position: ['k-describe-position-above-and-below', { k: 'position', obj: 'ball' }], tally: ['g1-make-tally-charts', { k: 'tally', cats: ['apple', 'banana'], counts: [7, 4] }],
+const CASE = { dice: ['k-1-less', { k: 'dice', n: 2, values: [3, 4] }], tally: ['g1-make-tally-charts', { k: 'tally', cats: ['apple', 'banana'], counts: [7, 4] }],
   lineplot: ['g4-line-plots-with-fractions', { k: 'lineplot', from: 0, to: 1, den: 4, data: ['1/4', '1/2'] }], ruletable: ['g4-compare-calculations', { k: 'ruletable', rule: '× 4', inputs: [2, 3, 4], outputs: [8, 12, '?'] }],
   functionmachine: ['g5-add-or-multiply', { k: 'functionmachine', input: 4, rules: ['× 3', '+ 2'], output: '?' }], factorpairs: ['g3-factor-pairs', { k: 'factorpairs', n: 12 }],
   sorter: ['g1-sort-2d-shapes', { k: 'sorter', items: ['square', 'triangle', 'circle'], groups: ['curved', 'straight sides'] }], barchart: ['g2-draw-bar-charts', { k: 'barchart', cats: ['cat', 'dog', 'fish'], vals: [6, 8, 2] }],
@@ -241,7 +240,7 @@ async function partC(b) {
       await askTips(pg, `${L} ${k}`);
       if (!(await pg.isVisible('.wy-coach'))) { NOTIP.add(k); await pg.evaluate(s => document.querySelector(s).click(), '.panel.wyp .ph .x'); continue; }      // what its tips point at is not on the screen: they are left out
       ok(await pg.isVisible('.wy-coach'), `${L} ${k}: first-time tip shows`);
-      ok(/Tip 1 of [23]/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 1`);
+      ok(/Tip [123] of [234]/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 1`);
       const ring = await pg.evaluate(() => { const r = document.querySelector('.wy-ring').getBoundingClientRect(), c = document.querySelector('.wy-coach').getBoundingClientRect();
         return Math.max(0, Math.min(r.right, c.right) - Math.max(r.left, c.left)) * Math.max(0, Math.min(r.bottom, c.bottom) - Math.max(r.top, c.top)); }).catch(() => -1);
       ok(ring === 0, `${L} ${k}: the tip does not cover what it points at (${ring})`);

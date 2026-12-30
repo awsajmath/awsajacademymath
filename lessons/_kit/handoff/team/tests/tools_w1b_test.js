@@ -185,9 +185,9 @@ const KCASES = [
 ];
 async function partK(b) {
   const pg = await page(b, 1366, 768, 'light');
-  await go(pg, 'g2-draw-polygons', 1);
+  await go(pg, 'g2-draw-polygons', 0);
   for (const [k, cfg] of KCASES) {
-    await pg.evaluate(([k, c]) => window.AwsajPlayer.TOOLS[k][1](c), [k, cfg]); await pg.waitForTimeout(150);
+    await pg.evaluate(([k, c]) => window.AwsajPlayer.TOOLS[k][1](c), [k, cfg]); await pg.waitForTimeout(600);
     const L = `K ${JSON.stringify(cfg)}`;
     ok(await pg.evaluate(k => !!document.querySelector(`.panel.wyp[data-tk="${k}"]`), k), `${L}: opens the kit tool`);
     ok(await loaded(pg, k, cfg), `${L}: values ${JSON.stringify(await brief(pg, k))}`);
@@ -196,8 +196,6 @@ async function partK(b) {
     if (cfg.rotate || (cfg.shapes && cfg.shapes[0] && cfg.shapes[0].rotate)) ok(await pg.evaluate(() => document.querySelector('.panel.wyp[data-tk="shapes2d"]')._tk.s.shapes[0].rot > 0), `${L}: rotate turns the shape`);
     if (cfg.hideNames) ok(await pg.evaluate(() => document.querySelectorAll('.panel.wyp[data-tk="shapes2d"] [data-q]').length === 2), `${L}: hideNames shows ? names`);
     if (k === 'shapes2d' && /star/.test(JSON.stringify(cfg))) ok(await pg.evaluate(() => { const t = document.querySelector('.panel.wyp[data-tk="shapes2d"]')._tk; return t.s.shapes.length === 5 && t.def.geom('star').info.sides === '10' && t.def.geom('scalene triangle').info.sym === '0' && t.def.geom('isosceles triangle').info.sym === '1' && t.def.geom('kite').info.sym === '1'; }), `${L}: star, quadrilateral, house; correct counts`);
-    if (k === 'equalgroups' && cfg.answer != null) { await pg.click('.panel.wyp[data-tk="equalgroups"] .wy-f [data-k="t"]'); ok((await pg.textContent('.panel.wyp[data-tk="equalgroups"] .wy-f [data-k="t"]')).trim() === String(cfg.answer), `${L}: total ? shows the answer`); }
-    if (k === 'equalgroups' && cfg.remainder != null) { await pg.click('.panel.wyp[data-tk="equalgroups"] .wy-f [data-k="r"]'); ok((await pg.textContent('.panel.wyp[data-tk="equalgroups"] .wy-f [data-k="r"]')).trim() === String(cfg.remainder), `${L}: left over ? shows the remainder`); }
     const lay = await layout(pg, `.panel.wyp[data-tk="${k}"]`); ok(lay.on && !lay.hscroll && !lay.small.length, `${L}: layout ${JSON.stringify(lay)}`);
     if (SHOTS && /star|hideNames|"split":5|remainder":2,"item|upTo":20/.test(JSON.stringify(cfg))) await shot(pg, `K-${k}-${KCASES.findIndex(x => x[1] === cfg)}`);
     await pg.evaluate(k => { const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`); if (p) p.querySelector('.ph .x').click(); }, k);

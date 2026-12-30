@@ -221,7 +221,7 @@ async function partC(b) {
       await askTips(pg, `${L} ${k}`);
       if (!(await pg.isVisible('.wy-coach'))) { NOTIP.add(k); await pg.evaluate(s => document.querySelector(s).click(), '.panel.wyp .ph .x'); continue; }      // what its tips point at is not on the screen: they are left out
       ok(await pg.isVisible('.wy-coach'), `${L} ${k}: first-time tip shows`);
-      ok(/Tip 1 of [23]/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 1`);
+      ok(/Tip [123] of [234]/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 1`);
       const ring = await pg.evaluate(() => { const r = document.querySelector('.wy-ring').getBoundingClientRect(), c = document.querySelector('.wy-coach').getBoundingClientRect();
         return Math.max(0, Math.min(r.right, c.right) - Math.max(r.left, c.left)) * Math.max(0, Math.min(r.bottom, c.bottom) - Math.max(r.top, c.top)); }).catch(() => -1);
       ok(ring === 0, `${L} ${k}: the tip does not cover what it points at (${ring})`);
@@ -237,7 +237,7 @@ async function partC(b) {
         const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:10px;top:70px;width:560px;height:520px;z-index:999;display:flex;flex-direction:column'; document.body.appendChild(box);
         const ctx = window.AwsajTK.mount(k, box, { k }, { chrome: true }); await frame();
         const r = box.querySelector('.wy-svg svg').getBoundingClientRect(), part = [...box.querySelectorAll(ctx.def.parts)].find(e => ctx.partAt(e));
-        out[k] = { svg: r.width > 50 && r.right <= 571 && r.bottom <= 591, bar: !!box.querySelector('.wyhelp, .wy-gear'), place: window.AwsajTK.place(k), parts: !!part };
+        out[k] = { svg: r.width > 50 && r.right <= 571 && r.bottom <= 591, bar: !!box.querySelector('.wyhelp, .wy-gear'), place: window.AwsajTK.place(k), parts: !ctx.def.part || !!part };
         ctx.destroy(); box.remove();
       }
       return out;

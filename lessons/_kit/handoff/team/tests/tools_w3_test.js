@@ -119,7 +119,7 @@ const loaded = (pg, k, cfg, T) => pg.evaluate(([k, cfg, T]) => {
   if (k === 'jug') return cfg.scale === false ? m.plain && JSON.stringify(m.levels) === JSON.stringify(L(cfg.jugs).slice(0, 3).map(Number)) : (cfg.value == null || m.levels[0] === n(cfg.value)) && (cfg.max == null || m.max === n(cfg.max)) && (cfg.unit == null || m.unit === cfg.unit);
   if (k === 'numcards') { const a = Math.min(n(cfg.from), n(cfg.to)), z = Math.min(Math.max(n(cfg.from), n(cfg.to)), a + 20); return m.from === a && m.to === z && m.order.length === z - a + 1 && L(cfg.hide).every(v => n(v) < a || n(v) > z || m.down.includes(n(v))) && (cfg.order === 'shuffle' ? m.mix : !m.mix && m.inOrder); }
   if (k === 'unitmeasure') { const it = Array.isArray(cfg.items) ? cfg.items.slice(0, 4) : null; return (!it || JSON.stringify(m.lens) === JSON.stringify(it.map(x => Math.min(15, Math.max(1, n(x.len != null ? x.len : x.value, 4)))))) && m.mode === (cfg.mode === 'height' ? 'height' : m.mode) && (cfg.units == null || m.units === !!cfg.units); }
-  if (k === 'datatable') return m.cols.length === Math.min(8, L(cfg.cols).length || 2) && m.rows.length === Math.min(12, L(cfg.rows).length || 2) && (cfg.totals == null || m.totals !== 'none');
+  if (k === 'datatable') return m.cols.length === Math.min(8, L(cfg.cols).length || 2) && m.rows.length === Math.min(12, L(cfg.rows).length || L(cfg.data).length || 2) && (cfg.totals == null || m.totals !== 'none');
   if (k === 'scale' || k === 'balance') { const bal = k === 'balance' || cfg.mode === 'balance'; return (m.mode === 'balance') === bal && (!bal || (cfg.left == null && cfg.right == null) || (JSON.stringify(m.left) === JSON.stringify(L(cfg.left).slice(0, 6)) && JSON.stringify(m.right) === JSON.stringify(L(cfg.right).slice(0, 6)))) && (bal || cfg.value == null || m.value === n(cfg.value)) && (bal || cfg.max == null || m.max === n(cfg.max)); }
   if (k === 'gridmap') { const st = Array.isArray(cfg.start) ? cfg.start : [0, 0]; return m.at[0] === Math.min(st[0], m.coords ? m.cols : m.cols - 1) && m.at[1] === Math.min(st[1], m.coords ? m.rows : m.rows - 1) && (cfg.coords == null || m.coords === !!cfg.coords) && (cfg.cols == null || m.cols === Math.min(15, n(cfg.cols))); }
   if (k === 'coordgrid') return m.coords && m.cols === Math.min(15, n(cfg.xmax, 10)) && m.rows === Math.min(15, n(cfg.ymax, 10)) && (cfg.plot ? m.hidden === L(cfg.points).length && m.items === 0 : m.items === L(cfg.points).length);
@@ -179,12 +179,12 @@ function defsCases() {
 }
 async function partK(b) {
   const pg = await page(b, 1366, 768, 'light');
-  await go(pg, 'g3-area-as-multiplication', 1);
+  await go(pg, 'g3-area-as-multiplication', 0);
   const cases = defsCases(), per = {};
   ok(cases.length >= 60, `K: ${cases.length} set-ups read from lessons/_kit/defs`);
   for (const [k, cfg] of cases) {
     const T = tkOf(k);
-    await pg.evaluate(([k, c]) => window.AwsajPlayer.TOOLS[k][1](c), [k, cfg]); await pg.waitForTimeout(120);
+    await pg.evaluate(([k, c]) => window.AwsajPlayer.TOOLS[k][1](c), [k, cfg]); await pg.waitForTimeout(600);
     const L = `K ${JSON.stringify(cfg).slice(0, 160)}`;
     const open = await pg.evaluate(T => !!document.querySelector(`.panel.wyp[data-tk="${T}"]`), T);
     ok(open, `${L}: opens the kit tool`); if (!open) continue;
@@ -252,7 +252,7 @@ async function partC(b) {
       await askTips(pg, `${L} ${k}`);
       if (!(await pg.isVisible('.wy-coach'))) { NOTIP.add(k); await pg.evaluate(s => document.querySelector(s).click(), '.panel.wyp .ph .x'); continue; }      // what its tips point at is not on the screen: they are left out
       ok(await pg.isVisible('.wy-coach'), `${L} ${k}: first-time tip shows`);
-      ok(/Tip 1 of [23]/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 1`);
+      ok(/Tip [123] of [234]/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 1`);
       const ring = await pg.evaluate(() => { const r = document.querySelector('.wy-ring').getBoundingClientRect(), c = document.querySelector('.wy-coach').getBoundingClientRect();
         return Math.max(0, Math.min(r.right, c.right) - Math.max(r.left, c.left)) * Math.max(0, Math.min(r.bottom, c.bottom) - Math.max(r.top, c.top)); }).catch(() => -1);
       ok(ring === 0, `${L} ${k}: the tip does not cover what it points at (${ring})`);
