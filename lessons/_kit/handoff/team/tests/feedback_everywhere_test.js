@@ -24,7 +24,7 @@ const CASES = [
   ['Challenge window', 'index.html', g3(p => tap(p, '[data-challenge]')), '#chPop .sfb2', 'Answer guide is wrong'],
   ['Group window', 'index.html', g3(p => tap(p, 'a[href*="#slides&group"]')), '#gpPop .sfb2'],
   ['Assign window', 'index.html', g3(p => tap(p, '[data-assign-lesson]')), '.asg .sfb2', "Link doesn't work"],
-  ['Print window', 'index.html', g3(p => tap(p, 'a[href$="#print"]')), '.prp .sfb2', 'Pages cut off'],
+  ['Print window', 'index.html', g3(async p => { await tap(p, '.ll-pdf'); await tap(p, '#gpPop .gp-p'); }), '.prp .sfb2', 'Pages cut off'],
   ['More resources', 'index.html', g3(p => tap(p, 'button:has-text("More resources")')), '.mr-h .sfb2', 'Link is broken'],
   ['Standard window', 'index.html', g3(async p => { await tap(p, 'button:has-text("More resources")'); await W(p, 1200); await tap(p, '[data-std]'); }), '.sp-pop .sfb2', 'Wrong standard'],
   ['Guide window', 'guides.html', js(() => window.AwsajGuides, () => AwsajGuides.open('groups', 0)), '.awg .sfb2'],

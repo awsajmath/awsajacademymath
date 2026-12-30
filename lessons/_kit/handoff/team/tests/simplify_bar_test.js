@@ -159,8 +159,10 @@ async function lesson(b, slug, layout) {
     board: { did: () => !!(window.AwsajBoard && window.AwsajBoard.isOpen()), undo: () => window.AwsajBoard.close(), what: 'opens the blank board' },
     stimer: { did: () => { const T = window.AwsajStationTimer, P = document.getElementById('stPanel'); return !!T && T.state().shown && !!P && !P.hidden; },
       undo: () => { const c = document.querySelector('#stPanel [data-st-act=close]'); if (c) c.click(); else window.AwsajStationTimer.setVis('closed'); }, what: 'opens the Stations timer' } };
+  const at = await p.evaluate(() => window.AwsajPlayer.nav.cur());
   for (const id of menu.items) {
     if (SKIP.has(id)) continue;
+    if (await p.evaluate(i => { const N = window.AwsajPlayer.nav; if (N.cur() === i) return false; N.go(i); return true; }, at)) await p.waitForTimeout(400);      // the Group lesson goes to its first slide: back to this problem
     await p.evaluate(() => window.__hit.clear());
     if (await p.$eval('#sbMore', e => e.hidden)) await p.click('#sbMoreBtn');
     await p.click(`#sbMore [data-sb="${id}"]`); await p.waitForTimeout(200);
