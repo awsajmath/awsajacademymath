@@ -336,25 +336,29 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // the Catch-up path (catchup.js; Tim, 25 Dec): a third view, when its data is here
     const nCU = ctx.cu ? window.AwsajCatchup.count(ctx.cu, s.id) : 0, cuOn = !!nCU && store.get('awsajPathway:view', 'crit') === 'catch';
     const isC = st => !!st.short;       // on the Short path (short_path.json, put in pathways.json by install_short_path.py)
+    // the Catch-up path's lessons in the same chart (Ana, 30 Dec 2026: "look exactly like the short and long pathway"): .cat = a row, a
+    // step, a unit or a grade with a Catch-up lesson; pwl-nk = words for that view only, pwl-nx = words for the other two
+    const cuL = r => (nCU ? (ctx.cu.strands[s.id] || {})[r.grade] || [] : []), isK = (r, id) => !!by[id] && cuL(r).includes(slugOf(by[id].path));
+    const stK = (r, st) => (st.lessons.length ? st.lessons : [st.step]).filter(id => isK(r, id)).length;
     // a grade's lessons in chain order ({st: its step, id: the lesson}); crit: the Critical path view's lessons only
     const lessonsOf = (r, crit) => { const out = []; r.steps.forEach(st => { if (crit && !isC(st)) return; (st.lessons.length ? st.lessons : [st.step]).forEach(id => out.push({ st, id })); }); return out; };
     const allOf = crit => s.rungs.reduce((a, r) => a.concat(lessonsOf(r, crit)), []);
     const nLP = allOf(true).length, nLA = allOf(false).length, nLC = allOf(false).filter(x => x.st.critical).length;
     const nR = s.rungs.length;
     const nLes = (r, crit) => r.steps.filter(st => !crit || isC(st)).reduce((a, st) => a + Math.max(1, st.lessons.length), 0);
-    const cnt = (r, w) => `<span class="pwl-nc">${plural(nLes(r, true), w)}</span><span class="pwl-nf">${plural(nLes(r, false), w)}</span>`;
+    const cnt = (r, w) => `<span class="pwl-nc">${plural(nLes(r, true), w)}</span><span class="pwl-nf">${plural(nLes(r, false), w)}</span><span class="pwl-nk">${plural(cuL(r).length, w)}</span>`;
     // a lesson row: the grade level row (MA_ROW_BTNS in index.html) plus Parts and the paperclip
     const lb = (h, n, label, title, cls, data) => `<a class="ll-b${cls ? ' ' + cls : ''}" href="${esc(h)}" target="_blank" rel="noreferrer" title="${title}"${data || ''}>${ic(n, 18)}${label}</a>`;
     // one line (Tim, 23 Dec): its place in the grade's order, the name (no standard on the row, Tim 25 Dec),
     // what it builds on or is needed for (a small chip that opens the list), then every button. Less room: PDF, Slides and More
-    const num = (c, f) => (c === f ? c : `<span class="pwl-nc">${c}</span><span class="pwl-nf">${f}</span>`);
-    const row = (st, id, r, nc, nf) => {
+    const num = (c, f, k) => (c === f && (!k || k === c) ? c : `<span class="pwl-nc">${c}</span><span class="pwl-nf">${f}</span>${k ? `<span class="pwl-nk">${k}</span>` : ''}`);
+    const row = (st, id, r, nc, nf, nk) => {
       const l = by[id], many = st.lessons.length > 1, name = US(many && l ? l.title : st.title), nl = (st.builds_on || []).length + (st.needed_for || []).length;
       const t = `<div class="pc-t t" title="${esc(name)}"><b role="button" tabindex="0" data-pc-big="1" aria-expanded="true" title="Back to one line">${esc(name)}</b>` + (l && window.AwsajTwoDays ? window.AwsajTwoDays.chip(slugOf(l.path)) : '') +
         (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') +
-        (nl ? `<button type="button" class="pc-lk${(st.needed_for || []).length ? '' : ' bo'}" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + ((st.builds_on || []).length ? `<div class="pc-bo">${links('Builds on:', st.builds_on)}</div>` : '') + '</div>';
+        (nl ? `<button type="button" class="pc-lk${(st.needed_for || []).length ? '' : ' bo'}" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + (nk ? `<span class="cu-ask" data-cu-ask="${esc(slugOf(l.path))}"></span>` : '') + ((st.builds_on || []).length ? `<div class="pc-bo">${links('Builds on:', st.builds_on)}</div>` : '') + '</div>';
       const k = l ? slugOf(l.path) : '';
-      return `<div class="pc-row pc-iv big" data-lesson-row="${esc(id)}"><span class="pc-w">${num(nc || '', nf)}</span><span class="pc-d"></span>${t}<div class="pc-b ll-lb ll-lb3">${l ? btns(l, r.grade, '&pw=' + encodeURIComponent(s.id), id, supChips(k)) : `<span class="ll-none">Not built yet</span>`}</div>` +
+      return `<div class="pc-row pc-iv big${nk ? ' cat' : ''}" data-lesson-row="${esc(id)}"><span class="pc-w">${num(nc || '', nf, nk)}</span><span class="pc-d"></span>${t}<div class="pc-b ll-lb ll-lb3">${l ? btns(l, r.grade, '&pw=' + encodeURIComponent(s.id), id, supChips(k)) : `<span class="ll-none">Not built yet</span>`}</div>` +
         (l ? '<button type="button" class="pc-more" data-pc-more="1" aria-expanded="false"><span>More</span><i aria-hidden="true">\u25be</i></button>' : '') + '</div>';
     };
     ctx.linksOf = id => { for (const r of s.rungs) { const st = r.steps.find(x => x.step === id); if (st) return { t: st.title, html: links('Builds on:', st.builds_on) + links('Needed for:', st.needed_for) }; } return null; };
@@ -432,13 +436,13 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         const cc = () => { for (const c of codesOf(st)) { const m = {}; own.forEach((q, j) => { if (q && (r.steps[j].part || '') === P && codesOf(r.steps[j]).includes(c)) m[q] = (m[q] || 0) + 1; }); const b = Object.keys(m).sort((x, y) => m[y] - m[x])[0]; if (b) return b; } return ''; };
         const next = () => { const L = own.map((q, j) => (q && (r.steps[j].part || '') === P ? j : -1)).filter(j => j >= 0), n = L.find(j => j > i); return n != null ? own[n] : L.length ? own[L[L.length - 1]] : P + '|' + (GNAME[r.grade] || r.grade) + ' lessons'; };
         of[i] = hit || cc() || next(); });
-      const add = (k, st) => { if (!(k in at)) { at[k] = U.length; U.push({ name: name(k.split('|')[1], st.part), part: st.part || '', nc: 0, nf: 0 }); } return at[k]; };
+      const add = (k, st) => { if (!(k in at)) { at[k] = U.length; U.push({ name: name(k.split('|')[1], st.part), part: st.part || '', nc: 0, nf: 0, nk: 0 }); } return at[k]; };
       const seen = {}, name = (n, p) => { if (seen[n] && seen[n] !== p) return 'More ' + (PARTS[p] || 'lessons').toLowerCase(); seen[n] = p || '-'; return n; };   // a unit in both walks: its own name in the first
-      const by1 = r.steps.map((st, i) => { const u = add(of[i], st), n = Math.max(1, st.lessons.length); U[u].nf += n; if (isC(st)) U[u].nc += n; return u; });
+      const by1 = r.steps.map((st, i) => { const u = add(of[i], st), n = Math.max(1, st.lessons.length); U[u].nf += n; if (isC(st)) U[u].nc += n; U[u].nk += stK(r, st); return u; });
       return { U, of: by1 }; };
-    const unitN = r => { const { U } = unitsOf(r), a = U.filter(x => x.nc).length; return `<span class="pwl-nc">${plural(a, 'unit')}</span><span class="pwl-nf">${plural(U.length, 'unit')}</span>`; };
+    const unitN = r => { const { U } = unitsOf(r), a = U.filter(x => x.nc).length; return `<span class="pwl-nc">${plural(a, 'unit')}</span><span class="pwl-nf">${plural(U.length, 'unit')}</span><span class="pwl-nk">${plural(U.filter(x => x.nk).length, 'unit')}</span>`; };
     const grades = `<div class="pc-rw do" data-pw-steps="${esc(s.id)}"><div class="pc-rl"><i>1</i>Grade</div><div class="pc-cells" role="group" aria-label="The grades of this strand: pick one to see its units">${s.rungs.map(r => { const c = SUP_COL[r.grade] || ['#8B7FC0'];
-      return `<button type="button" class="pc-cell" style="--c:${c[0]}" data-pw-step="${r.grade}" aria-pressed="false" title="${esc((GNAME[r.grade] || r.grade) + ': its units and lessons')}"><span class="k">${esc(shortG(r.grade))}${stG === r.grade ? '<em class="now pwl-stg">Start</em>' : ''}</span><b>${cnt(r, 'lesson')}</b><small>${unitN(r)}</small></button>`; }).join('')}</div></div>`;
+      return `<button type="button" class="pc-cell${nCU && !cuL(r).length ? ' nocat' : ''}" style="--c:${c[0]}" data-pw-step="${r.grade}" aria-pressed="false" title="${esc((GNAME[r.grade] || r.grade) + ': its units and lessons')}"><span class="k">${esc(shortG(r.grade))}${stG === r.grade ? '<em class="now pwl-stg">Start</em>' : ''}${cuL(r).length ? `<em class="cu-tick" data-cu-tick="${r.grade}" hidden>Passed</em>` : ''}</span><b>${cnt(r, 'lesson')}</b><small>${unitN(r)}</small></button>`; }).join('')}</div></div>`;
     const uniq = a => [...new Set(a.filter(x => x >= 0))].join(' ');
     const card = r => {
       const C = checksOf(r), c0 = C[0] || {}, gname = GNAME[r.grade] || r.grade, Q = quizzesOf(r), { U, of } = unitsOf(r), ALL = U.map((u, i) => i).join(' ');
@@ -447,9 +451,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         { label: 'Weekly quizzes', when: 'Review day, each week', href: (Q[0] || {}).paper, kind: 'quiz' },
         { label: 'Step check: After A', when: 'Last day', href: c0.afterA, kind: 'stop' }, { label: 'Step check: After B', when: 'Only for students who missed After A', href: c0.afterB, kind: 'stop' }]) : '';
       const cell = (k, n, name, sub, cls, x) => `<button type="button" class="pc-cell${cls || ''}" data-pw-unit="${k}" aria-pressed="false"${x || ''}><span class="n">${n}</span><b>${esc(name)}</b><small>${sub}</small></button>`;
-      const lesN = u => `<span class="pwl-nc">${plural(u.nc, 'lesson')}</span><span class="pwl-nf">${plural(u.nf, 'lesson')}</span>`;
-      const cells = `<div class="pc-rw un"><div class="pc-rl"><i>2</i>Unit</div><div class="pc-cells">${U.map((u, i) => cell(i, i + 1, u.name, (u.part && C.length > 1 && PARTS[u.part] ? PARTS[u.part] + ' · ' : '') + lesN(u), u.nc ? '' : ' nocrit')).join('')}` +
-        (U.length > 1 ? cell('all', '≡', 'All lessons', cnt(r, 'lesson') + ', in order') : '') + `</div></div>`;
+      const lesN = u => `<span class="pwl-nc">${plural(u.nc, 'lesson')}</span><span class="pwl-nf">${plural(u.nf, 'lesson')}</span><span class="pwl-nk">${plural(u.nk, 'lesson')}</span>`;
+      let kn = 0; const kU = U.map(u => (u.nk ? ++kn : 0)), uNo = i => (kU[i] && kU[i] !== i + 1 ? `<span class="pwl-nx">${i + 1}</span><span class="pwl-nk">${kU[i]}</span>` : i + 1);
+      const cells = `<div class="pc-rw un"><div class="pc-rl"><i>2</i>Unit</div><div class="pc-cells">${U.map((u, i) => cell(i, uNo(i), u.name, (u.part && C.length > 1 && PARTS[u.part] ? PARTS[u.part] + ' · ' : '') + lesN(u), (u.nc ? '' : ' nocrit') + (u.nk ? '' : ' nocat'))).join('')}` +
+        (U.length > 1 ? cell('all', '≡', 'All lessons', cnt(r, 'lesson') + ', in order', kn > 1 ? '' : ' nocat') : '') + `</div></div>`;
       // the family page of this step: one PDF in English and Arabic (lessons/_kit/family/build.js)
       const fam = `<a class="pc-fam" data-family="${esc(s.id)}/${r.grade}" href="${root}lessons/tests/view.html?paper=lessons/family/${esc(s.id)}/${r.grade}.pdf" target="_blank" rel="noreferrer" title="Family page: one page in English and Arabic to send home with this step. Key words, and one easy activity to do together.">Family page</a>`;
       const heads = U.map((u, i) => `<div class="pc-uh" data-u="${i}"><b>${esc(u.name)}</b><span>${esc(gname)} · ${lesN(u)}</span>${fam}${ck ? `<span class="pc-ck">${ck}</span>` : ''}</div>`).join('') +
@@ -459,16 +464,20 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const Lc = lessonsOf(r, true), Lf = lessonsOf(r, false), QC = quizAfter(r, Lc), QF = quizAfter(r, Lf), qAt = (x, crit) => { const L = crit ? Lc : Lf, i = L.findIndex(y => y.id === x.id && y.st === x.st); return i < 0 ? [] : ((crit ? QC : QF)[i] || []).concat(i === 0 ? (crit ? QC : QF)[-1] || [] : []); };
       const qRow = (q, u, cls) => test(false, 'Weekly check-in quiz' + (q.topic ? ': ' + esc(q.topic) : ''), 'week ' + q.week + ' · review day', '', [['PDF', q.paper, q.key]], ` data-u="${u} all" data-review-quiz="${r.grade}:${q.week}"`, cls);
       const parts = Object.keys(PARTS).filter(k => r.steps.some(x => x.part === k)), two = parts.length > 1, P = two ? parts : [null];
-      let nc = 0, nf = 0;
+      let nc = 0, nf = 0, nk = 0;
+      const partK = P.map(part => r.steps.map((st, i) => i).filter(i => (!part || r.steps[i].part === part) && stK(r, r.steps[i]))), endK = partK.map(x => !!x.length).lastIndexOf(true), gi = s.rungs.indexOf(r);
+      const kPrev = s.rungs.slice(0, gi).reverse().find(x => cuL(x).length), kNext = s.rungs.slice(gi + 1).find(x => cuL(x).length);
       const body = P.map((part, k) => { const idx = r.steps.map((st, i) => i).filter(i => !part || r.steps[i].part === part), cr = idx.filter(i => isC(r.steps[i])), c = (two ? C[k] : c0) || {}, first = uniq([of[idx[0]], cr.length ? of[cr[0]] : -1]), last = uniq([of[idx[idx.length - 1]], cr.length ? of[cr[cr.length - 1]] : -1]);
+        const K = partK[k], uk = nCU ? ` data-uk="${K.length ? of[K[0]] + ' all' : 'none'}"` : '', ukZ = nCU ? ` data-uk="${K.length ? of[K[K.length - 1]] + ' all' : 'none'}"` : '';
         const lab = two ? ': ' + PARTS[part] : '', cs = c.slug ? ` data-step-checks="${esc(c.slug)}"` : '';
-        const out = (two ? `<div class="pc-sec" data-u="all" data-walk="${part}">Part ${k + 1}: ${PARTS[part]}</div>` : '') +
-          test(false, 'Step check Before' + lab, 'first day', '', [['PDF', c.before, c.beforeKey]], ` data-u="${first} all" data-rung-tests="${r.grade}"${cs}`) + (k ? '' : head) +
+        const out = (two ? `<div class="pc-sec" data-u="all"${K.length ? '' : uk} data-walk="${part}">Part ${k + 1}: ${PARTS[part]}</div>` : '') +
+          test(false, 'Step check Before' + lab, 'first day', '', [['PDF', c.before, c.beforeKey]], ` data-u="${first} all"${uk} data-rung-tests="${r.grade}"${cs}`) + (k ? '' : head) +
           idx.map(i => { const st = r.steps[i], u = of[i], ids = st.lessons.length ? st.lessons : [st.step];
-            return `<div id="step-${esc(st.step)}" class="pw-step ${esc(st.kind)}${isC(st) ? ' crit' : ''}" data-u="${u} all" data-step="${st.level}" data-kind="${esc(st.kind)}" data-critical="${st.critical ? 1 : isC(st) ? 2 : 0}">${ids.map(id => row(st, id, r, isC(st) ? ++nc : 0, ++nf)).join('')}</div>` +
+            return `<div id="step-${esc(st.step)}" class="pw-step ${esc(st.kind)}${isC(st) ? ' crit' : ''}${stK(r, st) ? ' cat' : ''}" data-u="${u} all" data-step="${st.level}" data-kind="${esc(st.kind)}" data-critical="${st.critical ? 1 : isC(st) ? 2 : 0}">${ids.map(id => row(st, id, r, isC(st) ? ++nc : 0, ++nf, isK(r, id) ? ++nk : 0)).join('')}</div>` +
               ids.map(id => { const x = { id, st }, a = isC(st) ? qAt(x, true) : [], b = qAt(x, false); return a.filter(q => b.includes(q)).map(q => qRow(q, u)).join('') + a.filter(q => !b.includes(q)).map(q => qRow(q, u, 'pwl-nc')).join('') + b.filter(q => !a.includes(q)).map(q => qRow(q, u, 'pwl-nf')).join(''); }).join(''); }).join('') +
-          `<div class="pw-stop" data-u="${last} all" data-rung-stop="${r.grade}"${cs}>` + test(false, 'Step check After A' + lab, 'last day', `<span data-exit-bar>Go on with 80% overall <u>and</u> every key skill passed (1 of 2 right)</span>`, [['PDF', c.afterA, c.afterAKey]]) +
-          test(false, 'Step check After B' + lab, 'only for students who missed After A', 'Redo the missed key skills first.', [['PDF', c.afterB, c.afterBKey]], ` data-after-b="${r.grade}"`) + '</div>';
+          `<div class="pw-stop" data-u="${last} all"${ukZ} data-rung-stop="${r.grade}"${cs}>` + test(false, 'Step check After A' + lab, 'last day', `<span data-exit-bar>Go on with 80% overall <u>and</u> every key skill passed (1 of 2 right)</span>`, [['PDF', c.afterA, c.afterAKey]]) + (k === endK ? `<div class="cu-step" data-cu-step="${r.grade}"></div>` : '') +
+          test(false, 'Step check After B' + lab, 'only for students who missed After A', 'Redo the missed key skills first.', [['PDF', c.afterB, c.afterBKey]], ` data-after-b="${r.grade}"`) +
+          (k === endK && (kPrev || kNext) ? `<div class="cu-nav">${kPrev ? `<button type="button" class="cu-t" data-cu-go="${kPrev.grade}">Back to ${esc(GNAME[kPrev.grade])}</button>` : ''}${kNext ? `<button type="button" class="cu-next" data-cu-go="${kNext.grade}">Move to ${esc(GNAME[kNext.grade])} intervention lessons <span aria-hidden="true">→</span></button>` : ''}</div>` : '') + '</div>';
         return out; }).join('');
       const more = ut.length && A ? `<details class="as-more" data-u="all" data-more-tests="${r.grade}"><summary>More assessments: the grade level unit assessments (${ut.length})</summary>` +
         ut.map(u => { const g = A.pick(u.links); return `<div class="as-mrow"><b>${esc(u.unit)}${u.name ? ' · ' + esc(u.name) : ''}</b>${A.btn('Pre-assessment', g.pre)}${A.btn('Post-assessment', g.post)}${A.keys([['Pre-assessment key', g.preKey], ['Post-assessment key', g.postKey]])}</div>`; }).join('') + '</details>' : '';
@@ -582,7 +591,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
       `<div class="pwp-tools">${views}</div></div>` +
       `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
-    return poster + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="cu" data-cu="${esc(s.id)}"></div><div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.</span></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}</div>` + map;
+    return poster + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.<span class="pwl-nk"> Each lesson is about 15 minutes.</span></span><div class="cu" data-cu="${esc(s.id)}"></div></div><div class="cu-msg" data-cu-msg role="status" hidden></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}${nCU ? '<p class="cu-note">Passed: about 8 of every 10 students got both check questions right. Marks are for the group, saved on this computer only. No student names.</p>' : ''}</div>` + map;
   }
 
   // ---- wave 2 (Tim, 20 Dec): one grade per screen, and the countdown in the poster's black block
@@ -592,18 +601,22 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const groupOf = id => (Array.isArray(myTeaching().groups) ? myTeaching().groups : []).find(g => g && g.path === 'iv' && g.strand === id && g.name) || null;
   // the grade shown (g) and, in it, the unit shown: the one tapped last in this grade, else its first unit with a lesson in this view
   function setMode(el, g) {
-    const rungs = [...el.querySelectorAll('.pw-ladder .pw-rung')], li = rungs.find(r => r.dataset.grade === g) || rungs.find(r => !r.classList.contains('sg-off')) || rungs[0]; if (!li) return;
+    // the Catch-up path: a grade with no Catch-up lesson is left out; asked for, the next one that has lessons opens
+    const cu = el.dataset.view === 'catch', every = [...el.querySelectorAll('.pw-ladder .pw-rung')], rungs = cu ? every.filter(r => r.querySelector('.pc-iv.cat')) : every;
+    if (cu && g && !rungs.some(r => r.dataset.grade === g)) { const i = every.findIndex(r => r.dataset.grade === g), n = every.slice(i + 1).find(r => rungs.includes(r)); if (i >= 0 && n) g = n.dataset.grade; }
+    if (window.AwsajCatchup) window.AwsajCatchup.links(el, cu);
+    const li = rungs.find(r => r.dataset.grade === g) || rungs.find(r => !r.classList.contains('sg-off')) || rungs[0]; if (!li) return;
     const on = li.dataset.grade; el.dataset.mode = 'step'; el.dataset.grade = on;
-    rungs.forEach(r => r.classList.toggle('cur', r === li));
+    every.forEach(r => r.classList.toggle('cur', r === li));
     el.querySelectorAll('[data-pw-step]').forEach(b => { const y = b.dataset.pwStep === on; b.setAttribute('aria-pressed', String(y)); b.classList.toggle('on', y); });
     if (li.classList.contains('sg-off')) sgReveal(el, li);   // a grade below the class's start
     setUnit(li, li.dataset.unit, el.dataset.view);
   }
   function setUnit(li, u, view) {
-    const cells = [...li.querySelectorAll('[data-pw-unit]')], ok = c => c && !(view === 'crit' && c.classList.contains('nocrit')), c = cells.find(x => x.dataset.pwUnit === u && ok(x)) || cells.find(ok) || cells[0]; if (!c) return;
+    const cells = [...li.querySelectorAll('[data-pw-unit]')], ok = c => c && !(view === 'crit' && c.classList.contains('nocrit')) && !(view === 'catch' && c.classList.contains('nocat')), c = cells.find(x => x.dataset.pwUnit === u && ok(x)) || cells.find(ok) || cells[0]; if (!c) return;
     li.dataset.unit = c.dataset.pwUnit;
     cells.forEach(x => { x.classList.toggle('on', x === c); x.setAttribute('aria-pressed', String(x === c)); });
-    li.querySelectorAll('[data-u]').forEach(x => x.classList.toggle('u-off', !x.dataset.u.split(' ').includes(c.dataset.pwUnit)));
+    li.querySelectorAll('[data-u]').forEach(x => x.classList.toggle('u-off', !((view === 'catch' && x.dataset.uk) || x.dataset.u).split(' ').includes(c.dataset.pwUnit)));
   }
   // the lessons here are big (Tim, 23 Dec: big for what you teach now, one line for planning); a press on a lesson's name folds it to one line and back
   document.addEventListener('keydown', e => { const b = (e.key === 'Enter' || e.key === ' ') && e.target.closest && e.target.closest('.pw-ladder [data-pc-big]'); if (b) { e.preventDefault(); b.click(); } });
@@ -612,6 +625,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   function showStep(el, st) {
     const li = st && el.contains(st) ? st.closest('.pw-rung') : null; if (!li) return false;
     sgReveal(el, st);
+    if (el.dataset.view === 'catch' && !st.classList.contains('cat')) { const sb = el.querySelector(`.pw-views [data-view=${st.classList.contains('crit') ? 'crit' : 'full'}]`); if (sb) sb.click(); }
     if (!st.classList.contains('crit') && el.dataset.view === 'crit') { const fb = el.querySelector('.pw-views [data-view=full]'); if (fb) fb.click(); }
     li.dataset.unit = st.dataset.u.split(' ')[0]; setMode(el, li.dataset.grade); bigRow(st.querySelector('.pc-iv'), true); return true;
   }
@@ -779,7 +793,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     globalWire();
     const s = ctx.s;
     el.classList.add('pwl'); { const v = store.get('awsajPathway:view', 'crit'); el.dataset.view = v === 'full' || (v === 'catch' && el.querySelector('.pw-views [data-view=catch]')) ? v : 'crit'; }
-    { const cb = el.querySelector('[data-cu]'); if (cb && ctx.cu) window.AwsajCatchup.draw(cb, { s, by: ctx.by, root: ctx.root, data: ctx.cu }); }
+    { const cb = el.querySelector('[data-cu]'); if (cb && ctx.cu) window.AwsajCatchup.draw(cb, { s, by: ctx.by, root: ctx.root, data: ctx.cu, open: g => { setMode(el, g); store.set(STEPK(s.id), el.dataset.grade); } }); }
     if (el.__fit) el.__fit(); el.__fit = window.AwsajPcFit ? window.AwsajPcFit(el.querySelector('.pw-ladder')) : null;   // home/pacing.js: how much room the chart has
     // the screen: the grade picked last on this device, else the group's starting grade, else the first grade
     { const sv = store.get(STEPK(s.id), ''); setMode(el, (sv !== 'all' && sv) || ctx.startG || ''); }
@@ -910,7 +924,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       // the strand assessment's link to this page, #catch=<grade>: the Catch-up path from that grade
       const ask = cu && el.__cuAsked !== location.hash && window.AwsajCatchup.asked();
       if (cu && /^#catchup$/.test(location.hash) && el.dataset.view !== 'catch') { store.set('awsajPathway:view', 'catch'); if (had && el.__pwlKey === key) draw(); }   // Back to the Catch-up path, from a lesson
-      if (ask) { el.__cuAsked = location.hash; window.AwsajCatchStore.setStart(ctx.s.id, ask); store.set('awsajPathway:view', 'catch'); if (had && el.__pwlKey === key) draw(); }
+      if (ask) { el.__cuAsked = location.hash; window.AwsajCatchStore.setStart(ctx.s.id, ask); store.set(STEPK(ctx.s.id), ask); store.set('awsajPathway:view', 'catch'); if (had && el.__pwlKey === key) draw(); }
       if (!had && el.__pwlKey === key) draw();
       goStep(el);
       return el;

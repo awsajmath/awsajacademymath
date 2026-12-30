@@ -2,7 +2,8 @@
    this computer only (localStorage awsajCatchup:v1); no student names. Used by lessons/intervention/catchup.js (the strand
    page) and lessons/player/catchup.js (the 15 minute lesson).
    Saved: { marks: { <group id, or "-" with no group>: { <lesson slug>: ["p" passed | "n" not yet, "YYYY-MM-DD"] } },
-            group: { <strand>: <group id> }, start: { "<group id>|<strand>": [grade, the group's own starting grade then] } }
+            group: { <strand>: <group id> }, start: { "<group id>|<strand>": [grade, the group's own starting grade then] },
+            checks: { <group id, or "-">: { "<strand>|<grade>": ["p" passed | "n" not yet, day] } } }   the step check After A
    The groups are My Teaching's (home/teaching.js, awsaj_my_teaching_v1): read here, never written. */
 (function () {
   'use strict';
@@ -10,7 +11,7 @@
   const KEY = 'awsajCatchup:v1', ORDER = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   const json = k => { try { const o = JSON.parse(localStorage.getItem(k) || 'null'); return o && typeof o === 'object' ? o : {}; } catch (e) { return {}; } };
   const part = x => (x && typeof x === 'object' && !Array.isArray(x) ? x : {});
-  const read = () => { const o = json(KEY); return { marks: part(o.marks), group: part(o.group), start: part(o.start) }; };
+  const read = () => { const o = json(KEY); return { marks: part(o.marks), group: part(o.group), start: part(o.start), checks: part(o.checks) }; };
   const write = o => { try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { return false; } try { window.dispatchEvent(new Event('awsaj-catchup-change')); } catch (e) { } return true; };
   const pad = n => (n < 10 ? '0' : '') + n;
   const today = () => { if (/^\d{4}-\d\d-\d\d$/.test(window.AWSAJ_TODAY || '')) return window.AWSAJ_TODAY; const d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
@@ -26,6 +27,9 @@
     if (v === 'p' || v === 'n') m[slug] = [v, today()]; else delete m[slug];
     return write(o);
   }
+  // the step check of a grade: passed here, or given or passed on the group's next step card (home/nextstep.js, key post:<strand>:<grade>)
+  function check(strand, grade) { const m = part(read().checks[gid(strand)])[strand + '|' + grade]; return part((group(strand) || {}).given)['post:' + strand + ':' + grade] === 'g' ? 'p' : Array.isArray(m) && (m[0] === 'p' || m[0] === 'n') ? m[0] : ''; }
+  function setCheck(strand, grade, v) { const o = read(), id = gid(strand), m = o.checks[id] = part(o.checks[id]), k = strand + '|' + grade; if (v === 'p' || v === 'n') m[k] = [v, today()]; else delete m[k]; return write(o); }
   // the starting grade: the one picked here (or sent by the strand assessment), until the group's own start changes in My Teaching
   const okG = g => (ORDER.includes(g) ? g : '');
   function start(strand) { const g = group(strand), own = okG((g || {}).start), s = read().start[gid(strand) + '|' + strand]; return Array.isArray(s) && okG(s[0]) && s[1] === own ? s[0] : own; }
@@ -56,5 +60,5 @@
     if (r.stop === 'check') return `The ${GN[r.grade]} lessons are done. Give the ${GN[r.grade]} step check next.`;
     return group(strand) ? `Every lesson${r.grade ? ' up to ' + GN[r.grade] : ''} is passed. The next step card says what to do now.` : 'Every lesson is passed. Practice until the strand retest.';
   }
-  window.AwsajCatchStore = { KEY, ORDER, groups, group, setGroup, state, mark, start, setStart, list, now, next, after, end };
+  window.AwsajCatchStore = { KEY, ORDER, groups, group, setGroup, state, mark, check, setCheck, start, setStart, list, now, next, after, end };
 })();

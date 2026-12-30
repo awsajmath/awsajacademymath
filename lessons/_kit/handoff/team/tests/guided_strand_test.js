@@ -45,9 +45,9 @@ const KIDS = [['passes all', [3, 3, 3, 3, 3, 3, 3], '', 21], ['one slip in Kinde
   // the Catch-up link opens the Catch-up view at that grade, on every strand (a strand with no lesson there opens at the next grade)
   const ORDER = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
   for (const s of S) for (const g of ORDER) {
-    await p.goto('about:blank'); await p.goto(BASE + `lessons/intervention/${s}/#catch=${g}`); await p.waitForSelector('.cu-sec');
-    const at = await p.inputValue('[data-cu-start-grade]'), first = await p.getAttribute('.cu-sec', 'data-cu-grade'), all = await p.$$eval('[data-cu-start-grade] option', o => o.map(x => x.value));
-    const want = all.find(x => ORDER.indexOf(x) >= ORDER.indexOf(g)) || all[0]; ok(at === want && first === want, `${s} #catch=${g}: opens at ${want} (got ${at}, ${first})`);
+    await p.goto('about:blank'); await p.goto(BASE + `lessons/intervention/${s}/#catch=${g}`); await p.waitForSelector('.pw-rung.cur .cu-ask >> visible=true'); await p.waitForFunction(() => document.querySelector('.pwl[data-view=catch] .pw-rung.cur'));
+    const at = await p.getAttribute('.pw-rung.cur', 'data-grade'), all = await p.$$eval('[data-pw-step]:not(.nocat)', o => o.map(x => x.dataset.pwStep));
+    const want = all.find(x => ORDER.indexOf(x) >= ORDER.indexOf(g)) || all[0]; ok(at === want, `${s} #catch=${g}: opens at ${want} (got ${at})`);
   }
   // the button
   await p.goto(BASE + 'lessons/intervention/geometry/'); await p.waitForSelector('.pw-start .ab3-blk'); ok(await p.locator('a[href*="tests/guided"]').count() === 0, 'strand page: no Guided button (Tim uses the paper, 25 Dec)');

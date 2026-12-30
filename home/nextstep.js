@@ -310,6 +310,7 @@
       var o = read(CKEY), sk = g.id + "|" + r.strand; if ((o.start || {})[sk]) { delete o.start[sk]; try { localStorage.setItem(CKEY, JSON.stringify(o)); } catch (e) { } try { window.dispatchEvent(new Event("awsaj-catchup-change")); } catch (e) { } }
     }
     else if (what === "ckpass") change(g.id, function (x) { x.given[r.key] = "g"; });
+    else if (what === "ckundo") change(g.id, function (x) { delete x.given[r.key]; });   // Undo on the Catch-up path (lessons/intervention/catchup.js)
     else if (what === "cknot") change(g.id, function (x) {   // the lessons it has not had: the rest of the Full path, and the ones that were skipped
       var X = Object.assign({}, ready, { from: fromOf(g), own: false, pass: passOf(g) }), all = steps(g, X, r.grade, "full").concat(steps(g, X, r.grade, wayOf(g)));
       all.forEach(function (q) { if ((x.marks[q.key] || [])[0] === "s") delete x.marks[q.key]; });
