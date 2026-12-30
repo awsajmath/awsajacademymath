@@ -39,12 +39,11 @@
         a = pick(r, COINS); var k = ri(r, 2, n - 1); v = rep(k, a); while (v.length < n) { i = pick(r, COINS); if (i !== a) v.push(i); } v = ms.shuffle(r, v); if (k === a) return null;
         c.prompt = 'How many ' + a + ' dh coins?'; c.picture = pic(v); c.frame = '[] coins'; c.ans = [k]; c.leak = 'joined'; c.steps = [st('Look at the number on each coin.', 'Find ' + a + ' dh', 'Find each ' + a + ' dh coin.'), st('Count only those coins.', k + ' coins', 'There are ' + k + '.')]; c.mistake = n + ' = counted all the coins.'; if (n === a || k === n) return null; return c;
       }
-      v = ms.shuffle(r, COINS).slice(0, t.n); a = ask === 'most' ? Math.max.apply(0, v) : ask === 'least' ? Math.min.apply(0, v) : pick(r, v); i = v.indexOf(a);
+      v = ms.shuffle(r, COINS).slice(0, t.k + 2); a = ask === 'most' ? Math.max.apply(0, v) : ask === 'least' ? Math.min.apply(0, v) : pick(r, v); i = v.indexOf(a);
       c.prompt = ask === 'find' ? 'Circle the ' + a + ' dh coin.' : 'Circle the coin with the ' + (ask === 'most' ? 'greatest' : 'smallest') + ' value.';
       var x = 10; c.picture = ms.svg(v.length * 86 + 8, 112, v.map(function (y, j) { var o = inner(pic([y]), x, 0, 1, 'cash'), g = o.g; g += ms.txt(x + o.w / 2, 102, AB[j], 26, B); x += 86; return g; }).join(''), 'coins');
-      c.choices = { items: v.map(function (y, j) { return AB[j]; }), right: i, why: v.map(function (y) { return y === a ? '' : 'this is a ' + y + ' dh coin'; }), style: CIR }; if (t.n > 4) { return five(c, v, i, r, a); }
+      c.choices = { items: v.map(function (y, j) { return AB[j]; }), right: i, why: v.map(function (y) { return y === a ? '' : 'this is a ' + y + ' dh coin'; }), style: CIR };
       c.steps = [st('Read the number on each coin.', v.map(lab).join(', '), 'The number is the value.'), st(ask === 'find' ? 'Find ' + a + ' dh.' : 'Find the ' + (ask === 'most' ? 'greatest' : 'smallest') + ' number.', AB[i], 'It is the ' + a + ' dh coin.')]; return c;
-      function five() { var keep = ms.shuffle(r, [0, 1, 2, 3, 4].filter(function (z) { return z !== i; })).slice(0, 3).concat(i).sort(); c.choices = { items: keep.map(function (z) { return AB[z]; }), right: keep.indexOf(i), why: keep.map(function (z) { return z === i ? '' : 'this is a ' + v[z] + ' dh coin'; }), style: CIR }; c.steps = [st('Read the number on each coin.', v.map(lab).join(', '), 'The number is the value.'), st(ask === 'find' ? 'Find ' + a + ' dh.' : 'Find the ' + (ask === 'most' ? 'greatest' : 'smallest') + ' number.', AB[i], 'It is the ' + a + ' dh coin.')]; return c; }
     }
   });
   function run(k, d) { var o = []; for (var i = 1; i <= k; i++) o.push(i * d); return o.join(', '); }
