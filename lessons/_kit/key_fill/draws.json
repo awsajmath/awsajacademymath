@@ -1215,5 +1215,8 @@
 "17m4xiq": "nx 3:2,3.5:2,4:1",
 "tests/pk-match-sort-compare/priority-post-key#youdo-2": "q 7 .5 .5 .38",
 "tests/pk-match-sort-compare/standard-post-key#youdo-2": "q 7 .5 .5 .38",
-"tests/quiz-pk-standard/w32-key#youdo-0": "red 3;brown 4;yellow 5"
+"tests/quiz-pk-standard/w32-key#youdo-0": "red 3;brown 4;yellow 5",
+"g4-read-and-plot-coordinates/sheet#youdo-4": {"p":[["",1,2],["",3,4],["",5,6]],"l":[[1,2],[3,4],[5,6]],"spec":"w 4:7,5:8"},
+"g1-use-lines-of-symmetry-to-complete-shapes/sheet#youdo-3": "fl 0 .5,0 .5,1;fl 1 .5,0 .5,1;fl 2 .5,0 .5,1;fl 3 .5,0 .5,1",
+"k-find-a-half-of-an-object-or-a-shape/sheet#youdo-2": "f 0 0,0 1,0 1,.5 0,.5"
 }

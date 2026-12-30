@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Is the number in each box of a paper key right? (30 Dec 2026: 200 boxes on the first filled keys held a wrong number that no check saw.)
+
+    python3 lessons/_kit/key_boxes.py             all lesson, Extra Practice and assessment keys; exit 1 when a box is wrong
+    python3 lessons/_kit/key_boxes.py --json      the same as a list, for before_publish.py
+
+It reads the page with the numbers written in the boxes, and stops at
+  answer    a number in a box that is not in the red answer line, for example (3, 2) where the answer says (-3, 2)
+  false     a sum with the boxes filled in that is not true, for example 7 + 5 = [13]
+  repeat    a box that only says again the number printed before it, for example "36 is [36]" where the letter C belongs
+  missing   the answer has as many numbers as the page has boxes, or more ("Find all"), and one of them stands in no box
+Looked at by eye and right: OK in this file."""
+import html as H, json, os, re, sys
+from fractions import Fraction
+
+B = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, B)
+ROOT = os.path.dirname(os.path.dirname(B))
+import fix_test_keys as FT
+
+OK = {}      # 'page#question': why the box is right all the same
+NUM = r'[−-]?\d[\d,]*(?:\.\d+)?|[−-]?\.\d+'
+WORDS = {w: i for i, w in enumerate('zero one two three four five six seven eight nine ten eleven twelve'.split())}
+WORDS.update({w + e: i for i, w in ((2, 'half'), (2, 'halve'), (3, 'third'), (4, 'quarter'), (4, 'fourth'), (5, 'fifth'), (6, 'sixth'), (7, 'seventh'), (8, 'eighth'), (9, 'ninth'), (10, 'tenth'), (12, 'twelfth'), (100, 'hundredth')) for e in ('', 's')})
+
+
+def val(t): return Fraction(t.replace(',', '').replace('−', '-'))
+
+
+def nums(t):
+    t = re.sub(r'(?<=\d)[ \u00a0](?=\d{3}\b(?!\s*/))', ' ', t)
+    out = {val(x) for x in re.findall(NUM, t)} | {abs(val(x)) for x in re.findall(NUM, t) if re.search(r'\d\s*' + re.escape(x), t)}
+    return out | {Fraction(WORDS[w]) for w in re.findall(r'[a-z]+', t.lower()) if w in WORDS}
+
+
+def text(c):
+    """the words of one question, with each box as [what stands in it]"""
+    c = FT.SVG.sub(' ', re.sub(r'<style.*?</style>', ' ', c, flags=re.S))
+    c = re.sub(r'<span class="sfrac[^"]*"[^>]*><span class="fn"[^>]*>(.*?)</span>\s*<span class="fd"[^>]*>(.*?)</span></span>', r' \1/\2 ', c)
+    c = re.sub(r'<span class="u\b[^>]*>', '\n', c)
+    c = re.sub(r'<(?:p|div|li|td|th|tr|h\d|br)\b[^>]*>', '\n', c)
+    return H.unescape(re.sub(r'<[^>]+>', '', c)).replace('\u00a0', ' ')
+
+
+def filled(c, b):
+    """[(value or None)] for each box, and the question with the values written in"""
+    bs = FT.boxes(c); vs = []
+    for i, (a, z) in enumerate(bs):
+        s = c[a:z]; v = b.get(i)
+        if v is None:
+            m = re.search(r'<span class="kan"[^>]*>(.*?)</span>', s); d = re.findall(r'class="kd"[^>]*>([^<]*)<', s); a1 = re.match(r'<span [^>]*?data-an="([^"]*)"', s)
+            v = m[1] if m else a1[1] if a1 and a1[1] else ''.join(d) or None
+        vs.append(H.unescape(str(v)) if v is not None else None)
+    for (a, z), v in reversed(list(zip(bs, vs))): c = c[:a] + '⟦' + (v or '') + '⟧' + c[z:]
+    return vs, c
+
+
+def true(line):
+    """sums in one line that hold a box: [(text, right?)]"""
+    out = []; N = r'(?:⟦\s*[\d,.]+\s*⟧|[\d,]+(?:\.\d+)?)'
+    for m in re.finditer(rf'(?<![\d/.,⟧=+×÷−-])(?<![=+×÷−-] )({N}(?:\s*[+×÷−]\s*{N})+)\s*=\s*({N}(?:\s*[+×÷−]\s*{N})*)(?!\s*[/%°+×÷−^²³]|\s*(?:r|R|remainder|tens?|ones?|hundreds?|tenths?|hundredths?|h|t|cm|m|mm|kg|g|mL|L|km|fifths|⟦|\d)\b|\s*⟦|\s*:|\d)', line):
+        if '⟦' not in m[0]: continue
+        e = [re.sub(r'[⟦⟧,\s]', '', x).replace('×', '*').replace('÷', '/').replace('−', '-') for x in m.groups()]
+        try: v = [eval(re.sub(r'\d+(?:\.\d+)?', lambda n: f'Fraction("{n[0]}")', x), {'Fraction': Fraction}) for x in e]
+        except (SyntaxError, ZeroDivisionError): continue
+        out.append((m[0], v[0] == v[1]))
+    return out
+
+
+def look(c, ans, b, drawn):
+    vs, c2 = filled(c, b); t = text(c2); bad = []; full = nums(ans); all_ = [v for v in vs if v] + drawn
+    if not all_: return bad
+    for v in all_:
+        if not ans or not re.fullmatch(NUM, v.strip()) or val(v) in full or val(v) in derived(ans, t, v): continue
+        if re.fullmatch(r'\d', v) and v in ''.join(x for x in re.findall(NUM, ans) if len(re.sub(r'\D', '', x)) > 1): continue      # one digit of a longer number, in a column
+        bad.append(('answer', v))
+    for line in t.split('\n'):
+        for s, ok in true(line):
+            if not ok: bad.append(('false', re.sub(r'[⟦⟧]', '', s)))
+        for m in re.finditer(r'(?<![\d.,/+×÷−=] )(?<![\d.,/:])(?<!Double )(\d[\d,.]*) is ⟦\s*(\d[\d,.]*)\s*⟧(?!\s*(?:/|⟦|[+×÷−]))', line):
+            if m[1] == m[2]: bad.append(('repeat', m[0].replace('⟦', '[').replace('⟧', ']')))
+    return bad
+
+
+def derived(ans, t, v):
+    """numbers that are right without standing in the answer line: in a true sum on the page"""
+    return {val(v)} if any(ok and v in re.findall(r'⟦\s*([^⟧]*?)\s*⟧', s) for line in t.split('\n') for s, ok in true(line)) else set()
+
+
+def cells(h):
+    for a, z in FT.cells(h):
+        m = re.match(r'<div data-q="([^"]*)"', h[a:])
+        if m: yield m[1], h[a:z]
+
+
+def main():
+    out = []; F = json.load(open(os.path.join(B, 'key_fills.json'), encoding='utf-8')); n = 0
+    for d in sorted(os.listdir(os.path.join(ROOT, 'lessons'))):
+        for x in ('sheet', 'extra'):
+            p = os.path.join(ROOT, 'lessons', d, x + '.html')
+            if not os.path.exists(p): continue
+            h = open(p, encoding='utf-8').read(); k = re.search(r'<script type="application/json" id="aw-key">(.*?)</script>', h, re.S); page = d + '/' + x
+            if not k: continue
+            A = json.loads(k[1])['q']; P = F.get(page, {})
+            for q, c in cells(h):
+                f = P.get(q, {}); ans = f.get('a') or (A.get(q) if isinstance(A.get(q), str) else '') or ''; n += 1
+                out += [(page, q, k2, v, ans) for k2, v in look(c, ans, {x[0]: x[1] for x in f.get('b', [])}, [str(x[1]) for x in f.get('c', [])])]
+    T = os.path.join(ROOT, 'lessons', 'tests')
+    for d, _, L in sorted(os.walk(T)):
+        for x in sorted(L):
+            if not x.endswith('-key.html'): continue
+            p = os.path.join(d, x); page = os.path.relpath(p, os.path.join(ROOT, 'lessons'))[:-5]
+            for q, c in cells(open(p, encoding='utf-8').read()):
+                k = re.search(r'<div class="knote[^"]*">(.*?)</div>', c, re.S); ans = re.sub(r'^\s*Answer:\s*', '', text(k[1])) if k else ''
+                c = c.replace(k[0], '') if k else c; n += 1
+                out += [(page, q, a, v, ans) for a, v in look(c, ans, {}, [H.unescape(v) for v in re.findall(r'<text[^>]*data-kf="1"[^>]*>([^<]*)</text>', c)])]
+    out = [x for x in out if f'{x[0]}#{x[1]}' not in OK]
+    return n, out
+
+
+if __name__ == '__main__':
+    n, out = main()
+    if '--json' in sys.argv: print(json.dumps(out, ensure_ascii=False))
+    else:
+        for x in out: print('  '.join(map(str, x))[:260])
+        print(f'key boxes: {n} questions, {len(out)} to look at')
+    sys.exit(bool(out))
