@@ -59,7 +59,7 @@ class DriveExportTest(unittest.TestCase):
         keys = {r['block'] for r in self.ex.lessons if r['how'] in ('guess', 'seen on Drive')}
         self.assertEqual(sorted(k for k in keys if k not in blocks), [])
 
-    def test_lessons_sit_in_year_and_block(self):
+    def test_lessons_sit_in_grade_and_unit(self):
         for r in self.ex.rows:
             if not r['kind'].startswith('lesson-'):
                 continue
@@ -67,9 +67,21 @@ class DriveExportTest(unittest.TestCase):
             if parts[0] != de.LESSONS_TOP:
                 continue                      # review lessons go to the Intervention pathway
             self.assertEqual(len(parts), 4, r['Drive folder path'])
-            self.assertIn(parts[1], ['Reception'] + ['Year %d' % i for i in range(1, 7)])
+            self.assertEqual(parts[1], de.GRADE_FOLDER[r['grade']])
             self.assertTrue(parts[3][:2].isdigit(), parts[3])
             self.assertTrue(r['Drive file name'].startswith((parts[3][:12], 'Lesson ' + parts[3][:2] + ' - ')), r['Drive file name'])
+
+    def test_lessons_and_assessments_share_unit_folders(self):
+        lessons = {tuple(r['Drive folder path'].split('/')[1:3]) for r in self.ex.rows if r['Drive folder path'].startswith(de.LESSONS_TOP)}
+        units = {tuple(r['Drive folder path'].split('/')[1:3]) for r in self.ex.rows if r['kind'] == 'unit-assessment'}
+        self.assertEqual(sorted(units - lessons), [])
+
+    def test_calendars_point_to_files(self):
+        self.assertEqual(self.ex.issues.get('calendar item with no place on Drive', []), [])
+
+    def test_windows_can_open_every_path(self):
+        root = 'G:/Shared drives/Awsaj Elementary Curriclum Hub/Math Curriculum PK-5/%s/' % de.ROOT_NAME
+        self.assertEqual([p for p in (root + r['Drive folder path'] + '/' + r['Drive file name'] for r in self.ex.rows) if len(p) > 259], [])
 
     def test_year3_matches_drive(self):
         y3 = sorted(b['folder'] for k, b in self.ex.blocks['blocks'].items() if k.startswith('Year 3 '))
@@ -90,7 +102,7 @@ class DriveExportTest(unittest.TestCase):
     def test_file_extensions(self):
         for r in self.ex.rows:
             ext = os.path.splitext(r['Drive file name'])[1]
-            self.assertEqual(ext, os.path.splitext(r['source path'])[1] if not r['source path'].startswith('generated') else '.csv')
+            self.assertEqual(ext, os.path.splitext(r['source path'])[1] if not r['source path'].startswith('generated') else '.csv' if r['kind'] == 'pathway-steps' else '.xlsx')
 
     def test_no_test_word_in_names(self):
         """Names say "assessment", never the noun "test"."""

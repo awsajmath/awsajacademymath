@@ -4,6 +4,23 @@
   "g1-the-5-times-table": "WRM Year 2 · Spring Block 2 · Step 15",
   "g1-the-5-and-10-times-tables": "WRM Year 2 · Spring Block 2 · Step 17"
  },
+ "lesson_units": {
+  "g5-consolidation-of-arithmetic": "G5.OA.3",
+  "g5-end-of-year-investigation-projects": "G5.OA.3",
+  "g5-problem-solving-across-strands": "G5.OA.3",
+  "g5-reasoning-tasks": "G5.OA.3",
+  "g5-find-a-percent-of-a-number-with-a-percent-bar": "G5.OA.1",
+  "g5-solve-ratio-problems-with-a-ratio-table": "G5.OA.1",
+  "g5-solve-one-step-equations-with-a-bar-model": "G5.OA.2",
+  "g5-factors": "G5.NBT.2",
+  "g1-compare-lengths-with-a-string": "G1.MD.2",
+  "g2-doubling-and-halving": "G2.OA.1",
+  "k-equal-parts": "K.G.2",
+  "g4-sort-shapes-by-lines-and-angles": "G4.G.1",
+  "g3-compare-and-order-non-unit-fractions": "G3.NF.1",
+  "g3-fractions-on-a-number-line": "G3.NF.1",
+  "g3-understand-the-numerators-of-non-unit-fractions": "G3.NF.1"
+ },
  "_about": "WRM block (from each lesson footer \"WRM Year N · Season Block K · Step S\") to the Drive block folder under Lessons/<Year folder>/. Every folder name was read from the school shared drive on 30 Dec 2026. Used by lessons/_kit/drive_export.py.",
  "drive_root": "Awsaj Elementary Curriclum Hub/Math Curriculum PK-5/White Rose Maths Primary",
  "grade_to_year": {

@@ -125,3 +125,12 @@ Only Year 3's folders were seen on Drive; its 12 names in the map match them exa
 - Google Drive for desktop puts about 94 characters in front of each path, and Windows opens 260 at most. Lesson folder names are now cut at a word (48 characters or fewer), and a file inside a long folder is called "Lesson 07 - Homework.pdf". The longest whole path is 255.
 - Three Grade 1 lessons (Use arrays, The 5 times-table, The 5 and 10 times-tables) name Spring Block 1 (Money) in their own label. They are filed in Spring Block 2 (Multiplication and division) through `lesson_fixes` in `drive_blocks.json`. The labels on the site are not changed.
 - 13,308 files without the group packets.
+
+## Update: one folder that works without the site (30 December 2026, evening)
+
+Ana asked for the White Rose originals to stay in a folder of their own, and for a full copy that runs the curriculum apart from the site.
+Everything now goes in a new folder, **Awsaj Math Curriculum 2026-27**, beside White Rose Maths Primary. This replaces the layout above.
+
+- Lessons are filed by grade, unit and lesson. Units and their numbers come from the calendars (`home/sequence.json`), and lessons and assessments share the same unit folder names.
+- New: a calendar workbook for each grade (every row names its folder), an index of every lesson and paper, Number Fluency packets (`drive_fluency.js`, 375), teacher guides and a Start here page.
+- The site opens about 11,000 Drive files by their ids, including the handbooks, pacing guides and the 2 mapping sheets. Moving one keeps its link. Deleting one breaks it.

@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Sort the site's printable files into the school shared drive layout (Tim, 4 Dec).
+"""Sort the site's files into one Drive folder that runs the full curriculum without the site (Ana, 30 Dec).
 
 Reads only. It never changes a file in the repo and uploads nothing.
 
-Drive root: Awsaj Elementary Curriclum Hub > Math Curriculum PK-5 > White Rose Maths Primary
-  Lessons/<Year folder>/<Block folder>/<NN Lesson title>/        lesson PDFs (practice sheet, extra practice, ...)
-  Training/Assessments 2026-27/<NN Grade>/<NN Unit>/              unit assessments and keys
-  Training/Assessments 2026-27/<NN Grade>/Rung assessments/       intervention rung assessments and keys
-  Training/Assessments 2026-27/Strand placement/<NN Strand>/      strand placement assessments and keys
-  Training/Assessments 2026-27/Diagnostic/                        diagnostic checks and keys
-  Intervention pathway/<NN Strand>/<NN Grade rung>/               the rung's step list (CSV, made here)
-  Weekly quizzes/<NN Grade>/<Pacing>/                             grade-level weekly quizzes and keys
-  Intervention pathway/<NN Strand>/<NN Grade rung>/Weekly quizzes/  the pathway's review-day quizzes and keys
-  Family pages/, Challenge problems/, Printable materials/        the site's other papers
-  Training/Assessments 2026-27/Skills trackers/                   skills trackers
+Drive root: Awsaj Elementary Curriclum Hub > Math Curriculum PK-5 > Awsaj Math Curriculum 2026-27
+(the White Rose originals stay beside it, in White Rose Maths Primary)
+  00 Start here/                                       how to use the folder, and the index of every lesson
+  01 Calendars and pacing/<NN Grade>/                  day by day calendar, year at a glance, weekly pacing, handbook
+  02 Lessons/<NN Grade>/<NN Unit>/<NN Lesson>/         slides, Lesson PDF, practice, homework, group packets, keys
+  03 Intervention pathway/<NN Strand>/<NN Grade rung>/ the rung's step list and its Weekly quizzes
+  04 Assessments/<NN Grade>/<NN Unit>/ ...             unit, rung, strand placement and diagnostic assessments, trackers
+  05 Weekly quizzes/<NN Grade>/<Pacing>/
+  06 Number Fluency/<NN Grade>/Levels|Skills/          made by lessons/_kit/drive_fluency.js
+  07 Family pages/, 08 Challenge problems/, 09 Printable materials/, 10 Teacher guides/
+
+Units, their numbers and the order of the lessons come from the calendars (home/sequence.json).
 
 Papers the site only makes when somebody prints (Lesson slides, Homework, Advanced Practice, answer keys, Group
 packets) are made by lessons/_kit/drive_papers.js and drive_split.py; --papers DIR files them with the lesson.
@@ -29,6 +30,7 @@ Usage (from the repo root):
 """
 import argparse
 import csv
+import datetime
 import io
 import json
 import os
@@ -47,15 +49,22 @@ GRADE_NAME = {'PK': 'PK4', 'K': 'Kindergarten', 'G1': 'Grade 1', 'G2': 'Grade 2'
 GRADE_FOLDER = {g: '%02d %s' % (i, GRADE_NAME[g]) for i, g in enumerate(GRADES)}
 SEASONS = ['Autumn', 'Spring', 'Summer']
 
-LESSONS_TOP = 'Lessons'
-ASSESS_TOP = 'Training/Assessments 2026-27'
-PATHWAY_TOP = 'Intervention pathway'
-QUIZ_TOP = 'Weekly quizzes'
+ROOT_NAME = 'Awsaj Math Curriculum 2026-27'
+START_TOP = '00 Start here'
+CALENDAR_TOP = '01 Calendars and pacing'
+LESSONS_TOP = '02 Lessons'
+PATHWAY_TOP = '03 Intervention pathway'
+ASSESS_TOP = '04 Assessments'
+QUIZ_TOP = '05 Weekly quizzes'
+FLUENCY_TOP = '06 Number Fluency'
+GUIDES_TOP = '10 Teacher guides'
+MIXED, EXTRA = '90 Mixed review days', '80 Other lessons'
+PACES = ('Standard', 'Priority', 'Essential')
 LONGEST_LABEL = ' - No writing access cards.pdf'
-PATH_MAX = 160       # Windows opens 260 characters at most, and the shared drive's own folders take about 95
-FAMILY_TOP = 'Family pages'
-CHALLENGE_TOP = 'Challenge problems'
-MATERIALS_TOP = 'Printable materials'
+PATH_MAX = 158       # Windows opens 260 characters at most, and the shared drive's own folders take 99
+FAMILY_TOP = '07 Family pages'
+CHALLENGE_TOP = '08 Challenge problems'
+MATERIALS_TOP = '09 Printable materials'
 
 # Lesson PDFs: file -> (label in the Drive name, as on the site's own buttons, and kind). Order = order in the folder.
 # These are kept in the lesson's folder on the site; PAPER_FILES come from --papers DIR/<slug>/.
@@ -160,6 +169,7 @@ class Export:
         self.lessons = []           # one record per lesson page
         self.issues = defaultdict(list)
         self.skipped = []           # (source, reason) for PDFs on main that are left out on purpose
+        self.read_calendar()
 
     # ---------- helpers
     def rel(self, p):
@@ -172,6 +182,59 @@ class Export:
 
     def exists(self, relpath):
         return os.path.isfile(os.path.join(self.root, relpath))
+
+    # ---------- the calendars: which unit a lesson belongs to, and the order of units and lessons
+    def read_calendar(self):
+        with open(os.path.join(self.root, 'home', 'sequence.json'), encoding='utf-8') as f:
+            self.seq = json.load(f)
+        self.slugs = [x[0].strip('/').split('/')[-1] for x in self.seq['L']]
+        names, homes = self.seq['units'], defaultdict(list)
+        self.unit_nn, self.unit_dir, order = {}, {}, defaultdict(list)
+        for pace in PACES:
+            for n, it in enumerate(self.seq['paces'][pace]['items']):
+                u = it.get('u')
+                if it['k'] in ('pre', 'post') and u:
+                    self.unit_dir[it['h'].split('/')[2]] = u
+                if u and not it.get('o') and u not in order[u.split('.')[0]]:
+                    order[u.split('.')[0]].append(u)
+                if it['k'] == 'l' and u:
+                    homes[self.slugs[it['l']]].append((PACES.index(pace), n, u))
+        for u in names:                                   # units with no lesson in a calendar come last
+            if u not in order[u.split('.')[0]]:
+                order[u.split('.')[0]].append(u)
+        for g in order:
+            for i, u in enumerate(order[g], 1):
+                self.unit_nn[u] = i
+        self.homes = homes
+
+    def unit_name(self, u):
+        return '%02d %s' % (self.unit_nn[u], safe_name(self.seq['units'][u]))
+
+    def place_lessons(self, recs):
+        """Each lesson's unit: from the calendars, else the unit most lessons of its White Rose block are in, else one with the block's name."""
+        votes, byname = defaultdict(Counter), {}
+        for u, n in self.seq['units'].items():
+            byname[(u.split('.')[0], safe_name(n).lower())] = u
+        for rec in recs:
+            own = sorted(h for h in self.homes.get(rec['slug'], []) if h[2].split('.')[0] == rec['grade'])
+            rec['unit'], rec['pos'] = (own[0][2], own[0][:2]) if own else (self.blocks.get('lesson_units', {}).get(rec['slug'], ''), None)
+            if own:
+                votes[(rec['grade'], rec['block'])][own[0][2]] += 1
+        for rec in recs:
+            if not rec['unit'] and rec['how'] not in ('mixed review', 'review'):
+                title = rec.get('block_folder', '').split(' - ')[-1].split(' (')[0].lower()
+                v = votes[(rec['grade'], rec['block'])] if rec['how'] != 'custom' else None
+                rec['unit'] = byname.get((rec['grade'], title)) or (v.most_common(1)[0][0] if v else '')
+        groups = defaultdict(list)
+        for rec in recs:
+            if rec['how'] != 'review':
+                top = '%s/%s' % (LESSONS_TOP, GRADE_FOLDER[rec['grade']])
+                rec['parent'] = '%s/%s' % (top, MIXED if rec['how'] == 'mixed review' else self.unit_name(rec['unit']) if rec['unit'] else EXTRA)
+                groups[rec['parent']].append(rec)
+        for g in groups.values():
+            g.sort(key=lambda x: (x['nn'],) if x['how'] == 'mixed review' else (0, x['pos']) if x['pos'] else (1, (99,), x['block'], x['nn'] or 0, x['slug']))
+            for i, rec in enumerate(g, 1):
+                rec['order'] = i
 
     # ---------- lessons
     def lesson_dirs(self):
@@ -249,6 +312,7 @@ class Export:
                 rec['step'] = ''
 
         # lesson folder names, made unique inside each block folder
+        self.place_lessons([rec for rec, _ in recs if rec['mapped']])
         used = Counter()
         for rec, _ in recs:
             if not rec['mapped']:
@@ -259,12 +323,10 @@ class Export:
                 parent = '%s/%s/Review lessons' % (PATHWAY_TOP, strand)
                 lf = title
             else:
-                parent = '%s/%s/%s' % (LESSONS_TOP, rec['year'], rec['block_folder'])
+                parent = rec['parent']
                 # Windows: the longest path has to leave room for the files inside
                 title = short_title(title, min(48, PATH_MAX - len(parent) - len(LONGEST_LABEL) - 2 - 3 - len('Lesson 00')))
-                lf = '%02d %s' % (rec['nn'], title) if rec['how'] != 'mixed review' else '%02d Mixed review' % rec['nn']
-                if rec['year'] != gy.get(rec['grade']):
-                    lf += ' (%s)' % GRADE_NAME.get(rec['grade'], rec['grade'])
+                lf = '%02d %s' % (rec['order'], title) if rec['how'] != 'mixed review' else '%02d Mixed review' % rec['nn']
             rec['lesson_folder'] = lf
             rec['parent'] = parent
             used[(parent, lf)] += 1
@@ -288,7 +350,7 @@ class Export:
             room = PATH_MAX - len(folder) - 1 - len(LONGEST_LABEL)
             name = rec['lesson_folder']
             if len(name) > room:
-                name = short_title(name, room) if room >= 26 or not rec.get('nn') else 'Lesson %02d' % rec['nn']
+                name = short_title(name, room) if room >= 26 or not rec.get('order') else 'Lesson %02d' % rec['order']
             rec['file_title'] = name
             d = 'lessons/%s' % rec['slug']
             # PDFs the page says it has
@@ -341,9 +403,12 @@ class Export:
         claimed = set()
         for g in GRADES:
             for i, u in enumerate(units.get(g, []), 1):
-                uname = safe_name(u['name'])
-                folder = '%s/%s/%02d %s' % (ASSESS_TOP, GRADE_FOLDER[g], i, uname)
                 udir = u['items'].split('/')[0]
+                code = self.unit_dir.get(udir) or next((c for c, n in self.seq['units'].items() if c.split('.')[0] == g and safe_name(n) == safe_name(u['name'])), None)
+                if not code:
+                    self.issues['unit not in the calendars'].append(udir)
+                uname = safe_name(self.seq['units'][code] if code else u['name'])
+                folder = '%s/%s/%s' % (ASSESS_TOP, GRADE_FOLDER[g], self.unit_name(code) if code else '70 ' + uname)
                 self.unit_folder[udir] = (g, i, uname)
                 for ver in ('standard', 'priority', 'essential'):
                     v = u['versions'].get(ver)
@@ -455,7 +520,7 @@ class Export:
                 if not rf:
                     self.issues['unfiled assessment PDF'].append(q['files']['paper'] + ' (no rung for this quiz)')
                     continue
-                folder, label = rf + '/Weekly quizzes', '%s %s rung' % (g, safe_name(names[q['strand']]))
+                folder, label = rf + '/Weekly quizzes', '%s %s rung' % (g, short_title(safe_name(names[q['strand']]), 24))
             for key, suffix, kind in (('paper', '', 'weekly-quiz'), ('key', ' key', 'weekly-quiz-key')):
                 src = q['files'].get(key)
                 claimed.add(src)
@@ -595,12 +660,143 @@ class Export:
                 self.generated[folder + '/' + name] = buf.getvalue()
                 self.add(src, folder, name, 'pathway-steps', g, gy.get(g, ''), s['id'], '')
 
+    # ---------- number fluency, guides, calendars and the index
+    def build_fluency(self):
+        top = os.path.join(self.papers or '', '_fluency')
+        for g in GRADES if self.papers else []:
+            for kind in ('levels', 'skills'):
+                d = os.path.join(top, g, kind)
+                for fn in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+                    if fn.endswith('.pdf'):
+                        self.add(os.path.join(d, fn), '%s/%s/%s' % (FLUENCY_TOP, GRADE_FOLDER[g], kind.capitalize()), fn, 'number-fluency', g)
+
+    def build_guides(self):
+        with open(os.path.join(self.root, 'pd', 'guides', 'guides.json'), encoding='utf-8') as f:
+            gd = json.load(f)
+        titles = {x['file']: x['title'] for x in gd if isinstance(x, dict) and 'file' in x} if isinstance(gd, list) else {}
+        for rel, sub in (('pd/guides', 'Reference guides'), ('pd/onboarding', 'Getting started')):
+            for fn in sorted(os.listdir(os.path.join(self.root, rel))):
+                if fn.endswith('.pdf'):
+                    m = re.match(r'guide-(\d+)-(.+)\.pdf$', fn)
+                    name = '%02d %s' % (int(m.group(1)), m.group(2).replace('-', ' ').capitalize()) if m else 'All guides in one file'
+                    self.add('%s/%s' % (rel, fn), '%s/%s' % (GUIDES_TOP, sub), name + '.pdf', 'teacher-guide')
+
+    def where(self):
+        """source path -> its place on Drive, for the calendars"""
+        return {r['source path']: r['Drive folder path'] + '/' + r['Drive file name'] for r in self.rows}
+
+    def sheet(self, wb, title, head, rows, widths):
+        from openpyxl.styles import Alignment, Font, PatternFill
+        ws = wb.create_sheet(title)
+        ws.append(head)
+        for row in rows:
+            ws.append(row)
+        for c in ws[1]:
+            c.font, c.fill = Font(bold=True, color='FFFFFF'), PatternFill('solid', fgColor='1F4E8C')
+        for col, w in zip('ABCDEFGHIJKLMNOP', widths):
+            ws.column_dimensions[col].width = w
+        for line in ws.iter_rows(min_row=2):
+            for c in line:
+                c.alignment = Alignment(wrap_text=True, vertical='top')
+        ws.freeze_panes, ws.auto_filter.ref = 'A2', ws.dimensions
+        ws.page_setup.orientation, ws.page_setup.fitToWidth, ws.page_setup.fitToHeight = 'landscape', 1, 0
+        ws.sheet_properties.pageSetUpPr.fitToPage = True
+        ws.print_title_rows = '1:1'
+        return ws
+
+    def put_book(self, wb, folder, name, kind, src, g=''):
+        wb.remove(wb['Sheet'])
+        buf = io.BytesIO()
+        wb.save(buf)
+        self.generated[folder + '/' + name] = buf.getvalue()
+        self.add('generated from ' + src, folder, name, kind, g)
+
+    def build_calendars(self):
+        from openpyxl import Workbook
+        d = os.path.join(self.root, 'preview', 'docs')
+        for fn in sorted(os.listdir(d)):
+            m = re.match(r'(Kindergarten|Grade-\d)-(.+)-2026-27\.pdf$', fn)
+            g = next((g for g in GRADES if m and GRADE_NAME[g] == m.group(1).replace('-', ' ')), None)
+            if g:
+                self.add('preview/docs/' + fn, '%s/%s' % (CALENDAR_TOP, GRADE_FOLDER[g]), fn[:-4].replace('-', ' ').replace('2026 27', '2026-27') + '.pdf', 'pacing', g)
+            elif not fn.endswith('.json'):
+                self.add('preview/docs/' + fn, CALENDAR_TOP, fn.replace('-', ' ').replace('2026 27', '2026-27').replace('K 5', 'K-5'), 'pacing')
+        where, by = self.where(), {r['slug']: r for r in self.lessons}
+        KIND = {'s': 'Strand assessment', 'pre': 'Unit pre-assessment', 'post': 'Unit post-assessment', 'l': 'Lesson', 'x': 'Domain assessment'}
+        for g in GRADES:
+            wb = Workbook()
+            for pace in PACES:
+                rows = []
+                for it in self.seq['paces'][pace]['items']:
+                    if it['g'] != g:
+                        continue
+                    wk = self.seq['weeks'].get(it['w'])
+                    a, b = [datetime.date.fromisoformat(x) for x in wk] if wk else (None, None)
+                    unit = self.seq['units'].get(it.get('u'), '')
+                    if it['k'] == 'l':
+                        slug = self.slugs[it['l']]
+                        what, place = self.seq['L'][it['l']][1], (by.get(slug) or {}).get('folder') or ''
+                        std = self.seq['L'][it['l']][2]
+                        if not place:
+                            self.issues['calendar item with no place on Drive'].append('%s %s %s' % (g, pace, slug))
+                    else:
+                        what = {'s': '%s, Form %s' % (it.get('sn'), it.get('f')), 'x': it.get('dn', '')}.get(it['k'], unit)
+                        std, h = '', it['h']
+                        place = where.get(h) or (h if h.startswith('https://drive.google.com/') else '')
+                        if not place:
+                            self.issues['calendar item with no place on Drive'].append('%s %s %s' % (g, pace, h))
+                    rows.append([int(it['w'][1:]), '%s to %s' % (a.strftime('%d %b'), b.strftime('%d %b %Y')) if a else '', KIND.get(it['k'], it['k']),
+                                 what, it.get('y', ''), std, unit, place])
+                self.sheet(wb, pace, ['Week', 'Dates', 'What', 'Lesson or assessment', 'Note', 'Standard', 'Unit', 'Where it is in this Drive folder'],
+                           rows, [7, 22, 21, 44, 16, 14, 34, 80])
+            self.put_book(wb, '%s/%s' % (CALENDAR_TOP, GRADE_FOLDER[g]), '%s calendar - Standard, Priority, Essential.xlsx' % GRADE_NAME[g], 'calendar', 'home/sequence.json (%s)' % g, g)
+
+    def build_index(self):
+        from openpyxl import Workbook
+        weeks, stds = defaultdict(dict), {}
+        for pace in PACES:
+            for it in self.seq['paces'][pace]['items']:
+                if it['k'] == 'l':
+                    weeks[self.slugs[it['l']]].setdefault(pace, 'W%02d' % int(it['w'][1:]))
+        for x in self.seq['L']:
+            stds[x[0].strip('/').split('/')[-1]] = x[2]
+        with open(os.path.join(self.root, 'lessons', 'index.json'), encoding='utf-8') as f:
+            for l in json.load(f).get('lessons', []):
+                stds[l['path'].strip('/').split('/')[-1]] = l.get('ccss', '') or stds.get(l['path'].strip('/').split('/')[-1], '')
+        rungs = defaultdict(list)
+        with open(os.path.join(self.root, 'home', 'sequence-intervention.json'), encoding='utf-8') as f:
+            iv = json.load(f)
+        for st in iv['strands'].values():
+            for it in st['items']:
+                if it['k'] == 'l':
+                    t = '%s, %s' % (st['name'], GRADE_NAME[it['g']])
+                    s = iv['L'][it['l']][0].strip('/').split('/')[-1]
+                    if t not in rungs[s]:
+                        rungs[s].append(t)
+        files = Counter(r['Drive folder path'] for r in self.rows)
+        rows = [[GRADE_NAME.get(r['grade'], r['grade']), self.seq['units'].get(r.get('unit'), 'Mixed review' if r['how'] == 'mixed review' else ''), r['title'], stds.get(r['slug'], '')]
+                + [weeks[r['slug']].get(p, '') for p in PACES] + ['; '.join(rungs[r['slug']]), r['wrm'] if r['wrm'].startswith('WRM') else '', files[r['folder']], r['folder']]
+                for r in sorted(self.lessons, key=lambda r: (GRADES.index(r['grade']), r['folder'] or '')) if r['folder']]
+        wb = Workbook()
+        self.sheet(wb, 'Lessons', ['Grade', 'Unit', 'Lesson', 'Standard', 'Standard calendar', 'Priority calendar', 'Essential calendar', 'Intervention pathway', 'White Rose step', 'Files', 'Folder'],
+                   rows, [13, 32, 46, 14, 11, 11, 11, 38, 34, 7, 80])
+        other = [[r['kind'].replace('-', ' ').capitalize(), GRADE_NAME.get(r['grade'], r['grade']), r['Drive file name'], r['Drive folder path']] for r in self.rows if not r['kind'].startswith('lesson-')]
+        self.sheet(wb, 'Everything else', ['Kind', 'Grade', 'File', 'Folder'], other, [26, 14, 70, 90])
+        self.put_book(wb, START_TOP, 'Index of all lessons and papers.xlsx', 'index', 'the lesson pages and calendars')
+        p = os.path.join(self.papers or '', '_start')
+        for fn in sorted(os.listdir(p)) if self.papers and os.path.isdir(p) else []:
+            self.add(os.path.join(p, fn), START_TOP, fn, 'start-here')
+
     # ---------- run
     def build(self):
         self.build_lessons()
         self.build_assessments()
         self.build_pathway()
         self.build_other()
+        self.build_fluency()
+        self.build_guides()
+        self.build_calendars()
+        self.build_index()
         # duplicate Drive paths
         seen = Counter((r['Drive folder path'], r['Drive file name']) for r in self.rows)
         for (fo, fn), n in seen.items():
@@ -615,7 +811,8 @@ class Export:
     def source_size(self, r):
         p = r['source path']
         if p.startswith('generated'):
-            return len(self.generated[r['Drive folder path'] + '/' + r['Drive file name']].encode('utf-8'))
+            x = self.generated[r['Drive folder path'] + '/' + r['Drive file name']]
+            return len(x if isinstance(x, bytes) else x.encode('utf-8'))
         return os.path.getsize(os.path.join(self.root, p))
 
     def folders(self):
@@ -643,8 +840,9 @@ class Export:
             os.makedirs(d, exist_ok=True)
             out = os.path.join(d, r['Drive file name'])
             if r['source path'].startswith('generated'):
-                with open(out, 'w', encoding='utf-8', newline='') as f:
-                    f.write(self.generated[r['Drive folder path'] + '/' + r['Drive file name']])
+                x = self.generated[r['Drive folder path'] + '/' + r['Drive file name']]
+                with open(out, 'wb') as f:
+                    f.write(x if isinstance(x, bytes) else x.encode('utf-8'))
             else:
                 shutil.copyfile(os.path.join(self.root, r['source path']), out)
             n += 1
@@ -661,8 +859,8 @@ class Export:
         s = self.summary()
         out.append('Files %d, %.1f MB, folders %d; lessons %d, mapped %d' % (
             s['files'], s['bytes'] / 1e6, s['folders'], s['lessons'], s['lessons_mapped']))
-        for k in ['no WRM footer', 'unmapped block', 'missing PDF', 'duplicate Drive name', 'duplicate lesson folder',
-                  'unsafe Drive name', 'off-grade', 'shared WRM step', 'unrecognized lesson PDF', 'unfiled assessment PDF', 'unfiled other PDF']:
+        for k in ['no WRM footer', 'unmapped block', 'calendar item with no place on Drive', 'missing PDF', 'duplicate Drive name', 'duplicate lesson folder',
+                  'unsafe Drive name', 'unit not in the calendars', 'off-grade', 'shared WRM step', 'unrecognized lesson PDF', 'unfiled assessment PDF', 'unfiled other PDF']:
             v = self.issues.get(k, [])
             out.append('%s: %d' % (k, len(v)))
             for x in v:
