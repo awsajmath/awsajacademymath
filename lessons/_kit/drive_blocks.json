@@ -21,6 +21,14 @@
   "g3-fractions-on-a-number-line": "G3.NF.1",
   "g3-understand-the-numerators-of-non-unit-fractions": "G3.NF.1"
  },
+ "copy_on_drive": {
+  "https://drive.google.com/file/d/1gop3eqWBaRCM0LfiI6Qs-yJJ0qr5yrzQ/view": "04 Assessments/Domain assessments/Grade (K). Math Assessments.pdf",
+  "https://drive.google.com/file/d/1DQQnFhnIJooN62Kls2y40ubi9qTAk2RU/view": "04 Assessments/Domain assessments/Grade 1 Math Assessments.pdf",
+  "https://drive.google.com/file/d/1yY2Qn1HCms-Myz1tjuCwwE05bJjhhXBp/view": "04 Assessments/Domain assessments/Grade 2 Math Assessments.pdf",
+  "https://drive.google.com/file/d/1VIKT15j_ekeBB8OjFBmXtK2_7mp-oy77/view": "04 Assessments/Domain assessments/Grade 3 Math Assessments.pdf",
+  "https://drive.google.com/file/d/19_8AFpbKnBy5vODbG4rFa4KONYsx7lBy/view": "04 Assessments/Domain assessments/Grade 4 Math Assessments.pdf",
+  "https://drive.google.com/file/d/1FobDs3nD_FlSXkIMP20-5Qk-0kk-f0yJ/view": "04 Assessments/Domain assessments/Grade 5 Math Assessments.pdf"
+ },
  "_about": "WRM block (from each lesson footer \"WRM Year N · Season Block K · Step S\") to the Drive block folder under Lessons/<Year folder>/. Every folder name was read from the school shared drive on 30 Dec 2026. Used by lessons/_kit/drive_export.py.",
  "drive_root": "Awsaj Elementary Curriclum Hub/Math Curriculum PK-5/White Rose Maths Primary",
  "grade_to_year": {

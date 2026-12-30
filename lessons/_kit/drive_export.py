@@ -742,7 +742,7 @@ class Export:
                     else:
                         what = {'s': '%s, Form %s' % (it.get('sn'), it.get('f')), 'x': it.get('dn', '')}.get(it['k'], unit)
                         std, h = '', it['h']
-                        place = where.get(h) or (h if h.startswith('https://drive.google.com/') else '')
+                        place = where.get(h) or self.blocks.get('copy_on_drive', {}).get(h, '')      # copied on the Drive itself, from Elementary Math Standards and Assessments
                         if not place:
                             self.issues['calendar item with no place on Drive'].append('%s %s %s' % (g, pace, h))
                     rows.append([int(it['w'][1:]), '%s to %s' % (a.strftime('%d %b'), b.strftime('%d %b %Y')) if a else '', KIND.get(it['k'], it['k']),

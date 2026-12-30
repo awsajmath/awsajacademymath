@@ -134,3 +134,4 @@ Everything now goes in a new folder, **Awsaj Math Curriculum 2026-27**, beside W
 - Lessons are filed by grade, unit and lesson. Units and their numbers come from the calendars (`home/sequence.json`), and lessons and assessments share the same unit folder names.
 - New: a calendar workbook for each grade (every row names its folder), an index of every lesson and paper, Number Fluency packets (`drive_fluency.js`, 375), teacher guides and a Start here page.
 - The site opens about 11,000 Drive files by their ids, including the handbooks, pacing guides and the 2 mapping sheets. Moving one keeps its link. Deleting one breaks it.
+- The calendars name 6 domain assessments (K to Grade 5) that are only on the Drive, in "Elementary Math Standards and Assessments > 2025-2026 Math Assessments (K-5)". After the load, copy them to `04 Assessments/Domain assessments/` with the same names (`copy_on_drive` in `drive_blocks.json`).
