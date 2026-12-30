@@ -251,7 +251,7 @@
   //   'howmuch' How much is shaded? lettered choices (one half, one fourth (quarter), two fourths, three fourths, one whole)
   //   'groups'  {name} and {name} share 8 dates. Are the groups equal? (two plates of dates)
   // "fourths" leads, quarter in brackets (Tim, 17 Dec).
-  var FR_WORD = { half: ['one half', 1, 2], quarter: ['one fourth (quarter)', 1, 4], threeq: ['three fourths (quarters)', 3, 4] };
+  var FR_WORD = { half: ['one half', 1, 2], quarter: ['one fourth (quarter)', 1, 4], threeq: ['three fourths (quarters)', 3, 4], third: ['one third', 1, 3] };
   var HOW = [['one half', 1, 2], ['one fourth (quarter)', 1, 4], ['two fourths', 2, 4], ['three fourths (quarters)', 3, 4], ['one whole', 1, 1]];
   function unequalW(r, n, lo, hi) {
     // n part sizes (sum 1) whose smallest / biggest ratio is between lo and hi: clearly different (lo .3, hi .55) or a little (.65, .8)
@@ -334,6 +334,7 @@
     tiers: function (P) {
       var ask = P.ask || 'equal';
       // every tier looks different on the card (the solver's score): the fraction asked, then a circle or not
+      if (ask === 'is' && P.fr === 'third') return [{ fr: 'third', shapes: ['bar'], lo: 0.3, hi: 0.55, simple: 1 }, { fr: 'third', shapes: ['pie'], lo: 0.35, hi: 0.6, simple: 1 }];
       if (ask === 'is') return [{ fr: 'half', shapes: ['bar', 'square'], lo: 0.3, hi: 0.55, simple: 1 }, { fr: 'half', shapes: ['pie'], lo: 0.35, hi: 0.6, simple: 1 },
         { fr: 'quarter', shapes: ['bar', 'grid2'], lo: 0.3, hi: 0.55, simple: 1 }, { fr: 'quarter', shapes: ['pie'], lo: 0.45, hi: 0.7 },
         { fr: 'threeq', shapes: ['grid2', 'bar'], lo: 0.45, hi: 0.7 }, { fr: 'threeq', shapes: ['pie'], lo: 0.62, hi: 0.8 }];
@@ -357,7 +358,7 @@
       if (ask === 'is') {
         var fw = FR_WORD[t.fr], den = fw[2], num = fw[1], why = eq ? '' : pick(r, ['unequal', 'unequal', 'count', 'shaded']);
         shape = pick(r, t.shapes); n = den; var kk = num;
-        if (why === 'count') { n = den === 2 ? 3 : pick(r, [3, 5, 6].filter(function (x) { return !(x === 6 && num === 3); })); kk = num; }
+        if (why === 'count') { n = den === 2 ? 3 : pick(r, (den === 3 ? [4, 5, 6] : [3, 5, 6]).filter(function (x) { return !(x === 6 && num === 3); })); kk = num; }
         if (why === 'shaded') { kk = num === 1 ? 2 : 2; if (den === 2) { n = 2; kk = 2; } }
         if (shape === 'grid2' && n !== 4) shape = 'bar';
         var sz, sh = []; for (var i = 0; i < kk; i++) sh.push(i);
@@ -2426,8 +2427,8 @@
   // circle all (2 shapes are right): 3 shapes, 4 shapes, 4 shapes with parts only a little unequal
   var SP5_ALL = [{ m: 3, lo: 0.3, hi: 0.5, shapes: ['bar', 'square'] }, { m: 4, lo: 0.3, hi: 0.55, shapes: ['bar', 'square', 'pie'] }, { m: 4, lo: 0.58, hi: 0.7, shapes: ['bar', 'square', 'pie', 'grid2'] }];
   SP5.concat(SP5_ALL).forEach(function (t) { t.simple = 1; });
-  var SP5_FR = { half: [1, 2], quarter: [1, 4], threeq: [3, 4] };
-  var SP5_WORDS = { equal: 'with equal parts', half: 'that shows one half', quarter: 'with 1 quarter shaded', threeq: 'that shows three quarters', unit: 'with 1 equal part shaded' };
+  var SP5_FR = { half: [1, 2], quarter: [1, 4], threeq: [3, 4], third: [1, 3] };
+  var SP5_WORDS = { equal: 'with equal parts', half: 'that shows one half', quarter: 'with 1 quarter shaded', third: 'with 1 third shaded', threeq: 'that shows three quarters', unit: 'with 1 equal part shaded' };
   function innerSvg5(s) { return s.replace(/^<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/<title>[\s\S]*?<\/title>/, ''); }
   function svgSize5(s) { var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(s) || /width="([\d.]+)" height="([\d.]+)"/.exec(s); return [+m[1], +m[2]]; }
   // the options side by side (2 or 3), or 2 by 2 (4); each one <g data-part="optI"> with its letter above it
@@ -2459,7 +2460,7 @@
       if (!right) {
         var how = uneq ? 'uneq' : pick(r, ask === 'equal' ? ['uneq'] : ask === 'nparts' ? ['uneq', 'count'] : ['uneq', 'count', 'shade']);
         if (how === 'uneq') eq = false;
-        else if (how === 'count') { n = ask === 'nparts' ? pick(r, [n - 1, n + 1].filter(function (x) { return x >= 2; })) : pick(r, [3, 5, 6].filter(function (x) { return x !== n; })); if (ask === 'half' || ask === 'quarter') k = 1; }
+        else if (how === 'count') { n = ask === 'nparts' ? pick(r, [n - 1, n + 1].filter(function (x) { return x >= 2; })) : pick(r, [3, 5, 6].filter(function (x) { return x !== n; })); if (ask === 'half' || ask === 'quarter' || ask === 'third') k = 1; }
         else { k = ask === 'unit' ? 2 : SP5_FR[ask][0] === 1 ? 2 : 1; if (k >= n) continue; }
         if (ask === 'unit' && how === 'count') continue;
       }

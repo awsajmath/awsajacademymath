@@ -92,7 +92,7 @@ function readShape(H, svg) {
   H.ok(eq || mn / mx <= 0.81, 'fractions_equal_shape: unequal parts look unequal');
   return { shape, n: parts.length, k: parts.filter((x) => x.fill === BLUE).length, eq, pie: shape === 'pie' ? 1 : 0, grid: shape === 'grid2' ? 1 : 0 };
 }
-const HOW_VAL = { 'one half': [1, 2], 'one fourth (quarter)': [1, 4], 'two fourths': [2, 4], 'three fourths (quarters)': [3, 4], 'one whole': [1, 1] };
+const HOW_VAL = { 'one third': [1, 3], 'one half': [1, 2], 'one fourth (quarter)': [1, 4], 'two fourths': [2, 4], 'three fourths (quarters)': [3, 4], 'one whole': [1, 1] };
 
 // a number line with missing labels (fractions_line_fill): every label by its tick, the letters A, B, C in the boxes
 function readFillLine(H, svg) {
@@ -125,7 +125,7 @@ const solve = {
       H.ok(hits.length === 1 && items.every((x) => HOW_VAL[x]), 'fractions_equal_shape: exactly one choice is the shaded amount');
       return { answer: ['ABCD'[hits[0][1]]], right: hits[0][1], score: [s.n === 4 ? 1 : 0, s.pie] };
     }
-    const q = /^(?:Is|Does this show) (one half|one fourth \(quarter\)|three fourths \(quarters\))(?: shaded)?\?/.exec(p.prompt);
+    const q = /^(?:Is|Does this show) (one half|one third|one fourth \(quarter\)|three fourths \(quarters\))(?: shaded)?\?/.exec(p.prompt);
     if (q) {
       const f = HOW_VAL[q[1]], ok = s.eq && s.k * f[1] === f[0] * s.n, i = pick1(ok ? 'Yes' : 'No');
       return { answer: [items[i]], right: i, score: [f[1] === 2 ? 0 : f[0] === 1 ? 1 : 2, s.pie] };
@@ -682,7 +682,7 @@ const G = ['G3', 'G4', 'G5'];
 const params = {
   fractions_div_unit: [{}, { form: 'check' }],  // round 9: Then check.
   fractions_line_fill: [{}, { kind: 'frac' }, { kind: 'frac', d: 10 }, { kind: 'frac', d: 5 }],
-  fractions_equal_shape: [{}, { yn: 'notequal' }, { yn: 'yesno' }, { ask: 'is' }, { ask: 'is', verb: 'does' }, { ask: 'howmuch' }, { ask: 'howmuch', nch: 3 },
+  fractions_equal_shape: [{}, { yn: 'notequal' }, { yn: 'yesno' }, { ask: 'is' }, { ask: 'is', verb: 'does' }, { ask: 'is', fr: 'third' }, { ask: 'howmuch' }, { ask: 'howmuch', nch: 3 },
     { ask: 'groups' }, { ask: 'groups', yn: 'yesno' }],
   fractions_order: [{ dir: 'up' }, { dir: 'down' }, { dir: 'up', word: 'order' }, { dir: 'down', word: 'order' }],
   fractions_dec_order: [{ dir: 'up' }, { dir: 'down' }],
@@ -776,7 +776,7 @@ function words(p, s, H) {
   if (t === 'fractions_equal_shape' && /Is |Does /.test(p.prompt)) {
     const r = [...p.picture.matchAll(/<rect x="[\d.]+" y="[\d.]+" width="([\d.]+)" height="([\d.]+)" fill="([^"]+)"/g)].map((m) => [m[1] * m[2], m[3] !== '#fff']);
     if (r.length > 1 && Math.max(...r.map((x) => x[0])) / Math.min(...r.map((x) => x[0])) > 1.05) {
-      const q = r.filter((x) => x[1]).reduce((u, x) => u + x[0], 0) / r.reduce((u, x) => u + x[0], 0), v = /half/.test(p.prompt) ? 0.5 : /three/.test(p.prompt) ? 0.75 : 0.25;
+      const q = r.filter((x) => x[1]).reduce((u, x) => u + x[0], 0) / r.reduce((u, x) => u + x[0], 0), v = /third/.test(p.prompt) ? 1 / 3 : /half/.test(p.prompt) ? 0.5 : /three/.test(p.prompt) ? 0.75 : 0.25;
       H.ok(Math.abs(q - v) > 0.045, t + ': unequal parts are clearly not ' + v + ': ' + q.toFixed(3));
     }
   }

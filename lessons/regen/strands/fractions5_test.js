@@ -149,6 +149,7 @@ function spAsk(words) {
   if (/1 equal part shaded/.test(words)) return { ask: 'unit' };
   if (/three quarters/.test(words)) return { ask: 'frac', f: [3, 4] };
   if (/quarter/.test(words)) return { ask: 'frac', f: [1, 4] };
+  if (/third/.test(words)) return { ask: 'frac', f: [1, 3] };
   if (/half/.test(words)) return { ask: 'frac', f: [1, 2] };
   return null;
 }
@@ -363,7 +364,7 @@ const params = {
     .concat([].concat(...Object.entries({ fracof: 5, unit: 3, whole: 3, cmpfrac: 6, cmpdec: 4, next: 4, round: 6, fracdec: 4, pvw: 4, mixsum: 5, finished: 4, decsum: 4, equiv: 3 })
       .map(([k, n]) => Array.from({ length: n }, (x, i) => ({ kind: k, tier: i, ask: k === 'finished' ? 'finished' : 'yesno', grades: ['G4'] })))))
     .concat([{ kind: 'finished', ask: 'finished' }, { kind: 'cmpdec', sym: 1, who: 'none' }, { kind: 'fracof', eq: 1, exp: 1 }, { kind: 'next', form: 'count', ask: 'yesno' }, { kind: 'cmpfrac', sym: 1, ask: 'yesno' }]),
-  fractions_shapepick: ['equal', 'nparts', 'half', 'quarter', 'threeq', 'unit'].map((a) => ({ ask: a, grades: ['K', 'G1', 'G3'] }))
+  fractions_shapepick: ['equal', 'nparts', 'half', 'quarter', 'third', 'threeq', 'unit'].map((a) => ({ ask: a, grades: ['K', 'G1', 'G3'] }))
     .concat(['equal', 'half', 'quarter', 'threeq', 'unit'].map((a) => ({ ask: a, all: 1, grades: ['G1'] })))
     .concat([{ ask: 'nparts', n: 3, noun: 'shape' }, { ask: 'half', words: 'with half shaded', all: 1 }, { ask: 'equal', all: 1, words: 'with equal parts', grades: ['K'] }]),
   fractions_shade: [{ form: 'color', grades: ['G1', 'G2'] }, { form: 'write', grades: ['G1', 'G3'] }, { form: 'split', grades: ['G1', 'G3'] }, { form: 'dec', grades: ['G4'] }, { form: 'same', grades: ['G3'] },
