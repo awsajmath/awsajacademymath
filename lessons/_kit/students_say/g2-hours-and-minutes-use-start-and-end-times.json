@@ -11,7 +11,7 @@
   "567fbebefa": "*Duration* is start to end. / I count on / to the o'clock. | 3:35 to 4:00 / is [25] minutes.",
   "702edc93ea": "I *count on* in 5s / from the start time. | 6 jumps of 5. / 2:10 to 2:40 / is [30] minutes.",
   "c16911fb58": "I stop at / the *o'clock*. | 3:35 to 4:00 is 25. / 4:00 to 4:12 is 12. / 25 + 12 = [37] minutes.",
-  "5f22732a24": "I jump the *minutes* first. | 25 minutes to 1:45. / 1 hour to 2:45. / [1] hour and [25] minutes.",
+  "5f22732a24": "I jump the *hour* first. | 1 hour to 2:20. / 25 more to 2:45. / [1] hour and [25] minutes.",
   "e820e4e8cf": "I *count on* / from the start time. | 5:25 to 5:50 / is [25] minutes.",
   "07c7a02421": "I stop at / the *o'clock*. | 3:50 to 4:00 is 10. / 4:00 to 4:20 is 20. / 10 + 20 = [30] minutes.",
   "81fd9c9692": "An hour has / *60 minutes*, not 100. | 9:45 to 10:00 is 15. / 15 more: [30] minutes. / It is [false].",
@@ -24,13 +24,13 @@
   "0b7df9143d": "I find / each *duration* first. | A is [40] minutes. / B is [35] minutes. / [A] is longer.",
   "af3b7f809f": "One o'clock to the next / is *1 hour*. | 7:00 to 8:00 / is [1 hour]. / I circle [c].",
   "1a527df656": "I stop at / the *o'clock*. | 11:45 to 12:00 is [15]. / 12:00 to 12:30 is [30]. / [15] + [30] = [45] minutes.",
-  "06eaae5733": "I jump the *minutes* first. | [45] minutes to 3:35. / [1] hour to 4:35. / [1] hour and [45] minutes.",
+  "06eaae5733": "I jump the *hour* first. | [1] hour to 3:50. / [45] more to 4:35. / [1] hour and [45] minutes.",
   "5bf31a14ce": "I stop at / the *o'clock*. | 10 + 10 = [20] minutes, / [not 60]. / I circle [No].",
   "3370cb695a": "I find / each *duration* first. | A is [1] hour [35] minutes. / B is [1] hour [45] minutes. / Movie [B] is longer.",
   "ffe27c6c0e": "I stop at / the *o'clock*. | 7:35 to 8:00 is [25]. / 8:00 to 8:21 is [21]. / [25] + [21] = [46] minutes.",
   "da107a0285": "I *count on* / from the start time. | 5:25 to 5:50 / is [25] minutes.",
   "51fdbcffbc": "I find *how long* / each one is. | A is [30] minutes. / B is [35] minutes. / [B] is longer.",
-  "4cc7242c05": "Jump 20 minutes. / Then jump 1 hour. | From [3]:[00] p.m. / to [4]:[20] p.m.",
+  "4cc7242c05": "Jump 1 hour. / Then jump 20 minutes. | From [3]:[00] p.m. / to [4]:[20] p.m.",
   "10177773a7": "From 2:10 / to 2:45 is 35 minutes. | From [2]:[10] to [2]:[45]"
  }
 }

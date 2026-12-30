@@ -51,15 +51,15 @@ D['g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds'] = [Q('9 
 
 D['g4-measurement-word-problems-distance-time-mass-money-and-capacity'] = [g4_3.D['g4-measurement-word-problems-distance-time-mass-money-and-capacity'][0],
     Q('8:20 and 1 hour 35 minutes is 9:55', '9:55 a.m.', [
-    W('8:55', 'Forgot the hour', 'Added only 35 minutes to 8:20. The trip is 1 hour **and** 35 minutes long.', '2 jumps: the minutes and the hour.', [
-        S('Say how long it is', BM([(35, '35 min', 'y'), (60, '1 hour', 'b')], top='the trip'), '“The time has **2** parts: 1 hour and 35 minutes.”'),
-        S('Jump the minutes, then 1 hour', tl(['8:20', '8:55', '9:55'], ['35 min', '1 hour'], [1, 1.6]), '“35 minutes after 8:20 is **8:55**. Then 1 hour more.”'),
+    W('8:55', 'Forgot the hour', 'Added only 35 minutes to 8:20. The trip is 1 hour **and** 35 minutes long.', '2 jumps: the hour and the minutes.', [
+        S('Say how long it is', BM([(60, '1 hour', 'b'), (35, '35 min', 'y')], top='the trip'), '“The time has **2** parts: 1 hour and 35 minutes.”'),
+        S('Jump 1 hour first', tl(['8:20', '9:20', '9:55'], ['1 hour', '35 min'], [1.6, 1]), '“1 hour after 8:20 is **9:20**. Then 35 minutes more.”'),
         S('Read the clock', CK((9, 55, '9:55')), '“20 + 35 = 55. The trip ends at **9:55 a.m.**”')],
         ('Start 3:10. It is 1 hour 25 minutes long. End?', '4:35', '3:35'), use=CLOCK),
-    W('9:20', 'Forgot the minutes', 'Jumped 1 hour to 9:20 and stopped. There are 35 more minutes.', 'Jump the minutes first, then the hour.', [
-        S('Jump 35 minutes', CK((8, 20, '8:20'), (8, 55, '8:55'), hi='m'), '“20 + 35 = **55**. It is 8:55. Is the trip over?” (No)'),
-        S('Jump 1 hour more', tl(['8:20', '8:55', '9:55'], ['35 min', '1 hour'], [1, 1.6]), '“1 hour after 8:55 is **9:55**.”'),
-        S('Read the clock', CK((9, 55, '9:55')), '“The trip ends at **9:55 a.m.**”')],
+    W('9:20', 'Forgot the minutes', 'Jumped 1 hour to 9:20 and stopped. There are 35 more minutes.', 'After the hour, jump the minutes too.', [
+        S('Jump 1 hour', CK((8, 20, '8:20'), (9, 20, '9:20'), hi='h'), '“1 hour after 8:20 is 9:20. Is the trip over?” (No)'),
+        S('Jump 35 minutes more', tl(['8:20', '9:20', '9:55'], ['1 hour', '35 min'], [1.6, 1]), '“35 minutes more: 20 + 35 = **55**.”'),
+        S('Read the clock', CK((9, 55, '9:55'), hi='m'), '“The trip ends at **9:55 a.m.**”')],
         ('Start 3:10. It is 1 hour 25 minutes long. End?', '4:35', '4:10'), use=CLOCK)], short='The end time')]
 
 BOXES = lambda n, w='7': [(1, w, 'b')] * n

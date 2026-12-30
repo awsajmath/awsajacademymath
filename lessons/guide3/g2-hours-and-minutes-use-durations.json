@@ -60,7 +60,7 @@
    "say": "Count on for the end time; count back for the start time.",
    "ask": "What is the end time on the number line?",
    "look_for": {
-    "right": "8:08: 6:45 + 15 is 7:00, + 8 is 7:08, + 1 hour is 8:08.",
+    "right": "8:08: 6:45 + 1 hour is 7:45, + 15 is 8:00, + 8 is 8:08.",
     "mistake": "Says 7:68: adds 45 + 23 without stopping at 8:00."
    }
   },
@@ -75,7 +75,7 @@
   },
   {
    "n": 9,
-   "say": "I count on 15 minutes to 7:00, then 8 more, then 1 hour.",
+   "say": "I count on 1 hour to 7:45, then 15 to 8:00, then 8 more.",
    "ask": "When does the movie end?",
    "look_for": {
     "right": "8:08 p.m.",
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "I count back 30 minutes, then 1 hour.",
+   "say": "I count back 1 hour, then 30 minutes.",
    "ask": "When does the show start?",
    "look_for": {
     "right": "7:15 p.m.",
