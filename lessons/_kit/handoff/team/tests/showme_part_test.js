@@ -60,7 +60,7 @@ const { keyed, report } = require('./still_there.js'), GONE = []; let cases = 0;
         if (s.left) no(r, `step ${i + 1}: ${s.left} still moving after stop`);
         if (i < n - 1 && s.blue) no(r, `step ${i + 1}: the answer shows early`);
         if (i < n - 1 && s.ansCard && k !== 'factfamily' && !/ /.test(String(ans))) no(r, `step ${i + 1}: blue answer in the words early (${s.ansCard})`);
-        if (i && !s.moved) no(r, `step ${i + 1} does not move`);
+        if (i && !s.moved && !(i === n - 1 && /^\s*From (smallest|greatest) to/.test(s.say))) no(r, `step ${i + 1} does not move`);      // (the closing line of an order only says it)
       });
       if (!/Class echo/.test(S[n - 1].say) || !/Why\?/.test(S[n - 1].say)) no(r, 'no Why or Class echo');
       if (res.eqa.replace(/,/g, '') !== String(ans).replace(/,/g, '')) if (await keyed(p, [res.eqa])) GONE.push(r.slice(0, 3).join(' ')); else no(r, `the answer is "${res.eqa}", not "${ans}"`);
