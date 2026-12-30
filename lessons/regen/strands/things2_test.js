@@ -1,0 +1,33 @@
+// Checker for things2.js: sizes, cups and groups are read from the picture.   node lessons/regen/strands/things2_test.js [runs]
+'use strict';
+const parts = (p, n) => p.split('<g data-part="' + n + '"').slice(1).map((s) => s.slice(0, s.indexOf('</g><') > 0 && n !== 'grp' ? s.indexOf('</g>') : undefined));
+const rects = (s) => [...s.matchAll(/<rect x="([\d.-]+)" y="([\d.-]+)" width="([\d.]+)" height="([\d.]+)"/g)].map((m) => m.slice(1).map(Number));
+const wid = (s) => { const r = rects(s)[0]; if (r) return r[2]; const l = /<line x1="([\d.]+)"[^>]*x2="([\d.]+)"/.exec(s); return +l[2] - +l[1]; }, L = 'ABCD';
+const right = (p, i) => ({ answer: [/, /.test(p.choices.items[i]) ? L[i] : p.choices.items[i]], right: i });
+const solve = {
+  ms_abc(p, H) {
+    const w = 'ms_abc', g = parts(p.picture, 'glass'), u = parts(p.picture, 'unit'), l = parts(p.picture, 'len'), v = g.length ? g.map((s) => Math.round(rects(s)[0][3] / 13)) : u.length ? u.map((s) => rects(s).length) : l.map(wid), q = p.prompt, mx = Math.max(...v), mn = Math.min(...v), s = v.slice().sort((a, b) => a - b);
+    const dv = [...p.picture.matchAll(/data-v="(\d+)"/g)].map((m) => +m[1]), un = dv.length ? dv : v, us = un.slice().sort((a, b) => a - b), gap = Math.min(...us.slice(1).map((x, i) => x - us[i])); dv.forEach((d, i) => H.ok(Math.abs(d / dv[0] - v[i] / v[0]) < 0.01, w + ': honest lengths')); const sc = /sign/.test(q) && v[0] === v[1] ? [-2] : [-gap]; const cm = [...p.picture.matchAll(/>(\d+) cm</g)].map((m) => +m[1]); if (cm.length) cm.forEach((c, i) => H.ok(Math.abs(c / cm[0] - v[i] / v[0]) < 0.01, w + ': the bars fit their numbers'));
+    if (/^Order/.test(q)) { const down = /longest|tallest|most/.test(q), o = v.map((x, i) => i).sort((a, b) => (down ? v[b] - v[a] : v[a] - v[b])).map((i) => L[i]).join(', '), i = p.choices.items.indexOf(o); H.ok(gap > 0 && i >= 0, w + ': the order is there'); return Object.assign(right(p, i), { score: sc }); }
+    if (/sign/.test(q)) return Object.assign(right(p, v[0] < v[1] ? 0 : v[0] > v[1] ? 1 : 2), { score: sc });
+    H.ok(gap > 0, w + ': different sizes'); if (/___/.test(q)) { const i = p.choices.items.findIndex((x) => /longer|taller|more/.test(x) === v[0] > v[1]); return Object.assign(right(p, i), { score: sc }); }
+    return Object.assign(right(p, v.indexOf(/shorte|less|least/.test(q) ? mn : mx)), { score: sc });
+  },
+  ms_full(p) { const F = { empty: [0, 0], 'nearly empty': [0.02, 0.25], 'half full': [0.45, 0.55], 'nearly full': [0.75, 0.97], full: [1, 1] }, v = parts(p.picture, 'glass').map((s) => rects(s)[0][3] / 130), fit = (x, k) => x >= F[k][0] - 1e-6 && x <= F[k][1] + 1e-6, m = /glass that is (.+)\./.exec(p.prompt), i = m ? v.findIndex((x) => fit(x, m[1])) : p.choices.items.findIndex((k) => fit(v[0], k)); return Object.assign(right(p, i), { score: [p.choices.items.length] }); },
+  ms_cups(p) { const v = parts(p.picture, 'cups').map((s) => (s.match(/data-cup/g) || []).length), t = Math.max(...v), sc = [t]; if (p.choices) { const less = /small/.test(p.prompt); return Object.assign(right(p, v.indexOf(less ? Math.min(...v) : t)), { score: sc }); } return v.length === 2 ? { answer: [String(v[0]), String(v[1]), v[0] < v[1] ? '<' : v[0] > v[1] ? '>' : '='], score: sc } : { answer: [String(v[0])], score: sc }; },
+  ms_groups(p, H) { const v = parts(p.picture, 'grp').map((s) => (s.match(/data-one/g) || []).length); H.ok(v.length === 2, 'ms_groups: 2 groups'); if (p.choices) return Object.assign(right(p, v.indexOf(/more/.test(p.prompt) ? Math.max(...v) : Math.min(...v))), { score: [v[0] + v[1]] }); return { answer: [v[0], v[1], v[0] + v[1]].map(String), score: [v[0] + v[1]] }; },
+  ms_bal(p, H) {
+    const w = 'ms_bal', pic = p.picture ? parts(p.picture, 'cubes').map((s) => rects(s).length) : [...p.prompt.matchAll(/balances (\d+)/g)].map((m) => +m[1]), hi = pic.indexOf(Math.max(...pic));
+    if (/How much/.test(p.prompt)) { const nm = [...p.picture.matchAll(/font-size="18"[^>]*>([a-z]+)</g)].map((m) => m[1]); H.ok(p.prompt.includes(nm[hi] + '?'), w + ': asks about the heavier one'); const m = /^(\d+) − (\d+)/.exec(p.frame); if (m) H.ok(+m[1] === pic[hi] && +m[2] === pic[1 - hi], w + ': the numbers fit'); return { answer: [String(pic[hi] - pic[1 - hi])], score: [Math.max(...pic)] }; }
+    if (/^Order/.test(p.prompt)) { const o = [0, 1, 2].sort((a, b) => pic[a] - pic[b]).map((i) => L[i]).join(', '); return Object.assign(right(p, p.choices.items.indexOf(o)), { score: [Math.max(...pic)] }); }
+    return Object.assign(right(p, /lighter/.test(p.prompt) ? 1 - hi : hi), { score: [Math.max(...pic)] });
+  },
+  ms_both(p, H) { const labs = [...p.picture.matchAll(/<text x="([\d.-]+)"[^>]*data-scale="1"[^>]*>(\d+)</g)].map((m) => [+m[1], +m[2]]), a = labs[0], z = labs[labs.length - 1], X = [...p.picture.matchAll(/data-x0="([\d.]+)" data-x1="([\d.]+)"/g)].map((m) => [(+m[1] - a[0]) / (z[0] - a[0]) * z[1], (+m[2] - a[0]) / (z[0] - a[0]) * z[1]]); X.forEach((q) => H.ok(Math.abs(q[0]) < 0.01 && Math.abs(q[1] - Math.round(q[1])) < 0.02, 'ms_both: starts at 0, ends on a cm')); const v = X.map((q) => Math.round(q[1])); if (p.choices) return Object.assign(right(p, v[0] > v[1] ? 0 : 1), { score: [z[1]] }); return { answer: [String(v[0]), String(v[1]), v[0] < v[1] ? '<' : '>'], score: [z[1]] }; },
+  ms_string(p, H) { const v = parts(p.picture, 'len').map(wid), s = +/<line x1="96" y1="74" x2="([\d.]+)"/.exec(p.picture)[1] - 96; if (/as long as/.test(p.prompt)) H.ok(v[0] === s, 'ms_string: the string is as long as the first one'); return Object.assign(right(p, v[0] > v[1] === /longer/.test(p.prompt) ? 0 : 1), { score: [-Math.abs(v[0] - v[1])] }); }
+};
+const params = {
+  ms_abc: [].concat(...['bar', 'line', 'tower', 'water'].map((pic) => [{ pic }, { pic, down: 1 }, { pic, ask: 'most', n3: 1 }, { pic, ask: 'least' }, { pic, ask: 'word' }])).concat([{ pic: 'water', ask: 'sign' }, { pic: 'bar', lab: 1 }, { pic: 'bar', lab: 1, ask: 'word' }]), ms_full: [{}, { nohalf: 1 }, { ask: 'which' }, { ask: 'which', nohalf: 1 }],
+  ms_cups: [{}, { cap: 1 }, { ask: 'more' }, { ask: 'less' }, { ask: 'sign' }], ms_groups: [{}, { ask: 'more' }, { ask: 'fewer' }], ms_bal: [{ fr: 1 }, {}, { ask: 'heavier' }, { ask: 'lighter' }, { ask: 'lighter', words: 1 }, { ask: 'order' }], ms_both: [{}, { ask: 'longer' }], ms_string: [{}, { ask: 'shorter' }, { same: 1 }, { same: 1, ask: 'shorter' }]
+};
+module.exports = { strand: 'things2', strandId: 'measurement', solve, params, storyNoName: true };
+if (require.main === module) process.exit(require('child_process').spawnSync('node', [require('path').join(__dirname, '..', 'strands_test.js'), process.argv[2] || '60', 'things2'], { stdio: 'inherit' }).status);
