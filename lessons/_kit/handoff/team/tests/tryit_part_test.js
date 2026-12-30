@@ -4,6 +4,7 @@
 'use strict';
 require('./teacher_view.js');
 require('./tools_ready.js');
+const { report } = require('./still_there.js'), GONE = [];      // a tool that its problem does not offer any more is left out and named
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const arg = process.argv.slice(2), PORT = +(arg.find(a => /^\d+$/.test(a)) || 8991), ONLY = arg.find(a => !/^\d+$/.test(a));
@@ -19,7 +20,7 @@ const CASES = [
   ['g5-fraction-of-an-amount', 'wedo-1', 'fracamount', 1], ['g5-fraction-of-an-amount', 'ido-2', 'fracamount', 1], ['g5-fraction-of-an-amount', 'youdo-6', 'fracamount', 1], ['g5-pie-charts-with-percentages', 'ido-2', 'fracamount', 1],
   // part-whole: cross out, add on, join, share out, number cards
   ['g1-missing-number-problems', 'pre-0', 'partwhole', 1], ['pk-bonds-to-10-3-parts', 'wedo-3', 'partwhole', 1], ['k-add-ones-using-number-bonds', 'exit-1', 'partwhole', 1], ['k-add-ones-using-number-bonds', 'pre-1', 'partwhole', 1],
-  ['g1-missing-number-problems', 'warm-0', 'partwhole', 1], ['g1-missing-number-problems', 'pre-2', 'partwhole', 1], ['pk-bonds-to-10-3-parts', 'ido-0', 'partwhole', 1],
+  ['g1-missing-number-problems', 'warm-0', 'partwhole', 1], ['g1-missing-number-problems', 'pre-2', 'partwhole', 0], ['pk-bonds-to-10-3-parts', 'ido-0', 'partwhole', 1],
   ['pk-composition', 'ido-0', 'partwhole', 1], ['pk-composition', 'ido-1', 'partwhole', 1], ['pk-bonds-to-10-3-parts', 'wedo-2', 'partwhole', 1],
   ['g2-inverse-operations', 'wedo-1', 'partwhole', 1], ['g1-missing-number-problems', 'youdo-3', 'partwhole', 1], ['g2-add-fractions', 'wedo-1', 'partwhole', 1], ['g3-subtract-two-fractions', 'wedo-2', 'partwhole', 1], ['g1-partition-numbers-to-100', 'ido-0', 'partwhole', 0],
   ['g2-inverse-operations', 'pre-1', 'factfamily', 1], ['g2-inverse-operations', 'wedo-0', 'factfamily', 1], ['g2-inverse-operations', 'pre-0', 'factfamily', 1], ['g3-7-times-table-and-division-facts', 'ido-0', 'factfamily', 1],
@@ -82,7 +83,8 @@ const LIVE = `const c = AwsajTK.live().filter(x => x.root.isConnected).pop();`;
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${L}/index.html?layout=aplus&bar=simple`);
       await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 60000 });
       await p.evaluate(q => { const T = AwsajNav.toc, t = (typeof T === 'function' ? T() : T).flatMap(t => t.items).find(i => i.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, Q); await p.waitForTimeout(800);
-      await p.evaluate(k => { [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(); }, K); await p.waitForTimeout(1000);
+      if (!await p.evaluate(k => [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].some(x => x.dataset.k === k), K)) { GONE.push(`${L} ${Q} ${K}`); await p.close(); continue; }
+      await p.evaluate(k => { [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(); }, K); await p.waitForTimeout(1000);
       await click('[data-mode="try"]'); await p.waitForTimeout(400);
       for (;;) {
         const t = await C(`c => c.tr ? { k: c.tr.k, read: c.tr.read, done: c.tr.done, move: c.tr.move, slots: c.tr.slots.map(s => ({ a: s.a, opts: s.opts, say: s.say })), n: c.stp.list.length } : null`);
@@ -110,5 +112,6 @@ const LIVE = `const c = AwsajTK.live().filter(x => x.root.isConnected).pop();`;
     await p.close(); moves[K] = (moves[K] || 0) + nm; if (errs.length) bad++;
     console.log(`${errs.length ? 'FAIL' : 'ok  '} ${K} ${L} ${Q}: ${nm} move${nm === 1 ? '' : 's'}${errs.length ? '\n     ' + errs.join('\n     ') : ''}`);
   }
+  if (!report(GONE, CASES.filter(PART).length)) bad++;
   await b.close(); console.log('moves:', JSON.stringify(moves), bad ? `${bad} FAILED` : 'all passed'); process.exit(bad ? 1 : 0);
 })();

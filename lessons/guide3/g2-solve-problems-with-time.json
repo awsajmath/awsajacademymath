@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "75 minutes is 1 hour and 15 minutes.",
-   "ask": "What time is 1 hour after 1:30?",
+   "ask": "What time is 1 hour and 15 minutes after 1:30?",
    "look_for": {
     "right": "From 1:30 to 2:45 · from 3:15 to 4:30. These are the only 2 ways.",
     "mistake": "Uses 1:30 and 3:15. That is 105 minutes."

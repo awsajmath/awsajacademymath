@@ -355,9 +355,9 @@
   "goal": "We find: 2 ways that work.",
   "steps": [
    "75 minutes is 1 hour and 15 minutes.",
-   "1 hour after 1:30 is 2:30.",
-   "15 minutes after 2:30 is 2:45.",
-   "So 1:30 to 2:45 is 75 minutes. There are other ways too."
+   "15 minutes after 1:30 is 1:45.",
+   "1 hour after 1:45 is 2:45.",
+   "So one way is 1:30 to 2:45. The other way is 3:15 to 4:30."
   ],
   "why": "1 hour is 60 minutes.",
   "say": [
