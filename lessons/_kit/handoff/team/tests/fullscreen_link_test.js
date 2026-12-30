@@ -220,12 +220,14 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     ok(!errs.length && !f.n.errs.length, `tool page: no page errors (${errs.concat(f.n.errs).slice(0, 2).join(' | ')})`);
     await f.c.close(); await ctx.close();
   }
+  // the site frame, not the PD slides (pd/session/deck/index.html), which are on this site too
+  const SITEF = /^(?!.*\/pd\/).*index\.html/;
   // PD mode: the link is the toolbar's icon; the new tab shows the same view with the site frame on the same page and view
   {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
     await p.route(/docs\.google\.com/, r => r.fulfill({ status: 200, contentType: 'text/html', body: '<p>deck</p>' }));
     await p.goto(`${B}/pd-mode.html?show=site`); await p.waitForTimeout(500);
-    const fr = p.frame({ url: /index\.html/ }) || p.frames()[1];
+    const fr = p.frames().find(x => SITEF.test(x.url())) || p.frames()[1];
     await fr.waitForSelector('#maTop', { timeout: 30000 }); await fr.click('#maTop [data-grade="G4"]'); await fr.waitForTimeout(800);
     const bt = await p.evaluate(() => { const e = document.querySelector('[data-fulllink]'); const r = e && e.getBoundingClientRect(); return e && { w: r.width, h: r.height, t: e.title, corner: !!document.getElementById('awFullLink') }; });
     ok(bt && bt.w >= 44 && bt.h >= 44 && bt.t === TIP && !bt.corner, `PD mode: the toolbar's icon is the link, no corner icon over the frames (${JSON.stringify(bt)})`);
@@ -234,7 +236,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     const u = await clickLink(p, '[data-fulllink]');
     const f = await fresh(u, n => n.route(/docs\.google\.com/, r => r.fulfill({ status: 200, contentType: 'text/html', body: '<p>deck</p>' })));
     await f.n.waitForTimeout(500);
-    const ff = f.n.frames().find(x => /index\.html/.test(x.url()));
+    const ff = f.n.frames().find(x => SITEF.test(x.url()));
     if (ff) await ff.waitForSelector('#maTop', { timeout: 30000 }).catch(() => null);
     await f.n.waitForTimeout(800);
     const s = await f.n.evaluate(() => ({ site: !document.getElementById('fSite').hidden, pressed: document.getElementById('bSite').getAttribute('aria-pressed') }));
