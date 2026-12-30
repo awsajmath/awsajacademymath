@@ -277,7 +277,7 @@
    "1 foot is 12 inches.",
    "2 feet is 24 inches. That is too short.",
    "3 × 12 = 36, and 36 is between 30 and 80.",
-   "So 3 feet = 36 inches works. Now find another way."
+   "So 3 feet = 36 inches works. There are other ways too."
   ],
   "why": "Each foot is 12 inches.",
   "say": [
@@ -363,7 +363,7 @@
    "4 × 3 = 12, so 4 yards is 12 feet.",
    "Pick the first piece: 5 feet.",
    "12 − 5 = 7.",
-   "So the pieces are 5 feet and 7 feet. Now find another way."
+   "So the pieces are 5 feet and 7 feet. There are other ways too."
   ],
   "why": "Each yard is 3 feet.",
   "say": [

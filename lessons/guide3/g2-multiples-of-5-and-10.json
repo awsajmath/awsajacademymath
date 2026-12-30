@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Let's check your You Do answers.",
-   "ask": "Where does 60 go in the sort?",
+   "ask": "Which multiples of 5 are also multiples of 10?",
    "look_for": {
     "right": "1: 20, 25, 35, 40 · 2: 30, 50, 60, 80 · 3: 0 · 5 or 0 · 4: 15, 40, 65, 90 · 40 and 90 · 5: 469 should be 470 · 6: 5s, not 10s: 65 5s and 10s: 80 neither: 72. Check the ones digit: 5, then 0, then any other digit.",
-    "mistake": "Putting 60 in 5s, not 10s."
+    "mistake": "4: Says 15 and 65 are multiples of 10: forgets they end in 5."
    }
   },
   {

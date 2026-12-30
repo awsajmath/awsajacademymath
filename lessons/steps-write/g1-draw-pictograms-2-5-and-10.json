@@ -229,6 +229,7 @@
   "keep": [-1, 0, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "t": "10"}], ["t", "4 circles", "k"]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "t": "10"}], ["t", "1 circle = 10 votes", "k"], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "youdo-7": {
+   "boxes": ["8, 20 or 40"],
   "asks": {"n": 4, "2": "1 circle = 10 votes. How many votes are 4 circles?"},
   "goal": "We find: all the answers that work.",
   "steps": [
@@ -478,7 +479,7 @@
    "Pick the key: 1 circle = 5 votes.",
    "Count in 5s: 5, 10, 15, 20.",
    "That is 4 circles.",
-   "So 4 circles show 20 votes. Now find another way."
+   "So 4 circles show 20 votes. There are other ways too."
   ],
   "why": "A bigger key needs fewer circles.",
   "say": [

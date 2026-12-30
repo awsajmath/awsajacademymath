@@ -329,7 +329,7 @@
    "Break apart 25 gems into 20 and 5.",
    "20 gems are 20 hundreds: 2,000 points.",
    "5 gems are 5 hundreds: 500 points.",
-   "So Sara has 2,000 points and Ali has 500 points. Now find another way."
+   "So Sara has 2,000 points and Ali has 500 points. There are other ways too."
   ],
   "why": "2,500 ÷ 100 = 25.",
   "say": [
@@ -444,7 +444,7 @@
    "3,000 is 30 hundreds. 3,000 ÷ 100 = 30.",
    "The other side must be 30 too.",
    "300 ÷ 10 = 30.",
-   "So 3,000 ÷ 100 = 300 ÷ 10. Now find another way."
+   "So 3,000 ÷ 100 = 300 ÷ 10. There are other ways too."
   ],
   "why": "÷ 100 is the same as ÷ 10 two times.",
   "say": [

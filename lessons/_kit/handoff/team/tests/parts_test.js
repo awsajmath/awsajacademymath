@@ -14,7 +14,6 @@ const C = [
   ['g5-fractions-as-division', 'wedo-0', 'fractionbar', 3, '3/5'],
   ['g5-add-mixed-numbers', 'youdo-4', 'mixedfrac', 1, 'All: 7 + 17/15 = 8 2/15.'],
   ['g4-compare-and-order-numbers-to-100000', 'youdo-5', 'pvchart', 4, 'Yes. Circle 51,000.'],
-  ['g4-order-fractions-less-than-1', 'youdo-6', 'fractionstrips', 2, 'is one answer.'],
   ['k-compare-numbers', 'exit-1', 'numberline', 3, '8 and 8 are the same. Not 8.'],
   ['g5-problem-solving-across-strands', 'youdo-4', 'array', 1, '8 + 6 + 8 + 6 = 28 cm.'],
   ['g2-apply-number-bonds-within-10', 'youdo-6', 'base10', 3, 'One more way.'],

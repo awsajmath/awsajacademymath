@@ -177,7 +177,7 @@
    "say": "100 dh = QR 1, so divide by 100.",
    "ask": "How many dirhams do your 2 coins make?",
    "look_for": {
-    "right": "50 + 25 = 75 dh 75 ÷ 100 = QR 0.75 · 25 + 10 = 35 dh 35 ÷ 100 = QR 0.35 · 10 + 5 = 15 dh 15 ÷ 100 = QR 0.15. Also QR 0.55, QR 0.60 and QR 0.30.",
+    "right": "50 + 25 = 75 dh, 75 ÷ 100 = QR 0.75 · 25 + 10 = 35 dh, 35 ÷ 100 = QR 0.35 · 10 + 5 = 15 dh, 15 ÷ 100 = QR 0.15. Also QR 0.55, QR 0.60 and QR 0.30.",
     "mistake": "Moves the digits only 1 place: QR 7.5."
    }
   }

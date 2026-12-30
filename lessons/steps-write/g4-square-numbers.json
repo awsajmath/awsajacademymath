@@ -250,7 +250,7 @@
    "Pick 4²: 4 × 4 = 16.",
    "Pick 6²: 6 × 6 = 36.",
    "16 + 36 = 52.",
-   "So 4² + 6² = 52, and 52 is between 50 and 100. Now find another way."
+   "So 4² + 6² = 52, and 52 is between 50 and 100. There are other ways too."
   ],
   "why": "A square number is a number times itself.",
   "say": [
@@ -467,7 +467,7 @@
    "9 and 64."
   ],
   "answer": "3² = 9 and 8² = 64.",
-  "pic": {"first": true, "make": [["Make 3 rows of 3 tiles. It is a square. Count the tiles.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}], ["Make 8 rows of 8 tiles. It is a square too.", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}], ["Count by 8s, one row at a time. How many tiles?", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]], "see": [["Draw a square with 3 rows of 3. 3² means 3 × 3.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}]], ["Draw a square with 8 rows of 8. 8² means 8 × 8.", [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = ?"]}]], ["So count the squares in each one. Write the 2 numbers.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]]], "write": [{"k": "eq", "rows": ["3² = 3 × 3"]}, [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}], {"k": "eq", "rows": ["8² = 8 × 8"]}, [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = ?"]}]]}
+  "pic": {"first": true, "make": [["Make 3 rows of 3 tiles. It is a square. Count the tiles.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}], ["Make 8 rows of 8 tiles. It is a square too.", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}], ["Count by 8s, one row at a time. How many tiles?", {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]], "see": [["Draw a square with 3 rows of 3. 3² means 3 × 3.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}]], ["Draw a square with 8 rows of 8. 8² means 8 × 8.", [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = ?"]}]], ["So count the squares in each one. Write the 2 numbers.", [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}]]], "write": [{"k": "eq", "rows": ["3² = 3 × 3"]}, [{"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}, {"k": "eq", "rows": ["3 × 3 = ?"]}], {"k": "eq", "rows": ["8² = 8 × 8"]}, [{"k": "arr", "r": 8, "c": 8, "as": "sq", "side": "8", "top": "8"}, {"k": "eq", "rows": ["8 × 8 = 64"]}]]}
  },
  "youdo-9": {
   "goal": "We find: all the square numbers in the list.",

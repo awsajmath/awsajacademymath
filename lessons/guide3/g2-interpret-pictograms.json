@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "How many more is the gap between 2 bars.",
+   "say": "How many more is the gap between 2 rows.",
    "ask": "How many more were sold on Wednesday than Tuesday?",
    "look_for": {
     "right": "40 − 20 = 20 more",
@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your You Do answers.",
-   "ask": "How many cars are there in total?",
+   "ask": "How many more white cars than red cars?",
    "look_for": {
     "right": "1: red 10 cars; blue 7 cars (6 and 1) · 2: 12 − 10 = 2 more · 3: 1 circle = 2 cars. Red has 8 cars · 1 circle = 5 cars. Red has 20 cars · 1 circle = 10 cars. Red has 40 cars. Check: 4 groups of the key make the total.",
-    "mistake": "Adding the squares: 16."
+    "mistake": "2: Writes 22: adds 12 + 10, not subtracts."
    }
   },
   {

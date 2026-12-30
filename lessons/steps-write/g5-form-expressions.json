@@ -267,6 +267,7 @@
   }
  },
  "ido-1": {
+   "boxes": ["2x", "4x + 5"],
   "goal": "We find: double x, and 2x + 5 + x + x in its simplest form.",
   "steps": [
    "Double means 2 times. Double x is 2 cubes: 2x.",
@@ -496,7 +497,7 @@
    "The answer has 6 b cubes.",
    "Pick 2 b cubes first.",
    "6 − 2 = 4, so 4 more b cubes.",
-   "So 2b + 3 + 4b = 6b + 3. Now find another way."
+   "So 2b + 3 + 4b = 6b + 3. There are other ways too."
   ],
   "why": "We can add b cubes to b cubes.",
   "say": [
@@ -548,7 +549,7 @@
    "The 2 long sides are 3a + 3a = 6a.",
    "8a take away 6a leaves 2a.",
    "The 2 short sides share 2a.",
-   "So the width is a. Now find another way."
+   "So the width is a. There are other ways too."
   ],
   "why": "Sides across from each other are equal.",
   "say": [

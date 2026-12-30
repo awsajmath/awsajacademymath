@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "The scale goes up in 2s, so I check between the lines.",
-   "ask": "How many children chose music?",
+   "ask": "How many children chose science?",
    "look_for": {
     "right": "3 children",
     "mistake": "Says 2 or 4: reads the nearest gridline."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "In this problem we draw a bar graph.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Bars to 6, 11 (between 10 and 12), 3 (between 2 and 4) and 9 (between 8 and 10).",
     "mistake": "Bars for odd numbers on the wrong line."
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Let's check your answers.",
-   "ask": "How did you find the total in the table?",
+   "ask": "How many more children chose dates than pears?",
    "look_for": {
     "right": "1: 8 · 2: 15 · 3: c) 10 cars · 4: 7 · 5: 9 · 6: 2 · 7: Bars to 6, 11, 3 and 9 · 8: Cats and Dogs: 17 children · Cats and Birds: 15 children · Dogs and Birds: 20 children. Dogs and Fish make exactly 14, so they do not work.",
-    "mistake": "Writes 1 for dates and pears: counts the extra symbol as 1."
+    "mistake": "6: Writes 1: counts the extra symbol, not the 2 children it shows."
    }
   },
   {

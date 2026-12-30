@@ -466,7 +466,8 @@
    "79 and 1 more.",
    "8 tens is 80."
   ],
-  "answer": "80 comes after 79."
+  "answer": "80 comes after 79.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 7, 9, {"lab": "79"}]]}, {"k": "gk", "p": [["b10", 0, 7, 9, {"a": [0, 0, 1], "lab": "79 and 1 more"}]]}, {"k": "gk", "p": [["b10", 0, 7, 0, {"a": [0, 1, 0], "lab": "7 tens and 1 more ten"}]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80"}]]}]
  },
  "warm-0": {
   "goal": "We find: how many more make 10.",
@@ -592,7 +593,7 @@
    "Right of 50 means more than 50.",
    "50 has 5 tens.",
    "Try 6 tens: 64.",
-   "So 64 is to the right of 50. Now find another way."
+   "So 64 is to the right of 50. There are other ways too."
   ],
   "why": "Greater numbers are to the right.",
   "say": [

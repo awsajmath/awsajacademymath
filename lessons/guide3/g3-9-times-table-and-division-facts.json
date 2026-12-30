@@ -111,7 +111,7 @@
   },
   {
    "n": 13,
-   "say": "9 is 3 times 3, so treble the 3s fact.",
+   "say": "9 is 3 times 3, so triple the 3s fact.",
    "ask": "What is 12 + 12 + 12?",
    "look_for": {
     "right": "36",
@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "9 is 3 times 3, so treble the 3s fact.",
+   "say": "9 is 3 times 3, so triple the 3s fact.",
    "ask": "What is 18 + 18 + 18?",
    "look_for": {
     "right": "54",

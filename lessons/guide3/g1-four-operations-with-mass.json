@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 8 − 3?",
+   "ask": "What is 45 + 32?",
    "look_for": {
     "right": "1: 30 g · 2: 77 kg · 3: 50 g + 10 g = 60 g · 40 g + 20 g = 60 g · 30 g + 20 g + 10 g = 60 g. There are 3 ways. A different order is the same way.",
-    "mistake": "Writes 11 kg, using 3 kg for the oranges."
+    "mistake": "2: Writes 13 kg, taking away."
    }
   },
   {

@@ -222,7 +222,7 @@
    "say": "To divide by 10, put 0 in the ones.",
    "ask": "Which card goes in the ones?",
    "look_for": {
-    "right": "690 ÷ 10 = 69 69 ÷ 3 = 23 · 930 ÷ 10 = 93 93 ÷ 3 = 31. Also 360, 390, 630 and 960. The ones digit is 0.",
+    "right": "690 ÷ 10 = 69, 69 ÷ 3 = 23 · 930 ÷ 10 = 93, 93 ÷ 3 = 31. Also 360, 390, 630 and 960. The ones digit is 0.",
     "mistake": "Uses 369. It has 9 ones, so ÷ 10 is not a whole number."
    }
   }

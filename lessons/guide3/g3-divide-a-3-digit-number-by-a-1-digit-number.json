@@ -204,7 +204,7 @@
    "say": "The answer is the same both times: 114.",
    "ask": "Can 4 divide 50 equally?",
    "look_for": {
-    "right": "400 + 40 + 16 = 456 456 ÷ 4 = 114 · 200 + 200 + 56 = 456 456 ÷ 4 = 114. Check: 4 divides each part with nothing left over.",
+    "right": "400 + 40 + 16 = 456, 456 ÷ 4 = 114 · 200 + 200 + 56 = 456, 456 ÷ 4 = 114. Check: 4 divides each part with nothing left over.",
     "mistake": "Uses 400, 50 and 6. 4 does not divide 50 or 6 equally."
    }
   }

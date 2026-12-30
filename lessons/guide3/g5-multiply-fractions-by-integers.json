@@ -111,10 +111,10 @@
   },
   {
    "n": 13,
-   "say": "The dog eats 3 1/2 cans each week.",
-   "ask": "How many cans in 4 weeks?",
+   "say": "The horse eats 3 1/2 bags each week.",
+   "ask": "How many bags in 4 weeks?",
    "look_for": {
-    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 cans",
+    "right": "3 × 4 = 12; 1/2 × 4 = 2; 12 + 2 = 14 bags",
     "mistake": "Writing 12 1/2 by not multiplying the half."
    }
   },

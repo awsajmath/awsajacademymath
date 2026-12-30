@@ -196,7 +196,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 2. Magic color on a slide: the bar, a box, a word, a number, a picture part */
   {
     const T = 'Magic color (slide)';
-    const p = await open(b, LES + '#slide=11');
+    const p = await open(b, 'lessons/g1-find-three-quarters/index.html#slide=8');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:magicT'); localStorage.setItem('awsajPlayer:magicColor', '#E53935'); });
     await p.evaluate(sbPress, 'mgcolor'); await wait(400); await fly(p);
     const bar = await p.evaluate(() => { const pop = document.querySelector('#apPen .ap-fly'), h = pop.querySelector('.hint'), s = pop.querySelector('[data-sl=mt]');
@@ -216,12 +216,12 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     ok(m.bg === 0, `${T}: the same colour again clears it`);
     await tap(p, pt);
     // a word: the whole word
-    pt = await wordAt(p, S, 'remaining'); await tap(p, pt);
+    pt = await wordAt(p, S, 'three'); await tap(p, pt);
     m = await marks(p, S);
-    ok(m.tx.includes('word:remaining'), `${T}: a word is highlighted whole (${m.tx})`);
+    ok(m.tx.some(t => /^word:three\b/.test(t)), `${T}: a word is highlighted whole (${m.tx})`);
     // a number
     await fly(p); await p.click('#apPen [data-mgc="#1E88E5"]'); await wait(150);
-    pt = await wordAt(p, S + ' .frame, ' + S, '5'); await tap(p, pt);
+    pt = await wordAt(p, S + ' .frame, ' + S, '8'); await tap(p, pt);
     m = await marks(p, S);
     ok(m.tx.some(t => /^num:\d+$/.test(t)), `${T}: a number's digits are coloured (${m.tx})`);
     // a picture part at half transparency
@@ -241,7 +241,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
     m = await marks(p, S);
     ok(!m.bg && !m.tx.length && !m.fill.length, `${T}: Clear wipes every Magic color mark (${JSON.stringify(m)})`);
-    ok(await p.evaluate(s => !/mg-tx/.test(document.querySelector(s).innerHTML) && document.querySelector(s).textContent.includes('fifths remaining'), S), `${T}: the words are back as they were`);
+    ok(await p.evaluate(s => !/mg-tx/.test(document.querySelector(s).innerHTML) && document.querySelector(s).textContent.includes('Find three fourths of 8'), S), `${T}: the words are back as they were`);
     ok(!p.errs.length, `${T}: no page errors ${p.errs.join(' | ')}`);
     await p.context().close();
   }
@@ -446,7 +446,8 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
           const bt = document.querySelector('#sbar [data-sb=answer]'); return { key, off: !bt || bt.disabled || bt.hidden }; }, i);
         if (!s.key) continue; pk++; if (s.off) { poff++; continue; }
         await p.click('#sbar [data-sb=answer]'); await wait(300);
-        const n2 = await p.evaluate(i => { const d = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe').contentDocument; return d.querySelectorAll('[data-mg-on], .mg-circ, [data-mg=note]').length; }, i);
+        const look = () => p.evaluate(i => { const d = document.querySelectorAll('#sheet .spage')[i].querySelector('iframe.hframe').contentDocument; return d.querySelectorAll('[data-mg-on], .mg-circ, [data-mg=note], .mg-note, [data-mg-rev]').length; }, i);
+        let n2 = await look(); for (let n = 0; n < 12 && !n2; n++) { await wait(250); n2 = await look(); }      // a long homework page takes a moment
         if (n2 > 0) pw++;
         await p.click('#sbar [data-sb=answer]'); await wait(200);
       }

@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we convert riyals to dirhams.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "600 dh",
     "mistake": "Writes 60."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we complete a table.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "230 dh; QR 9 and 5 dh",
     "mistake": "Writes QR 9 and 50 dh."

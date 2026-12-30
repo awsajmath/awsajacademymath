@@ -501,7 +501,7 @@
    "The lines are 2, 4, 6, 8 and 10.",
    "Halfway between 2 and 4 is 3.",
    "Halfway between 4 and 6 is 5.",
-   "So the water could be 3 L or 5 L. 9 L also works. Now find another way."
+   "So the water could be 3 L or 5 L. 9 L also works. There are other ways too."
   ],
   "why": "Each line is 2 L, so halfway is 1 L more than a line.",
   "say": [

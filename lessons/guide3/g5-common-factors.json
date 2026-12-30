@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the greatest common factor of 24 and 36?",
+   "ask": "Which factors do 20 and 50 share?",
    "look_for": {
     "right": "1: 1 and 3 · 2: 8 only: 4, 8. Both: 1, 2. 10 only: 5, 10. · 3: Common: 1, 2, 5, 10. · 4: 12 and 18 · 24 and 30 · 12 and 36. Use any 2 of 12, 18, 24, 30 and 36.",
-    "mistake": "Says 6 for 4: stops at a common factor, not the greatest one, 12."
+    "mistake": "3: Lists the factors of 20 only."
    }
   },
   {

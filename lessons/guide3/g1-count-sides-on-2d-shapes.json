@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "Which shape has the fewest sides?",
+   "ask": "How many sides does a pentagon have?",
    "look_for": {
     "right": "1: A pentagon has 5 sides. A triangle has 3 sides. · 2: A square has 4 sides. · 3: No. It has 4 sides. A triangle has 3 sides. · 4: 3 sides and 5 sides. 4 and 6, or 5 and 7, also work. Use straight sides.",
-    "mistake": "Orders the shapes from most sides first."
+    "mistake": "1: Writes 4 for the pentagon, missing one side."
    }
   },
   {

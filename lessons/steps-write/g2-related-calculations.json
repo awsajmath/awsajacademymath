@@ -274,16 +274,16 @@
    "Pick a fact: 8 ÷ 2 = 4.",
    "Change 8 to 8 tens: 80.",
    "8 tens ÷ 2 = 4 tens.",
-   "So 80 ÷ 2 = 40. Now find another way."
+   "So 80 ÷ 2 = 40. There are other ways too."
   ],
   "why": "If the whole is tens, each part is tens.",
   "say": [
    "Start with a small division fact.",
    "8 ÷ 2",
-   "= 4 80 ÷ 2 = 40"
+   "= 4", "80 ÷ 2 = 40"
   ],
   "answer": "8 ÷ 2 = 4 80 ÷ 2 = 40 · 15 ÷ 3 = 5 150 ÷ 3 = 50. Check: the first and last numbers are 10 times bigger.",
-  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 ÷ 2 = 4 ? ÷ 2 = ?"]}]], "write": [{"k": "eq", "rows": ["8 ÷ 2 = 4 ? ÷ 2 = ?"]}, {"k": "eq", "rows": ["8 ÷ 2 = 4 80 ÷ 2 = ?"]}, {"k": "eq", "rows": ["8 ÷ 2 = 4 80 ÷ 2 = ?"]}, {"k": "eq", "rows": ["8 ÷ 2 = 4 80 ÷ 2 = 40", "15 ÷ 3 = 5 150 ÷ 3 = 50"]}]}
+  "pic": {"first": true, "see": [["Look at the question. What can we choose?", {"k": "eq", "rows": ["8 ÷ 2 = 4", "? ÷ 2 = ?"]}]], "write": [{"k": "eq", "rows": ["8 ÷ 2 = 4", "? ÷ 2 = ?"]}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "80 ÷ 2 = ?"]}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "80 ÷ 2 = ?"]}, {"k": "eq", "rows": ["8 ÷ 2 = 4", "80 ÷ 2 = 40", "15 ÷ 3 = 5", "150 ÷ 3 = 50"]}]}
  },
  "ido-1": {
   "goal": "We find: 3 × 2 tens and 3 × 20.",
@@ -420,7 +420,7 @@
    "120 is 12 tens.",
    "I know 3 × 4 = 12.",
    "3 × 4 tens = 12 tens.",
-   "So 3 × 40 = 120. Now find another way."
+   "So 3 × 40 = 120. There are other ways too."
   ],
   "why": "A fact with ones helps with tens.",
   "say": [

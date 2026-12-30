@@ -1,0 +1,6707 @@
+{
+ "data_groups": [
+  {
+   "q": "Circle all the {things}.",
+   "ask": "all",
+   "grades": [
+    "PK"
+   ],
+   "gs": 1
+  },
+  {
+   "q": "Circle the one that is not {a}.",
+   "ask": "not",
+   "grades": [
+    "K"
+   ],
+   "gs": 2
+  },
+  {
+   "q": "Count each group. Find the total.",
+   "ask": "count",
+   "grades": [
+    "K"
+   ],
+   "gs": 2
+  },
+  {
+   "q": "Count each group. Circle the group with fewer.",
+   "ask": "fewer",
+   "grades": [
+    "K"
+   ],
+   "gs": 2
+  },
+  {
+   "q": "Circle the one in the wrong group.",
+   "ask": "wrong",
+   "grades": [
+    "K"
+   ],
+   "gs": 2
+  },
+  {
+   "q": "Count each group. Find the total.",
+   "ask": "count",
+   "grades": [
+    "K"
+   ],
+   "gs": 3
+  },
+  {
+   "q": "Count each group. Circle the group with more.",
+   "ask": "more",
+   "grades": [
+    "K"
+   ],
+   "gs": 2
+  }
+ ],
+ "data_draw": [
+  {
+   "q": "Draw tally marks for {n}.",
+   "to": "tally",
+   "src": "words",
+   "M": 12,
+   "S": {
+    "k": "tally",
+    "rows": [
+     ""
+    ],
+    "f": "m"
+   },
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the shapes. Complete the tally chart.",
+   "to": "tally",
+   "src": "count",
+   "S": {
+    "k": "tally",
+    "hd": "Shape",
+    "rows": [
+     "square",
+     "triangle",
+     "circle"
+    ]
+   },
+   "M": 7,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Draw tally marks for {n}.",
+   "to": "tally",
+   "src": "words",
+   "M": 6,
+   "S": {
+    "k": "tally",
+    "rows": [
+     ""
+    ],
+    "f": "m"
+   },
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Draw tally marks for {n}.",
+   "to": "tally",
+   "src": "words",
+   "M": 7,
+   "S": {
+    "k": "tally",
+    "rows": [
+     ""
+    ],
+    "f": "m"
+   },
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Draw tally marks for {n}.",
+   "to": "tally",
+   "src": "words",
+   "M": 13,
+   "S": {
+    "k": "tally",
+    "rows": [
+     ""
+    ],
+    "f": "m"
+   },
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the shapes. Complete the tally chart.",
+   "to": "tally",
+   "src": "count",
+   "S": {
+    "k": "tally",
+    "hd": "Shape",
+    "rows": [
+     "square",
+     "circle"
+    ]
+   },
+   "M": 7,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "k",
+    "o": "v",
+    "w": 274,
+    "h": 321,
+    "fs": 22,
+    "tw": "400",
+    "cfs": 20,
+    "cw": "700",
+    "step": 1,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "cell": 1,
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "rice",
+     "soup"
+    ],
+    "hd": [
+     "Food",
+     "Children"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 9,
+   "q": "Shade the block diagram. Use the table.",
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "k",
+    "o": "v",
+    "w": 384,
+    "h": 321,
+    "fs": 22,
+    "tw": "400",
+    "cfs": 20,
+    "cw": "700",
+    "step": 1,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "cell": 1,
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "football",
+     "tennis",
+     "running"
+    ],
+    "hd": [
+     "Sport",
+     "Children"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 8,
+   "q": "Shade the block diagram. Use the table.",
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "k",
+    "o": "v",
+    "w": 164,
+    "h": 258,
+    "fs": 24,
+    "tw": "400",
+    "cfs": 24,
+    "cw": "700",
+    "step": 1,
+    "top": 6,
+    "cols": [
+     ""
+    ],
+    "cell": 1,
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "red"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "q": "Shade {n} blocks for {a}.",
+   "src": "words",
+   "only": 1,
+   "M": 4,
+   "given": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "k",
+    "o": "v",
+    "w": 384,
+    "h": 321,
+    "fs": 22,
+    "tw": "400",
+    "cfs": 20,
+    "cw": "700",
+    "step": 1,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "cell": 1,
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "scissors",
+     "eraser",
+     "pen"
+    ],
+    "hd": [
+     "Item",
+     "Tally"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "tally",
+   "M": 9,
+   "q": "Shade the block diagram. Use the tally chart.",
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "k",
+    "o": "v",
+    "w": 274,
+    "h": 321,
+    "fs": 22,
+    "tw": "400",
+    "cfs": 20,
+    "cw": "700",
+    "step": 1,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "cell": 1,
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "apple",
+     "banana"
+    ],
+    "hd": [
+     "Food",
+     "Children"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 8,
+   "q": "Shade the block diagram. Use the table.",
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. Use the numbers.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "sock",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "spotted",
+     "striped",
+     "plain"
+    ],
+    "hd": [
+     "Sock",
+     "Number"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 6,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the animals. Complete the pictogram.",
+   "to": "pict",
+   "src": "count",
+   "S": {
+    "kk": 1,
+    "unit": "animal",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "cat",
+     "dog",
+     "bird"
+    ],
+    "hd": [
+     "Animal",
+     "Number of animals"
+    ],
+    "h3": ""
+   },
+   "M": 6,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. Use the tally chart.",
+   "to": "pict",
+   "src": "tally",
+   "S": {
+    "kk": 1,
+    "unit": "child",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "apple",
+     "banana",
+     "pear"
+    ],
+    "hd": [
+     "Fruit",
+     "Tally"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 7,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "vote",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "blue",
+     "yellow",
+     "green"
+    ],
+    "hd": [
+     "Color",
+     "Votes"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 7,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "{n} children chose {a}. Draw the circles.",
+   "to": "pict",
+   "src": "words",
+   "S": {
+    "kk": 1,
+    "unit": "child",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "red"
+    ],
+    "hd": [
+     "Color",
+     "Number of children"
+    ],
+    "h3": ""
+   },
+   "M": 4,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. Use the numbers.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "child",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "cat",
+     "dog"
+    ],
+    "hd": [
+     "Pet",
+     "Number"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 5,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the shapes. Complete the pictogram.",
+   "to": "pict",
+   "src": "count",
+   "S": {
+    "kk": 1,
+    "unit": "shape",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "square",
+     "triangle"
+    ],
+    "hd": [
+     "Shape",
+     "Number of shapes"
+    ],
+    "h3": ""
+   },
+   "M": 6,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. Use the tally chart.",
+   "to": "pict",
+   "src": "tally",
+   "S": {
+    "kk": 1,
+    "unit": "item",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "pencil",
+     "eraser",
+     "ruler"
+    ],
+    "hd": [
+     "Item",
+     "Tally"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 7,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. Use the numbers.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "vote",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "blue",
+     "red"
+    ],
+    "hd": [
+     "Color",
+     "Votes"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 5,
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "piece",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "apple",
+     "orange",
+     "banana",
+     "pear"
+    ],
+    "hd": [
+     "Fruit",
+     "Number"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 8,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 2,
+    "unit": "children",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "0 pets",
+     "1 pet",
+     "2 pets",
+     "3 pets"
+    ],
+    "hd": [
+     "Pets",
+     "Children"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 14,
+   "h": 1,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Draw a picture graph. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "vote",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "blue",
+     "yellow",
+     "green",
+     "red"
+    ],
+    "hd": [
+     "Color",
+     "Votes"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 7,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Draw {n} cars. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 2,
+    "unit": "cars",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "cars"
+    ],
+    "hd": [
+     "Item",
+     "Number"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 12,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Complete the pictogram. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 10,
+    "unit": "minutes",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "hd": [
+     "Day",
+     "Minutes"
+    ],
+    "h3": "Pictogram"
+   },
+   "M": 80,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Draw a picture graph. 1 square = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "vote",
+    "sym": "square",
+    "col": "#5fb5ee",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "apple",
+     "banana",
+     "grapes",
+     "melon"
+    ],
+    "hd": [
+     "Fruit",
+     "Votes"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 8,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Complete the picture graph. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 2,
+    "unit": "pets",
+    "sym": "circle",
+    "col": "#f2c300",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "cats",
+     "birds",
+     "fish"
+    ],
+    "hd": [
+     "Pet",
+     "Number"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 10,
+   "h": 1,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Draw a picture graph. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "child",
+    "sym": "circle",
+    "col": "#5fb5ee",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "hd": [
+     "Choice",
+     "Children"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 4,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Draw a picture graph. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "child",
+    "sym": "circle",
+    "col": "#5fb5ee",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Swim",
+     "Run",
+     "Jump"
+    ],
+    "hd": [
+     "Choice",
+     "Children"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 6,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Show {n} with tally marks.",
+   "to": "tally",
+   "src": "words",
+   "M": 8,
+   "S": {
+    "k": "tally",
+    "rows": [
+     ""
+    ],
+    "f": "m"
+   },
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Draw a picture graph. 1 circle = {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 1,
+    "unit": "child",
+    "sym": "circle",
+    "col": "#5fb5ee",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Bus",
+     "Car",
+     "Walk"
+    ],
+    "hd": [
+     "Choice",
+     "Children"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 6,
+   "h": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Show {n} with tally marks.",
+   "to": "tally",
+   "src": "words",
+   "M": 13,
+   "S": {
+    "k": "tally",
+    "rows": [
+     ""
+    ],
+    "f": "m"
+   },
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 534,
+    "h": 294,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 1,
+    "top": 8,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#e8574f",
+     "#5aa9e6",
+     "#e8574f"
+    ],
+    "k": "bar",
+    "rows": [
+     "Red",
+     "Blue",
+     "Green"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "q": "Draw the bar for {a}. {n} children chose {alow}.",
+   "src": "words",
+   "only": 1,
+   "M": 3,
+   "given": 1,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 422,
+    "h": 304,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 1,
+    "top": 6,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "Apple",
+     "Pear",
+     "Plum"
+    ],
+    "hd": [
+     "Choice",
+     "Children"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 5,
+   "q": "Draw the bars. Use the table.",
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 394,
+    "h": 294,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 2,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#5fb5ee"
+    ],
+    "k": "bar",
+    "rows": [
+     "Bus",
+     "Car"
+    ]
+   },
+   "to": "bar",
+   "h": 1,
+   "q": "The scale goes up in {k}s. Draw a bar for {a}: {n}.",
+   "src": "words",
+   "only": 1,
+   "M": 7,
+   "given": 1,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 422,
+    "h": 304,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 1,
+    "top": 6,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "Sun",
+     "Rain",
+     "Wind"
+    ],
+    "hd": [
+     "Weather",
+     "Days"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 5,
+   "q": "Draw the bars. Use the table.",
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 534,
+    "h": 294,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 1,
+    "top": 6,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#5fb5ee"
+    ],
+    "k": "bar",
+    "rows": [
+     "Cat",
+     "Rabbit",
+     "Fish"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "q": "Draw the bar for {a}. {n} children chose {alow}.",
+   "src": "words",
+   "only": 1,
+   "M": 4,
+   "given": 1,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 534,
+    "h": 294,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 1,
+    "top": 8,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#e8574f",
+     "#e8574f",
+     "#8fd18b"
+    ],
+    "k": "bar",
+    "rows": [
+     "Red",
+     "Blue",
+     "Green"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "q": "Draw the bar for {a}. {n} children chose {alow}.",
+   "src": "words",
+   "only": 1,
+   "M": 2,
+   "given": 1,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 528,
+    "h": 304,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 1,
+    "top": 8,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "Red",
+     "Blue",
+     "Yellow",
+     "Green"
+    ],
+    "hd": [
+     "Color",
+     "Children"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 6,
+   "q": "Draw the bars. Use the table.",
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 394,
+    "h": 294,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 2,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#5fb5ee"
+    ],
+    "k": "bar",
+    "rows": [
+     "Swim",
+     "Run"
+    ]
+   },
+   "to": "bar",
+   "h": 1,
+   "q": "The scale goes up in {k}s. Draw a bar for {a}: {n}.",
+   "src": "words",
+   "only": 1,
+   "M": 5,
+   "given": 1,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 422,
+    "h": 304,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 1,
+    "top": 8,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "Cat",
+     "Fish",
+     "Bird"
+    ],
+    "hd": [
+     "Pet",
+     "Children"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 7,
+   "q": "Draw the bars. Use the table.",
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 614,
+    "h": 302,
+    "fs": 34,
+    "tw": "400",
+    "cfs": 34,
+    "cw": "700",
+    "step": 2,
+    "top": 16,
+    "cols": [
+     ""
+    ],
+    "ylab": "Votes",
+    "yfs": 32,
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "Blue",
+     "Yellow",
+     "Green",
+     "Red"
+    ]
+   },
+   "to": "bar",
+   "h": 1,
+   "q": "Draw the bars: {list}.",
+   "src": "words",
+   "M": 13,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 614,
+    "h": 302,
+    "fs": 34,
+    "tw": "400",
+    "cfs": 34,
+    "cw": "700",
+    "step": 2,
+    "top": 12,
+    "cols": [
+     ""
+    ],
+    "ylab": "Children",
+    "yfs": 32,
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "Cats",
+     "Dogs",
+     "Fish",
+     "Birds"
+    ]
+   },
+   "to": "bar",
+   "h": 1,
+   "q": "Draw the bars: {list}.",
+   "src": "words",
+   "M": 11,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "q": "Draw the picture graph. 1 circle stands for {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 2,
+    "unit": "books",
+    "sym": "circle",
+    "col": "#f6a04d",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Sara",
+     "Omar",
+     "Mariam"
+    ],
+    "hd": [
+     "Name",
+     "Books read"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 10,
+   "h": 0,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 528,
+    "h": 298,
+    "fs": 30,
+    "tw": "400",
+    "cfs": 30,
+    "cw": "700",
+    "step": 5,
+    "top": 30,
+    "cols": [
+     ""
+    ],
+    "ylab": "Children",
+    "yfs": 28,
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#5fb5ee"
+    ],
+    "k": "bar",
+    "rows": [
+     "apple",
+     "banana",
+     "dates"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "q": "Draw the bar for {a}: {n} children. The scale counts in {k}s.",
+   "src": "words",
+   "only": 1,
+   "M": 20,
+   "given": 1,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 544,
+    "h": 274,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 5,
+    "top": 30,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#5fb5ee",
+     "#5fb5ee"
+    ],
+    "k": "bar",
+    "rows": [
+     "apple",
+     "banana",
+     "dates",
+     "orange"
+    ],
+    "hd": [
+     "Fruit",
+     "Children"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 25,
+   "q": "Draw the bars for {a} and {b}. The scale counts in {k}s.",
+   "only": 2,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "q": "Draw the picture graph. 1 circle stands for {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 5,
+    "unit": "children",
+    "sym": "circle",
+    "col": "#8fd18a",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Football",
+     "Swimming",
+     "Running"
+    ],
+    "hd": [
+     "Sport",
+     "Children"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 20,
+   "h": 0,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 468,
+    "h": 274,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 10,
+    "top": 60,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "red",
+     "blue",
+     "white"
+    ],
+    "hd": [
+     "Car",
+     "Number"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 50,
+   "q": "Draw the bars. The scale counts in {k}s.",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "q": "Draw the picture graph. 1 circle stands for {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 2,
+    "unit": "stickers",
+    "sym": "circle",
+    "col": "#c59be6",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Ali",
+     "Noor"
+    ],
+    "hd": [
+     "Name",
+     "Stickers"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 6,
+   "h": 0,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 528,
+    "h": 298,
+    "fs": 30,
+    "tw": "400",
+    "cfs": 30,
+    "cw": "700",
+    "step": 2,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "ylab": "Votes",
+    "yfs": 28,
+    "cs": [
+     "#5fb5ee",
+     "#5fb5ee",
+     "#8fd18a"
+    ],
+    "k": "bar",
+    "rows": [
+     "blue",
+     "red",
+     "green"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "q": "Draw the bar for {a}: {n} votes. The scale counts in {k}s.",
+   "src": "words",
+   "only": 1,
+   "M": 8,
+   "given": 1,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "q": "Draw the picture graph. 1 circle stands for {k} {unit}.",
+   "to": "pict",
+   "src": "table",
+   "S": {
+    "kk": 10,
+    "unit": "riyals",
+    "sym": "circle",
+    "col": "#f6a04d",
+    "fs": 26,
+    "s": 36,
+    "k": "pict",
+    "rows": [
+     "Class A",
+     "Class B",
+     "Class C"
+    ],
+    "hd": [
+     "Class",
+     "Money (QR)"
+    ],
+    "h3": "Picture graph"
+   },
+   "M": 50,
+   "h": 0,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 418,
+    "h": 274,
+    "fs": 26,
+    "tw": "400",
+    "cfs": 26,
+    "cw": "700",
+    "step": 5,
+    "top": 40,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#2f6fd1"
+    ],
+    "k": "bar",
+    "rows": [
+     "Monday",
+     "Tuesday"
+    ],
+    "hd": [
+     "Day",
+     "Cups sold"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "src": "table",
+   "M": 35,
+   "q": "Draw the bars for {both}. The scale counts in {k}s.",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 468,
+    "h": 266,
+    "fs": 28,
+    "tw": "400",
+    "cfs": 28,
+    "cw": "700",
+    "step": 10,
+    "top": 40,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#5fb5ee",
+     "#5fb5ee",
+     "#8fd18a"
+    ],
+    "k": "bar",
+    "rows": [
+     "Blue",
+     "Red",
+     "Green"
+    ]
+   },
+   "to": "bar",
+   "h": 0,
+   "q": "Draw the bar for {a}: {n}. The scale counts in {k}s.",
+   "src": "words",
+   "only": 1,
+   "M": 30,
+   "given": 1,
+   "grades": [
+    "G3"
+   ]
+  }
+ ],
+ "data_fill": [
+  {
+   "q": "Count the tally marks. Write the totals.",
+   "kind": "tally",
+   "S": {
+    "k": "tally",
+    "hd": "Fruit",
+    "rows": [
+     "apple",
+     "banana",
+     "pear"
+    ],
+    "th": "Total"
+   },
+   "M": 11,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the animals. Complete the table.",
+   "kind": "count",
+   "S": {
+    "k": "count",
+    "hd": "Animal",
+    "rows": [
+     "cow",
+     "sheep",
+     "bird"
+    ],
+    "th": "Total"
+   },
+   "M": 7,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the shapes. Complete the table.",
+   "kind": "count",
+   "S": {
+    "k": "count",
+    "hd": "Shape",
+    "rows": [
+     "square",
+     "triangle",
+     "circle"
+    ],
+    "th": "Total"
+   },
+   "M": 7,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the pictures. Complete the table.",
+   "kind": "count",
+   "S": {
+    "k": "count",
+    "hd": "Shape",
+    "rows": [
+     "star",
+     "circle"
+    ],
+    "th": "Total"
+   },
+   "M": 7,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the tally marks. Write the totals.",
+   "kind": "tally",
+   "S": {
+    "k": "tally",
+    "hd": "Color",
+    "rows": [
+     "red",
+     "blue",
+     "green"
+    ],
+    "th": "Total"
+   },
+   "M": 11,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "q": "Count the tally marks. Write the totals.",
+   "kind": "tally",
+   "S": {
+    "k": "tally",
+    "hd": "Choice",
+    "rows": [
+     "Cat",
+     "Dog",
+     "Fish",
+     "Bird"
+    ],
+    "th": "Total"
+   },
+   "M": 7,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "q": "Count the tally marks. Write the totals.",
+   "kind": "tally",
+   "S": {
+    "k": "tally",
+    "hd": "Choice",
+    "rows": [
+     "Apple",
+     "Pear"
+    ],
+    "th": "Total"
+   },
+   "M": 9,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Car",
+     "Bus"
+    ],
+    "cols": [
+     "Class A",
+     "Class B"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 5,
+   "q": "Find the missing numbers.",
+   "bl": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Football",
+     "Tennis"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 1,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 12,
+   "q": "Find the totals.",
+   "bl": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Apple",
+     "Banana"
+    ],
+    "cols": [
+     "Class 1",
+     "Class 2"
+    ],
+    "tr": 0,
+    "tc": 1,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 8,
+   "q": "Find the total for {a}.",
+   "bl": [
+    [
+     0,
+     2
+    ]
+   ],
+   "nm": [
+    0
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Walk",
+     "Bus"
+    ],
+    "cols": [
+     "Class A",
+     "Class B"
+    ],
+    "tr": 0,
+    "tc": 1,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 6,
+   "q": "Complete the table.",
+   "bl": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Bike"
+    ],
+    "cols": [
+     "Class 1",
+     "Class 2"
+    ],
+    "tr": 0,
+    "tc": 1,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 4,
+   "q": "Find the missing number.",
+   "bl": [
+    [
+     0,
+     0
+    ]
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Swim",
+     "Run"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 1,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 6,
+   "q": "Find the total for {a}.",
+   "bl": [
+    [
+     0,
+     2
+    ]
+   ],
+   "nm": [
+    0
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Football",
+     "Art"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 14,
+   "q": "Find the missing number a.",
+   "bl": [
+    [
+     0,
+     1
+    ]
+   ],
+   "let": {
+    "0,1": "a"
+   },
+   "ask": [
+    "a"
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Football",
+     "Art"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 14,
+   "q": "Find the missing total b.",
+   "bl": [
+    [
+     2,
+     0
+    ]
+   ],
+   "let": {
+    "2,0": "b"
+   },
+   "ask": [
+    "b"
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Class 4A",
+     "Class 4B"
+    ],
+    "cols": [
+     "Rice",
+     "Pasta"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 15,
+   "q": "Find a and b.",
+   "bl": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "let": {
+    "1,0": "a",
+    "2,0": "b"
+   },
+   "ask": [
+    "a",
+    "b"
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "cols": [
+     "Bus",
+     "Walk"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 16,
+   "q": "Complete the table.",
+   "bl": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "cols": [
+     "Can swim",
+     "Cannot swim"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 24,
+   "q": "Find the missing number a.",
+   "bl": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "let": {
+    "0,1": "a",
+    "1,0": "b"
+   },
+   "ask": [
+    "a"
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "cols": [
+     "Can swim",
+     "Cannot swim"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 24,
+   "q": "Find the missing number b.",
+   "bl": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "let": {
+    "0,1": "a",
+    "1,0": "b"
+   },
+   "ask": [
+    "b"
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Class 4A",
+     "Class 4B"
+    ],
+    "cols": [
+     "Cat",
+     "Dog"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 16,
+   "q": "Find a and b.",
+   "bl": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "let": {
+    "1,0": "a",
+    "2,0": "b"
+   },
+   "ask": [
+    "a",
+    "b"
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "cols": [
+     "Water",
+     "Juice"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 19,
+   "q": "Find a and b.",
+   "bl": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "let": {
+    "0,1": "a",
+    "1,2": "b"
+   },
+   "ask": [
+    "a",
+    "b"
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "cols": [
+     "Running",
+     "Swimming"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 13,
+   "q": "Find a and b.",
+   "bl": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "let": {
+    "1,1": "a",
+    "2,1": "b"
+   },
+   "ask": [
+    "a",
+    "b"
+   ],
+   "grades": [
+    "G4"
+   ]
+  }
+ ],
+ "data_read": [
+  {
+   "S": {
+    "k": "table",
+    "hd": "Shape",
+    "rows": [
+     "square",
+     "triangle",
+     "circle"
+    ],
+    "cols": [
+     "Total"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 24
+   },
+   "M": 8,
+   "h": 0,
+   "q": "Find how many shapes there are in all.",
+   "asks": [
+    {
+     "o": "total",
+     "u": ""
+    }
+   ],
+   "nn": 0,
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Sport",
+    "rows": [
+     "football",
+     "tennis",
+     "running"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 16,
+   "h": 0,
+   "q": "Find how many children chose {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "children"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Sport",
+    "rows": [
+     "football",
+     "tennis",
+     "running"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 16,
+   "h": 0,
+   "q": "Find how many more chose {a} than {b}.",
+   "asks": [
+    {
+     "o": "more",
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Fruit",
+    "rows": [
+     "apple",
+     "banana",
+     "orange",
+     "grapes"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 9,
+   "h": 0,
+   "q": "Find how many children chose {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Fruit",
+    "rows": [
+     "apple",
+     "banana",
+     "orange",
+     "grapes"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 9,
+   "h": 0,
+   "q": "Find how many more chose {a} than {b}.",
+   "asks": [
+    {
+     "o": "more",
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 464,
+    "h": 160,
+    "fs": 26,
+    "head": [
+     "Drink",
+     "Tally"
+    ],
+    "k": "tally",
+    "rows": [
+     "water",
+     "juice"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 13,
+   "h": 0,
+   "q": "How many more chose {a} than {b}?",
+   "asks": [
+    {
+     "o": "more",
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 517,
+    "h": 389,
+    "sym": "square",
+    "k": "pict",
+    "unit": "child",
+    "fs": 26,
+    "s": 34,
+    "col": "#5fb5ee",
+    "head": [
+     "Sandwich",
+     "Number of children"
+    ],
+    "kpos": "top",
+    "parts": 1,
+    "kk": 1,
+    "rows": [
+     "cheese",
+     "egg",
+     "chicken",
+     "tuna"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 7,
+   "h": 0,
+   "q": "1. How many more children chose {a} than {b}?\n2. How many children in all?",
+   "asks": [
+    {
+     "o": "more",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    },
+    {
+     "o": "total",
+     "a": [],
+     "u": "in all"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 435,
+    "h": 329,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "insect",
+    "fs": 26,
+    "s": 36,
+    "col": "#f2c300",
+    "head": [
+     "Insect",
+     "Number of insects"
+    ],
+    "kpos": "top",
+    "parts": 1,
+    "kk": 1,
+    "rows": [
+     "butterfly",
+     "bee",
+     "ant"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 5,
+   "h": 0,
+   "q": "Some children counted insects. How many insects did the children see altogether?",
+   "asks": [
+    {
+     "o": "total",
+     "u": "insects"
+    }
+   ],
+   "nn": 0,
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 452,
+    "h": 329,
+    "sym": "triangle",
+    "k": "pict",
+    "unit": "teacher",
+    "fs": 26,
+    "s": 34,
+    "col": "#7cc16b",
+    "head": [
+     "Lunch",
+     "Number of teachers"
+    ],
+    "kpos": "top",
+    "parts": 1,
+    "kk": 1,
+    "rows": [
+     "fish",
+     "rice",
+     "salad"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 6,
+   "h": 0,
+   "q": "1. How many more had {a} than {b}?\n2. How many teachers in all?",
+   "asks": [
+    {
+     "o": "more",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    },
+    {
+     "o": "total",
+     "a": [],
+     "u": "in all"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 501,
+    "h": 372,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "vote",
+    "fs": 26,
+    "s": 36,
+    "col": "#f2c300",
+    "head": [
+     "Color",
+     "Votes"
+    ],
+    "kpos": "top",
+    "parts": 1,
+    "kk": 1,
+    "rows": [
+     "blue",
+     "yellow",
+     "green",
+     "red"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 7,
+   "h": 0,
+   "q": "Use the picture graph.\n1. Find how many children voted.\n2. Find how many more chose {a} than {b}.",
+   "asks": [
+    {
+     "o": "total",
+     "a": [],
+     "u": "children"
+    },
+    {
+     "o": "more",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "r",
+    "w": 428,
+    "h": 228,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "child",
+    "fs": 26,
+    "s": 40,
+    "col": "#5fb5ee",
+    "cols": [
+     ""
+    ],
+    "kpos": "bottom",
+    "parts": 1,
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#8fd18a"
+    ],
+    "kk": 1,
+    "rows": [
+     "Swim",
+     "Run",
+     "Jump"
+    ]
+   },
+   "M": 6,
+   "h": 0,
+   "q": "Use the picture graph.\n1. How many children in all?\n2. How many more chose {a} than {b}?",
+   "asks": [
+    {
+     "o": "total",
+     "a": [],
+     "u": "children"
+    },
+    {
+     "o": "more",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "r",
+    "w": 476,
+    "h": 228,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "child",
+    "fs": 26,
+    "s": 40,
+    "col": "#5fb5ee",
+    "cols": [
+     ""
+    ],
+    "kpos": "bottom",
+    "parts": 1,
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#8fd18a"
+    ],
+    "kk": 1,
+    "rows": [
+     "Cat",
+     "Dog",
+     "Fish"
+    ]
+   },
+   "M": 7,
+   "h": 0,
+   "q": "1. How many children in all?\n2. How many more chose {a} than {b}?",
+   "asks": [
+    {
+     "o": "total",
+     "a": [],
+     "u": "children"
+    },
+    {
+     "o": "more",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "a",
+    "o": "v",
+    "w": 518,
+    "h": 360,
+    "fs": 24,
+    "tw": "700",
+    "cfs": 24,
+    "cw": "700",
+    "step": 2,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "title": "How we come to school",
+    "tfs": 26,
+    "ylab": "children",
+    "yfs": 24,
+    "cs": [
+     "#2f6fd1",
+     "#f2c300",
+     "#3f9b3a"
+    ],
+    "k": "bar",
+    "rows": [
+     "car",
+     "bus",
+     "walk"
+    ]
+   },
+   "M": 8,
+   "h": 1,
+   "fix": [
+    0,
+    1
+   ],
+   "q": "How many more children come by {a} than by {b}?",
+   "asks": [
+    {
+     "o": "more",
+     "u": ""
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "a",
+    "o": "v",
+    "w": 519,
+    "h": 360,
+    "fs": 24,
+    "tw": "700",
+    "cfs": 24,
+    "cw": "700",
+    "step": 2,
+    "top": 12,
+    "cols": [
+     ""
+    ],
+    "title": "Points in a game",
+    "tfs": 26,
+    "ylab": "points",
+    "yfs": 24,
+    "cs": [
+     "#2f6fd1",
+     "#f2c300",
+     "#3f9b3a"
+    ],
+    "k": "bar",
+    "rows": [
+     "Saad",
+     "Ali",
+     "Talal"
+    ]
+   },
+   "M": 11,
+   "h": 1,
+   "q": "How many points did {a} get?",
+   "asks": [
+    {
+     "o": "one",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 401,
+    "h": 449,
+    "sym": "star",
+    "k": "pict",
+    "unit": "ice creams",
+    "fs": 26,
+    "s": 36,
+    "col": "#f6a04d",
+    "head": [
+     "Day",
+     "Ice creams sold"
+    ],
+    "kpos": "top",
+    "parts": 2,
+    "kk": 10,
+    "rows": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 40,
+   "h": 1,
+   "q": "1. How many more on {a} than on {b}?\n2. How many on the 2 days in all?",
+   "asks": [
+    {
+     "o": "more",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    },
+    {
+     "o": "sum",
+     "a": [
+      0,
+      1
+     ],
+     "u": "in all"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 452,
+    "h": 389,
+    "sym": "square",
+    "k": "pict",
+    "unit": "cars",
+    "fs": 26,
+    "s": 34,
+    "col": "#5fb5ee",
+    "head": [
+     "Color",
+     "Number of cars"
+    ],
+    "kpos": "top",
+    "parts": 2,
+    "kk": 2,
+    "rows": [
+     "red",
+     "blue",
+     "white",
+     "yellow"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 12,
+   "h": 1,
+   "q": "Find how many cars are {a} and how many are {b}.",
+   "asks": [
+    {
+     "o": "one",
+     "a": [
+      0
+     ],
+     "pre": "{a}:",
+     "u": "cars"
+    },
+    {
+     "o": "one",
+     "a": [
+      1
+     ],
+     "pre": "{b}:",
+     "u": "cars"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 404,
+    "h": 329,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "shells",
+    "fs": 26,
+    "s": 36,
+    "col": "#f2c300",
+    "head": [
+     "Name",
+     "Shells"
+    ],
+    "kpos": "top",
+    "parts": 2,
+    "kk": 10,
+    "rows": [
+     "Ali",
+     "Mona",
+     "Omar"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 45,
+   "h": 1,
+   "q": "1. How many more shells has {a} than {b}?\n2. How many shells have {c} and {b} in all?",
+   "asks": [
+    {
+     "o": "more",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    },
+    {
+     "o": "sum",
+     "a": [
+      2,
+      1
+     ],
+     "u": "in all"
+    }
+   ],
+   "nn": 3,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "r",
+    "w": 482,
+    "h": 380,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "T-shirts",
+    "fs": 34,
+    "s": 60,
+    "col": "#f6a04d",
+    "kpos": "bottom",
+    "parts": 4,
+    "kk": 4,
+    "rows": [
+     "Mon",
+     "Tue",
+     "Wed"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 12,
+   "h": 1,
+   "q": "How many T-shirts were sold on {a}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 494,
+    "h": 302,
+    "fs": 34,
+    "tw": "400",
+    "cfs": 34,
+    "cw": "700",
+    "step": 5,
+    "top": 30,
+    "cols": [
+     ""
+    ],
+    "ylab": "Children",
+    "yfs": 32,
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#8fd18a"
+    ],
+    "k": "bar",
+    "rows": [
+     "Walk",
+     "Car",
+     "Bus"
+    ]
+   },
+   "M": 25,
+   "h": 0,
+   "fix": [
+    0
+   ],
+   "q": "How many children {alow} to school?",
+   "asks": [
+    {
+     "o": "one",
+     "u": "children"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 208,
+    "h": 302,
+    "fs": 34,
+    "tw": "400",
+    "cfs": 34,
+    "cw": "700",
+    "step": 2,
+    "top": 8,
+    "cols": [
+     ""
+    ],
+    "cs": [
+     "#5fb5ee"
+    ],
+    "k": "bar",
+    "rows": [
+     "A"
+    ]
+   },
+   "M": 6,
+   "h": 0,
+   "q": "Read the bar.",
+   "asks": [
+    {
+     "o": "one"
+    }
+   ],
+   "nn": 1,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "r",
+    "w": 432,
+    "h": 328,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "points",
+    "fs": 34,
+    "s": 60,
+    "col": "#5fb5ee",
+    "kpos": "bottom",
+    "parts": 4,
+    "kk": 4,
+    "rows": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 10,
+   "h": 1,
+   "q": "How many points in all?",
+   "asks": [
+    {
+     "o": "total",
+     "u": ""
+    }
+   ],
+   "nn": 0,
+   "ns": 0,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Fruit",
+    "rows": [
+     "apple",
+     "banana",
+     "mango"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 30
+   },
+   "M": 12,
+   "h": 0,
+   "q": "Find how many children chose {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "children"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Day",
+    "rows": [
+     "Sun",
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu",
+     "Fri",
+     "Sat"
+    ],
+    "cols": [
+     "Swimmers"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 32
+   },
+   "M": 41,
+   "bl": [
+    [
+     5,
+     0
+    ]
+   ],
+   "h": 0,
+   "q": "Find how many people swim on {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "people"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Day",
+    "rows": [
+     "Sun",
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu",
+     "Fri",
+     "Sat"
+    ],
+    "cols": [
+     "Swimmers"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 32
+   },
+   "M": 41,
+   "q": "{n} people swim on the weekend (Fri and Sat). Find how many swim on Friday.",
+   "asks": [
+    {
+     "o": "miss2",
+     "u": "people"
+    }
+   ],
+   "bl": [
+    [
+     5,
+     0
+    ]
+   ],
+   "fix": [
+    5,
+    6
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Sport",
+    "rows": [
+     "Football",
+     "Swimming",
+     "Basketball",
+     "Running"
+    ],
+    "cols": [
+     "Grade 2",
+     "Grade 4"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 32
+   },
+   "M": 32,
+   "h": 0,
+   "q": "Find how many more {s} children than {t} children chose {a}.",
+   "asks": [
+    {
+     "o": "moreS",
+     "u": "more children"
+    }
+   ],
+   "nn": 1,
+   "ns": 2,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Sport",
+    "rows": [
+     "Football",
+     "Swimming",
+     "Basketball",
+     "Running"
+    ],
+    "cols": [
+     "Grade 2",
+     "Grade 4"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 34
+   },
+   "M": 32,
+   "h": 0,
+   "q": "Find how many {s} children are in the table.",
+   "asks": [
+    {
+     "o": "totC",
+     "u": "children"
+    }
+   ],
+   "nn": 0,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Day",
+    "rows": [
+     "Sun",
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu"
+    ],
+    "cols": [
+     "Lunches"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 32
+   },
+   "M": 27,
+   "q": "The canteen sold {n} lunches from Sunday to Thursday. Find the lunches on Thursday.",
+   "asks": [
+    {
+     "o": "miss",
+     "u": "lunches"
+    }
+   ],
+   "bl": [
+    [
+     4,
+     0
+    ]
+   ],
+   "fix": [
+    4
+   ],
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Day",
+    "rows": [
+     "Sunday",
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "cols": [
+     "Books"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 34
+   },
+   "M": 30,
+   "h": 0,
+   "q": "Find the books on {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "books"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Day",
+    "rows": [
+     "Sunday",
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "cols": [
+     "Books"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 34
+   },
+   "M": 30,
+   "h": 0,
+   "q": "Find how many more books on {a} than on {b}.",
+   "asks": [
+    {
+     "o": "more",
+     "u": "more books"
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Class",
+    "rows": [
+     "4A",
+     "4B",
+     "4C"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 36
+   },
+   "M": 15,
+   "h": 0,
+   "q": "Find how many children are in class {a}.",
+   "asks": [
+    {
+     "o": "totR",
+     "u": "children"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Color",
+    "rows": [
+     "blue",
+     "red",
+     "green"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 32
+   },
+   "M": 17,
+   "h": 0,
+   "q": "Find how many more children chose {a} than {b}.",
+   "asks": [
+    {
+     "o": "more",
+     "u": "more children"
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Fruit",
+    "rows": [
+     "Apple",
+     "Pear"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 6,
+   "h": 0,
+   "q": "How many chose {alow}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Swim",
+     "Run"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 6,
+   "h": 0,
+   "q": "How many {slow} chose {a}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": "{slow}"
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Swim",
+     "Run"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 8,
+   "h": 0,
+   "q": "1. How many children chose {a}?\n2. How many more chose {a} than {b}?",
+   "asks": [
+    {
+     "o": "totR",
+     "a": [
+      0
+     ],
+     "u": "children"
+    },
+    {
+     "o": "moreT",
+     "a": [
+      0,
+      1
+     ],
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Football",
+     "Tennis"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 12,
+   "h": 0,
+   "q": "How many {slow} chose {a}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": "{slow}"
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Football",
+     "Tennis"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 1,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 12,
+   "h": 0,
+   "q": "How many more chose {a} than {b}?",
+   "asks": [
+    {
+     "o": "moreT",
+     "u": "more"
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Red",
+     "Blue"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 6,
+   "h": 0,
+   "q": "How many {slow} chose {a}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": "{slow}"
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Apple",
+     "Banana"
+    ],
+    "cols": [
+     "Class 1",
+     "Class 2"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 8,
+   "h": 0,
+   "q": "How many children in {s} chose {a}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": "children"
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Pens",
+     "Pencils"
+    ],
+    "cols": [
+     "Red",
+     "Blue"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 12,
+   "h": 0,
+   "q": "How many {slow} {alow}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Football",
+     "Art"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 14,
+   "h": 0,
+   "q": "How many {slow} go to {a} club?",
+   "asks": [
+    {
+     "o": "one",
+     "u": "{slow}"
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Boys",
+     "Girls"
+    ],
+    "cols": [
+     "Bus",
+     "Car"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 18,
+   "h": 0,
+   "q": "How many {alow} go by {slow}?",
+   "asks": [
+    {
+     "o": "one",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Grade 3",
+     "Grade 4"
+    ],
+    "cols": [
+     "Apple",
+     "Banana"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 29,
+   "h": 0,
+   "q": "How many children in {a} like {slow}s?",
+   "asks": [
+    {
+     "o": "one",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Grade 3",
+     "Grade 4"
+    ],
+    "cols": [
+     "Apple",
+     "Banana"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 29,
+   "h": 0,
+   "q": "How many children like {slow}s altogether?",
+   "asks": [
+    {
+     "o": "totC",
+     "u": ""
+    }
+   ],
+   "nn": 0,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Grade 3",
+     "Grade 4"
+    ],
+    "cols": [
+     "Apple",
+     "Banana"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 29,
+   "h": 0,
+   "q": "How many more {a} children like {slow}s than {tlow}s? Circle.",
+   "asks": [
+    {
+     "o": "moreS",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 2,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Grade 4",
+     "Grade 5"
+    ],
+    "cols": [
+     "Story books",
+     "Science books"
+    ],
+    "tr": 1,
+    "tc": 1,
+    "rf": "#eef5ec",
+    "fs": 40
+   },
+   "M": 21,
+   "h": 0,
+   "q": "How many {slow} does {a} read?",
+   "asks": [
+    {
+     "o": "one",
+     "u": "books"
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "1"
+    ],
+    "step": 10,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "time (o'clock)",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 35,
+   "h": 1,
+   "q": "Find the temperature at {a} o'clock.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "°C"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "1"
+    ],
+    "step": 10,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "time (o'clock)",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 35,
+   "h": 1,
+   "q": "How much warmer is it at {a} o'clock than at {b} o'clock?",
+   "asks": [
+    {
+     "o": "more",
+     "fr": "s",
+     "u": ""
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "step": 2,
+    "top": 16,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "day",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 14,
+   "h": 0,
+   "hole": [
+    5
+   ],
+   "q": "There is no point for day {a}. Estimate the height on day {a}.",
+   "asks": [
+    {
+     "o": "est",
+     "pre": "about",
+     "u": "cm"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "1"
+    ],
+    "step": 10,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "time (o'clock)",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 35,
+   "h": 0,
+   "q": "Find the temperature at {a} o'clock.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "°C"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "step": 2,
+    "top": 16,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "day",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 14,
+   "h": 0,
+   "hole": [
+    5
+   ],
+   "q": "Find the height of the plant on day {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "cm"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "step": 2,
+    "top": 16,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "day",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 14,
+   "h": 0,
+   "hole": [
+    5
+   ],
+   "q": "How much did the plant grow from day {a} to day {b}?",
+   "asks": [
+    {
+     "o": "rise",
+     "fr": "s",
+     "u": ""
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "step": 2,
+    "top": 14,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "year",
+    "xc": "#2f6fd0",
+    "yl": "height (m)",
+    "yc": "#d62828",
+    "dir": 1
+   },
+   "M": 13,
+   "h": 1,
+   "q": "Find the height of the tree in year {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "m"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "step": 2,
+    "top": 14,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "year",
+    "xc": "#2f6fd0",
+    "yl": "height (m)",
+    "yc": "#d62828",
+    "dir": 1
+   },
+   "M": 13,
+   "h": 1,
+   "q": "In which year was the tree {n} m?",
+   "asks": [
+    {
+     "o": "when",
+     "pre": "year"
+    }
+   ],
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "step": 20,
+    "top": 60,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 283,
+    "h": 182,
+    "fs": 27,
+    "xl": "week",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 60,
+   "h": 0,
+   "q": "Find the height at week {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "cm"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May"
+    ],
+    "step": 500,
+    "top": 3500,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 455,
+    "h": 240,
+    "fs": 23,
+    "xl": "month",
+    "xc": "#2f6fd0",
+    "yl": "cars sold",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 3000,
+   "h": 0,
+   "q": "Find how many more cars were sold in {a} than in {b}.",
+   "asks": [
+    {
+     "o": "more",
+     "fr": "s",
+     "u": ""
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "step": 20,
+    "top": 120,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 448,
+    "h": 240,
+    "fs": 23,
+    "xl": "time (minutes)",
+    "xc": "#2f6fd0",
+    "yl": "heart rate",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 110,
+   "h": 0,
+   "hole": [],
+   "q": "Estimate the heart rate at {a} and a half minutes.",
+   "asks": [
+    {
+     "o": "est",
+     "pre": "about",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "step": 20,
+    "top": 120,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 448,
+    "h": 240,
+    "fs": 23,
+    "xl": "time (minutes)",
+    "xc": "#2f6fd0",
+    "yl": "heart rate",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 110,
+   "h": 1,
+   "q": "Find how much the heart rate went up from minute {a} to minute {b}.",
+   "asks": [
+    {
+     "o": "rise",
+     "fr": "s",
+     "u": ""
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "step": 5,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828",
+      "n": "Doha"
+     },
+     {
+      "c": "#2f6fd0",
+      "n": "London"
+     }
+    ],
+    "cols": [
+     "Doha",
+     "London"
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 504,
+    "h": 240,
+    "fs": 23,
+    "xl": "month",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 1,
+    "over": 1
+   },
+   "M": 35,
+   "h": 0,
+   "q": "Find how much warmer {s} is than {t} in {a}.",
+   "asks": [
+    {
+     "o": "moreS",
+     "fr": "s",
+     "u": ""
+    }
+   ],
+   "nn": 1,
+   "ns": 2,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "step": 10,
+    "top": 90,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 384,
+    "h": 260,
+    "fs": 23,
+    "xl": "week",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 85,
+   "h": 0,
+   "q": "Find the height at week {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "cm"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May"
+    ],
+    "step": 500,
+    "top": 3500,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 375,
+    "h": 240,
+    "fs": 23,
+    "xl": "month",
+    "xc": "#2f6fd0",
+    "yl": "cars sold",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 3000,
+   "h": 0,
+   "q": "Find the cars sold in {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "cars"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "step": 5,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828",
+      "n": "Doha"
+     },
+     {
+      "c": "#2f6fd0",
+      "n": "London"
+     }
+    ],
+    "cols": [
+     "Doha",
+     "London"
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 504,
+    "h": 240,
+    "fs": 23,
+    "xl": "month",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 1,
+    "over": 1
+   },
+   "M": 35,
+   "h": 0,
+   "q": "Count the months when {s} is above {n} °C.",
+   "asks": [
+    {
+     "o": "above",
+     "u": "months"
+    }
+   ],
+   "ns": 1,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9"
+    ],
+    "step": 20,
+    "top": 120,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 384,
+    "h": 162,
+    "fs": 27,
+    "xl": "time (minutes)",
+    "xc": "#2f6fd0",
+    "yl": "heart rate",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 110,
+   "h": 1,
+   "q": "How much does it fall from minute {a} to {b}?",
+   "asks": [
+    {
+     "o": "fall",
+     "fr": "s",
+     "u": ""
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "step": 4,
+    "top": 20,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "x",
+    "minor": 0,
+    "w": 400,
+    "h": 170,
+    "fs": 30,
+    "title": "A bike ride",
+    "xl": "Time (hours)",
+    "xc": "#222",
+    "yl": "Distance (km)",
+    "yc": "#222",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 16,
+   "h": 0,
+   "q": "Find how far the bike has gone after {a} hours.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "km"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "step": 1,
+    "top": 16,
+    "ser": [
+     {
+      "c": "#3f9b3a"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "x",
+    "minor": 0,
+    "w": 400,
+    "h": 380,
+    "fs": 22,
+    "title": "A bean plant",
+    "xl": "Time (weeks)",
+    "xc": "#222",
+    "yl": "Height (cm)",
+    "yc": "#222",
+    "dir": 1
+   },
+   "M": 14,
+   "h": 0,
+   "q": "Find the height of the plant after {a} weeks.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "cm"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "step": 10,
+    "top": 50,
+    "ser": [
+     {
+      "c": "#2f6fd1"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "x",
+    "minor": 1,
+    "w": 400,
+    "h": 170,
+    "fs": 30,
+    "title": "A water tank",
+    "xl": "Time (minutes)",
+    "xc": "#222",
+    "yl": "Water (liters)",
+    "yc": "#222",
+    "dir": -1
+   },
+   "M": 50,
+   "h": 0,
+   "q": "Find how much water is in the tank after {a} minute.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "liters"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "step": 4,
+    "top": 20,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "x",
+    "minor": 0,
+    "w": 400,
+    "h": 170,
+    "fs": 30,
+    "title": "A bike ride",
+    "xl": "Time (hours)",
+    "xc": "#222",
+    "yl": "Distance (km)",
+    "yc": "#222",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 16,
+   "h": 0,
+   "q": "Find how far the bike has gone after {a} hour.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "km"
+    }
+   ],
+   "nn": 1,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "step": 5,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828",
+      "n": "Doha"
+     },
+     {
+      "c": "#2f6fd1",
+      "n": "London"
+     }
+    ],
+    "cols": [
+     "Doha",
+     "London"
+    ],
+    "mk": "x",
+    "minor": 0,
+    "w": 400,
+    "h": 270,
+    "fs": 28,
+    "xl": "Month",
+    "xc": "#222",
+    "yl": "Temperature (°C)",
+    "yc": "#222",
+    "dir": 1,
+    "over": 1
+   },
+   "M": 35,
+   "h": 0,
+   "q": "Find the temperature in {s} in {a}.",
+   "asks": [
+    {
+     "o": "one",
+     "u": "°C"
+    }
+   ],
+   "nn": 1,
+   "ns": 1,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "step": 1,
+    "top": 16,
+    "ser": [
+     {
+      "c": "#3f9b3a"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "x",
+    "minor": 0,
+    "w": 400,
+    "h": 380,
+    "fs": 22,
+    "title": "A bean plant",
+    "xl": "Time (weeks)",
+    "xc": "#222",
+    "yl": "Height (cm)",
+    "yc": "#222",
+    "dir": 1
+   },
+   "M": 14,
+   "h": 0,
+   "q": "Find how much the plant grew from week {a} to week {b}.",
+   "asks": [
+    {
+     "o": "rise",
+     "fr": "s",
+     "u": "cm"
+    }
+   ],
+   "nn": 2,
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "step": 5,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828",
+      "n": "Doha"
+     },
+     {
+      "c": "#2f6fd1",
+      "n": "London"
+     }
+    ],
+    "cols": [
+     "Doha",
+     "London"
+    ],
+    "mk": "x",
+    "minor": 0,
+    "w": 400,
+    "h": 270,
+    "fs": 28,
+    "xl": "Month",
+    "xc": "#222",
+    "yl": "Temperature (°C)",
+    "yc": "#222",
+    "dir": 1,
+    "over": 1
+   },
+   "M": 35,
+   "h": 0,
+   "q": "Find how much colder {s} is than {t} in {a}.",
+   "asks": [
+    {
+     "o": "lessS",
+     "fr": "s",
+     "u": "°C"
+    }
+   ],
+   "nn": 1,
+   "ns": 2,
+   "grades": [
+    "G5"
+   ]
+  }
+ ],
+ "data_pick": [
+  {
+   "S": {
+    "k": "table",
+    "hd": "Sport",
+    "rows": [
+     "football",
+     "tennis",
+     "running"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 16,
+   "h": 0,
+   "q": "Which sport is the most popular? Circle.",
+   "ask": "most",
+   "ch": "circle",
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Fruit",
+    "rows": [
+     "apple",
+     "banana",
+     "orange",
+     "grapes"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 9,
+   "h": 0,
+   "q": "Which fruit is the most popular? Circle.",
+   "ask": "most",
+   "ch": "circle",
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Fruit",
+    "rows": [
+     "apple",
+     "banana",
+     "orange",
+     "grapes"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 9,
+   "h": 0,
+   "q": "Which fruit is the least popular? Circle.",
+   "ask": "least",
+   "ch": "circle",
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Pet",
+    "rows": [
+     "cat",
+     "dog",
+     "fish"
+    ],
+    "cols": [
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 12,
+   "h": 0,
+   "q": "Which pet is the most popular? Circle.",
+   "ask": "most",
+   "ch": "circle",
+   "ns": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "k",
+    "o": "v",
+    "w": 390,
+    "h": 323,
+    "fs": 22,
+    "tw": "400",
+    "cfs": 22,
+    "cw": "700",
+    "step": 1,
+    "top": 10,
+    "cols": [
+     ""
+    ],
+    "cell": 1,
+    "cs": [
+     "#c59be6",
+     "#8fd18a",
+     "#5fb5ee",
+     "#ffd84d"
+    ],
+    "k": "bar",
+    "rows": [
+     "cat",
+     "dog",
+     "fish",
+     "bird"
+    ]
+   },
+   "M": 8,
+   "q": "Circle all the pets chosen by more than {n} children.",
+   "ask": "all",
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 452,
+    "h": 389,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "child",
+    "fs": 26,
+    "s": 36,
+    "col": "#f2c300",
+    "head": [
+     "Color",
+     "Number of children"
+    ],
+    "kpos": "top",
+    "parts": 1,
+    "kk": 1,
+    "rows": [
+     "yellow",
+     "green",
+     "blue",
+     "purple"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 6,
+   "q": "Circle all the colors chosen by more than {n} children.",
+   "ask": "all",
+   "h": 0,
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 452,
+    "h": 389,
+    "sym": "square",
+    "k": "pict",
+    "unit": "cars",
+    "fs": 26,
+    "s": 34,
+    "col": "#5fb5ee",
+    "head": [
+     "Color",
+     "Number of cars"
+    ],
+    "kpos": "top",
+    "parts": 2,
+    "kk": 2,
+    "rows": [
+     "red",
+     "blue",
+     "white",
+     "yellow"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 12,
+   "q": "Circle all the colors with more than {n} cars.",
+   "ask": "all",
+   "h": 1,
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "r",
+    "w": 462,
+    "h": 408,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "points",
+    "fs": 34,
+    "s": 60,
+    "col": "#5fb5ee",
+    "kpos": "bottom",
+    "parts": 4,
+    "kk": 4,
+    "rows": [
+     "Team A",
+     "Team B",
+     "Team C",
+     "Team D"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 13,
+   "h": 1,
+   "q": "Compare {a} and {b}. Circle.",
+   "ask": "sign",
+   "ch": "circle",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 608,
+    "h": 452,
+    "fs": 34,
+    "tw": "400",
+    "cfs": 34,
+    "cw": "700",
+    "step": 4,
+    "top": 20,
+    "cols": [
+     ""
+    ],
+    "ylab": "Children",
+    "yfs": 32,
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#8fd18a",
+     "#ffd84d"
+    ],
+    "k": "bar",
+    "rows": [
+     "Apple",
+     "Banana",
+     "Grape",
+     "Orange"
+    ]
+   },
+   "M": 20,
+   "h": 1,
+   "q": "Compare {alow} and {blow}. Circle.",
+   "ask": "sign",
+   "ch": "circle",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "b",
+    "o": "v",
+    "w": 608,
+    "h": 452,
+    "fs": 34,
+    "tw": "400",
+    "cfs": 34,
+    "cw": "700",
+    "step": 4,
+    "top": 20,
+    "cols": [
+     ""
+    ],
+    "ylab": "Children",
+    "yfs": 32,
+    "cs": [
+     "#5fb5ee",
+     "#f6a04d",
+     "#8fd18a",
+     "#ffd84d"
+    ],
+    "k": "bar",
+    "rows": [
+     "Apple",
+     "Banana",
+     "Grape",
+     "Orange"
+    ]
+   },
+   "M": 20,
+   "h": 0,
+   "q": "Which 2 fruits make {n} together? Circle.",
+   "ask": "pair",
+   "ch": "list",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Sport",
+    "rows": [
+     "Football",
+     "Swimming",
+     "Basketball",
+     "Running"
+    ],
+    "cols": [
+     "Grade 2",
+     "Grade 4"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 34
+   },
+   "M": 32,
+   "h": 0,
+   "q": "Add both grades. Circle the most popular sport.",
+   "ask": "most",
+   "ch": "circle",
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Day",
+    "rows": [
+     "Sunday",
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday"
+    ],
+    "cols": [
+     "Books"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 34
+   },
+   "M": 30,
+   "h": 0,
+   "q": "Circle the day with the most books.",
+   "ask": "most",
+   "ch": "list",
+   "ns": 0,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "Name",
+    "rows": [
+     "Amir",
+     "Dana",
+     "Rami",
+     "Omar"
+    ],
+    "cols": [
+     "Time (seconds)"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "#e9f2fb",
+    "fs": 34
+   },
+   "M": 12,
+   "h": 0,
+   "q": "Circle the winner of the 50 m run.",
+   "ask": "least",
+   "ch": "circle",
+   "race": 1,
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "1"
+    ],
+    "step": 10,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "time (o'clock)",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 35,
+   "h": 1,
+   "q": "When was it {n} °C? Circle it.",
+   "ask": "when",
+   "ch": "circle",
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "step": 2,
+    "top": 16,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "day",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 14,
+   "h": 0,
+   "q": "Which day was the plant {n} cm? Circle it.",
+   "ask": "when",
+   "ch": "list",
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "1"
+    ],
+    "step": 10,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "time (o'clock)",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 35,
+   "h": 1,
+   "q": "When was it hottest? Circle it.",
+   "ask": "most",
+   "ch": "list",
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May"
+    ],
+    "step": 500,
+    "top": 3500,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 375,
+    "h": 240,
+    "fs": 23,
+    "xl": "month",
+    "xc": "#2f6fd0",
+    "yl": "cars sold",
+    "yc": "#d62828",
+    "dir": 0
+   },
+   "M": 3000,
+   "h": 0,
+   "q": "Circle the month with the fewest car sales.",
+   "ask": "least",
+   "ch": "list",
+   "ns": 0,
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "step": 5,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828",
+      "n": "Doha"
+     },
+     {
+      "c": "#2f6fd1",
+      "n": "London"
+     }
+    ],
+    "cols": [
+     "Doha",
+     "London"
+    ],
+    "mk": "x",
+    "minor": 0,
+    "w": 400,
+    "h": 270,
+    "fs": 28,
+    "xl": "Month",
+    "xc": "#222",
+    "yl": "Temperature (°C)",
+    "yc": "#222",
+    "dir": 1,
+    "over": 1
+   },
+   "M": 35,
+   "h": 0,
+   "q": "Circle the month when {s} is {n}°C.",
+   "ask": "when",
+   "ch": "list",
+   "ns": 1,
+   "grades": [
+    "G5"
+   ]
+  }
+ ],
+ "data_claim": [
+  {
+   "S": {
+    "f": "k",
+    "o": "v",
+    "w": 414,
+    "h": 327,
+    "fs": 22,
+    "tw": "400",
+    "cfs": 22,
+    "cw": "700",
+    "step": 1,
+    "top": 12,
+    "cols": [
+     ""
+    ],
+    "cell": 1,
+    "cs": [
+     "#ffd84d",
+     "#f6a04d",
+     "#ef7f6c",
+     "#5fb5ee"
+    ],
+    "k": "bar",
+    "rows": [
+     "yellow",
+     "orange",
+     "red",
+     "blue"
+    ]
+   },
+   "M": 11,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "{n} more children chose {a} than {b}.",
+     "o": "more",
+     "nm": 2,
+     "ns": 0
+    }
+   ],
+   "tf": "Yes",
+   "tail": "Circle Yes or No.",
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 452,
+    "h": 389,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "child",
+    "fs": 26,
+    "s": 36,
+    "col": "#f2c300",
+    "head": [
+     "Color",
+     "Number of children"
+    ],
+    "kpos": "top",
+    "parts": 1,
+    "kk": 1,
+    "rows": [
+     "yellow",
+     "green",
+     "blue",
+     "purple"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 6,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "{n} more children chose {a} than {b}.",
+     "o": "more",
+     "nm": 2,
+     "ns": 0
+    }
+   ],
+   "tf": "Yes",
+   "tail": "Is Tiny right?",
+   "grades": [
+    "G1"
+   ]
+  },
+  {
+   "S": {
+    "f": "a",
+    "o": "v",
+    "w": 512,
+    "h": 360,
+    "fs": 24,
+    "tw": "700",
+    "cfs": 24,
+    "cw": "700",
+    "step": 2,
+    "top": 12,
+    "cols": [
+     ""
+    ],
+    "title": "Books we read",
+    "tfs": 26,
+    "ylab": "books",
+    "yfs": 24,
+    "half": 1,
+    "cs": [
+     "#2f6fd1",
+     "#f2c300",
+     "#3f9b3a",
+     "#d62828"
+    ],
+    "k": "bar",
+    "rows": [
+     "Ali",
+     "Sara",
+     "Omar",
+     "Mona"
+    ]
+   },
+   "M": 10,
+   "h": 1,
+   "cl": [
+    {
+     "q": "{a} read {n} books.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    },
+    {
+     "q": "{a} read the most books.",
+     "o": "isMost",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "True",
+   "q": "Use the chart. Circle True or False for each one.",
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "a",
+    "o": "v",
+    "w": 513,
+    "h": 360,
+    "fs": 24,
+    "tw": "700",
+    "cfs": 24,
+    "cw": "700",
+    "step": 10,
+    "top": 60,
+    "cols": [
+     ""
+    ],
+    "title": "After-school club",
+    "tfs": 26,
+    "ylab": "children",
+    "yfs": 24,
+    "half": 1,
+    "cs": [
+     "#2f6fd1",
+     "#f2c300",
+     "#3f9b3a",
+     "#d62828"
+    ],
+    "k": "bar",
+    "rows": [
+     "Mon",
+     "Tue",
+     "Wed",
+     "Thu"
+    ]
+   },
+   "M": 50,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "{n} children came on {a}.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "Yes",
+   "tail": "Is Tiny right? Circle Yes or No.",
+   "grades": [
+    "G2"
+   ]
+  },
+  {
+   "S": {
+    "f": "t",
+    "w": 401,
+    "h": 449,
+    "sym": "star",
+    "k": "pict",
+    "unit": "ice creams",
+    "fs": 26,
+    "s": 36,
+    "col": "#f6a04d",
+    "head": [
+     "Day",
+     "Ice creams sold"
+    ],
+    "kpos": "top",
+    "parts": 2,
+    "kk": 10,
+    "rows": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 40,
+   "h": 1,
+   "cl": [
+    {
+     "q": "More ice creams were sold on {a} and {b} together than on {c}.",
+     "o": "sumgt",
+     "nm": 3,
+     "ns": 0
+    }
+   ],
+   "tf": "True",
+   "tail": "Circle True or False.",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "r",
+    "w": 554,
+    "h": 248,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "children",
+    "fs": 34,
+    "s": 60,
+    "col": "#f6a04d",
+    "kpos": "bottom",
+    "parts": 1,
+    "kk": 2,
+    "rows": [
+     "Class A",
+     "Class B"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 8,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "1 circle stands for {n} {unit}.",
+     "o": "key",
+     "nm": 0,
+     "ns": 0
+    }
+   ],
+   "tf": "True",
+   "tail": "Circle True or False.",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "f": "r",
+    "w": 482,
+    "h": 248,
+    "sym": "circle",
+    "k": "pict",
+    "unit": "children",
+    "fs": 34,
+    "s": 60,
+    "col": "#f6a04d",
+    "kpos": "bottom",
+    "parts": 1,
+    "kk": 2,
+    "rows": [
+     "Run",
+     "Jump"
+    ],
+    "cols": [
+     ""
+    ]
+   },
+   "M": 6,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "1 circle stands for {n} {unit}.",
+     "o": "key",
+     "nm": 0,
+     "ns": 0
+    }
+   ],
+   "tf": "True",
+   "tail": "Circle True or False.",
+   "grades": [
+    "G3"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Saturday",
+     "Sunday"
+    ],
+    "cols": [
+     "Adults",
+     "Children"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 42,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "{n} people came on {a}.",
+     "o": "totR",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "True",
+   "tail": "Circle True or False.",
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "table",
+    "hd": "",
+    "rows": [
+     "Red",
+     "Blue"
+    ],
+    "cols": [
+     "Boys",
+     "Girls"
+    ],
+    "tr": 0,
+    "tc": 0,
+    "rf": "white",
+    "fs": 26
+   },
+   "M": 6,
+   "h": 0,
+   "cl": [
+    {
+     "q": "The {s} total is {n}.",
+     "o": "totC",
+     "nm": 0,
+     "ns": 1
+    }
+   ],
+   "tf": "True",
+   "tail": "Circle True or False.",
+   "grades": [
+    "G4"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "step": 2,
+    "top": 16,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 313,
+    "h": 262,
+    "fs": 27,
+    "xl": "day",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 14,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "The plant is {n} cm on day {a}.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "Yes",
+   "tail": "Is Tiny right?",
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "step": 2,
+    "top": 14,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 463,
+    "h": 202,
+    "fs": 27,
+    "xl": "year",
+    "xc": "#2f6fd0",
+    "yl": "height (m)",
+    "yc": "#d62828",
+    "dir": 1
+   },
+   "M": 13,
+   "h": 1,
+   "cl": [
+    {
+     "q": "The tree is {n} m in year {a}.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    },
+    {
+     "q": "In year {a} the tree is {n} m.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "True",
+   "q": "Look at the tree graph. Circle True or False for each one.",
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "step": 10,
+    "top": 90,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 384,
+    "h": 260,
+    "fs": 23,
+    "xl": "week",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 85,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "The sunflower is {n} cm at week {a}.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "Yes",
+   "tail": "Circle Yes or No.",
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "Jan",
+     "Feb",
+     "Mar",
+     "Apr",
+     "May",
+     "Jun"
+    ],
+    "step": 5,
+    "top": 40,
+    "ser": [
+     {
+      "c": "#d62828",
+      "n": "Doha"
+     },
+     {
+      "c": "#2f6fd0",
+      "n": "London"
+     }
+    ],
+    "cols": [
+     "Doha",
+     "London"
+    ],
+    "mk": "dot",
+    "minor": 0,
+    "w": 504,
+    "h": 240,
+    "fs": 23,
+    "xl": "month",
+    "xc": "#2f6fd0",
+    "yl": "temperature (°C)",
+    "yc": "#d62828",
+    "dir": 1,
+    "over": 1
+   },
+   "M": 35,
+   "h": 0,
+   "cl": [
+    {
+     "q": "{s} is warmer than {t} in {a}.",
+     "o": "cmpS",
+     "nm": 1,
+     "ns": 2
+    },
+    {
+     "q": "{s} is {n} °C in {a}.",
+     "o": "one",
+     "nm": 1,
+     "ns": 1
+    }
+   ],
+   "tf": "True",
+   "q": "Look at the temperature graph. Circle True or False for each one.",
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "step": 10,
+    "top": 90,
+    "ser": [
+     {
+      "c": "#2f6fd0"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "dot",
+    "minor": 1,
+    "w": 384,
+    "h": 260,
+    "fs": 23,
+    "xl": "week",
+    "xc": "#2f6fd0",
+    "yl": "height (cm)",
+    "yc": "#d62828",
+    "dir": 1,
+    "z": 1
+   },
+   "M": 85,
+   "h": 1,
+   "who": "Khalid",
+   "cl": [
+    {
+     "q": "The sunflower is {n} cm at week {a}.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "Yes",
+   "tail": "Circle Yes or No.",
+   "grades": [
+    "G5"
+   ]
+  },
+  {
+   "S": {
+    "k": "line",
+    "rows": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "step": 10,
+    "top": 50,
+    "ser": [
+     {
+      "c": "#2f6fd1"
+     }
+    ],
+    "cols": [
+     ""
+    ],
+    "mk": "x",
+    "minor": 1,
+    "w": 400,
+    "h": 170,
+    "fs": 30,
+    "title": "A water tank",
+    "xl": "Time (minutes)",
+    "xc": "#222",
+    "yl": "Water (liters)",
+    "yc": "#222",
+    "dir": -1
+   },
+   "M": 50,
+   "h": 0,
+   "who": "Tiny",
+   "cl": [
+    {
+     "q": "The tank has {n} liters after {a} minutes.",
+     "o": "one",
+     "nm": 1,
+     "ns": 0
+    }
+   ],
+   "tf": "True",
+   "tail": "Circle True or False.",
+   "grades": [
+    "G5"
+   ]
+  }
+ ],
+ "data_key": [
+  {
+   "q": "1 circle = {k}. How many circles show {n}?",
+   "k": 10,
+   "grades": [
+    "G2"
+   ],
+   "gs": 3
+  },
+  {
+   "ask": "best",
+   "k": 5,
+   "grades": [
+    "G2"
+   ],
+   "gs": 5
+  },
+  {
+   "q": "1 circle = {k}. How many circles show {n}?",
+   "k": 5,
+   "grades": [
+    "G2"
+   ],
+   "gs": 3
+  },
+  {
+   "ask": "stand",
+   "rows": [
+    "Red",
+    "Blue"
+   ],
+   "unit": "cars",
+   "k": 10,
+   "grades": [
+    "G3"
+   ],
+   "gs": 3
+  },
+  {
+   "ask": "amount",
+   "rows": [
+    "Ali"
+   ],
+   "unit": "riyals",
+   "k": 10,
+   "grades": [
+    "G3"
+   ],
+   "gs": 3
+  },
+  {
+   "q": "1 circle stands for {k} {unit}. Huda has {n} shells. How many circles does Huda need?",
+   "k": 5,
+   "unit": "shells",
+   "grades": [
+    "G3"
+   ],
+   "gs": 9
+  },
+  {
+   "q": "1 circle stands for {k} {unit}. How many circles show {n} books?",
+   "k": 5,
+   "unit": "books",
+   "grades": [
+    "G3"
+   ],
+   "gs": 4
+  }
+ ]
+}

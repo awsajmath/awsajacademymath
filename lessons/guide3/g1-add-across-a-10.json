@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What is 17 + 3?",
+   "ask": "How much do we add to 17 to make 20?",
    "look_for": {
     "right": "1: 20 · 21 · 22 · 2: 47 + 3 = 50, 50 + 2 = 52 · 3: No. 17 + 3 = 20, 20 + 2 = 22. · 4: 26 + 8 = 34 · 58 + 6 = 64. The 2 ones digits must add to more than 10.",
-    "mistake": "Writes 33 for 38 + 5, not exchanging the ten."
+    "mistake": "3: Circles Yes, counting 17 as the first jump."
    }
   },
   {

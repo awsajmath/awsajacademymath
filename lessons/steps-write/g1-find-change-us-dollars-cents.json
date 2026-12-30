@@ -272,7 +272,7 @@
    "QR 1 is 100 dh.",
    "100 − 40 = 60. The 2 things cost 60 dh.",
    "35 + 25 = 60.",
-   "So the prices could be 35 dh and 25 dh. Now find another way."
+   "So the prices could be 35 dh and 25 dh. There are other ways too."
   ],
   "why": "The price and the change make 100 dh.",
   "say": [
@@ -431,7 +431,7 @@
    "QR 1 is 100 dh.",
    "Pick a price: 30 dh.",
    "100 − 30 = 70. 70 is more than 50.",
-   "So the price is 30 dh and the change is 70 dh. Now find another way."
+   "So the price is 30 dh and the change is 70 dh. There are other ways too."
   ],
   "why": "A low price gives more change.",
   "say": [

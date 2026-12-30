@@ -578,6 +578,7 @@
     },
     build: function (v, P) {
       var k = Math.round(Math.log10(P.delta || 1)), dir = P.dir || 'more', d = digitAt(v.n, k), cross = (dir === 'more' ? d === 9 : d === 0);
+      v.m = v.n + (dir === 'more' ? 1 : -1) * (P.delta || 1);   // always worked out: a problem read from a slide gives n only (audit 3: "1 more than 8 is 1")
       var steps = [{ text: 'Find the ' + PLACE[k] + ' digit.', change: PLACE[k] + ': ' + d, say: fmt(P.delta) + ' ' + dir + ': look at the ' + PLACE[k] + '.' }];
       if (!cross) {
         steps.push({ text: fmt(P.delta) + ' ' + dir + ': ' + (dir === 'more' ? 'add' : 'take away') + ' 1 ' + PLACE1[k] + '.', change: d + ' ' + unitWord(k, d) + ' → ' + (dir === 'more' ? d + 1 : d - 1) + ' ' + unitWord(k, dir === 'more' ? d + 1 : d - 1), say: 'Only the ' + PLACE[k] + ' digit changes.' });
@@ -589,6 +590,14 @@
         steps.push({ text: 'Take away 1 ' + PLACE1[k] + '.', change: '10 → 9 ' + PLACE[k], say: 'Now take 1 ' + PLACE1[k] + ' away.' });
       }
       steps.push({ text: 'Read the new number.', change: fmt(v.m), say: fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.' });
+      if (v.m < 0) {   // below 0 there are no digits to exchange: count back to 0, then on
+        var below = '−' + fmt(-v.m), so = fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + below + '.';
+        steps = (v.n ? [{ text: 'Count back ' + fmt(v.n) + ' to 0.', change: '0', say: 'We start at ' + fmt(v.n) + ' and count back to 0.' }] : [])
+          .concat([{ text: 'Count back ' + fmt(-v.m) + (v.n ? ' more.' : ' from 0.'), change: below, say: 'Below 0 the numbers are negative.' }, { text: 'So ' + so, change: below, say: so }]);
+      } else if (!k && v.n <= 20) {   // a small number is counted, not taken apart into digits
+        var is = fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.', cnt = dir === 'more' ? 'Count on 1' : 'Count back 1';
+        steps = [{ text: 'Say ' + fmt(v.n) + '.', change: fmt(v.n), say: 'We start at ' + fmt(v.n) + '.' }, { text: cnt + '.', change: fmt(v.n) + ', ' + fmt(v.m), say: cnt + ': ' + fmt(v.n) + ', ' + fmt(v.m) + '.' }, { text: 'So ' + is, change: fmt(v.m), say: is }];
+      }
       var r = mulberry(v.ctx || 1);
       return {
         prompt: 'Find ' + fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + '.', picture: v.pic ? numPicture(v.n) : '', ans: [fmt(v.m)], focus: v.pic ? '' : fmt(v.n),
@@ -1483,7 +1492,7 @@
   // a word circled in a sentence (choices.pre / post: "4 is [less than] 5.") is told apart by its sentence, and a drawing the
   // teacher checks (meta.check 'teacher', types/pk.js) by its picture: the things given to copy or count on from
   // a claim to circle with boxes after it (choices.boxes) is told apart by its claim (the story) too
-  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') + (p.choices.boxes ? '|' + p.story : '') : '') + (!p.choices && p.meta && p.meta.check === 'teacher' ? '|' + p.picture : ''); }
+  function sig(p) { return p.type + '|' + p.prompt + '|' + p.frame + '|' + p.answer + (p.choices ? '|' + p.choices.items.join(';') + '|' + p.picture + (p.frame ? '' : '|' + p.story) + (p.choices.rows ? '|' + p.choices.rows.map(function (x) { return x.text; }).join(';') : '') + (p.choices.pre != null || p.choices.post != null ? '|' + p.choices.pre + '|' + p.choices.post : '') + (p.choices.boxes ? '|' + p.story : '') : '') + (!p.choices && p.meta && (p.meta.check === 'teacher' || p.meta.picSig) ? '|' + p.picture : ''); }
 
   // items: [{type, params, level?}] ; opts: {count: 4..12, level: same|easier|harder|mixed, layout: mixed|sections}
   function practicePage(items, opts, seed) {

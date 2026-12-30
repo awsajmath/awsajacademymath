@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Let's check your You Do answers.",
-   "ask": "Is Bilal right about the glue stick?",
+   "ask": "Where does the glue stick start in problem 3?",
    "look_for": {
     "right": "1: 8 cm and 5 mm · 2: A: 6 cm and 4 mm · B: 2 cm and 3 mm · 3: It is 5 cm and 4 mm long. The glue stick starts at 1, not at 0. · 4: 6 cm and 4 mm. 6 cm and 1 mm, up to 6 cm and 9 mm.",
-    "mistake": "Circles Yes: forgets the glue stick starts at 6 mm, not at 0."
+    "mistake": "3: Reads the end mark and does not look at the start."
    }
   },
   {

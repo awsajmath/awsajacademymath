@@ -432,7 +432,7 @@
    "I need 12 groups of 6.",
    "Break apart 12 into 10 and 2.",
    "60 + 12 = 72.",
-   "So 10 × 6 + 2 × 6 = 72. Now find another way."
+   "So 10 × 6 + 2 × 6 = 72. There are other ways too."
   ],
   "why": "The groups of 6 add to 12 groups.",
   "say": [
@@ -516,6 +516,6 @@
    "The numbers are 24, 36 and 42."
   ],
   "answer": "24, 36 and 42. 66 needs two 6 cards.",
-  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]}
+  "pic": {"first": true, "see": [["Look at the picture. What can we choose?", [{"k": "own"}, {"k": "eq", "rows": ["?"]}]]], "write": [[{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["?"]}], [{"k": "own"}, {"k": "eq", "rows": ["24, 36 and 42"]}]]}
  }
 }

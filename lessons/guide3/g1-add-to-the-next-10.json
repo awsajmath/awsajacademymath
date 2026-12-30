@@ -249,7 +249,7 @@
    "say": "Say the bond to 10. Then find the number before 70.",
    "ask": "What is the bond to 10 for 1?",
    "look_for": {
-    "right": "69 + 1 = 70 · 68 + 2 = 70 · 67 + 3 = 70. 66 + 4 also works. There are 4 ways.",
+    "right": "69 + 1 = 70 · 68 + 2 = 70 · 67 + 3 = 70 · 66 + 4 = 70. There are 4 ways.",
     "mistake": "Starts in the 70s: 79 + 1 = 80."
    }
   }

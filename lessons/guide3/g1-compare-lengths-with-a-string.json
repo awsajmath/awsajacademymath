@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "How does the string help us?",
+   "ask": "Does the belt stop before the string?",
    "look_for": {
     "right": "1: longer · 2: belt · 3: stick · 4: The belt is between the book and the string. Check: longer than the book, shorter than the string.",
-    "mistake": "4: circles door: does not draw the rug longer."
+    "mistake": "2: Circles scarf: finds the longer one."
    }
   },
   {

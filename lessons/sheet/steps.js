@@ -205,7 +205,10 @@
       D = e && { p: P.map(g => g.p || []), names: P.map(g => g.n), c: P.map(g => g.p && part(g.at || e.at)), at: P.map(g => g.p && part(g.f || e.f)) }; only = true; }
     else if (D) D = Object.assign({}, D, { names: D.p.map(() => D.names), at: D.p.map(() => D.at) });
     if (!D || !(only || KINDS[D.kind])) return false;
-    const NAME = 'Steps', make = x => { if (!only) return Object.assign(KINDS[D.kind](x), { end: ENDS[D.kind](x) }); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
+    // Column method on every problem that adds, subtracts, multiplies or divides, and Area model when it multiplies or divides (Ana, 29 Dec 2026), after its other tools
+    const all4 = m => { const R = root.AwsajAlways; if (!R) return m.tools; const w = m.q || (m.line ? m.line(false, 0) : ''), r = R.read({ words: String(w).replace(/<[^>]+>/g, ' '), key: String(m.ans === undefined ? '' : m.ans), row: m.tools });
+      return m.tools.concat([r.col, r.area].filter(c => c && !m.tools.some(t => t.k === c.k))); };
+    const NAME = 'Steps', make = x => { if (!only) { const o = Object.assign(KINDS[D.kind](x), { end: ENDS[D.kind](x) }); o.tools = all4(o); return o; } let m = null; try { m = Y.T[x[0]](...x.slice(1)); m.tools = all4(m); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
       return { only: true, q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [], end: root.AwsajSheetOwn && root.AwsajSheetOwn.end(x[0], x.slice(1)), slide: x[0] === 'para', graph: x[0] === 'ask', draws: /^(tri|para|cells|ordinal|lines|weigh|ask)$/.test(x[0]) }; };
     const A = () => root.AwsajAplus || {}, nm = (j, i = pg) => (D.names[i] || [])[j] || j + 1;
     let pg = -1, cur = -1, pt = 0, k = 0, M = null;

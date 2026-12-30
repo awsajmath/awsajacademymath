@@ -12,7 +12,7 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | **Multiplication & division** | Sharing & Grouping; Doubles (W32) | Multiplication and Division (W34) | Multiplication and Division (W34) | Multiplication and Division A (W32)<br>Multiplication and Division B (?) | Multiplication and Division A (W05)<br>Multiplication and Division B (W11) | Multiplication and Division B (W08)<br>Multiplication and Division A (W33) | Four Operations (W03)<br>_also: Ratio_ |
 | **Fractions** | · | · | Fractions (W12) | Fractions A (W28) | Fractions (W16) | Fractions A (W11)<br>Fractions B (W16) | Fractions A (W11)<br>Fractions B (W12)<br>Fractions and Decimals (W16) |
 | **Decimals & percentages** | · | · | · | · | · | Decimals (tenths and hundredths) (W18) | Decimals (W05)<br>_also: Fractions and Decimals_ |
-| **Patterns, algebra & ratio** | Consolidation: Patterns & Relationships (W39)<br>_also: Compare Size, Mass & Capacity; Patterns_<br>_also: 3-D Shapes & Patterns_<br>_also: Patterns, Position & Maps_ | · | · | Operations and Algebra (W34) | Operations and Algebra (W14) | Operations and Algebra (W36) | Ratio (W16)<br>Operations and Algebra (W28)<br>Projects & Taskmaster (W34) |
+| **Patterns, algebra & ratio** | Consolidation: Patterns & Relationships (W38)<br>_also: Compare Size, Mass & Capacity; Patterns_<br>_also: 3-D Shapes & Patterns_<br>_also: Patterns, Position & Maps_ | · | · | Operations and Algebra (W34) | Operations and Algebra (W14) | Operations and Algebra (W36) | Ratio (W16)<br>Operations and Algebra (W28)<br>Projects & Taskmaster (W34) |
 | **Measurement: length** | Length, Height & Time (W18) | Length and Height (W14) | Length and Height (W15) | Length and Perimeter (W12) | Length and Perimeter (W22) | · | · |
 | **Measurement: mass capacity** | Compare Size, Mass & Capacity; Patterns (W03)<br>Mass & Capacity (W12) | Mass and Volume (W14) | Mass, Capacity and Temperature (W36) | · | · | · | · |
 | **Measurement: area perimeter volume** | · | · | · | · | Area (W20) | Perimeter and Area (W28)<br>Volume (?) | Area, Perimeter and Volume (W18) |
@@ -43,8 +43,8 @@ Made by `build_unit_map.py` from the site (index.html Units tab + pacing), `sche
 | PK.OA.1 | Addition & Subtraction | add_sub | W29-W29 | 4 (4) | K.OA.A.1, K.OA.A.2 | PK.CC.7 | K.OA.1, PK.CC.8 | 0 |
 | PK.G.5 | Compose & Decompose Shapes | geometry/shape | W30-W32 | 8 (8) | K.G.A.2, K.G.A.3, K.G.B.4, K.G.B.6 | PK.G.4 | K.G.1 | 0 |
 | PK.CC.8 | Sharing & Grouping; Doubles | mult_div (+add_sub) | W32-W34 | 6 (6) | K.OA.A.1 | PK.OA.1 | K.OA.3, PK.G.7 | 0 |
-| PK.G.6 | Patterns, Position & Maps | geometry/position (+algebra) | W34-W39 | 11 (11) | K.G.A.1, K.G.B.5 | · | K.G.3 | 0 |
-| PK.G.7 | Consolidation: Patterns & Relationships | algebra | W39-W39 | 2 (2) |  | PK.CC.8 | G2.OA.4 | 0 |
+| PK.G.6 | Patterns, Position & Maps | geometry/position (+algebra) | W34-W38 | 11 (11) | K.G.A.1, K.G.B.5 | · | K.G.3 | 0 |
+| PK.G.7 | Consolidation: Patterns & Relationships | algebra | W38-W38 | 2 (2) |  | PK.CC.8 | G2.OA.4 | 0 |
 | K.CC.1 | Place Value within 10 | counting | W01-W05 | 16 (15) | K.CC.A.1, K.CC.A.2, K.CC.A.3, K.CC.B.4, K.CC.B.5, K.CC.C.6, K.CC.C.7, K.MD.B.3 | PK.CC.7 | K.CC.2 | 9 |
 | K.CC.2 | Place Value within 20 | counting (+place_value) | W05-W11 | 12 (12) | K.CC.A.3, K.CC.B.4, K.CC.B.5, K.CC.C.7, K.NBT.A.1 | K.CC.1 | K.OA.1, K.OA.2, K.NBT.1, K.NBT.2, K.MD.4, G1.OA.1, G1.NBT.1, G1.MD.4, G1.MD.5 | 0 |
 | K.NBT.1 | Place Value within 50 | place_value | W09-W12 | 9 (9) | K.CC.A.1, K.CC.A.2, K.CC.B.4, K.NBT.A.1 | K.CC.2 | K.NBT.2 | 3 |

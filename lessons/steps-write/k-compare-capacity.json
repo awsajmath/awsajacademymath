@@ -300,7 +300,7 @@
   "steps": [
    "Pick 7 cups for the first one.",
    "The second one holds less. Pick 3 cups.",
-   "So 7 cups > 3 cups. Now find another way."
+   "So 7 cups > 3 cups. There are other ways too."
   ],
   "why": "More cups means a greater capacity.",
   "say": [

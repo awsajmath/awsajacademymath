@@ -444,7 +444,7 @@
   "steps": [
    "Pick 50.",
    "50 is 5 groups of 10.",
-   "So 50 ÷ 10 = 5. Now find another way."
+   "So 50 ÷ 10 = 5. There are other ways too."
   ],
   "why": "Count the groups of 10.",
   "say": [

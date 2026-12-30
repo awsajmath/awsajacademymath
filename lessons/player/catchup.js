@@ -79,13 +79,16 @@
 
   /* ---- Did the group pass? */
   let card = null;
+  const GN = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
   const isOpen = () => !!(card && !card.hidden), S = () => window.AwsajCatchStore;
   function render() {
-    const l = D.lessons[SLUG], st = S().state(STRAND, SLUG), gs = S().groups(STRAND), g = S().group(STRAND), nx = S().next(D, STRAND, SLUG);
+    const l = D.lessons[SLUG], st = S().state(STRAND, SLUG), gs = S().groups(STRAND), g = S().group(STRAND), L = S().list(D, STRAND), here = L.find(x => x.slug === SLUG), nx0 = S().next(D, STRAND, SLUG);
+    // the last lesson of a grade: its step check comes before the next grade (Ana, 30 Dec 2026)
+    const gate = nx0 && here && nx0.grade !== here.grade && S().check(STRAND, here.grade) !== 'p', nx = gate ? null : nx0;
     const t = x => (D.lessons[x] || {}).t || x;
     const pick = gs.length > 1 ? `<div class="cu-gs" role="radiogroup" aria-label="Which group">${gs.map(x => `<button type="button" role="radio" aria-checked="${x.id === g.id}" data-cu-g="${esc(x.id)}">${esc(x.name)}</button>`).join('')}</div>` : '';
     const back = `<a class="cu-back" href="${esc(pathHref())}">Back to the Catch-up path</a>`;
-    const tail = st === 'p' ? (nx ? `<a class="cu-big y" href="${esc(SITE + 'lessons/' + nx.slug + '/' + hash(true))}"><small>Go on. The next lesson:</small>${esc(t(nx.slug))}</a>` : `<p class="cu-end">${esc(S().after(D, STRAND, SLUG))}</p>`) + back
+    const tail = st === 'p' ? (nx ? `<a class="cu-big y" href="${esc(SITE + 'lessons/' + nx.slug + '/' + hash(true))}"><small>Go on. The next lesson:</small>${esc(t(nx.slug))}</a>` : `<p class="cu-end">${esc(gate ? `The ${GN[here.grade]} lessons are done. Give the ${GN[here.grade]} step check next. It is on the Catch-up path.` : S().after(D, STRAND, SLUG))}</p>`) + back
       : st === 'n' ? `<a class="cu-big n" href="${esc(fullHref())}"><small>Teach it again with more time:</small>Open the full lesson</a>` + back : back;
     card.innerHTML = `<div class="cu-in" role="dialog" aria-modal="false" aria-labelledby="cuH"><button type="button" class="cu-x" data-cu="close" title="Close: back to the slide (Esc)">Close</button>` +
       `<p class="cu-k">Catch-up · ${esc(l.t)}${g ? ' · ' + esc(g.name) : ''}</p><h2 id="cuH">Did the group pass?</h2><p class="cu-rl">Pass: about <b>8 of every 10</b> students got both check questions right.</p>${pick}` +

@@ -73,7 +73,8 @@ def _num(s):
 
 
 # ---------------------------------------------------------------- bar charts (the lessons' bar_chart helpers, block diagrams)
-def read_bar(svg):
+def read_bar(svg, empty=False, least=2):
+    """empty: also a chart with no bars drawn yet (data2_params: "Draw the bars.")"""
     T = _texts(svg)
     W, Hh = _box(svg)
     nums = [t for t in T if NUM.match(t["w"]) and not t["rot"]]
@@ -111,7 +112,7 @@ def read_bar(svg):
         cats = sorted(max(cy.values(), key=len), key=lambda t: t["x"]) if cy else []
     else:
         cats = sorted([t for t in words if t["anchor"] == "end"], key=lambda t: t["y"])
-    if not 2 <= len(cats) <= 6:
+    if not least <= len(cats) <= 6:
         return None
     block = sum(1 for r in R if r["stroke"] == "#9a9a9a") >= 3
     bars = [r for r in R if r["fill"] not in WHITE and r["stroke"] == "#222" and r["w"] > 6 and r["h"] > 2]
@@ -134,9 +135,9 @@ def read_bar(svg):
         cols.append(mine[0]["fill"] if mine else None)
     if any(c is None for c in cols):
         known = [c for c in cols if c]
-        if not known:
+        if not known and not empty:
             return None
-        cols = [c or known[0] for c in cols]
+        cols = [c or (known or ["#2f6fd1"])[0] for c in cols]
     title = [t for t in words if not t["rot"] and t["anchor"] == "middle" and t["y"] < min(t2["y"] for t2 in ticks) - 4]
     ylab = [t for t in words if t["rot"]]
     xlab = [t for t in words if o == "h" and t["anchor"] == "middle" and t["y"] > max(t2["y"] for t2 in ticks)]

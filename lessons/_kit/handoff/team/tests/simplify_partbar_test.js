@@ -17,7 +17,7 @@ const editBundle = async (r, fn) => {
 const PORT = +(process.argv[2] || 8977);
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
-const FOLD = { Check: 'Warm-up', Learn: 'I Do' };
+const FOLD = { Check: 'Warm-up', 'Where we are': 'Warm-up', Learn: 'I Do' };
 const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, parts: [
   { key: 'warmup', name: 'Warm-up', slides: 11, levels: { core: `lessons/papers/${slug}/warmup-core.json` } },
   { key: 'homework', name: 'Homework', slides: 9, levels: { core: `lessons/papers/${slug}/homework-core.json` } }]
@@ -35,7 +35,7 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     await p.route('**/lessons/papers/*/parts.json', r => mf === 'none' ? r.fulfill({ status: 404, body: '' }) : r.fulfill({ contentType: 'application/json', body: JSON.stringify(manifest(slug, mf === 'today')) }));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`); await p.waitForTimeout(2800);
     const st = await p.evaluate(() => {
-      const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, part: s.dataset.part, xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
+      const secs = window.AwsajPlayer.slides.map(s => ({ sec: s.dataset.sec, part: s.dataset.part, ms: s.dataset.ms || '', xp: /Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '') }));
       const parts = [...document.querySelectorAll('#partbar .pb-part')].map(x => ({ n: x.dataset.name, dots: x.querySelectorAll('.pb-dot').length }));
       const r = document.querySelector('#partbar').getBoundingClientRect(), hdr = document.querySelector(document.querySelector('#coachRow #partbar') ? '#coachRow' : document.documentElement.classList.contains('aplus') ? '#aphdr' : '#navbar').getBoundingClientRect();   // A+: the Coach layout's row under the top bar
       const kids = [...document.querySelectorAll('#partbar .pb-part, #partbar .pb-pill')].map(x => x.getBoundingClientRect());
@@ -48,11 +48,13 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
     });
     // the track: the 5 parts in order with one dot per slide (Check -> Warm-up, Learn -> I Do; no title), then Extra
     // Practice with a dot per Extra Practice slide when the lesson has them (Tim, 15 Dec)
-    const want = {}; st.secs.forEach(s => { if (s.xp) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
+    const want = {}; st.secs.forEach(s => { if (s.xp || s.ms) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
     const nxp = st.secs.filter(s => s.xp).length; if (nxp) want['Extra Practice'] = nxp;
+    // Advanced Practice (mastery.js): a dot for each type of problem (its chart) and one for its skill page
+    const ms = st.secs.filter(s => s.ms).map(s => s.ms), nms = ms.filter((k, i) => k === 'chart' || (k === 'skill' && ms[i - 1] !== 'skill')).length; if (nms) want['Advanced Practice'] = nms;
     // Homework is the lesson's last part (Tim, 23 Dec), a dot for each of its sections (Facts, This year, Before)
     const nhw = new Set(st.secs.filter(s => s.sec === 'Homework').map(s => s.part)).size; if (nhw) want.Homework = nhw;
-    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit' + (nxp ? ',Extra Practice' : '') + ',Homework', `${tag}: parts ${st.parts.map(x => x.n)}`);
+    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit' + (nxp ? ',Extra Practice' : '') + (nms ? ',Advanced Practice' : '') + ',Homework', `${tag}: parts ${st.parts.map(x => x.n)}`);
     ok(st.parts.every(x => x.dots === want[x.n]), `${tag}: one dot per slide ${JSON.stringify(st.parts)} vs ${JSON.stringify(want)}`);
     ok(st.r[0] >= 0 && st.r[1] <= st.printR + 1 && st.r[2] >= st.hdr[0] - 1 && st.r[3] <= st.hdr[1] + 1, `${tag}: inside the top bar (A+: the Coach row under it), before Print ${st.r}`);
     ok(!st.over, `${tag}: no part or pill overlaps another`);

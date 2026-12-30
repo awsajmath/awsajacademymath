@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What did you find first for 70% of 120?",
+   "ask": "What is 25% of 48?",
    "look_for": {
     "right": "1: 9 · 2: 12 · 3: 10% of 120 = 12 · 20% of 60 = 12 · 25% of 48 = 12. Also 30% of 40, 40% of 30 or 50% of 24.",
-    "mistake": "Writes 12 for 70% of 120: stops at 10%."
+    "mistake": "2: Writes 4.8: finds 10%, not 25%."
    }
   },
   {

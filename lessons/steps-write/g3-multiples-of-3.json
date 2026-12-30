@@ -429,7 +429,7 @@
    "There are 8 groups of 3.",
    "Put 5 groups on one side.",
    "8 − 5 = 3 groups are left.",
-   "So 5 × 3 + 3 × 3 = 8 × 3. Both make 24. Now find another way."
+   "So 5 × 3 + 3 × 3 = 8 × 3. Both make 24. There are other ways too."
   ],
   "why": "All the groups have 3, so we can add the groups.",
   "say": [
@@ -448,7 +448,7 @@
    "Make a number with 2 cards: 12.",
    "Count in 3s: 3, 6, 9, 12.",
    "12 is 4 groups of 3.",
-   "So 12 is a multiple of 3. Now find another way."
+   "So 12 is a multiple of 3. There are other ways too."
   ],
   "why": "A multiple of 3 makes equal groups of 3.",
   "say": [

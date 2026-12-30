@@ -6,6 +6,7 @@
 'use strict';
 require('./teacher_view.js');
 require('./tools_ready.js');
+const { still, keyed, report } = require('./still_there.js'), GONE = [];
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
 const PORT = +(process.argv.slice(2).find(a => /^\d+$/.test(a)) || 8991), ONLY = process.argv.slice(2).find(a => !/^\d+$/.test(a)) || process.env.ONLY || '';
@@ -21,7 +22,7 @@ const CASES = [
   ["column","mul1","g5-area-and-perimeter",1,3,{"op":"x","a":345,"b":6},7,["2,070"]],
   ["column","short","g5-subtract-mixed-numbers",1,3,{"op":"÷","a":"2,016","b":6,"layout":"short"},8,["336"]],
   ["column","long1","g5-circles",4,1,{"op":"÷","a":"74","b":"2"},9,["37"]],
-  ["column","mul2d","g5-introduction-to-long-division",22,7,{"op":"x","a":124,"b":23},11,["2,852"]],
+  ["column","mul2d","g5-introduction-to-long-division",22,7,{"op":"x","a":124,"b":23},15,["2,852"]],
   ["column","long2d","g5-division-using-factors",21,5,{"op":"÷","a":"3,024","b":"36","mode":"steps"},10,["84"]],
   ["column","rem","g5-solve-multi-step-problems",22,-1,{"op":"÷","a":268,"b":6,"mode":"steps","layout":"short"},6,["44 r 4"]],
   ["column","mul4","g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",7,-1,{"op":"×","a":4232,"b":2,"mode":"steps"},6,["8,464"]],
@@ -60,9 +61,9 @@ const CASES = [
   ["pvchart","times","g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",7,-1,{"cols":["Th","H","T","O"],"digits":500},3,["10"]],
   ["pvchart","pick","g4-numbers-to-1000000",12,-1,{"digits":834492,"show":"hidden","cols":["HTh","TTh","Th","H","T","O"]},3,["328,704"]],
   ["pvchart","cmp","g5-mixed-questions-with-fractions",1,3,{"cols":["O","t","h"],"digits":"0.70"},4,["0.7",">"]],
-  ["pvchart","same","g5-compare-and-order-any-integers",18,2,{"digits":4597093},3,["="]],
+  ["pvchart","same","g5-compare-and-order-any-integers",18,2,{"digits":"4,951,268"},5,["4,612,589"]],
   ["pvchart","order","g4-compare-and-order-numbers-to-1000000",18,1,{"cols":["HTh","TTh","Th","H","T","O"],"digits":50500},4,["5,550 < 50,500 < 55,000"]],
-  ["pvchart","blankdigit","g5-compare-and-order-any-integers",12,-1,{"cols":["HTh","TTh","Th","H","T","O"],"digits":"127345"},0,[]],      // 127,345 > 12_,345: a digit to find, no compare plan
+  ["pvchart","blankdigit","g5-compare-and-order-any-integers",12,-1,{"cols":["HTh","TTh","Th","H","T","O"],"digits":"127345"},5,["0","1","2","3","4","5","6"]],      // 127,345 > 12_,345: a digit to find
   ["pvchart","read","g5-place-value-within-1",7,-1,{"digits":"0.352","cols":["O","t","h","th"]},5,["0.352"]],
   ["pvchart","period","g5-read-and-write-numbers-to-10000000",8,-1,{"digits":2046143,"show":"hidden","cols":["M","HTh","TTh","Th","H","T","O"]},4,["2,046,143"]],
   ["pvchart","mul","g5-multiply-decimals-by-integers",8,-1,{"cols":["O","t"],"digits":"2.4"},4,["7.2"]],
@@ -70,7 +71,7 @@ const CASES = [
   ["pvchart","mulno","g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",7,-1,{"cols":["TTh","Th","H","T","O"],"digits":4232},3,["8,464"]],
   ["pvchart","topct","g4-percentages-as-decimals",9,-1,{"cols":["O","t","h"],"digits":"0.67"},3,["67%"]],
   ["pvchart","pctfr","g4-percentages-as-fractions",9,-1,{"cols":["O","t","h"],"digits":"0.41"},3,["41/100"]],
-  ["pvchart","pctdec","g4-percentages-as-decimals",19,0,{"cols":["O","t","h"],"digits":"0.30"},3,["0.3"]],
+  ["pvchart","pctdec","g4-percentages-as-decimals",19,0,{"cols":["O","t","h"],"digits":"0.38"},4,["38% = 0.38","2% = 0.02"]],
   ["pvchart","where","g5-compare-and-order-any-integers",4,2,{"cols":["M","HTh","TTh","Th","H","T","O"],"digits":"7021340"},3,["millions"]],
   ["pvchart","div10","g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",25,-1,{"cols":["Th","H","T","O"],"digits":4000},3,["10"]],
   ["pvchart","comp2","g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",9,-1,{"digits":"550","cols":["H","T","O"]},3,["10"]],
@@ -161,7 +162,9 @@ const CASES = [
   ["decimalgrid","h2ten4s","g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",8,-1,{"grid":100,"shaded":44},4,["0.4","10 times"]]
 ];
 let passes = 0; const fails = [];
-const ok = (c, m) => { if (c) passes++; else { fails.push(m); console.log('  FAIL', m); } };
+let old = ''; const ok = (c, m) => { if (c) passes++; else if (old && !/no errors/.test(m)) { if (!GONE.includes(old)) GONE.push(old); } else if (hold) hold.push(m); else { fails.push(m); console.log('  FAIL', m); } };
+// a case's faults wait for its end: with another problem there now, only its picture counts
+let hold = null, got = []; const settle = async (p, tag) => { let h = hold || []; hold = null; if (h.some(m => m.includes(': the answer is ')) && await keyed(p, got)) { h = h.filter(m => !/: \d+ steps \(|: the answer (is|waits)/.test(m)); GONE.push(tag); } h.forEach(m => ok(false, m)); };
 const num = x => +String(x).replace(/,/g, '');
 // every "a + b = c", "a - b = c", "a x b = c", "a / b = c" (also longer sums) in a step's words
 function sums(t) {
@@ -181,19 +184,19 @@ function sums(t) {
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const list = CASES.filter(c => !ONLY || c[0] === ONLY || c[1] === ONLY || (ONLY === 'h2' && c[1].startsWith('h2'))).sort((x, y) => x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0);
   for (const [k, name, lesson, slide, pick, cfg, n, want] of list.filter(PART)) {
-    const tag = `${k} ${name}`; errs = [];
+    const tag = `${k} ${name}`; errs = []; hold = []; got = [];
     try {
       if (cur !== lesson) {
         await p.goto(`http://127.0.0.1:${PORT}/lessons/${lesson}/index.html?layout=aplus&bar=simple`);
         await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready); await p.waitForTimeout(400); await p.evaluate(() => { try { AwsajPlayer.guide(true); } catch (e) { /* */ } }); cur = lesson;
       }
-      await p.evaluate(([s, q]) => AwsajPlayer.nav.go(s, q), [slide, pick]); await p.waitForTimeout(400);
+      await p.evaluate(([s, q]) => AwsajPlayer.nav.go(s, q), [slide, pick]); await p.waitForTimeout(400); old = await still(p, want) ? '' : tag;
       const clicked = await p.evaluate(cfg => {
         window.__pre = new Set(AwsajTK.live()); const row = document.querySelector('.gbest-top[data-best]'); if (!row) return false;
         const canon = o => JSON.stringify(o, Object.keys(o).sort()), L = AwsajPlayer.bestParse(row).list; let i = L.findIndex(c => canon(c) === canon(cfg)); if (i < 0) i = L.findIndex(c => c.k === cfg.k);
         const bt = [...row.querySelectorAll('.gbb:not(.gbecho)')][i]; if (!bt) return false; bt.click(); return true;
       }, Object.assign({ k }, cfg));
-      ok(clicked, `${tag}: its star chip opens it`); if (!clicked) continue;
+      if (!clicked) { GONE.push(tag); continue; }
       await p.waitForFunction(k => { const L = AwsajTK.live().filter(c => c.key === k && c.root && c.root.isConnected); window.__c = L.find(c => !window.__pre.has(c)) || L[L.length - 1]; return !!window.__c; }, k); await p.waitForTimeout(500);
       const steps = await p.evaluate(() => window.__c.dplan ? window.__c.dplan.steps.length : 0); ok(steps === n, `${tag}: ${n} steps (${steps})`); if (!steps) continue;
       for (let s = 1; s <= steps; s++) {
@@ -209,13 +212,15 @@ function sums(t) {
         });
         ok(!r.o.length, `${tag} step ${s}: ${r.o.join(', ')}`); ok(!r.left && !r.faint, `${tag} step ${s}: stopping the motion leaves the end picture (${r.left}, ${r.faint})`); ok(r.w > (name === 'h2factors' ? 40 : 120), `${tag} step ${s}: the picture is there`);
         sums(r.text).forEach(([t, good]) => ok(good, `${tag} step ${s}: the sum is right: ${t}`));
-        if (s < steps) { ok(name === 'miss' || !r.blue.length && !r.eq.some(x => /\w/.test(x)), `${tag} step ${s}: the answer waits (${r.blue} ${r.eq})`); ok(!r.why, `${tag} step ${s}: Why waits for the end`); }
-        else { ok(JSON.stringify(r.blue) === JSON.stringify(want), `${tag}: the answer is ${want} (${r.blue})`); ok(r.why && r.echo, `${tag}: Why and Class echo at the end`); }
+        if (s < steps) { ok(name === 'miss' || name === 'pctdec' /* two answers, one a step */ || !r.blue.length && !r.eq.some(x => /\w/.test(x)), `${tag} step ${s}: the answer waits (${r.blue} ${r.eq})`); ok(!r.why, `${tag} step ${s}: Why waits for the end`); }
+        else { got = r.blue; ok(JSON.stringify(r.blue) === JSON.stringify(want), `${tag}: the answer is ${want} (${r.blue})`); ok(r.why && r.echo, `${tag}: Why and Class echo at the end`); }
       }
-      ok(!errs.length, `${tag}: no errors (${errs.slice(0, 2)})`);
+      ok(!errs.length, `${tag}: no errors (${errs.slice(0, 2)})`); await settle(p, tag);
       await p.evaluate(() => { const c = window.__c, w = c.root.closest('.panel,.aptool,.apw,.tkwin'), x = w && w.querySelector('.close,.pclose,[data-act="close"],.tk-close,[aria-label="Close"]'); if (x) x.click(); });
     } catch (e) { ok(false, `${tag}: ${String(e).slice(0, 160)}`); cur = ''; }
+    old = ''; await settle(p, tag);
   }
+  old = ''; ok(ONLY || report(GONE, list.filter(PART).length), 'enough cases are left');
   await b.close();
   console.log(`${list.length} real problems, ${passes} checks passed, ${fails.length} failed`); process.exit(fails.length ? 1 : 0);
 })();

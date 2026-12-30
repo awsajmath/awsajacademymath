@@ -24,7 +24,7 @@ const CASES = [
   ['Challenge window', 'index.html', g3(p => tap(p, '[data-challenge]')), '#chPop .sfb2', 'Answer guide is wrong'],
   ['Group window', 'index.html', g3(p => tap(p, 'a[href*="#slides&group"]')), '#gpPop .sfb2'],
   ['Assign window', 'index.html', g3(p => tap(p, '[data-assign-lesson]')), '.asg .sfb2', "Link doesn't work"],
-  ['Print window', 'index.html', g3(p => tap(p, 'a[href$="#print"]')), '.prp .sfb2', 'Pages cut off'],
+  ['Print window', 'index.html', g3(async p => { await tap(p, '.ll-pdf'); await tap(p, '#gpPop .gp-p'); }), '.prp .sfb2', 'Pages cut off'],
   ['More resources', 'index.html', g3(p => tap(p, 'button:has-text("More resources")')), '.mr-h .sfb2', 'Link is broken'],
   ['Standard window', 'index.html', g3(async p => { await tap(p, 'button:has-text("More resources")'); await W(p, 1200); await tap(p, '[data-std]'); }), '.sp-pop .sfb2', 'Wrong standard'],
   ['Guide window', 'guides.html', js(() => window.AwsajGuides, () => AwsajGuides.open('groups', 0)), '.awg .sfb2'],
@@ -54,10 +54,10 @@ let bad = 0; const ok = (y, n) => { if (!y) bad++; console.log((y ? 'ok   ' : 'F
       await p.click(F[1]); await W(p, 400); if (posts.length !== 1 || !/a test b/.test(posts[0].note)) throw new Error('sent ' + posts.length);
       ok(!errs.length, name + (errs.length ? ': ' + errs[0] : ''));
     } catch (e) { ok(false, name + ': ' + String(e.message).split('\n')[0].slice(0, 200)); } await c.close(); };
-  // a page made to print, in its own tab
-  const tab = async () => { const c = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await c.newPage(); try { await p.goto(B + les(G3, '#print')); await W(p, 2500);
-    const [q] = await Promise.all([c.waitForEvent('page'), p.click('button:has-text("Print what is checked")')]); await q.waitForSelector(PILL, { timeout: 30000 }); await q.click(PILL);
-    ok(/Page to print/.test(await q.innerText('#sfbM .sub')), 'The lesson\u2019s print tab'); await q.emulateMedia({ media: 'print' }); ok(!await q.isVisible(PILL), 'not on the paper'); } catch (e) { ok(false, 'print tab: ' + e.message.split('\n')[0]); } await c.close(); };
+  // a page made to print, in its own tab (a lesson prints from its own window since 28 Dec; Number Fluency still opens a tab)
+  const tab = async () => { const c = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await c.newPage(); try { await p.goto(B + 'number-fluency.html'); await p.waitForFunction(() => window.AwsajNF); await W(p, 1000); await p.click('[data-do=rec]'); await W(p, 1200);
+    const [q] = await Promise.all([c.waitForEvent('page'), p.locator('#nfRoot [data-act*="print"]:visible').first().click()]); await q.waitForSelector(PILL, { timeout: 30000 }); await q.click(PILL);
+    ok(/Page to print/.test(await q.innerText('#sfbM .sub')), 'A print tab'); await q.emulateMedia({ media: 'print' }); ok(!await q.isVisible(PILL), 'not on the paper'); } catch (e) { ok(false, 'print tab: ' + e.message.split('\n')[0]); } await c.close(); };
   await Promise.all([tab(), ...[0, 1, 2, 3].map(async () => { while (list.length) await one(list.shift()); })]);
   await b.close(); console.log(bad ? bad + ' failed' : 'all passed'); process.exit(bad ? 1 : 0);
 })();

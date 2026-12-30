@@ -22463,54 +22463,6 @@
 "refit": true
 },
 {
-"dir": "g4-multiplication-and-division-b",
-"form": "priority-post",
-"n": "3",
-"was": "c2454ae46002",
-"q": "b45-g4-area1",
-"at": "3",
-"fit": [
-0.66,
-0.8
-],
-"kfit": [
-0.6,
-0.75
-],
-"week": "W09",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "the same question as on Version A (25 Dec)",
-"refit": true
-},
-{
-"dir": "g4-multiplication-and-division-b",
-"form": "priority-post",
-"n": "4",
-"was": "a4b2ae6b3777",
-"q": "b45-g4-area2",
-"at": "4",
-"fit": [
-0.66,
-0.8
-],
-"kfit": [
-0.6,
-0.75
-],
-"week": "W09",
-"pacings": [
-"S",
-"P",
-"E"
-],
-"old": "the same question as on Version A (25 Dec)",
-"refit": true
-},
-{
 "dir": "g5-converting-units",
 "form": "standard-post",
 "n": "5",

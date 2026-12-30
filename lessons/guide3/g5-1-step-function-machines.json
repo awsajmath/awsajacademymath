@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What rule takes 2 to 10, 5 to 25 and 10 to 50?",
+   "ask": "How many bicycles have 18 wheels?",
    "look_for": {
     "right": "1: 43 · 2: 5 · 3: 4, 10, 9, 32 · 4: 21 + 2 = 23 · 5: 350 ÷ 10 = 35 · 6: 18 · 7: 24 → ÷ 3 → 8 · 24 → ÷ 4 → 6 · 24 → ÷ 2 → 12. Also ÷ 1, ÷ 6, ÷ 8, ÷ 12 or ÷ 24.",
-    "mistake": "Writing + 8 from the first pair only."
+    "mistake": "3: Writing 36 (18 × 2) instead of 18 ÷ 2 = 9."
    }
   },
   {

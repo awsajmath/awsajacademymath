@@ -209,6 +209,7 @@
   "keep": [0, {"k": "gk", "p": [["fr", [[15, 3]]], ["eq", "5 × 3 = [15]", 34]]}, 2, {"k": "gk", "p": [["fr", [[15, 3]], {"g": [2]}], ["eq", "15 + 2 = [17]", 34], ["opt", ["7/3", "10/3", ["17/3", "now"], "15/3"]]]}]
  },
  "youdo-7": {
+   "boxes": ["30"],
   "goal": "We find: an improper fraction between 3 5/7 and 5 2/7.",
   "steps": [
    "3 5/7: 3 × 7 = 21. 21 + 5 = 26. It is 26/7.",
@@ -443,7 +444,7 @@
    "Put 2 for the whole. 3 fifths is less than 1.",
    "2 wholes = 10 fifths.",
    "10 + 3 = 13.",
-   "So 2 and 3 fifths = 13 fifths. Now find another way."
+   "So 2 and 3 fifths = 13 fifths. There are other ways too."
   ],
   "why": "1 whole is 5 fifths, so 2 wholes are 10 fifths.",
   "say": [

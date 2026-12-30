@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What did you multiply by for 20 blue?",
+   "ask": "What did we do to 5 to get 30?",
    "look_for": {
     "right": "1: 20 wheels (× 5) · 2: 36 boys (× 6) · 3: For every 2 red, there are 3 blue · For every 4 red, there are 6 blue · For every 6 red, there are 9 blue. These are 6 groups, 3 groups and 2 groups.",
-    "mistake": "Adds 16 to 7 instead of multiplying by 5."
+    "mistake": "2: Adds 25 to 6: writes 31."
    }
   },
   {

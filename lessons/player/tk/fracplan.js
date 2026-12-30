@@ -437,7 +437,8 @@
     }
     /* a + ? = t (make a whole when t = 1) */
     function pMiss(a, t, o) {
-      o = o || {}; const D = lcm(a.d, t.d); if (D < 2 || D > (o.dec || D === 1000 ? 1000 : 100)) return null; const ca = a.c * D / a.d, ct = t.c * D / t.d, S = ct - ca, W = Math.max(1, Math.ceil(ct / D)); if (S <= 0 || W > 8 || W * D > (o.dec || D === 1000 ? 3000 : 140)) return null;
+      o = o || {}; if (t.mix && a.d === 1 && a.t === a.c + '/1') a = Object.assign({}, a, { t: String(a.c) });      // a whole beside a mixed number is written 3, not 3/1
+      const D = lcm(a.d, t.d); if (D < 2 || D > (o.dec || D === 1000 ? 1000 : 100)) return null; const ca = a.c * D / a.d, ct = t.c * D / t.d, S = ct - ca, W = Math.max(1, Math.ceil(ct / D)); if (S <= 0 || W > 8 || W * D > (o.dec || D === 1000 ? 3000 : 140)) return null;
       const one = near(t.v, 1), rt = o.dec ? decT(S, D) : S % D ? (S > D && (t.mix || a.mix || t.d === 1) ? mx(S, D) : T(S, D)) : t.d > 1 && !t.mix && !a.mix ? T(S, D) : String(S / D), tt = one ? '1 whole' : t.t, conv = a.d !== D && a.d !== 1;
       const goal = one ? `1 whole is ${o.dec ? `${D} ${U(D, D)}` : T(D, D)}` : `${t.t} is ${cntW(ct, D)}`, few = D * W <= 24;
       return { kind: one ? 'make-whole' : 'missing', ans: S / D, st: [

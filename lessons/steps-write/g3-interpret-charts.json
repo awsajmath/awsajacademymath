@@ -378,7 +378,7 @@
    "1 circle is 2 children.",
    "6 children are 3 circles.",
    "Draw 2 circles for Blue. Draw 2 + 3 = 5 for Red.",
-   "So Red has 10 children and Blue has 4: 6 more. Now find another way."
+   "So Red has 10 children and Blue has 4: 6 more. There are other ways too."
   ],
   "why": "Each circle is worth 2, so 3 circles are worth 6.",
   "say": [

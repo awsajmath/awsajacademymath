@@ -11,7 +11,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | G1 | 7 | 42 | 310 | 118 (38%) | 0 |
 | G2 | 10 | 60 | 366 | 158 (43%) | 0 |
 | G3 | 11 | 66 | 534 | 173 (32%) | 0 |
-| G4 | 13 | 74 | 583 | 170 (29%) | 0 |
+| G4 | 13 | 74 | 585 | 170 (29%) | 0 |
 | G5 | 13 | 70 | 440 | 114 (25%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.MD.4 Time, G1.G.3 Position and Direction, G1.MD.3 Mass, Capacity and Temperature, G1.OA.2 Multiplication and Division, G2.OA.2 Multiplication and Division B, G3.MD.3 Money, G4.MD.4 Volume, G5.MD.3 Statistics.
@@ -845,9 +845,9 @@ Pre Part 1: none (PK4: no grade below).
 
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
-| Standard pacing | 11 | 6 | 6 / 6 | 0 of 12 | W39 | 0 FAIL, 29 WARN |
-| Priority pacing | 5 | 5 | 5 / 5 | 0 of 10 | W39 | 0 FAIL, 18 WARN |
-| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W39 | 0 FAIL, 14 WARN |
+| Standard pacing | 11 | 6 | 6 / 6 | 0 of 12 | W38 | 0 FAIL, 29 WARN |
+| Priority pacing | 5 | 5 | 5 / 5 | 0 of 10 | W38 | 0 FAIL, 18 WARN |
+| Essential pacing | 2 | 2 | 4 / 4 | 0 of 8 | W38 | 0 FAIL, 14 WARN |
 
 ### Standard pacing
 
@@ -863,7 +863,7 @@ Pre Part 1: none (PK4: no grade below).
 | Explore mapping | `PK_Explore_mapping` | W37 | K.G.A.1 | 4 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
 | Represent maps with models | `PK_Represent_maps_with_models` | W37 |  | 5 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 | Create own maps from familiar places | `PK_Create_own_maps_from_familiar_places` | W37 |  | sampled | sampled |
-| Create own maps and plans from story situations | `PK_Create_own_maps_and_plans_from_story_situations` | W39 |  | 6 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
+| Create own maps and plans from story situations | `PK_Create_own_maps_and_plans_from_story_situations` | W38 |  | 6 (K.G.A.1, K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
 
 - WARN ccss: PK.G.6 Standard pre 1: K.G.A.1: the lesson has no code; the unit's code
 - WARN ccss: PK.G.6 Standard pre 1: K.G.B.5: the lesson has no code; the unit's code
@@ -886,7 +886,7 @@ Pre Part 1: none (PK4: no grade below).
 | Create own pattern rules | `PK_Create_own_pattern_rules` | W35 |  | 2 (K.G.A.1, K.G.B.5; You Do 1; as in the lesson, no number to change) | 2 (You Do 3) |
 | Replicate and build scenes and constructions | `PK_Replicate_and_build_scenes_and_constructions` | W36 | K.G.B.5 | 3 (K.G.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
 | Describe positions | `PK_Describe_positions` | W37 | K.G.A.1 | 4 (K.G.A.1; You Do 1; as in the lesson, no number to change) | 4 (You Do 2) |
-| Explore mapping | `PK_Explore_mapping` | W39 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Explore mapping | `PK_Explore_mapping` | W38 | K.G.A.1 | 5 (K.G.A.1; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
 
 - WARN ccss: PK.G.6 Priority pre 1: K.G.A.1: the lesson has no code; the unit's code
 - WARN ccss: PK.G.6 Priority pre 1: K.G.B.5: the lesson has no code; the unit's code
@@ -1891,7 +1891,7 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
 | Standard pacing | 15 | 8 | 8 / 8 | 12 of 16 | W11 | 0 FAIL, 12 WARN |
-| Priority pacing | 12 | 8 | 8 / 8 | 12 of 16 | W11 | 0 FAIL, 8 WARN |
+| Priority pacing | 15 | 8 | 8 / 8 | 12 of 16 | W11 | 0 FAIL, 12 WARN |
 | Essential pacing | 9 | 8 | 8 / 8 | 8 of 16 | W11 | 0 FAIL, 9 WARN |
 
 ### Standard pacing
@@ -1922,16 +1922,21 @@ Pre Part 1 (all pacings): grades PK, K, G1; 12 questions; gate 0 FAIL, 6 WARN.
 |---|---|---|---|---|---|
 | Represent numbers to 100 | `G2_Represent_numbers_to_100` | W01 | 2.NBT.A.1 | sampled | sampled |
 | Break apart numbers to 100 | `G2_Partition_numbers_to_100` | W01 | 2.NBT.A.1, 2.NBT.A.3, 1.NBT.B.2 | sampled | sampled |
-| Hundreds | `G2_Hundreds` | W02 | 2.NBT.A.1 | 1 (2.NBT.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
-| Represent numbers to 1,000 | `G2_Represent_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 2 (2.NBT.A.1, 2.NBT.A.3; You Do 4; numbers changed) | 2 (You Do 4) |
-| Break apart numbers to 1,000 | `G2_Partition_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 3 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 1) |
-| Read and write numbers to 1,000 in words, numerals and expanded form | `G2_Read_write_numbers_to_1000` | W02 | 2.NBT.A.3 | 4 (2.NBT.A.3; You Do 7; numbers changed) | 4 (You Do 7) |
+| Hundreds | `G2_Hundreds` | W01 | 2.NBT.A.1 | 1 (2.NBT.A.1; You Do 1; numbers changed) | 1 (You Do 1) |
+| Represent numbers to 1,000 | `G2_Represent_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | sampled | sampled |
+| Break apart numbers to 1,000 | `G2_Partition_numbers_to_1000` | W02 | 2.NBT.A.1, 2.NBT.A.3 | 2 (2.NBT.A.1, 2.NBT.A.3; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
 | Break apart numbers to 1,000 in different ways | `G2_Flexible_partitioning_of_numbers_to_1000` | W02 | 2.NBT.A.3 | sampled | sampled |
-| Hundreds, tens and ones | `G2_Hundreds_tens_and_ones` | W03 | 2.NBT.A.1 | sampled | sampled |
+| Read and write numbers to 1,000 in words, numerals and expanded form | `G2_Read_write_numbers_to_1000` | W02 | 2.NBT.A.3 | 3 (2.NBT.A.3; You Do 7; numbers changed) | 3 (You Do 7) |
+| Hundreds, tens and ones | `G2_Hundreds_tens_and_ones` | W02 | 2.NBT.A.1 | sampled | sampled |
+| Find 1, 10 or 100 more or less | `G2_Find_1_10_or_100_more_or_less` | W03 | 2.NBT.B.8 | 4 (2.NBT.A.2; You Do 4; numbers changed) | 4 (You Do 4) |
 | Compare numbers to 1,000 | `G2_Compare_numbers_to_1000` | W03 | 2.NBT.A.4 | 5 (2.NBT.A.4; You Do 1; numbers changed) | 5 (You Do 1) |
-| Number line to 100 | `G2_Number_line_to_100` | W03 | 2.MD.B.6, 2.NBT.A.1 | 6 (2.MD.B.6, 2.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Number line to 1,000 | `G2_Number_line_to_1000` | W04 | 2.MD.B.6, 2.NBT.A.1 | 7 (2.MD.B.6, 2.NBT.A.1; You Do 4; numbers changed) | 7 (You Do 4) |
+| Order numbers to 1,000 | `G2_Order_numbers_to_1000` | W03 | 2.NBT.A.4 | sampled | sampled |
+| Count in 50s | `G2_Count_in_50s` | W03 | 2.NBT.A.2 | 6 (2.NBT.A.2; You Do 1; numbers changed) | 6 (You Do 1) |
+| Number line to 100 | `G2_Number_line_to_100` | W04 | 2.MD.B.6, 2.NBT.A.1 | 7 (2.MD.B.6, 2.NBT.A.1; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
+| Number line to 1,000 | `G2_Number_line_to_1000` | W04 | 2.MD.B.6, 2.NBT.A.1 | sampled | sampled |
 | Estimate on a number line to 1,000 | `G2_Estimate_on_a_number_line_to_1000` | W04 | 2.MD.B.6, 2.NBT.A.1 | 8 (2.MD.B.6, 2.NBT.A.1; You Do 1; numbers changed) | 8 (You Do 1) |
+
+- WARN coverage: G2.NBT.1 Priority: 2.NBT.B.8: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)
 
 ### Essential pacing
 
@@ -3122,7 +3127,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
 | Standard pacing | 12 | 12 | 12 / 12 | 0 of 24 | W10 | 0 FAIL, 25 WARN |
-| Priority pacing | 6 | 6 | 8 / 8 | 0 of 16 | W10 | 0 FAIL, 16 WARN |
+| Priority pacing | 9 | 9 | 9 / 9 | 0 of 18 | W10 | 0 FAIL, 18 WARN |
 | Essential pacing | 9 | 9 | 9 / 9 | 0 of 18 | W10 | 0 FAIL, 18 WARN |
 
 ### Standard pacing
@@ -3148,12 +3153,15 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 6 questions; gate 0 FAIL, 2 WARN.
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply a 2-digit number by a 2-digit number (area model) | `G4_Multiply_2digit_by_2digit_area_model` | W08 | 4.NBT.B.5 | 1 (4.NBT.B.5; Exit ticket 1; as in the lesson, no number to change); 2 (4.NBT.B.5; You Do 1; as in the lesson, no number to change) | 1 (You Do 2); 2 (Exit ticket 2) |
-| Multiply a 2-digit number by a 1-digit number | `G3_Multiply_2digit_by_1digit` | W08 | 4.NBT.B.5, 3.NBT.A.3 | 5 (4.NBT.B.5; Exit ticket 2; as in the lesson, no number to change) | 5 (You Do 1) |
-| Multiply a 3-digit number by a 1-digit number | `G3_Multiply_a_3_digit_number_by_a_1_digit_number` | W08 | 4.NBT.B.5 | 6 (4.NBT.B.5; You Do 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
-| Divide with an area model | `G4_Divide_with_an_area_model` | W09 | 4.NBT.B.6 | 3 (4.NBT.B.6; Exit ticket 1; as in the lesson, no number to change); 4 (4.NBT.B.6; Exit ticket 2; as in the lesson, no number to change) | 3 (Exit ticket 1); 4 (Exit ticket 1) |
-| Divide a 2-digit number by a 1-digit number - with remainders | `G2_Divide_2digit_by_1digit_with_remainders` | W09 | 4.NBT.B.6, 4.OA.A.3, 3.OA.A.2 | 7 (4.NBT.B.6, 4.OA.A.3; You Do 1; as in the lesson, no number to change) | 7 (You Do 2) |
-| Divide a 3-digit number by a 1-digit number | `G3_Divide_a_3_digit_number_by_a_1_digit_number` | W09 | 4.NBT.B.6 | 8 (4.NBT.B.6; You Do 1; as in the lesson, no number to change) | 8 (Exit ticket 1) |
+| Multiply a 2-digit number by a 1-digit number | `G3_Multiply_2digit_by_1digit` | W08 | 4.NBT.B.5, 3.NBT.A.3 | 6 (4.NBT.B.5; Exit ticket 2; as in the lesson, no number to change) | 6 (You Do 1) |
+| Multiply up to a 4-digit number by a 1-digit number | `G4_Multiply_up_to_4digit_by_1digit` | W08 | 4.NBT.B.5 | 1 (4.NBT.B.5; Exit ticket 1; as in the lesson, no number to change) | 1 (You Do 1) |
+| Multiply a 3-digit number by a 1-digit number | `G3_Multiply_a_3_digit_number_by_a_1_digit_number` | W08 | 4.NBT.B.5 | 7 (4.NBT.B.5; You Do 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
+| Multiply a 2-digit number by a 2-digit number (area model) | `G4_Multiply_2digit_by_2digit_area_model` | W09 | 4.NBT.B.5 | 2 (4.NBT.B.5; Exit ticket 1; as in the lesson, no number to change) | 2 (You Do 1) |
+| Multiply a 2-digit number by a 2-digit number | `G4_Multiply_2digit_by_2digit` | W09 | 4.NBT.B.5 | 3 (4.NBT.B.5; Exit ticket 1; as in the lesson, no number to change) | 3 (You Do 2) |
+| Divide with an area model | `G4_Divide_with_an_area_model` | W09 | 4.NBT.B.6 | 4 (4.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 4 (Exit ticket 2) |
+| Divide a 2-digit number by a 1-digit number - with remainders | `G2_Divide_2digit_by_1digit_with_remainders` | W09 | 4.NBT.B.6, 4.OA.A.3, 3.OA.A.2 | 8 (4.NBT.B.6, 4.OA.A.3; You Do 1; as in the lesson, no number to change) | 8 (You Do 2) |
+| Divide a 3-digit number by a 1-digit number | `G3_Divide_a_3_digit_number_by_a_1_digit_number` | W09 | 4.NBT.B.6 | 9 (4.NBT.B.6; You Do 1; as in the lesson, no number to change) | 9 (Exit ticket 1) |
+| Divide a 4-digit number by a 1-digit number | `G4_Divide_4digit_by_1digit` | W10 | 4.NBT.B.6 | 5 (4.NBT.B.6; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
 
 ### Essential pacing
 

@@ -148,10 +148,10 @@
   {
    "n": 17,
    "say": "Let's check your You Do answers.",
-   "ask": "How many pencils are in 1 box?",
+   "ask": "What times 4 makes 80?",
    "look_for": {
     "right": "1: 20; 20; 4; 5 · 2: 200; 200 · 3: 20; 3 · 4: 240 ÷ 4 = 60 · 240 ÷ 6 = 40 · 240 ÷ 40 = 6. Also 240 ÷ 60 = 4.",
-    "mistake": "4: writes 3: uses 15 ÷ 5 but forgets 150 is 15 tens."
+    "mistake": "3: Writes 2: forgets 80 is 8 tens, so it is 20."
    }
   },
   {

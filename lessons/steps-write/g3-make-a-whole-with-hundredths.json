@@ -183,7 +183,7 @@
    "Pick an amount less than 0.50: 0.20.",
    "QR 1 is 100 hundredths.",
    "100 − 20 = 80 hundredths.",
-   "So Ali has QR 0.80 left. Now find another way."
+   "So Ali has QR 0.80 left. There are other ways too."
   ],
   "why": "100 hundredths make 1 whole.",
   "say": [
@@ -272,7 +272,7 @@
    "The hundredths must add to 10: 3 and 7.",
    "That makes 1 tenth. Now the tenths must add to 9: 2 and 7.",
    "23 + 77 = 100 hundredths.",
-   "So 0.23 + 0.77 = 1. Now find another way."
+   "So 0.23 + 0.77 = 1. There are other ways too."
   ],
   "why": "100 hundredths make 1 whole.",
   "say": [

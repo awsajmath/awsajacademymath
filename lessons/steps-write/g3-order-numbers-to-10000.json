@@ -454,7 +454,7 @@
    "The first number is a little more than 4,085: 4,090.",
    "The next number is more than 4,090: 4,100.",
    "4,100 is less than 4,120.",
-   "So 4,085 < 4,090 < 4,100 < 4,120. Now find another way."
+   "So 4,085 < 4,090 < 4,100 < 4,120. There are other ways too."
   ],
   "why": "Compare the thousands, then the hundreds, then the tens.",
   "say": [

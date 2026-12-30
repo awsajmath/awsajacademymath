@@ -12,7 +12,7 @@ let passes = 0, fails = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const nItems = d => (d.sections || [{ items: d.items || [] }]).reduce((a, s) => a + (s.items || []).length, 0);
 (async () => {
-  const dir = path.join(ROOT, 'lessons/papers'), slugs = fs.readdirSync(dir).filter(x => x !== 'fluency' && fs.statSync(path.join(dir, x)).isDirectory()); // fluency/: the grade ladders (warmups-all), not a lesson
+  const dir = path.join(ROOT, 'lessons/papers'), slugs = fs.readdirSync(dir).filter(x => x !== 'fluency' && !/-mixed-review-\d+$/.test(x) && fs.statSync(path.join(dir, x)).isDirectory()); // fluency/: the grade ladders (warmups-all), not a lesson; a mixed review day has no warm-up or homework paper
   const papers = [];
   for (const s of slugs) {
     // every lesson folder in lessons/papers has a parts.json (an Exit-only lesson too: land_papers.py --parts-only writes it)

@@ -286,7 +286,7 @@
    "Pick a number of layers: 2.",
    "Pick the cubes in 1 layer: 7.",
    "2 layers of 7 cubes are 14 cubes.",
-   "So the volume is 14 cm³. It is between 12 and 18. Now find another way."
+   "So the volume is 14 cm³. It is between 12 and 18. There are other ways too."
   ],
   "why": "Each layer adds the same number of cubes.",
   "say": [

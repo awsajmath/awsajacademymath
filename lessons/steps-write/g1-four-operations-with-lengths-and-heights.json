@@ -286,7 +286,7 @@
    "Pick a cube of 5 cm.",
    "Count: 5, 10, 15, 20.",
    "That is 4 cubes.",
-   "So 4 cubes of 5 cm make 20 cm. Now find another way."
+   "So 4 cubes of 5 cm make 20 cm. There are other ways too."
   ],
   "why": "Equal cubes make equal jumps.",
   "say": [
@@ -400,7 +400,7 @@
    "Pick rope B: 5 cm.",
    "Double 5 cm = 10 cm. That is rope A.",
    "10 + 5 = 15.",
-   "So the total length is 15 cm. Now find another way."
+   "So the total length is 15 cm. There are other ways too."
   ],
   "why": "Double means 2 times the same length.",
   "say": [

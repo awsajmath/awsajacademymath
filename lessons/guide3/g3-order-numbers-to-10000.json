@@ -130,7 +130,7 @@
   {
    "n": 15,
    "say": "In this problem we order 3 numbers with counters.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1,230 < 2,130 < 3,020",
     "mistake": "Orders by the ones."
@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we order 4 numbers from greatest to smallest.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "8,200 > 8,079 > 1,322 > 728",
     "mistake": "Puts 728 first (7 is big)."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we write missing digits so the numbers are in order.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "Many answers, for example 3,525 < 3,760 < 3,858",
     "mistake": "Writes digits that break the order."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Let's check your answers.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "1: 1,230 < 2,130 < 3,020 · 2: 8,200 > 8,079 > 1,322 > 728 · 3: Many answers, for example 3,525 < 3,760 < 3,858",
     "mistake": "Orders by the ones."

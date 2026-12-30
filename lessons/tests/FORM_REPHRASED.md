@@ -2,7 +2,7 @@
 
 Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one typed answer in the Google Form (items.json form_prompt, answer; the picture is the Form image; help = the read-aloud line). Built by render_unit_test.py and render_rung_test.py.
 
-## Rephrased (2416)
+## Rephrased (2412)
 
 | Test | Item | Paper | Form | Form answer |
 |---|---|---|---|---|
@@ -317,11 +317,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-place-value | standard-pre 2 | Break apart 518. | Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them. | 500; 10; 8 |
 | g2-place-value | standard-pre 7 | This line goes from 0 to 50 with 5 intervals. What is each interval worth? | This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them. | 10; 10 |
 | g2-place-value | standard-post 7 | Draw an arrow to estimate where 75 belongs. | Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them. | 70; 80 |
-| g2-place-value | priority-pre 2 | Complete the part-whole model. | Complete the part-whole model. The parts are 600, 30 and 8. What is the whole? Type the number. | 638 |
-| g2-place-value | priority-pre 3 | Break apart 518. | Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them. | 500; 10; 8 |
-| g2-place-value | priority-pre 6 | This line goes from 0 to 50 with 5 intervals. What is each interval worth? | This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them. | 10; 10 |
-| g2-place-value | priority-post 2 | Complete the part-whole model. | Complete the part-whole model. The parts are 700, 30 and 5. What is the whole? Type the number. | 735 |
-| g2-place-value | priority-post 6 | Draw an arrow to estimate where 75 belongs. | Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them. | 70; 80 |
+| g2-place-value | priority-pre 2 | Break apart 518. | Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them. | 500; 10; 8 |
+| g2-place-value | priority-pre 7 | This line goes from 0 to 50 with 5 intervals. What is each interval worth? | This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them. | 10; 10 |
+| g2-place-value | priority-post 7 | Draw an arrow to estimate where 75 belongs. | Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them. | 70; 80 |
 | g2-place-value | essential-pre 3 | Complete the part-whole model. | Complete the part-whole model. The parts are 600, 30 and 8. What is the whole? Type the number. | 638 |
 | g2-place-value | essential-pre 4 | Break apart 518. | Break apart 518. 518 = (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them. | 500; 10; 8 |
 | g2-place-value | essential-pre 5 | Complete. | Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 5; 2; 8; 528 |
@@ -586,10 +584,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g4-multiplication-and-division-b | standard-post 10 | Estimate 198 × 3. Then work it out. | Estimate 198 × 3. Then work it out. Estimate: 200 × 3 = (a) ___ 198 × 3 = (b) ___ Type the answers in order, with a ; between them. | 600; 594 |
 | g4-multiplication-and-division-b | standard-post 11 | Find 636 ÷ 6. Break apart. | Find 636 ÷ 6. Break apart. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
 | g4-multiplication-and-division-b | standard-post 12 | Count the groups of 4. Complete. | Count the groups of 4. Complete. 19 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 3 |
-| g4-multiplication-and-division-b | priority-pre 7 | Count the groups of 3. Complete. | Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 2 |
-| g4-multiplication-and-division-b | priority-post 6 | Estimate 198 × 3. Then work it out. | Estimate 198 × 3. Then work it out. Estimate: 200 × 3 = (a) ___ 198 × 3 = (b) ___ Type the answers in order, with a ; between them. | 600; 594 |
-| g4-multiplication-and-division-b | priority-post 7 | Count the groups of 4. Complete. | Count the groups of 4. Complete. 19 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 3 |
-| g4-multiplication-and-division-b | priority-post 8 | Find 636 ÷ 6. Break apart. | Find 636 ÷ 6. Break apart. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
+| g4-multiplication-and-division-b | priority-pre 8 | Count the groups of 3. Complete. | Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 2 |
+| g4-multiplication-and-division-b | priority-post 3 | Use the area model: 31 × 12. | Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 300; 10; 60; 2; 372 |
+| g4-multiplication-and-division-b | priority-post 5 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 0; 3,102 |
+| g4-multiplication-and-division-b | priority-post 7 | Estimate 198 × 3. Then work it out. | Estimate 198 × 3. Then work it out. Estimate: 200 × 3 = (a) ___ 198 × 3 = (b) ___ Type the answers in order, with a ; between them. | 600; 594 |
+| g4-multiplication-and-division-b | priority-post 8 | Count the groups of 4. Complete. | Count the groups of 4. Complete. 19 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 3 |
+| g4-multiplication-and-division-b | priority-post 9 | Find 636 ÷ 6. Break apart. | Find 636 ÷ 6. Break apart. 600 ÷ 6 = (a) ___ 36 ÷ 6 = (b) ___ 636 ÷ 6 = (c) ___ Type the answers in order, with a ; between them. | 100; 6; 106 |
 | g4-multiplication-and-division-b | essential-pre 8 | Count the groups of 3. Complete. | Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 4; 2 |
 | g4-multiplication-and-division-b | essential-post 3 | Use the area model: 31 × 12. | Use the area model: 31 × 12. 31 × 12 = (a) ___ + (b) ___ + (c) ___ + (d) ___ = (e) ___ Type the answers in order, with a ; between them. | 300; 10; 60; 2; 372 |
 | g4-multiplication-and-division-b | essential-post 5 | Work out 9,306 ÷ 3. What goes in the tens place? | Work out 9,306 ÷ 3. What goes in the tens place? In the tens place I write (a) ___ 9,306 ÷ 3 = (b) ___ Type the answers in order, with a ; between them. | 0; 3,102 |
@@ -1067,14 +1067,17 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g2-essential | essential-w35 2 | A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? | A red ribbon is 55 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them. | 55; 38; 17 |
 | quiz-g2-essential | essential-w36 1 | I know 6 + 4 = 10. Complete. | I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them. | 100; 1,000 |
 | quiz-g2-essential | essential-w36 3 | Complete the sentence. | Complete the sentence. There are (a) ___ equal groups of (b) ___ . Type the answers in order, with a ; between them. | 2; 5 |
-| quiz-g2-priority | priority-w02 2 | What number is shown? | What number is shown? (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 2; 5; 8; 258 |
-| quiz-g2-priority | priority-w02 5 | Complete the part-whole model. | Complete the part-whole model. The whole is 243. The parts are 100, ___ and 3. What is the missing part? Type the number. | 140 |
-| quiz-g2-priority | priority-w02 6 | Draw 50 with lines and dots. | Draw 50 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 5; 0 |
-| quiz-g2-priority | priority-w03 1 | Complete. | Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 5; 2; 8; 528 |
-| quiz-g2-priority | priority-w03 3 | Count in 5s. Fill in the missing numbers. | Count in 5s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them. | 30; 35; 45 |
-| quiz-g2-priority | priority-w03 4 | Complete the number line. | Complete the number line. 0, 10, 20, (a) ___, (b) ___, 50, 60, (c) ___, 80, (d) ___, 100. Type the answers in order, with a ; between them. | 30; 40; 70; 90 |
-| quiz-g2-priority | priority-w04 1 | Write the missing numbers. | Write the missing numbers. Type the 2 answers in order, with a ; between them. | 140; 170 |
-| quiz-g2-priority | priority-w04 2 | Circle the closer number. | Circle the closer number. Is the arrow closer to 400 or 500? | 400 |
+| quiz-g2-priority | priority-w02 1 | What number is shown? | What number is shown? (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 2; 5; 8; 258 |
+| quiz-g2-priority | priority-w02 4 | Complete the part-whole model. | Complete the part-whole model. The whole is 243. The parts are 100, ___ and 3. What is the missing part? Type the number. | 140 |
+| quiz-g2-priority | priority-w02 7 | Draw 50 with lines and dots. | Draw 50 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them. | 5; 0 |
+| quiz-g2-priority | priority-w03 3 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 115; 122; 205 |
+| quiz-g2-priority | priority-w03 4 | Count the counters in 2s. | Count the counters in 2s. Type the 5 answers in order, with a ; between them. | 6; 8; 10; 12; 14 |
+| quiz-g2-priority | priority-w03 5 | Count in 50s. Fill in the track. | Count in 50s. Fill in the track. Type the 4 answers in order, with a ; between them. | 350; 400; 450; 500 |
+| quiz-g2-priority | priority-w03 7 | Find the missing numbers. | Find the missing numbers. 62 = 50 + (a) ___ 62 = (b) ___ + 32 Type the answers in order, with a ; between them. | 12; 30 |
+| quiz-g2-priority | priority-w04 1 | Complete the number line. | Complete the number line. 0, 10, 20, (a) ___, (b) ___, 50, 60, (c) ___, 80, (d) ___, 100. Type the answers in order, with a ; between them. | 30; 40; 70; 90 |
+| quiz-g2-priority | priority-w04 2 | Write the missing numbers. | Write the missing numbers. Type the 2 answers in order, with a ; between them. | 140; 170 |
+| quiz-g2-priority | priority-w04 3 | Circle the closer number. | Circle the closer number. Is the arrow closer to 400 or 500? | 400 |
+| quiz-g2-priority | priority-w04 4 | Write the value of the 3. | Write the value of the 3. 137: (a) ___ 390: (b) ___ Type the answers in order, with a ; between them. | 30; 300 |
 | quiz-g2-priority | priority-w05 3 | Write the missing numbers. | Write the missing numbers. Type the 2 answers in order, with a ; between them. | 140; 160 |
 | quiz-g2-priority | priority-w06 1 | 5 + 6: use a double. | 5 + 6: use a double. 5 + 5 + (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 1; 11 |
 | quiz-g2-priority | priority-w06 2 | Think of the add fact. Then subtract. | Think of the add fact. Then subtract. 3 + (a) ___ = 11 11 − 3 = (b) ___ Type the answers in order, with a ; between them. | 8; 8 |
@@ -1116,12 +1119,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g2-priority | priority-w33 4 | Use 8 − 5 = 3. | Use 8 − 5 = 3. 80 − 50 = (a) ___ 800 − 500 = (b) ___ Type the answers in order, with a ; between them. | 30; 300 |
 | quiz-g2-priority | priority-w35 1 | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? | 21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them. | 35; 35; 25 |
 | quiz-g2-priority | priority-w35 2 | Circle the pairs. Is 7 odd or even? | Circle the pairs. (a) ___ pairs. (b) ___ left over. Is 7 odd or even? 7 is (c) ___ Type the answers in order, with a ; between them. | 3; 1; odd |
-| quiz-g2-priority | priority-w36 2 | A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? | A red ribbon is 65 cm. A blue ribbon is 38 cm. How much longer is the red ribbon? (a) ___ − (b) ___ = ? ? = (c) ___ Type the answers in order, with a ; between them. | 65; 38; 27 |
-| quiz-g2-priority | priority-w36 3 | Complete the sentence. | Complete the sentence. There are (a) ___ equal groups of (b) ___ . Type the answers in order, with a ; between them. | 5; 2 |
-| quiz-g2-priority | priority-w37 1 | Count in 50s. Fill in the track. | Count in 50s. Fill in the track. Type the 4 answers in order, with a ; between them. | 350; 400; 450; 500 |
-| quiz-g2-priority | priority-w37 3 | Write two multiplications for the array. | Write two multiplications for the array. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them. | 2; 4; 8; 4; 2; 8 |
-| quiz-g2-priority | priority-w38 1 | Order from smallest to greatest. | Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them. | 115; 122; 205 |
-| quiz-g2-priority | priority-w38 3 | 46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? | 46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Answer: (i) ___ books Type the answers in order, with a ; between them. | 53 |
 | quiz-g2-standard | standard-w02 1 | What number is shown? | What number is shown? (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 2; 5; 8; 258 |
 | quiz-g2-standard | standard-w02 3 | Complete the part-whole model. | Complete the part-whole model. The whole is 243. The parts are 100, ___ and 3. What is the missing part? Type the number. | 140 |
 | quiz-g2-standard | standard-w02 5 | Complete. | Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them. | 5; 2; 8; 528 |
@@ -1364,9 +1361,11 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-priority | priority-w07 2 | 1,366 + 2,418 = 3,784. Write a subtraction that checks it. | 1,366 + 2,418 = 3,784. Write a subtraction that checks it. 3,784 − (a) ___ = (b) ___ Type the answers in order, with a ; between them. | 2,418; 1,366 |
 | quiz-g4-priority | priority-w07 6 | Write <, > or =. | Write <, > or =. 52,400 (a) ___ 52,040 8,999 (b) ___ 10,000 Type the answers in order, with a ; between them. | >; < |
 | quiz-g4-priority | priority-w08 5 | Round 9,877. | Round 9,877. to the nearest 10: (a) ___ to the nearest 100: (b) ___ to the nearest 1,000: (c) ___ Type the answers in order, with a ; between them. | 9,880; 9,900; 10,000 |
-| quiz-g4-priority | priority-w09 1 | Count the jumps of 3. Complete. | Count the jumps of 3. Complete. 20 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
-| quiz-g4-priority | priority-w09 5 | Find 60 × 4. | Find 60 × 4. 6 × 4 = (a) ___ 6 tens × 4 = (b) ___ tens 60 × 4 = (c) ___ Type the answers in order, with a ; between them. | 24; 24; 240 |
-| quiz-g4-priority | priority-w10 5 | Subtract. Is there an exchange? | Subtract. (a) ___ Is there an exchange? Type Yes or No: (b) ___ Type the answers in order, with a ; between them. | 27,808; Yes |
+| quiz-g4-priority | priority-w09 2 | Use the facts. | Use the facts. 8 × 7 = (a) ___ 8 × 70 = (b) ___ 23 × 3 = (c) ___ 23 × 30 = (d) ___ Type the answers in order, with a ; between them. | 56; 560; 69; 690 |
+| quiz-g4-priority | priority-w09 3 | Count the jumps of 3. Complete. | Count the jumps of 3. Complete. 20 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
+| quiz-g4-priority | priority-w09 7 | Find 80 ÷ 4. | Find 80 ÷ 4. 8 ÷ 4 = (a) ___ 8 tens ÷ 4 = (b) ___ tens 80 ÷ 4 = (c) ___ Type the answers in order, with a ; between them. | 2; 2; 20 |
+| quiz-g4-priority | priority-w10 1 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
+| quiz-g4-priority | priority-w11 1 | Complete. Show the × arrows. | Complete. Show the × arrows. Top arrow: × (a) ___ Bottom arrow: × (b) ___ 1/4 = (c) ___ /12 Type the answers in order, with a ; between them. | 3; 3; 3 |
 | quiz-g4-priority | priority-w13 4 | Find 26 ÷ 4. | Find 26 ÷ 4. 26 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them. | 6; 2 |
 | quiz-g4-priority | priority-w15 2 | Find the missing mixed number. | Find the missing mixed number. 1 2/5 + ___ = 4 4/5. Type it like this: 5 1/2. | 3 2/5 |
 | quiz-g4-priority | priority-w17 1 | Complete. | Complete. 1/9 + 1/9 + 1/9 + 1/9 = ___ × 1/9 | 4 |
@@ -1393,9 +1392,6 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-priority | priority-w35 4 | Write the factors of 25. Is 25 prime? | Write the factors of 25. Is 25 prime? Factors, smallest first: (a) ___ (b) ___ (c) ___ Prime, Yes or No? (d) ___ Type the answers in order, with a ; between them. | 1; 5; 25; No |
 | quiz-g4-priority | priority-w36 3 | A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh? | A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh? d = (a) ___ × (b) ___ d = (c) ___ pounds Type the answers in order, with a ; between them. | 4; 9; 36 |
 | quiz-g4-priority | priority-w37 2 | A boat takes 8. 60 people ride. How many trips are needed? | A boat takes 8. 60 people ride. How many trips are needed? 60 ÷ 8 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ trips Type the answers in order, with a ; between them. | 7; 8 |
-| quiz-g4-priority | priority-w38 2 | Use the facts. | Use the facts. 8 × 7 = (a) ___ 8 × 70 = (b) ___ 23 × 3 = (c) ___ 23 × 30 = (d) ___ Type the answers in order, with a ; between them. | 56; 560; 69; 690 |
-| quiz-g4-priority | priority-w38 3 | Work out 4,628 ÷ 2, one place at a time. | Work out 4,628 ÷ 2, one place at a time. 4 thousands ÷ 2 = (a) ___ thousands 6 hundreds ÷ 2 = (b) ___ hundreds 2 tens ÷ 2 = (c) ___ ten 8 ones ÷ 2 = (d) ___ ones 4,628 ÷ 2 = (e) ___ Type the answers in order, with a ; between them. | 2; 3; 1; 4; 2,314 |
-| quiz-g4-priority | priority-w38 5 | Use 42 × 3 = 126. Complete. | Use 42 × 3 = 126. Complete. 42 × 30 = (a) ___ 42 × 300 = (b) ___ 420 × 3 = (c) ___ Type the answers in order, with a ; between them. | 1,260; 12,600; 1,260 |
 | quiz-g4-standard | standard-w01 1 | Count back in 1,000s. | Count back in 1,000s. Type the 3 answers in order, with a ; between them. | 7,000; 6,000; 5,000 |
 | quiz-g4-standard | standard-w02 5 | Break apart 438,390. | Break apart 438,390. 438,390 = (a) ___ + (b) ___ + (c) ___ + (d) ___ + (e) ___ Type the answers in order, with a ; between them. | 400,000; 30,000; 8,000; 300; 90 |
 | quiz-g4-standard | standard-w03 3 | Write <, > or =. | Write <, > or =. 538,204 (a) ___ 538,402 87,650 (b) ___ 87,560 Type the answers in order, with a ; between them. | <; > |
@@ -2423,7 +2419,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-statistics-data-pk | rung-post 2 | Circle all the acorns. | Circle all the acorns. How many do you circle? Type the number. | 3 |
 | rung-statistics-data-pk | rung-postb 1 | Circle all the star buttons. | Circle all the star buttons. How many do you circle? Type the number. | 3 |
 
-## Paper only: the teacher marks the paper copy and enters right / wrong (1599)
+## Paper only: the teacher marks the paper copy and enters right / wrong (1598)
 
 | Test | Item | Paper | Answer |
 |---|---|---|---|
@@ -2598,7 +2594,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | g2-length-and-perimeter | essential-pre 2 | Measure the length and the width of your desk in cm. Find the difference. | Answers vary: length − width |
 | g2-length-and-perimeter | essential-post 7 | The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser. | 2: 1 X |
 | g2-place-value | standard-post 2 | Complete the part-whole model. | 50 and 7 |
-| g2-place-value | priority-post 3 | Complete the part-whole model. | 50 and 7 |
+| g2-place-value | priority-post 2 | Complete the part-whole model. | 50 and 7 |
 | g2-place-value | essential-post 4 | Complete the part-whole model. | 50 and 7 |
 | g2-shape | standard-pre 5 | Draw a rectangle that is not a square. | Any rectangle with 2 long and 2 short sides |
 | g2-shape | priority-pre 6 | Draw the last side. Make a triangle. | Join the top vertex to the bottom left vertex |
@@ -3307,9 +3303,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-essential | essential-w30 5 | Write QR 9 and 4 dh as a decimal. | QR 9.04 |
 | quiz-g4-essential | essential-w33 2 | Circle all the prime numbers. | 53, 59, 61, 67, 71, 73, 79 |
 | quiz-g4-priority | priority-w04 4 | Complete the chain. | 300, 3,000 |
-| quiz-g4-priority | priority-w12 1 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
-| quiz-g4-priority | priority-w12 2 | Shade the bars. Write the fractions in order, smallest first. | 2/7, 2/5, 2/3 |
-| quiz-g4-priority | priority-w12 4 | Circle the fractions equivalent to 5/7. | 10/14 and 50/70 |
+| quiz-g4-priority | priority-w12 2 | Make the denominators the same. Write <, > or =. | 2/3 = 8/12, so 2/3 > 7/12 |
+| quiz-g4-priority | priority-w12 3 | Shade the bars. Write the fractions in order, smallest first. | 2/7, 2/5, 2/3 |
 | quiz-g4-priority | priority-w15 3 | Complete the part-whole model. | 4/7 |
 | quiz-g4-priority | priority-w16 5 | Ali has 2 5/8 bottles of juice. Omar has 3 1/8 bottles. Who has more juice? | 2 5/8 < 3 1/8. Omar has more because 3 wholes is more than 2 wholes. |
 | quiz-g4-priority | priority-w18 4 | What could the missing numerators be? Find two ways. | Any two numbers that add to 9: e.g |

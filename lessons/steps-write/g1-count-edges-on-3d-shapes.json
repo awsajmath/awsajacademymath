@@ -462,7 +462,7 @@
    "A cube has 12 edges.",
    "A sphere has 0 edges.",
    "12 is more than 0.",
-   "So a cube has more edges than a sphere. Now find another way."
+   "So a cube has more edges than a sphere. There are other ways too."
   ],
   "why": "Count the edges, then compare the numbers.",
   "say": [

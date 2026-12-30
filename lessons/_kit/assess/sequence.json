@@ -119,14 +119,14 @@
 "name": "Visualize, build and map",
 "domain": "Visualize, build and map",
 "from": "W34",
-"to": "W39"
+"to": "W38"
 },
 {
 "id": "18",
 "name": "Make connections",
 "domain": "Make connections",
-"from": "W39",
-"to": "W39"
+"from": "W38",
+"to": "W38"
 }
 ],
 "weeks": [
@@ -2703,13 +2703,6 @@
 {
 "wk": "W38",
 "block": "17",
-"standard": [],
-"priority": [],
-"essential": []
-},
-{
-"wk": "W39",
-"block": "17",
 "standard": [
 {
 "slug": "pk-create-own-maps-and-plans-from-story-situations",
@@ -2764,6 +2757,13 @@
 "review": false
 }
 ]
+},
+{
+"wk": "W39",
+"block": null,
+"standard": [],
+"priority": [],
+"essential": []
 }
 ]
 },
@@ -5673,23 +5673,373 @@
 {
 "wk": "W36",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "k-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"K.OA.A.1",
+"K.CC.B.5",
+"K.CC.C.6",
+"K.G.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.2",
+"K.NBT.A.1",
+"K.MD.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"K.OA.A.4",
+"K.CC.B.5",
+"K.CC.C.7",
+"K.G.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"K.OA.A.2",
+"K.CC.B.4",
+"K.NBT.A.1",
+"K.MD.B.3"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "k-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"K.OA.A.1",
+"K.CC.B.5",
+"K.CC.C.6",
+"K.G.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.2",
+"K.NBT.A.1",
+"K.MD.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"K.OA.A.4",
+"K.CC.B.5",
+"K.CC.C.7",
+"K.G.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"K.OA.A.2",
+"K.CC.B.4",
+"K.NBT.A.1",
+"K.MD.B.3"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "k-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"K.OA.A.1",
+"K.CC.B.5",
+"K.CC.C.6",
+"K.G.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.2",
+"K.NBT.A.1",
+"K.MD.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"K.OA.A.4",
+"K.CC.B.5",
+"K.CC.C.7",
+"K.G.A.2"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W37",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "k-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"K.OA.A.2",
+"K.CC.A.2",
+"K.CC.C.7",
+"K.G.A.1"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.5",
+"K.NBT.A.1",
+"K.MD.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"K.OA.A.2",
+"K.CC.B.4",
+"K.CC.C.7",
+"K.G.B.4"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.2",
+"K.NBT.A.1",
+"K.MD.A.1"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "k-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"K.OA.A.2",
+"K.CC.A.2",
+"K.CC.C.7",
+"K.G.A.1"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.5",
+"K.NBT.A.1",
+"K.MD.A.2"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.2",
+"K.NBT.A.1",
+"K.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.4",
+"K.CC.C.6",
+"K.G.A.1"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "k-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"K.OA.A.2",
+"K.CC.B.4",
+"K.NBT.A.1",
+"K.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.5",
+"K.NBT.A.1",
+"K.MD.A.2"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W38",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "k-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.4",
+"K.CC.C.6",
+"K.G.A.1"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.1",
+"K.OA.A.4",
+"K.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-11",
+"name": "Mixed review 11",
+"ccss": [
+"K.OA.A.2",
+"K.CC.A.3",
+"K.CC.C.7",
+"K.G.B.4"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.4",
+"K.NBT.A.1",
+"K.MD.A.1"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "k-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.1",
+"K.OA.A.4",
+"K.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-11",
+"name": "Mixed review 11",
+"ccss": [
+"K.OA.A.2",
+"K.CC.A.3",
+"K.CC.C.7",
+"K.G.B.4"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.4",
+"K.NBT.A.1",
+"K.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-13",
+"name": "Mixed review 13",
+"ccss": [
+"K.OA.A.1",
+"K.CC.A.1",
+"K.CC.C.6",
+"K.G.A.1"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "k-mixed-review-11",
+"name": "Mixed review 11",
+"ccss": [
+"K.OA.A.2",
+"K.CC.A.3",
+"K.CC.C.7",
+"K.G.B.4"
+],
+"review": true
+},
+{
+"slug": "k-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"K.OA.A.3",
+"K.CC.B.4",
+"K.NBT.A.1",
+"K.MD.A.1"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W39",
@@ -8660,6 +9010,17 @@
 "1.NBT.B.3"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.C.6",
+"1.G.A.1",
+"1.MD.B.3"
+],
+"review": true
 }
 ],
 "priority": [
@@ -8686,6 +9047,17 @@
 "1.G.A.3"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.C.6",
+"1.G.A.1",
+"1.MD.B.3"
+],
+"review": true
 }
 ],
 "essential": [
@@ -8696,6 +9068,39 @@
 "1.NBT.C.4"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.C.6",
+"1.G.A.1",
+"1.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.A.1",
+"1.G.A.3",
+"1.MD.C.4"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"1.NBT.A.1",
+"1.OA.C.6",
+"1.G.A.3",
+"1.MD.A.2"
+],
+"review": true
 }
 ]
 },
@@ -8726,6 +9131,17 @@
 "1.G.A.3"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.A.1",
+"1.G.A.3",
+"1.MD.C.4"
+],
+"review": true
 }
 ],
 "priority": [
@@ -8753,6 +9169,17 @@
 "1.NBT.C.4"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.A.1",
+"1.G.A.3",
+"1.MD.C.4"
+],
+"review": true
 }
 ],
 "essential": [
@@ -8763,6 +9190,39 @@
 "1.NBT.C.4"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"1.NBT.A.1",
+"1.OA.C.6",
+"1.G.A.3",
+"1.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.A.2",
+"1.G.A.1",
+"1.MD.C.4"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"1.NBT.B.2",
+"1.NBT.C.4",
+"1.G.A.3",
+"1.MD.A.1"
+],
+"review": true
 }
 ]
 },
@@ -8786,6 +9246,28 @@
 "3.NF.A.3.B"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"1.NBT.B.3",
+"1.OA.B.4",
+"1.G.A.1",
+"1.MD.C.4"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"1.NBT.A.1",
+"1.OA.C.6",
+"1.G.A.3",
+"1.MD.A.2"
+],
+"review": true
 }
 ],
 "priority": [
@@ -8805,6 +9287,28 @@
 "3.NF.A.3.B"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"1.NBT.B.3",
+"1.OA.B.4",
+"1.G.A.1",
+"1.MD.C.4"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"1.NBT.A.1",
+"1.OA.C.6",
+"1.G.A.3",
+"1.MD.A.2"
+],
+"review": true
 }
 ],
 "essential": [
@@ -8816,6 +9320,39 @@
 "3.NF.A.3.B"
 ],
 "review": false
+},
+{
+"slug": "g1-mixed-review-14",
+"name": "Mixed review 14",
+"ccss": [
+"1.NBT.C.4",
+"1.NBT.C.5",
+"1.G.A.3",
+"1.OA.C.5"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-19",
+"name": "Mixed review 19",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.C.6",
+"1.G.A.1",
+"1.OA.D.8"
+],
+"review": true
+},
+{
+"slug": "g1-mixed-review-20",
+"name": "Mixed review 20",
+"ccss": [
+"1.NBT.B.2",
+"1.OA.C.6",
+"1.G.A.1",
+"1.G.A.3"
+],
+"review": true
 }
 ]
 },
@@ -8926,6 +9463,14 @@
 "1.NBT.B.2"
 ],
 "review": false
+},
+{
+"slug": "g2-hundreds",
+"name": "Hundreds",
+"ccss": [
+"2.NBT.A.1"
+],
+"review": false
 }
 ],
 "essential": [
@@ -9003,14 +9548,6 @@
 ],
 "priority": [
 {
-"slug": "g2-hundreds",
-"name": "Hundreds",
-"ccss": [
-"2.NBT.A.1"
-],
-"review": false
-},
-{
 "slug": "g2-represent-numbers-to-1000",
 "name": "Represent numbers to 1,000",
 "ccss": [
@@ -9041,6 +9578,14 @@
 "name": "Break apart numbers to 1,000 in different ways",
 "ccss": [
 "2.NBT.A.3"
+],
+"review": false
+},
+{
+"slug": "g2-hundreds-tens-and-ones",
+"name": "Hundreds, tens and ones",
+"ccss": [
+"2.NBT.A.1"
 ],
 "review": false
 }
@@ -9122,16 +9667,24 @@
 ],
 "priority": [
 {
-"slug": "g2-hundreds-tens-and-ones",
-"name": "Hundreds, tens and ones",
+"slug": "g2-find-1-10-or-100-more-or-less",
+"name": "Find 1, 10 or 100 more or less",
 "ccss": [
-"2.NBT.A.1"
+"2.NBT.B.8"
 ],
 "review": false
 },
 {
 "slug": "g2-compare-numbers-to-1000",
 "name": "Compare numbers to 1,000",
+"ccss": [
+"2.NBT.A.4"
+],
+"review": false
+},
+{
+"slug": "g2-order-numbers-to-1000",
+"name": "Order numbers to 1,000",
 "ccss": [
 "2.NBT.A.4"
 ],
@@ -9147,11 +9700,10 @@
 "review": false
 },
 {
-"slug": "g2-number-line-to-100",
-"name": "Number line to 100",
+"slug": "g2-count-in-50s",
+"name": "Count in 50s",
 "ccss": [
-"2.MD.B.6",
-"2.NBT.A.1"
+"2.NBT.A.2"
 ],
 "review": false
 }
@@ -9213,6 +9765,15 @@
 }
 ],
 "priority": [
+{
+"slug": "g2-number-line-to-100",
+"name": "Number line to 100",
+"ccss": [
+"2.MD.B.6",
+"2.NBT.A.1"
+],
+"review": false
+},
 {
 "slug": "g2-number-line-to-1000",
 "name": "Number line to 1,000",
@@ -11208,6 +11769,22 @@
 },
 {
 "event": "Domain exam \u00b7 Measurement & Data"
+},
+{
+"slug": "g2-find-1-10-or-100-more-or-less",
+"name": "Find 1, 10 or 100 more or less",
+"ccss": [
+"2.NBT.B.8"
+],
+"review": true
+},
+{
+"slug": "g2-count-in-50s",
+"name": "Count in 50s",
+"ccss": [
+"2.NBT.A.2"
+],
+"review": true
 }
 ],
 "essential": [
@@ -11247,6 +11824,14 @@
 }
 ],
 "priority": [
+{
+"slug": "g2-order-numbers-to-1000",
+"name": "Order numbers to 1,000",
+"ccss": [
+"2.NBT.A.4"
+],
+"review": true
+},
 {
 "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
 "name": "Partition a rectangle into rows and columns of squares",
@@ -11915,15 +12500,96 @@
 {
 "wk": "W36",
 "block": "E",
-"standard": [],
+"standard": [
+{
+"slug": "g2-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.G.A.1",
+"2.MD.C.8"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"2.NBT.A.4",
+"2.NBT.B.5",
+"2.MD.C.7",
+"2.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"2.NBT.A.3",
+"2.OA.B.2",
+"2.MD.D.10",
+"2.MD.A.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"2.NBT.B.8",
+"2.NBT.B.7",
+"2.OA.C.4",
+"2.MD.C.8"
+],
+"review": true
+}
+],
 "priority": [
 {
-"slug": "g2-find-1-10-or-100-more-or-less",
-"name": "Find 1, 10 or 100 more or less",
+"slug": "g2-mixed-review-1",
+"name": "Mixed review 1",
 "ccss": [
-"2.NBT.B.8"
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.G.A.1",
+"2.MD.C.8"
 ],
-"review": false
+"review": true
+},
+{
+"slug": "g2-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"2.NBT.A.4",
+"2.NBT.B.5",
+"2.MD.C.7",
+"2.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"2.NBT.A.3",
+"2.OA.B.2",
+"2.MD.D.10",
+"2.MD.A.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"2.NBT.B.8",
+"2.NBT.B.7",
+"2.OA.C.4",
+"2.MD.C.8"
+],
+"review": true
 }
 ],
 "essential": [
@@ -11935,40 +12601,325 @@
 "2.NBT.B.9"
 ],
 "review": false
+},
+{
+"slug": "g2-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.G.A.1",
+"2.MD.C.8"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"2.NBT.A.4",
+"2.NBT.B.5",
+"2.MD.C.7",
+"2.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"2.NBT.A.3",
+"2.OA.B.2",
+"2.MD.D.10",
+"2.MD.A.4"
+],
+"review": true
 }
 ]
 },
 {
 "wk": "W37",
 "block": "E",
-"standard": [],
-"priority": [
+"standard": [
 {
-"slug": "g2-count-in-50s",
-"name": "Count in 50s",
+"slug": "g2-mixed-review-5",
+"name": "Mixed review 5",
 "ccss": [
-"2.NBT.A.2"
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.MD.C.7",
+"2.OA.A.1"
 ],
-"review": false
+"review": true
+},
+{
+"slug": "g2-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"2.NBT.A.4",
+"2.OA.B.2",
+"2.MD.A.1",
+"2.OA.C.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"2.NBT.A.3",
+"2.NBT.B.7",
+"2.MD.D.10",
+"2.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.OA.C.3",
+"2.MD.C.7"
+],
+"review": true
 }
 ],
-"essential": []
+"priority": [
+{
+"slug": "g2-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.MD.C.7",
+"2.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"2.NBT.A.4",
+"2.OA.B.2",
+"2.MD.A.1",
+"2.OA.C.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"2.NBT.A.3",
+"2.NBT.B.7",
+"2.MD.D.10",
+"2.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.OA.C.3",
+"2.MD.C.7"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g2-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.MD.C.7",
+"2.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"2.NBT.A.2",
+"2.NBT.B.7",
+"2.G.A.2",
+"2.MD.C.8"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.OA.A.1",
+"2.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-13",
+"name": "Mixed review 13",
+"ccss": [
+"2.NBT.A.2",
+"2.NBT.B.6",
+"2.G.A.3",
+"2.MD.B.5"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W38",
 "block": "E",
-"standard": [],
-"priority": [
+"standard": [
 {
-"slug": "g2-order-numbers-to-1000",
-"name": "Order numbers to 1,000",
+"slug": "g2-mixed-review-9",
+"name": "Mixed review 9",
 "ccss": [
-"2.NBT.A.4"
+"2.NBT.A.2",
+"2.NBT.B.7",
+"2.G.A.2",
+"2.MD.C.8"
 ],
-"review": false
+"review": true
+},
+{
+"slug": "g2-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.MD.A.1",
+"2.OA.C.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-11",
+"name": "Mixed review 11",
+"ccss": [
+"2.MD.B.6",
+"2.OA.B.2",
+"2.MD.C.8",
+"2.MD.D.9"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.OA.A.1",
+"2.G.A.1"
+],
+"review": true
 }
 ],
-"essential": []
+"priority": [
+{
+"slug": "g2-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"2.NBT.A.2",
+"2.NBT.B.7",
+"2.G.A.2",
+"2.MD.C.8"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.MD.A.1",
+"2.OA.C.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-11",
+"name": "Mixed review 11",
+"ccss": [
+"2.MD.B.6",
+"2.OA.B.2",
+"2.MD.C.8",
+"2.MD.D.9"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.OA.A.1",
+"2.G.A.1"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g2-mixed-review-15",
+"name": "Mixed review 15",
+"ccss": [
+"2.NBT.A.1",
+"2.MD.B.6",
+"2.MD.D.10",
+"2.MD.C.8"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-19",
+"name": "Mixed review 19",
+"ccss": [
+"2.NBT.A.1",
+"2.NBT.B.7",
+"2.MD.C.7",
+"2.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-20",
+"name": "Mixed review 20",
+"ccss": [
+"2.NBT.B.5",
+"2.MD.C.8",
+"2.NBT.A.4",
+"2.OA.C.4"
+],
+"review": true
+},
+{
+"slug": "g2-mixed-review-21",
+"name": "Mixed review 21",
+"ccss": [
+"2.MD.A.4",
+"2.MD.D.10",
+"2.NBT.A.3",
+"2.OA.B.2"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W39",
@@ -14992,23 +15943,428 @@
 {
 "wk": "W36",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "g3-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"3.OA.A.1",
+"3.MD.D.8",
+"3.NBT.A.2",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"3.MD.C.7",
+"3.NBT.A.1",
+"3.MD.A.1",
+"3.OA.A.2"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"3.NBT.A.2",
+"3.MD.B.3",
+"3.NF.A.2",
+"3.OA.C.7"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"3.G.A.1",
+"3.OA.D.8",
+"3.NF.A.3.B",
+"3.MD.D.8"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "g3-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"3.OA.A.1",
+"3.MD.D.8",
+"3.NBT.A.2",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"3.MD.C.7",
+"3.NBT.A.1",
+"3.MD.A.1",
+"3.OA.A.2"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"3.NBT.A.2",
+"3.MD.B.3",
+"3.NF.A.2",
+"3.OA.C.7"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"3.G.A.1",
+"3.OA.D.8",
+"3.NF.A.3.B",
+"3.MD.D.8"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g3-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"3.OA.A.1",
+"3.MD.D.8",
+"3.NBT.A.2",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"3.MD.C.7",
+"3.NBT.A.1",
+"3.MD.A.1",
+"3.OA.A.2"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"3.NBT.A.2",
+"3.MD.B.3",
+"3.NF.A.2",
+"3.OA.C.7"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"3.G.A.1",
+"3.OA.D.8",
+"3.NF.A.3.B",
+"3.MD.D.8"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W37",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "g3-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"3.NBT.A.1",
+"3.OA.C.7",
+"3.MD.C.7",
+"3.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"3.MD.B.4",
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"3.OA.D.8",
+"3.MD.A.2",
+"3.OA.C.7",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"3.G.A.1",
+"3.OA.A.3",
+"3.MD.C.6",
+"3.NF.A.3.B"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "g3-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"3.NBT.A.1",
+"3.OA.C.7",
+"3.MD.C.7",
+"3.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"3.MD.B.4",
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"3.OA.D.8",
+"3.MD.A.2",
+"3.OA.C.7",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"3.G.A.1",
+"3.OA.A.3",
+"3.MD.C.6",
+"3.NF.A.3.B"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g3-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"3.NBT.A.1",
+"3.OA.C.7",
+"3.MD.C.7",
+"3.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"3.MD.B.4",
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"3.OA.D.8",
+"3.MD.A.2",
+"3.OA.C.7",
+"3.NF.A.3.D"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"3.G.A.1",
+"3.OA.A.3",
+"3.MD.C.6",
+"3.NF.A.3.B"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W38",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "g3-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"3.MD.A.2",
+"3.NBT.A.2",
+"3.OA.B.6",
+"3.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1",
+"3.MD.C.5"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-11",
+"name": "Mixed review 11",
+"ccss": [
+"3.MD.A.1",
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"3.NBT.A.3",
+"3.OA.A.2",
+"3.MD.D.8",
+"3.NBT.A.1"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "g3-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"3.MD.A.2",
+"3.NBT.A.2",
+"3.OA.B.6",
+"3.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1",
+"3.MD.C.5"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-12",
+"name": "Mixed review 12",
+"ccss": [
+"3.NBT.A.3",
+"3.OA.A.2",
+"3.MD.D.8",
+"3.NBT.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-13",
+"name": "Mixed review 13",
+"ccss": [
+"3.NBT.A.2",
+"3.OA.A.1",
+"3.OA.C.7",
+"3.NF.A.3.A"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g3-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"3.MD.A.2",
+"3.NBT.A.2",
+"3.OA.B.6",
+"3.MD.B.3"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-10",
+"name": "Mixed review 10",
+"ccss": [
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1",
+"3.MD.C.5"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-16",
+"name": "Mixed review 16",
+"ccss": [
+"3.NBT.A.2",
+"3.OA.C.7",
+"3.NF.A.1",
+"3.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g3-mixed-review-28",
+"name": "Mixed review 28",
+"ccss": [
+"3.OA.C.7",
+"3.NF.A.2",
+"3.MD.A.1",
+"3.MD.B.3"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W39",
@@ -15810,8 +17166,8 @@
 "review": false
 },
 {
-"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
-"name": "Multiply a 2-digit number by a 2-digit number (area model)",
+"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+"name": "Multiply up to a 4-digit number by a 1-digit number",
 "ccss": [
 "4.NBT.B.5"
 ],
@@ -15885,6 +17241,22 @@
 ],
 "priority": [
 {
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+"name": "Multiply a 2-digit number by a 2-digit number (area model)",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+"name": "Multiply a 2-digit number by a 2-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": false
+},
+{
 "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders",
 "name": "Divide a 2-digit number by a 1-digit number - with remainders",
 "ccss": [
@@ -15908,12 +17280,6 @@
 "4.NBT.B.6"
 ],
 "review": false
-},
-{
-"event": "Unit post-assessment \u00b7 Multiplication and Division B"
-},
-{
-"event": "Strand placement assessment \u00b7 Fractions, Decimals and Percentages"
 }
 ],
 "essential": [
@@ -15981,31 +17347,21 @@
 ],
 "priority": [
 {
+"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+"name": "Divide a 4-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": false
+},
+{
+"event": "Unit post-assessment \u00b7 Multiplication and Division B"
+},
+{
+"event": "Strand placement assessment \u00b7 Fractions, Decimals and Percentages"
+},
+{
 "event": "Unit pre-assessment \u00b7 Fractions A"
-},
-{
-"slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
-"name": "Find fractions equivalent to a unit fraction",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
-"name": "Find fractions equivalent to a non-unit fraction",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
-},
-{
-"slug": "g4-recognise-equivalent-fractions",
-"name": "Recognize equivalent fractions",
-"ccss": [
-"4.NF.A.1"
-],
-"review": false
 },
 {
 "event": "Domain exam \u00b7 Number & Operations in Base Ten"
@@ -16068,16 +17424,32 @@
 "event": "Strand placement assessment \u00b7 Fractions, Decimals and Percentages"
 },
 {
-"slug": "g4-convert-improper-fractions-to-mixed-numbers",
-"name": "Convert improper fractions to mixed numbers",
+"slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
+"name": "Find fractions equivalent to a unit fraction",
 "ccss": [
-"4.NF.B.3"
+"4.NF.A.1"
 ],
 "review": false
 },
 {
-"slug": "g4-convert-mixed-numbers-to-improper-fractions",
-"name": "Convert mixed numbers to improper fractions",
+"slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+"name": "Find fractions equivalent to a non-unit fraction",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g4-recognise-equivalent-fractions",
+"name": "Recognize equivalent fractions",
+"ccss": [
+"4.NF.A.1"
+],
+"review": false
+},
+{
+"slug": "g4-convert-improper-fractions-to-mixed-numbers",
+"name": "Convert improper fractions to mixed numbers",
 "ccss": [
 "4.NF.B.3"
 ],
@@ -16147,6 +17519,14 @@
 }
 ],
 "priority": [
+{
+"slug": "g4-convert-mixed-numbers-to-improper-fractions",
+"name": "Convert mixed numbers to improper fractions",
+"ccss": [
+"4.NF.B.3"
+],
+"review": false
+},
 {
 "slug": "g4-compare-fractions-less-than-1",
 "name": "Compare fractions less than 1",
@@ -17377,6 +18757,30 @@
 "3.MD.D.8"
 ],
 "review": false
+},
+{
+"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+"name": "Multiply up to a 4-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": true
+},
+{
+"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+"name": "Multiply a 2-digit number by a 2-digit number",
+"ccss": [
+"4.NBT.B.5"
+],
+"review": true
+},
+{
+"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+"name": "Divide a 4-digit number by a 1-digit number",
+"ccss": [
+"4.NBT.B.6"
+],
+"review": true
 }
 ],
 "essential": [
@@ -18339,34 +19743,144 @@
 {
 "wk": "W38",
 "block": "E",
-"standard": [],
-"priority": [
+"standard": [
 {
-"slug": "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
-"name": "Multiply up to a 4-digit number by a 1-digit number",
+"slug": "g4-mixed-review-1",
+"name": "Mixed review 1",
 "ccss": [
+"4.NBT.B.4",
+"4.NF.A.1",
+"4.MD.A.3",
 "4.NBT.B.5"
 ],
-"review": false
+"review": true
 },
 {
-"slug": "g4-multiply-a-2-digit-number-by-a-2-digit-number",
-"name": "Multiply a 2-digit number by a 2-digit number",
+"slug": "g4-mixed-review-2",
+"name": "Mixed review 2",
 "ccss": [
-"4.NBT.B.5"
+"4.NBT.B.5",
+"4.NF.A.2",
+"4.MD.C.7",
+"4.NBT.A.3"
 ],
-"review": false
+"review": true
 },
 {
-"slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
-"name": "Divide a 4-digit number by a 1-digit number",
+"slug": "g4-mixed-review-3",
+"name": "Mixed review 3",
 "ccss": [
-"4.NBT.B.6"
+"4.NBT.B.6",
+"4.NF.B.3",
+"4.NF.C.7",
+"4.MD.A.3"
 ],
-"review": false
+"review": true
+},
+{
+"slug": "g4-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"4.NBT.B.4",
+"4.NF.B.3",
+"4.NF.C.6",
+"4.OA.A.1"
+],
+"review": true
 }
 ],
-"essential": []
+"priority": [
+{
+"slug": "g4-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"4.NBT.B.4",
+"4.NF.A.1",
+"4.MD.A.3",
+"4.NBT.B.5"
+],
+"review": true
+},
+{
+"slug": "g4-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"4.NBT.B.6",
+"4.NF.B.3",
+"4.NF.C.7",
+"4.MD.A.3"
+],
+"review": true
+},
+{
+"slug": "g4-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"4.NBT.B.4",
+"4.NF.B.3",
+"4.NF.C.6",
+"4.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g4-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"4.OA.A.3",
+"4.NF.B.4",
+"4.MD.C.7",
+"4.NF.C.5"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g4-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"4.NBT.B.4",
+"4.NF.A.1",
+"4.MD.A.3",
+"4.NBT.B.5"
+],
+"review": true
+},
+{
+"slug": "g4-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"4.NBT.B.6",
+"4.NF.B.3",
+"4.NF.C.7",
+"4.MD.A.3"
+],
+"review": true
+},
+{
+"slug": "g4-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"4.NBT.B.4",
+"4.NF.B.3",
+"4.NF.C.6",
+"4.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g4-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"4.OA.A.3",
+"4.NF.B.4",
+"4.MD.C.7",
+"4.NF.C.5"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W39",
@@ -21466,6 +22980,28 @@
 "5.NBT.A.4"
 ],
 "review": false
+},
+{
+"slug": "g5-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"5.NBT.B.7",
+"5.NBT.B.5",
+"5.NF.A.1",
+"5.MD.C.5"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"5.NBT.B.6",
+"5.NBT.A.4",
+"5.NF.B.4",
+"5.G.A.1"
+],
+"review": true
 }
 ],
 "priority": [
@@ -21485,6 +23021,28 @@
 "5.NBT.A.4"
 ],
 "review": false
+},
+{
+"slug": "g5-mixed-review-1",
+"name": "Mixed review 1",
+"ccss": [
+"5.NBT.B.7",
+"5.NBT.B.5",
+"5.NF.A.1",
+"5.MD.C.5"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"5.NBT.B.6",
+"5.NBT.A.4",
+"5.NF.B.4",
+"5.G.A.1"
+],
+"review": true
 }
 ],
 "essential": [
@@ -21503,22 +23061,259 @@
 "5.NBT.B.7"
 ],
 "review": false
+},
+{
+"slug": "g5-mixed-review-2",
+"name": "Mixed review 2",
+"ccss": [
+"5.NBT.B.6",
+"5.NBT.A.4",
+"5.NF.B.4",
+"5.G.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"5.OA.A.1",
+"5.NBT.B.7",
+"5.NF.A.1",
+"5.MD.A.1"
+],
+"review": true
 }
 ]
 },
 {
 "wk": "W37",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "g5-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"5.OA.A.1",
+"5.NBT.B.7",
+"5.NF.A.1",
+"5.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"5.NBT.B.5",
+"5.NBT.A.3",
+"5.NF.B.7",
+"5.MD.B.2"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.4",
+"5.MD.C.5",
+"5.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"5.NBT.B.7",
+"5.NF.A.1",
+"5.G.A.2",
+"5.NBT.A.1"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "g5-mixed-review-3",
+"name": "Mixed review 3",
+"ccss": [
+"5.OA.A.1",
+"5.NBT.B.7",
+"5.NF.A.1",
+"5.MD.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-4",
+"name": "Mixed review 4",
+"ccss": [
+"5.NBT.B.5",
+"5.NBT.A.3",
+"5.NF.B.7",
+"5.MD.B.2"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.4",
+"5.MD.C.5",
+"5.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"5.NBT.B.7",
+"5.NF.A.1",
+"5.G.A.2",
+"5.NBT.A.1"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g5-mixed-review-5",
+"name": "Mixed review 5",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.4",
+"5.MD.C.5",
+"5.OA.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-6",
+"name": "Mixed review 6",
+"ccss": [
+"5.NBT.B.7",
+"5.NF.A.1",
+"5.G.A.2",
+"5.NBT.A.1"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"5.NBT.B.5",
+"5.NF.B.4",
+"5.MD.C.4",
+"5.NBT.B.7"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W38",
 "block": "E",
-"standard": [],
-"priority": [],
-"essential": []
+"standard": [
+{
+"slug": "g5-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"5.NBT.B.5",
+"5.NF.B.4",
+"5.MD.C.4",
+"5.NBT.B.7"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.4",
+"5.MD.A.1",
+"5.G.A.2"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.7",
+"5.NBT.A.2",
+"5.NF.B.3"
+],
+"review": true
+}
+],
+"priority": [
+{
+"slug": "g5-mixed-review-7",
+"name": "Mixed review 7",
+"ccss": [
+"5.NBT.B.5",
+"5.NF.B.4",
+"5.MD.C.4",
+"5.NBT.B.7"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.4",
+"5.MD.A.1",
+"5.G.A.2"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.7",
+"5.NBT.A.2",
+"5.NF.B.3"
+],
+"review": true
+}
+],
+"essential": [
+{
+"slug": "g5-mixed-review-8",
+"name": "Mixed review 8",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.4",
+"5.MD.A.1",
+"5.G.A.2"
+],
+"review": true
+},
+{
+"slug": "g5-mixed-review-9",
+"name": "Mixed review 9",
+"ccss": [
+"5.NBT.B.6",
+"5.NF.B.7",
+"5.NBT.A.2",
+"5.NF.B.3"
+],
+"review": true
+}
+]
 },
 {
 "wk": "W39",

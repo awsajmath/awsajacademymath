@@ -309,7 +309,7 @@
    "Pick 10 more.",
    "The number must be 10 less than 297.",
    "297 − 10 = 287.",
-   "So 10 more than 287 is 297. Now find another way."
+   "So 10 more than 287 is 297. There are other ways too."
   ],
   "why": "More and less are opposites.",
   "say": [
@@ -430,7 +430,7 @@
    "Pick a number with 0 tens: 504.",
    "Exchange 1 hundred for 10 tens.",
    "Take away 1 ten. 9 tens are left.",
-   "So 10 less than 504 is 494. Now find another way."
+   "So 10 less than 504 is 494. There are other ways too."
   ],
   "why": "With 0 tens, we need a ten from the hundreds.",
   "say": [

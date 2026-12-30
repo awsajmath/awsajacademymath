@@ -253,7 +253,7 @@
    "Pick the cm: 5.",
    "Pick the mm: 8.",
    "5 cm = 50 mm. 50 + 8 = 58.",
-   "So 5 cm 8 mm = 58 mm. Now find another way."
+   "So 5 cm 8 mm = 58 mm. There are other ways too."
   ],
   "why": "Each centimeter is 10 mm.",
   "say": [

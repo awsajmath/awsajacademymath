@@ -139,7 +139,7 @@
   {
    "n": 16,
    "say": "In this problem we read 2 arrows on a 0 to 500 line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "200 · 400 (each interval is 100)",
     "mistake": "Counts marks from 1, not from 0."
@@ -148,7 +148,7 @@
   {
    "n": 17,
    "say": "In this problem we read 2 arrows on a 500 to 1,000 line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "600 · 900 (each interval is 100)",
     "mistake": "Writes 100 and 400 (counting from 0)."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "In this problem we read 2 arrows on a 0 to 1,000 line.",
-   "ask": "What do you do first?",
+   "ask": "How did you find your answer?",
    "look_for": {
     "right": "400 · 900 (each interval is 100)",
     "mistake": "Writes 4 and 9 (counting the marks)."

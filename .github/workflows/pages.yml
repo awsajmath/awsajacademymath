@@ -74,6 +74,7 @@ jobs:
             [ -x "$pw" ] || npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1 || true
             "$pw" install --with-deps --only-shell chromium && break || sleep 15
           done
+          python3 -m pip install --quiet pymupdf==2.3 || python3 -m pip install --quiet pymupdf==2.3
           python3 lessons/_kit/before_publish.py
       - name: Copy the published files and pack the lesson data
         run: python3 lessons/_kit/publish.py --stage _site --compress

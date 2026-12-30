@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Let's count on from 90 to 100.",
-   "ask": "Which numbers do the arrows point to?",
+   "say": "Let's check our answers.",
+   "ask": "What numbers are at the arrows?",
    "look_for": {
     "right": "1: 72, 77 · 2: 64 is to the right of 50 · 84 is to the right of 50 · 94 is to the right of 50. 5 and 7 also work: 54 and 74.",
-    "mistake": "Counts from 0, not from the start number."
+    "mistake": "1: Writes 71 or 76: counts the 70 mark as step 1."
    }
   },
   {

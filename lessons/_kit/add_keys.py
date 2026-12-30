@@ -2,7 +2,7 @@
 and answer key links/printouts"; card: key page, print from the browser, no new PDFs).
 
 Each lesson's sheet.html and extra.html gets, before </body>, one small block:
-  <script type="application/json" id="aw-key">{"q": {data-q: answer}, "hw": homework paper json or "", "x": 1 if extra.html}</script>
+  <script type="application/json" id="aw-key">{"q": {data-q: answer}, "hw": homework paper json or "", "x": 1 if extra.html, "f": {data-q: what its boxes hold}}</script>
   <script src="../player/sheetkey.js"></script>
 The page looks the same as before. Opened with ?key (sheet.html?key), lessons/player/sheetkey.js writes the answers in red,
 marks it TEACHER ANSWER KEY and shows a bar: Print or save as PDF, Student sheet key, Extra Practice key, Homework key.
@@ -18,7 +18,7 @@ Answers come from the lesson data (lessons.py): data-q "warm-N" = render_html.wa
                                  not its slide's, and if a lesson folder has no lesson in the data
   python3 add_keys.py <slug> ... only these lessons
 """
-import os, re, sys, json, html as H
+import glob, os, re, sys, json, html as H
 
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
@@ -57,8 +57,19 @@ def answers(L):
     return get
 
 
-def block(qs, get, hw, x):
+FILLS = os.path.join(B, 'key_fills.json')                             # what goes in the boxes of each problem (key_fill/README.md)
+
+
+def fills(page, get, F=[]):
+    """the fills of a page whose answers are still the ones they were made for, and the problems whose answer changed since"""
+    if not F: F.append(json.load(open(FILLS, encoding='utf-8')) if os.path.exists(FILLS) else {})
+    P = F[0].get(page) or {}
+    return {q: {k: v for k, v in d.items() if k != 'a'} for q, d in P.items() if get.get(q) == d['a']}, [q for q, d in P.items() if get.get(q) != d['a']]
+
+
+def block(qs, get, hw, x, f=None):
     d = {'q': {q: get[q] for q in qs if get.get(q)}, 'hw': hw, 'x': x}
+    if f: d['f'] = f
     j = json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     return f'<!--aw-key--><script type="application/json" id="aw-key">{j}</script><script src="../player/sheetkey.js"></script><!--/aw-key-->'
 
@@ -69,7 +80,7 @@ def main(argv):
     from lessons import LESSONS
     from render_site import slug
     hwi = json.load(open(os.path.join(ROOT, 'home', 'hw_index.json'))).get('hw', {})
-    bad, wrong, wrote, n, seen = [], [], 0, 0, set()
+    bad, wrong, wrote, n, seen, old_fills = [], [], 0, 0, set(), []
     for L in LESSONS:
         s = slug(L)
         if only and s not in only: continue
@@ -87,7 +98,8 @@ def main(argv):
                 get[q] = a + talk if a else ''
                 if why or not a: wrong.append(f"{where}: {why or 'no answer'}")
             qs = re.findall(r'data-q="([^"]+)"', t)
-            nb = block(qs, get, hwi.get(s, ''), 1 if os.path.exists(os.path.join(SITE, s, 'extra.html')) else 0)
+            fl, stale = fills(f'{s}/{os.path.basename(f)[:-5]}', get); old_fills += [f'{s}/{os.path.basename(f)[:-5]}/{q}' for q in stale]
+            nb = block(qs, get, hwi.get(s, ''), 1 if os.path.exists(os.path.join(SITE, s, 'extra.html')) else 0, fl)
             old = BLOCK.search(t)
             if old and old.group(0) == nb: continue
             if check: bad.append(os.path.relpath(f, ROOT)); continue
@@ -95,11 +107,21 @@ def main(argv):
             t = t.replace('</body>', nb + '</body>', 1) if '</body>' in t else t + nb
             open(f, 'w', encoding='utf-8').write(t); wrote += 1
         n += 1
+    for s in sorted(os.listdir(SITE)):                                 # a folder that is not in the data keeps the answers it has; its fills are kept in step
+        for f in glob.glob(os.path.join(SITE, s, '*.html')) if s not in seen and (not only or s in only) else []:
+            t = open(f, encoding='utf-8').read(); old = BLOCK.search(t)
+            if not old: continue
+            d = json.loads(re.search(r'<script[^>]*>(.*?)</script>', old.group(0), re.S).group(1)); fl, stale = fills(f'{s}/{os.path.basename(f)[:-5]}', d['q'])
+            nb = block(list(d['q']), d['q'], d['hw'], d['x'], fl)
+            if old.group(0) == nb: continue
+            if check: bad.append(os.path.relpath(f, ROOT)); continue
+            open(f, 'w', encoding='utf-8').write(t.replace(old.group(0), nb, 1)); wrote += 1
     if not only:
         wrong += [f'{s}: no lesson in the data has this folder (FOLDERS in lessons.py)' for s in sorted(os.listdir(SITE))
                   if os.path.exists(os.path.join(SITE, s, 'sheet.html')) and s not in seen]
     for w in wrong: print('  ' + w)
     if wrong: print(f'answer keys: {len(wrong)} answers to look at; put the right answer in lessons/_kit/key_answers.json')
+    if old_fills: print(f'answer keys: {len(old_fills)} problems have a new answer, so their boxes stay empty on the key and the red line says it, e.g. {old_fills[0]}: run key_fill/ again (README.md)')
     if check:
         print(f'answer keys: {len(bad)} pages out of date' + (f', e.g. {bad[0]}: run lessons/_kit/add_keys.py' if bad else ''))
         return 1 if bad or wrong else 0

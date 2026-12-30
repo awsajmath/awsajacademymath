@@ -454,6 +454,13 @@
   // Show answer and the tools read the problem alone, as before
   const TALK_CSS = '.tfq{display:flex;align-items:center;justify-content:space-between;gap:30px;font-size:50px;font-weight:700;line-height:1.15;margin:0 0 12px}.tfq small{font-size:30px;font-weight:400;color:#33473a;background:#e3f0e4;border-radius:30px;padding:8px 24px}.tfr{display:grid;grid-template-columns:1fr 1fr;gap:28px}.tfc{border:5px solid #1F5FA8;border-radius:22px;background:#fff;padding:10px 26px 14px;text-align:center;min-width:0;box-sizing:border-box}.tfc+.tfc{border-color:#C85A00}.tfc i{display:block;font-style:normal;font-weight:700;font-size:34px;line-height:1.2;color:#1a1a1a}.tfc p{margin:2px 0 0;font-size:46px;font-weight:700;line-height:1.2;color:#0D47A1}.tfc p.s1{font-size:38px}.tfc p.s2{font-size:31px}.tfs{margin:14px 96px 0 0;background:#e3f0e4;border-radius:16px;padding:10px 26px;font-size:40px;line-height:1.25}.tfl{display:inline-block;width:190px;height:1em;border-bottom:4px solid #1a1a1a;vertical-align:baseline;margin:0 8px}.tfl.w{width:330px}.tfc.ok{outline:var(--tfok,none);outline-offset:3px}.sfrac{display:inline-block;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .08em}.sfrac>.fn,.sfrac>.fd{display:block;padding:0 .12em}.sfrac>.fd{border-top:.07em solid currentColor}';
   slides.forEach(sec => sec.querySelectorAll(':scope > .talkf').forEach(t => { if (t.shadowRoot || !t.attachShadow) return; const h = t.innerHTML; t.textContent = ''; t.attachShadow({ mode: 'open' }).innerHTML = '<style>' + TALK_CSS + '</style>' + h; }));
+  // Talk first hides the line with the boxes or the choices (player.css), so directions about that line go too: "Complete the sentence." with no sentence to complete. The words stay in the page.
+  const TALK_GO = /(?:Complete|Complete the (?:sentences?|facts|addition)|Finish the facts)\.\s*/g, TALK_GO2 = /(?:Circle (?:the (?:words?|name|unit|turn)|its name|Yes or No|True or False)|Write (?:the (?:mass|time|answer|new coordinates|number sentence)|<, > or =))\.\s*/g;
+  slides.forEach(sec => { if (!sec.classList.contains('tfone') || !sec.querySelector(':scope > .talkf')) return; const pr = sec.querySelector('.prompt, .etxt, .qtxt'); if (!pr) return;
+    const cut = (re, all) => { const w = document.createTreeWalker(pr, NodeFilter.SHOW_TEXT), T = []; while (w.nextNode()) T.push(w.currentNode);
+      T.forEach(t => { if (t.parentNode.closest('.tfgo, style, svg')) return; re.lastIndex = 0; const m = re.exec(t.data); if (!m || (m.index && !/[.?!”"]\s*$/.test(t.data.slice(0, m.index)))) return; const alone = pr.textContent.trim() === m[0].trim(); if (alone && !all) return;
+        const g = t.splitText(m.index); g.splitText(m[0].length); const s = document.createElement('span'); s.className = 'tfgo' + (alone ? ' alone' : ''); g.replaceWith(s); const b = document.createElement('span'); b.append(g); s.append(b); }); };
+    cut(TALK_GO, true); cut(TALK_GO2, false); const go = pr.querySelectorAll('.tfgo'); if (go.length && pr.textContent.replace(/\s+/g, '') === [...go].map(g => g.textContent).join('').replace(/\s+/g, '')) go[0].classList.add('alone'); });
   // two or more sums side by side in one line ("45 + 16 = [ ]    45 − 16 = [ ]"): each sum is kept whole, so a full line
   // breaks between the sums, never inside one (final audit, 23 Dec: "45 − 16" ended a line and "= [ ]" began the next)
   (function keepSums() {
@@ -753,7 +760,7 @@
       const all = P.textContent; if (!/(^|\s)1\. \S/.test(all) || !/[.?!”]\s+2\. \S/.test(all)) return;
       [...P.childNodes].forEach(n => {
         if (n.nodeType !== 3) return;
-        const parts = n.nodeValue.split(/\s+(?=[1-9]\. [A-Z“])/); if (parts.length < 2) return;
+        const parts = n.nodeValue.split(/(?<!QR)\s+(?=[1-9]\. [A-Z“])/); if (parts.length < 2) return;
         const f = document.createDocumentFragment();
         parts.forEach((x, i) => { if (i && !/^\s*★*\s*$/.test(parts[i - 1])) f.append(document.createElement('br')); else if (i) f.append(' '); f.append(x); });
         n.replaceWith(f);
@@ -3041,6 +3048,21 @@
   const SLUG = (location.pathname.match(/\/lessons\/([^/]+)\//) || [])[1] || '';
   const rowMark = t => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
   const bestOff = el => { const o = (window.AwsajToolsOff || {})[SLUG]; return (o && o[rowMark(el.dataset.best || '')]) || []; };
+  // the same tool twice in a row: the second goes when only its look is different (the tool has a button for that); two set-ups
+  // for two numbers or two parts of the problem both stay, and a small line under the name says which is which
+  const LOOK = { show: 1, digital: 1, hands: 1, layout: 1, items: 1, color: 1, colors: 1, label: 1, frames: 1 }, TELL = new WeakMap();
+  const tells = c => { const n = x => x == null || x === '' || typeof x === 'object' ? '' : typeof x === 'number' ? x.toLocaleString('en-US', { maximumFractionDigits: 6 }) : String(x), l = x => (Array.isArray(x) && x.length && x.every(y => typeof y !== 'object') ? x : null), op = { '-': '−', '+': '+', x: '×', '*': '×', '/': '÷' };
+    const sum = a => (a.length > 2 && a.every(x => x === a[0]) ? a.length + ' × ' + a[0] : a.join(' + '));
+    const p = l(c.parts), two = (a, o, b) => n(a) && (n(b) && o !== 'show' ? n(a) + ' ' + (op[o] || o || '+') + ' ' + n(b) : n(a));
+    return c.k === 'bundles' ? n((+c.tens || 0) * 10 + (+c.ones || 0)) : c.k === 'fractionbar' && c.den ? (c.shaded != null ? c.shaded : 1) + '/' + c.den : c.k === 'decimalgrid' && typeof c.shaded === 'number' ? n(c.shaded / (c.grid || 100))
+      : n(c.digits) || (c.a != null && c.k !== 'matchline' ? two(c.a, c.op, c.b) : '') || (c.count != null ? n(c.count) + (c.count2 ? ' and ' + n(c.count2) : '') : '')
+      || (p ? p.join(' + ') + (n(c.whole) ? ' = ' + n(c.whole) : '') : '') || (c.groups && c.each ? n(c.groups) + ' groups of ' + n(c.each) : '') || (c.rows && c.cols && typeof c.rows === 'number' ? c.rows + ' × ' + c.cols : '') || n(c.time)
+      || (c.k === 'coins' ? [l(c.bills) && 'QR ' + sum(c.bills), l(c.coins) && sum(c.coins) + ' dh'].filter(Boolean).join(', ') : '') || (l(c.towers) ? c.towers.join(' and ') : '')
+      || (c.k === 'numberline' && c.from != null ? l((c.jumps || [])[0]) ? n(c.jumps[0][0]) + ' to ' + n(c.jumps[c.jumps.length - 1][1]) : n(c.from) + ' to ' + n(c.to) : '') || (c.k === 'countingstick' && c.step ? 'in ' + n(c.step) + 's' : '') || (c.k === 'jug' && n(c.value) ? n(c.value) + ' ' + String(c.unit || '').replace(/^ml$/, 'mL') : '') || (c.k === 'turns' && typeof c.turn === 'string' ? c.turn + ', ' + (c.dir || '') : '') || n(c.n) || n(c.col) || n(c.total) || ''; };
+  const twice = (list, max) => { const on = list.slice(0, max), key = c => JSON.stringify(Object.keys(c).filter(k => !LOOK[k]).sort().map(k => [k, c[k]]));
+    const keep = on.filter((c, i) => !on.some((d, j) => j < i && d.k === c.k && key(d) === key(c)));
+    keep.forEach(c => { const S = keep.filter(d => d.k === c.k); if (S.length < 2) return; const T = S.map(tells); S.forEach((d, i) => { if (!d.label) TELL.set(d, T.every(Boolean) && new Set(T).size === T.length ? T[i] : (i + 1) + ' of ' + S.length); }); });
+    return keep; };
   // all: also the tools that are off, and at = each tool's place in the row (for the check)
   const bestParse = (el, all) => { let list = [], meta = {}, rd = null; const at = new Map(), as = (n, c) => at.set(n, at.get(c)) && n; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
     try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
@@ -3056,6 +3078,7 @@
     list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
     if (all) return { list, meta, src: el.dataset.src || 'best', at: list.map(c => at.get(c)) };
     const off = bestOff(el); if (off.length) list = list.slice(0, 3).filter(c => !off.includes(at.get(c)));   // (the first 3 are the ones shown and checked)
+    list = twice(list, el.classList.contains('gstool') ? 2 : 3);
     return { list, meta, src: el.dataset.src || 'best' }; };
   // the button names the TOOL (its catalogue name); a set-up label (cfg.label, e.g. "Lunch things: apple, drink") is only
   // the small line under it (Tim, 27 Nov: a label shown as the tool's name)
@@ -3086,6 +3109,7 @@
       if (!sup) { const n = document.createElement('span'); n.className = 'gbn'; n.textContent = i + 1; b.appendChild(n); }
       const s = document.createElement('span'); s.className = 'gbt'; s.textContent = bestName(cfg, meta); b.appendChild(s);
       if (cfg.label && cfg.label !== s.textContent) { const l = document.createElement('small'); l.className = 'gbsub'; l.textContent = cfg.label; s.appendChild(l); }
+      else if (TELL.has(cfg)) { const l = document.createElement('small'); l.className = 'gbsub gbtell'; l.textContent = TELL.get(cfg); s.appendChild(l); }
       if (t) { b.title = 'Open it with this problem' + (cfg.label ? ': ' + cfg.label : ''); b.onclick = () => t[1](cfg); }
       else {
         b.setAttribute('aria-label', bestName(cfg, meta) + ' (coming soon: not built yet)'); b.title = 'Coming soon' + (m.why ? ': ' + m.why : '');
@@ -3119,10 +3143,10 @@
       if (own.dataset.meta) el.dataset.meta = own.dataset.meta; el.dataset.copy = '1'; }
     else {
       // no tools: the row still comes when the problem has a Class echo script (its button is the row's chip, Tim 14 Dec)
-      const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
-      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
+      const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript()), al = !!(window.AwsajAlways && window.AwsajAlways.any());      // al: the Column method and the Area model are always there (tk/always.js)
+      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo && !al) return;
       let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).map(toolSwap).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
+      l = (Array.isArray(l) ? l : []).map(toolSwap).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo && !al) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
@@ -3154,6 +3178,7 @@
     sc.onload = () => { let n = 0; document.querySelectorAll('.gbest').forEach(el => { if (el.querySelector('.gbrow') && bestOff(el).length) { bestFill(el, el._lbl); n++; } }); if (n) try { window.AwsajStems.chip(); } catch (e) { } if (n) try { window.AwsajGuide3.sched(); } catch (e) { } }; }
   // the tool kit came after the lesson (tk/later.js): the Rounding tool can now join the best tools row of a rounding problem
   window.addEventListener('awsaj:tools', () => { try {
+    if (window.AwsajAlways && window.AwsajAlways.any() && $('guide').classList.contains('open')) { const gb = $('guideBody'), at = gb ? gb.scrollTop : 0; renderGuide(); if (gb) gb.scrollTop = at; return; }
     const R = window.AwsajRounding; if (!R || !TOOLS.rounding || ![...document.querySelectorAll('#guide .gbest')].some(el => bestParse(el).list.some(c => c.k === 'rounding') && !el.querySelector('.gbb[data-k="rounding"]'))) return;
     const gb = $('guideBody'), at = gb ? gb.scrollTop : 0; renderGuide(); if (gb) gb.scrollTop = at;
   } catch (e) { console.error(e); } });

@@ -34,7 +34,7 @@ let passes = 0, fails = 0; const ok = (c, m) => { if (c) passes++; else { fails+
           for (const k in d) { const e = d[k]; if (!at[k]) { out.push(`${k} no slide has this key`); continue; }
             for (const i of at[k]) { AwsajPlayer.nav.go(i); await new Promise(r => setTimeout(r, 30)); const x = S[i], was = look(x), say = t => out.push(`slide ${i + 1}: ${t}`);
               M.ans.toggle();
-              if (!!e.m !== !!x.querySelector('g[data-mg="pic"]')) say('the finished picture is ' + (e.m ? 'missing' : 'there, but it has none'));
+              if (!!(e.m || (e.q || []).some(Boolean)) !== !!x.querySelector('g[data-mg="pic"]')) say('the finished picture is ' + (e.m ? 'missing' : 'there, but it has none'));
               const on = c => P.choices(x).map((q, j) => q.classList.contains(c) ? j : -1).filter(j => j >= 0);
               if ((e.p || []).some(j => !on('mg-pick').includes(j))) say(`rings ${on('mg-pick')}, should ring ${e.p}`);
               if (e.x && on('mg-out').join() !== e.x.join()) say(`crosses out ${on('mg-out')}, should cross out ${e.x}`);

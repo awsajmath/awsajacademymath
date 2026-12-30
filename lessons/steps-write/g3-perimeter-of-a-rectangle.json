@@ -239,7 +239,7 @@
    "The perimeter is 16 cm. Half of 16 is 8.",
    "The length and the width add to 8: 6 and 2.",
    "6 + 2 + 6 + 2 = 16.",
-   "So a 6 cm by 2 cm rectangle works. Now find another way."
+   "So a 6 cm by 2 cm rectangle works. There are other ways too."
   ],
   "why": "1 length and 1 width make half of the perimeter.",
   "say": [
@@ -463,7 +463,7 @@
    "Choose the width: 3 cm.",
    "The length is 2 × 3 = 6 cm.",
    "3 + 6 = 9. Double 9 is 18.",
-   "So the perimeter is 18 cm. Now find another way."
+   "So the perimeter is 18 cm. There are other ways too."
   ],
   "why": "A rectangle has 2 lengths and 2 widths.",
   "say": [

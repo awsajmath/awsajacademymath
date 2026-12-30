@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "ask": "How many lines of symmetry does the hexagon have?",
    "look_for": {
     "right": "1: 1 vertical line from the top vertex. · 2: Yes · 3: 6 · 4: For example a kite or an isosceles trapezoid, with its 1 line drawn.",
     "mistake": "Writes 3 for the hexagon in problem 4: counts only the lines through the corners."

@@ -300,7 +300,7 @@
    "Start at N.",
    "Make a quarter turn clockwise. It faces E.",
    "Make a quarter turn clockwise again. It faces S.",
-   "So 2 quarter turns clockwise work. Now find another way."
+   "So 2 quarter turns clockwise work. There are other ways too."
   ],
   "why": "2 quarter turns the same way make a half turn.",
   "say": [
