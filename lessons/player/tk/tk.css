@@ -126,7 +126,7 @@ body.dock-on .panel.wyp[data-docked="1"] .ph { padding-left: 12px; }
 .wyt.wy-side { display: grid; grid-template-columns: minmax(0, var(--wy-sw, 300px)) minmax(0, 1fr); grid-template-rows: auto auto auto auto auto minmax(0, 1fr); }
 .wyt.wy-side > .wy-say { grid-column: 1; grid-row: 2; min-width: 0; font-size: calc(21px * var(--z, 1)); overflow-wrap: anywhere; padding: 8px 12px; }
 .wyt.wy-side > .wy-say > * { min-width: 0; }   /* a step's words wrap in the column beside the picture */
-.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 3; padding-right: 10px; }
+.wyt.wy-side > .wy-note { grid-column: 1; grid-row: 3; padding-right: 10px; min-height: min-content; }   /* its words keep their room (Column method, A+: the answer box stood on them) */
 .wyt.wy-side > .wy-top { grid-column: 1; grid-row: 4; border-top: 0; padding-right: 10px; }
 .wyt.wy-side > .wy-bar { grid-column: 1; grid-row: 5; align-self: start; border-radius: 0; flex-wrap: wrap; }
 .wyt.wy-side > .wy-main { grid-column: 2; grid-row: 1 / -1; border-left: 1px solid var(--line); }

@@ -145,6 +145,7 @@ async function everyTool(b) {
   const { ctx: c0, p: p0 } = await open(b);
   let keys = await p0.evaluate(() => { const D = window.AwsajTK.defs, seen = new Set(); return Object.keys(D).filter(k => { const d = D[k]; if (seen.has(d)) return false; seen.add(d); return k === d.key; }); });
   await c0.close();
+  keys = keys.filter(k => k !== 'position');                  // Position opens Position scene (Tim, 13 Dec: one tool), which is played under its own name
   keys = keys.map(k => k === 'grid' ? 'areatiles' : k);       // grid with no size is the whole-slide paper: the kit tool is area tiles
   if (ONLY) keys = keys.filter(k => ONLY.includes(k));
   const bound = [], shrunk = [], Q = keys.slice();
