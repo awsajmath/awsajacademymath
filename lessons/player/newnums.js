@@ -187,6 +187,7 @@
      A kit reads the whole problem as blocks (its words, its number sentences, its pictures, its choices, as HTML) and gives each new
      problem ready to show: see newnums/README.md. KIT_OF: which kit file knows a problem type (its name's first match) */
   const KIT_OF = [
+    [/^geo_/, 'geometry'],
     [/^addsub_(?:column|cols|kcolumn|exch|estimate|digits)$|^multdiv_(?:column|divide|remainder|remq|remstory|divcheck|area|lines|tens|placediv|units|estimate|mental|usefactors|steps10)$/, 'written'],
     [/^addsub_(?!adjust$)|^pw_|^check_addsub$|^check_as|^checkall_addsub$/, 'addsub'],
     [/^multdiv_|^check_multdiv$|^checkall_multdiv$|^yn_|^times10$/, 'multdiv'],
@@ -653,7 +654,7 @@
   function load(list) {
     const want = uniq(list.filter(m => /^(?:warm|pre|prereq|ido|wedo|youdo|exit)$/.test(m.part)).map(m => kitName(m.type)).filter(k => k && !KITS[k]));
     if (want.length && !FIN) want.unshift('finish');
-    return DIR && !L.paper ? Promise.all(want.map(k => new Promise(done => { const s = document.createElement('script'); s.src = DIR + 'newnums/' + k + '.js'; s.onload = () => Promise.resolve((KITS[k] || {}).ready).then(done); s.onerror = done; document.head.appendChild(s); }))) : Promise.resolve();
+    return DIR && !L.paper ? Promise.all(want.map(k => new Promise(done => { const s = document.createElement('script'); s.src = DIR + 'newnums/' + k + '.js'; s.onload = () => Promise.resolve((KITS[k] || {}).ready).then(done); s.onerror = done; document.head.appendChild(s); }))).then(() => Promise.all(want.map(k => KITS[k] && KITS[k].load && KITS[k].load(DIR)))) : Promise.resolve();      // geometry brings its makers
   }
   const ownKey = D => D.K ? D.key || 'own' : D.kind === 'plain' ? D.rows.map(r => r.v.join(r.op)).join('|') : D.v.a + '|' + D.v.b;
 

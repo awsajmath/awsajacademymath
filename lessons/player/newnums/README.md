@@ -27,6 +27,10 @@ D needs `lv` (its level now), `lo`, `hi` (whole numbers, inside what is right fo
 
 Words: short, plain, US English, for students learning English and SPED students. No dashes as punctuation, no arrows, no jokes or rhymes. Mathematically exact.
 
+## Geometry
+
+`geometry.js` makes no problems itself: it puts a whole new problem from `lessons/regen/strands/geometry*.js` in the places of the slide (words, picture, boxes, choices). A kit can have `load(dir)`: it runs once before the buttons are made; geometry loads its makers there, only on pages with a geometry problem.
+
 ## Show answer finishes the picture
 
 `finish.js` runs after every kit. It draws what the picture still needs (jumps, counters, the number on a bar, crosses, equal shares) as `<g class="nqa">`, which shows only with the answer, and turns a lone `?` into its number. It tries other numbers when these can't be finished, and `leave(D)` sends a problem to the window when nobody can finish its picture for the teacher. A kit that finishes its own picture gives `marks.pic`, and is left alone.

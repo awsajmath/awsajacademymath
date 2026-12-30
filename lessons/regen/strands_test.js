@@ -87,8 +87,11 @@ function checkProblem(mod, p, what) {
   // (a circled word may carry points, "a.m.": a choice's parts are compared without them too)
   else ok(JSON.stringify(s.answer.map(strip)) === JSON.stringify(p.choices ? p.answerParts.map(strip) : p.answerParts), what + ': answer is correct');
   // a choice card (A True / B False, circle one): no digit boxes; the solver's own right choice must be the card's
-  if (p.choices) {
-    ok(p.choices.boxes ? p.boxes.length > 0 : p.boxes.length === 0 && p.answerDigits.length === 0, what + ': a choice card has no digit boxes (choices.boxes: it has both)');
+  if (p.choices && p.choices.boxes) {   // a row to circle AND answer boxes (regen.js choices.boxes): both are checked
+    ok(s.right === p.choices.right, what + ': exactly the one right choice');
+    ok(p.boxes.length > 0 && p.boxes.length === p.answerParts.length && p.boxes.every((b, i) => b.n === p.answerParts[i].length), what + ': answerDigits matches boxes');
+  } else if (p.choices) {
+    ok(p.boxes.length === 0 && p.answerDigits.length === 0, what + ': a choice card has no digit boxes');
     if (p.choices.style !== 'rows') ok(s.right === p.choices.right, what + ': exactly the one right choice');
   } else if (p.line) {
     // a writing line (regen.js lineAnswer): no boxes; the key lists every right way, and the solver reads each one back

@@ -33,6 +33,7 @@ import charts_params  # noqa: E402  (the chart types' params, read from the less
 import data2_params  # noqa: E402  (the data types: the lesson's own table, line graph or chart, its question and answer form)
 import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
 import timetable_params  # noqa: E402  (the schedule types: the lesson's own schedule or time line, its question and answer form)
+import geometry_params  # noqa: E402  (the geometry types: every wording of the geometry lessons, its answer and its picture)
 import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
 import addsub_params  # noqa: E402  (the Addition and Subtraction round 3 types: the lesson's operation, form, kind and its own instruction)
 import fractions_params  # noqa: E402  (the Fractions types: the lesson's lettered choices, its order and kind)
@@ -92,6 +93,7 @@ def strand_rows(strand_id):
                 ans = TN.canon_problem(L, part, k, ans) if isinstance(ans, str) else ans
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
                                 pic=pic, pictext=PicText(pic_text(svg), svg)))
+                out[-1]["pictext"].answer = out[-1]["answer"]
     return out, skipped
 
 
@@ -101,6 +103,7 @@ class PicNums(list):
 
 
 class PicText(str):
+    answer = ""  # the lesson's answer (the geometry types read it: a line or a point, a flat shape or a 3D shape)
     """pic_text, and the picture itself (.svg): a chart rule's match stands only when the picture reads as a chart"""
     def __new__(cls, text, svg=""):
         o = str.__new__(cls, text)
@@ -297,6 +300,8 @@ def _chart_ok(t, text, pic):
         return timetable_params.ok(t, text, getattr(pic, "svg", ""))  # one of the lessons' schedules, or a time line
     if t.startswith("hv_"):
         return heavy_params.ok(t, text, getattr(pic, "svg", ""))  # no balance; hv_hands: the child holding two things
+    if t.startswith("geo_"):
+        return geometry_params.ok(t, text, pic)  # one of the lessons' own wordings, with an answer and a picture the type makes
     if t.startswith("data_"):
         return data2_params.ok(t, text, getattr(pic, "svg", ""))  # a table, line graph, chart or group of things of the lessons' own kind
     return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
@@ -550,6 +555,10 @@ def params_for(t, text, grade, answer="", pic=()):
     if t.startswith("tt_"):
         P.update(timetable_params.wording(t, text, answer, pic, grade))  # the lesson's schedule or time line, question, form tier
         P["key"] = None
+        return P
+    if t.startswith("geo_"):
+        P.update(geometry_params.wording(t, text, answer, getattr(pic, "svg", ""), grade))  # the look, the size and the lesson's own instruction
+        P["key"] = None  # the tier is set here
         return P
     if t.startswith("hv_"):
         P.update(heavy_params.wording(t, text, answer, pic, grade))  # the lesson's look (K boxes, PK lettered boxes, side by side), ask, tier
