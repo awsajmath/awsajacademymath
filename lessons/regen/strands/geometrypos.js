@@ -145,7 +145,7 @@
   function cgrid(n, pts, o) {
     var z = n > 8 ? 28 : n > 6 ? 33 : 40, m = 40, W = n * z + m + 34, H = n * z + m + 30, X = function (x) { return m + x * z; }, Y = function (y) { return 30 + (n - y) * z; }, b = '', i; o = o || {};
     for (i = 0; i <= n; i++) b += line([X(i), Y(0)], [X(i), Y(n)], { c: '#c3cdd6', w: 1.5, cap: 'butt' }) + line([X(0), Y(i)], [X(n), Y(i)], { c: '#c3cdd6', w: 1.5, cap: 'butt' });
-    b += G.arrow([X(0), Y(0)], [X(n) + 20, Y(0)], { w: 3, h: 11 }) + G.arrow([X(0), Y(0)], [X(0), Y(n) - 20], { w: 3, h: 11 }) + txt(X(n) + 27, Y(0) + 6, 'x', { s: 20, c: BLUE }) + txt(X(0) - 16, Y(n) - 12, 'y', { s: 20, c: RED });
+    b += G.arrow([X(0), Y(0)], [X(n) + 20, Y(0)], { w: 3, h: 11 }) + G.arrow([X(0), Y(0)], [X(0), Y(n) - 20], { w: 3, h: 11 }) + txt(X(n) + 27, Y(0) + 6, 'x', { s: 20, c: BLUE }) + txt(X(0) + 16, Y(n) - 14, 'y', { s: 20, c: RED });
     for (i = 0; i <= n; i++) { if (i) b += txt(X(i), Y(0) + 24, i, { tool: 1, s: 17, c: BLUE }) + txt(X(0) - 14, Y(i) + 6, i, { tool: 1, s: 17, c: RED }); else b += txt(X(0) - 12, Y(0) + 22, 0, { tool: 1, s: 17 }); }
     var P = function (p, c, at) { var up = p.y > n - 1; return dot([X(p.x), Y(p.y)], 7, c || BLUE, at) + txt(X(p.x) + 15, Y(p.y) + (up ? 21 : -9), p.l, { s: 23, c: c || INK, at: ' data-lab="' + p.l + '"' }); };
     pts.forEach(function (p) { b += P(p, null, ' data-pt="' + p.l + '" data-u="' + z + '" data-n="' + n + '"'); });

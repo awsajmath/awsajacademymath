@@ -256,13 +256,19 @@
     var R = Math.max.apply(null, P.map(function (p) { return Math.hypot(p[0] - c[0], p[1] - c[1]); })) + 14;
     return out.map(function (a) { return [[c[0] - R * Math.cos(a), c[1] - R * Math.sin(a)], [c[0] + R * Math.cos(a), c[1] + R * Math.sin(a)]]; });
   }
+  // a line kept inside a w x h picture (both ends the same distance from its middle)
+  function inBox(l, w, h) {
+    var m = [(l[0][0] + l[1][0]) / 2, (l[0][1] + l[1][1]) / 2], d = [l[1][0] - m[0], l[1][1] - m[1]], k = 1;
+    [[m[0], d[0], w], [m[1], d[1], h]].forEach(function (q) { var a = Math.abs(q[1]); if (a > 0.01) k = Math.min(k, (q[0] - 4) / a, (q[2] - 4 - q[0]) / a); });
+    return [[m[0] - d[0] * k, m[1] - d[1] * k], [m[0] + d[0] * k, m[1] + d[1] * k]];
+  }
   reg('geo_symcount', {
     label: 'Lines of symmetry', grades: ['G4', 'G5'],
     tiers: function () { return [{ ks: ['isotri', 'kite', 'trapezoid'] }, { ks: ['rectangle', 'rhombus', 'triangle'] }, { ks: ['square', 'pentagon', 'hexagon', 'octagon'] }]; },
     pick: function (r, t) { return { k: pick(r, t.ks), v: 0, t: pick(r, [0, 0, 90]), c: pick(r, P6) }; },
     build: function (v) {
       var Q = points(v, 260, 230, 26), pic = svgWrap(260, 230, poly(Q, v.c), 'a shape'), L = symLines(Q), n = LINES[v.k];
-      return { prompt: 'Draw all the lines of symmetry. Write how many.', picture: pic, frame: 'Lines of symmetry: []', ans: [String(n)], meta: { format: 'number', max: n, picSig: 1, keyPicture: G.addTo(pic, L.map(function (l) { return line(l[0], l[1], { c: RED, w: 4, dash: '10 8', cap: 'butt', at: ' data-m="1"' }); }).join('')) },
+      return { prompt: 'Draw all the lines of symmetry. Write how many.', picture: pic, frame: 'Lines of symmetry: []', ans: [String(n)], meta: { format: 'number', max: n, picSig: 1, keyPicture: G.addTo(pic, L.map(function (l) { l = inBox(l, 260, 230); return line(l[0], l[1], { c: RED, w: 4, dash: '10 8', cap: 'butt', at: ' data-m="1"' }); }).join('')) },
         steps: [{ text: 'Try a fold up and down, then across.', change: 'vertical, horizontal', say: 'The 2 parts must match exactly.' }, { text: 'Try the slanted folds, corner to corner.', change: 'diagonal', say: 'Turn the page to see the slanted folds.' }, { text: 'Count the folds that match.', change: n + (n === 1 ? ' line' : ' lines'), say: 'There ' + (n === 1 ? 'is 1 line' : 'are ' + n + ' lines') + ' of symmetry.' }], mistake: n === 2 ? '4: the slanted folds do not match.' : n === 1 ? '2: only 1 fold matches.' : '2: missed the slanted folds.' };
     }
   });
