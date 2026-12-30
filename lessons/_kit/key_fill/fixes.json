@@ -2540,11 +2540,7 @@
 "ans": "420,036. The 2 is worth 20,000.",
 "skip": 1
 },
-"58g4f3": {
-"pt": "Eman says 618 ÷ 3 = 26. Find the mistake.",
-"ans": "Eman missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206",
-"skip": 1
-},
+"58g4f3": {"pt": "Eman says 618 ÷ 3 = 26. Find the mistake.", "ans": "Eman missed the 0 in the tens: 1 ÷ 3 = 0 r 1. 618 ÷ 3 = 206", "b": [[0, "a missing 0"], [1, "206"]]},
 "18mx3h7": {
 "pt": "Link 4 and 20. Left: add. Right: multiply. Fill the boxes.",
 "ans": "add: + 16 and − 16. multiply: × 5 and ÷ 5.",
@@ -4353,5 +4349,20 @@
 "7nbtd8": {"pt": "Write the shaded part 3 ways.", "ans": "31% = 31/100 = 0.31", "b": [[0, "31"], [1, "31"], [2, "0.31"]]},
 "1pn1i06": {"pt": "What fraction of the flowers are blue?", "ans": "3/10. There are 10 flowers. 3 are blue.", "b": [[0, "10"], [1, "3"], [2, "3/10"]]},
 "1ei7zpi": {"pt": "Work in order to find all the factors of 24. Stop when the pairs meet.", "ans": "2 × 12, 3 × 8, 4 × 6. Factors: 1, 2, 3, 4, 6, 8, 12, 24.", "b": [[0, "12"], [1, "8"], [2, "6"]]},
-"160wnfu": {"pt": "1 bottle holds 710 of a liter. How many liters do 3 bottles hold?", "ans": "21/10 = 2 1/10 liters", "b": [[0, "21"], [1, "10"], [2, "2"], [3, "1"], [4, "10"]]}
+"160wnfu": {"pt": "1 bottle holds 710 of a liter. How many liters do 3 bottles hold?", "ans": "21/10 = 2 1/10 liters", "b": [[0, "21"], [1, "10"], [2, "2"], [3, "1"], [4, "10"]]},
+"1bf4r1m": {"pt": "Mariam scored 23 goals. Omar scored 14 more than Mariam. How many goals did Omar score?", "ans": "23 + 14 = 37", "b": [[0, "+"], [1, "37"]]},
+"12d8cm8": {"pt": "Complete the bar model. Write + or −.", "ans": "56 − 23 = 33", "b": [[0, "−"], [1, "33"]]},
+"e5oq76": {"pt": "Complete the bar model. Write + or −.", "ans": "82 − 36 = 46", "b": [[0, "−"], [1, "46"]]},
+"113ozft": {"pt": "Ali has 34 counters. 17 are blue. The rest are green. How many are green?", "ans": "34 − 17 = 17 green", "b": [[0, "−"], [1, "17"]]},
+"1gwn4p1": {"pt": "Fatima says: “11 more than my number is 68.” What is Fatima's number?", "ans": "68 − 11 = 57", "b": [[0, "−"], [1, "57"]]},
+"l1ur7t": {"pt": "Rashid scores 67 points, then 28 points. Find Rashid's total score.", "ans": "Add: 67 + 28 = 95", "b": [[0, "+"], [1, "95"]], "r": [0]},
+"s2pz7m": {"pt": "Car A goes 45 miles. Car B goes 26 miles further than Car A. Find how far Car B goes.", "ans": "Add: 45 + 26 = 71 miles", "b": [[0, "+"], [1, "71"]], "r": [0]},
+"phtohm": {"pt": "Write the number at A. Then draw an arrow at 1,200,000.", "ans": "A = 2,800,000; the arrow is at the 3rd mark after 0", "b": [[0, "2,800,000"]]},
+"1bfnbbk": {"pt": "26 = 10 + 16. Look at the base 10. Complete.", "ans": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones, so 10 + 16 = 2 tens 6 ones = 26.", "b": [[0, "16"], [1, "26"]]},
+"1lnzry5": {"pt": "Reem says 46 + 2_ = 7_ will not work. Circle Yes if you agree, No if not.", "ans": "No. Use an exchange: e.g. 46 + 27 = 73 (any ones digit 4 to 9)", "b": [[0, "7"], [1, "3"]]},
+"1g6dv77": {"pt": "The numbers are in order from smallest to greatest. Write a digit in each box.", "ans": "Many answers, for example 3,525 < 3,760 < 3,858", "b": [[0, "5"], [1, "0"], [2, "8"]]},
+"3ms0ca": {"pt": "Circle add or subtract. “How many altogether?”", "ans": "add", "r": [0]},
+"3sc4y1": {"pt": "Circle + (add) or − (subtract).", "ans": "add · subtract · subtract", "r": [0, 3, 5]},
+"1t4l81c": {"pt": "Mo scores 45 points, then 32 points. Find Mo's total.", "ans": "Add: 77", "b": [[0, "+"], [1, "77"]], "r": [0]},
+"25gd9": {"pt": "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether.", "ans": "Add: 91", "b": [[0, "+"], [1, "+"], [2, "91"]], "r": [0]}
 }

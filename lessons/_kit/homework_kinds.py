@@ -874,7 +874,7 @@ T = [
     (r'(?:Find|What is) (?:the )?(?:missing )?angle ?\w?\.?.*', '{ANG}', '{ANGI}', 'The angle is [{a}°].'),
     (r'How many degrees is the turn\?', 'A quarter turn is 90°, so we count the quarter turns in 90s.', '1 quarter turn is *90°*.', 'The turn is [{a}°].'),
     (r'.*a (quarter|half|three-quarter|full) turn (clockwise|counterclockwise)\. Circle the end\.', '{TURN}', '*{2:C}* is / {CW}.', 'We face [{a}] now.'),
-    (r'The arrow points (\w+)\. Circle it after a (quarter|half|full|three-quarter) turn.*', 'A half turn is 2 quarter turns, so it points the opposite way.', '*Half turn*: / the opposite way.', 'Now it points [{a}].'),
+    (r'The arrow points (\w+)\. Circle it after a (quarter|half|full|three-quarter) turn.*', '{ARW}', '{ARWI}', 'Now it points [{a}].'),
     (r'Circle the (?:name of the |name of the marked )(?:marked )?angle\.', '{ANGN}', '*90°* is a square corner.', 'The angle is [{a}].'),
     (r'Circle the (acute|right|obtuse|straight|reflex) angle\.', '{ANGK}', '*90°* is a square corner.', 'This angle is [{1}].'),
     (r'Circle the (vertical|horizontal) line\.?.*', 'Vertical goes straight up and down. Horizontal goes straight across.', '*Vertical*: up and down. / *Horizontal*: straight across.', 'This line is [{1}].'),
@@ -901,7 +901,7 @@ T = [
     (r'(?:What is the total\?).*', 'The total is all the parts together. {PW}', 'The *total* is / all the parts.', 'The total is [{a}].'),
     (r'(?:What (?:is|decimal is|number is|fraction is) (?:shown|this)|What number is this|What number is shown)\?', '{SHOWN}', '{SHOWNI}', 'It shows [{a}].'),
     (r'(?:What is|Write|Circle) the value of the (\d) in ([\d,.]+)[.?].*|What is the (\d) worth in ([\d,.]+)\?.*', '{VAL}', '{VALI}', 'It is worth [{a}].'),
-    (r'(?:Write|Count) the (?:shaded part|number) as a decimal\.|Write the shaded part as a decimal\.', 'The whole square is 100 parts, so each part is 1 hundredth.', '1 square is *1 hundredth*.', 'The shaded part is [{a}].'),
+    (r'(?:Write|Count) the (?:shaded part|number) as a decimal\.|Write the shaded part as a decimal\.', '{DEC}', '{DECI}', 'The {DECR} is [{a}].'),
     (r'Write the shaded part as a percent.*', 'Percent means out of 100, so we count how many of 100 are shaded.', '*Percent* means / out of 100.', 'It is [{a}].'),
     (r'(?:How long is the .*|Find the length\.|What is the length.*)', 'Length is from one end to the other. We start at 0, so the end shows the length.', 'Start at *0*.', 'It is [{a}] long.'),
     (r'(?:What is the (?:mass|temperature|weight).*|How many liters\?|How much water\?|How much is in .*|What does the scale show.*)', 'Each mark on the scale is the same step, so we count the steps from 0.', 'Each mark / is the *same step*.', 'It shows [{a}].'),
@@ -953,6 +953,10 @@ def table(it):
             x['MU'] = f'{k[1]} groups of {k[2]}'; x['MUL'] = f'{k[1]} × {k[2]} = {k[3]}.'
             if 'rows' in w: x['MU'] = f'{k[1]} rows of {k[2]}'
         if '{TF}' in w: k = int(g[1]); x['TF'] = f'The top row is 5, and {k - 5} more make {k}.' if k > 5 else f'A full top row is 5, and {k} is {5 - k} less than 5.' if k < 5 else 'A full top row is 5.'
+        if '{ARW}' in w: x['ARW'], x['ARWI'] = {'quarter': ('A quarter turn is 1 of the 4 equal parts of a full turn.', '*Quarter turn*: / 1 part of 4.'), 'half': ('A half turn is 2 quarter turns, so it points the opposite way.', '*Half turn*: / the opposite way.'), 'three-quarter': ('A three-quarter turn is 3 quarter turns, so we turn 3 times.', '*Three-quarter turn*: / 3 quarter turns.'), 'full': ('A full turn goes all the way around, so it points the same way again.', '*Full turn*: / the same way again.')}[g[2]]
+        if '{DEC}' in w:
+            k = len(a.split('.')[-1]) if '.' in a else 0; tn = 'tenth' in S and 'hundredth' not in S
+            x['DEC'], x['DECI'], x['DECR'] = ('The whole is 10 equal parts, so each part is 1 tenth.', '1 part is *1 tenth*.', 'shaded part') if tn and k < 2 else ('The digits after the point are tenths, hundredths and thousandths.', '*3 places* / after the point.', 'number') if k == 3 else ('The whole square is 100 parts, so each part is 1 hundredth.', '1 square is *1 hundredth*.', 'shaded part')
         if '{ANG' in w: 
             k = re.search(r'add to \((\d+)°\)', S) or re.search(r'add (?:up )?to (180|360|90)', S)
             t = {'180': ('Angles on a straight line make 180°', 'A straight line is *180°*.'), '360': ('Angles around a point make 360°', 'All the way around is *360°*.'), '90': ('The parts make a right angle of 90°', 'A right angle is *90°*.')}.get(k[1] if k else '')
@@ -1263,8 +1267,37 @@ EQ = re.compile(rf'(?<![×÷+−/] )(?<![\d,./]){N} ([+−×÷]) {N} = {N}(?![\d
 OPWHY = {'+': ('We put the parts together, so we add: {E}', '*Add* the parts.'), '−': ('We know the whole and 1 part, so we take away: {E}', 'Whole *take away* part.'), '×': ('The groups are equal, so we multiply: {E}', '*Equal groups*: / we multiply.'), '÷': ('We make equal groups, so we divide: {E}', '*Equal groups*: / we divide.')}
 
 
+def own(it):
+    """a question whose words look like another kind: its reason goes by what its steps do (small check, 30 Dec 2026)"""
+    p = plain(it.get('prompt')); S = ' '.join(steps(it)); al = plain(it.get('answer_line')); C = [plain(c) for c in it.get('choices') or []]; a = label(it); frac = r'\d/\d|sfrac|<text'
+    m = re.search(r'(\d+) × \1 × \1 = ([\d,]+)', S)
+    if re.search(r'cube number', p) and m: return f'A cube number is a number × itself × itself: {m[0]}.', '*Cube number*: / a number × itself × itself.'
+    if re.search(r'[Aa]ngle|Find [a-z]\b', p) and re.search(r'from 360', S) and not re.search(r'point|turn|circle', p + S): return 'The 4 angles of a quadrilateral always make 360°.', '4 angles make *360°*.'
+    if re.search(r'(?<![\d ])[−-]\d', al + '|' + '|'.join(C)) and re.search(r'<, > or =|(?:great|small)\w* number', p):
+        return ('On a number line, a number further right is greater.', '*Further right* / is greater.') if re.search(r'great', p) or a == '>' else ('On a number line, a number further left is less.', '*Further left* / is less.')
+    if re.search(r'as (?:a )?percents?\b', S) and re.match(r'Circle the (?:great|small)\w* amount', p): return 'We write them all as percents first, because it is easy to compare the same form.', '*Same form* first, / then compare.'
+    if re.search(r'Give both numbers 2 decimal places', S): return 'We give both numbers 2 decimal places first, so we compare hundredths with hundredths.', '*Same places* first, / then compare.'
+    m = re.match(r'Divide by (100|1,?000)\b', p)
+    if m: k = len(re.sub(r'\D', '', m[1])) - 1; return f'Divide by {m[1]} makes each digit {m[1]} times smaller, so it moves {k} places right.', f'*÷ {m[1]}*: / {k} places right.'
+    if re.search(r'coin (?:is )?worth the (?:most|least)', p): return 'The number on a coin tells its value, so we compare the numbers.', 'Read *the number* / on each coin.'
+    if re.search(r'\bkm\?', p) and re.search(r'm to km', S): return '1,000 m make 1 km, so we divide the meters by 1,000: {E}', '1,000 m is *1 km*. / Divide by 1,000.'
+    if re.match(r'(\d+) \+ (\d+) = (\d+)\. \3 − \? = \d+', p): return 'Take away one part from the whole, and the other part is left.', 'The *whole* / take away one part.'
+    if re.search(r'Make (?:the )?(?:10|ten) first', p): return 'We make 10 first, because it is easy to add to 10.', '*Make 10* first. / Then add the rest.'
+    m = re.search(r'(\d+/\d+|[\d.]+) × (\d+)', p + ' ' + al)
+    if m and re.search(r'greater or less|Do not multiply', p):
+        v = F(m[1]); k = 'more' if v > 1 else 'less' if v < 1 else ''
+        return (f'{m[1]} is {k} than 1, so {m[1]} of {m[2]} is {k} than {m[2]}.', f'*{cap(k)} than 1* time / is {k} than {m[2]}.') if k else (f'{m[1]} is 1 whole, so the number stays the same.', '1 time / *stays the same*.')
+    if re.search(r'each interval worth|value of each interval', p) and re.search(r'÷', S): return 'The intervals are equal, so we divide the whole length by how many intervals.', '*Equal intervals*: / we divide.'
+    if re.match(r'Circle the (?:great|small)\w* group', p): return 'We count each group first, and then we compare the numbers.', '*Count* each group. / Then compare.'
+    if re.match(r'Circle the (?:great|small)\w* number', p) and re.match(r'\d+ \d+/\d+', a): return 'We compare the wholes first. When they are the same, we compare the fractions.', '*Wholes* first, / then fractions.'
+
+
 @kind
-def rare(it):
+def owned(it):
+    o = own(it); return rare(it, o) if o else None
+
+
+def rare(it, own_=None):
     p = plain(it.get('prompt')).replace(' .', '.'); al = plain(it.get('answer_line')); al = al or plain(it.get('work')) if p.startswith('Fill in') else al; q = p + (' | ' + al if al else ''); L = steps(it); S = ' ; '.join(L); a = re.sub(r'^([<>=]) \(.*', r'\1', re.sub(r'^[a-d]\) ', '', answer(it))); v = num(re.sub(r'[^\d.,/ −]', '', a).strip() or 'x') if not re.match(ORDP, a) else None
     E = None
     for m in EQ.finditer(S):
@@ -1272,7 +1305,9 @@ def rare(it):
         except Exception: ok = False
         if ok and num(m[4]) == v and '(' not in a: E = m
     got = None; big = re.search(r'\b(?:How many|Total|now)\b', p) and re.search(r'\bmore\b|\bsells?\b|takes down|altogether|in all\?|eaten', p) and not re.search(r'chose|circles|Circle|each time|How many more', p)
-    if E and big: got = tuple(x.replace('{E}', E[0] + '.') for x in OPWHY[E[2]])
+    if E and own_: got = tuple(x.replace('{E}', E[0] + '.') for x in own_)
+    elif own_ and '{E}' not in own_[0]: got = own_
+    elif E and big: got = tuple(x.replace('{E}', E[0] + '.') for x in OPWHY[E[2]])
     for r, w, i in W:
         if got: break
         m = r.search(q)
@@ -1307,6 +1342,7 @@ def rare(it):
 
 
 def tidy(s):
+    s = re.sub(r'\bThere (?:is|are) \[1\] ([a-z]+)s\b(?<!ss)', lambda m: 'There is [1] ' + (m[1][:-1] if re.search(r'(?:x|ch|sh|ss)e$', m[1]) else m[1][:-2] + 'y' if m[1].endswith('ie') and m[1] != 'cookie' else m[1]), s)
     s = re.sub(r'\bThere are \[1\]', 'There is [1]', s); s = re.sub(r'^\[1\] are\b|(?<=[|/] )\[1\] are\b', '[1] is', s)
     s = re.sub(r'\[1\] (flat faces|faces|sides|edges|triangles|cubes|jumps|rows|groups|pencils|cookies|cakes|children|counters|shapes|stars|dots|equal parts|cups|pairs|ribbons|hours)\b', lambda m: '[1] ' + ('child' if m[1] == 'children' else m[1][:-1]), s)
     return re.sub(r'(?<![\d,./] )(?<![\d,./])\b1 (tens|ones|hundreds|thousands|tenths|hundredths|groups|parts|jumps|squares|sides|times)\b(?! (?:table|as))', lambda m: '1 ' + ('time' if m[1] == 'times' else m[1][:-1]), s)
@@ -1322,6 +1358,9 @@ def fit(c):
             a, b = ' '.join(L[:i]), ' '.join(L[i:])
             if spoken(a) <= 7 and spoken(b) and a.count('*') % 2 == 0 and a.count('[') == a.count(']'): return a + ' / ' + fit(b)
     return c
+
+
+KINDS.insert(0, KINDS.pop(KINDS.index(owned))); KINDS.append(rare)
 
 
 def reason(it, slug):

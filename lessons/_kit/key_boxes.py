@@ -10,6 +10,10 @@ It reads the page with the numbers written in the boxes, and stops at
   repeat    a box that only says again the number printed before it, for example "36 is [36]" where the letter C belongs
   missing   a "Find all" question with one box, and one number in it where the answer line has a list
   words     a box that holds a piece of the answer line, for example "small · False" or "36/100 ="
+  sign      a number in a box that stands where a sign belongs, for example 23 [14] 14 = 37
+  digit     a whole number in a box for 1 or 2 of its digits, for example 3,[3,525]25 or 46 + 2[27]
+  letter    A = [0] where the answer line says A = 2,800,000
+  place     tens and ones that do not make the number after them, for example 1 ten and [6] ones make 26
   factor    a pair that does not make the number, for example 4 × [12] for the factors of 24
 Looked at by eye and right: OK in this file."""
 import html as H, json, os, re, sys
@@ -79,6 +83,26 @@ def true(line):
     return out
 
 
+UNIT = {w: Fraction(10) ** e for e, w in ((0, 'one'), (1, 'ten'), (2, 'hundred'), (3, 'thousand'), (-1, 'tenth'), (-2, 'hundredth'), (-3, 'thousandth'))}
+PV = r'(?:' + '|'.join(sorted(UNIT, key=len, reverse=True)) + r')s?\b'
+
+
+def places(c2, ans):
+    """boxes whose number stands in the answer line, but not in this place (small check, 30 Dec 2026)"""
+    t = re.sub(r'\s+', ' ', text(c2)); out = []; show = lambda m: m[0].strip().replace('⟦', '[').replace('⟧', ']')
+    for m in re.finditer(r'(?<![\d/.,] )(?<![\d/.,])\d[\d,.]* ⟦\s*\d[\d,]*\s*⟧ \d[\d,.]* ?=', t): out.append(('sign', show(m)))
+    A = {re.sub(r'\D', '', x) for x in re.findall(NUM, ans)}
+    for m in re.finditer(r'(\d[\d,]*)?⟦(\d[\d,]*)⟧(\d[\d,]*)?(?![\d/])', t):
+        if (m[1] or m[3]) and len(re.sub(r'\D', '', m[2])) > 1 and re.sub(r'\D', '', m[2]) in A and re.sub(r'\D', '', ''.join(x or '' for x in m.groups())) not in A: out.append(('digit', show(m)))
+    for m in re.finditer(r'\b([A-Z]) = ⟦\s*(\d[\d,.]*)\s*⟧(?! ?[/\d⟦])', t):
+        k = re.findall(rf'\b{m[1]} = (\d[\d,]*(?:\.\d+)?)(?! ?/)', ans)
+        if k and val(m[2]) not in [val(x) for x in k]: out.append(('letter', show(m)))
+    for m in re.finditer(rf'((?:⟦?\s*\d+\s*⟧? ?{PV}[ ,+]*(?:and )?){{1,4}})(?:=|is|make|makes) ⟦?\s*(\d[\d,]*(?:\.\d+)?)(?![\d,.]*\d)', t):
+        if '⟦' not in m[0] or re.search(rf'(?:[\d/+×−÷⟦]|\d[.,]|{PV}|\band)[ ,]*$', t[:m.start()]) or re.match(rf'\s*⟧? ?(?:{PV}|/|%|[+×−÷]|groups|⟦|\d)', t[m.end():]): continue
+        if sum(int(n) * UNIT[re.sub('s$', '', u)] for n, u in re.findall(rf'(\d+)\s*⟧? ?({PV})', m[1])) != val(m[2]): out.append(('place', show(m)))
+    return out
+
+
 def look(c, ans, b, drawn):
     vs, c2 = filled(c, b); t = text(c2); bad = []; full = nums(ans); all_ = [v for v in vs if v] + drawn
     if not all_: return bad
@@ -87,6 +111,7 @@ def look(c, ans, b, drawn):
         if re.fullmatch(r'\d', v) and v in ''.join(x for x in re.findall(NUM, ans) if len(re.sub(r'\D', '', x)) > 1): continue      # one digit of a longer number, in a column
         bad.append(('answer', v))
     bad += [('words', v) for v in all_ if ' · ' in v or re.search(r'^\s*%|.=\s*$', v)]
+    bad += places(c2, ans)
     m = re.search(r'\bfactors of (\d+)\b', t)
     if m: bad += [('factor', f'{x} × {y}') for x, y in re.findall(r'(?<![\d×] )(?<!\d)(\d+) × ⟦\s*(\d+)\s*⟧(?!\s*[=×⟦\d])', t) if int(x) * int(y) != int(m[1])]
     for line in t.split('\n'):
