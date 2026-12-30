@@ -48,9 +48,9 @@ const nf = (p, js) => p.evaluate(new Function('const h = document.getElementById
   ok(await p.isVisible('#flSw [data-sw=lesson]') && await p.isVisible('#flSw [data-sw=nf]'), 'the top bar has the Lesson | Number Fluency switch');
   ok(!(await p.isVisible('#apNF')), 'the Number Fluency tool button is replaced by the switch');
   ok(await p.evaluate(() => document.querySelector('#flSw [data-sw=lesson]').classList.contains('on')), 'Lesson is on at the start');
-  const t = await p.evaluate(() => { const r = e => document.querySelector(e).getBoundingClientRect(); const a = r('#apBack'), s = r('#flSw'), tt = r('#aphdr .ttl'), v = r('#aphdr .ly-view');
+  const t = await p.evaluate(() => { const r = e => document.querySelector(e).getBoundingClientRect(); const a = r('#apBack'), s = r('#flSw'), tt = r('#aphdr .ttl'), v = r('#aphdr .ly-tools');
     return { order: a.right <= s.left && s.right <= tt.left && tt.right <= v.left, tw: Math.round(tt.width), clip: (() => { const b = document.querySelector('#aphdr .ttl b'); return b.scrollHeight > b.clientHeight + 2; })() }; });
-  ok(t.order, 'Back, the switch, the title and View sit side by side');
+  ok(t.order, 'Back, the switch, the title and Tools sit side by side');
   ok(t.tw >= 120 && !t.clip, 'the title keeps room (' + t.tw + ' px, cut: ' + t.clip + ')');
   await p.click('#lyBot [data-sb="next"]'); await p.click('#lyBot [data-sb="next"]'); await p.waitForTimeout(400);
   const s0 = await slideI(p);

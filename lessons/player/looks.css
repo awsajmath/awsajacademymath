@@ -24,7 +24,7 @@ html.ly44[data-look=dark] #coachRow #partbar .pb-name{color:color-mix(in srgb,va
 html.aplus.ly44[data-look=dark] #aphdr,html.aplus.ly44[data-look=lavender] #aphdr,
 html.aplus.ly44[data-look=dark] #apPen.ap-rail,html.aplus.ly44[data-look=lavender] #apPen.ap-rail,
 html.aplus.ly44[data-look=dark] #apTabbar,html.aplus.ly44[data-look=lavender] #apTabbar{background:var(--lk-bar)}
-html.aplus.ly44[data-look=dark] #aphdr .ly-seg,html.aplus.ly44[data-look=lavender] #aphdr .ly-seg{background:var(--lk-bar)}
+html.aplus.ly44[data-look=dark] :is(#aphdr,#lyBot) .ly-seg,html.aplus.ly44[data-look=lavender] :is(#aphdr,#lyBot) .ly-seg{background:var(--lk-bar)}
 html.aplus.ly44[data-look=dark] #aphdr #apBack{background:var(--lk-panel);color:var(--lk-text);border-color:var(--ly-gold);box-shadow:none}
 html.aplus.ly44[data-look=lavender] #aphdr #apBack{box-shadow:3px 3px 0 #15123D;border-color:#fff}
 html.aplus.ly44[data-look=lavender] #aphdr .ly-tb .ap-btn{border-color:rgba(255,255,255,.7)}
@@ -66,15 +66,16 @@ html.ly44[data-look=dark] #guide .g3moretools{color:var(--lk-text)}
 
 /* ---------- bottom bar */
 html.ly44[data-look=dark] #lyBot,html.ly44[data-look=lavender] #lyBot{background:var(--lk-bar);border-top-color:var(--lk-bar)}
-html.ly44[data-look=dark] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=dark] #lyBot .ly-unit:not(.on),html.ly44[data-look=dark] #lyBot #coachBarF{background:var(--lk-panel)!important;color:var(--lk-text)!important;border-color:var(--lk-edge)!important}
-html.ly44[data-look=lavender] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=lavender] #lyBot .ly-unit:not(.on),html.ly44[data-look=lavender] #lyBot #coachBarF{background:#fff!important;color:var(--lk-text)!important;border-color:#fff!important}
+html.ly44[data-look=dark] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-unit:not(.on),html.ly44[data-look=dark] #lyBot #coachBarF{background:var(--lk-panel)!important;color:var(--lk-text)!important;border-color:var(--lk-edge)!important}
+html.ly44[data-look=lavender] #lyBot .sb-b:not([data-sb="next"]):not(.on),html.ly44[data-look=lavender] :is(#lyUb,#lyBot) .ly-unit:not(.on),html.ly44[data-look=lavender] #lyBot #coachBarF{background:#fff!important;color:var(--lk-text)!important;border-color:#fff!important}
+html.ly44[data-look=lavender] #lyUb .ly-unit:not(.on){border-color:var(--lk-edge)!important}
 html.ly44[data-look=dark] #lyBot :is([data-sb="back"],[data-sb="next"]),html.ly44[data-look=lavender] #lyBot :is([data-sb="back"],[data-sb="next"]){box-shadow:none!important}
 html.ly44[data-look=dark] #lyBot [data-sb="next"],html.ly44[data-look=lavender] #lyBot [data-sb="next"]{border-color:var(--ly-gold)!important}
 html.ly44[data-look=dark] #lyBot #sbCount,html.ly44[data-look=lavender] #lyBot #sbCount{color:var(--lk-bartext)}
-html.ly44[data-look=dark] #lyBot #sbCount small,html.ly44[data-look=dark] #lyBot .ly-this,html.ly44[data-look=dark] #lyBot .ly-ut small{color:#D2C7B4}
+html.ly44[data-look=dark] #lyBot #sbCount small,html.ly44[data-look=dark] #lyBot .ly-this,html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-ut small{color:#D2C7B4}
 html.ly44[data-look=lavender] #lyBot #sbCount small,html.ly44[data-look=lavender] #lyBot .ly-this{color:#E4E0FF}
-html.ly44[data-look=lavender] #lyBot .ly-ut small{color:var(--lk-mute)}
-html.ly44[data-look=dark] #lyBot .ly-ut small{color:var(--lk-mute)}
+html.ly44[data-look=lavender] :is(#lyUb,#lyBot) .ly-ut small{color:var(--lk-mute)}
+html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-ut small{color:var(--lk-mute)}
 
 /* ---------- pop-ups: More, Unit, How this works, the pacing pop-up */
 html[data-look=dark] #sbMore{background:var(--lk-panel);color:var(--lk-text);box-shadow:0 12px 40px rgba(0,0,0,.6);border:2px solid var(--lk-edge)}
@@ -142,7 +143,7 @@ html[data-look=dark] .lk-note{color:var(--lk-mute)}html[data-look=lavender] .lk-
 html.aplus.ly44[data-look=dark] #aphdr #apRes:not(.on){border-color:rgba(246,238,220,.75);color:#fff}
 html.ly44[data-look=dark] #guide .g3t-stu .tws-stu{background:transparent;color:var(--lk-text)}
 html.ly44[data-look=dark] #guide .g3t-point .tws-pt{background:transparent;color:var(--lk-text)}
-html.ly44[data-look=dark] #lyBot .ly-unit.on .ly-ut small{color:#4a423b}
+html.ly44[data-look=dark] :is(#lyUb,#lyBot) .ly-unit.on .ly-ut small{color:#4a423b}
 html.ly44[data-look=dark] #guide .g3it{color:var(--lk-text)}
 html[data-look=dark] :is(#guide,#apSupport) .g3tsh{color:#8FB8F0}
 html[data-look=dark] :is(#guide,#apSupport) .g3t-watch .g3tsh{color:#FFB060}
@@ -608,14 +609,14 @@ html.aplus.ly44[data-look=light] #aphdr #apBack{background:#fff;color:var(--wl-i
 html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn,html.aplus.ly44[data-look=light] #aphdr #apRes{background:#fff;color:var(--wl-ink);border-color:var(--wl-ink)}
 html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn:hover{background:var(--wl-soft)}
 html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn.on,html.aplus.ly44[data-look=light] #aphdr .ly-tb .ap-btn[aria-expanded=true],html.aplus.ly44[data-look=light] #aphdr #apRes.on{background:var(--ly-gold);border-color:var(--wl-ink);color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg{background:#fff;border-color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button{color:var(--wl-ink);border-left-color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button:hover:not(.on):not(:disabled){background:var(--wl-soft)}
-html.ly44[data-look=light] #aphdr .ly-seg button.on{background:var(--ly-gold);color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button.pdf svg,html.ly44[data-look=light] #aphdr .ly-seg button.on.pdf svg{color:var(--ly-green)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg{background:#fff;border-color:var(--wl-ink)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button{color:var(--wl-ink);border-left-color:var(--wl-ink)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button:hover:not(.on):not(:disabled){background:var(--wl-soft)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button.on{background:var(--ly-gold);color:var(--wl-ink)}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button.pdf svg,html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button.on.pdf svg{color:var(--ly-green)}
 html.ly44[data-look=light] #aphdr .fl-seg button.fl-nf svg{color:#B7791F}
 html.ly44[data-look=light] #aphdr .fl-seg button.fl-nf.on svg{color:var(--wl-ink)}
-html.ly44[data-look=light] #aphdr .ly-seg button:focus-visible{outline-color:#1F4E8C}
+html.ly44[data-look=light] :is(#aphdr,#lyBot) .ly-seg button:focus-visible{outline-color:#1F4E8C}
 
 /* parts row */
 html.coach.ly44[data-look=light] #coachRow{background:#fff;border-bottom:2px solid var(--wl-line)}
@@ -646,7 +647,7 @@ html.ly44[data-look=light] #guide :is(.g3moretools,.g3teach,.g3lesson,.gbest-top
 
 /* bottom bar */
 html.ly44[data-look=light] #lyBot{background:#fff;border-top:2px solid var(--wl-line)}
-html.ly44[data-look=light] #lyBot .ly-this,html.ly44[data-look=light] #lyBot #sbCount small,html.ly44[data-look=light] #lyBot .ly-ut small{color:var(--wl-mute)}
+html.ly44[data-look=light] #lyBot .ly-this,html.ly44[data-look=light] #lyBot #sbCount small,html.ly44[data-look=light] :is(#lyUb,#lyBot) .ly-ut small{color:var(--wl-mute)}
 html.ly44[data-look=light] #lyBot #sbCount{color:var(--wl-ink)}
 
 /* More menu over the light bars */

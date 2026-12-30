@@ -4,7 +4,7 @@
    - pen rail (A+; Tim, 6 Dec, layout C; one-top-bar layout "ly44", 19 Dec): a narrow rail at the left, under the
      lesson-parts bar and clear of the slide, a word under every icon: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo;
      no page navigation. Under the slide and the Guide one slim bottom bar: Back, the count, Next, Clear, Show answer, all
-     with words; Slides | PDF and More sit in the top bar; the unit strip is a pop-up, not an always-visible strip.
+     with words; Slides | PDF | Both start the bottom bar, More is in the top bar; the unit strip is a pop-up, not an always-visible strip.
      The Pen and the Magic pen carry their colour dot; tapped again each opens its flyout: the colours, the SAME Size and
      Transparency sliders, Eraser and Clear; a stroke takes the size and transparency; both remembered
    - Clear acts at once (no pop-up); Undo brings back a Clear and an eraser drag (ink and Magic marks); Redo does them again
@@ -95,18 +95,18 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     // ly44 (19 Dec, design 44a): the buttons are one slim bottom bar under the slide and the Guide (they were an icon row at
     // the foot of the right panel): one row, at the foot of the screen, clear of the slide, the rail and the Guide
     const foot = await p.evaluate(() => { const bot = document.getElementById('lyBot'), R = e => e.getBoundingClientRect(), r = R(bot);
-      const vis = [...bot.querySelectorAll('#sbar .sb-in > [data-sb], #sbar .sb-in > #sbCount, #lyUnit')].filter(x => x.offsetWidth && !x.hidden);
+      const vis = [...bot.querySelectorAll('#sbar .sb-in > [data-sb], #sbar .sb-in > #sbCount')].filter(x => x.offsetWidth && !x.hidden);
       const bs = vis.map(x => { const q = R(x); return { id: x.dataset.sb || x.id, l: q.left, r: q.right, t: q.top, b: q.bottom, w: (x.querySelector('.sb-w, .ly-ut small, b') || x).textContent.trim() }; });
       const over = el => { const q = R(el); return bs.some(b => b.l < q.right - 1 && q.left < b.r - 1 && b.t < q.bottom - 1 && q.top < b.b - 1); };
       return { inBot: bs.every(b => b.t >= r.top - 1 && b.b <= r.bottom + 1), top: r.top, bt: r.bottom, h: r.height, row: bs.every(b => Math.abs((b.t + b.b) / 2 - (r.top + r.bottom) / 2) < 8),
-        ids: bs.filter(b => b.id !== 'lyUnit').map(b => b.id), order: bs.every((b, i) => !i || b.l >= bs[i - 1].r - 0.5), words: bs.filter(b => b.id !== 'sbCount').map(b => b.w),
+        ids: bs.map(b => b.id), order: bs.every((b, i) => !i || b.l >= bs[i - 1].r - 0.5), words: bs.filter(b => b.id !== 'sbCount').map(b => b.w),
         clear: !over(document.getElementById('stage')) && !over(document.getElementById('apPen')) && !over(document.getElementById('apdeck')),
-        view: [...document.querySelectorAll('#aphdr [data-lv]')].filter(x => x.offsetWidth).map(x => x.dataset.lv), more: !!document.querySelector('#aphdr #sbMoreBtn'),
+        view: [...document.querySelectorAll('#lyBot [data-lv]')].filter(x => x.offsetWidth).map(x => x.dataset.lv), more: !!document.querySelector('#aphdr #sbMoreBtn'),
         strip: (() => { const q = document.getElementById('seqbar'); return !q || !q.offsetWidth || !!q.closest('#lyUnitPop'); })(),
         bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
     ok(foot.inBot && foot.row && foot.order && foot.clear && Math.abs(foot.bt - 768) < 2 && foot.h <= 60, `${T}: the buttons are one row in the bottom bar, at the foot of the screen, clear of the slide, the rail and the Guide (${JSON.stringify(foot)})`);
     ok(foot.ids.join() === 'back,sbCount,next,clear,answer' && foot.words.join() === 'Back,Next,Clear,Show answer' && foot.view.join() === 'slides,pdf,both' && foot.more,
-      `${T}: Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, each with its word; Slides | PDF | Both and More in the top bar (${foot.ids} / ${foot.words} / ${foot.view} / More ${foot.more})`);
+      `${T}: Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, each with its word; Slides | PDF | Both in the bottom bar, More in the top bar (${foot.ids} / ${foot.words} / ${foot.view} / More ${foot.more})`);
     ok(parseFloat(foot.bar) <= 60 && foot.strip, `${T}: a slim bottom bar (--ap-bar ${foot.bar}, 60 px or less); the unit strip is not always on screen (it opens from Unit)`);
     // the two flyouts: the same sliders, laid out the same way
     const flyOf = w => p.evaluate(w => { window.AwsajAplus.fly(w); const pop = document.querySelector('#apPen .ap-fly'), b = pop.getBoundingClientRect();
