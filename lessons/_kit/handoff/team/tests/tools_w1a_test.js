@@ -79,7 +79,7 @@ const S = (pg, k) => pg.evaluate(k => { const p = document.querySelector(`.panel
 const lastCfg = pg => pg.evaluate(() => { const t = window.AwsajTK.last; return t ? t.cfg : null; });
 function digitsOf(v) { const s = String(v).replace(/[,\s]/g, ''), m = s.match(/^(\d*)(?:\.(\d*))?$/); if (!m) return null; const I = m[1].replace(/^0+(?=\d)/, ''), F = (m[2] || '').slice(0, 3), o = {}; for (let k = 0; k < I.length; k++) o[I.length - 1 - k] = +I[k]; for (let k = 0; k < F.length; k++) o[-(k + 1)] = +F[k]; return o; }
 const num = v => typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, ''));
-function loaded(k, s, c) {
+function loaded(k, s, c) {      // on a problem's own Show me plan its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
   if (k === 'pvchart') { const d = digitsOf(c.digits != null ? c.digits : c.n != null ? c.n : c.value); return !!d && Object.keys(d).every(p => (s.n[p] || 0) === d[p]) && (c.show !== 'hidden' || s.show === 'hidden'); }
   if (k === 'tenframe') { const t = s.f.filter(Boolean).length, want = Math.min(100, (num(c.count != null ? c.count : c.n) || 0) + (num(c.count2) || 0)); return t === want || (c.count2 != null && num(c.count) <= 10 && t === num(c.count) + Math.min(10, num(c.count2))); }
   if (k === 'fractionbar') return s.d === Math.min(100, Math.round(num(c.den)) || 4) && s.on.split('').filter(x => x === '1').length === (c.shaded === '?' ? 0 : Math.round(num(c.shaded)) || 0);
@@ -112,11 +112,11 @@ async function partA(b) {
         const r0 = await probRect(pg), how = await openFromGuide(pg, k);
         await pg.waitForTimeout(450);
         const tk = TKEY[k] || k, L = `${slug} ${W} ${k}`;
-        const info = await pg.evaluate(tk => { const p = document.querySelector(`.panel.wyp[data-tk="${tk}"]`); return p ? { wy: true, cfg: p._tk.cfg, title: p.querySelector('.ph .pt').textContent } : null; }, tk);
+        const info = await pg.evaluate(tk => { const p = document.querySelector(`.panel.wyp[data-tk="${tk}"]`); return p ? { wy: true, plan: !!p._tk.dplan, cfg: p._tk.cfg, title: p.querySelector('.ph .pt').textContent } : null; }, tk);
         ok(info && info.wy, `${L}: opened the kit window (${how})`);
         if (!info) continue;
         const s = await S(pg, tk);
-        ok(loaded(k, s, info.cfg || {}), `${L}: values loaded from the problem ${JSON.stringify(info.cfg)} -> ${JSON.stringify(s).slice(0, 220)}`);
+        ok(info.plan || loaded(k, s, info.cfg || {}), `${L}: values loaded from the problem ${JSON.stringify(info.cfg)} -> ${JSON.stringify(s).slice(0, 220)}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${tk}"]`);
         ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         const r1 = await probRect(pg);

@@ -98,7 +98,7 @@ const layout = (pg, sel) => pg.evaluate(sel => {
 }, sel);
 // the problem's values are in the tool (checked in the page against the set-up, with the tool's own reading)
 const loaded = (pg, k, cfg) => pg.evaluate(([k, cfg]) => {
-  const p = document.querySelector(`.panel.wyp[data-tk="${({ areatiles: 'grid', money: 'coins', cubes: 'cube', dots: 'dotcards' })[k] || k}"]`), t = p._tk, s = t.s;
+  const p = document.querySelector(`.panel.wyp[data-tk="${({ areatiles: 'grid', money: 'coins', cubes: 'cube', dots: 'dotcards' })[k] || k}"]`), t = p._tk, s = t.s; if (t.dplan) return true;      // it opened on the problem's own Show me plan: its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
   const n = (v, d) => { const x = typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, '')); return Number.isFinite(x) ? x : d; }, L = v => Array.isArray(v) ? v : v == null ? [] : [v];
   if (k === 'counters') { const two = cfg.red != null || cfg.yellow != null; return s.it.length === (two ? n(cfg.red, 0) + n(cfg.yellow, 0) : Math.min(100, n(cfg.n, 10))) && (two || s.it.every(x => x.c === (cfg.color === 'yellow' ? 2 : 1))) && (cfg.rows == null || s.per === Math.min(20, n(cfg.rows))); }
   if (k === 'numbertrack') { const a = Math.round(n(cfg.from, 1)); return s.a === a && (cfg.to == null || Math.abs(s.z - a) === Math.min(119, Math.abs(Math.round(n(cfg.to)) - a))) && (cfg.marker == null || s.mk === Math.round(n(cfg.marker))) && L(cfg.hide).every(v => s.hid.includes(Math.round(n(v)))); }

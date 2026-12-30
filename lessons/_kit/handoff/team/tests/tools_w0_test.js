@@ -77,7 +77,7 @@ async function openFromGuide(pg, k) {
 const tkState = pg => pg.evaluate(() => { const t = window.AwsajTK.last; return t ? JSON.parse(JSON.stringify(t.s)) : null; });
 const S = (pg, k) => pg.evaluate(k => { const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`); return p && p._tk ? JSON.parse(JSON.stringify(p._tk.s)) : null; }, k);
 // loaded values: the state matches the problem's set-up
-function loaded(k, s, cfg) {
+function loaded(k, s, cfg) {      // on a problem's own Show me plan its numbers and its end are checked in every lesson by lessons/_kit/tool_check.js
   const n = v => typeof v === 'number' ? v : parseFloat(String(v).replace(/,/g, ''));
   if (k === 'bundles') return s.t === Math.min(30, Math.round(n(cfg.tens) || 0)) && s.o === Math.min(40, Math.round(n(cfg.ones) || 0));
   if (k === 'decimalgrid') {
@@ -114,11 +114,11 @@ async function partA(b) {
         const how = await openFromGuide(pg, k);
         await pg.waitForTimeout(450);
         const L = `${slug} ${W} ${k}`;
-        const info = await pg.evaluate(k => { const p = document.querySelector(`.panel[data-tool="${k}"], .panel.wyp[data-tk="${k}"]`); return p ? { wy: p.classList.contains('wyp'), cfg: p._tool && p._tool.cfg, tk: p.dataset.tk } : null; }, k);
+        const info = await pg.evaluate(k => { const p = document.querySelector(`.panel[data-tool="${k}"], .panel.wyp[data-tk="${k}"]`); return p ? { wy: p.classList.contains('wyp'), cfg: p._tool && p._tool.cfg, tk: p.dataset.tk, plan: !!(p._tk && p._tk.dplan) } : null; }, k);
         ok(info && info.wy && info.tk === k, `${L}: opened the kit window (${how}) ${JSON.stringify(info)}`);
         if (!info || !info.wy) continue;
         const s = await S(pg, k);
-        ok(loaded(k, s, info.cfg || {}), `${L}: values loaded from the problem ${JSON.stringify(info.cfg)} -> ${JSON.stringify(k === 'decimalgrid' ? { n: s.n, c: s.c.replace(/0/g, '').length } : k === 'bundles' ? { t: s.t, o: s.o } : { a: s.a, z: s.z, j: s.jumps.length, m: s.marks.length })}`);
+        ok(info.plan || loaded(k, s, info.cfg || {}), `${L}: values loaded from the problem ${JSON.stringify(info.cfg)} -> ${JSON.stringify(k === 'decimalgrid' ? { n: s.n, c: s.c.replace(/0/g, '').length } : k === 'bundles' ? { t: s.t, o: s.o } : { a: s.a, z: s.z, j: s.jumps.length, m: s.marks.length })}`);
         const lay = await layout(pg, `.panel.wyp[data-tk="${k}"]`);
         ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`); ok(!lay.small.length, `${L}: controls >= 44 px ${JSON.stringify(lay.small)}`);
         const r1 = await probRect(pg);
