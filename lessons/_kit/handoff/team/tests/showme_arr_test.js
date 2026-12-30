@@ -28,7 +28,7 @@ const S = {
   equalgroups: [
     ['g2-how-many-ways', 'youdo-6', 'mul', '20'], ['g3-7-times-table-and-division-facts', 'ido-1', 'mul', '30'], ['g2-divide-by-4', 'warm-1', 'words', '5'],
     ['pk-sharing', 'ido-1', 'words', '10'], ['g1-divide-by-2', 'wedo-1', 'words', '7'], ['g2-divide-by-3', 'youdo-5', 'words', '6'],
-    ['g1-the-5-times-table', 'pre-2', 'add', '15'], ['g1-introduce-the-multiplication-symbol', 'wedo-2', 'add', '18'], ['g1-interpret-pictograms-2-5-and-10', 'wedo-0', 'tell', '25'],
+    ['g1-the-5-times-table', 'pre-2', 'add', '15'], ['g1-introduce-the-multiplication-symbol', 'wedo-2', 'add', '15'], ['g1-interpret-pictograms-2-5-and-10', 'wedo-0', 'tell', '25'],
     ['g1-make-equal-groups', 'wedo-3', 'tell', '10'], ['g1-find-a-quarter', 'exit-0', 'words', '4'], ['g2-unit-fractions-of-a-set-of-objects', 'exit-0', 'words', '4'],
     ['g2-make-decisions', 'warm-1', 'words', '9'], ['g1-draw-pictograms-2-5-and-10', 'pre-2', 'words', '2'], ['k-unitising', 'ido-1', 'skip', '20'],
     ['g2-multiples-of-2', 'ido-0', 'skip', '20'], ['g5-fractions-as-division', 'warm-2', 'frac', '9'], ['g5-solve-problems-with-two-unknowns', 'youdo-1', 'div', '16'],

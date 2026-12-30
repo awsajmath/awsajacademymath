@@ -10,7 +10,7 @@ const esc = s => s.replace(/[.\/]/g, '\\$&'), has = (t, r) => new RegExp(`(?<![\
 (async () => {
   const b = await chromium.launch();
   for (const slug of SL) {
-    const p = await b.newPage({ viewport: { width: 1366, height: 768 } }), errs = []; await p.addInitScript(() => { window.AWSAJ_STEPS_LONG = true; }); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => /cpa pic|motion/i.test(m.text()) && errs.push(m.text()));
+    const p = await b.newPage({ viewport: { width: 1366, height: 768 }, reducedMotion: 'reduce' }), errs = []; await p.addInitScript(() => { window.AWSAJ_STEPS_LONG = true; }); p.on('pageerror', e => errs.push(e.message)); p.on('console', m => /cpa pic|motion/i.test(m.text()) && errs.push(m.text()));
     const r = await p.goto(`http://localhost:${port}/lessons/${slug}/index.html?layout=aplus&bar=simple`); if (!r.ok()) { console.log('  (no lesson ' + slug + ')'); await p.close(); continue; }
     await p.waitForFunction(() => window.AwsajSteps && AwsajSteps.ready && AwsajSteps.list().length && window.AwsajCPATypes, null, { timeout: 60000 });
     const list = await p.evaluate(() => AwsajSteps.list().map(x => x.q)); let asked = 0;
@@ -21,7 +21,7 @@ const esc = s => s.replace(/[.\/]/g, '\\$&'), has = (t, r) => new RegExp(`(?<![\
           return { ask: s.ask || null, stage: L.dataset.stage, end: L.classList.contains('ps-all') || L.classList.contains('cpa-know'), of: (L.querySelector('.ps-of') || {}).textContent, words: x ? x.textContent.trim() : '',
             pic: [...L.querySelectorAll('.ps-parts svg text')].filter(t => !t.querySelector('text') && (!t.checkVisibility || t.checkVisibility({ opacityProperty: true, visibilityProperty: true }))).map(t => t.textContent.trim()), box: [...L.querySelectorAll('.ps-bx, .ps-ans, .ps-fill')].map(t => t.textContent.trim()).join('|') }; };
         await AwsajSteps.open(q); await w(120);
-        for (let i = 0; i < 60; i++) { const v = see(); if (!v || v.end) break; out.push(v); AwsajSteps.next(); await w(40); }
+        for (let i = 0; i < 60; i++) { const v = see(); if (!v || v.end) break; out.push(v); AwsajSteps.next(); await w(90); }
         AwsajSteps.back(); await w(40); const back = see(); AwsajSteps.close(); return { out, back };
       }, q);
       R.out.forEach((v, i) => { if (!v.ask) return; asked++; const n = R.out[i + 1], at = `${slug} ${q} ${v.stage} ${v.of} "${v.words}"`;
