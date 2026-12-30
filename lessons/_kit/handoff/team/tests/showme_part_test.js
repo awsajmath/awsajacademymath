@@ -33,7 +33,8 @@ const { keyed, report } = require('./still_there.js'), GONE = []; let cases = 0;
         const raw = JSON.parse(row.dataset.best).find(x => x.k === k); if (!raw) return { fail: 'no chip' };
         const j = P.bestParse(row).list.findIndex(q => JSON.stringify(q) === JSON.stringify(P.toolSwap(Object.assign({}, raw)))), bt = [...row.querySelectorAll('.gbb:not(.gbecho)')][j]; if (!bt) return { fail: 'no button' };
         const pre = new Set(TK.live()); bt.click(); let t = null; for (let q = 0; q < 30 && !t; q++) { await W(60); t = TK.live().find(x => !pre.has(x) && x.root.isConnected); } if (!t) return { fail: 'did not open' };
-        await W(150); const num = /-?\d+(?:\.\d+)?/g, alike = (x, y) => { if (x.replace(num, '#') !== y.replace(num, '#')) return false; const a = x.match(num) || [], b = y.match(num) || []; return a.every((v, i) => Math.abs(v - b[i]) < 30); };      // the room may be a few pixels different
+        await W(150); const num = /-?\d+(?:\.\d+)?/g, alike = (x, y) => { if (x.replace(num, '#') !== y.replace(num, '#')) return false; const a = x.match(num) || [], b = y.match(num) || []; return a.every((v, i) => Math.abs(v - b[i]) < 30); };
+        const refit = (x, y) => { const h = q => (q.match(/height="(\d+)"/) || [])[1], say = q => { const d = document.createElement('div'); d.innerHTML = '<svg>' + q + '</svg>'; return [...d.querySelectorAll('text')].map(e => e.textContent + (e.getAttribute('fill') || '')).join('|'); }; return h(x) !== h(y) && say(x) === say(y); };      // the step's words changed the room, so the picture has another size: the same numbers in the same colors      // the room may be a few pixels different
         const out = [], dp = t.dplan, tidy = s => { const q = s.cloneNode(true); q.querySelectorAll('.mo-x').forEach(e => e.remove()); return q.innerHTML; };
         if (dp) for (let i = 0; i < dp.steps.length; i++) {
           if (i) { t.root.querySelector('[data-dm="next"]').click(); await W(170); }
@@ -43,7 +44,7 @@ const { keyed, report } = require('./still_there.js'), GONE = []; let cases = 0;
           sv.querySelectorAll('text').forEach(e => { const q = e.getBoundingClientRect(); if (q.width && (q.left < s.left - 3 || q.right > s.right + 3 || q.top < s.top - 3 || q.bottom > s.bottom + 3)) o.push(e.textContent); });
           const cd = t.root.querySelector('.dm-card'), R = t.root.getBoundingClientRect(); if (cd.scrollHeight > cd.clientHeight + 4) o.push('step card'); if (s.right > R.right + 3 || s.bottom > R.bottom + 3) o.push('picture');
           t.draw(); const B = tidy(t.svg());
-          out.push({ say: cd.querySelector('.dm-t').textContent, pic: [...t.svg().querySelectorAll('text')].map(e => e.textContent).join(' ; '), blue: t.root.querySelectorAll('.eq-a').length, ansCard: [...cd.querySelectorAll('.dm-a')].map(e => e.textContent).join(' '), o, moved, same: alike(A, B), left });;
+          out.push({ say: cd.querySelector('.dm-t').textContent, pic: [...t.svg().querySelectorAll('text')].map(e => e.textContent).join(' ; '), blue: t.root.querySelectorAll('.eq-a').length, ansCard: [...cd.querySelectorAll('.dm-a')].map(e => e.textContent).join(' '), o, moved, same: (alike(A, B) || refit(A, B)), left });;
         }
         const eqa = [...t.root.querySelectorAll('.eq-a')].map(e => e.textContent).join(' ');
         const w = t.root.closest('.panel,.aptool,.apw,.tkwin'), x = w && w.querySelector('.close,.pclose,[data-act="close"],.tk-close,[aria-label="Close"]'); if (x) x.click(); await W(60);

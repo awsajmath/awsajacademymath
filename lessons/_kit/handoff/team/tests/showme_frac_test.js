@@ -38,7 +38,7 @@ const S = [
   {"l": "g4-compare-fractions-less-than-1", "s": 19, "p": 0, "key": "exit-0", "c": {"k": "fractionbar", "den": 4, "shaded": 3}, "kind": "compare", "eq": "3/4>5/8", "a": ""},
   {"l": "g4-equivalent-fractions-and-decimals", "s": 22, "p": null, "key": "youdo-4", "c": {"k": "fractionbar", "den": 4, "shaded": 3}, "kind": "convert", "eq": "3/4 = 0.75", "a": "b) 0.75"},
   {"l": "g3-understand-improper-fractions", "s": 4, "p": 2, "key": "pre-2", "c": {"k": "fractionbar", "den": 4, "shaded": 2, "bars": 1}, "kind": "count", "eq": "Count in fourths:3/4", "a": ""},
-  {"l": "g4-equivalent-fractions-and-decimals", "s": 23, "p": null, "key": "youdo-5", "c": {"k": "fractionbar", "den": 10, "shaded": 5}, "kind": "decimal", "eq": "0.5 = 5/10", "a": "5/10 = 1/2"},
+  {"l": "g4-equivalent-fractions-and-decimals", "s": 23, "p": null, "key": "youdo-5", "c": {"k": "fractionbar", "den": 10, "shaded": 5}, "kind": "decimal", "eq": "0.5 = 5/10 = 1/2", "a": "5/10 = 1/2"},
   {"l": "g3-understand-improper-fractions", "s": 10, "p": null, "key": "wedo-0", "c": {"k": "fractionbar", "den": 3, "shaded": 12, "bars": 4}, "kind": "divide-whole", "eq": "4 ÷ 1/3 = 12", "a": "12 thirds: 12/3"},
   {"l": "g3-tenths-as-fractions", "s": 8, "p": null, "key": "ido-1", "c": {"k": "fractionbar", "den": 10, "shaded": 1, "bars": 1, "labelParts": true}, "kind": "each-part", "eq": "Each part = 1/10", "a": "1/10"},
   {"l": "g3-equivalent-fraction-families", "s": 24, "p": null, "key": "youdo-7", "c": {"k": "fractionbar", "den": 3, "shaded": 1, "bars": 1}, "kind": "equiv", "eq": "1/3 = 3/9", "a": "No. 1/3 = 3/9 comes from splitting each part into 3, not hal"},
