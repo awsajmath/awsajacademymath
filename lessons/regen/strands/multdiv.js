@@ -148,7 +148,23 @@
         if (key) body += T(x0 + hw + i * cw + cw / 2, y + rh / 2 + fs * .36, fmt(u * v), fs, 'fill="#d62828" data-cell="' + j + '-' + i + '"');
       });
     });
-    return svgWrap(8 + hw + colsParts.length * cw, 8 + (rowsParts.length + 1) * rh, body, 'area model');
+    if (rowsParts.length < 2) return svgWrap(8 + hw + colsParts.length * cw, 8 + (rowsParts.length + 1) * rh, body, 'area model');
+    // 4 parts: "Add the parts" beside the model, a column for each place, as on the slides and papers (S4, _kit/area_add.py)
+    var parts = [], total = 0, bw = 56, bh = 50, x1 = 8 + hw + colsParts.length * cw + 50, col = '';
+    rowsParts.forEach(function (u) { colsParts.forEach(function (v) { parts.push(u * v); total += u * v; }); });
+    var n = String(total).length, W = n * bw;
+    col += T(x1 + W / 2, 18, 'Add the parts', 20, 'fill="#444"');
+    ['Th', 'H', 'T', 'O'].slice(-n).forEach(function (t, i) { col += T(x1 + (i + .5) * bw, 42, t, 20, 'fill="#444"'); });
+    parts.concat([total]).forEach(function (v, j) {
+      var y = 50 + j * bh + (j === parts.length ? 12 : 0), d = String(v); while (d.length < n) d = ' ' + d;
+      for (var i = 0; i < n; i++) {
+        col += '<rect x="' + (x1 + i * bw) + '" y="' + y + '" width="' + bw + '" height="' + bh + '" fill="#fff" stroke="#555" stroke-width="2.2"/>';
+        if (key && d[i] !== ' ') col += T(x1 + (i + .5) * bw, y + bh / 2 + 34 * .36, d[i], 34, 'fill="#d62828" data-add="' + j + '"');
+      }
+    });
+    var yl = 50 + parts.length * bh;
+    col += T(x1 - 24, yl - bh / 2 + 13, '+', 36) + '<line x1="' + (x1 - 38) + '" y1="' + (yl + 6) + '" x2="' + (x1 + W + 2) + '" y2="' + (yl + 6) + '" stroke="#222" stroke-width="4"/>';
+    return svgWrap(x1 + W + 4, yl + 12 + bh + 4, '<g transform="translate(0 46)">' + body + '</g>' + col, 'area model and adding the parts');
   }
   // column multiplication layout: place value headers, the two numbers, the answer line
   // key: the finished method, partial-product rows (2-digit multiplier) and the total in red (#d62828)

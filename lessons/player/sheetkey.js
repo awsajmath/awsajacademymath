@@ -120,6 +120,8 @@ window.AwsajKeyMark = function (e, v) {
     (f.b || []).forEach(function (x) { V[x[0]] = x[1]; });
     var S = [].slice.call(sh);
     bx.forEach(function (b, i) { if (b.textContent.replace(/[,.:\s]/g, '')) return; var v = V[i] || b.getAttribute('data-an'); if (!v) { left = true; return; } v = unit(c, String(v)); if (!put(b, v)) { left = true; return; } said.push(v); any = 1; });
+    // boxes of the picture that hold their own answer (the area model with "Add the parts", _kit/area_add.py)
+    S.forEach(function (e) { if (e.getAttribute('data-cell') !== '1' || !e.hasAttribute('data-an')) return; var v = e.getAttribute('data-an'); e.insertAdjacentHTML('afterend', window.AwsajKeyMark(e, v)); said.push(v); any = 1; });
     (f.c || []).forEach(function (x) { S[x[0]].insertAdjacentHTML('afterend', window.AwsajKeyMark(S[x[0]], x[1])); said.push(x[1]); any = 1; });
     (f.o || []).forEach(function (i) { S[i].insertAdjacentHTML('afterend', window.AwsajKeyMark(S[i], 'ring')); });
     var vs = [].filter.call(c.querySelectorAll('svg'), function (s) { return !s.parentNode.closest('svg'); });
