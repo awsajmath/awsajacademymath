@@ -21,6 +21,8 @@ RUN = [('0', 1, '0', PARTS[0], 4), ('1', 1, '1', PARTS[1], 15), ('2', 1, '2', PA
 R = {r[0]: r for r in RUN}
 assert all(sum(r[4] for r in RUN if r[1] == n) == 45 for n in (1, 2))
 SCHOOL = '2027-01-04'  # the first day with students (Ana): a lesson dated before it is taught on it
+NEXT = '2027-01-05'
+LATER = ('Statistics and Data', 'Statistics and Data comes later, in February.')  # the same domain as Measurement, but a later strand
 # lessons in the domain taught now, at Standard, Priority, Essential: the numbers on each grade page on 3 January 2027
 PACE = {'PK4': (10, 10, 8), 'K': (13, 12, 11), 'Grade 1': (18, 14, 12), 'Grade 2': (38, 33, 24), 'Grade 3': (40, 28, 23), 'Grade 4': (42, 32, 23), 'Grade 5': (19, 18, 15)}
 def day(d): d = date.fromisoformat(max(d, SCHOOL)); return f'{d:%a} {d.day} {d:%b}'
@@ -28,14 +30,18 @@ def give(g):
     """when a grade gives its strand assessment: one day, or a day for each pace"""
     f = g['first']; ds = {p: day(f[p]['give']) for p in f}
     w = ds['Standard'] if len(set(ds.values())) == 1 else ', '.join(f'{p} {d}' for p, d in ds.items())
-    return f'On the calendar before the break. Not given yet? Give it {w}.' if any(f[p]['given'] for p in f) else f'Give it: {w}.'
+    if any(f[p]['given'] for p in f):  # its day was before the holiday, and the first lesson is on the first school day
+        assert w == day(SCHOOL)
+        t = f'On the calendar before the break. Not given yet? Give it {w}, and teach lesson 1 on {day(NEXT)}. Home keeps the lesson until you tap Taught.'
+    else: t = f'Give it: {w}.'
+    return t + (' ' + LATER[1] if any(LATER[0] in a['name'] for a in g['assessments']) else '')
 
 # what the grade pickers and the pair page show
 DATA = [{'k': SHORT[g['grade']], 'name': g['grade'], 'gv': give(g),
-         'tests': [{'t': a['name'].replace(' strand assessment, Form A', ''), 'paper': a['paper'], 'key': a['paper'].replace('.pdf', '-key.pdf')} for a in g['assessments']],
+         'tests': [{'t': a['name'].replace(' strand assessment, Form A', ''), 'paper': a['paper'], 'key': a['paper'].replace('.pdf', '-key.pdf')} for a in g['assessments'] if LATER[0] not in a['name']],
          'less': [{'p': p, 't': g['first'][p]['title'], 'u': g['first'][p]['link'], 'd': day(g['first'][p].get('teach') or g['first'][p]['day'])} for p in ('Standard', 'Priority', 'Essential')]} for g in FS['grades']]
 IV = [{'s': s, 'g': [{'k': SHORT[k], 't': v['title'], 'u': v['link']} for k, v in r.items()]} for s, r in FS['intervention'].items()]
-DJS = 'window.PD_DATA=' + json.dumps({'grades': DATA, 'iv': IV, 'col': COL, 'acts': PARTS}, ensure_ascii=False).replace('</', '<\\/') + ';'
+DJS = 'window.PD_DATA=' + json.dumps({'grades': DATA, 'iv': IV, 'col': COL, 'acts': ['Welcome', 'Pathways', 'Groups', 'Assessment', 'First lesson', 'Options', 'Fluency', 'Help']}, ensure_ascii=False).replace('</', '<\\/') + ';'
 
 def shot(name, w, marks=(), crop=None, alt=''):
     """a screenshot w px wide with numbered rings; marks: (label, x, y, width, height) in the 1366-wide page; crop: (x, y, w, h)"""
@@ -155,7 +161,7 @@ slide('r2', 'What do you remember?', 'books closed', '<div class="wh">' + ''.joi
       f'<div class="op" data-a="{a}"><b>{q}</b><span class="ch">' + ''.join(f'<button type="button" data-i="{i}">{c}</button>' for i, c in enumerate(cs)) + f'</span><small>{w}</small></div>' for q, cs, a, w in REC) + '</div>', secs=60, who='Partners',
       notes='Partners tell each other first, then you tap. Then answer 1 or 2 of the questions from the end of Session 1.', cut='Do the first two.')
 # ---------------------------------------------------------------- 4 Lesson
-slide('4', 'Your first lesson', 'tap your grade', '<div class="pick" data-pick="less"></div><p class="note">In an Intervention group? Your first lesson depends on the strand and the starting grade. The pair page has a list.</p>',
+slide('4', 'Your first lesson', 'tap your grade', '<div class="pick" data-pick="less"></div><p class="tip"><b>Giving the strand assessment on Monday, January 4?</b> Teach this lesson on Tuesday. Home keeps it until you tap <b>Taught</b>.</p><p class="note">In an Intervention group? Your first lesson depends on the strand and the starting grade. The pair page has a list.</p>',
       notes='Every pair opens its own lesson now, at the pace of its group. My Teaching always shows the next lesson and its day. The day here is the first day you can teach it.', secs=30, who='Pairs', lab='4a')
 HOT = [('1', 'Lesson parts', 'Warm-up to Exit, then the extras. Tap one to jump there.', 5, 68, 990, 36), ('2', 'Guide', 'What to say, ask and look for on this slide.', 937, 172, 427, 575), ('3', 'Show me', 'The problem, one step at a time.', 942, 236, 203, 36),
        ('4', 'Best tools', 'The tools picked for this problem.', 942, 290, 412, 48), ('5', 'The + on a problem', 'An easier one, the same kind, or a harder one.', 697, 549, 214, 90), ('6', 'Show answer', 'Hidden until you tap.', 1147, 719, 159, 44)]
@@ -320,7 +326,7 @@ main{{max-width:1152px;margin:0 auto;padding:12px 16px 26px;display:grid;grid-te
 var $=function(s,r){{return [].slice.call((r||document).querySelectorAll(s))}},esc=function(t){{var d=document.createElement('i');d.textContent=t;return d.innerHTML}},save=function(){{try{{localStorage.setItem(K,JSON.stringify(o))}}catch(e){{}}}};
 var a=function(u,l,c){{return '<a class="'+(c||'')+'" target="awsajsite" href="../../'+u+'">'+esc(l)+'</a>'}},gs=document.getElementById('gs'),nm=function(k){{return /^\\d/.test(k)?'Grade '+k:k==='K'?'Kindergarten':k}};
 gs.innerHTML=D.grades.map(function(g){{return '<button type="button" data-g="'+g.k+'" style="background:'+D.col[g.k]+'">'+g.k+'</button>'}}).join('')+'<button type="button" data-g="Int" style="background:'+D.col.Int+'">Intervention</button>';
-function iv(){{var s=D.iv[o.s||0];return '<select aria-label="Strand" id="st">'+D.iv.map(function(x,i){{return '<option value="'+i+'"'+(i==(o.s||0)?' selected':'')+'>'+esc(x.s)+'</option>'}}).join('')+'</select><b>Starting grade:</b>'+s.g.map(function(x){{return a(x.u,nm(x.k)+': '+x.t)}}).join('')}}
+function iv(){{var s=D.iv[o.s||0];return '<select aria-label="Strand" id="st">'+D.iv.map(function(x,i){{return '<option value="'+i+'"'+(i==(o.s||0)?' selected':'')+'>'+esc(x.s)+'</option>'}}).join('')+'</select><b>Starting grade:</b>'+s.g.map(function(x){{return a(x.u,nm(x.k)+': '+x.t)}}).join('')+'<b>No + on your We Do 2? Use one of these:</b>'+a('lessons/pk-1-more/','PK4 to Grade 2: 1 more')+a('lessons/g3-factor-pairs/','Grades 3 to 5: Factor pairs')}}
 function draw(){{$('[data-g]').forEach(function(b){{b.setAttribute('aria-pressed',b.dataset.g===o.g)}});var g=D.grades.find(function(x){{return x.k===o.g}}),T=$('[data-l=tests]')[0],L=$('[data-l=less]')[0];
 if(o.g==='Int'){{T.innerHTML='<p>Give the strand assessment for your group’s strand. Find it on the Assessments page, under Intervention pathway.</p>'+a('index.html','Open the site');L.innerHTML=iv()}}
 var plus='<b>No + on your We Do 2? Use this one:</b>'+a(/^[345]$/.test(o.g)?'lessons/g3-factor-pairs/':'lessons/pk-1-more/',/^[345]$/.test(o.g)?'Factor pairs':'1 more');
