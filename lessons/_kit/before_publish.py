@@ -10,6 +10,7 @@ published and the site keeps its last good version. It says in plain words which
   homework   every homework, warm-up and Quick Facts answer that can be worked out is right               homework_answers.py
   order      adding and subtracting start with the smallest place in every explanation (15 seconds)       ones_first.py
   copies     every copy of a problem (sheet, key, Steps, Guide, test help, Mastery) says what its slide says   check_copies.py --check
+  keys       the number in each box of a paper key is the one in its answer line (5 seconds)                 key_boxes.py
   publish    file count, size, packed files up to date, no marks of an unfinished join                    publish.py --check
   player     lessons of each grade, the home page, a sheet and a homework open, and Show answer works      player_check.js
 The last three came after Audit 3.0 (29 Dec 2026), for serious faults that nothing here had seen:
@@ -22,7 +23,7 @@ B = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(B))
 sys.path.insert(0, B)
 PUSH = 'then push again. The site still shows the last good version.'
-PARTS = ('files', 'homework', 'order', 'copies', 'publish', 'pdf', 'player', 'numbers', 'tools')
+PARTS = ('files', 'homework', 'order', 'copies', 'keys', 'publish', 'pdf', 'player', 'numbers', 'tools')
 SECTION = {'warm': 'Warm-up', 'pre': 'Check', 'ido': 'I Do', 'wedo': 'We Do', 'youdo': 'You Do', 'exit': 'Exit ticket', 'mastery': 'Mastery Practice'}
 COPY = {'slide': 'the answer on the slide', 'boxes': 'the answer boxes on the slide', 'sheet': 'the student sheet', 'extra': 'the Extra Practice page', 'key': 'the printed answer key', 'steps': 'Steps', 'guide': 'the Guide note', 'tools': 'a Best tool',
         'help': 'its Show me', 'mastery': 'Mastery Practice', 'reteach': 'the Exit ticket corrections', 'pdf': 'the printed PDF'}
@@ -111,6 +112,14 @@ def copies():
                  + f' File: {f}. Mend it{"" if "not true" in why or copy in ("slide", "mastery", "reteach") else " so that it matches the slide"}{" and print its PDF again" if copy in ("sheet", "extra", "pdf") else ""}, run python3 lessons/_kit/check_copies.py, commit its copies.json too, {PUSH}')
     if L or not code and re.search(r'^copies: .* problems in [1-9]', out, re.M): return L
     return broke('do the copies match', out, err)                    # it stopped half way, or read no lesson
+
+
+def keys():
+    import key_boxes as KB
+    n, L = KB.main(); WHY = {'answer': 'a box holds {0}, and the answer line does not', 'false': 'the boxes make a sum that is not true: {0}', 'repeat': 'the box only says the number again: {0}', 'missing': 'the box holds {0}'}
+    print(f'keys: {n} questions on paper keys read, {len(L)} with a wrong number in a box')
+    if not n: return broke('numbers on the paper keys', '', 'no paper key was found')
+    return [f'STOPPED. Paper key lessons/{p}.html, {label(p.split("/")[0], q)}: {WHY[k].format(v)}' + (f' ("{a[:120]}")' if a else '') + f'. Put the right number in lessons/_kit/key_fill/fixes.json and make the key again (lessons/_kit/key_fill/README.md), {PUSH}' for p, q, k, v, a in L]
 
 
 def publish():
