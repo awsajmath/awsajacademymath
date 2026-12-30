@@ -67,6 +67,8 @@
         if (p.querySelector('[data-hw-rev]')) return;
         const ix = (GP[p.dataset.q] || {}).pix, ch = [...p.querySelectorAll('.pp-choices li, .pp-circle > span')], doc = p.ownerDocument;
         if (ch.length && ch[ix]) return mark(ch[ix]);
+        const say = x => String(x).replace(/\s+/g, ' ').trim().toLowerCase(), same = ch.filter(c => say(c.textContent) === say(a));      // no number kept for the right choice: the one with the answer's own words
+        if (same.length === 1) return mark(same[0]);
         const put = (i, t) => { const s = doc.createElement('span'); s.dataset.hwRev = '1'; s.style.cssText = 'color:' + RED + ';font-weight:700;margin:0;padding:0'; s.textContent = t; i.appendChild(s); };
         const tok = v => String(v).replace(/,/g, '').match(/[−-]?\d[.:]?|[<>=]/g) || [];
         const boxes = [...p.querySelectorAll('.pp-box')], all = [...p.querySelectorAll('.pp-box i')], t = tok(a), empty = all.every(i => !i.textContent.trim());
@@ -78,7 +80,26 @@
         const n = doc.createElement('div'); n.dataset.hwRev = 'note'; n.textContent = 'Answer: ' + a;
         n.style.cssText = 'position:absolute;right:3mm;top:2mm;max-width:60%;background:#fff;border:2px solid ' + RED + ';color:' + RED + ';border-radius:2mm;padding:.5mm 2mm;font:700 13pt Andika,sans-serif;z-index:5';
         if (doc.defaultView.getComputedStyle(p).position === 'static') p.style.position = 'relative';
-        p.appendChild(n);
+        p.appendChild(n); place(p, n);
+      };
+      // the note stands where nothing is printed: the right side first, from the top down, then further left, then in smaller words
+      const place = (p, n) => {
+        const doc = p.ownerDocument, b = p.getBoundingClientRect(), k = b.width / (p.offsetWidth || 1) || 1, R = [], w = doc.createTreeWalker(p, 4);
+        for (let x; (x = w.nextNode());) if (x.textContent.trim() && !n.contains(x)) { const r = doc.createRange(); r.selectNodeContents(x); R.push(...r.getClientRects()); }
+        p.querySelectorAll('img, table, .pp-box, .pp-circle > span, svg path, svg rect, svg line, svg circle, svg ellipse, svg polygon, svg image, svg text').forEach(x => R.push(x.getBoundingClientRect()));
+        const G = 3, at = [];
+        for (const pt of [13, 11, 9.5]) {
+          n.style.fontSize = pt + 'pt'; const r = n.getBoundingClientRect(), W = r.width, H = r.height;
+          for (let x = b.right - W - 8; x >= b.left + 4; x -= 12) for (let y = b.top + 6; y + H <= b.bottom - 3; y += 6) {
+            const over = R.reduce((s, q) => s + Math.max(0, Math.min(q.right, x + W + G) - Math.max(q.left, x - G)) * Math.max(0, Math.min(q.bottom, y + H + G) - Math.max(q.top, y - G)), 0);
+            at.push([over, x, y, pt]); if (!over) break;
+          }
+          if (at.some(q => !q[0])) break;
+        }
+        const best = at.reduce((m, q) => (!m || q[0] < m[0] ? q : m), null); if (!best) return;
+        n.style.fontSize = best[3] + 'pt'; n.style.right = 'auto'; n.style.maxWidth = 'none'; n.style.width = 'max-content'; n.style.whiteSpace = 'normal';
+        n.style.left = (best[1] - b.left) / k - p.clientLeft + 'px'; n.style.top = (best[2] - b.top) / k - p.clientTop + 'px';
+        if (n.offsetWidth > p.offsetWidth * .6) { n.style.width = 'auto'; n.style.maxWidth = '60%'; }
       };
       A.hide = root => root.querySelectorAll('[data-hw-rev]').forEach(x => { if (x.matches('li, .pp-circle > span')) { delete x.dataset.hwRev; x.style.outline = x.style.outlineOffset = x.style.borderRadius = ''; } else x.remove(); });
     } catch (e) { if (window.console) console.error('Homework could not be added to the lesson:', e); }

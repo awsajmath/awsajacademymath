@@ -56,7 +56,7 @@
 @media (max-width:1440px){#maTop{padding-left:16px;padding-right:16px;gap:6px}}
 @media (max-width:1580px){#maTop .sb-brand{display:none}#maTop [data-nav=track]>svg,#maTop [data-nav=assess]>svg,#maTop [data-nav=fluency]>svg{display:none}}
 @media (max-width:1340px){#maTop .sb-b{padding:0 8px}}
-@media (max-width:700px){#maTop .ma-toppw{flex:1 1 100%;order:5}#maTop .ma-toppw button{font-size:14px;padding:0 6px}}`;
+@media (max-width:700px){#maTop .ma-pills{flex-wrap:wrap}#maTop .ma-toppw{flex:1 1 100%;order:5}#maTop .ma-toppw button{font-size:14px;padding:0 6px}}`;
 
   function mount(o) {
     const root = o.root || '', up = o.up || '', slug = o.slug || '';
