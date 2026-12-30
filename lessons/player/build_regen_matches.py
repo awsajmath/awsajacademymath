@@ -96,6 +96,7 @@ def collect():
             # the lesson problem's own level (coverage_strands.params_for: its wording and size; a CPV type in a strand's
             # rules reads its wording and number like the CPV lessons do)
             out.append((r["grade"], r["lesson"], r["part"], r["n"], t, cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ())), r["text"]))
+    out += measure2_matches(seen)
     out += review_matches()
     # the warm-up boxes of every lesson (Tim, 5 Dec, "Regenerate buttons everywhere"): matched like lesson problems
     wrows = warm_rows()
@@ -132,6 +133,28 @@ REVIEW_NOT = [  # read by a person, 27 Dec: the type's new problem trains anothe
     ("times10", r"Break"), ("multdiv_divide", r"Break|parts"),
 ]
 REVIEW_OF = {}  # (review day, part, n) -> the old lesson the problem comes from
+
+
+def measure2_matches(seen):
+    """measurement problems the older rules leave out (round 2, Dec 2026: strands/measure2_params.py), then the warm-up
+    boxes that practice an earlier number skill"""
+    import measure2_params as m2
+    out, rules = [], [cs.load_rules(f) for f in cs.rules_files()]
+    for r in cs.strand_rows("measurement")[0]:
+        k = (r["lesson"], r["part"], r["n"])
+        if k in seen:
+            continue
+        hit = m2.match(r)
+        if hit:
+            t, P = hit[0], m2.finish(hit[0], hit[1], r, cs)
+        else:
+            t = m2.warm(r, cs, rules, cpv.classify)
+            if not t:
+                continue
+            P = cs.params_for(t, r["text"], r["grade"], r.get("answer", ""), r.get("pic", ()))
+        seen.add(k)
+        out.append((r["grade"], r["lesson"], r["part"], r["n"], t, P, r["text"]))
+    return out
 
 
 def review_matches():
@@ -599,7 +622,7 @@ def next_levels(fam, g):
 def family(t):
     if t.startswith("geo_"):
         return "geo"
-    if t.startswith(("measure_", "rj_", "tt_", "clock_", "time_", "money_")):
+    if t.startswith(("ms_", "measure_", "rj_", "tt_", "clock_", "time_", "money_")):
         return "measure"
     if t.startswith(("stats_", "chart_")):
         return "stats"
