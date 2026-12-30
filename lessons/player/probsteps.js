@@ -3584,7 +3584,7 @@
     const SS = window.AwsajStems; if (!SS || !SS.sayOf || !SS.sayHtml) return '';
     const m = /<h4>ELL access<\/h4>\s*<p>([\s\S]*?)<\/p>/.exec((GP[q] || {}).html || ''); if (!m) return '';
     const t = document.createElement('textarea'); t.innerHTML = m[1].replace(/<[^>]+>/g, '');
-    const say = SS.sayOf(t.value); return say ? `<span class="ps-sayt">Class echo</span> ${SS.sayHtml(say, true)}` : '';
+    const say = SS.sayOf(t.value), hw = window.AwsajCPA && AwsajCPA.homeWhy ? AwsajCPA.homeWhy(q) : ''; return say ? `<span class="ps-sayt">Class echo</span> ${SS.sayHtml(say, true)}${hw}` : '';   // a homework question: its reason under it
   }
   function guideSteps(q, fr, card) {
     const cl = x => fr ? clean(unfrac(x)) : cleanRaw(x);
@@ -4193,6 +4193,8 @@
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) askKnow(L, src.why.replace(/^Why\? /, '')); } catch (e) { }
+    // a homework question has its own reason (lessons/_kit/homework_why.py): it wins over "Point to ..."
+    try { const own = !src.write && (((window.LESSON || {}).guideProblems || {})[it.q] || {}).why, L = src.steps[src.steps.length - 1]; if (own && L) { src.why = 'Why? ' + own; askKnow(L, own); } } catch (e) { }
     try { src.goal = msGoal(it, src) || (model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src)); const L = src.steps[src.steps.length - 1], so = msSo(it, src, L) || soOf(it.data);
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
       if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
@@ -5657,7 +5659,7 @@
     try { const c = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; if (c && c.type) return c.type; const T = window.AwsajCPATypes, t = T && T.forProblem ? T.forProblem(it.el, {}) : null; return (t && t.type) || ''; } catch (e) { return ''; }
   }
   function isShort(it, data) {
-    if (window.AWSAJ_STEPS_LONG || window.AWSAJ_CPA_OFF || data.src.example || data.plan.M < 2 || ((window.LESSON || {}).paper || {}).help || (data.src.steps || []).some(x => x.decide)) return false;   // not on an assessment
+    if (window.AWSAJ_STEPS_LONG || window.AWSAJ_CPA_OFF || data.src.example || data.plan.M < 2 && !(((window.LESSON || {}).guideProblems || {})[it.q] || {}).why || ((window.LESSON || {}).paper || {}).help || (data.src.steps || []).some(x => x.decide)) return false;   // not on an assessment
     try { it.el.awsajQ = it.q; } catch (e) { }
     return shortOn(shortType(it));
   }
@@ -5769,9 +5771,12 @@
     const box = st.box, src = st.data.src.steps, M = src.length, L = box.querySelector('.ps-cards'), pre = st.pre ? st.pre.lines : [], P0 = pre.length, N = P0 + st.grp.length + (st.know ? 1 : 0);
     const g = st.kn ? st.grp.length : st.pi >= 0 ? -1 : shOf(st, st.k), at = st.kn ? N - 1 : st.pi >= 0 ? st.pi : P0 + g, C = [], K0 = box.querySelector('.ps-know');
     const card = (i, html, x) => `<li class="ps-card${i === at ? ' ps-cnow' : ''}${x || ''}" data-at="${i}"${i === at ? '' : ' role="button" tabindex="0" title="Go back to this step"'}><b class="ps-cn">${i + 1}</b><span class="ps-cb">${html}</span></li>`;
+    // a homework step keeps its number work in "change" ("Take 2 more." 10 − 2 = 8): the card says it too, unless the words hold it already
+    const hw = !!(((window.LESSON || {}).guideProblems || {})[st.it.q] || {}).why, flat = t => String(t || '').replace(/[\s.,\u2044\/]/g, '').toLowerCase();
+    const work = x => { const t = String(x.text || ''), c = String(x.change || '').trim(); return !hw || !/\d/.test(c) || /…/.test(c) || flat(t).includes(flat(c)) ? t : (t.trim() + ' ' + c).trim(); };
     pre.forEach((x, i) => { if (i <= at) C.push(card(i, `<b class="ps-cmk">Make it</b> <span class="ps-cw">${stackFr(esc(st.pi === i && st.ask ? st.ask.text : x.text))}</span>`)); });
     st.grp.forEach((G, i) => { if (i > g) return; const now = i === g, K = now ? G.filter(k => k <= st.k) : G;
-      C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : src[k].text), K[K.length - 1] === M - 1 && !(now && st.ask), !now), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
+      C.push(card(P0 + i, shortWords(st, K.map(k => now && st.ask && k === st.k ? st.ask.text : work(src[k])), K[K.length - 1] === M - 1 && !(now && st.ask), !now), K[K.length - 1] === M - 1 && !(now && st.ask) ? ' ps-clast' : '')); });
     if (st.kn) { const w = box.querySelector('.ps-big .ps-w'), c = w ? w.cloneNode(true) : null; if (c) c.querySelectorAll('.cpa-tag').forEach(e => e.remove()); K0.innerHTML = c ? `<b class="ps-cn">${N}</b><span class="ps-cb">${c.innerHTML}</span>` : ''; }
     // no Know it card after the answer (exit tickets and others): its reason comes with the last step
     const why = !st.kn && !st.know && !st.ask && g === st.grp.length - 1 && st.k === M - 1 && window.AwsajCPA && AwsajCPA.whyH ? AwsajCPA.whyH(st) : ''; if (why) K0.innerHTML = `<span class="ps-cb">${why}</span>`;

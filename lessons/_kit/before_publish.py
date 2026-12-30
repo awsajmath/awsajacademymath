@@ -78,7 +78,12 @@ def homework():
     L, n = HA.faults()
     print(f'homework: {n["all"]} answers looked at ({n["worked out"]} worked out), {len(L)} wrong')
     if not n['all']: return broke('homework answers', '', 'no homework was found in lessons/papers')
-    return ['STOPPED. ' + HA.message(f) + f'. Mend the key (and its steps), run python3 lessons/_kit/publish.py --write, {PUSH}' for f in L]
+    # every homework question has a reason and a Class echo for its Steps (homework_why.py)
+    import homework_why as HW
+    W = [(f, slug, it) for path, slug in HW.papers() for it in HW.items(json.load(open(path, encoding='utf-8'))) for f in HW.faults(it)]
+    print(f'homework reasons: {len(W)} to mend')
+    M = [f'STOPPED. Homework of {slug or "the quick facts"}, question {it.get("n") or it.get("id")}: {f}. Run python3 lessons/_kit/homework_why.py --write (its kinds are in homework_kinds.py), then python3 lessons/_kit/publish.py --write, {PUSH}' for f, slug, it in W]
+    return ['STOPPED. ' + HA.message(f) + f'. Mend the key (and its steps), run python3 lessons/_kit/publish.py --write, {PUSH}' for f in L] + M
 
 
 def order():
