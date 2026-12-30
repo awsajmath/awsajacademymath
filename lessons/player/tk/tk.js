@@ -1347,7 +1347,7 @@
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
     const askH = show && !ctx.tr && (st.ask || st.wait) ? askStep(ctx, st.ask ? i : i - 1) : '';
-    let eq = p.eq ? slideWords(ctx, p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!ctx.s.all)) : '';
+    let eq = p.eq ? slideWords(ctx, p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!(ctx.s.all || ctx.s.right))) : '';
     if (askH && (st.ask ? i + 1 : i) >= n) eq = String(eq).replace(/(<span class="eq-box"[^>]*>)(<\/span>)/, '$1<b class="dm-q">?</b>$2');
     v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
