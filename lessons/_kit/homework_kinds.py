@@ -129,6 +129,7 @@ def sub(a, b, g=0):
     if a.denominator > 1 or b.denominator > 1: return dec(a, b, '−')
     if b == 0: return f'Taking away 0 takes nothing, so the number stays {C}.', 'Take away *0* takes nothing.'
     if c == 0: return f'We take away all {A}, so nothing is left.', 'Take away *all* leaves 0.'
+    if a > 0 > c: return f'{A} back takes us to 0. Then {f(-c)} more takes us below 0, to {C}.', f'Back *{A}* to 0. / Then {f(-c)} more.'
     if b == 1 and a % 10: return f'1 less than {A} is the number just before it: {C}.', '*1 less* is the number before.'
     if a <= 10:
         if a == 10: return f'{C} and {Bb} make 10. Take away {Bb} and {C} is left.', f'{C} and {Bb} *make 10*.'
@@ -1270,6 +1271,8 @@ OPWHY = {'+': ('We put the parts together, so we add: {E}', '*Add* the parts.'),
 def own(it):
     """a question whose words look like another kind: its reason goes by what its steps do (small check, 30 Dec 2026)"""
     p = plain(it.get('prompt')); S = ' '.join(steps(it)); al = plain(it.get('answer_line')); C = [plain(c) for c in it.get('choices') or []]; a = label(it); frac = r'\d/\d|sfrac|<text'
+    if re.search(r'missing number', p) and re.search(r'The count goes up by 1', S): return 'Each number is 1 more than the one before, also below 0.', 'Count up *1* / each time.'
+    if re.search(r'missing number', p) and re.search(r'The whole is on top', S): return 'The 2 parts together make the whole, so we add the parts.', 'The *parts* / make the whole.'
     m = re.search(r'(\d+) × \1 × \1 = ([\d,]+)', S)
     if re.search(r'cube number', p) and m: return f'A cube number is a number × itself × itself: {m[0]}.', '*Cube number*: / a number × itself × itself.'
     if re.search(r'[Aa]ngle|Find [a-z]\b', p) and re.search(r'from 360', S) and not re.search(r'point|turn|circle', p + S): return 'The 4 angles of a quadrilateral always make 360°.', '4 angles make *360°*.'

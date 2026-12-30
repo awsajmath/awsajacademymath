@@ -590,7 +590,11 @@
         steps.push({ text: 'Take away 1 ' + PLACE1[k] + '.', change: '10 → 9 ' + PLACE[k], say: 'Now take 1 ' + PLACE1[k] + ' away.' });
       }
       steps.push({ text: 'Read the new number.', change: fmt(v.m), say: fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.' });
-      if (!k && v.n <= 20) {   // a small number is counted, not taken apart into digits
+      if (v.m < 0) {   // below 0 there are no digits to exchange: count back to 0, then on
+        var below = '−' + fmt(-v.m), so = fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + below + '.';
+        steps = (v.n ? [{ text: 'Count back ' + fmt(v.n) + ' to 0.', change: '0', say: 'We start at ' + fmt(v.n) + ' and count back to 0.' }] : [])
+          .concat([{ text: 'Count back ' + fmt(-v.m) + (v.n ? ' more.' : ' from 0.'), change: below, say: 'Below 0 the numbers are negative.' }, { text: 'So ' + so, change: below, say: so }]);
+      } else if (!k && v.n <= 20) {   // a small number is counted, not taken apart into digits
         var is = fmt(P.delta) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.m) + '.', cnt = dir === 'more' ? 'Count on 1' : 'Count back 1';
         steps = [{ text: 'Say ' + fmt(v.n) + '.', change: fmt(v.n), say: 'We start at ' + fmt(v.n) + '.' }, { text: cnt + '.', change: fmt(v.n) + ', ' + fmt(v.m), say: cnt + ': ' + fmt(v.n) + ', ' + fmt(v.m) + '.' }, { text: 'So ' + is, change: fmt(v.m), say: is }];
       }
