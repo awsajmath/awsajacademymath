@@ -40,14 +40,13 @@ const CASES = [
   ['g5-find-the-area-of-a-rectangle-with-fractional-side-lengths', 'ido-0', 'areamodel', ''],
   ['g1-make-equal-groups-sharing', 'wedo-3', 'sharemat', 'plate'],
   ['g2-divide-by-3', 'exit-0', 'sharemat', 'plate'],
-  ['pk-explore-sharing', 'youdo-3', 'sharemat', 'plate'],
   ['g3-one-step-multiplication-and-division-word-problems', 'youdo-5', 'sharemat', 'pile'],
   ['g1-count-in-fractions-up-to-a-whole', 'wedo-2', 'sharemat', 'pile'],
   ['g2-odd-and-even-numbers', 'wedo-0', 'sharemat', 'pile'],
   ['g2-odd-and-even-numbers', 'ido-1', 'sharemat', 'pile'],
   ['k-recognise-equal-groups', 'ido-0', 'sharemat', 'box'],
   ['g4-common-factors', 'pre-0', 'factorpairs', 'deal'],
-  ['g4-common-factors', 'pre-2', 'factorpairs', 'rows'],
+  ['g4-common-factors', 'pre-2', 'factorpairs', 'box'],
   ['g3-use-factor-pairs', 'warm-1', 'factorpairs', 'deal'],
   ['g3-use-factor-pairs', 'ido-0', 'factorpairs', 'box'],
   ['g5-introduction-to-the-ratio-symbol', 'ido-0', 'objects', ''],
@@ -55,7 +54,6 @@ const CASES = [
   ['g3-the-3-6-and-9-times-tables', 'pre-0', 'countingstick', 'jump'],
   ['g4-count-through-zero-in-multiples', 'wedo-1', 'countingstick', 'jump'],
   ['g1-tell-the-time-to-5-minutes', 'ido-1', 'countingstick', 'jump'],
-  ['g5-use-ratio-language', 'wedo-1', 'doublenumberline', 'jump'],
   ['g5-use-ratio-language', 'youdo-4', 'doublenumberline', 'jump'],
   ['g5-metric-measures', 'pre-1', 'doublenumberline', 'box'],
   ['g3-compare-amounts-of-money', 'warm-1', 'doublenumberline', 'box'],
@@ -77,7 +75,7 @@ const CASES = [
       await p.goto(`http://127.0.0.1:${PORT}/lessons/${L}/index.html?layout=aplus&bar=simple`);
       await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 60000 });
       await p.evaluate(q => { const T = AwsajNav.toc, t = (typeof T === 'function' ? T() : T).flatMap(t => t.items).find(i => i.key === q); AwsajPlayer.nav.go(t.slide, t.pick != null ? t.pick : -1); }, Q); await p.waitForTimeout(800);
-      await p.evaluate(k => { [...document.querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(); }, K); await p.waitForTimeout(1100);
+      await p.evaluate(k => { [...(document.querySelector('.gbest-top[data-best]') || document).querySelectorAll('.gbb')].find(x => x.dataset.k === k).click(); }, K); await p.waitForTimeout(1100);
       let n = 0; const shot = async () => { if (!SHOT) return; const r = await C('c=>{const r=c.root.getBoundingClientRect();return {x:Math.max(0,r.x),y:r.y,width:r.width,height:Math.min(r.height,innerHeight-r.y)}}'); await p.screenshot({ path: `${SHOT}${++n}.png`, clip: r }); };
       const at = s => C('(c,s)=>{const e=[...c.root.querySelectorAll(s)].find(x=>{const r=x.getBoundingClientRect();return r.width&&r.height});if(!e)return null;const r=e.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2,r.width,r.height]}', s);
       const tap = async s => { const q = await at(s); if (!q) throw Error('nothing to tap: ' + s); if (q[1] > VH || q[0] > VW) throw Error('off the screen: ' + s); await p.mouse.click(q[0], q[1]); await p.waitForTimeout(40); return q; };

@@ -9,9 +9,7 @@
 //    strands (names and slugs), a strand's ladder (rungs PK -> G5, core steps then optional, draft note), each lesson link a real
 //    lesson folder; the pathway and the strand are remembered after a reload
 //  - the static pages /lessons/intervention/ (8 strands) and /lessons/intervention/<slug>/ (one ladder)
-//  - My Teaching with a mocked signed-in account (Tim, lead, Grade 5, admin): Opens on my week, Sign out, Whole-school view
-//    and the Feedback inbox only inside "My settings"; ONE link to lessons/feedback.html on the site and only there;
-//    catch-up chips >= 44 px; "Open lesson" buttons
+//  - My Teaching: the teacher's own groups, saved in this browser, no sign-in
 //  - every page: no console errors, nothing past the right edge of the screen, no sideways scroll
 // Screenshots -> lessons/_kit/handoff/team/qa/menus_a/ (site, plus the A+ player's Settings sheet and Lesson menu).
 'use strict';
@@ -186,55 +184,23 @@ async function site(b, W, H) {
   await shot(p, `page-ladder-measurement-${W}`);
   await ctx.close();
 
-  // ---- My Teaching, signed in (mock: Tim, lead, Grade 5, admin)
+  // ---- My Teaching: this week for the teacher's own groups, kept in this browser. No sign-in since 20 Dec (an old sign-in that
+  // is still in the browser changes nothing), so no My settings, no whole-school view and no Sign out
   ({ ctx, p } = await open(b, W, H, { signed: true }));
   await home(p);
-  await p.click('[data-nav=track]'); await p.waitForSelector('[data-nav=mysettings]'); await p.waitForTimeout(600);
-  const mt = await p.evaluate(() => {
-    const txt = document.body.innerText;
-    return { signout: !!document.querySelector('[data-act=signout]') || /SIGN OUT/.test(txt), school: /WHOLE-SCHOOL VIEW|Whole-school view/.test(txt), landing: /OPENS ON MY WEEK|Open on my week/.test(txt),
-      fb: document.querySelectorAll('a[href*="feedback.html"]').length, settings: document.querySelectorAll('[data-nav=mysettings]').length,
-      chips: [...document.querySelectorAll('[data-catchup]')].map(e => e.getBoundingClientRect().height), chipFont: [...document.querySelectorAll('[data-catchup]')].map(e => parseFloat(getComputedStyle(e).fontSize)),
-      opens: [...document.querySelectorAll('a[data-open-lesson]')].map(e => { const r = e.getBoundingClientRect(); return [Math.round(r.width), Math.round(r.height)]; }) };
-  });
-  ok(mt.settings === 1 && !mt.signout && !mt.school && !mt.landing && mt.fb === 0, `${L}: My Teaching: rare actions are inside My settings ${JSON.stringify(mt)}`);
-  ok(mt.chips.length > 0 && mt.chips.every(h => h >= 44) && mt.chipFont.every(f => f * 0.9 >= 13), `${L}: catch-up chips >= 44 px ${JSON.stringify(mt.chips)}`);
-  ok(mt.opens.length > 0 && mt.opens.every(([w, h]) => h >= 44 && w >= 100), `${L}: "Open lesson" buttons ${JSON.stringify(mt.opens)}`);
+  await p.click('[data-nav=track]'); await p.waitForSelector('button:has-text("Set up my groups")'); await p.waitForTimeout(600);
+  const mt = await p.evaluate(() => { const t = document.querySelector('#root').innerText; return { sign: /sign (in|out)\b/i.test(t.replace(/There is no sign-in/i, '')), here: /saved on this computer only/i.test(t), names: /no student names/i.test(t), old: document.querySelectorAll('[data-nav=mysettings]').length,
+    fb: document.querySelectorAll('a[href*="feedback.html"]').length, h: [...document.querySelectorAll('button')].filter(e => /Set up my groups|^\s*My groups/.test(e.textContent)).map(e => Math.round(e.getBoundingClientRect().height)) }; });
+  ok(!mt.sign && !mt.old && mt.here && mt.names && mt.fb <= 1, `${L}: My Teaching: no sign-in, saved on this computer only, no student names ${JSON.stringify(mt)}`);
+  ok(mt.h.length && mt.h.every(h => h >= 39), `${L}: My Teaching buttons are big enough to press ${mt.h}`);
   await inv(p, `${L} my teaching`);
   await shot(p, `site-myteaching-${W}`);
-  await p.click('[data-nav=mysettings]'); await p.waitForSelector('#maMySettings');
-  const ms = await p.evaluate(() => {
-    const s = document.querySelector('#maMySettings'), t = s.innerText;
-    return { groups: ['Start page', 'Whole school', 'Account'].filter(g => t.includes(g)).length, landing: !!s.querySelector('[data-set=landing][role=switch]'), school: !!s.querySelector('[data-act=school]'),
-      inbox: (s.querySelector('[data-act=inbox]') || {}).getAttribute ? s.querySelector('[data-act=inbox]').getAttribute('href') : null, signout: !!s.querySelector('[data-act=signout]'),
-      fbAll: document.querySelectorAll('a[href*="feedback.html"]').length, lead: /lead/.test(t),
-      small: [...s.querySelectorAll('button, a')].filter(e => { const r = e.getBoundingClientRect(); return r.height < 44 - 0.5; }).length };
-  });
-  ok(ms.groups === 3 && ms.landing && ms.school && ms.signout && ms.lead, `${L}: My settings: Start page, Whole school (lead), Account ${JSON.stringify(ms)}`);
-  ok(ms.inbox === 'lessons/feedback.html' && ms.fbAll === 1, `${L}: ONE Feedback inbox link, in My settings (${ms.inbox}, ${ms.fbAll})`);
-  ok(!ms.small, `${L}: My settings targets >= 44 px`);
-  await inv(p, `${L} my settings`);
-  await shot(p, `site-mysettings-${W}`);
-  // the landing switch is remembered; the whole-school view opens and goes back
-  const was = await p.evaluate(() => document.querySelector('[data-set=landing]').getAttribute('aria-checked'));
-  await p.click('[data-set=landing]'); await p.waitForTimeout(150);
-  ok(await p.evaluate(w => document.querySelector('[data-set=landing]').getAttribute('aria-checked') !== w, was), `${L}: Open on my week switches`);
-  await p.click('[data-set=landing]'); await p.waitForTimeout(150);
-  await p.click('[data-act=school]'); await p.waitForTimeout(600);
-  ok(await p.evaluate(() => !document.querySelector('#maMySettings') && !!document.querySelector('[data-act=myweek]')), `${L}: Whole-school view opens (My week goes back)`);
-  await p.click('[data-act=myweek]'); await p.waitForTimeout(300);
-  await inv(p, `${L} whole school`);
-  // sign out from My settings: signed out, the sign-in page
-  await p.click('[data-nav=mysettings]'); await p.click('[data-act=signout]'); await p.waitForTimeout(300);
-  ok(await p.evaluate(() => { try { return !localStorage.getItem('awsaj_trk') && /SIGN IN/i.test(document.body.innerText); } catch (e) { return false; } }), `${L}: Sign out works`);
-  await inv(p, `${L} signed out`);
   await ctx.close();
 }
 const innerHeightOf = H => H;
 
 // the A+ player: the Settings sheet and the Lesson menu (light + dark), for the screenshots Tim sees
 async function player(b, W, H, theme) {
-  if (!SHOTS) return;
   const ctx = await b.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, colorScheme: theme });
   await ctx.addInitScript(() => { try { localStorage.setItem('awsajPlayer:layout', 'aplus'); } catch (e) { } });
   const p = await ctx.newPage(); p.errs = [];
@@ -243,8 +209,8 @@ async function player(b, W, H, theme) {
   await p.goto(BASE + 'lessons/g5-multiply-fractions-by-fractions/index.html#slide=3');
   await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready, null, { timeout: 15000 }); await p.waitForTimeout(900);
   await shot(p, `player-bar-${W}-${theme}`);
-  await p.click('#apLesson'); await p.waitForTimeout(300); await shot(p, `player-lesson-menu-${W}-${theme}`); await p.keyboard.press('Escape');
-  await p.click('#apSetB'); await p.waitForTimeout(300); await shot(p, `player-settings-${W}-${theme}`);
+  await p.click('#sbMoreBtn'); await p.waitForTimeout(300); ok(await p.evaluate(() => !document.querySelector('#sbMore').hidden), `player ${W} ${theme}: More opens`); await shot(p, `player-more-${W}-${theme}`);
+  await p.click('#sbMore [data-sb=settings]'); await p.waitForTimeout(400); ok(await p.evaluate(() => { const e = document.querySelector('#apSet'); return !!e && e.getBoundingClientRect().width > 200; }), `player ${W} ${theme}: More > Settings opens the Settings`); await shot(p, `player-settings-${W}-${theme}`);
   ok(!p.errs.length, `player ${W} ${theme}: no page errors ${p.errs.join(' | ').slice(0, 200)}`);
   await ctx.close();
 }

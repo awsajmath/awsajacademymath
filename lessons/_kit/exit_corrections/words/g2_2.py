@@ -730,13 +730,13 @@ D['g2-solve-problems-with-time'] = [Q('9:45 a.m. and 30 minutes more is 10:15 a.
         S('Check: is it later?', tl([(0, '9:45'), (15, '10:00'), (30, '10:15')], [(0, 15, '15 min'), (15, 30, '15 min')]), '“9:15 is before 9:45. The end must be later: **10:15 a.m.**”')],
         ('8:50 a.m. and 20 minutes more?', '9:10 a.m.', '8:10 a.m.'), use='a paper clock')], short='The end time'),
     Q('1:30 p.m. to 2:45 p.m. is 75 minutes', '75', [
-    W('115', 'Subtracted like numbers', 'Subtracted like numbers: **245 − 130 = 115**. But 1 hour is **60** minutes, not 100.', '1 hour is 60 minutes. Then add 15.', [
-        S('Jump 1 hour', tl([(0, '1:30'), (60, '2:30')], [(0, 60, '60 min')]), '“1:30 to 2:30 is 1 hour. That is **60** minutes.”'), S('Jump the rest', tl([(0, '1:30'), (60, '2:30'), (85, '2:45')], [(0, 60, '60 min'), (60, 85, '15 min')]), '“2:30 to 2:45 is **15** minutes.”'),
-        S('Add the jumps', E('60 + 15 = **75**'), '“60 and 15 is 75. The answer is **75 minutes**.”')],
+    W('115', 'Subtracted like numbers', 'Subtracted like numbers: **245 − 130 = 115**. But 1 hour is **60** minutes, not 100.', '15 minutes, then 1 hour. 1 hour is 60 minutes.', [
+        S('Jump the minutes', tl([(0, '1:30'), (60, '1:45')], [(0, 60, '15 min')]), '“1:30 to 1:45 is **15** minutes.”'), S('Jump 1 hour', tl([(0, '1:30'), (25, '1:45'), (85, '2:45')], [(0, 25, '15 min'), (25, 85, '60 min')]), '“1:45 to 2:45 is 1 hour. That is **60** minutes.”'),
+        S('Add the jumps', E('15 + 60 = **75**'), '“15 and 60 is 75. The answer is **75 minutes**.”')],
         ('Minutes from 2:20 to 3:40 p.m.?', '80', '120'), use='a paper clock'),
-    W('15', 'Forgot the hour', 'Used only the minutes: **45 − 30 = 15**. The hour changed too, from 1 to 2.', 'Count the hour first: 60 minutes.', [
-        S('Look at both clocks', CK((1, 30, '1:30'), (2, 45, '2:45')), '“The hour changes from 1 to 2. That is 1 hour more.”'), S('Jump the hour, then the rest', tl([(0, '1:30'), (60, '2:30'), (85, '2:45')], [(0, 60, '60 min'), (60, 85, '15 min')]), '“60 minutes to 2:30. Then **15** more.”'),
-        S('Add the jumps', E('60 + 15 = **75**'), '“1 hour and 15 minutes is **75 minutes**.”')],
+    W('15', 'Forgot the hour', 'Used only the minutes: **45 − 30 = 15**. The hour changed too, from 1 to 2.', 'Count the hour too: 60 minutes.', [
+        S('Look at both clocks', CK((1, 30, '1:30'), (2, 45, '2:45')), '“The hour changes from 1 to 2. That is 1 hour more.”'), S('Jump the minutes, then the hour', tl([(0, '1:30'), (25, '1:45'), (85, '2:45')], [(0, 25, '15 min'), (25, 85, '60 min')]), '“15 minutes to 1:45. Then **60** more.”'),
+        S('Add the jumps', E('15 + 60 = **75**'), '“1 hour and 15 minutes is **75 minutes**.”')],
         ('Minutes from 2:20 to 3:40 p.m.?', '80', '20'), use='a paper clock')], short='The minutes')]
 
 

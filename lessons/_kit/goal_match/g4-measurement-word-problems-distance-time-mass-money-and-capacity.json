@@ -196,22 +196,22 @@
    "item": "dict(OLD, prompt=\"A class trip starts at 8:20 a.m. It is 1 hour 35 minutes long. Find the end time.\", work=AN(frame(f\"{BOX} a.m.\"), \"9:55\"), a=\"9:55 a.m.\")",
    "g": {
     "intro": "We find when the trip ends.",
-    "teach": "Time goes on: jump 1 hour, then 35 minutes.",
+    "teach": "Time goes on: jump 35 minutes, then 1 hour.",
     "how": [
      "Start at 8:20.",
-     "Jump 1 hour: 9:20.",
+     "Jump 35 minutes: 8:55.",
      "Jump 35 minutes: 9:55 a.m."
     ],
-    "say": "Time *passing*: / jump 1 hour, / then 35 minutes. | 1 hour: [9:20]. / 35 minutes more: [9:55] a.m.",
+    "say": "Time *passing*: / jump 35 minutes, / then 1 hour. | 35 minutes: [8:55]. / 1 hour more: [9:55] a.m.",
     "tier": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
     "watch": "Writing 8:55 (only 35 minutes) or 9:20 (only 1 hour). Note who misses a jump.",
     "concrete": [
      "Set a clock to 8:20.",
-     "Turn the minute hand once around: 9:20 (1 hour).",
+     "Turn the minute hand on 35 minutes: 8:55.",
      "Count on 35 minutes in 5s: 9:55."
     ],
     "visual": [
-     "Time line: 8:20, jump 1 hour to 9:20.",
+     "Time line: 8:20, jump 35 minutes to 8:55.",
      "Jump 35 minutes to 9:55."
     ],
     "words": "1 hour, then 35 minutes.",
@@ -359,7 +359,7 @@
      "see": []
     }
    },
-   "line": "Jumps 1 hour, then 35 minutes.",
+   "line": "Jumps 35 minutes, then 1 hour.",
    "materials": "1 paper clock"
   }
  }

@@ -113,7 +113,9 @@ function overlapCheck() {
     chip: (document.querySelector('#shChip') || {}).innerText || '', vis: !!(document.querySelector('#shChip') && document.querySelector('#shChip').offsetWidth), segs: AwsajShort.segs().map(s => s.min) }));
   ok(st.secs.join(',') === 'Title,Learn,I Do,I Do,We Do,We Do,We Do,You Do,Exit', 'teaching slides in order: ' + st.secs.join(','));
   ok(st.cur === st.keep[0] && st.count === '1 / 9', `starts on slide 1 of 9 (${st.count})`);
-  ok(st.vis && /6 min/.test(st.chip) && /Learn \+ I Do/.test(st.chip), 'the chip shows the part and its minutes: ' + st.chip.replace(/\s+/g, ' '));
+  // the parts and their minutes: on the row of lesson parts (coach.js, 25 Dec); the old chip shows only where that row does not
+  const row = await p.evaluate(() => ((document.querySelector('#coachRow') || {}).innerText || '').replace(/\s+/g, ' '));
+  ok(/CORE 20 MIN I Do 6 min We Do 7 min You Do 4 min Exit 3 min/i.test(row) || (/6 min/.test(st.chip) && /Learn \+ I Do/.test(st.chip)), 'the row shows each part and its minutes: ' + (row || st.chip));
   ok(st.segs.join(',') === '6,7,4,3', 'part times 6, 7, 4, 3');
   const fit = await p.evaluate(() => [...document.querySelectorAll('#apbar .ap-cl')].map(c => [c.id, Math.round(c.getBoundingClientRect().right)]).filter(x => x[1] > innerWidth + 1));
   ok(!fit.length, 'the tool bar still fits with the chip: ' + JSON.stringify(fit));
@@ -287,7 +289,7 @@ function overlapCheck() {
   // Show all: the full lesson; its print has no labels and sheet.html is unchanged
   await p.evaluate(() => AwsajShort.setOn(false)); await p.waitForTimeout(300);
   await p.evaluate(() => { AwsajPlayer.nav.go(0); document.getElementById('next').click(); });
-  ok(await p.evaluate(() => AwsajPlayer.nav.cur() === 1 && !AwsajShort.on() && /\/ 25$/.test(document.getElementById('count').textContent)), 'Show all: the full lesson again (25 slides, Next goes to slide 2)');
+  ok(await p.evaluate(() => AwsajPlayer.nav.cur() === 1 && !AwsajShort.on() && document.getElementById('count').textContent.endsWith('/ ' + AwsajPlayer.slides.length)), 'Show all: the full lesson again (every slide, Next goes to slide 2)');
   {
     await p.evaluate(() => AwsajNav.openPrint({ only: 'sheet' })); await p.waitForFunction(() => /\d page/.test((document.querySelector('.pz-print small') || {}).textContent || ''), null, { timeout: 60000 });
     ok(await p.evaluate(() => { const d = document.querySelector('.pz-doc').contentDocument; return d.querySelectorAll('.page').length >= 5 && !d.querySelector('.stp, .stl, [data-part]'); }), 'the full lesson print (Show all) has no labels');

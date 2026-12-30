@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const port = process.argv[2] || 8000;
 const CASES = {                                // lesson: { prompt on the slide: the numbers, box by box }
   'g3-informal-written-methods-for-multiplication': { 'Find 31 × 7': '210,7,210,7,217' },
-  'g5-multiply-fractions-by-integers': { 'Partition the mixed number': '6,3,5,6,3,5' },
+  'g5-multiply-fractions-by-integers': { 'Break apart the mixed number': '6,3,5,6,3,5' },
   'k-order-numbers-to-20': { '*2': '18,15,13,13,15,18' },
   'g3-fractions-on-a-number-line': { '*1': '1,4' },
   'g2-understand-the-numerators-of-non-unit-fractions': { 'A shape has 7 equal parts': '5,7' },

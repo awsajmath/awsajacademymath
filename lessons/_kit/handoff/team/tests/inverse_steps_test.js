@@ -25,8 +25,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const WORDS = /—|\btests?\b|regroup|borrow/i;
 const CASES = [
   { url: 'lessons/paper/?src=lessons/papers/g3-understand-the-whole/homework-core.json', q: 'q-14', ans: '17', route: 'columns', M: 6, ex: true },
-  { url: 'lessons/paper/?src=lessons/papers/g3-partition-a-mixed-number/homework-core.json', q: 'q-12', ans: '6', route: 'count on', M: 3 },
-  { url: 'lessons/paper/?src=lessons/papers/g3-6-times-table-and-division-facts/homework-core.json', q: 'q-14', ans: '23', route: 'columns', M: 6, ex: true }
+  { url: 'lessons/paper/?src=lessons/papers/g2-add-10s-across-a-100/homework-core.json', q: 'q-14', ans: '7', route: 'count on', M: 3 },
+  { url: 'lessons/paper/?src=lessons/papers/g2-add-two-numbers-across-a-100/homework-core.json', q: 'q-12', ans: '9', route: 'columns', M: 5 }
 ];
 const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) return null; const r = b.getBoundingClientRect();
   const t = e => e ? e.textContent.replace(/\s+/g, ' ').trim() : '';

@@ -77,7 +77,7 @@ function check() {
   const pb = sec.querySelector(':scope > .badge.pb');
   if (pb) { const b = R(pb.getBoundingClientRect()); ink.forEach(i => { if (i.r.x0 < b.x1 && i.r.x1 > b.x0 && i.r.y0 < b.y1 && i.r.y1 > b.y0) probs.push(`covers the badge: "${i.t}"`); }); }
   const z = sec.querySelector('.fillin');
-  return { sec: sec.dataset.sec, probs: [...new Set(probs)].slice(0, 4), filled: !!sec.querySelector('.fillarea'), zoom: z ? +(+z.style.zoom || 1).toFixed(2) : null };
+  return { sec: sec.dataset.sec, own: /^(chart|finish)$/.test(sec.dataset.ms || '') || /^(Title|Homework|Where we are)$/.test(sec.dataset.sec), probs: [...new Set(probs)].slice(0, 4), filled: !!sec.querySelector('.fillarea'), zoom: z ? +(+z.style.zoom || 1).toFixed(2) : null };
 }
 
 async function run() {
@@ -113,7 +113,7 @@ async function run() {
       for (let s = 2; s <= n; s++) {
         await open(p, L, s, true);
         const r = await p.evaluate(check);
-        ok(r.filled || r.sec === 'Title', `${W} ${L} slide ${s}: fill on`);
+        ok(r.filled || r.own, `${W} ${L} slide ${s} (${r.sec}): fill on`)      /* the Advanced Practice charts, Homework and Where we are have their own layout (player.js fillSlide) */;
         ok(!r.probs.length, `${W} ${L} slide ${s} (${r.sec}): ${r.probs.join('; ')}`);
         if (r.zoom) grow.push(r.zoom);
       }

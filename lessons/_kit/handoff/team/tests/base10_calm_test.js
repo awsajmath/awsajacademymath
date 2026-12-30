@@ -183,10 +183,10 @@ async function flat(b) {
     ok(s.inside, `${W}: the halfway picture fits the tool`);
     await next(); s = await st();
     ok(s.i === 4 && s.flats === 8 && s.ans.join() === '850' && /800 \+ 50 = 850/.test(s.say) && s.eq.join() === '450,850', `${W}: step 4: 850 the same way; the equation shows 450 and 850 (${s.ans} | ${s.eq} | ${s.say})`);
-    // Try it: an empty mat (the answers stay hidden)
+    // Try it: the same steps with things to do (the answers stay hidden)
     await p.evaluate(C => eval(C)('base10').v.mrow.querySelector('[data-mode="try"]').click(), C); await sleep(300);
-    const tr = await p.evaluate(C => { const c = eval(C)('base10'); return { shows: c.def.shows(c), half: !!c.v.box.querySelector('.b10-hf'), btn: !!c.root.querySelector('.wy-swap') }; }, C);
-    ok(!tr.half && !tr.shows.some(x => /450|850/.test(x)), `${W}: Try it is the mat, the answers hidden (${tr.shows.join(' | ')})`);
+    const tr = await p.evaluate(C => { const c = eval(C)('base10'); return { shows: c.def.shows(c), seen: c.root.textContent + [...c.root.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label')).join(' '), btn: !!c.root.querySelector('.wy-swap') }; }, C);
+    ok(!/450|850/.test(tr.seen) && !tr.shows.some(x => /450|850/.test(x)), `${W}: Try it opens with the answers hidden (${tr.shows.join(' | ')})`);
     ok(!p.errs.length, `${W}: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
     // the board's Hundred flat piece (Manipulatives): strong green, dark grid
     if (W === 1366) {

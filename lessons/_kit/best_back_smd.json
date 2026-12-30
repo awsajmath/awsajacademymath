@@ -71782,7 +71782,7 @@
        ]
       ],
       "fin": "1 hour 19 minutes is not 1 hour 23 minutes. It is [a:False].",
-      "why": "First count 1 hour. Then count the minutes.",
+      "why": "First count the minutes. Then count 1 hour.",
       "echo": "*1 h 19 min* and *1 h 23 min*.",
       "h": "The same time:",
       "show": "False",
@@ -71813,7 +71813,7 @@
        ]
       ],
       "fin": "1 hour 19 minutes is not 1 hour 23 minutes. It is [a:False].",
-      "why": "First count 1 hour. Then count the minutes.",
+      "why": "First count the minutes. Then count 1 hour.",
       "echo": "*1 h 19 min* and *1 h 23 min*.",
       "h": "The same time:",
       "show": "False",

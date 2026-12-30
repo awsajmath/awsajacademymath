@@ -64,7 +64,7 @@ const SLUG = 'g2-multiply-by-3', Q = 'youdo-7';
     const row = () => p.evaluate(async q => {
       try { AwsajPlayer.guide(true); } catch (e) { /* open */ } const T = typeof AwsajNav.toc === 'function' ? AwsajNav.toc() : AwsajNav.toc, it = T.flatMap(t => t.items).find(i => i.key === q && i.slide != null);
       AwsajPlayer.nav.go(it.slide, it.pick != null ? it.pick : -1); await new Promise(r => setTimeout(r, 900)); const el = document.querySelector('.gbest-top[data-best]');
-      return { names: [...el.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(z => z.dataset.k), nums: [...el.querySelectorAll('.gbn')].map(z => z.textContent), echo: !!el.querySelector('.gbecho'), list: AwsajAplus.bestList().map(c => c.k), extra: [...el.querySelectorAll('.g3xt .gbt')].map(z => z.textContent), setup: AwsajTK.setupFor('array'), all: AwsajPlayer.bestParse(el, true).list.map(c => c.k), mark: AwsajPlayer.rowMark(el.dataset.best) };
+      return { names: [...el.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(z => z.dataset.k), nums: [...el.querySelectorAll('.gbn')].map(z => z.textContent), echo: !!el.querySelector('.gbecho'), list: AwsajAplus.bestList().map(c => c.k), extra: [...el.querySelectorAll('.g3xt .gbt')].map(z => z.textContent), setup: AwsajPlayer.bestParse(el, true).list.filter(c => { try { return AwsajTK.setupFor(c.k); } catch (e) { return false; } }).map(c => c.k), all: AwsajPlayer.bestParse(el, true).list.map(c => c.k), mark: AwsajPlayer.rowMark(el.dataset.best) };
     }, q0);
     return { p, x, row, errs };
   };
@@ -73,7 +73,7 @@ const SLUG = 'g2-multiply-by-3', Q = 'youdo-7';
   const cut = A.names[1], left = A.names.filter((k, i) => i !== 1), OFF = { [SLUG]: { [A.mark]: [1] } };
   const c = await open(OFF), C = await c.row();
   is(C.names.join() === left.join(), `${cut} is off the row`, C); is(C.list.join() === left.join(), 'and off the bottom bar and the Tools menu', C.list); is(C.all.join() === A.all.join(), 'the check still sees it', C.all);
-  is(C.nums.slice(0, left.length).join() === left.map((k, i) => i + 1).join(), 'the numbers have no gap', C.nums); is(C.extra.join() === A.extra.join(), 'it does not come back as an extra tool', C.extra); is(A.setup && !C.setup, 'the tools menu does not open it with the old set-up', [A.setup, C.setup]); is(C.echo === A.echo, 'Class echo stays', C); is(!c.errs.length, 'no script error', c.errs); await c.x.close();
+  is(C.nums.slice(0, left.length).join() === left.map((k, i) => i + 1).join(), 'the numbers have no gap', C.nums); is(C.extra.join() === A.extra.join(), 'it does not come back as an extra tool', C.extra); is(A.setup.includes(cut) && !C.setup.includes(cut), 'the tools menu does not open it with the old set-up', [A.setup, C.setup]); is(C.echo === A.echo, 'Class echo stays', C); is(!c.errs.length, 'no script error', c.errs); await c.x.close();
   const d = await open({ [SLUG]: { zzzz: [1] } }), D = await d.row(); await d.x.close(); is(D.names.join() === A.names.join(), 'a row that was changed is not on the list any more', D);
   const e = await open({ 'g2-multiply-by-4': { [A.mark]: [1] } }), E = await e.row(); await e.x.close(); is(E.names.join() === A.names.join(), 'the same row in another lesson stays', E);
   const f = await open(OFF, true); await f.row(); await f.p.waitForTimeout(4500); const F = await f.p.evaluate(() => { const el = document.querySelector('.gbest-top[data-best]'); return { names: [...el.querySelectorAll('.gbb:not(.gbecho):not(.g3xt)')].map(z => z.dataset.k), echo: !!el.querySelector('.gbecho') }; }); await f.x.close();

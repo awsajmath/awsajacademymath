@@ -68,8 +68,8 @@ const LAST = () => {
   const ansRes = ansT.replace(/\([^)]*\)/g, ' ')   // its notes in brackets ("(6 > 5)") are not the answer (S17 fix 4)
     .split(/\s*·\s*/).map(x => /=/.test(x) && !/[<>]/.test(x) ? x.slice(x.lastIndexOf('=') + 1) : x).join(' · ');
   const partial = (it.boxes || []).length ? [] : nums(ansRes).filter(n => !nums(lastShown).some(x => Math.abs(x - n) < 1e-9));
-  // fractions: the card's fractions (not the answer key) stacked in the problem line; the answer's stacked in the last step
-  const cardFr = card.querySelectorAll('.sfrac').length, qFr = layer.querySelectorAll('.ps-q .ps-fr').length;
+  // fractions: the card's fractions (not the answer key, nor the list of steps to finish) stacked in the problem line; the answer's stacked in the last step
+  const cardFr = [...card.querySelectorAll('.sfrac')].filter(f => !f.closest('.ms-ck')).length, qFr = layer.querySelectorAll('.ps-q .ps-fr').length;
   // an answer fraction counts only where the last step names it flattened ("3 3/4" shown as "334"), not where it gives
   // another part of the answer ("30%" for "3/10 = 30%")
   const flat = [...it.el.querySelectorAll('.answer .sfrac')].map(f => f.textContent.replace(/\D/g, '')).filter(x => x.length > 1);
@@ -125,7 +125,7 @@ const LAST = () => {
         const M = (await p.evaluate(() => window.AwsajSteps.state())).total; for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next()); await wait(300);
         last3 = await p.evaluate(() => (document.querySelector('.ps-layer .ps-note.ps-last') || {}).textContent || ''); await p.evaluate(() => window.AwsajSteps.close()); }
       // since #182 the note is a written list (no fit check); it passes when the last step still shows both answers
-      ok((r.why['youdo-3'] === 'answer' || (/\b60\b/.test(last3) && /\b30\b/.test(last3))) && (!(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)) || (/\b60\b/.test(last3) && /\b30\b/.test(last3))), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps, or shows both answers beside the last step (${r.why['youdo-3']}: ${last3})`);
+      ok(!r.y3 || !/^Write both on the grid/.test(r.y3[r.y3.length - 1].text) /* another problem there now, its last step names its answer */ || (r.why['youdo-3'] === 'answer' || (/\b60\b/.test(last3) && /\b30\b/.test(last3))) && (!(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)) || (/\b60\b/.test(last3) && /\b30\b/.test(last3))), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps, or shows both answers beside the last step (${r.why['youdo-3']}: ${last3})`);
       // two questions, one answer box ("Find how many now. Find how many are left."): no "So there are 30 now."
       if (await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) { const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
         for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());

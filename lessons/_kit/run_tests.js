@@ -15,7 +15,7 @@ const answer = (q, r) => { let f = path.normalize(path.join(ROOT, decodeURICompo
   fs.readFile(f, (e, b) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': TYPES[path.extname(f)] || 'application/octet-stream' }); r.end(b); }); };
 // the port a test asks for when it is given none, and what to give it when it has none
 const portOf = f => { const t = fs.readFileSync(path.join(DIR, f), 'utf8'), m = /process\.argv\[2\][^;\n]{0,30}?(\d{4})/.exec(t) || /\|\| ?'?([789]\d{3})\b/.exec(t) || /(?:localhost|127\.0\.0\.1):(\d{4})/.exec(t); return m ? +m[1] : 0; };
-const NEEDS = f => { const t = fs.readFileSync(path.join(DIR, f), 'utf8'); return !portOf(f) && /process\.argv\[2\]/.test(t) && /(?:PORT|BASE|\bB|URL|SITE|U) ?= ?[^;\n]*process\.argv\[2\]/.test(t) ? (/(?:BASE|\bB|URL|SITE|U) ?= ?\(?process\.argv\[2\]/.test(t) ? `http://127.0.0.1:${ANY}/` : String(ANY)) : ''; };
+const NEEDS = f => { const t = fs.readFileSync(path.join(DIR, f), 'utf8'); if (/PORT = argv\.shift\(\)|PORT = args\.find\(a => \/\^\\d\+\$\/\.test\(a\)\),/.test(t)) return String(ANY); return !portOf(f) && /process\.argv\[2\]/.test(t) && /(?:PORT|BASE|\bB|URL|SITE|U) ?= ?[^;\n]*process\.argv\[2\]/.test(t) ? (/(?:BASE|\bB|URL|SITE|U) ?= ?\(?process\.argv\[2\]/.test(t) ? `http://127.0.0.1:${ANY}/` : String(ANY)) : ''; };
 
 (async () => {
   const A = process.argv.slice(2), opt = (n, d) => { const i = A.indexOf('--' + n); return i < 0 ? d : A.splice(i, 2)[1]; }, workers = +opt('workers', 2), minutes = +opt('minutes', 10), again = opt('again', ''), logs = opt('logs', again || fs.mkdtempSync(path.join(os.tmpdir(), 'site-tests-')));

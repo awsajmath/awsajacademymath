@@ -42,7 +42,8 @@ const TODAY = '2027-01-04';
   await p.click('[data-pw-pace]'); ok(await p.evaluate(() => !document.querySelector('[data-pw-pace-menu]').hidden), 'Pacing with opens its menu');
   await p.check('[data-pw-pace-opt][value=path]'); await p.waitForTimeout(200);
   const PT = await p.evaluate(() => document.querySelector('[data-pw-count]').innerText);
-  ok(/The pathway itself/.test(PT) && /6\.7 of the 38 school weeks \(68 of 385 key lessons\)/.test(PT), 'the pathway itself: 6.7 of the 38 weeks (68 of 385 key lessons)');
+  // the strand's share of the year: its key lessons out of all of them, in the 38 weeks (the numbers change when a lesson is added)
+  const M = /([\d.]+) of the 38 school weeks \((\d+) of (\d+) key lessons\)/.exec(PT); ok(/The pathway itself/.test(PT) && M && Math.abs(+M[1] - 38 * M[2] / M[3]) < 0.06, `the pathway itself: the weeks fit the key lessons (${M && M[0]})`);
   await p.check('[data-pw-pace-opt][value=own]'); await p.waitForTimeout(150);
   await p.fill('[data-pw-pace-z]', '2027-01-14'); await p.dispatchEvent('[data-pw-pace-z]', 'change'); await p.waitForTimeout(200);
   const OW = await p.evaluate(() => ({ n: +(document.querySelector('[data-pw-days]') || {}).dataset.pwDays, saved: JSON.parse(localStorage.getItem('awsajPathway:pace:counting-place-value')) }));

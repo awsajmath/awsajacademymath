@@ -10,7 +10,7 @@ let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; con
 async function run(b, slug, view, W, H, open) {
   const p = await b.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: SHOT ? 2 : 1 }), L = `${slug} ${view} ${W}x${H}${open ? ' steps open' : ''}`; p.setDefaultTimeout(15000); await p.addInitScript(() => { try { localStorage.setItem('awsajPlayer:guideView', 'full'); } catch (e) { } });
   p.on('pageerror', e => ok(false, `${L}: page error ${e.message}`)); await p.route(/workers\.dev/, r => r.abort());
-  await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple${view}`);
+  await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=aplus&bar=simple${view}`, { timeout: 60000 });
   await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready); await p.waitForTimeout(2500);
   for (let i = 0; i < 14 && !await p.locator('#guide .g3snext:not([disabled])').count(); i++) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(700); }
   if (!await p.locator('#guide .g3snext').count()) { ok(false, `${L}: no steps found`); return p.close(); }
