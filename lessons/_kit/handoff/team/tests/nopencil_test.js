@@ -196,7 +196,8 @@ function pdfText(file) {
           const box = await good.boundingBox(); if (box.width < 90 || box.height < 90) bad.push(`${k}: zone < 90 px`);
           if (wr) { await wr.click({ force: true }); await pg.waitForTimeout(40); if (await okShown()) bad.push(`${k}: wrong zone shows ✓`); else res.wrong++; }
           await reopen(); await pg.waitForTimeout(80);
-          await pg.click('#npOv .np-zone[data-ok="1"]', { force: true }); await pg.waitForTimeout(40);
+          const all = await pg.$$('#npOv .np-zone[data-ok="1"]');      // "the 2 red socks": the ✓ comes with the last one
+          for (const [j, q] of all.entries()) { await q.click({ force: true }); await pg.waitForTimeout(40); if (j < all.length - 1 && await okShown()) bad.push(`${k}: ✓ after ${j + 1} of ${all.length}`); }
           if (await okShown()) res.right++; else bad.push(`${k}: right zone shows no ✓ (${z.length} zones)`);
           if (!shotsDone.has('zones') && w === 1366) { await pg.waitForTimeout(200); await shot(pg, `board_point_${layout}`); shotsDone.add('zones'); }
         }

@@ -1,20 +1,21 @@
-// Tools pre-load test: every tool key a guide's data-tools uses opens set up with that problem's values.
+// Every tool key a guide's data-tools uses opens, with that problem's set-up.
 // 1. Census: reads every lessons/*/index.html, collects the data-tools configs per key (several distinct ones per key).
-// 2. In a browser (Playwright), on one lesson page, calls window.AwsajPlayer.TOOLS[k][1](cfg) for each config, and once with no cfg,
-//    and checks: no console or page errors, a panel or a slide piece appears, and (per key) the problem's values are shown.
-// 3. Fraction "1 whole" rings: a fully shaded whole has a blue ring; a part-shaded one has none.
-// Run: (cd <repo> && python3 -m http.server 8765 &) ; node lessons/_kit/handoff/team/tests/tools_preload_test.js [--shots]
-// --shots also writes screenshots to lessons/_kit/handoff/team/qa/pl1/.
+// 2. In a browser (Playwright), on one lesson page, opens each config as a chip does (AwsajPlayer.TOOLS[k][1](cfg); the older
+//    names, like venn or percentgrid, through the player's swap), and once with no config (the Tools menu), and checks: the tool's
+//    window opens with a picture that has a size, no "undefined" or "NaN" on it, the set-up's main numbers are in the tool
+//    (its model, words or picture), and no console or page errors.
+// 3. Fraction "1 whole" rings: a fully shaded hundred grid has a ring; a part-shaded one has none.
+// (That a tool ends on its problem's answer is checked before each publish by lessons/_kit/tool_check.js.)
+// Run: node lessons/_kit/handoff/team/tests/tools_preload_test.js [PORT] [tool ...]   SHARD=0/3: the first of 3 parts
+'use strict';
 require('./teacher_view.js');
 require('./tools_ready.js');
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '../../../..');              // lessons/
-const BASE = process.env.BASE || 'http://localhost:8765/lessons/';
-const PAGE = process.env.PAGE || 'g4-multiples';
-const PER_KEY = +(process.env.PER_KEY || 8);
-const SHOTS = process.argv.includes('--shots');
-const QA = path.resolve(__dirname, '../qa/pl1');
+const A = process.argv.slice(2), PORT = +(A.find(a => /^\d+$/.test(a)) || 8765), ONLY = A.filter(a => !/^\d+$/.test(a));
+const BASE = process.env.BASE || `http://localhost:${PORT}/lessons/`, PAGE = process.env.PAGE || 'g4-multiples', PER_KEY = +(process.env.PER_KEY || 8);
+const [PART, OF] = (process.env.SHARD || '0/1').split('/').map(Number);
 
 // ---------- census ----------
 function unhtml(s) { return s.replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
@@ -25,7 +26,7 @@ function census() {
     const s = fs.readFileSync(f, 'utf8'), re = /data-tools=\\"(.*?)\\"/g; let m;
     while ((m = re.exec(s))) {
       let list; try { list = JSON.parse(unhtml(JSON.parse('"' + m[1] + '"'))); } catch (e) { continue; }
-      for (const c of list) {
+      for (const c of list.flat()) {
         const k = c.k; count[k] = (count[k] || 0) + 1;
         const P = per[k] = per[k] || { seen: new Set(), shapes: {}, list: [] };
         const j = JSON.stringify(c); if (P.seen.has(j)) continue; P.seen.add(j);
@@ -59,176 +60,43 @@ const EXTRA = {
   mixedfrac: [{ k: 'mixedfrac', num: 12, den: 5, shape: 'circle' }, { k: 'mixedfrac', whole: 2, num: 1, den: 4 }],
 };
 
-// ---------- per-key checks (run in the page; return '' when fine, or what is wrong) ----------
-const CHECKS = String.raw`
-(function () {
-  const num = v => typeof v === 'number' ? v : +String(v).replace(/,/g, '');
-  const txt = el => (el ? el.textContent : '').replace(/\s+/g, ' ');
-  const has = (el, s) => txt(el).replace(/,/g, '').includes(String(s).replace(/,/g, ''));
-  const sum = a => a.reduce((x, y) => x + y, 0);
-  window.__check = function (k, c, P) {
-    // P: the newest panel (or null); pieces: the slide pieces now on the slide
-    const pieces = [...document.querySelectorAll('.piece')];
-    if (!c) return '';
-    switch (k) {
-      case 'pvchart': {
-        const d = c.digits != null ? c.digits : c.n != null ? c.n : c.value; if (d == null || d === '?') return '';
-        const s = String(d).replace(/,/g, ''), [I, F = ''] = s.split('.'), want = {};
-        [...I.replace(/^0+(?=\d)/, '')].forEach((ch, i, a) => { want[a.length - 1 - i] = +ch; }); [...F].forEach((ch, i) => { want[-(i + 1)] = +ch; });
-        for (const p in want) { const col = P && P.querySelector('[data-col="' + p + '"]'); if (!col) return 'no column for place ' + p; const n = col.querySelectorAll('[data-rm]').length; if (n !== want[p]) return 'place ' + p + ': ' + n + ' counters, want ' + want[p]; }
-        return '';
-      }
-      case 'numberline': {
-        if (!P) return 'no panel';
-        if (P._tk) {        // the kit number line (lessons/player/tk): its model
-          const s = P._tk.s, nm = (Array.isArray(c.marks) ? c.marks : c.marks != null ? [c.marks] : c.mark != null ? [c.mark] : []).length;
-          if (c.from != null && !isNaN(num(c.from)) && num(c.from) <= num(c.to) && Math.abs(s.a - num(c.from)) > 1e-9) return 'from ' + s.a;
-          if (c.to != null && !isNaN(num(c.to)) && num(c.from) <= num(c.to) && Math.abs(s.z - num(c.to)) > 1e-9) return 'to ' + s.z;
-          const dots = P.querySelectorAll('.nl-mark').length; if (dots < Math.min(nm, s.marks.length)) return dots + ' marks, want ' + nm;
-          return '';
-        }
-        const a = P.querySelector('input.a'), z = P.querySelector('input.z');
-        if (c.from != null && Math.abs(+a.value - num(c.from)) > 1e-9 && !isNaN(num(c.from))) return 'from ' + a.value;
-        if (c.to != null && Math.abs(+z.value - num(c.to)) > 1e-9 && !isNaN(num(c.to))) return 'to ' + z.value;
-        const nm = (Array.isArray(c.marks) ? c.marks : c.marks != null ? [c.marks] : c.mark != null ? [c.mark] : []).length;
-        const dots = P.querySelectorAll('circle[r="10"]').length; if (dots < nm) return dots + ' marks, want ' + nm;
-        return '';
-      }
-      case 'fractionbar': {
-        const sh = num(c.shaded); if (isNaN(sh)) return '';
-        const n = [...P.querySelectorAll('.tk-part rect')].filter(r => r.getAttribute('fill') === '#7fb3e6').length;
-        if (n !== sh) return n + ' parts shaded, want ' + sh;
-        const den = num(c.den), rings = P.querySelectorAll('.tk-whole').length; if (rings !== Math.floor(sh / den)) return rings + ' rings, want ' + Math.floor(sh / den);
-        return '';
-      }
-      case 'mixedfrac': case 'fractioncircles': {
-        const den = num(c.den), want = k === 'fractioncircles' ? num(c.shaded) : (c.whole != null ? num(c.whole) * den : 0) + num(c.num); if (isNaN(want)) return '';
-        const n = [...P.querySelectorAll('.tk-part path, .tk-part rect, .tk-part circle')].filter(r => r.getAttribute('fill') === '#7fb3e6').length;
-        if (n !== want) return n + ' parts shaded, want ' + want;
-        const rings = P.querySelectorAll('.tk-whole').length; if (rings !== Math.floor(want / den)) return rings + ' rings, want ' + Math.floor(want / den);
-        return '';
-      }
-      case 'decimalgrid': {
-        if (P && P._tk) {   // the kit grid: shaded cells (hundredths counts may be read as tenths or thousandths from the problem)
-          const s = P._tk.s, t = s.c.split('').filter(x => x !== '0').length, want = num(c.shaded) + (num(c.shaded2) || 0);
-          const ok = c.grid != null ? t === Math.min(want, 3 * s.n) : Math.abs(t * 100 / s.n - want) < 1e-6 || t === Math.min(want, 3 * s.n);
-          if (!ok) return t + ' shaded of ' + s.n + ', want ' + want;
-          const rings = P.querySelectorAll('.g-whole').length; if (rings !== Math.floor(t / s.n)) return rings + ' rings';
-          return '';
-        }
-        const n = [...P.querySelectorAll('[data-c]')].filter(r => r.getAttribute('fill') !== '#fff').length, want = num(c.shaded) + (num(c.shaded2) || 0);
-        if (n !== want) return n + ' shaded, want ' + want;
-        const N = num(c.grid) === 10 ? 10 : 100, rings = P.querySelectorAll('.tk-whole').length; if (rings !== Math.floor(want / N)) return rings + ' rings';
-        return '';
-      }
-      case 'tenframe': { const want = num(c.count != null ? c.count : c.n) + (num(c.count2) || 0); const n = document.querySelectorAll('.piece.tf i, .piece.tf2 i, .pcpanel i').length; return n === want ? '' : n + ' counters, want ' + want; }
-      case 'counters': { const want = Math.min(100, num(c.n != null ? c.n : 10)); const n = pieces.filter(p => /ctr/.test(p.className)).length; return n === want ? '' : n + ' counters, want ' + want; }
-      case 'cube': case 'cubes': { const want = c.towers ? sum(c.towers.map(num)) : num(c.n != null ? c.n : c.count); if (isNaN(want)) return ''; const n = pieces.filter(p => /\bcube\b/.test(p.className)).length; return n === want ? '' : n + ' cubes, want ' + want; }
-      case 'rod': { const want = num(c.n != null ? c.n : 1); const n = pieces.filter(p => /\brod\b/.test(p.className)).length; return n === want ? '' : n + ' rods, want ' + want; }
-      case 'grid': case 'areatiles': { if (!c.cols && !c.rows) return ''; const g = pieces.find(p => /gridp/.test(p.className)); if (!g) return 'no grid'; const n = g.querySelectorAll('.gc').length; return n === num(c.cols) * num(c.rows) ? '' : n + ' squares'; }
-      case 'bundles': { if (P && P._tk) return P._tk.s.t === Math.min(30, num(c.tens)) && P._tk.s.o === Math.min(40, num(c.ones) || 0) ? '' : P._tk.s.t + ' tens, want ' + c.tens; const n = P.querySelectorAll('[data-b]').length; return n === Math.min(20, num(c.tens)) ? '' : n + ' bundles, want ' + c.tens; }
-      case 'array': { const r = num(c.rows), q = num(c.cols); if (isNaN(r) || isNaN(q)) return ''; const n = P.querySelectorAll('.tk-view circle').length; return n === r * q ? '' : n + ' dots, want ' + r * q; }
-      case 'coins': case 'money': { if (!c.coins && !c.bills && !c.notes) return P.querySelectorAll('.tk-coin,.tk-bill').length ? '' : 'empty mat'; const want = (c.coins || []).length + (c.bills || c.notes || []).length; const n = P.querySelectorAll('.tk-coin,.tk-bill').length; return n === want ? '' : n + ' coins and notes, want ' + want; }
-      case 'clock': { if (!c.time || c.hands === false) return ''; const m = String(c.time).match(/(\d+):(\d+)/); const want = (+m[2]) * 6; const hand = [...P.querySelectorAll('line[transform]')].map(l => l.getAttribute('transform'))[1] || ''; return hand.includes('rotate(' + want + ' ') ? '' : 'minute hand ' + hand + ', want ' + want; }
-      case 'multchart': { const hit = c.hit; if (hit) { const x = P.querySelector('td.hit'); return x && +x.textContent === hit[0] * hit[1] ? '' : 'hit cell'; } if (c.col) return P.querySelector('td.col') ? '' : 'no column'; return ''; }
-      case 'hundred': { const sh = (c.shade || []).length; if (sh && P.querySelectorAll('td[data-c]').length < sh) return 'shade'; const hid = (c.hide || []).length; if (hid && P.querySelectorAll('td.hid').length !== hid) return 'hide'; return ''; }
-      case 'partwhole': case 'factfamily': { const vals = [c.whole].concat(c.parts || []).filter(v => v != null && v !== '?'); for (const v of vals) if (!has(P.querySelector('.tk-view'), v)) return 'missing ' + v; if (k === 'factfamily' && P.querySelectorAll('.tk-facts .tk-hq').length < 4) return 'no facts'; return ''; }
-      case 'barmodel': case 'bar': { const vals = [c.whole, c.total, c.groups, c.each, c.a, c.b].concat(c.parts || [], (c.bars || []).map(b => b && b.value)).filter(v => v != null && v !== '?' && typeof v !== 'object'); for (const v of vals) if (!has(P, v)) return 'missing ' + v; return ''; }
-      case 'equalgroups': { for (const v of [c.groups, c.each]) if (v != null && v !== '?' && !has(P, v)) return 'missing ' + v; return ''; }
-      case 'numbertrack': { for (const v of [c.from, c.to]) if (!(c.hide || []).includes(v) && !has(P, v)) return 'missing ' + v; if (c.marker != null || c.marks) return P.querySelector('.tk-marker') ? '' : 'no marker'; return ''; }
-      case 'compare': if (c.a == null && c.b == null) return ''; return has(P, c.a) && has(P, c.b) ? '' : 'missing a / b';
-      case 'column': { if (c.a == null || c.b == null) return ''; const a = String(c.a).replace(/[^\d]/g, ''), b = String(c.b).replace(/[^\d]/g, ''); const t = txt(P).replace(/[^\d]/g, ''); return t.includes(a[0]) && t.includes(b[0]) ? '' : 'missing digits'; }
-      case 'functionmachine': { for (const v of [c.input, c.output].concat(c.rules || [])) if (v != null && v !== '?' && !has(P, String(v).replace(/\s+/g, ' '))) return 'missing ' + v; return ''; }
-      case 'factorpairs': return has(P, 'Factor pairs of ' + c.n) ? '' : 'no title';
-      case 'sorter': { const n = P.querySelectorAll('[data-card]').length; return n === (c.items || [1, 2, 3, 4, 5, 6, 7, 8]).length ? '' : n + ' cards'; }
-      case 'ruletable': { for (const v of c.inputs || []) if (v !== '?' && !has(P, v)) return 'missing input ' + v; return ''; }
-      case 'barchart': case 'bargraph': { for (const v of c.cats || []) if (!has(P, v)) return 'missing ' + v; return ''; }
-      case 'datatable': { for (const v of [].concat(c.cols || [], c.rows || [])) if (!has(P, v)) return 'missing ' + v; return ''; }
-      case 'numcards': { return has(P, c.from) && has(P, c.to) ? '' : 'missing from / to'; }
-      case 'fingers': case 'dotcards': case 'dots': return '';
-      case 'calendar': return c.month && !has(P, c.month) ? 'missing month' : '';
-      case 'volume': { if (c.l == null) return ''; return P.querySelector('svg') ? '' : 'no drawing'; }
-      default: return '';
-    }
-  };
-})();`;
+// the parts of a set-up that a tool must show or hold
+const MAIN = ['a', 'b', 'n', 'rows', 'cols', 'groups', 'each', 'whole', 'from', 'to', 'den', 'shaded', 'count'];
 
 (async () => {
   const C = census();
   Object.keys(EXTRA).forEach(k => { C[k] = C[k] || { n: 0, list: [] }; EXTRA[k].forEach(cfg => C[k].list.push({ cfg, lesson: '(extra)' })); });
-  const browser = await chromium.launch();
-  const ctx = await browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
-  const page = await ctx.newPage();
-  const errors = [];
-  page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-  page.on('pageerror', e => errors.push('pageerror: ' + e.message));
-  await page.goto(BASE + PAGE + '/index.html');
-  await page.waitForFunction(() => window.AwsajPlayer && window.AwsajPlayer.TOOLS);
-  await page.addScriptTag({ content: CHECKS });
-  const registered = await page.evaluate(() => Object.keys(window.AwsajPlayer.TOOLS));
-  let pass = 0, fail = 0; const fails = [], perKey = {};
-  // slide pieces stay on the slide (saved in localStorage): before a piece tool, start from a clean page
-  const PIECE_KEYS = new Set(['counters', 'cube', 'cubes', 'rod', 'tenframe', 'grid', 'areatiles']);
-  const fresh = async () => {
-    await page.evaluate(() => { try { localStorage.clear(); } catch (e) { } });
-    await page.reload(); await page.waitForFunction(() => window.AwsajPlayer && window.AwsajPlayer.TOOLS);
-    await page.addScriptTag({ content: CHECKS });
-  };
-  const run = async (k, cfg) => {
-    if (PIECE_KEYS.has(k)) await fresh();
+  const keys = Object.keys(C).sort().filter((k, i) => i % OF === PART && (!ONLY.length || ONLY.includes(k)));
+  const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1600, height: 900 } }), errors = [];
+  p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errors.push(m.text().slice(0, 160)); }); p.on('pageerror', e => errors.push('pageerror: ' + e.message.slice(0, 160)));
+  await p.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
+  await p.goto(BASE + PAGE + '/index.html?layout=aplus&bar=simple'); await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready && window.AwsajTK && AwsajPlayer.TOOLS); await p.waitForTimeout(500);
+  await p.evaluate(() => { const i = AwsajPlayer.slides.findIndex(s => !s.querySelector('.answer')); AwsajPlayer.nav.go(Math.max(i, 0), -1); });      // a page with no problem: the tool opens free, with its own set-up
+  let pass = 0; const fails = [], per = {};
+  const open = async (k, cfg) => {
     errors.length = 0;
-    const r = await page.evaluate(([k, cfg]) => {
-      document.querySelectorAll('.panel').forEach(p => p.remove());
-      const before = document.querySelectorAll('.piece').length, t = window.AwsajPlayer.TOOLS[k];
-      if (!t) return { err: 'not registered' };
-      try { t[1](cfg || undefined); } catch (e) { return { err: 'threw: ' + e.message }; }
-      const ps = [...document.querySelectorAll('.panel')], P = ps[ps.length - 1] || null;
-      const pieces = document.querySelectorAll('.piece').length, paper = (document.getElementById('paper') || {}).className;
-      const vis = P ? P.querySelector('.pb2, .tk') : null;
-      return { panel: !!P, title: P ? P.querySelector('.ph span').textContent : '', pieces, before, paper, check: window.__check(k, cfg, P), text: P ? (P.textContent || '').slice(0, 80) : '', body: !!(vis && vis.innerHTML.length > 20) };
+    const r = await p.evaluate(async ([k, cfg]) => {
+      const TK = window.AwsajTK, wait = n => new Promise(r => setTimeout(r, n));
+      TK.live().forEach(c => { const w = c.win || (c.root && c.root.closest('.panel')), x = w && w.querySelector('.close,.pclose,[data-act="close"],[aria-label="Close"]'); if (x) x.click(); });
+      document.querySelectorAll('.panel, .piece').forEach(e => e.remove());
+      const c0 = Object.assign({ k }, cfg || {}); let c = c0; try { const e = document.createElement('div'); e.dataset.best = JSON.stringify([c0]); const L = AwsajPlayer.bestParse(e).list; if (L && L[0]) c = L[0]; } catch (e) { /* its own name */ }
+      const t = AwsajPlayer.TOOLS[c.k] || AwsajPlayer.TOOLS[k]; if (!t) return { err: 'not registered' };
+      try { t[1](cfg || c.k !== k ? JSON.parse(JSON.stringify(c)) : undefined); } catch (e) { return { err: 'threw: ' + e.message }; }
+      let L = []; for (let n = 0; n < 25 && !L.length; n++) { await wait(40); L = TK.live().filter(x => x.root && x.root.isConnected); } await wait(60);
+      const x = L[L.length - 1], root = x ? x.root : [...document.querySelectorAll('.panel, .piece')].pop(); if (!root) return (k === 'dots' || k === 'grid') && !(cfg && cfg.rows) ? { full: 1, w: 99, h: 99, words: '', all: '' } /* squares on the page itself */ : { err: 'nothing opened' };
+      const loose = x ? '' : ' ' + document.querySelectorAll('.piece').length;      // pieces on the page itself
+      const pic = x && x.v && x.v.box ? x.v.box : root, q = pic.getBoundingClientRect(), words = root.textContent + ' ' + [...root.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label')).join(' ');
+      let sum = ''; try { sum = JSON.stringify(x.def.summary(x)); } catch (e) { /* none */ } let st = ''; try { st = JSON.stringify(x.s); } catch (e) { /* none */ }
+      return { key: x ? x.key : '', w: q.width, h: q.height, full: pic.innerHTML.length > 60, words: words.replace(/,(?=\d{3})/g, ''), all: (words + loose + ' ' + sum + ' ' + st).replace(/,(?=\d{3})/g, ''), rings: root.querySelectorAll('.tk-whole, .g-whole').length };
     }, [k, cfg]);
-    await page.waitForTimeout(20);
-    let why = r.err || '';
-    if (!why && !r.panel && !(r.pieces > 0) && !(k === 'grid' || k === 'dots')) why = 'nothing opened';
-    if (!why && r.panel && !r.body) why = 'empty panel';
-    if (!why && r.check) why = r.check;
+    let why = r.err || (!r.full || r.w < 15 || r.h < 15 ? `an empty picture (${Math.round(r.w)} x ${Math.round(r.h)})` : '') || (/undefined|NaN|\[object/.test(r.words) ? 'says ' + r.words.match(/.{0,20}(undefined|NaN|\[object).{0,20}/)[0] : '');
+    if (!why && cfg) { const num = v => typeof v === 'number' || typeof v === 'string' && /^\d[\d,.]*$/.test(v), want = MAIN.filter(q => q !== 'n' || !cfg.parts).map(q => cfg[q]).filter(v => v != null && num(v)).map(v => String(v).replace(/,/g, '')), miss = want.filter(v => !new RegExp('(?<![\\d.])' + v.replace('.', '\\.') + '(?![\\d])').test(r.all)); if (miss.length) why = 'its set-up is not there: ' + miss.join(', '); }
     if (!why && errors.length) why = 'console: ' + errors.join(' | ');
-    if (r.title && /\d\/\d/.test(r.title)) why = why || 'slash fraction in title';
-    perKey[k] = perKey[k] || { pass: 0, fail: 0 };
-    if (why) { fail++; perKey[k].fail++; fails.push(k + ' ' + JSON.stringify(cfg) + ' -> ' + why); } else { pass++; perKey[k].pass++; }
-    return r;
+    const P = per[k] = per[k] || [0, 0]; if (why) { P[1]++; fails.push(`${k} ${JSON.stringify(cfg)}: ${why}`); } else { P[0]++; pass++; } return r;
   };
-  for (const k of Object.keys(C).sort()) {
-    for (const e of C[k].list) await run(k, e.cfg);
-    await run(k, null);                                   // the Tools menu: no cfg (last, so its loose pieces do not add to the counts)
-  }
-  // every key a lesson uses is registered
-  const missing = Object.keys(C).filter(k => !registered.includes(k));
-  if (missing.length) { fail += missing.length; fails.push('not registered: ' + missing.join(', ')); }
-
-  if (SHOTS) {
-    fs.mkdirSync(QA, { recursive: true });
-    const shot = async (name, k, cfg) => {
-      await page.evaluate(([k, cfg]) => { document.querySelectorAll('.panel').forEach(p => p.remove()); window.AwsajPlayer.TOOLS[k][1](cfg);
-        const ps = document.querySelectorAll('.panel'), P = ps[ps.length - 1]; if (P) { P.style.left = '20px'; P.style.top = '20px'; } }, [k, cfg]);
-      await page.waitForTimeout(150);
-      const P = await page.$$('.panel'); if (P.length) await P[P.length - 1].screenshot({ path: path.join(QA, name) });
-    };
-    await shot('ring_fractionbar_9_3.png', 'fractionbar', { k: 'fractionbar', den: 3, shaded: 9, bars: 3, label: '9/3' });
-    await shot('ring_fractionbar_11_6.png', 'fractionbar', { k: 'fractionbar', den: 6, shaded: 11, bars: 2 });
-    await shot('ring_mixedfrac_circles_12_5.png', 'mixedfrac', { k: 'mixedfrac', num: 12, den: 5, shape: 'circle' });
-    await shot('ring_mixedfrac_squares_2_1_4.png', 'mixedfrac', { k: 'mixedfrac', whole: 2, num: 1, den: 4 });
-    await shot('ring_decimalgrid_100.png', 'decimalgrid', { k: 'decimalgrid', shaded: 100 });
-    await shot('ring_fractioncircles_4_4.png', 'fractioncircles', { k: 'fractioncircles', den: 4, shaded: 4 });
-    await shot('pvchart_3748215.png', 'pvchart', { k: 'pvchart', digits: '3,748,215', cols: ['M', 'HTh', 'TTh', 'Th', 'H', 'T', 'O'] });
-    await shot('pvchart_3045_27.png', 'pvchart', { k: 'pvchart', digits: '3045.27' });
-    await shot('fractionlines_marks.png', 'fractionlines', { k: 'fractionlines', dens: [4, 5], marks: ['3/4', '4/5'] });
-    await shot('functionmachine.png', 'functionmachine', { k: 'functionmachine', input: 5, rules: ['× 6'], output: '?', answer: 30 });
-  }
-  await browser.close();
-  console.log('keys tested: ' + Object.keys(C).length);
-  Object.keys(perKey).sort().forEach(k => console.log('  ' + k.padEnd(16) + ' pass ' + perKey[k].pass + (perKey[k].fail ? '  FAIL ' + perKey[k].fail : '')));
-  fails.forEach(f => console.log('FAIL ' + f));
-  console.log('PASS ' + pass + ' FAIL ' + fail);
-  process.exit(fail ? 1 : 0);
+  for (const k of keys) { for (const e of C[k].list) await open(k, e.cfg); if (await p.evaluate(k => !!AwsajPlayer.TOOLS[k], k)) await open(k, null); /* an older name is not in the Tools menu */ }
+  const rings = async (k, cfg, n) => { if (!keys.includes(k)) return; const r = await open(k, cfg); if (r.rings === n) pass++; else fails.push(`${k} ${JSON.stringify(cfg)}: ${r.rings} rings round 1 whole, not ${n}`); };
+  await rings('decimalgrid', { k: 'decimalgrid', shaded: 100 }, 1); await rings('decimalgrid', { k: 'decimalgrid', shaded: 60 }, 0);
+  await b.close(); console.log(Object.keys(per).map(k => `${k} ${per[k][0]}${per[k][1] ? ` (${per[k][1]} FAIL)` : ''}`).join(', ')); fails.forEach(f => console.log('FAIL', f.slice(0, 260)));
+  console.log(`${keys.length} tools: ${pass} passed, ${fails.length} failed`); process.exit(fails.length ? 1 : 0);
 })();

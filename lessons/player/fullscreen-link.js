@@ -24,7 +24,7 @@
   const extra = [], keep = [];
   const P = () => window.AwsajPlayer;
   // ---- localStorage view keys: which may be written back from a link (never sign-ins, tokens, progress or notes)
-  const SAFE = /^(awsaj_(route|grade_sub_[\w-]+|lessons_(domain|flag|hide_done|q|section)_[\w-]+|domain_open_[\w-]+|pacing_domains_[\w-]+|unit_[\w-]+|ccss_view|pathway|strand|stations|landing|textzoom|eelens|teaching|class)|awsajAssess:pace|awsajPathway:(view|open:[\w-]*)|awsajGroup:len)$/;
+  const SAFE = /^(awsaj_(route|grade_sub_[\w-]+|lessons_(domain|flag|hide_done|q|section)_[\w-]+|domain_open_[\w-]+|pacing_domains_[\w-]+|unit_[\w-]+|ccss_view|pathway|strand|stations|landing|textzoom|eelens|teaching|class)|awsajAssess:pace|awsajPathway:(view|(?:open|step):[\w-]*)|awsajGroup:len)$/;
   const FILL_ONLY = /^awsaj_class$/;          // the class setup: only filled in on a device that has none, never replaced
   const b64e = t => btoa(unescape(encodeURIComponent(t))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   const b64d = t => decodeURIComponent(escape(atob(String(t).replace(/-/g, '+').replace(/_/g, '/'))));

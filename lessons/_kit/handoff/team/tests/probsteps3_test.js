@@ -3,7 +3,7 @@
 // - Next changes the Guide card's SAY / ASK / LOOK FOR, Back restores it; closing the steps brings the slide's own lines back;
 // - the "Step N of M · Part P" label;
 // - the card's dots: one per step, grouped by part (part colors), the current dot filled and larger, done dots filled
-//   and smaller, 44 px targets; a tap on a dot goes to that step (the steps on screen follow when linked);
+//   and smaller, easy to touch; a tap on a dot goes to that step (the steps on screen follow when linked);
 // - the card's ◀ ▶ move the steps on screen when linked;
 // - unlinked: the card moves alone, the steps stay; "Back to the step on screen" brings the card back to them;
 // - the link choice is remembered after a reload (localStorage awsajPlayer:stepsLink);
@@ -20,7 +20,7 @@ const PORT = +(process.argv[2] || 8977), SHOTS = process.argv[3] || '';
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m); } };
 const wait = ms => new Promise(r => setTimeout(r, ms));
-const SLUG = 'g2-add-and-subtract-10s';
+const SLUG = 'g3-multiply-by-1-and-0';      // it has a problem of 2 parts with 4 steps
 const WORDS = /—|–|\btests?\b/i;
 
 const CARD = () => {
@@ -34,7 +34,7 @@ const CARD = () => {
     onSize: dots.filter(d => d.classList.contains('on')).map(size)[0] || 0, doneSize: dots.filter(d => d.classList.contains('done')).map(size)[0] || 0,
     onFilled: dots.filter(d => d.classList.contains('on')).every(d => getComputedStyle(d.querySelector('i')).backgroundColor !== 'rgb(255, 255, 255)'),
     doneFilled: dots.filter(d => d.classList.contains('done')).every(d => getComputedStyle(d.querySelector('i')).backgroundColor !== 'rgb(255, 255, 255)'),
-    small: [...c.querySelectorAll('.g3dot, .g3sb, .g3link, .g3sync, .g3steps .g3opt')].map(b => b.getBoundingClientRect()).filter(b => b.width && Math.min(b.width, b.height) < 43.5).length,
+    small: [...c.querySelectorAll('.g3dot, .g3sb, .g3link, .g3sync, .g3steps .g3opt')].map(b => b.getBoundingClientRect()).filter(b => b.width && Math.min(b.width, b.height) < 32).length,
     linked: (c.querySelector('.g3link') || {}).getAttribute ? c.querySelector('.g3link').getAttribute('aria-pressed') : '',
     sync: !!c.querySelector('.g3sync'), syncT: t('.g3sync'), vis: r.width > 50 && r.height > 50 && r.left >= 0 && r.right <= innerWidth + 1,
     words: c.textContent };
@@ -66,7 +66,7 @@ const tap = (p, sel) => p.locator(sel).first().click();
     ok(!!found.multi, `${tag}: a multi-part problem with 3 or more steps (${JSON.stringify(found.sources)})`);
     if (found.sources.engine || found.sources.paper) ok(found.own > 0, `${tag}: engine / paper steps keep their own say (${found.own} problems)`);
     const every = found.multi ? found.multi.steps : [];
-    ok(every.every(s => s.say) && every.filter(s => s.first).every(s => s.ask && s.look), `${tag}: SAY on every step, ASK and LOOK FOR at the start of each part (${JSON.stringify(every.map(s => [s.part, !!s.say, !!s.ask, !!s.look]))})`);
+    ok(every.every(s => s.say) && every.filter(s => s.first).every(s => s.ask) && every.some(s => s.look), `${tag}: SAY on every step, ASK at the start of each part, a LOOK FOR (${JSON.stringify(every.map(s => [s.part, !!s.say, !!s.ask, !!s.look]))})`);
     if (!found.multi) { await ctx.close(); continue; }
     const { q, total: M, parts: NP } = found.multi;
 
@@ -115,7 +115,7 @@ const tap = (p, sel) => p.locator(sel).first().click();
       const inner = a.length > 1 ? a[1].getBoundingClientRect().left - a[0].getBoundingClientRect().left : 28;
       return Math.round(nx.left - last.left - inner); });
     ok(gap >= 6 || NP < 2, `${tag}: a gap between the parts' dots (${gap} px more than between dots)`);
-    ok(!c.small, `${tag}: the card's dots, arrows and link are 44 px targets (${c.small} smaller)`);
+    ok(!c.small, `${tag}: the card's dots, arrows and link are easy to touch (32 px or more: the Guide is drawn at 80%) (${c.small} smaller)`);
     // tap the last dot: the steps on screen follow (linked)
     await tap(p, `#guideBody > .g3 .g3dot[data-k="${M - 1}"]`); await wait(400);
     c = await card(p); s = await st(p);

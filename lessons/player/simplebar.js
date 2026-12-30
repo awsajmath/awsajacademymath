@@ -240,6 +240,7 @@
      when the finger stayed within 40 px of where it went down, and the click that may follow is skipped. */
   const QUICK = { back: 1, next: 1 };
   let tapRec = null, tapSkip = 0;
+  B.tapped = () => Date.now() < tapSkip;      // the press has counted: the click after it is not a second one (probsteps.js asks)
   function quickTap() {
     bar.addEventListener('pointerdown', e => {
       const b = e.target.closest('[data-sb]'); if (!b || !QUICK[b.dataset.sb] || b.disabled || (e.button && e.button !== 0)) return;

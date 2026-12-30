@@ -39,7 +39,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
     ok(/Which facts\?/.test(t) && /STEP 1 OF 4/i.test(t), g + ': step 1 Which facts');
     ok(['Which facts', 'Which drill', 'How long', 'How many'].every(w => t.includes(w)), g + ': four dots in order');
     ok(await S(p, 'return r.querySelectorAll(".rdtoday").length') === 1, g + ': today’s choices on step 1');
-    await click(p, '[data-act=rdsub][data-v=kind]'); await p.waitForTimeout(1200);
+    await click(p, '[data-act=rdsub][data-v=kind]'); await p.waitForFunction(() => document.querySelector('#nfRoot').shadowRoot.querySelectorAll('.rdkind').length >= 8, null, { timeout: 20000 }).catch(() => { }); await p.waitForTimeout(400);
     ok(await S(p, 'return r.querySelectorAll(".rdkind").length') === 8, g + ': By kind of maths has 8 groups');
     await click(p, '.rdkind[data-v=count]');
     const before = await S(p, 'return r.querySelectorAll(".rdchip").length');

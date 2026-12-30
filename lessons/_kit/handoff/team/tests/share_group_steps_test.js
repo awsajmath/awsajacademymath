@@ -6,7 +6,7 @@ const PORT = process.argv[2] || 8977;
 // lesson, problem, kind, groups, in each group
 const CASES = [
   ['g1-make-equal-groups-sharing', 'wedo-0', 'share', 4, 5], ['g1-make-equal-groups-sharing', 'wedo-2', 'group', 2, 9], ['g1-make-equal-groups-sharing', 'ido-1', 'share', 4, 3],
-  ['g1-make-equal-groups-grouping', 'wedo-0', 'group', 5, 3], ['g1-make-equal-groups-grouping', 'wedo-1', 'group', 4, 5], ['g1-divide-by-2', 'youdo-4', 'share', 2, 3],
+  ['g1-make-equal-groups-grouping', 'wedo-0', 'group', 5, 3], ['g1-make-equal-groups-grouping', 'wedo-1', 'group', 4, 5], ['g1-make-equal-groups-sharing', 'youdo-2', 'share', 3, 3],
   ['g1-divide-by-2', 'wedo-2', 'group', 2, 5], ['g1-odd-and-even-numbers', 'wedo-0', 'group', 4, 2], ['g2-divide-by-4', 'wedo-0', 'share', 4, 6],
   ['g3-multiply-and-divide-by-6', 'youdo-1', 'group', 5, 6], ['g3-multiply-and-divide-by-9', 'wedo-0', 'share', 9, 3], ['g3-12-times-table-and-division-facts', 'wedo-2', 'group', 4, 3],
 ];
