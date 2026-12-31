@@ -6,7 +6,8 @@ build.py runs this on each page. A changed label changes the id, so keep a label
 import re
 from bs4 import BeautifulSoup
 
-KEEP = {'a5-3-what-will-we-print-choose-all-you': 'a5-3-what-will-we-print-circle-it'}   # new words, old name
+KEEP = {'a5-3-what-will-we-print-choose-all-you': 'a5-3-what-will-we-print-circle-it',
+        'cover-my-partner-if-you-have-one': 'cover-my-partner'}   # new words, old name
 def slug(t, n=38):
     t = re.sub(r'[^a-z0-9]+', '-', t.lower().replace('’', '')).strip('-')
     return t if len(t) <= n else t[:n].rsplit('-', 1)[0]
@@ -107,4 +108,4 @@ def dress(pid, d):
             w = d.new_tag('div'); w['class'] = ['card2']; h.insert_before(w)
             for g in grp: w.append(g.extract())
     for c in d.select('.card2'):
-        if c.select('[data-w],[data-pick]'): c['class'] = cls(c) + ['w']
+        if c.select('[data-w],[data-pick]') or [x for x in c.select('[data-tick]') if not x.find_parent(class_='steps')]: c['class'] = cls(c) + ['w']
