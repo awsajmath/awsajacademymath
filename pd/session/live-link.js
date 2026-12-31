@@ -9,9 +9,9 @@ window.AwsajPdLive = (function () {
   }
   return { here: here,
     // the activity number of each page of the book, as on the slides
-    no: { today: '0', a1: '1a', a1b: '1b', a2: '2', a4: '2b', a3: '3', a3b: '3b', s2: '↺', a4b: '4a', a4t: '4b', a4s: '4c', a4c: '4d', a5: '5', a6: '6', a7: '7', a8: '8', exit: '✓' },
+    no: { today: '0', a1: '1a', a1b: '1b', a2: '2', a4: '2b', a3: '3', a3b: '3b', s2: '↺', a4b: '4a', a4t: '4b', a4s: '4c', a4c: '4d', a5: '5', a5b: '5', a6: '6', a7: '7', a8: '8', exit: '✓' },
     // sent: the ticks and answers of the activity pages. Never sent: names, notes, their own class, a student they think of, and what one partner says about the other (the store refuses them too)
     secret: function (k) { return !/^(today|a1|a1b|a2|a3|a3b|a4|a4b|a4t|a4s|a4c|a5|a6|a7|a8|s2|exit)-/.test(k) || /notes$|who-|group-name$|-row-\d-group$|^a1b-student-|^a4s-this-student|^a4s-what-i-will-say|^a4c-(i-liked|next-time|said|asked|used|showed)/.test(k); },
-    open: function () { return call('POST', 'open', {}); }, check: function (r) { return call('GET', 'r/' + r).then(function (x) { return !!x.live; }); }, put: function (r, b) { return call('PUT', 'r/' + r + '/book', b); },
+    open: function () { return call('POST', 'open', {}); }, check: function (r) { return call('GET', 'r/' + r).then(function (x) { return !!x.live; }); }, look: function (r) { return call('GET', 'r/' + r); }, start: function (r, k, p, team) { return call('PUT', 'r/' + r + '/at', { p: p, team: team || '', ask: typeof team === 'string', w: team === null }, k); }, put: function (r, b) { return call('PUT', 'r/' + r + '/book', b); },
     all: function (r, k) { return call('GET', 'r/' + r + '/all', null, k); }, end: function (r, k) { return call('DELETE', 'r/' + r, null, k); } };
 })();

@@ -45,7 +45,7 @@
       });
       [].forEach.call(sec.querySelectorAll('[data-tick]'), function (e) { var id = e.dataset.tick; F[id] = { t: 'tick', el: e, sec: pi, set: function (v) { e.classList.toggle('on', !!v); e.setAttribute('aria-pressed', !!v); } }; btn(e, function () { var v = e.classList.contains('on') ? '' : 1; F[id].set(v); keep(id, v); }); });
     });
-    doc.addEventListener('click', function (e) { var a = e.target.closest('a[href]'); if (a) { e.preventDefault(); site(a.href); } });
+    doc.addEventListener('input', function () { typed = Date.now(); }); doc.addEventListener('click', function (e) { var a = e.target.closest('a[href]'); if (!a) return; e.preventDefault(); var s = pages[cur - 1].id; if (a.getAttribute('href')[0] === '#') { a = doc.querySelector(a.getAttribute('href')); if (a) go(pages.indexOf(a) + 1); } else if (/^https?:\/\/[^\/]+\/$/.test(a.href)) { if (OUT[s] === 'Site' && !been[s]) next = SITE[s] || ''; view(where(s) || 'Site'); } else site(a.href); });
     win.addEventListener('scroll', see, { passive: true }); size(); show(); go(+get(KEY + 'pg') || 1); lamp(false); tell('A', 50); tell('B', 50); if (!get(KEY + 'met')) start();
   }
   function btn(e, f) { e.tabIndex = 0; e.setAttribute('role', 'button'); e.addEventListener('click', f); e.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(); } }); }
@@ -55,7 +55,7 @@
   function set1(w, id, v) { if (v) B[w].v[id] = v; else delete B[w].v[id]; }
   function keep(id, v) {
     var o = who === 'A' ? 'B' : 'A', both = two() && OURS.test(id) && !MINE.test(id); pull(); set1(who, id, v); if (/^exit-/.test(id)) (B[who].auto = B[who].auto || {})[id] = '~';   // ~ = the person changed or emptied it: leave it alone
-    if (both) { set1(o, id, v); exits(o); put(KEY + o, JSON.stringify(B[o])); } exits(who); if (/^cover-/.test(id)) names(); save(); tell(who); if (both) { tell(o); $('saved').textContent = '✓ Saved in both books'; }
+    if (both) { set1(o, id, v); exits(o); put(KEY + o, JSON.stringify(B[o])); } exits(who); if (/^cover-/.test(id)) names(); save(); tell(who); step(); if (both) { tell(o); $('saved').textContent = '✓ Saved in both books'; }
   }
   // the exit ticket starts with what the book knows already: the grades, the day of the assessment and the first lesson. The person can change it
   function exits(w) {
@@ -65,7 +65,7 @@
   }
   function names() { $('wB').firstChild.textContent = get(KEY + 'solo') ? '+' : 'B'; ['A', 'B'].forEach(function (w) { var n = B[w].v[nameId()]; $('n' + w).textContent = n ? n.trim().slice(0, 24) : w === 'B' && get(KEY + 'solo') ? 'Add a partner' : 'Partner ' + w; }); }
   function nameId() { return 'cover-my-name'; }
-  function show() { for (var k in F) F[k].set(B[who].v[k]); $('wA').setAttribute('aria-pressed', who === 'A'); $('wB').setAttribute('aria-pressed', who === 'B'); names(); put(KEY + 'who', who); }
+  function show() { for (var k in F) F[k].set(B[who].v[k]); $('wA').setAttribute('aria-pressed', who === 'A'); $('wB').setAttribute('aria-pressed', who === 'B'); names(); put(KEY + 'who', who); step(); }
   // ---------- answers to tap instead of typing
   function taps(id, t) {
     var T = TAPS.filter(function (x) { return x[3].test(id); })[0], X = $('taps'); if (!T) { X.hidden = true; return; } var L = T[1], many = T[2]; X.innerHTML = many ? '<small>Tap one or more, or type your own.</small>' : '<small>Tap one, or type your own.</small>'; L.forEach(function (s) { var b = document.createElement('button'); b.type = 'button'; b.textContent = s; b.onpointerdown = function (e) { e.preventDefault(); }; var part = function () { return t.value.split(/;\s*/).filter(Boolean); }, lit = function () { b.setAttribute('aria-pressed', part().indexOf(s) >= 0); }; lit(); b.onclick = function () { var v = part(), i = v.indexOf(s); if (i >= 0) v.splice(i, 1); else if (many) v.push(s); else v = [s]; t.value = v.join('; '); t.dispatchEvent(new win.Event('input')); if (many) lit(); else X.hidden = true; }; X.appendChild(b); });
@@ -86,13 +86,56 @@
       L.put(room, { id: lid(w), team: get(KEY + 'team') || '', v: v }).then(function () { waits[w] = 0; lamp(true); }, function (e) { lamp(false); waits[w] = Math.min(60000, (waits[w] || 4000) * 2); if (e !== 404) tell(w, waits[w]); });
     }, wait || 1200);
   }
+  // ---------- follow the presenter: Start activity on a slide opens that page here. A person who is typing gets a button instead
+  var seen = +get(KEY + 'atn') || 0, typed = 0, next = '', gone = 0, asked = 0, been = {};
+  var SITE = { today: 'home', a1b: 'grade', a2: 'home', a3: 'assess', s2: 'home', a6: 'number-fluency.html', a8: 'track' };   // what Site shows first in that activity
+  function look() {
+    if (!room || !L.here || !doc || document.hidden || !get(KEY + 'met') || !$('hello').hidden) return;
+    L.look(room).then(function (x) { var o = x.at, m = (x.to || {})[get(KEY + 'team') || '']; if (m && (!o || m.n > o.n)) o = m; if (!x.live || !o || o.n === seen) return; seen = o.n; put(KEY + 'atn', seen); if (o.w) return watch(o.p); put(KEY + 'atp', o.p); come(o.p, o.ask); acts(); }, function () { });
+  }
+  function title(i) { return pages[i].querySelector('h1,h2').textContent.replace(/\s+/g, ' ').replace(/^\d\w?\s?(?=[A-Z])/, '').trim(); }
+  // the presenter shows it on the site first (Go live): nobody is moved
+  function watch(p) { var i = pages.findIndex(function (s) { return s.id === p; }); if (i < 0) { if ($('go').className === 'eyes') $('go').hidden = true; return; } say('Look at the board. Your presenter is showing: ' + title(i), '', null, 0, 'OK'); $('go').className = 'eyes'; }
+  function come(p, ask) {
+    var i = pages.findIndex(function (s) { return s.id === p; }), v = document.body.className || 'vBook', a = doc.activeElement; if (i < 0) return; var lead1 = function () { next = SITE[p] || ''; };
+    var t = (L.no[p] || '').replace('↺', '').replace('✓', ''); t = (t ? t + '. ' : '') + title(i); if (cur === i + 1) { lead1(); if (!ask) return say((v === 'vBook' ? 'Now: ' : 'Your turn: ') + t, '', null, 6000); }
+    var was = [v.slice(1), cur], to = function () { lead1(); view('Book'); go(i + 1); }; asked = 0; if (ask) { asked = i + 1; return say('Your presenter sends your team to ' + t, 'Go there', to, 0, 'Stay here'); }
+    if (v === 'vBook' && a && /mbf/.test(a.className) && Date.now() - typed < 20000) { asked = i + 1; return say('Your presenter started ' + t, 'Go there', to, 0, 'Stay here'); }
+    to(); say('Now: ' + t, 'Go back', function () { go(was[1]); view(was[0]); }, 12000);
+  }
+  function say(t, b, f, ms, s) { $('go').className = ''; var z = $('go').querySelector('.st'); z.hidden = !s; z.textContent = s || ''; z.onclick = function () { $('go').hidden = true; }; clearTimeout(gone); $('go').querySelector('b').textContent = t; var x = $('go').querySelector('button'); x.hidden = !b; x.textContent = b; x.onclick = function () { $('go').hidden = true; f(); }; $('go').hidden = false; if (ms) gone = setTimeout(function () { $('go').hidden = true; }, ms); }
+  // the activity numbers at the bottom, as on the slides: gold = this page, green = its "ready" box is ticked, blue ring = the presenter is here
+  function acts() {
+    var A = $('acts'); if (!A.firstChild) pages.forEach(function (s, i) {
+      var n = L.no[s.id]; if (!n || s.id === 'a5b') return; if (s.id === 'today' || s.id === 's2') { var h = document.createElement('small'); h.textContent = 'Session ' + (s.id === 's2' ? 2 : 1); A.appendChild(h); }
+      var b = document.createElement('button'); b.type = 'button'; b.dataset.p = s.id; b.textContent = n; b.title = title(i); b.setAttribute('aria-label', (/\d/.test(n) ? 'Activity ' + n + ', ' : '') + title(i)); b.onclick = function () { next = SITE[s.id] || ''; go(i + 1); }; A.appendChild(b);
+    });
+    var c = (pages[cur - 1] || {}).id, at = room && get(KEY + 'atp'); if (c === 'a5b') c = 'a5'; if (at === 'a5b') at = 'a5'; [].forEach.call(A.querySelectorAll('button'), function (b) { var p = b.dataset.p, on = p === c; b.className = (on ? 'now ' : '') + (B[who].v[p + '-ready'] ? 'ok ' : '') + (p === at ? 'here' : ''); if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  }
+  // when to go to the site, and when to come back: the site part of this page first, then its answers and its "ready" box
+  var OUT = { today: 'Site', a1b: 'Site', a2: 'Site', a4: 'Pair', a3: 'Site', s2: 'Site', a4b: 'Pair', a4t: 'Pair', a4s: 'Pair', a4c: 'Pair', a5: 'Pair', a6: 'Site', a7: 'Site', a8: 'Site' };
+  function where(p) { var v = OUT[p], u = ''; try { u = $('fSite').contentWindow.location.pathname; } catch (e) { } return v === 'Pair' && /\/lessons\//.test(u) ? 'Site' : v; }   // the lesson is open already: back to it
+  function cue() {
+    acts(); var c = $('cue'), s = pages[cur - 1], p = s && s.id, v = p && where(p), a = p ? steps() : [], r = p + '-ready'; if (!p || $('nav').hidden || !F[r]) { c.hidden = true; return; } c.hidden = false;
+    var left = a.length ? a.some(function (k) { return !B[who].v[k]; }) : v && !been[p]; c.dataset.v = '';
+    if (B[who].v[r]) { c.className = 'ok'; c.textContent = '\u2713 This page is done'; }
+    else if (v && left) { c.className = ''; c.dataset.v = v; c.textContent = v === 'Pair' ? '1. Tap Pair page and open your lesson. Then come back here' : '1. Tap Site and do the steps there. Then come back here'; }
+    else { c.className = 'b'; c.textContent = (v ? '2. ' : '') + 'Answer here, then tick \u201cWe are ready\u201d'; }
+  }
+  $('cue').onclick = function () { var v = this.dataset.v, f = F[pages[cur - 1].id + '-ready']; if (v) { been[pages[cur - 1].id] = 1; view(v); } else f.el.scrollIntoView({ block: 'center' }); };
+  // Site opens the page that the activity needs, once
+  function lead() {
+    var n = next, f = $('fSite'); next = ''; if (!n) return; f.src = '../../' + (/html$/.test(n) ? n : 'index.html'); if (/html$/.test(n)) return;
+    var g = get(KEY + 'team') || '', s = n === 'grade' ? '[data-grade="' + (/^\d$/.test(g) ? 'G' + g : g === 'PK4' ? 'PK' : g) + '"]' : '[data-nav="' + n + '"]', k = 0; f.addEventListener('load', function () { var w = setInterval(function () { var b; try { b = f.contentDocument.querySelector(s); } catch (e) { } if (b) b.click(); if (b || ++k > 40) clearInterval(w); }, 150); }, { once: true });
+  }
+  setInterval(look, 6000); document.addEventListener('visibilitychange', look);
   function leave() { ['A', 'B'].forEach(function (w) { clearTimeout(tm[w]); if (room) L.put(room, { id: lid(w), off: 1 }).catch(function () { }); }); room = ''; put(KEY + 'room', ''); lamp(false); }
   $('lv').onclick = function () { start(); $('inC').focus(); };
   // ---------- on the site: the next step of the page they are on, to tick without going back to the book
-  function steps() { return Object.keys(F).filter(function (k) { return F[k].t === 'tick' && F[k].sec === cur - 1 && /^[a-z0-9]+-(step-|ready$)|^a4b-(guide|show-me|class-echo|the-on-a-problem)-$/.test(k); }); }
+  function steps() { return Object.keys(F).filter(function (k) { return F[k].t === 'tick' && F[k].sec === cur - 1 && /^[a-z0-9]+-step-|^a4b-(guide|show-me|class-echo|the-on-a-problem)-$/.test(k); }); }
   function words(e) { var x = e.closest('li,.done,tr') || e.parentNode, c = x.cloneNode(true); if (x.tagName === 'TR') { var d = x.children; return d[1].textContent.trim() + ': ' + d[2].textContent.trim(); } [].forEach.call(c.querySelectorAll('.m,textarea,i'), function (y) { y.remove(); }); return c.textContent.replace(/\s+/g, ' ').replace(/ (Example a|A)nswers: page.*$/, '').trim(); }
   function step() {
-    var a = steps(), n = a.filter(function (k) { return !B[who].v[k]; })[0], s = $('stp'), t = n ? (L.no[pages[cur - 1].id] || '') + ' · ' + (/-ready$/.test(n) ? '' : 'Step ' + (a.indexOf(n) + 1) + ': ') + words(F[n].el) : 'All ticked. Back to my book'; s.hidden = $('nav').hidden === false || !a.length; s.className = n ? '' : 'ok all'; s.dataset.k = n || ''; s.title = n ? 'Done? Tap the box' : '';
+    var a = steps(), n = a.filter(function (k) { return !B[who].v[k]; })[0], s = $('stp'), t = n ? (L.no[pages[cur - 1].id] || '') + ' · ' + 'Step ' + (a.indexOf(n) + 1) + ': ' + words(F[n].el) : (a.length ? 'All steps done. ' : 'Done here? ') + 'Back to my book: answer, then tick \u201cWe are ready\u201d'; s.hidden = $('nav').hidden === false || !F[(pages[cur - 1] || {}).id + '-ready']; cue(); s.className = n ? '' : 'ok all'; s.dataset.k = n || ''; s.title = n ? 'Done? Tap the box' : '';
     s.querySelector('span').textContent = t; s.setAttribute('aria-label', n ? 'Done? Tick ' + t : t);
   }
   // a long step shows 2 lines: a tap on the words opens it, a tap on the box ticks it
@@ -100,10 +143,10 @@
   // ---------- where we are
   function size() { if (!doc) return; var z = Math.max(.9, Math.min(1.5, (innerWidth - 60) / 800)); doc.documentElement.style.zoom = z; Z = 1; }
   function go(n) { cur = Math.max(1, Math.min(pages.length, n)); pages[cur - 1].scrollIntoView(); mk(); }
-  function mk() { $('no').textContent = cur + ' / ' + pages.length; put(KEY + 'pg', cur); }
+  function mk() { $('no').textContent = cur + ' / ' + pages.length; put(KEY + 'pg', cur); if (asked === cur) { asked = 0; $('go').hidden = true; } step(); }
   function see() { var a = doc.activeElement; if (!$('taps').hidden && a && a.className.indexOf('mbf') === 0) place(a); var y = win.innerHeight * .4; pages.some(function (p, i) { if (p.getBoundingClientRect().bottom > y) { if (cur !== i + 1) { cur = i + 1; mk(); } return true; } }); }
-  function view(v) { ['Book', 'Pair', 'Site'].forEach(function (k) { $('f' + k).hidden = k !== v; $('v' + k).setAttribute('aria-pressed', k === v); }); $('nav').hidden = v !== 'Book'; step(); document.body.className = 'v' + v; $('taps').hidden = true; if (v === 'Pair' && !$('fPair').src) $('fPair').src = './'; if (v === 'Site' && !$('fSite').src) $('fSite').src = '../../index.html'; }
-  function site(u) { $('fSite').src = u; view('Site'); }
+  function view(v) { if (v !== 'Book' && pages[cur - 1]) been[pages[cur - 1].id] = 1; ['Book', 'Pair', 'Site'].forEach(function (k) { $('f' + k).hidden = k !== v; $('v' + k).setAttribute('aria-pressed', k === v); }); $('nav').hidden = v !== 'Book'; step(); document.body.className = 'v' + v; $('taps').hidden = true; if (v === 'Pair' && !$('fPair').src) $('fPair').src = './'; if (v === 'Site' && next) lead(); else if (v === 'Site' && !$('fSite').src) $('fSite').src = '../../index.html'; }
+  function site(u) { next = ''; $('fSite').src = u; view('Site'); }
   // a link that would open a new tab opens in the Site view (PDFs still open in a tab)
   ['fPair', 'fSite'].forEach(function (f) { $(f).addEventListener('load', function () { var d; try { d = $(f).contentDocument; } catch (e) { return; } if (!d) return; d.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (!a || !a.target || /\.pdf($|\?)/.test(a.href) || a.origin !== location.origin) return; e.preventDefault(); e.stopPropagation(); if (/\/pd\/book\/$/.test(a.href)) view('Book'); else site(a.href); }, true); }); });
   $('vBook').onclick = function () { view('Book'); }; $('vPair').onclick = function () { view('Pair'); }; $('vSite').onclick = function () { view('Site'); };
@@ -117,7 +160,7 @@
   function teamOn() { if (!team) return; put(KEY + 'team', team); ['A', 'B'].forEach(function (w) { B[w].v['cover-my-grade-team'] = NM[team] || 'Grade ' + team; }); var p = {}; try { p = JSON.parse(get('awsaj_pd_pair')) || {}; } catch (e) { } p.g = team; put('awsaj_pd_pair', JSON.stringify(p)); if ($('fPair').getAttribute('src')) $('fPair').src = './'; }
   $('hello').onsubmit = function (e) {
     e.preventDefault(); var c = $('inC').value.replace(/\D/g, ''); if (c && !team) return no('Tap your team first.');
-    if (c && c !== room && L.here) { L.check(c).then(function (ok) { if (ok) { if (room) leave(); room = c; put(KEY + 'room', c); done(); } else no('This code is not live. Look at the board again, or leave it empty.'); }, function () { no('The live part does not answer. Leave the code empty: your book works without it.'); }); return; }
+    if (c && c !== room && L.here) { L.check(c).then(function (ok) { if (ok) { if (room) leave(); room = c; seen = 0; put(KEY + 'room', c); done(); setTimeout(look, 300); } else no('This code is not live. Look at the board again, or leave it empty.'); }, function () { no('The live part does not answer. Leave the code empty: your book works without it.'); }); return; }
     if (!c && room) leave(); done();
   };
   function no(t) { $('lNo').textContent = t; $('lNo').hidden = false; }
