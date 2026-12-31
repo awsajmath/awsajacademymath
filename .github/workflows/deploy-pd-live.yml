@@ -1,0 +1,28 @@
+# The small store behind the PD's live view (Ana, 31 Dec 2026): the Worker "awsaj-pd-live", pd/live/worker.js, on
+# awsajmath.cultivatingthedigital.org/pd-live/*. Apart from the site ("awsaj-math") and the tracker, which it never touches.
+# Runs only when pd/live/ changes on main, or by hand. Uses the same secret as deploy-cloudflare.yml.
+name: Deploy PD live store
+
+on:
+  push:
+    branches: [main]
+    paths: ['pd/live/**', '.github/workflows/deploy-pd-live.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Deploy the Worker awsaj-pd-live
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 009d3815b362e176031f124202abbcf9
+        run: npx -y wrangler@4 deploy --config pd/live/wrangler.json

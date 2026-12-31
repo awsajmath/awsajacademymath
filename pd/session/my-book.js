@@ -46,16 +46,16 @@
       [].forEach.call(sec.querySelectorAll('[data-tick]'), function (e) { var id = e.dataset.tick; F[id] = { t: 'tick', el: e, sec: pi, set: function (v) { e.classList.toggle('on', !!v); e.setAttribute('aria-pressed', !!v); } }; btn(e, function () { var v = e.classList.contains('on') ? '' : 1; F[id].set(v); keep(id, v); }); });
     });
     doc.addEventListener('click', function (e) { var a = e.target.closest('a[href]'); if (a) { e.preventDefault(); site(a.href); } });
-    win.addEventListener('scroll', see, { passive: true }); size(); show(); go(+get(KEY + 'pg') || 1); if (!get(KEY + 'met')) start();
+    win.addEventListener('scroll', see, { passive: true }); size(); show(); go(+get(KEY + 'pg') || 1); lamp(false); tell('A', 50); tell('B', 50); if (!get(KEY + 'met')) start();
   }
   function btn(e, f) { e.tabIndex = 0; e.setAttribute('role', 'button'); e.addEventListener('click', f); e.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(); } }); }
   // a page about the pair (practice groups, the first assessment and lesson, the plan) is saved in both books, so nobody types it twice
-  var OURS = /^(a2-(partner|step|ready)|a3-|a4b-|a5-|a6-(?!answer)|a7-|a8-(?!the-first|i-)|plan-|pk-|k-|g\d-|iv-)/, MINE = /notes$/;
+  var OURS = /^(a2-(partner|step|ready)|a3-|a4b-|a5-|a6-(?!answer)|a7-|a8-(?!the-first|i-)|plan-|pk-|k-|g\d-|iv-|[a-z0-9]+-step-|(today|s2|a4|a4t|a4c)-ready$)/, MINE = /notes$/;
   function two() { return get(KEY + 'met') && !get(KEY + 'solo'); }
   function set1(w, id, v) { if (v) B[w].v[id] = v; else delete B[w].v[id]; }
   function keep(id, v) {
     var o = who === 'A' ? 'B' : 'A', both = two() && OURS.test(id) && !MINE.test(id); pull(); set1(who, id, v); if (/^exit-/.test(id)) (B[who].auto = B[who].auto || {})[id] = '~';   // ~ = the person changed or emptied it: leave it alone
-    if (both) { set1(o, id, v); exits(o); put(KEY + o, JSON.stringify(B[o])); } exits(who); if (/^cover-/.test(id)) names(); save(); if (both) $('saved').textContent = '✓ Saved in both books';
+    if (both) { set1(o, id, v); exits(o); put(KEY + o, JSON.stringify(B[o])); } exits(who); if (/^cover-/.test(id)) names(); save(); tell(who); if (both) { tell(o); $('saved').textContent = '✓ Saved in both books'; }
   }
   // the exit ticket starts with what the book knows already: the grades, the day of the assessment and the first lesson. The person can change it
   function exits(w) {
@@ -74,12 +74,35 @@
   function place(t) {
     var X = $('taps'), r = t.getBoundingClientRect(), top = 58 + r.bottom * Z + 8; X.style.left = Math.max(8, Math.min(innerWidth - X.offsetWidth - 8, r.left * Z - 20)) + 'px'; X.style.top = (top + X.offsetHeight > innerHeight ? 58 + r.top * Z - X.offsetHeight - 8 : top) + 'px';
   }
+  // ---------- the live part (live-link.js): what each book sends when the person typed the live code. No names: the team, the ticks, the answers
+  var L = window.AwsajPdLive, room = get(KEY + 'room') || '', tm = {}, waits = {};
+  function lid(w) { var i = get(KEY + 'id' + w); if (!i) { i = [].map.call(crypto.getRandomValues(new Uint8Array(16)), function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); put(KEY + 'id' + w, i); } return i; }
+  function lamp(ok) { $('lv').hidden = !room; $('lv').className = ok ? 'on' : ''; $('lv').title = ok ? 'Live code ' + room + '. Your answers go to the group without your name.' : 'Not connected now. Your book still works, and sends when it can.'; }
+  function clean(t) { ['A', 'B'].forEach(function (w) { (B[w].v['cover-my-name'] || '').split(/\s+/).forEach(function (n) { if (n.length > 2) t = t.replace(new RegExp('(^|[^\\p{L}])' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\p{L}])', 'giu'), '$1\u2026'); }); }); return t; }
+  function tell(w, wait) {
+    if (!room || !L.here || !get(KEY + 'met')) return; if (w === 'B' && get(KEY + 'solo')) return; clearTimeout(tm[w]);
+    tm[w] = setTimeout(function () {
+      var V = B[w].v, v = {}; for (var k in V) if (F[k] && !L.secret(k)) v[k] = F[k].t === 'text' ? clean(String(V[k])) : V[k];
+      L.put(room, { id: lid(w), team: get(KEY + 'team') || '', v: v }).then(function () { waits[w] = 0; lamp(true); }, function (e) { lamp(false); waits[w] = Math.min(60000, (waits[w] || 4000) * 2); if (e !== 404) tell(w, waits[w]); });
+    }, wait || 1200);
+  }
+  function leave() { ['A', 'B'].forEach(function (w) { clearTimeout(tm[w]); if (room) L.put(room, { id: lid(w), off: 1 }).catch(function () { }); }); room = ''; put(KEY + 'room', ''); lamp(false); }
+  $('lv').onclick = function () { start(); $('inC').focus(); };
+  // ---------- on the site: the next step of the page they are on, to tick without going back to the book
+  function steps() { return Object.keys(F).filter(function (k) { return F[k].t === 'tick' && F[k].sec === cur - 1 && /^[a-z0-9]+-(step-|ready$)|^a4b-(guide|show-me|class-echo|the-on-a-problem)-$/.test(k); }); }
+  function words(e) { var x = e.closest('li,.done,tr') || e.parentNode, c = x.cloneNode(true); if (x.tagName === 'TR') { var d = x.children; return d[1].textContent.trim() + ': ' + d[2].textContent.trim(); } [].forEach.call(c.querySelectorAll('.m,textarea,i'), function (y) { y.remove(); }); return c.textContent.replace(/\s+/g, ' ').replace(/ (Example a|A)nswers: page.*$/, '').trim(); }
+  function step() {
+    var a = steps(), n = a.filter(function (k) { return !B[who].v[k]; })[0], s = $('stp'), t = n ? (L.no[pages[cur - 1].id] || '') + ' · ' + (/-ready$/.test(n) ? '' : 'Step ' + (a.indexOf(n) + 1) + ': ') + words(F[n].el) : 'All ticked. Back to my book'; s.hidden = $('nav').hidden === false || !a.length; s.className = n ? '' : 'ok all'; s.dataset.k = n || ''; s.title = n ? 'Done? Tap the box' : '';
+    s.querySelector('span').textContent = t; s.setAttribute('aria-label', n ? 'Done? Tick ' + t : t);
+  }
+  // a long step shows 2 lines: a tap on the words opens it, a tap on the box ticks it
+  $('stp').onclick = function (e) { var k = this.dataset.k, s = this, w = s.querySelector('span'); if (!k) return view('Book'); if (s.className === 'ok') return; if (e.target === w && !s.className && w.scrollHeight > w.clientHeight + 2) { s.className = 'open'; return; } F[k].set(1); keep(k, 1); s.className = 'ok'; setTimeout(step, 700); };
   // ---------- where we are
   function size() { if (!doc) return; var z = Math.max(.9, Math.min(1.5, (innerWidth - 60) / 800)); doc.documentElement.style.zoom = z; Z = 1; }
   function go(n) { cur = Math.max(1, Math.min(pages.length, n)); pages[cur - 1].scrollIntoView(); mk(); }
   function mk() { $('no').textContent = cur + ' / ' + pages.length; put(KEY + 'pg', cur); }
   function see() { var a = doc.activeElement; if (!$('taps').hidden && a && a.className.indexOf('mbf') === 0) place(a); var y = win.innerHeight * .4; pages.some(function (p, i) { if (p.getBoundingClientRect().bottom > y) { if (cur !== i + 1) { cur = i + 1; mk(); } return true; } }); }
-  function view(v) { ['Book', 'Pair', 'Site'].forEach(function (k) { $('f' + k).hidden = k !== v; $('v' + k).setAttribute('aria-pressed', k === v); }); $('nav').hidden = v !== 'Book'; document.body.className = 'v' + v; $('taps').hidden = true; if (v === 'Pair' && !$('fPair').src) $('fPair').src = './'; if (v === 'Site' && !$('fSite').src) $('fSite').src = '../../index.html'; }
+  function view(v) { ['Book', 'Pair', 'Site'].forEach(function (k) { $('f' + k).hidden = k !== v; $('v' + k).setAttribute('aria-pressed', k === v); }); $('nav').hidden = v !== 'Book'; step(); document.body.className = 'v' + v; $('taps').hidden = true; if (v === 'Pair' && !$('fPair').src) $('fPair').src = './'; if (v === 'Site' && !$('fSite').src) $('fSite').src = '../../index.html'; }
   function site(u) { $('fSite').src = u; view('Site'); }
   // a link that would open a new tab opens in the Site view (PDFs still open in a tab)
   ['fPair', 'fSite'].forEach(function (f) { $(f).addEventListener('load', function () { var d; try { d = $(f).contentDocument; } catch (e) { return; } if (!d) return; d.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (!a || !a.target || /\.pdf($|\?)/.test(a.href) || a.origin !== location.origin) return; e.preventDefault(); e.stopPropagation(); if (/\/pd\/book\/$/.test(a.href)) view('Book'); else site(a.href); }, true); }); });
@@ -87,25 +110,31 @@
   $('wA').onclick = function () { who = 'A'; show(); }; $('wB').onclick = function () { if (get(KEY + 'solo')) return start(); who = 'B'; show(); }; $('bk').onclick = function () { go(cur - 1); }; $('nx').onclick = function () { go(cur + 1); }; addEventListener('resize', function () { size(); if (doc) go(cur); });
 
   // ---------- the first card (whose books) and Clear
-  function start() { team = get(KEY + 'team') || ''; mark1(); ['A', 'B'].forEach(function (w) { $('in' + w).value = B[w].v['cover-my-name'] || ''; }); $('hello').hidden = false; $(B.A.v['cover-my-name'] ? 'inB' : 'inA').focus(); }
+  function start() { team = get(KEY + 'team') || ''; mark1(); ['A', 'B'].forEach(function (w) { $('in' + w).value = B[w].v['cover-my-name'] || ''; }); $('hello').hidden = false; $('inC').value = (/[?&]live=(\d{6})/.exec(location.search) || [])[1] || room; $('lC').hidden = $('lSee').hidden = !L.here; $('lNo').hidden = true; $(B.A.v['cover-my-name'] ? 'inB' : 'inA').focus(); }
   // the team: on both covers, and the pair page opens on that grade
   var team = '', NM = { PK4: 'PK4', K: 'Kindergarten' }; function mark1() { [].forEach.call(document.querySelectorAll('[data-team]'), function (b) { b.setAttribute('aria-pressed', b.dataset.team === team); }); }
   [].forEach.call(document.querySelectorAll('[data-team]'), function (b) { b.onclick = function () { team = b.dataset.team; mark1(); }; });
   function teamOn() { if (!team) return; put(KEY + 'team', team); ['A', 'B'].forEach(function (w) { B[w].v['cover-my-grade-team'] = NM[team] || 'Grade ' + team; }); var p = {}; try { p = JSON.parse(get('awsaj_pd_pair')) || {}; } catch (e) { } p.g = team; put('awsaj_pd_pair', JSON.stringify(p)); if ($('fPair').getAttribute('src')) $('fPair').src = './'; }
   $('hello').onsubmit = function (e) {
-    e.preventDefault(); pull(); teamOn(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
+    e.preventDefault(); var c = $('inC').value.replace(/\D/g, ''); if (c && !team) return no('Tap your team first.');
+    if (c && c !== room && L.here) { L.check(c).then(function (ok) { if (ok) { if (room) leave(); room = c; put(KEY + 'room', c); done(); } else no('This code is not live. Look at the board again, or leave it empty.'); }, function () { no('The live part does not answer. Leave the code empty: your book works without it.'); }); return; }
+    if (!c && room) leave(); done();
+  };
+  function no(t) { $('lNo').textContent = t; $('lNo').hidden = false; }
+  function done() {
+    pull(); teamOn(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
     ['A', 'B'].forEach(function (w) { var o = w === 'A' ? 'B' : 'A'; if (n[w]) B[w].v['cover-my-name'] = n[w]; if (n[o]) B[w].v['cover-my-partner'] = n[o]; put(KEY + w, JSON.stringify(B[w])); });
     if (n.B && get(KEY + 'solo')) for (var k in B.A.v) if (OURS.test(k) && !MINE.test(k) && !B.B.v[k]) B.B.v[k] = B.A.v[k];   // a partner who comes later gets the shared pages
-    ['A', 'B'].forEach(function (w) { exits(w); put(KEY + w, JSON.stringify(B[w])); }); put(KEY + 'met', 1); put(KEY + 'solo', n.B ? '' : 1); if (!n.B) who = 'A'; $('hello').hidden = true; show(); save();
-  };
+    ['A', 'B'].forEach(function (w) { exits(w); put(KEY + w, JSON.stringify(B[w])); }); put(KEY + 'met', 1); put(KEY + 'solo', n.B ? '' : 1); if (!n.B) who = 'A'; $('hello').hidden = true; show(); save(); lamp(false); tell('A', 50); tell('B', 50);
+  }
   $('clr').onclick = function () { $('sureN').textContent = $('n' + who).textContent; $('yes2').hidden = $('sureP').hidden = !two(); $('sure').hidden = false; $('no1').focus(); }; $('no1').onclick = function () { $('sure').hidden = true; };
   $('yes1').onclick = function () {   // the pages about the pair come back from the partner's book, or the next answer there would replace the partner's
-    pull(); var o = B[who === 'A' ? 'B' : 'A'].v; var c = B[who].v; B[who] = { v: {} }; ['name', 'partner', 'grade-team'].forEach(function (k) { if (c['cover-my-' + k]) B[who].v['cover-my-' + k] = c['cover-my-' + k]; }); if (two()) { for (var k in o) if (OURS.test(k) && !MINE.test(k)) B[who].v[k] = o[k]; exits(who); } $('sure').hidden = true; show(); save(); $('saved').textContent = 'This book is empty now.';
+    pull(); var o = B[who === 'A' ? 'B' : 'A'].v; var c = B[who].v; B[who] = { v: {} }; ['name', 'partner', 'grade-team'].forEach(function (k) { if (c['cover-my-' + k]) B[who].v['cover-my-' + k] = c['cover-my-' + k]; }); if (two()) { for (var k in o) if (OURS.test(k) && !MINE.test(k)) B[who].v[k] = o[k]; exits(who); } $('sure').hidden = true; show(); save(); tell(who); $('saved').textContent = 'This book is empty now.';
   };
-  $('yes2').onclick = function () { ['met', 'solo', 'team', 'pg', 'who'].forEach(function (k) { try { localStorage.removeItem(KEY + k); } catch (e) { } }); B = { A: { v: {} }, B: { v: {} } }; ['A', 'B'].forEach(function (w) { put(KEY + w, '{"v":{}}'); }); who = 'A'; got = {}; $('sure').hidden = true; show(); go(1); start(); };
+  $('yes2').onclick = function () { if (room) leave(); ['idA', 'idB', 'met', 'solo', 'team', 'pg', 'who'].forEach(function (k) { try { localStorage.removeItem(KEY + k); } catch (e) { } }); B = { A: { v: {} }, B: { v: {} } }; ['A', 'B'].forEach(function (w) { put(KEY + w, '{"v":{}}'); }); who = 'A'; got = {}; $('sure').hidden = true; show(); go(1); start(); };
   // the same book in another tab: show here what was saved there (not in the place where this person types)
   addEventListener('storage', function (e) {
-    if (!e.key || e.key.indexOf(KEY) || !doc) return; if (/(pg|who)$/.test(e.key)) return; pull(); var a = doc.hasFocus() && doc.activeElement; for (var k in F) if (F[k].el !== a) F[k].set(B[who].v[k]); names(); if (get(KEY + 'met')) $('hello').hidden = true; else if (e.key === KEY + 'met') { who = 'A'; show(); start(); }
+    if (!e.key || e.key.indexOf(KEY) || !doc) return; if (/(pg|who)$/.test(e.key)) return; pull(); room = get(KEY + 'room') || ''; lamp($('lv').className === 'on'); var a = doc.hasFocus() && doc.activeElement; for (var k in F) if (F[k].el !== a) F[k].set(B[who].v[k]); names(); if (get(KEY + 'met')) $('hello').hidden = true; else if (e.key === KEY + 'met') { who = 'A'; show(); start(); }
   });
 
   // ---------- the PDF: the answers of the open book, written on the book's own PDF
