@@ -417,6 +417,7 @@
   <div class="fbtags" id="fbTags" role="group" aria-label="What kind?"></div>
   <label>Your note<textarea id="fbText" placeholder="What should change? Be as specific as you can."></textarea></label>
   <label id="fbNameRow">Teacher name (optional)<input id="fbName" placeholder="So we can ask you about it"></label>
+  <p class="fbnm">Do not write student names.</p>
   <div class="fbwait" id="fbWait"></div>
   <div class="row"><button id="fbCancel">Cancel</button><button class="go" id="fbSend">Send</button></div><div class="msg" id="fbMsg"></div>
 </div></div>

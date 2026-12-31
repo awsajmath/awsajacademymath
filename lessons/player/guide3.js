@@ -143,7 +143,7 @@
     const w = c.cloneNode(true); w.querySelectorAll('svg, canvas, img, figure, .vis, .pic, .pvis, .ymini, .ylist .a, li > .a').forEach(x => x.remove());
     w.querySelectorAll('.jbox, .kd.ans, .box').forEach(x => { x.textContent = ' □ '; });
     w.querySelectorAll('div, p, li, br').forEach(x => x.after(' '));
-    const wt = txt(w).replace(/[−–]/g, '-'), EX = '\\d[\\d,.]*\\s*(?:[+\\-×÷x*]\\s*\\d[\\d,.]*\\s*)+';
+    const wt = txt(w).replace(/[−–]/g, '-'), NB = '\\d[\\d,.]*(?:\\/\\d+|\\s+\\d+\\/\\d+)?', EX = '(?<![\\d/])' + NB + '\\s*(?:[+\\-×÷x*]\\s*' + NB + '\\s*)+';      // 3 2/5 - 1 is one sum, never "5 - 1"
     out.exprs = (wt.match(new RegExp(EX + '(?==)', 'g')) || wt.match(new RegExp(EX + '(?=[.?:](?:\\s|$))', 'g')) || []).map(e => e.trim().replace(/\s*([+\-×÷x*])\s*/g, ' $1 '));
     out.expr = out.exprs[0] || '';
     // the answer: the box's .aval, the slide's .answer ("Answer: a · b"), the answers slide that follows
