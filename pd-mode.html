@@ -20,6 +20,8 @@
   #pdbar { padding-right: 116px; } #pdbar [hidden] { display: none !important; }
   body > #sfbBtn, body > #awHelpBtn { position: fixed !important; top: 4px !important; bottom: auto !important; left: auto !important; width: 44px !important; height: 44px !important; min-width: 0 !important; padding: 0 !important; justify-content: center !important; border-radius: 12px !important; font-size: 0 !important; gap: 0 !important; box-shadow: none !important; margin: 0 !important; }
   body > #sfbBtn { right: 8px !important; opacity: 1 !important; } body > #awHelpBtn { right: 60px !important; } #sfbBtn > span:not(:has(svg)), #awHelpBtn > span:not(:first-child) { display: none; }
+  /* on the site, its own Help and Feedback show (those of the page on the board) */
+  body.vsite > #sfbBtn, body.vsite > #awHelpBtn { display: none !important; } body.vsite #pdbar { padding-right: 10px; }
   .seg svg, .x svg { width: 20px; height: 20px; }
   #pdbar .x2 { margin-left: 0 !important; }
   #pdbar .xi { min-width: 44px; padding: 0 12px; justify-content: center; }
@@ -103,8 +105,10 @@
     fSite.hidden = v !== 'site'; fDeck.hidden = v !== 'deck'; fTest.hidden = v !== 'test'; fBook.hidden = v !== 'book';
     bSite.setAttribute('aria-pressed', v === 'site'); bDeck.setAttribute('aria-pressed', v === 'deck'); bTest.setAttribute('aria-pressed', v === 'test'); bBook.setAttribute('aria-pressed', v === 'book');
     try { (v === 'site' ? fSite : v === 'test' ? fTest : v === 'book' ? fBook : fDeck).focus(); } catch (e) { }
-    look();
+    document.body.className = 'v' + v; look();
   }
+  // a page of the site in the frame looks for an outer page with these names, and then hides its own Help and Feedback
+  var hf = setInterval(function () { if (!document.getElementById('sfbBtn') || !document.getElementById('awHelpBtn')) return; clearInterval(hf); setTimeout(function () { delete window.AwsajHelp; delete window.AwsajSiteFb; }, 300); }, 200);
   function fullscreen() {
     try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () { }); } catch (e) { }
   }

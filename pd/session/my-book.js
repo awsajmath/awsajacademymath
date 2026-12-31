@@ -1,7 +1,7 @@
 /* My PD book: see my-book.html. */
 (function () {
   'use strict';
-  var $ = function (i) { return document.getElementById(i); }, KEY = 'awsaj_pd_mybook_', who = 'A', B = {}, F = {}, order = [], pages = [], cur = 1, doc, win, Z = 1, TAPS = [], MANY = [];
+  var $ = function (i) { return document.getElementById(i); }, KEY = 'awsaj_pd_mybook_', who = 'A', B = {}, F = {}, order = [], pages = [], cur = 1, got = {}, doc, win, Z = 1, TAPS = [], MANY = [];
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, put = function (k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } };
   function load(w) { try { return JSON.parse(get(KEY + w)) || {}; } catch (e) { return {}; } }
   function save() {
@@ -31,10 +31,10 @@
     pages = [].slice.call(doc.querySelectorAll('section.page')); if (!doc.querySelector('[data-w]')) pages.forEach(mark);
     pages.forEach(function (sec, pi) {
       [].forEach.call(sec.querySelectorAll('[data-w]'), function (e) {
-        var id = e.dataset.w, L = +e.dataset.lines || 1, num = e.dataset.kind === 'number', t = doc.createElement('textarea'), lab = e.previousElementSibling; t.className = 'mbf'; t.rows = 1; t.spellcheck = false; t.maxLength = num ? 1 : e.dataset.kind === 'answer' ? 6 : 400; t.setAttribute('aria-label', lab ? lab.textContent.trim() : 'Your answer'); if (num) t.inputMode = 'numeric';
-        if (getComputedStyle(e).position === 'static') e.style.position = 'relative'; e.appendChild(t); var cell = e.tagName === 'TD'; var own = e.textContent.trim(); if (own) { t.setAttribute('aria-label', own); t.style.top = '22px'; t.style.height = 'calc(100% - 22px)'; cell = true; } if (L > 1) { t.style.lineHeight = (e.offsetHeight / L) + 'px'; t._max = 14; } else if (!cell) t.style.lineHeight = (t.offsetHeight) + 'px'; else { t.style.lineHeight = 1.25; t.style.paddingTop = '4px'; }
+        var id = e.dataset.w, L = +e.dataset.lines || 1, num = e.dataset.kind === 'number', t = doc.createElement('textarea'), words = AwsajBookWords(e, sec); t.className = 'mbf'; t.rows = 1; t.spellcheck = false; t.maxLength = num ? 1 : e.dataset.kind === 'answer' ? 6 : 400; t.setAttribute('aria-label', words); if (num) t.inputMode = 'numeric';
+        if (getComputedStyle(e).position === 'static') e.style.position = 'relative'; e.appendChild(t); var cell = e.tagName === 'TD'; var own = e.textContent.trim(); if (own) { t.style.top = '22px'; t.style.height = 'calc(100% - 22px)'; cell = true; } if (L > 1) { t.style.lineHeight = (e.offsetHeight / L) + 'px'; t._max = 14; } else if (!cell) t.style.lineHeight = (t.offsetHeight) + 'px'; else { t.style.lineHeight = 1.25; t.style.paddingTop = '4px'; }
         t.addEventListener('input', function () { if (num) t.value = t.value.replace(/[^1-6]/g, ''); else if (L === 1 && !cell) t.value = t.value.replace(/\n/g, ' '); keep(id, t.value); fit(t); t.classList.toggle('has', !!t.value); });
-        t.addEventListener('focus', function () { taps(id, t); }); t.addEventListener('blur', function () { setTimeout(function () { if (doc.activeElement === doc.body) $('taps').hidden = true; }, 180); });
+        t.addEventListener('focus', function () { taps(id, t); }); t.addEventListener('click', function () { if ($('taps').hidden) taps(id, t); }); t.addEventListener('blur', function () { setTimeout(function () { if (doc.activeElement === doc.body) $('taps').hidden = true; }, 180); });
         F[id] = { t: num ? 'num' : 'text', el: t, box: e, sec: pi, lines: L, cell: cell, set: function (v) { t.value = v || ''; t.classList.toggle('has', !!v); fit(t); } };
       });
       [].forEach.call(sec.querySelectorAll('[data-pick]'), function (e) {
@@ -47,7 +47,20 @@
     win.addEventListener('scroll', see, { passive: true }); size(); show(); go(+get(KEY + 'pg') || 1); if (!get(KEY + 'met')) start();
   }
   function btn(e, f) { e.tabIndex = 0; e.setAttribute('role', 'button'); e.addEventListener('click', f); e.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(); } }); }
-  function keep(id, v) { if (v) B[who].v[id] = v; else delete B[who].v[id]; if (/^cover-/.test(id)) names(); save(); }
+  // a page about the pair (practice groups, the first assessment and lesson, the plan) is saved in both books, so nobody types it twice
+  var OURS = /^(a2-(partner|step|ready)|a3-|a4b-|a5-|a6-(?!answer)|a7-|a8-|plan-|pk-|k-|g\d-|iv-)/, MINE = /notes$/;
+  function two() { return get(KEY + 'met') && !get(KEY + 'solo'); }
+  function set1(w, id, v) { if (v) B[w].v[id] = v; else delete B[w].v[id]; }
+  function keep(id, v) {
+    var o = who === 'A' ? 'B' : 'A', both = two() && OURS.test(id) && !MINE.test(id); set1(who, id, v); if (/^exit-/.test(id) && B[who].auto) delete B[who].auto[id];
+    if (both) { set1(o, id, v); exits(o); put(KEY + o, JSON.stringify(B[o])); } exits(who); if (/^cover-/.test(id)) names(); save(); if (both) $('saved').textContent = '✓ Saved in both books';
+  }
+  // the exit ticket starts with what the book knows already: the grades, the day of the assessment and the first lesson. The person can change it
+  function exits(w) {
+    var V = B[w].v, A = B[w].auto = B[w].auto || {}, S = { 'exit-grades-i-teach': V['cover-grades-i-teach'] };
+    ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5', 'iv'].forEach(function (g) { S['exit-day'] = S['exit-day'] || V[g + '-day']; S['exit-my-first-lesson'] = S['exit-my-first-lesson'] || V[g + '-our-first-lesson']; ['standard', 'priority', 'essential'].forEach(function (p) { var k = g + '-' + p + '-ours'; if (V[k] && F[k] && !S['exit-my-first-lesson']) S['exit-my-first-lesson'] = F[k].el.closest('tr').children[1].textContent.trim(); }); });
+    for (var k in S) if (!V[k] || A[k] && A[k] === V[k]) { if (S[k]) { V[k] = A[k] = S[k]; } else if (A[k]) { delete V[k]; delete A[k]; } if (w === who && F[k]) F[k].set(V[k]); }
+  }
   function names() { $('wB').firstChild.textContent = get(KEY + 'solo') ? '+' : 'B'; ['A', 'B'].forEach(function (w) { var n = B[w].v[nameId()]; $('n' + w).textContent = n ? n.trim().slice(0, 24) : w === 'B' && get(KEY + 'solo') ? 'Add a partner' : 'Partner ' + w; }); }
   function nameId() { return 'cover-my-name'; }
   function show() { for (var k in F) F[k].set(B[who].v[k]); $('wA').setAttribute('aria-pressed', who === 'A'); $('wB').setAttribute('aria-pressed', who === 'B'); names(); put(KEY + 'who', who); }
@@ -64,7 +77,7 @@
   function go(n) { cur = Math.max(1, Math.min(pages.length, n)); pages[cur - 1].scrollIntoView(); mk(); }
   function mk() { $('no').textContent = cur + ' / ' + pages.length; put(KEY + 'pg', cur); }
   function see() { var a = doc.activeElement; if (!$('taps').hidden && a && a.className.indexOf('mbf') === 0) place(a); var y = win.innerHeight * .4; pages.some(function (p, i) { if (p.getBoundingClientRect().bottom > y) { if (cur !== i + 1) { cur = i + 1; mk(); } return true; } }); }
-  function view(v) { ['Book', 'Pair', 'Site'].forEach(function (k) { $('f' + k).hidden = k !== v; $('v' + k).setAttribute('aria-pressed', k === v); }); $('nav').hidden = v !== 'Book'; $('taps').hidden = true; if (v === 'Pair' && !$('fPair').src) $('fPair').src = './'; if (v === 'Site' && !$('fSite').src) $('fSite').src = '../../index.html'; }
+  function view(v) { ['Book', 'Pair', 'Site'].forEach(function (k) { $('f' + k).hidden = k !== v; $('v' + k).setAttribute('aria-pressed', k === v); }); $('nav').hidden = v !== 'Book'; document.body.className = 'v' + v; $('taps').hidden = true; if (v === 'Pair' && !$('fPair').src) $('fPair').src = './'; if (v === 'Site' && !$('fSite').src) $('fSite').src = '../../index.html'; }
   function site(u) { $('fSite').src = u; view('Site'); }
   // a link that would open a new tab opens in the Site view (PDFs still open in a tab)
   ['fPair', 'fSite'].forEach(function (f) { $(f).addEventListener('load', function () { var d; try { d = $(f).contentDocument; } catch (e) { return; } if (!d) return; d.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (!a || !a.target || /\.pdf($|\?)/.test(a.href) || a.origin !== location.origin) return; e.preventDefault(); e.stopPropagation(); if (/\/pd\/book\/$/.test(a.href)) view('Book'); else site(a.href); }, true); }); });
@@ -72,11 +85,16 @@
   $('wA').onclick = function () { who = 'A'; show(); }; $('wB').onclick = function () { if (get(KEY + 'solo')) return start(); who = 'B'; show(); }; $('bk').onclick = function () { go(cur - 1); }; $('nx').onclick = function () { go(cur + 1); }; addEventListener('resize', function () { size(); if (doc) go(cur); });
 
   // ---------- the first card (whose books) and Clear
-  function start() { ['A', 'B'].forEach(function (w) { $('in' + w).value = B[w].v['cover-my-name'] || ''; }); $('hello').hidden = false; $(B.A.v['cover-my-name'] ? 'inB' : 'inA').focus(); }
+  function start() { team = get(KEY + 'team') || ''; mark1(); ['A', 'B'].forEach(function (w) { $('in' + w).value = B[w].v['cover-my-name'] || ''; }); $('hello').hidden = false; $(B.A.v['cover-my-name'] ? 'inB' : 'inA').focus(); }
+  // the team: on both covers, and the pair page opens on that grade
+  var team = '', NM = { PK4: 'PK4', K: 'Kindergarten' }; function mark1() { [].forEach.call(document.querySelectorAll('[data-team]'), function (b) { b.setAttribute('aria-pressed', b.dataset.team === team); }); }
+  [].forEach.call(document.querySelectorAll('[data-team]'), function (b) { b.onclick = function () { team = b.dataset.team; mark1(); }; });
+  function teamOn() { if (!team) return; put(KEY + 'team', team); ['A', 'B'].forEach(function (w) { B[w].v['cover-my-grade-team'] = NM[team] || 'Grade ' + team; }); var p = {}; try { p = JSON.parse(get('awsaj_pd_pair')) || {}; } catch (e) { } p.g = team; put('awsaj_pd_pair', JSON.stringify(p)); if ($('fPair').getAttribute('src')) $('fPair').src = './'; }
   $('hello').onsubmit = function (e) {
-    e.preventDefault(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
+    e.preventDefault(); teamOn(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
     ['A', 'B'].forEach(function (w) { var o = w === 'A' ? 'B' : 'A'; if (n[w]) B[w].v['cover-my-name'] = n[w]; if (n[o]) B[w].v['cover-my-partner'] = n[o]; put(KEY + w, JSON.stringify(B[w])); });
-    put(KEY + 'met', 1); put(KEY + 'solo', n.B ? '' : 1); if (!n.B) who = 'A'; $('hello').hidden = true; show(); save();
+    if (n.B && get(KEY + 'solo')) for (var k in B.A.v) if (OURS.test(k) && !MINE.test(k) && !B.B.v[k]) B.B.v[k] = B.A.v[k];   // a partner who comes later gets the shared pages
+    put(KEY + 'B', JSON.stringify(B.B)); put(KEY + 'met', 1); put(KEY + 'solo', n.B ? '' : 1); if (!n.B) who = 'A'; $('hello').hidden = true; show(); save();
   };
   $('clr').onclick = function () { $('sureN').textContent = $('n' + who).textContent; $('sure').hidden = false; $('no1').focus(); }; $('no1').onclick = function () { $('sure').hidden = true; };
   $('yes1').onclick = function () { B[who] = { v: {} }; $('sure').hidden = true; show(); save(); $('saved').textContent = 'This book is empty now.'; };
@@ -111,12 +129,18 @@
     }
     return c.toDataURL('image/png');
   }
+  function after() {   // two people: the other book is still to do
+    if (!two()) return; var o = who === 'A' ? 'B' : 'A'; got[who] = 1; if (got[o]) return; $('thenT').textContent = 'Now it is the turn of ' + $('n' + o).textContent + '. Each of you has a book of your own.'; $('then2').textContent = 'Open the book of ' + $('n' + o).textContent; $('then').hidden = false; $('then2').focus();
+  }
+  $('then1').onclick = function () { $('then').hidden = true; }; $('then2').onclick = function () { $('then').hidden = true; $(who === 'A' ? 'wB' : 'wA').click(); };
   function file() { var n = (B[who].v[nameId()] || 'Partner ' + who).replace(/[\\/:*?"<>|]/g, ' ').trim(); return 'My PD book - ' + n + '.pdf'; }
   $('dl').onclick = function () {
     var b = $('dl'), s = b.querySelector('span'), o = s.textContent; b.disabled = true; s.textContent = 'Making the PDF…';
-    make().then(function (u) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([u], { type: 'application/pdf' })); a.download = file(); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000); $('saved').textContent = '✓ Downloaded'; }, function (e) { $('saved').textContent = 'The PDF did not work. Check the internet and tap again.'; }).then(function () { b.disabled = false; s.textContent = o; });
+    make().then(function (u) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([u], { type: 'application/pdf' })); a.download = file(); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000); $('saved').textContent = '✓ Downloaded'; after(); }, function (e) { $('saved').textContent = 'The PDF did not work. Check the internet and tap again.'; }).then(function () { b.disabled = false; s.textContent = o; });
   };
   fetch('my-book-taps.json').then(function (r) { return r.json(); }).then(function (j) { MANY = j.many; j.taps.forEach(function (x) { x[3] = new RegExp(x[0]); }); TAPS = j.taps; if (doc) show(); }).catch(function () { });
   var fb = $('fBook'); if (fb.contentDocument && fb.contentDocument.readyState === 'complete' && fb.contentDocument.querySelector('section.page')) setUp(); else fb.addEventListener('load', setUp, { once: true });
+  // Help and Feedback in the bar are those of the book. A page of the site, in Site or Pair page, shows its own: it looks for an outer page with these names
+  var hf = setInterval(function () { if (!$('sfbBtn') || !$('awHelpBtn')) return; clearInterval(hf); setTimeout(function () { delete window.AwsajHelp; delete window.AwsajSiteFb; }, 300); }, 200);
   window.MyBook = { make: make, fields: F, go: go, view: view };
 })();

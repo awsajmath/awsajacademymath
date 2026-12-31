@@ -86,12 +86,12 @@ slide('0', 'Leave with 3 things', 'ready to use',
       '<div class="b3 g"><u>Session 2</u><b>3</b><h2>Your first lesson</h2><p>Opened, one We Do taught, one tool and one support chosen.</p></div></div>'
       '<p class="tip"><b>How we work:</b> one partner is on the computer. The other reads the steps. <b>Both answer, each in your own book:</b> tap A or B at the top. Swap at every new number.</p>',
       notes='Say: "Students start on Monday, January 4. You leave today with your first assessment and your first lesson ready. The groups you make today are only practice." Point to the 3 things. Explain how partners work, and that each person keeps their own book.')
-slide('0', 'Open the site', 'and bookmark it', two(
-      steps(['Open a new tab. Type <b>awsajmath.cultivatingthedigital.org</b>', '<b>Bookmark it:</b> Ctrl+D. Always open the site from this bookmark.',
-             'Second tab: <b>your PD books</b>. The same address, then <b>/pd/book/</b> Write your names.', 'Tap <b>My links</b>, then your grade. Tap <b>My PD book</b> to go back.'])
-      + '<p class="tip"><b>Inside Ma3loomat?</b> The site is there too, but groups you make there may not show here.</p>',
-      shot('home', 740, alt='Home, with the yellow Set up my groups bar at the top')), secs=90, who='Pairs', team=True,
-      notes='Walk around and check three things: the address, the bookmark, and the two names on the books. The switch at the top of the book goes between the book, My links and the site, like yours. They tap most answers, and they can type. Notes stay on that computer, so pairs keep the same computer for Session 2. A computer that does not work? Give that pair two paper books. Groups are saved in one browser at one address. Inside Ma3loomat the site runs in a frame, and a frame can keep its own separate groups. If the network is slow, start with the site only.', cut='Skip My links for now.')
+slide('0', 'Open the site', 'from Ma3loomat', two(
+      steps(['Open <b>Ma3loomat</b>. Tap <b>Elementary</b>, then <b>Elementary Math</b>.', 'In the yellow bar at the top, tap <b>My PD book</b>. It opens in its own tab.',
+             'Write your names. Tap your team.', 'Tap <b>Pair page</b>: it has your own links. Tap <b>Site</b> to see Home.'])
+      + '<p class="tip"><b>On Monday:</b> the same way, then tap <b>Open the site in its own tab</b>. Your groups are saved there.</p>',
+      shot('ma3', 740, [('1', 455, 325, 246, 56), ('2', 1095, 563, 240, 78)], crop=(0, 0, 1366, 794), alt='The Ma3loomat menu, and the yellow bar with My PD book')), secs=90, who='Pairs', team=True,
+      notes=f'Walk around and check three things: the book is in its own tab, the names, and the team. The switch at the top of the book goes between the book, the pair page and the site, like yours. They tap most answers, and they can type. Notes and groups stay on that computer, in the site\'s own tab, so pairs keep the same computer and browser for Session 2. Groups made inside the Ma3loomat page may not show there. Ma3loomat does not open? Type {SITE.replace("https://", "")}/pd/book/ in a new tab. A computer that does not work? Give that pair two paper books.', cut='Skip the pair page for now.')
 # ---------------------------------------------------------------- 1 Pathways and paces
 slide('1', 'Two pathways', 'first choice',
       '<div class="paths"><div class="pw"><h2>Grade level pathway</h2><p>Your grade, unit by unit. New grade level work, with support for students who need it.</p>'
@@ -108,7 +108,7 @@ STU = [('Amal', 'Grade 4', 'On grade level. Finishes work fast.', 0, 'Grade leve
 slide('1', 'Which pathway?', 'sort 4 students', '<div class="sort">' + ''.join(
       f'<div class="stu" data-a="{a}"><b>{n}, {g}</b><p>{t}</p><div class="ch">' + ''.join(f'<button type="button" data-i="{i}">{c}</button>' for i, c in enumerate(('Grade level', 'Intervention'))) +
       f'</div><small>{why}</small></div>' for n, g, t, a, why in STU) + '</div>', secs=120, who='Pairs first, then your team', lab='1a',
-      notes='Pairs decide first, then compare with their team. Ask one team for each student, and ask "Which words made you decide?" before you tap. Only Noor is a good fit for Intervention. Spend your time on Hamad.',
+      notes='Pairs decide first, then compare with their team. Ask one team for each student, and ask "Which words made you decide?" before you tap. Only Noor is a good fit for Intervention. Spend your time on Hamad. In the book, people write why only for Noor and Hamad.',
       cut='Do Noor and Hamad only. They show the difference.')
 slide('1', '3 paces', 'one grade', two(
       '<div class="pcs"><p><b>Standard</b>every lesson</p><p><b>Priority</b>the priority lessons, more practice days</p><p><b>Essential</b>only the lessons every student must have</p></div>'
@@ -127,7 +127,7 @@ slide('1', 'Now your own class', '3 of your students',
       '<div class="three own"><div class="b3 y"><b>1</b><h2>A student who is doing well</h2></div><div class="b3 k"><b>2</b><h2>A student who keeps up with help</h2></div><div class="b3 g"><b>3</b><h2>The student you worry about most</h2></div></div>'
       + '<div class="split"><div class="col">' + steps(['For each one, write in your book: what you see in class, the <b>pathway</b>, the <b>pace</b>.', 'Tell your partner. Your partner asks: <b>“What did you see that shows that?”</b>', 'Same answers? <b>Same group.</b> How many groups would you need: 1, 2 or 3?'])
       + '</div><p class="tip own2"><b>No names and no initials.</b> Write Student 1, 2 and 3. You will use Student 2 or 3 again in Session 2.</p></div>', secs=180, who='On your own, then your partner', team=True, lab='1c',
-      notes='One minute of quiet writing first. Then partners talk. Listen for evidence ("needs two examples before starting") and not labels ("is low"). This page of the book is the plan for the practice groups they make next.', cut='Do Student 2 and Student 3 only.')
+      notes='One minute of quiet thinking first, without the screen. Then Partner A answers, then Partner B. Then partners talk. Listen for evidence ("needs two examples before starting") and not labels ("is low"). This page of the book is the plan for the practice groups they make next.', cut='Do Student 2 and Student 3 only.')
 # ---------------------------------------------------------------- 2 Groups
 ORDER = [('See where we are in the year', 'the domain and the strand'), ('Give the strand assessment', 'Form A, to every student'), ('Mark it', 'find each student’s starting grade'),
          ('Make 1 to 3 groups', 'a name, a pathway and a pace'), ('Teach the first lesson', 'to the groups'), ('Give the domain assessment', 'at the end of the domain')]
@@ -236,7 +236,7 @@ slide('4', 'Watch one', 'then teach one', two(
 slide('4', 'Teach one We Do', 'your partner is the class', two(
       steps(['<b>Plan.</b> Partner A: We Do 2. Partner B: We Do 3. Read the Guide. Choose <b>one tool or one support</b>.', '<b>Teach.</b> Say it. Ask it. <b>Wait.</b> Class echo. Show answer last.', 'Your partner is a student and makes <b>the common mistake</b> in the Guide.', '<b>Feedback.</b> Then swap.']).replace('class="steps"', 'class="steps big"'),
       shot('wedo', 440, crop=(937, 172, 427, 440), alt='The Guide: SAY, ASK, LOOK FOR, CLASS ECHO and COMMON MISTAKE') + '<div class="side nar"><div class="talk"><span>Tell your partner</span><b>“I liked how you ____.”</b><b>“Next time, try ____.”</b></div><p class="tip w"><b>Time left?</b> Teach it again, with the “next time” idea.</p></div>'), secs=120, who='Pairs', team=True, lab='4d',
-      notes='The most important activity of the day: 8 minutes in all. Tap the timer three times: once to plan, once for Partner A, once for Partner B. After each turn give one minute for feedback. Listen for the wait after the question. Both partners must teach.', cut='Keep it whole. Shorten activity 5 instead.')
+      notes='The most important activity of the day: 8 minutes in all. Read the Guide first, without the book. Then A writes, then B. Tap the timer three times: once to plan, once for Partner A, once for Partner B. After each turn give one minute for feedback. Listen for the wait after the question. Both partners must teach.', cut='Keep it whole. Shorten activity 5 instead.')
 # ---------------------------------------------------------------- 5 Options
 OPT = [('Three students finish early and need a stretch.', ('Extra Practice', 'Advanced Practice'), 1, 'Advanced Practice: harder work, on their own.'),
        ('Six students need more of the same.', ('Extra Practice', 'Advanced Practice'), 0, 'Extra Practice: more problems of the same kind.')]
@@ -274,8 +274,8 @@ slide('8', 'Find your lesson', 'in Google Drive', two(
       '<div class="side wide"><div class="fold"><b class="ex">For example</b>' + ''.join(f'<p style="margin-left:{34 * d}px"><i></i>{n}</p>' for n, d in PATH) + '</div>'
       '<p class="tip w"><b>Intervention?</b> Folder 03. <b>Assessments?</b> Folder 04.</p></div>'), secs=150, who='Pairs',
       notes='Show it once on the board with one grade, then pairs find their own first lesson. The shared drive is called Awsaj Elementary Curriclum Hub: the name is spelled that way. The Drive holds the same lessons and assessments as the site, so teachers can use it when the site is not open. The folder 00 Start here has an index of all the lessons and papers. On January 3, this week means Monday 4 to Thursday 7 January. PK4 starts on Sunday 10 January, so PK4 looks one week later. The day of each first lesson is on the grade page of the book. A pair that cannot open the shared drive watches the board and writes that on its exit ticket.', cut='Show it on the board only. The steps are in the book.')
-slide('8', 'Ready check', 'are we ready? Thank you!', '<div class="board" data-acts="0,1,2,3,4,5,6,7"></div><div class="exit"><b>Exit ticket: page 36 of your book.</b><span>1. Fill it in.</span><span>2. Tap <b>Download my book</b>.</span><span>3. Send it to your presenter.</span></div>', secs=120, who='Teams',
-      notes='The board shows what each team ticked. Teams with a gap finish it now or name who will help them. Each person fills in their own exit ticket (page 36), then taps Download my book and sends you the PDF. Partner B does it too: tap B first. Say which address to send it to. Read them the same day, answer the questions before the first lesson, and give access to anyone who could not open the Drive. Thank everyone and close here.')
+slide('8', 'Ready check', 'are we ready? Thank you!', '<div class="board" data-acts="0,1,2,3,4,5,6,7"></div><div class="exit"><b>Exit ticket: page 36 of your book.</b><span>1. Fill it in. Some of it is there already.</span><span>2. Tap <b>Download my book</b>.</span><span>3. Then your partner does it too.</span></div>', secs=120, who='Teams',
+      notes='The board shows what each team ticked. Teams with a gap finish it now or name who will help them. Each person fills in their own exit ticket (page 36), then taps Download my book. Partner B does it too: the book asks for it. To read the tickets, ask people to send you the PDF. Read them the same day, answer the questions before the first lesson, and give access to anyone who could not open the Drive. Thank everyone and close here.')
 
 # ---------------------------------------------------------------- page
 def render():
@@ -333,7 +333,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #D6CD
 <ul><li><b>Backup:</b> save the PDF copy of the slides (PD page) and the PDF of the PD book on your computer, and print about 5 books. The slides and the book work without each other.</li><li><b>Before:</b> about 5 paper PD books as spares, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d).</li>
 <li><b>Groups:</b> the groups made in the PD are practice. Every pair deletes them at the end of Session 2. Real groups come after the strand assessment, again for each new domain or strand.</li>
 <li><b>Partners:</b> one is on the computer, one reads the steps, both answer in their own book on the screen (A or B at the top). They swap at every new number.</li>
-<li><b>Links:</b> the site is {SITE.replace("https://", "")}. The PD books are {SITE.replace("https://", "")}/pd/book/ and My links there is the pair page.</li>
+<li><b>Links:</b> the site is {SITE.replace("https://", "")}. The PD books are {SITE.replace("https://", "")}/pd/book/ and the button Pair page is there. People reach them from Ma3loomat: Elementary, Elementary Math, then My PD book in the yellow bar.</li>
 <li><b>Keys:</b> arrows move, T starts the timer, N shows these notes on the slide.</li></ul>
 <h2>Session 1</h2>{table(1)}<h2 class="nx">Session 2</h2>{table(2)}</body></html>
 ''')
@@ -341,8 +341,8 @@ S2 = [s['cls'] == 'cover' for s in S].index(True, 1) + 1
 print(len(S), 'slides; Session 2 starts at slide', S2, '; timers', [sum(s['secs'] for s in S if R[s['sec']][1] == n) // 60 for n in (1, 2)], 'of 45 min each')
 
 # ---------------------------------------------------------------- the pair page: one grade, the real links, 9 short tasks
-TASKS = [(['Open the site in its own tab. Bookmark it: Ctrl+D.', 'Tap your grade above.'], 'index.html', 'Open the site'),
- (['1a. Grade level or Intervention? Sort Amal, Yousef, Noor and Hamad.', '1b. Open your grade page. Tap each pace. Write the 3 lesson numbers.', '1c. Your own class: 3 students, a pathway and a pace for each. No names.'], 'index.html', 'Open Home, then tap your grade'),
+TASKS = [(['Start from Ma3loomat: Elementary, Elementary Math. Work in the site’s own tab.', 'Tap your grade above.'], 'index.html', 'Open the site'),
+ (['1a. Grade level or Intervention? Sort Amal, Yousef, Noor and Hamad. Say why for Noor and Hamad.', '1b. Open your grade page. Tap each pace. Write the 3 lesson numbers.', '1c. Your own class: 3 students, a pathway and a pace for each. No names.'], 'index.html', 'Open Home, then tap your grade'),
  (['2a. The order: see where we are in the year, give the strand assessment, mark it, make groups, teach, give the domain assessment. Then again for each new domain or strand.', 'Practice. Home: tap Start. Make 1 to 3 groups, each with a name. Tap Save and start teaching.', 'Real groups on this computer already? Keep them. Practice on your partner’s computer, or only watch.', 'My Teaching: find your groups and the next assessment. Tap My groups. Change one pace. Tap Save.'], 'index.html', 'Open Home'),
  (['3b. Where do they start? Read the 3 results in your book. Then use the guidelines: which pathway for each student?', '3c. Open the paper. Find the first question for your grade.', 'Open the key.', 'Write: which day, who gives it, who marks it.'], 'tests', ''),
  (['4a. Open your lesson, at the pace you chose. Go to We Do 2. Find: Guide, Show me, Class echo, the +.', '4b. Open Best tool 1. Try Show me, Play steps and Try it.', '4c. Open Support. Choose one support for Student 2 or 3.', '4c. Try No writing access with your partner.', '4d. Plan and teach: Partner A We Do 2, Partner B We Do 3.'], 'less', ''),
