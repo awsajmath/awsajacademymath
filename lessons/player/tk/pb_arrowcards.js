@@ -72,11 +72,16 @@
   }
   function cardSVG(s, G, p, dx, y, o = {}) {
     const d = D(s, p), b = cardBox(s, G, p), l = b.l + dx, r = b.r + dx, fill = s.col['c' + p] || FILL[p], ink = PB.inkOn(fill);
-    const edge = (s.win || []).includes(p) ? ';stroke:#1857b8;stroke-width:7' : (s.lit || []).includes(p) ? ';stroke:#e8820c;stroke-width:7' : '';
+    const edge = s.keep && !o.copy ? '' : (s.win || []).includes(p) ? ';stroke:#1857b8;stroke-width:7' : (s.lit || []).includes(p) ? ';stroke:#e8820c;stroke-width:7' : '';
     const path = b.tabR ? `M${l} ${y}H${r}L${r + TAB} ${y + CH / 2}L${r} ${y + CH}H${l}Z` : `M${l} ${y}H${r}V${y + CH}H${l}Z`;
     let g = `<g class="pb-card${o.sel ? ' sel' : ''}" data-card="${p}"><path class="pb-cardb" d="${path}" style="fill:${fill}${edge}"/>`;
-    const ask = (s.ask === p && !o.shown) || (s.hide || []).includes(p);
-    if (ask) g += `<text x="${(l + r) / 2}" y="${y + CH / 2 + 2}" font-size="${FS}" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="pb-qt">?</text>`;
+    const ask = (s.ask === p && !o.shown) || ((s.hide || []).includes(p) && !(s.keep && !o.copy));
+    const boxes = ask && s.keep && (p > 0 || p < -1) && o.copy;      // the digit and an empty box for each 0 (ones and tenths have none: "?")
+    if (boxes) {
+      const glyph = (x, c) => `<text x="${x + dx}" y="${y + CH / 2 + 2}" font-size="${FS}" text-anchor="middle" dominant-baseline="middle" font-weight="700" fill="${ink}">${c}</text>`, box = q => `<rect class="pb-zero" x="${G.X[q] + dx - 23}" y="${y + 18}" width="46" height="${CH - 36}" rx="8"/>`;
+      if (p > 0) { g += glyph(G.X[p], d); for (let q = p - 1; q >= 0; q--) g += box(q); G.commas.forEach((cx, i) => { if (3 * (G.commas.length - i) <= p) g += glyph(cx, ','); }); }
+      else { g += glyph(G.pt, '.'); for (let q = -1; q > p; q--) g += box(q); g += glyph(G.X[p], d); }
+    } else if (ask) g += `<text x="${(l + r) / 2}" y="${y + CH / 2 + 2}" font-size="${FS}" text-anchor="middle" dominant-baseline="middle" font-weight="700" class="pb-qt">?</text>`;
     else {
       const glyph = (x, c) => `<text x="${x + dx}" y="${y + CH / 2 + 2}" font-size="${FS}" text-anchor="middle" dominant-baseline="middle" font-weight="700" fill="${ink}">${c}</text>`;
       if (p >= 0) { for (let q = p; q >= 0; q--) g += glyph(G.X[q], q === p ? d : 0); G.commas.forEach((cx, i) => { const q = 3 * (G.commas.length - i); if (q <= p) g += glyph(cx, ','); }); }
@@ -130,8 +135,9 @@
   /* ---------------- Show me (22 Dec): the value of a digit, the parts of a number, the parts put together, what number?,
      more and less, × and ÷ by 10, rounding, words: PV.placeRead, the same words as the place value chart and the blocks.
      One card a step comes out of the stack; the card that is the answer keeps its "?" until the last step, then it is
-     outlined blue. s.hide: cards with "?"; s.lit: outlined orange; s.win: outlined blue; s.plain: no expanded form box */
-  const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.one = false; S.big = null; S.flat = false; return P; };
+     outlined blue. s.keep (the value or the place of a digit, the parts of a number, and every "Tap it"): the number stays whole in the stack, the
+     digit is outlined, and a copy of its card stands under it with a box for each 0 that is still to find. s.hide: cards with "?"; s.lit: outlined orange; s.win: outlined blue; s.plain: no expanded form box */
+  const setNum = (S, v) => { const P = parse(v); S.di = P.di; S.hi = P.hi; S.dp = P.dp; S.ask = null; S.words = false; S.out = {}; S.hide = []; S.lit = []; S.win = []; S.plain = true; S.one = false; S.keep = false; S.big = null; S.flat = false; return P; };
   function demo(ctx, P) {
     if (!ctx.start || !PV()) return null;
     const S0 = JSON.parse(ctx.start); let pl = plan(S0, P || {}); if (!pl && !S0.note && S0.target == null) { const K = PV().placeMore(P, numStr(S0)); pl = K && !PV().placeRead(P, numStr(S0)) ? cardPlan(K.kind === 'places' ? Object.assign({}, K, { kind: 'parts' }) : K) : null; } if (!pl) return null;
@@ -149,7 +155,7 @@
       if (/^Push the cards together/.test(w) && k && out(A).length > 1) L.push({ k, t: 'push', w: 4, Z: A, ps: out(A), ask: h.replace(/^Push the cards together\./, 'Push the cards together. Tap each card.').replace(/<span class="dm-a">([\d.,]+)<\/span>/, '[[$1]]') });
       else if (!k && (m = w.match(/^Show ([\d.,]+)(?=[: ])/)) && numStr(Z) === m[1] && nz(Z).length > 1 && nz(Z).length < 6 && !out(Z).length) L.push({ k, t: 'push', w: 2, Z: Object.assign(cln(Z), { flat: false, one: false, lit: [], win: [], hide: [], out: Object.fromEntries(nz(Z).map(p => [p, true])) }), ps: nz(Z), run: 1, ask: `Make <span class="dm-y">${m[1]}</span>.<br>Push the cards together. Tap each card.` });
       else if (lit.length === 1 && Z.out[lit[0]] && !/dm-a"/.test(h) && nz(Z).length > 1 && (!k || (!A.out[lit[0]] && D(A, lit[0]) === D(Z, lit[0]))) && /\bplace\b/.test(w)) { const p = lit[0], dg = D(Z, p), dup = nz(Z).filter(q => D(Z, q) === dg).length > 1;
-        const B = cln(k ? A : Z); if (!k) { B.out = {}; B.lit = []; B.hide = []; B.win = []; } L.push({ k, t: 'pick', w: 3, Z: B, p, hide: (Z.hide || []).includes(p), one: Z.one, ask: /^Find the \d/.test(w) && !dup ? `Find the <span class="dm-o">${dg}</span>. Tap it.` : `Which digit is in the ${ONE[p]}s place? Tap it.` }); }
+        const B = cln(k ? A : Z); if (!k) { B.out = {}; B.lit = []; B.hide = []; B.win = []; } B.keep = true; L.push({ k, t: 'pick', w: 3, Z: B, p, hide: (Z.hide || []).includes(p), one: Z.one, ask: /^Find the \d/.test(w) && !dup ? `Find the <span class="dm-o">${dg}</span>. Tap it.` : `Which digit is in the ${ONE[p]}s place? Tap it.` }); }
     });
     let pk = 0; L.sort((a, b) => b.w - a.w || a.k - b.k).filter(m => m.t !== 'pick' || (!d.steps.some(x => /^Find the/.test(HD.text(x.say))) ? pk++ < 1 : true)).slice(0, 2).forEach(m => { d.steps[m.k].try = cardTry(m); });
     d.steps.forEach((x, k) => { if ('try' in x) return; const h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), a = HD.wordAsk(x.say) || valueAsk(h) || HD.ask(x.say); if (a && a.includes('[[')) x.try = { ask: a, open: k ? null : S => { x.run(S); S.hide = [...new Set([...(S.hide || []), ...(S.lit || [])])].filter(p => D(S, p)); } }; });
@@ -169,8 +175,8 @@
   function cardPaint(ctx, g) {
     const HD = TK.hand; if (!HD || !HD.on(ctx)) return; const t = ctx.dplan.steps[ctx.tr.k].try, m = t && t.m; if (!m) return; const { s, G, sx, A } = g, T = [];
     if (m.t === 'push') A.cards.forEach(c => { if (D(s, c.p) && s.out[c.p]) T.push({ q: c.p, b: [c.x - 7, c.y - 7, c.w + 14, CH + 14], k: 'ring', l: 'Push this card in', f: () => { s.out[c.p] = false; } }); });
-    else places(s).forEach(p => { if (!D(s, p)) return; const at = s.tm.at === p; if (at) { const c = A.cards.find(z => z.p === p); if (c) T.push({ q: p, b: [c.x - 7, c.y - 7, c.w + 14, CH + 14], k: 'hit', l: 'Put it back', f: () => { s.tm.at = null; s.out[p] = false; s.hide = []; s.lit = []; s.one = false; } }); return; } if (s.out[p]) return;
-      T.push({ q: p, b: [sx + G.X[p] - CW / 2 + 2, STY - 6, CW - 4, CH + 12], k: 'ring', l: `The ${D(s, p)}`, f: () => { places(s).forEach(z => { s.out[z] = false; }); s.tm.at = p; s.out[p] = true; s.lit = [p]; s.hide = m.hide ? [p] : []; s.one = true; s.flat = false; } }); });
+    else places(s).forEach(p => { if (!D(s, p)) return; const at = s.tm.at === p; if (at) { const c = A.cards.find(z => z.p === p), f = () => { s.tm.at = null; s.out[p] = false; s.hide = []; s.lit = []; s.one = false; }; if (c) T.push({ q: p, b: [c.x - 7, c.y - 7, c.w + 14, CH + 14], k: 'hit', l: 'Put it back', f }); T.push({ q: p, b: [sx + G.X[p] - CW / 2 + 2, STY - 6, CW - 4, CH + 12], k: 'hit', l: 'Put it back', f }); return; } if (s.out[p]) return;
+      T.push({ q: p, b: [sx + G.X[p] - CW / 2 + 2, STY - 6, CW - 4, CH + 12], k: 'ring', quiet: s.tm.at != null, l: `The ${D(s, p)}`, f: () => { places(s).forEach(z => { s.out[z] = false; }); s.tm.at = p; s.out[p] = true; s.lit = [p]; s.hide = m.hide ? [p] : []; s.one = true; s.flat = false; } }); });
     HD.show(ctx, T);
   }
   function plan(S0, P) {
@@ -200,13 +206,15 @@
         const w = setNum(S, v); if (d.cells) Object.keys(d.cells).forEach(p => { if (d.cells[p] > 0 && d.cells[p] < 10) S.di[p] = d.cells[p]; }); const ps = places(S).filter(p => D(S, p)), lit = (d.lit || []).filter(p => p <= S.hi && p >= -S.dp), ch = ps.filter(p => w.di[p] !== (was.di[p] || 0));
         if (all === 'join') { ps.forEach(p => { S.out[p] = !last; }); S.lit = lit; S.win = last ? ps : []; }
         else if (all === 'parts' || all === 'value') { const miss = K.steps[N - 1].blue === 'all' ? ps : K.steps[N - 1].blue || []; if (all === 'parts') { const seen = K.steps.slice(0, i + 1).flatMap(x => x.lit || []); ps.forEach(p => { S.out[p] = last || seen.includes(p); }); } else [].concat(lit, miss.length > 1 && last ? miss : []).forEach(p => { S.out[p] = true; });
-          S.lit = last ? [] : lit; S.hide = last ? [] : miss.filter(p => S.out[p]); if (last) { S.win = miss; if (all === 'value') miss.forEach(p => { S.out[p] = true; }); } }
+          S.lit = last ? [] : lit; S.hide = last ? [] : miss.filter(p => S.out[p]); if (last) { S.win = miss; if (all === 'value') miss.forEach(p => { S.out[p] = true; }); }
+          if (all === 'value') { const tx = TK.hand.text(d.say.replace(/<br>/g, ' ')); S.keep = true; S.hide = S.hide.filter(p => !new RegExp(`(?<![\\d.,])${valStr(p, D(S, p)).replace(/\./g, '\\.')}(?!\\d|[.,]\\d)`).test(tx)); } }
         else if (all === 'count' || all === 'words') { const seen = last ? ps : K.steps.slice(0, i + 1).flatMap(x => x.lit || []); seen.forEach(p => { S.out[p] = !(last && all === 'words'); }); S.lit = last ? [] : lit; S.win = last && all === 'count' ? ps : []; }
         else if (all === 'many') { if (last) S.win = ps; else if (i) { lit.forEach(p => { S.out[p] = true; }); S.lit = lit; } }
         else if (all === 'round' && i === 1) S.lit = [];
         else if (last) S.win = all === 'times' || all === 'name' ? [] : (d.blue === 'all' ? ps : d.blue || []).filter(p => D(S, p));
         else if (d.hideNew) { S.lit = lit; (all === 'change' ? ch : ps).forEach(p => { S.out[p] = true; }); S.hide = all === 'change' && ch.length ? ch : ps; }
         else { lit.forEach(p => { S.out[p] = true; }); S.lit = lit; if (all === 'shift' || all === 'tens') ps.forEach(p => { S.out[p] = true; }); }
+        if (/^(where|parts|count|words)$/.test(all)) S.keep = true;
         S.one = lay1(S);
       } };
     });
@@ -219,13 +227,13 @@
       const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), st = ctx.stp; if (!Mo || !svg || !st) return null;
       const A = JSON.parse(st.base); A.out = A.out || {}; A.col = A.col || {}; for (let k = 0; k < i; k++) { const f = st.list[k].run; if (f) f(A); }
       const at = s => { const g = def.geo({ s, room: ctx.room ? () => ctx.room() : null, z: ctx.z }), o = {}; places(s).filter(p => D(s, p)).forEach(p => { const c = s.out[p] && g.A.cards.find(x => x.p === p); o[p] = c ? [c.dx, c.y] : [g.sx, STY]; }); return o; };
-      const a = at(A), b = at(ctx.s), q = Mo.seq(svg), el = p => svg.querySelector(`[data-card="${p}"]`), B = ctx.s; let n = 0;
+      const a = at(A), b = at(ctx.s), q = Mo.seq(svg), el = p => [...svg.querySelectorAll(`[data-card="${p}"]`)].pop(), B = ctx.s; let n = 0;
       const fresh = [], mv = []; Object.keys(b).sort((x, y) => y - x).forEach(p => { if (!el(p)) return; if (!i || a[p] == null || D(A, p) !== D(B, p)) fresh.push(p); else if (Math.abs(a[p][0] - b[p][0]) + Math.abs(a[p][1] - b[p][1]) > 3) mv.push(p); });
       if (!i && fresh.length) { q.fade(fresh.map(el)); const o = fresh.filter(p => B.out[p]); if (o.length < fresh.length) { q.wait(150); } }
       const down = mv.filter(p => Math.abs(a[p][1] - b[p][1]) > 3); mv.forEach(p => { q.move(el(p), { dx: a[p][0] - b[p][0], dy: a[p][1] - b[p][1], ms: 800, with: n++ > 0 }); });
       if (i && fresh.length) { q.appear(fresh.map(el), { gap: 260 }); n++; }
-      const lit = (B.lit || []).map(p => svg.querySelector(`[data-card="${p}"] .pb-cardb, [data-slot="${p}"] rect`)).filter(Boolean); if (lit.length && !down.length) q.ring(lit, { gap: 600, pad: 5, sw: 7 });
-      const win = (B.win || []).map(p => svg.querySelector(`[data-card="${p}"] .pb-cardb`)).filter(Boolean); if (win.length && !fresh.length) q.fade(win);
+      const lit = (B.lit || []).map(p => [...svg.querySelectorAll(`[data-card="${p}"] .pb-cardb, [data-slot="${p}"] rect`)].pop()).filter(Boolean); if (lit.length && !down.length) q.ring(lit, { gap: 600, pad: 5, sw: 7 });
+      const win = (B.win || []).map(p => [...svg.querySelectorAll(`[data-card="${p}"] .pb-cardb`)].pop()).filter(Boolean); if (win.length && !fresh.length) q.fade(win);
       return q.play();
     };
   }
@@ -361,18 +369,23 @@
       const LF = clamp(16 * Math.max(1, ctx.z || 1) / (k || 0.8), 22, 36);   // the part labels' size: 16 px on screen (at least 14)
       let y = A.bottom + 4;
       let g = `<rect class="pb-stackz" data-stack="1" x="10" y="10" width="${W - 20}" height="${CH + 32}" rx="18"/>`;
-      const inS = places(s).filter(p => D(s, p) && !s.out[p]);
+      const inS = places(s).filter(p => D(s, p) && (!s.out[p] || s.keep));
       if (!inS.length) g += `<text class="w2-lab" x="${W / 2}" y="${STY + CH / 2}" font-size="${Math.round(Math.max(26, LF))}" text-anchor="middle" dominant-baseline="middle">${s.plain ? '' : 'Drag cards here to stack them'}</text>`;
       inS.filter(p => p >= 0).forEach(p => { g += cardSVG(s, G, p, sx, STY, { sel: sel === p, shown: ctx.shown('a') }); });
       inS.filter(p => p < 0).sort((a, b) => a - b).forEach(p => { g += cardSVG(s, G, p, sx, STY, { sel: sel === p, shown: ctx.shown('a') }); });
       g += `<text class="w2-lab" x="${W - 26}" y="${CH + 64}" font-size="${Math.round(LF * 0.9)}" text-anchor="end">${inS.length && !s.plain ? 'Stacked' : ''}</text>`;
+      // the number stays whole: the digit is outlined, and an arrow goes from it to its card
+      if (s.keep) places(s).filter(p => D(s, p) && ((s.win || []).includes(p) || (s.lit || []).includes(p))).forEach(p => {
+        const x = sx + G.X[p], c = (s.win || []).includes(p) ? '#1857b8' : '#e8820c';
+        g += `<g pointer-events="none" style="fill:none;stroke:${c};stroke-width:7;stroke-linejoin:round;stroke-linecap:round"><rect x="${x - CW / 2 + 1}" y="${STY - 3}" width="${CW - 2}" height="${CH + 6}" rx="10"/>${s.one && s.out[p] ? `<path d="M${x} ${STY + CH + 10}V${STY + CH + 42}M${x - 11} ${STY + CH + 31}L${x} ${STY + CH + 42}L${x + 11} ${STY + CH + 31}"/>` : ''}</g>`;
+      });
       A.cards.forEach(c => {
         const d = D(s, c.p);
         if (d && s.out[c.p]) {
           if (blocksOn(s)) g += `<g pointer-events="none">${blocksSVG(c.p, d, c.x + 6, c.y - 8)}</g>`;
-          g += cardSVG(s, G, c.p, c.dx, c.y, { sel: sel === c.p, shown: ctx.shown('a') });
-          const lt = askHid(ctx, c.p) && !(s.hide || []).includes(c.p) ? '? ' + ONE[c.p] + 's' : d + ' ' + name(c.p, d);
-          g += `<text class="w2-lab" x="${c.x + c.w / 2}" y="${c.y + CH + 10 + LF * 0.7}" font-size="${Math.round(Math.min(LF, W1.fitSize(lt, c.w + 28, LF)))}" text-anchor="middle">${lt}</text>`;
+          g += cardSVG(s, G, c.p, c.dx, c.y, { sel: sel === c.p, shown: ctx.shown('a'), copy: true });
+          const lt = askHid(ctx, c.p) && !(s.hide || []).includes(c.p) ? '? ' + ONE[c.p] + 's' : (s.keep && s.one ? `The ${d} is ` : '') + d + ' ' + name(c.p, d), cx = c.x + c.w / 2, lw = s.keep && s.one ? 2 * Math.min(cx, W - cx) - 24 : c.w + 28;
+          g += `<text class="w2-lab" x="${cx}" y="${c.y + CH + 10 + LF * 0.7}" font-size="${Math.round(Math.min(LF, W1.fitSize(lt, lw, LF)))}" text-anchor="middle">${lt}</text>`;
         } else if (!d) {
           g += `<g class="pb-slot${sel === c.p || (s.lit || []).includes(c.p) ? ' sel' : ''}" data-slot="${c.p}"><rect x="${c.x}" y="${c.y}" width="${c.w}" height="${CH}" rx="12"/>` +
             `<text x="${c.x + c.w / 2}" y="${c.y + CH / 2}" font-size="${Math.round(Math.min(Math.max(24, LF), W1.fitSize('0 ' + ONE[c.p] + 's', c.w - 16, Math.max(24, LF))))}" text-anchor="middle" dominant-baseline="middle" font-weight="700">0 ${ONE[c.p]}s</text></g>`;

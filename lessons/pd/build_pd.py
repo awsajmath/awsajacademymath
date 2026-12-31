@@ -157,6 +157,7 @@ def main():
            f'<a class="tile" href="../../pd-mode.html?ds={s2}" data-pd="session2" style="background:#F6C96A;border-color:#1A1614">'
            '<b>Ready to teach: Session 2</b><span>Your first lesson, tools, supports, options and Number Fluency. The slides, beside the site.</span></a>'
            '<a class="tile" href="../../pd/session/" data-pd="pair"><b>Pair page</b><span>For each pair: your grade, your first assessment, your first lesson and 9 short tasks.</span></a>'
+           '<a class="tile" href="../../pd/session/book/book.pdf" target="_blank" rel="noopener" data-pd="book"><b>PD book</b><span>One for each person: both sessions, a ready page for your grade, and guides to keep. PDF, 36 pages, A4.</span></a>'
            '<a class="tile" href="../../pd/session/deck/run-sheet.html" data-pd="runsheet"><b>Run sheet</b><span>For the presenter: what to say on each slide, and what to skip. Prints on A4.</span></a>'
            '<a class="tile" href="../../pd/leaders/" data-pd="leaders" style="background:#FDEDEA;border-color:#E86A5C">'
            '<b>Teacher leader PD: Lesson Player Pro</b><span>45 minutes of hands-on missions on your own laptop, with badges. The presenter screen: add ?board to the link.</span></a></div>'
