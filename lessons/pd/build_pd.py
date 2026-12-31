@@ -153,7 +153,7 @@ def main():
     idx = ('<h1>Professional development</h1><p class="sub">Short guides for teachers and instructional assistants. '
            'The curriculum lead runs the PD sessions; these pages are what the sessions point to.</p>'
            '<div class="tiles" style="margin-top:18px"><a class="tile" href="../../pd-mode.html" data-pd="session" style="background:#F6C96A;border-color:#1A1614">'
-           '<b>Ready to teach: Session 1</b><span>Pathways, paces, groups and your first assessment. The slides, beside the site.</span></a>'
+           '<b>Ready to teach: Session 1</b><span>Pathways, paces, groups, the lesson player and your first assessment. The slides, beside the site.</span></a>'
            f'<a class="tile" href="../../pd-mode.html?ds={s2}" data-pd="session2" style="background:#F6C96A;border-color:#1A1614">'
            '<b>Ready to teach: Session 2</b><span>Your first lesson, tools, supports, options and Number Fluency. The slides, beside the site.</span></a>'
            '<a class="tile" href="../../pd/session/" data-pd="pair"><b>Pair page</b><span>For each pair: your grade, your first assessment, your first lesson and 9 short tasks.</span></a>'
