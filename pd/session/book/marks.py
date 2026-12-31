@@ -6,6 +6,7 @@ build.py runs this on each page. A changed label changes the id, so keep a label
 import re
 from bs4 import BeautifulSoup
 
+KEEP = {'a5-3-what-will-we-print-choose-all-you': 'a5-3-what-will-we-print-circle-it'}   # new words, old name
 def slug(t, n=38):
     t = re.sub(r'[^a-z0-9]+', '-', t.lower().replace('’', '')).strip('-')
     return t if len(t) <= n else t[:n].rsplit('-', 1)[0]
@@ -18,7 +19,7 @@ def mark(pid, body, used):
         if any(e.get(a) for a in ('data-w', 'data-pick', 'data-tick')): return
         base = f'{pid}-{name or kind}'; f = base; k = 2
         while f in used: f = f'{base}-{k}'; k += 1
-        used.add(f); e['data-' + {'pick': 'pick', 'tick': 'tick'}.get(kind, 'w')] = f
+        f = KEEP.get(f, f); used.add(f); e['data-' + {'pick': 'pick', 'tick': 'tick'}.get(kind, 'w')] = f
         if kind == 'number': e['data-kind'] = kind
         if kind == 'pick':
             for o in e.find_all(['span', 'div'], recursive=False): o['data-o'] = slug(text(o))
@@ -43,6 +44,7 @@ def mark(pid, body, used):
                 elif x.find('br') and text(x) == 'Grade level Intervention':
                     x.clear(); a = d.new_tag('span'); a.string = 'Grade level'; b = d.new_tag('span'); b.string = 'Intervention'
                     x.extend([a, d.new_tag('br'), b]); put(x, name, 'pick')
+                elif text(x).endswith(':') and len(text(x)) < 20: put(x, name, 'text')
                 elif x.find(class_='opts'): put(x.find(class_='opts'), name, 'pick')
     bare = lambda e: 'ln' in cls(e) and not e.find('span')
     for e in d.select('.ln'):            # two or more empty lines under one label
@@ -83,5 +85,26 @@ def mark(pid, body, used):
         for x in g.find_all(recursive=False):
             if x.name == 'i': k += 1; put(x, slug(lab, 28) + f'-{k}', 'tick')
             elif text(x): lab, k = text(x), 0
+    for e in d.select('.abox'): put(e, 'answer-' + text(e), 'text'); e['data-kind'] = 'answer'
+    for e in d.select('.bxk'):           # boxes outside a list of steps
+        if not e.get('data-tick'): put(e, 'watch-' + slug(text(e.parent)), 'tick')
+    if pid == 'iv':                      # the table of first lessons: tap one cell
+        t = next(t for t in d.find_all('table') if 'Starts at' in t.get_text()); used.add('iv-our-first-lesson-cell'); t['data-pick'] = 'iv-our-first-lesson-cell'
+        for tr in t.find_all('tr')[1:]:
+            c = tr.find_all('td')
+            for k, x in enumerate(c[1:], 1): x['data-o'] = slug(text(c[0]) + ' ' + str(k) + ' ' + text(x), 60)
     for e in d.select('.fields > div'): put(e, slug(text(e)), 'text')
+    dress(pid, d)
     return str(d)
+
+STOP = {'card2', 'done', 'notes', 'drive', 'foot', 'tip', 'find', 'why', 'two', 'gsec'}
+def dress(pid, d):
+    """The look: a title and what belongs to it become a card. Cards to write or choose in get class w (a red bar), the others a blue bar."""
+    if pid not in ('today', 'answers', 'notes'):
+        for h in d.find_all('h2', recursive=False):
+            grp = [h]; s = h.find_next_sibling()
+            while s is not None and s.name != 'h2' and not STOP & set(cls(s)) and not s.find('h2') and not s.select('.card2,.gsec'): grp.append(s); s = s.find_next_sibling()
+            w = d.new_tag('div'); w['class'] = ['card2']; h.insert_before(w)
+            for g in grp: w.append(g.extract())
+    for c in d.select('.card2'):
+        if c.select('[data-w],[data-pick]'): c['class'] = cls(c) + ['w']
