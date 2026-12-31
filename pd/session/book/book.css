@@ -196,7 +196,10 @@ h2{font-weight:800}h2 .sq{display:none}
 /* numbers, boxes, choices */
 .m{background:var(--blue);font-weight:800}
 .steps .m,.fill td>.m:only-child{width:23px;height:23px}
-.steps li:nth-child(5n+1) .m,.fill tr:nth-child(5n+2) td:first-child>.m{background:#C0392B}.steps li:nth-child(5n+2) .m,.fill tr:nth-child(5n+3) td:first-child>.m{background:#8A5A00}.steps li:nth-child(5n+3) .m,.fill tr:nth-child(5n+4) td:first-child>.m{background:#2E7D32}.steps li:nth-child(5n+4) .m,.fill tr:nth-child(5n+5) td:first-child>.m{background:#1F5FA8}.steps li:nth-child(5n+5) .m,.fill tr:nth-child(5n+6) td:first-child>.m{background:#6B3FA0}
+.steps li>.m{border-radius:7px}.steps li:nth-child(4n+1)>.m,.fill tr:nth-child(4n+2) td:first-child>.m{background:#1F5FA8}.steps li:nth-child(4n+2)>.m,.fill tr:nth-child(4n+3) td:first-child>.m{background:#8A5A00}.steps li:nth-child(4n+3)>.m,.fill tr:nth-child(4n+4) td:first-child>.m{background:#2E7D32}.steps li:nth-child(4n+4)>.m,.fill tr:nth-child(4n+5) td:first-child>.m{background:#6B3FA0}
+.fill tr td:first-child>.m{border-radius:7px}
+/* a red circle is always a number on a picture; steps are squares in other colors */
+.m.p,.fill tr td:first-child>.m.p{background:var(--red)!important;border-radius:50%}.cap .m,p .m.p{width:17px;height:17px;font-size:10.5px;vertical-align:-3px;margin:0 1px}.cap .m:not(:first-child){margin-left:6px}
 .steps li{border-color:var(--line2);padding:4.5px 0}.steps .bxk{width:20px;height:20px;border-width:2.5px}
 .pk,.sort .opts span,.pick2 span{border:2px solid var(--ink);background:#fff;font-weight:700}
 .role{border-width:2.5px;border-radius:12px;padding:5px 10px}.role.d{background:#F6C96A}.role.g{background:#CFE0F3}.role:last-child{background:#DDE8D3}.role b{font-weight:800;font-size:14px}
@@ -233,5 +236,11 @@ h2 .act{border:0;padding:0}h2 .act .t{font-size:13px;padding:3px 12px}
 #groups .ordg>div{padding:4px 6px!important}#groups .card2{margin-top:7px;padding-bottom:6px}#groups .fill td{height:26px}#groups .tip{margin-top:7px}#groups .cols{margin-top:7px}
 #a1b table:not(.fill) td{padding:2px 6px}#a1b .fill{font-size:11.8px!important}#a1b .card2 p{margin-top:3px!important}#a1b .fill td{height:26px}
 .exq{border:2.5px solid var(--ink);border-radius:12px;background:#fff;box-shadow:4px 4px 0 var(--ink);padding:12px 14px 16px;margin:16px 4px 0 0}
-#exit .exq:nth-of-type(5n+2) .m{background:#C0392B}#exit .exq:nth-of-type(5n+3) .m{background:#8A5A00}#exit .exq:nth-of-type(5n+4) .m{background:#2E7D32}#exit .exq:nth-of-type(5n+5) .m{background:#1F5FA8}#exit .exq:nth-of-type(5n+6) .m{background:#6B3FA0}
+#exit .exq .m{border-radius:8px}#exit .exq:nth-of-type(4n+3) .m{background:#8A5A00}#exit .exq:nth-of-type(4n+4) .m{background:#2E7D32}#exit .exq:nth-of-type(4n+1) .m{background:#6B3FA0}
 #a1b .fill td{height:24px}#a4t .fill td{height:38px!important}#plan .card2{margin-top:9px}
+/* long lines and instructions under a title: upright and dark; the red italic stays for one short line */
+:is(#today,#a1,#a1b,#a3,#a3b,#s2,#a4t,#a4s,#a6,#a7,#plan,#exit) .sub{font:500 14.2px/1.32 Archivo;color:var(--ink)}
+/* a small label where a full bar does not fit */
+.yt{position:relative}.yt::after{content:"YOUR TURN";position:absolute;right:9px;top:8px;font:800 10px/1 Archivo;letter-spacing:.1em;background:var(--red);color:#fff;border-radius:999px;padding:4px 9px}
+#a5b .kick{display:inline-block;align-self:flex-start;border:2.5px solid var(--ink);border-radius:999px;background:#F6C96A;color:var(--ink);font:800 11.5px Archivo;letter-spacing:.04em;text-transform:none;padding:3px 12px;margin-bottom:6px}
+#a4s .card2,#a4s .tip{margin-top:8px}#a4s .card2{padding-bottom:6px}#a4s .fill td{height:36px!important;padding:3px 8px}#a4s .steps li{padding:3.5px 0}#a8 .fill td{height:29px;padding:2px 8px}#a8 .card2,#a8 .drive{margin-top:9px}#a4b .two{margin:6px 0}#a4b .card2{margin-top:7px}
