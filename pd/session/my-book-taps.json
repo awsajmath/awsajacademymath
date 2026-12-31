@@ -2,7 +2,7 @@
 "taps":[
 ["^(cover|exit)-grades-i-teach$", ["PK4", "Kindergarten", "Grade 1", "Grade 2", "Grade 3", "Grade 4", "Grade 5"], 1],
 ["^cover-my-grade-team$", ["PK4", "Kindergarten", "Grade 1", "Grade 2", "Grade 3", "Grade 4", "Grade 5", "Intervention"], 0],
-["^a1-because", ["Can access the lessons, with help", "Cannot access the lessons, even with help", "English is the need, not the math", "Finishes fast, needs more challenge", "More than 2 years behind"], 1],
+["^a1-because", ["Can access the lessons, with help", "Cannot access the lessons, even with help", "English is the need, not the math", "Finishes fast, needs more challenge", "More than 2 years behind"], 0],
 ["^a1b-student-\\d-what", ["Finishes fast", "Needs more days to practice", "Needs help to start", "New to English", "Knows the facts", "Slow with facts", "Finds word problems hard", "2 or more years behind"], 1],
 ["^a2-partner-.-group-name$", ["Tigers", "Falcons", "Stars", "Dolphins"], 0],
 ["^a2-partner-.-pace", ["Standard", "Priority", "Essential", "Fractions", "Counting and place value", "Measurement", "from Kindergarten", "from Grade 1", "from Grade 2", "from Grade 3"], 1],
@@ -42,7 +42,7 @@
 ["^a7-we-sent$", ["Something wrong in a problem", "What works", "An idea"], 1],
 ["^a8-the-first-thing", ["Open My Teaching", "Teach the first lesson", "Run Number Fluency", "Print the assessment"], 1],
 ["^(a8-.*not-yet-by|a8-i-make-my-real.*|exit-day|iv-day|g.*-day|pk4-day|k-day|.*-we-make-our-groups-on)$", ["Mon 4 Jan", "Tue 5 Jan", "Wed 6 Jan", "Thu 7 Jan", "Sun 10 Jan", "Mon 11 Jan", "Tue 12 Jan", "Wed 13 Jan", "Thu 14 Jan"], 0],
-["-(who-gives-it|who-marks-it|who-prints)$", ["Me", "My partner", "Our teacher", "Our instructional assistant"], 1],
+["-(who-gives-it|who-marks-it|who-prints)$", ["Me", "My partner", "Teacher", "Assistant"], 1],
 ["-paper-or-board$", ["Paper", "On the board"], 0],
 ["-sheets-to-print$", ["Student sheet", "You Do", "Exit", "Homework", "Extra Practice", "Answer key"], 1],
 ["-tool-or-materials-to-get-ready$", ["The tool in the Tools tab", "Counters or cubes", "Base 10 blocks", "Fraction strips", "Number lines", "Whiteboards", "Rulers"], 1],

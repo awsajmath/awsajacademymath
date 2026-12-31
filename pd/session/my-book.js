@@ -31,7 +31,7 @@
     pages = [].slice.call(doc.querySelectorAll('section.page')); if (!doc.querySelector('[data-w]')) pages.forEach(mark);
     pages.forEach(function (sec, pi) {
       [].forEach.call(sec.querySelectorAll('[data-w]'), function (e) {
-        var id = e.dataset.w, L = +e.dataset.lines || 1, num = e.dataset.kind === 'number', t = doc.createElement('textarea'), lab = e.previousElementSibling; t.className = 'mbf'; t.rows = 1; t.spellcheck = false; t.maxLength = num ? 1 : 400; t.setAttribute('aria-label', lab ? lab.textContent.trim() : 'Your answer'); if (num) t.inputMode = 'numeric';
+        var id = e.dataset.w, L = +e.dataset.lines || 1, num = e.dataset.kind === 'number', t = doc.createElement('textarea'), lab = e.previousElementSibling; t.className = 'mbf'; t.rows = 1; t.spellcheck = false; t.maxLength = num ? 1 : e.dataset.kind === 'answer' ? 6 : 400; t.setAttribute('aria-label', lab ? lab.textContent.trim() : 'Your answer'); if (num) t.inputMode = 'numeric';
         if (getComputedStyle(e).position === 'static') e.style.position = 'relative'; e.appendChild(t); var cell = e.tagName === 'TD'; var own = e.textContent.trim(); if (own) { t.setAttribute('aria-label', own); t.style.top = '22px'; t.style.height = 'calc(100% - 22px)'; cell = true; } if (L > 1) { t.style.lineHeight = (e.offsetHeight / L) + 'px'; t._max = 14; } else if (!cell) t.style.lineHeight = (t.offsetHeight) + 'px'; else { t.style.lineHeight = 1.25; t.style.paddingTop = '4px'; }
         t.addEventListener('input', function () { if (num) t.value = t.value.replace(/[^1-6]/g, ''); else if (L === 1 && !cell) t.value = t.value.replace(/\n/g, ' '); keep(id, t.value); fit(t); t.classList.toggle('has', !!t.value); });
         t.addEventListener('focus', function () { taps(id, t); }); t.addEventListener('blur', function () { setTimeout(function () { if (doc.activeElement === doc.body) $('taps').hidden = true; }, 180); });
@@ -44,7 +44,7 @@
       [].forEach.call(sec.querySelectorAll('[data-tick]'), function (e) { var id = e.dataset.tick; F[id] = { t: 'tick', el: e, sec: pi, set: function (v) { e.classList.toggle('on', !!v); e.setAttribute('aria-pressed', !!v); } }; btn(e, function () { var v = e.classList.contains('on') ? '' : 1; F[id].set(v); keep(id, v); }); });
     });
     doc.addEventListener('click', function (e) { var a = e.target.closest('a[href]'); if (a) { e.preventDefault(); site(a.href); } });
-    win.addEventListener('scroll', see, { passive: true }); size(); show(); go(+get(KEY + 'pg') || 1);
+    win.addEventListener('scroll', see, { passive: true }); size(); show(); go(+get(KEY + 'pg') || 1); if (!get(KEY + 'met')) start();
   }
   function btn(e, f) { e.tabIndex = 0; e.setAttribute('role', 'button'); e.addEventListener('click', f); e.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(); } }); }
   function keep(id, v) { if (v) B[who].v[id] = v; else delete B[who].v[id]; if (/^cover-/.test(id)) names(); save(); }
@@ -54,19 +54,32 @@
   // ---------- answers to tap instead of typing
   function taps(id, t) {
     var T = TAPS.filter(function (x) { return x[3].test(id); })[0], X = $('taps'); if (!T) { X.hidden = true; return; } var L = T[1], many = T[2]; X.innerHTML = many ? '<small>Tap one or more, or type your own.</small>' : '<small>Tap one, or type your own.</small>'; L.forEach(function (s) { var b = document.createElement('button'); b.type = 'button'; b.textContent = s; b.onpointerdown = function (e) { e.preventDefault(); }; var part = function () { return t.value.split(/;\s*/).filter(Boolean); }, lit = function () { b.setAttribute('aria-pressed', part().indexOf(s) >= 0); }; lit(); b.onclick = function () { var v = part(), i = v.indexOf(s); if (i >= 0) v.splice(i, 1); else if (many) v.push(s); else v = [s]; t.value = v.join('; '); t.dispatchEvent(new win.Event('input')); if (many) lit(); else X.hidden = true; }; X.appendChild(b); });
-    X.hidden = false; var r = t.getBoundingClientRect(), top = 58 + r.bottom * Z + 8; X.style.left = Math.max(8, Math.min(innerWidth - X.offsetWidth - 8, r.left * Z - 20)) + 'px'; X.style.top = (top + X.offsetHeight > innerHeight ? 58 + r.top * Z - X.offsetHeight - 8 : top) + 'px';
+    X.hidden = false; place(t);
+  }
+  function place(t) {
+    var X = $('taps'), r = t.getBoundingClientRect(), top = 58 + r.bottom * Z + 8; X.style.left = Math.max(8, Math.min(innerWidth - X.offsetWidth - 8, r.left * Z - 20)) + 'px'; X.style.top = (top + X.offsetHeight > innerHeight ? 58 + r.top * Z - X.offsetHeight - 8 : top) + 'px';
   }
   // ---------- where we are
   function size() { if (!doc) return; var z = Math.max(.9, Math.min(1.5, (innerWidth - 60) / 800)); doc.documentElement.style.zoom = z; Z = 1; }
   function go(n) { cur = Math.max(1, Math.min(pages.length, n)); pages[cur - 1].scrollIntoView(); mk(); }
   function mk() { $('no').textContent = cur + ' / ' + pages.length; put(KEY + 'pg', cur); }
-  function see() { $('taps').hidden = true; var y = win.innerHeight * .4; pages.some(function (p, i) { if (p.getBoundingClientRect().bottom > y) { if (cur !== i + 1) { cur = i + 1; mk(); } return true; } }); }
+  function see() { var a = doc.activeElement; if (!$('taps').hidden && a && a.className.indexOf('mbf') === 0) place(a); var y = win.innerHeight * .4; pages.some(function (p, i) { if (p.getBoundingClientRect().bottom > y) { if (cur !== i + 1) { cur = i + 1; mk(); } return true; } }); }
   function view(v) { ['Book', 'Pair', 'Site'].forEach(function (k) { $('f' + k).hidden = k !== v; $('v' + k).setAttribute('aria-pressed', k === v); }); $('nav').hidden = v !== 'Book'; $('taps').hidden = true; if (v === 'Pair' && !$('fPair').src) $('fPair').src = './'; if (v === 'Site' && !$('fSite').src) $('fSite').src = '../../index.html'; }
   function site(u) { $('fSite').src = u; view('Site'); }
   // a link that would open a new tab opens in the Site view (PDFs still open in a tab)
-  ['fPair', 'fSite'].forEach(function (f) { $(f).addEventListener('load', function () { var d; try { d = $(f).contentDocument; } catch (e) { return; } if (!d) return; d.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (!a || !a.target || /\.pdf($|\?)/.test(a.href) || a.origin !== location.origin) return; e.preventDefault(); e.stopPropagation(); site(a.href); }, true); }); });
+  ['fPair', 'fSite'].forEach(function (f) { $(f).addEventListener('load', function () { var d; try { d = $(f).contentDocument; } catch (e) { return; } if (!d) return; d.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (!a || !a.target || /\.pdf($|\?)/.test(a.href) || a.origin !== location.origin) return; e.preventDefault(); e.stopPropagation(); if (/\/pd\/book\/$/.test(a.href)) view('Book'); else site(a.href); }, true); }); });
   $('vBook').onclick = function () { view('Book'); }; $('vPair').onclick = function () { view('Pair'); }; $('vSite').onclick = function () { view('Site'); };
   $('wA').onclick = function () { who = 'A'; show(); }; $('wB').onclick = function () { who = 'B'; show(); }; $('bk').onclick = function () { go(cur - 1); }; $('nx').onclick = function () { go(cur + 1); }; addEventListener('resize', function () { size(); if (doc) go(cur); });
+
+  // ---------- the first card (whose books) and Clear
+  function start() { ['A', 'B'].forEach(function (w) { $('in' + w).value = B[w].v['cover-my-name'] || ''; }); $('hello').hidden = false; $('inA').focus(); }
+  $('hello').onsubmit = function (e) {
+    e.preventDefault(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
+    ['A', 'B'].forEach(function (w) { var o = w === 'A' ? 'B' : 'A'; if (n[w]) B[w].v['cover-my-name'] = n[w]; if (n[o]) B[w].v['cover-my-partner'] = n[o]; put(KEY + w, JSON.stringify(B[w])); });
+    put(KEY + 'met', 1); $('hello').hidden = true; show(); save();
+  };
+  $('clr').onclick = function () { $('sureN').textContent = $('n' + who).textContent; $('sure').hidden = false; $('no1').focus(); }; $('no1').onclick = function () { $('sure').hidden = true; };
+  $('yes1').onclick = function () { B[who] = { v: {} }; $('sure').hidden = true; show(); save(); $('saved').textContent = 'This book is empty now.'; };
 
   // ---------- the PDF: the answers of the open book, written on the book's own PDF
   function script(u) { return new Promise(function (y, n) { if (window.PDFLib) return y(); var s = document.createElement('script'); s.src = u; s.onload = y; s.onerror = n; document.head.appendChild(s); }); }
@@ -81,16 +94,27 @@
       Object.keys(V).forEach(function (id) {
         var f = F[id]; if (!f) return; var pg = P[f.sec], S = pages[f.sec].getBoundingClientRect(), W = pg.getWidth(), H = pg.getHeight(), k = W / S.width, at = function (e) { var r = e.getBoundingClientRect(); return { x: (r.left - S.left) * k, y: H - (r.bottom - S.top) * k, w: r.width * k, h: r.height * k }; };
         if (f.t === 'pick') { f.os.filter(function (x) { return V[id].split(',').indexOf(x.dataset.o) >= 0; }).forEach(function (o) { var r = at(o); pg.drawEllipse({ x: r.x + r.w / 2, y: r.y + r.h / 2, xScale: r.w / 2 + 3, yScale: r.h / 2 + 2.5, borderColor: blue, borderWidth: 2 }); }); }
-        else if (f.t === 'tick') { var q = at(f.el); pg.drawLine({ start: { x: q.x + q.w * .15, y: q.y + q.h * .5 }, end: { x: q.x + q.w * .42, y: q.y + q.h * .15 }, thickness: 2.4, color: green }); pg.drawLine({ start: { x: q.x + q.w * .42, y: q.y + q.h * .15 }, end: { x: q.x + q.w * 1.05, y: q.y + q.h * 1.05 }, thickness: 2.4, color: green }); }
+        else if (f.t === 'tick') { var q = at(f.el), m = Math.min(q.w, q.h, 13); q = { x: q.x + (q.w - m) / 2, y: q.y + (q.h - m) / 2, w: m, h: m }; pg.drawLine({ start: { x: q.x + q.w * .15, y: q.y + q.h * .5 }, end: { x: q.x + q.w * .42, y: q.y + q.h * .15 }, thickness: 2.4, color: green }); pg.drawLine({ start: { x: q.x + q.w * .42, y: q.y + q.h * .15 }, end: { x: q.x + q.w * 1.05, y: q.y + q.h * 1.05 }, thickness: 2.4, color: green }); }
         else { var b = at(f.el), im = pic(f, f.el.offsetWidth, f.el.offsetHeight); job = job.then(function () { return pdf.embedPng(im); }).then(function (g) { pg.drawImage(g, { x: b.x, y: b.y, width: b.w, height: b.h }); }); }
       });
+      // an answer too long for its place is written in full on a page at the end
+      var long = Object.keys(V).filter(function (id) { var f = F[id]; return f && f.t === 'text' && (f.el.scrollWidth > f.el.clientWidth + 1 || f.el.scrollHeight > f.el.clientHeight + 3); }).map(function (id) { return ['Page ' + (F[id].sec + 1) + ' · ' + F[id].el.getAttribute('aria-label'), V[id]]; });
+      while (long.length) (function (im) { job = job.then(function () { return pdf.embedPng(im); }).then(function (g) { var q = pdf.addPage([595, 842]); q.drawImage(g, { x: 0, y: 0, width: 595, height: 842 }); }); })(more(long));
       return job.then(function () { return pdf.save(); });
     });
+  }
+  function more(L) {   // one page of long answers; takes from L what fits
+    var c = document.createElement('canvas'), g; c.width = 1190; c.height = 1684; g = c.getContext('2d'); g.scale(2, 2); g.fillStyle = '#fff'; g.fillRect(0, 0, 595, 842); g.fillStyle = '#1A1614'; g.font = '800 24px Archivo'; g.fillText('My longer answers', 44, 70); var y = 104, first = true;
+    while (L.length) {
+      g.font = '500 13px Archivo'; var out = [], l = ''; L[0][1].split(/\s+/).forEach(function (x) { var z = l ? l + ' ' + x : x; if (l && g.measureText(z).width > 505) { out.push(l); l = x; } else l = z; }); out.push(l); if (!first && y + 24 + out.length * 18 > 800) break; first = false;
+      var rtl = /[\u0590-\u08FF]/.test(L[0][1]); g.fillStyle = '#1A1614'; g.font = '800 13px Archivo'; g.fillText(L[0][0], 44, y); g.fillStyle = '#123F8C'; g.font = '500 13px Archivo'; g.direction = rtl ? 'rtl' : 'ltr'; g.textAlign = rtl ? 'right' : 'left'; out.forEach(function (o, i) { g.fillText(o, rtl ? 551 : 44, y + 19 + i * 18); }); g.direction = 'ltr'; g.textAlign = 'left'; y += 38 + out.length * 18; L.shift();
+    }
+    return c.toDataURL('image/png');
   }
   function file() { var n = (B[who].v[nameId()] || 'Partner ' + who).replace(/[\\/:*?"<>|]/g, ' ').trim(); return 'My PD book - ' + n + '.pdf'; }
   $('dl').onclick = function () {
     var b = $('dl'), s = b.querySelector('span'), o = s.textContent; b.disabled = true; s.textContent = 'Making the PDF…';
-    make().then(function (u) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([u], { type: 'application/pdf' })); a.download = file(); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000); $('saved').textContent = '✓ Downloaded: ' + file(); }, function (e) { $('saved').textContent = 'The PDF did not work. Check the internet and tap again.'; }).then(function () { b.disabled = false; s.textContent = o; });
+    make().then(function (u) { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([u], { type: 'application/pdf' })); a.download = file(); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 60000); $('saved').textContent = '✓ Downloaded'; }, function (e) { $('saved').textContent = 'The PDF did not work. Check the internet and tap again.'; }).then(function () { b.disabled = false; s.textContent = o; });
   };
   fetch('my-book-taps.json').then(function (r) { return r.json(); }).then(function (j) { MANY = j.many; j.taps.forEach(function (x) { x[3] = new RegExp(x[0]); }); TAPS = j.taps; if (doc) show(); }).catch(function () { });
   var fb = $('fBook'); if (fb.contentDocument && fb.contentDocument.readyState === 'complete' && fb.contentDocument.querySelector('section.page')) setUp(); else fb.addEventListener('load', setUp, { once: true });

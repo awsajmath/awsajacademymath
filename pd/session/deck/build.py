@@ -78,20 +78,20 @@ def tiles(name, W, H, a, off):
 tiles('blocks-side.svg', 88, 828, 44, 44); tiles('blocks-cover.svg', 700, 828, 96, 58)
 
 # ---------------------------------------------------------------- SESSION 1
-slide('0', 'Ready to', 'teach', '<p class="lead">Pathways, paces, how to make groups, the lesson player and your first assessment.<br>One computer for each pair. A book for each person. Sit with your grade level team.</p>', cls='cover',
-      notes='Have this on the board as people sit down. Seat grade level teams together. One computer between two people, one book for each person. If you practised with the pen, tap Clear, then Clear all.')
+slide('0', 'Ready to', 'teach', '<p class="lead">Pathways, paces, how to make groups, the lesson player and your first assessment.<br>One computer for each pair. A book on the screen for each person. Sit with your grade level team.</p>', cls='cover',
+      notes='Have this on the board as people sit down. Seat grade level teams together. One computer between two people. Each person has a book on that computer. If you practised with the pen, tap Clear, then Clear all.')
 slide('0', 'Leave with 3 things', 'ready to use',
       '<div class="three"><div class="b3 y"><u>Session 1</u><b>1</b><h2>How to make groups</h2><p>The order, and the steps on the site. You practice today. Real groups come after the strand assessment.</p></div>'
       '<div class="b3 k"><u>Session 1</u><b>2</b><h2>Your first assessment</h2><p>Opened, with the key, a day, and who gives it.</p></div>'
       '<div class="b3 g"><u>Session 2</u><b>3</b><h2>Your first lesson</h2><p>Opened, one We Do taught, one tool and one support chosen.</p></div></div>'
-      '<p class="tip"><b>How we work:</b> one partner is on the computer. The other reads the steps. <b>Both write, each in your own book.</b> Swap at every new number.</p>',
+      '<p class="tip"><b>How we work:</b> one partner is on the computer. The other reads the steps. <b>Both answer, each in your own book:</b> tap A or B at the top. Swap at every new number.</p>',
       notes='Say: "Students start on Monday, January 4. You leave today with your first assessment and your first lesson ready. The groups you make today are only practice." Point to the 3 things. Explain how partners work, and that each person keeps their own book.')
 slide('0', 'Open the site', 'and bookmark it', two(
       steps(['Open a new tab. Type <b>awsajmath.cultivatingthedigital.org</b>', '<b>Bookmark it:</b> Ctrl+D. Always open the site from this bookmark.',
-             'Second tab: the <b>pair page</b>. The same address, then <b>/pd/session/</b>', 'Tap your grade there. It has your own links.'])
+             'Second tab: <b>your PD books</b>. The same address, then <b>/pd/book/</b> Write your names.', 'Tap <b>My links</b>, then your grade. Tap <b>My PD book</b> to go back.'])
       + '<p class="tip"><b>Inside Ma3loomat?</b> The site is there too, but groups you make there may not show here.</p>',
       shot('home', 740, alt='Home, with the yellow Set up my groups bar at the top')), secs=90, who='Pairs', team=True,
-      notes='Walk around and check two things: the address, and the bookmark. Groups are saved in one browser at one address. Inside Ma3loomat the site runs in a frame, and a frame can keep its own separate groups. If the network is slow, start with the site only.', cut='Skip the pair page and use the book.')
+      notes='Walk around and check three things: the address, the bookmark, and the two names on the books. The switch at the top of the book goes between the book, My links and the site, like yours. They tap most answers, and they can type. Notes stay on that computer, so pairs keep the same computer for Session 2. A computer that does not work? Give that pair two paper books. Groups are saved in one browser at one address. Inside Ma3loomat the site runs in a frame, and a frame can keep its own separate groups. If the network is slow, start with the site only.', cut='Skip My links for now.')
 # ---------------------------------------------------------------- 1 Pathways and paces
 slide('1', 'Two pathways', 'first choice',
       '<div class="paths"><div class="pw"><h2>Grade level pathway</h2><p>Your grade, unit by unit. New grade level work, with support for students who need it.</p>'
@@ -274,8 +274,8 @@ slide('8', 'Find your lesson', 'in Google Drive', two(
       '<div class="side wide"><div class="fold"><b class="ex">For example</b>' + ''.join(f'<p style="margin-left:{34 * d}px"><i></i>{n}</p>' for n, d in PATH) + '</div>'
       '<p class="tip w"><b>Intervention?</b> Folder 03. <b>Assessments?</b> Folder 04.</p></div>'), secs=150, who='Pairs',
       notes='Show it once on the board with one grade, then pairs find their own first lesson. The shared drive is called Awsaj Elementary Curriclum Hub: the name is spelled that way. The Drive holds the same lessons and assessments as the site, so teachers can use it when the site is not open. The folder 00 Start here has an index of all the lessons and papers. On January 3, this week means Monday 4 to Thursday 7 January. PK4 starts on Sunday 10 January, so PK4 looks one week later. The day of each first lesson is on the grade page of the book. A pair that cannot open the shared drive watches the board and writes that on its exit ticket.', cut='Show it on the board only. The steps are in the book.')
-slide('8', 'Ready check', 'are we ready? Thank you!', '<div class="board" data-acts="0,1,2,3,4,5,6,7"></div><div class="exit"><b>Exit ticket, in your book:</b><span>1. My first assessment is on ____. I make my real groups after it.</span><span>2. One thing I will try this week.</span><span>3. One question I still have.</span></div>', secs=120, who='Teams',
-      notes='The board shows what each team ticked. Teams with a gap finish it now or name who will help them. Each person writes their own exit ticket. Take the tickets at the door. Read them the same day, answer the questions before the first lesson, and give access to anyone who could not open the Drive. Thank everyone and close here.')
+slide('8', 'Ready check', 'are we ready? Thank you!', '<div class="board" data-acts="0,1,2,3,4,5,6,7"></div><div class="exit"><b>Exit ticket: page 36 of your book.</b><span>1. Fill it in.</span><span>2. Tap <b>Download my book</b>.</span><span>3. Send it to your presenter.</span></div>', secs=120, who='Teams',
+      notes='The board shows what each team ticked. Teams with a gap finish it now or name who will help them. Each person fills in their own exit ticket (page 36), then taps Download my book and sends you the PDF. Partner B does it too: tap B first. Say which address to send it to. Read them the same day, answer the questions before the first lesson, and give access to anyone who could not open the Drive. Thank everyone and close here.')
 
 # ---------------------------------------------------------------- page
 def render():
@@ -330,10 +330,10 @@ open(os.path.join(HERE, 'run-sheet.html'), 'w', encoding='utf-8').write(f'''<!do
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #D6CDBD;padding:5px 6px;vertical-align:top;text-align:left}}td:first-child{{white-space:nowrap;width:18mm}}td:nth-child(2){{width:42mm}}td:nth-child(4){{width:36mm;color:#6B6158}}
 .p td{{background:#F6C96A;border-bottom:2px solid #1A1614}}tr{{break-inside:avoid}}li{{margin:2px 0}}@media print{{body{{margin:0}}}}</style></head><body>
 <h1>Run sheet: Ready to teach</h1><p>Two sessions of 45 minutes. The minutes are only on this sheet, for the presenter. The slides, the pair page and the book do not show them. Open the slides from PD mode (<b>pd-mode.html</b>), so Alt+S switches between the slides and the site.</p>
-<ul><li><b>Before:</b> a PD book for each person, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d).</li>
+<ul><li><b>Before:</b> about 5 paper PD books as spares, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d).</li>
 <li><b>Groups:</b> the groups made in the PD are practice. Every pair deletes them at the end of Session 2. Real groups come after the strand assessment, again for each new domain or strand.</li>
-<li><b>Partners:</b> one is on the computer, one reads the steps, both write in their own book. They swap at every new number.</li>
-<li><b>Links:</b> the site is {SITE.replace("https://", "")}. The pair page is {SITE.replace("https://", "")}/pd/session/</li>
+<li><b>Partners:</b> one is on the computer, one reads the steps, both answer in their own book on the screen (A or B at the top). They swap at every new number.</li>
+<li><b>Links:</b> the site is {SITE.replace("https://", "")}. The PD books are {SITE.replace("https://", "")}/pd/book/ and My links there is the pair page.</li>
 <li><b>Keys:</b> arrows move, T starts the timer, N shows these notes on the slide.</li></ul>
 <h2>Session 1</h2>{table(1)}<h2 class="nx">Session 2</h2>{table(2)}</body></html>
 ''')
@@ -349,7 +349,7 @@ TASKS = [(['Open the site in its own tab. Bookmark it: Ctrl+D.', 'Tap your grade
  (['Your first lesson, your way: whole class, 2 groups or 3 groups. Groups? Tap Show, then Who does what.', 'Write who leads each group.', 'Tap Print. Look at the pages. Close it.'], '', ''),
  (['Settings: turn on Class goal and confetti.', 'Start: 10 problems. Run one drill with your team.', 'Choose when you will use it: a warm-up, morning entry work or homework.'], 'number-fluency.html', 'Open Number Fluency'),
  (['Tap Help, then Show me this page.', 'Send one real note with Feedback.'], '', ''),
- (['Delete your practice groups: My Teaching, My groups, Delete my groups, then Yes, delete them. Real groups come after the strand assessment.', 'Our first assessment has a day.', 'We each taught one We Do.', 'Write your own exit ticket in your book.'], 'index.html', 'Open Home')]
+ (['Delete your practice groups: My Teaching, My groups, Delete my groups, then Yes, delete them. Real groups come after the strand assessment.', 'Our first assessment has a day.', 'We each taught one We Do.', 'Fill in your own exit ticket in your book. Then tap Download my book.'], 'index.html', 'Open Home')]
 assert len(TASKS) == len(PARTS)
 TOUR = (['Open your first lesson below. Do 4 tips open? Read them and tap Next.', 'Tap We Do in the lesson parts. Then Next and Back.', 'Tap PDF, then Both, then Slides. Does a box open? Tap Skip.', 'Tap the Pen. Circle something. Tap Clear.', 'Tap Back to Home.'], 'less1', '')
 def card(i, xs, u, l):
@@ -369,7 +369,7 @@ main{{max-width:1152px;margin:0 auto;padding:12px 16px 26px;display:grid;grid-te
 .t.done h2{{background:#1B6130}}label{{display:flex;gap:12px;padding:8px 14px;cursor:pointer}}label input{{width:24px;height:24px;flex:none;accent-color:#1B6130;margin:0}}
 .links{{display:grid;gap:8px;padding:8px 14px}}.links a{{background:#1A1614;color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:11px 14px}}.links a.k{{background:#5B3AA6}}.links b{{font-size:16px}}.links p{{margin:0;color:#3B322A}}.links select{{font:inherit;padding:10px;border:3px solid #1A1614;border-radius:12px;background:#fff;width:100%}}
 </style></head><body>
-<div class="top"><h1>Pair page <em>ready to teach</em></h1><p>One on the computer, one reads. Both write, each in your own book. <b>Swap at every new number.</b> First, tap your grade.</p><div class="gs" id="gs"></div></div>{cards}
+<div class="top"><h1>Pair page <em>ready to teach</em></h1><p>One on the computer, one reads. Both answer, each in your own <a href="../book/" target="_top" data-book>PD book</a>. <b>Swap at every new number.</b> First, tap your grade.</p><div class="gs" id="gs"></div></div>{cards}
 <script>{DJS}</script><script>
 (function(){{var D=window.PD_DATA,K='awsaj_pd_pair',o={{}};try{{o=JSON.parse(localStorage.getItem(K))||{{}}}}catch(e){{}}
 var $=function(s,r){{return [].slice.call((r||document).querySelectorAll(s))}},esc=function(t){{var d=document.createElement('i');d.textContent=t;return d.innerHTML}},save=function(){{try{{localStorage.setItem(K,JSON.stringify(o))}}catch(e){{}}}};
