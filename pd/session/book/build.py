@@ -6,6 +6,7 @@ When the PD date changes, make it again (first_steps.js), then the pictures (cap
 The look and the helpers come from the older book (pd/jan3/workbook), which stays as it was."""
 import os, json
 from marks import mark
+from tabs import tabs, foot as go_foot
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.path.join(HERE, '..', 'img')
@@ -130,8 +131,8 @@ page('today', '<div class="kick">Session 1 and Session 2</div><h1>Practice today
      '<p><b>Partner A</b> is on the computer. <b>Partner B</b> reads the steps out loud. <b>You both fill in your own book</b>, on the computer or on paper. <b>Change over at every new activity.</b></p>'
      f'<p><b>No partner?</b> Do both parts yourself. Join a pair for pages {PG["a4c"]} and {PG["a6"]}.</p><p>Tick each step. Done early? Help the pair beside you.</p></div>'
      '<div><div class="lab">Your grade page</div><p>Pages ' + f'{PG["pk"]} to {PG["iv"]}' + ' have your own first assessment and first lesson. Find yours now and remember its number.</p>'
-     '<div style="display:flex;flex-wrap:wrap;gap:5px">' + ''.join(f'<span style="background:{c};border:1.5px solid var(--ink);border-radius:8px;padding:3px 9px;font:700 13px Archivo;color:var(--ink)">{g} · p. {PG[k]}</span>' for g, k, c in GP) + '</div></div></div>'
-     + done('Home is open on your computer, and you have found your grade page.'))
+     '<div style="display:flex;flex-wrap:wrap;gap:5px">' + ''.join(f'<span style="background:{c};border:1.5px solid var(--ink);border-radius:8px;padding:2px 6px;font:700 12px Archivo;color:var(--ink)">{g} · p. {PG[k]}</span>' for g, k, c in GP) + '</div><p class="tagkey"></p></div></div>'
+     + done('Home is open, and you have found your grade page.'))
 
 # ---------------------------------------------------------------- 1 pathways
 SORT = [('Amal, Grade 4', 'On grade level. Finishes work fast.'), ('Yousef, Grade 3', 'New to English. Understands with pictures.'),
@@ -268,7 +269,7 @@ page('a4t', act(4, 'Play in the tools', 'A tool can solve the problem step by st
 # ---------------------------------------------------------------- 4c support
 SUP = [('Concrete/visual', 'Real objects to use, then a picture. The materials are at the top.'), ('ELL access', 'Class echo: a short line that you say and students say back.'), ('Tier 2-3 access', 'The same problem, made smaller or partly done.'), ('No writing access', 'Point, tap, hold up or say the answer. PK4 to Grade 2: in every part. Grades 3 to 5: on the Homework problems.'), ('If stuck', 'One idea for this problem or this part. Some problems have none.')]
 page('a4s', act(4, 'Support for every student', 'The Support tab is beside the Guide. Open it on We Do 2 of your first lesson.', 'c') +
-     '<div class="card2"><h2>Choose 2 rows. Write what Support says for your problem.</h2><table class="fill"><tr><th style="width:18%">In Support</th><th style="width:41%">What it gives you</th><th>What it says (choose 2)</th></tr>' + ''.join(f'<tr><td class="c">{a}</td><td>{b}</td><td style="height:44px"></td></tr>' for a, b in SUP) + '</table></div>'
+     '<div class="card2"><h2>Choose 2 rows. Write what it says.</h2><table class="fill"><tr><th style="width:18%">In Support</th><th style="width:41%">What it gives you</th><th>What it says (choose 2)</th></tr>' + ''.join(f'<tr><td class="c">{a}</td><td>{b}</td><td style="height:44px"></td></tr>' for a, b in SUP) + '</table></div>'
      '<h2 style="margin-top:10px"><span class="sq">&#9995;</span>Try No writing access</h2><div style="display:grid;grid-template-columns:1fr 80mm;gap:12px;align-items:start"><div>' +
      steps(['PK4 to Grade 2: stay on We Do 2. <b>Grades 3 to 5:</b> tap <b>Homework</b> in the row of lesson parts, then <b>Show</b>.', 'Open <b>Support</b>. Find the purple box ' + pm(1) + '. Read the words to your partner.', 'Tap <b>On the board</b> ' + pm(2) + ', or press <b>W</b>. Tap a wrong answer. Then tap the right one.', 'Close it. Tap <b>Answer cards</b> ' + pm(3) + '. These are cards to print, cut and hold up.']) +
      '</div><div>' + shotp(P('npstrip'), (1165, 478, 1592, 722), [(1, 1388, 538), (2, 1540, 616), (3, 1352, 684)]) + '<div style="height:6px"></div>' + shotp(P('npboard'), (195, 270, 1405, 630)) + '</div></div>'
@@ -316,7 +317,7 @@ page('a6', act(6, 'Number Fluency', 'A short drill of fast facts every day. Open
      '<p class="cap" style="font-size:11.6px"><span class="m p">1</span> Your groups <span class="m p">2</span> Grade and level <span class="m p">3</span> Run a drill <span class="m p">4</span> Print practice <span class="m p">5</span> Follow the ladder</p></div></div>'
      '<h2 style="margin-top:8px"><span class="sq">10</span>My answers</h2><div style="display:grid;grid-template-columns:repeat(5,1fr);gap:7px">' +
      ''.join(f'<div class="abox" style="border:2px solid var(--ink);border-radius:8px;height:50px;padding:4px">{m(i)}</div>' for i in range(1, 11)) + '</div>'
-     '<div class="cols" style="align-items:start"><div>' + shotp(P('nfgoal'), None) + '</div><div><div class="lab" style="margin-top:0">Thumbs up or thumbs down</div><p>The class shows thumbs. You tap once for each problem: did most of the class get it?</p><p>Meet the goal, and there is a bigger celebration at the end. Nothing is saved about students.</p>'
+     '<div class="cols" style="align-items:start;grid-template-columns:.78fr 1.22fr"><div>' + shotp(P('nfgoal'), None) + '</div><div><div class="lab" style="margin-top:0">Thumbs up or thumbs down</div><p>The class shows thumbs. You tap once for each problem: did most of the class get it?</p><p>Meet the goal, and there is a bigger celebration at the end. Nothing is saved about students.</p>'
      '<div class="card2" style="margin-top:4px">' + '<h2>We will use it for</h2>' + pick(['Daily drill', 'Warm-up', 'Morning entry work', 'Homework']) + ln('Our first level', 'Our goal') + '</div></div></div>' +
      tip('Use it any time: a <b>warm-up</b>, <b>morning entry work</b> or <b>homework</b>. <b>Print practice</b> has sheets with keys.') + team('When will you use it this week? Done early? Change over and run a second drill.') + done('you have run one round and chosen your level.'))
 
@@ -491,10 +492,10 @@ page('exit', '<div class="kick">Last page</div><h1>Exit ticket</h1><p class="sub
 ids = [p[0] for p in PAGES]
 for k, v in PG.items(): assert ids.index(k) + 1 == v, (k, v, ids.index(k) + 1)
 assert len(PAGES) % 4 == 0, 'a folded booklet needs a multiple of 4 pages'
-out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ready to teach Elementary Math with the site · PD book</title><link rel="stylesheet" href="book.css"></head><body>']
+out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Jan 3 PD Static: Teacher</title><link rel="stylesheet" href="book.css"></head><body>']
 USED = set()   # the ids of the places to write in (marks.py)
 for n, (pid, cls, body, foot) in enumerate(PAGES, 1):
-    ft = f'<div class="foot"><span><b>Elementary Math</b> · PD book</span><span class="pn">{n}</span></div>' if foot else ''
-    out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}">{mark(pid, body, USED)}{ft}</section>')
+    ft = f'<div class="foot"><span><b>Elementary Math</b> · PD book</span>{go_foot(pid)}<span class="pn">{n}</span></div>' if foot else ''
+    out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}">{tabs(pid, mark(pid, body, USED))}{ft}</section>')
 open(os.path.join(HERE, 'book.html'), 'w').write('\n'.join(out) + '</body></html>\n')
 print(len(PAGES), 'pages')
