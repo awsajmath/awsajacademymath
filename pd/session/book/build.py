@@ -309,7 +309,7 @@ page('a5b', '<div class="kick">Activity 5 · Done early, or for later</div><div 
 
 # ---------------------------------------------------------------- 6 fluency
 page('a6', act(6, 'Number Fluency', 'A short drill of fast facts every day. Open it from the top bar, or with <b>Fluency</b> in a lesson.') +
-     roles('You are the teacher. Run the drill.', 'You are the class. Write each answer in your own book.', 'Look at the level. Is it right for your class?') +
+     roles('You are the teacher. Run the drill.', 'You are the class. Write each answer on paper, or in a paper book.', 'Look at the level. Is it right for your class?') +
      '<div style="display:grid;grid-template-columns:1fr 92mm;gap:12px;align-items:start"><div>' +
      steps(['Tap <b>Number Fluency</b>. Tap your group, or your grade and level.', 'Under Run a drill, tap <b>Settings</b>. Turn on <b>Class goal and confetti</b>. (It starts turned off.) Tap <b>Close</b>.', 'Tap <b>Start today&rsquo;s round</b>. Pick 5 seconds for today. Then <b>Start the round</b>.', 'The class writes the answers. The teacher watches.', 'At the end, tap <b>Show the answer</b>. For each problem: <b>Most got it</b> or <b>Not yet</b>.']) +
      '</div><div>' + shotp(P('nf'), (165, 80, 1445, 895), [(1, 925, 158), (2, 905, 352), (3, 330, 545), (4, 755, 545), (5, 1180, 545)]) +
