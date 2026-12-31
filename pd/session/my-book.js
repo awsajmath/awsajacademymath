@@ -48,7 +48,7 @@
   }
   function btn(e, f) { e.tabIndex = 0; e.setAttribute('role', 'button'); e.addEventListener('click', f); e.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(); } }); }
   function keep(id, v) { if (v) B[who].v[id] = v; else delete B[who].v[id]; if (/^cover-/.test(id)) names(); save(); }
-  function names() { ['A', 'B'].forEach(function (w) { var n = B[w].v[nameId()]; $('n' + w).textContent = n ? n.trim().slice(0, 24) : 'Partner ' + w; }); }
+  function names() { $('wB').firstChild.textContent = get(KEY + 'solo') ? '+' : 'B'; ['A', 'B'].forEach(function (w) { var n = B[w].v[nameId()]; $('n' + w).textContent = n ? n.trim().slice(0, 24) : w === 'B' && get(KEY + 'solo') ? 'Add a partner' : 'Partner ' + w; }); }
   function nameId() { return 'cover-my-name'; }
   function show() { for (var k in F) F[k].set(B[who].v[k]); $('wA').setAttribute('aria-pressed', who === 'A'); $('wB').setAttribute('aria-pressed', who === 'B'); names(); put(KEY + 'who', who); }
   // ---------- answers to tap instead of typing
@@ -69,14 +69,14 @@
   // a link that would open a new tab opens in the Site view (PDFs still open in a tab)
   ['fPair', 'fSite'].forEach(function (f) { $(f).addEventListener('load', function () { var d; try { d = $(f).contentDocument; } catch (e) { return; } if (!d) return; d.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (!a || !a.target || /\.pdf($|\?)/.test(a.href) || a.origin !== location.origin) return; e.preventDefault(); e.stopPropagation(); if (/\/pd\/book\/$/.test(a.href)) view('Book'); else site(a.href); }, true); }); });
   $('vBook').onclick = function () { view('Book'); }; $('vPair').onclick = function () { view('Pair'); }; $('vSite').onclick = function () { view('Site'); };
-  $('wA').onclick = function () { who = 'A'; show(); }; $('wB').onclick = function () { who = 'B'; show(); }; $('bk').onclick = function () { go(cur - 1); }; $('nx').onclick = function () { go(cur + 1); }; addEventListener('resize', function () { size(); if (doc) go(cur); });
+  $('wA').onclick = function () { who = 'A'; show(); }; $('wB').onclick = function () { if (get(KEY + 'solo')) return start(); who = 'B'; show(); }; $('bk').onclick = function () { go(cur - 1); }; $('nx').onclick = function () { go(cur + 1); }; addEventListener('resize', function () { size(); if (doc) go(cur); });
 
   // ---------- the first card (whose books) and Clear
-  function start() { ['A', 'B'].forEach(function (w) { $('in' + w).value = B[w].v['cover-my-name'] || ''; }); $('hello').hidden = false; $('inA').focus(); }
+  function start() { ['A', 'B'].forEach(function (w) { $('in' + w).value = B[w].v['cover-my-name'] || ''; }); $('hello').hidden = false; $(B.A.v['cover-my-name'] ? 'inB' : 'inA').focus(); }
   $('hello').onsubmit = function (e) {
     e.preventDefault(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
     ['A', 'B'].forEach(function (w) { var o = w === 'A' ? 'B' : 'A'; if (n[w]) B[w].v['cover-my-name'] = n[w]; if (n[o]) B[w].v['cover-my-partner'] = n[o]; put(KEY + w, JSON.stringify(B[w])); });
-    put(KEY + 'met', 1); $('hello').hidden = true; show(); save();
+    put(KEY + 'met', 1); put(KEY + 'solo', n.B ? '' : 1); if (!n.B) who = 'A'; $('hello').hidden = true; show(); save();
   };
   $('clr').onclick = function () { $('sureN').textContent = $('n' + who).textContent; $('sure').hidden = false; $('no1').focus(); }; $('no1').onclick = function () { $('sure').hidden = true; };
   $('yes1').onclick = function () { B[who] = { v: {} }; $('sure').hidden = true; show(); save(); $('saved').textContent = 'This book is empty now.'; };
