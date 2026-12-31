@@ -2,7 +2,7 @@
 // the grade page, the strand page, the lesson player and the End of lesson card for one lesson; at most one assessment a day for a
 // Grade 3 group in January; REQUIRED / SUGGESTED tags and the one rule line on every page.
 // State: two groups saved in the browser (Tigers: Grade 3 Standard; Falcons: Intervention, Multiplication and Division from Grade 2,
-// following the Grade 3 calendar). The day is pretended to be Sun 3 Jan 2027 (window.AWSAJ_TODAY).
+// following the Grade 3 calendar). The day is pretended to be Sun 3 Jan 2027, the day before school starts (window.AWSAJ_TODAY).
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/one_calendar_test.js PORT
 'use strict';
 require('./teacher_view.js');
@@ -36,16 +36,16 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
     const W = AwsajWhen, D = await AwsajProgressPage.loadAll(), T = AwsajTeaching, g = T.store.get().groups[0], v = T.view(g, D), A = T.assess(v, D);
     const jan = A.all.filter(x => x.date >= '2027-01-01' && x.date <= '2027-01-31' && !x.wkSkip && x.state !== 'x');
     const per = {}; jan.forEach(x => { per[x.date] = (per[x.date] || 0) + 1; });
-    return { d1: W.daysBefore('2026-12-20', '2027-01-06'), d2: W.daysBefore('2027-01-03', '2027-01-06'), per, jan: jan.map(x => x.date + ' ' + x.kind + (x.req ? ' REQ' : ' sug')),
+    return { d1: W.daysBefore('2026-12-20', '2027-01-07'), d2: W.daysBefore('2027-01-04', '2027-01-07'), per, jan: jan.map(x => x.date + ' ' + x.kind + (x.req ? ' REQ' : ' sug')),
       quizSkip: A.all.filter(x => x.kind === 'quiz' && x.wkSkip).length, req: A.all.filter(x => x.req).map(x => x.kind), sug: A.all.filter(x => !x.req).map(x => x.kind),
       up: A.up && [A.up.kind, A.up.date], rule: W.RULE, oa: (A.all.find(x => x.key === 'strand:operations-algebra:d:1') || {}).date };
   });
-  ok(H.d1 === 3 && H.d2 === 3, 'school days before Wed 6 Jan from Sun 20 Dec and Sun 3 Jan are 3 and 3: ' + H.d1 + ', ' + H.d2);
+  ok(H.d1 === 3 && H.d2 === 3, 'school days before Thu 7 Jan from Sun 20 Dec and Mon 4 Jan are 3 and 3: ' + H.d1 + ', ' + H.d2);
   ok(Object.values(H.per).every(n => n <= 1), 'Tigers: at most one assessment a day in January: ' + JSON.stringify(H.per));
-  // 21 Dec: every assessment on its own step in the pacing (Tim, 17 Dec: tests take their own day). G3 Standard W15 (Sun 3 to
-  // Wed 6): 3 lessons, then the unit post-assessment on Wed 6; W16: OA domain exam Sun 10, Base Ten domain exam Mon 11 (after
+  // 21 Dec: every assessment on its own step in the pacing (Tim, 17 Dec: tests take their own day). G3 Standard W15 (Mon 4 to
+  // Thu 7): 3 lessons, then the unit post-assessment on Thu 7; W16: OA domain exam Sun 10, Base Ten domain exam Mon 11 (after
   // the OA block, Tim 15 Dec), Fractions strand assessment Tue 12
-  ok(H.jan.some(x => /2027-01-06 domain REQ/.test(x)) && H.jan.some(x => /2027-01-10 domain REQ/.test(x)) && !H.jan.some(x => / unit /.test(x)), 'S01 B (23 Dec): OA domain assessment Wed 6, the last day of its domain, in place of the unit assessment; Base Ten Sun 10 (required): ' + H.jan.join(', '));
+  ok(H.jan.some(x => /2027-01-07 domain REQ/.test(x)) && H.jan.some(x => /2027-01-10 domain REQ/.test(x)) && !H.jan.some(x => / unit /.test(x)), 'S01 B (23 Dec): OA domain assessment Thu 7, the last day of its domain, in place of the unit assessment; Base Ten Sun 10 (required): ' + H.jan.join(', '));
   ok(H.jan.some(x => /2027-01-12 strand REQ/.test(x)) && H.jan.filter(x => / strand2 sug/.test(x)).length === 4, 'next strand assessment Tue 12 (required), strand again (OA and Base Ten strands) on the next free days: ' + H.jan.join(', '));
   ok(H.rule === 'Required: the strand assessment before a strand is first taught (often day 1 of a domain), and the domain assessment at the end of each domain. Intervention groups also take the strand retest (Form B) at the end of the domain. The rest are suggested.', 'the rule line (20 Dec): ' + H.rule);
   ok(H.oa === '2026-12-15', 'the Operations and Algebra strand assessment is on its own day in W14, Tue 15 Dec, before its first lesson, not the domain\'s day 1: ' + H.oa);
@@ -74,7 +74,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
       req: t ? t.querySelectorAll('[data-aw-req="1"]').length : 0, sug: t ? t.querySelectorAll('[data-aw-req="0"]').length : 0, where: t ? t.querySelectorAll('[data-aw-where]').length : 0,
       skip: t ? t.querySelectorAll('[data-mt-skip]').length : 0, rule: !!document.querySelector('.mt-coming [data-aw-rule]') }; });
   ok((MT.l || '').indexOf(LINE) === 0, 'My Teaching: today tile says "' + LINE + '": ' + MT.l);
-  ok(/strand2.*2027-01-05/.test(MT.fw || ''), 'My Teaching: Falcons strand retest on Tue 5 Jan (the soonest assessment on the poster), before the domain assessment on Wed 6 Jan (Tim, 25 Dec: both tests): ' + MT.fw);
+  ok(/strand2.*2027-01-06/.test(MT.fw || ''), 'My Teaching: Falcons strand retest on Wed 6 Jan (the soonest assessment on the poster), before the domain assessment on Thu 7 Jan (Tim, 25 Dec: both tests): ' + MT.fw);
   ok(MT.req >= 1 && MT.sug >= 1, 'My Teaching: REQUIRED and SUGGESTED tags: ' + MT.req + ' / ' + MT.sug);
   ok(MT.where >= 3, 'My Teaching: unit and domain lines: ' + MT.where);
   ok(MT.skip >= 1, 'My Teaching: Skip on a suggested one (S02: the small suggested line under the required Upcoming assessment)');
@@ -96,7 +96,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
   const GP = await p.evaluate(() => { const U = document.querySelector('#maUnits');
     return { days: U.querySelector('[data-gp-days]').textContent, meta: U.querySelector('[data-block-summary]').textContent, pace: (U.querySelector('[data-pace-count=Standard]') || {}).textContent,
       req: U.querySelectorAll('#maLessonList [data-aw-req="1"]').length, sug: U.querySelectorAll('#maLessonList [data-aw-req="0"]').length, txt: U.querySelector('[data-gp-countdown]').textContent }; });
-  ok(GP.days === '3', 'grade page: 3 school days before the domain assessment (Wed 6 Jan, S01 B): ' + GP.days);
+  ok(GP.days === '3', 'grade page: 3 school days before the domain assessment (Thu 7 Jan, S01 B): ' + GP.days);
   ok(/school days before the domain assessment/.test(GP.txt), 'grade page: countdown wording: ' + GP.txt);
   ok(/^This week, W15/.test(GP.meta) && GP.pace === '40 lessons', 'grade page: the domain has 40 lessons, as Home and My Teaching: ' + GP.meta + ' / ' + GP.pace);
   ok(GP.req >= 1 && GP.sug >= 1, 'grade page: REQUIRED and SUGGESTED tags on the assessments: ' + GP.req + ' / ' + GP.sug);
@@ -130,7 +130,7 @@ const LINE = 'Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 
     ua: (document.querySelector('#flEnd .fe-t.ua') || {}).textContent || '', req: document.querySelectorAll('#flEnd .fe-t.ua [data-aw-req]').length, where: !!document.querySelector('#flEnd .fe-t.ua [data-aw-where]') }));
   ok(EC.meta.indexOf('Grade 3 · ' + LINE) === 0, 'End card: "Grade 3 · ' + LINE + '": ' + EC.meta);
   ok(/Week 15 · lesson 39 of 40/.test(EC.nl || ''), 'End card next lesson: ' + EC.nl);
-  ok(/Wed 6 Jan · Week 15/.test(EC.ua) && EC.req === 1 && EC.where, 'End card upcoming assessment: day, week, tag, domain line: ' + EC.ua.replace(/\s+/g, ' ').slice(0, 160));
+  ok(/Thu 7 Jan · Week 15/.test(EC.ua) && EC.req === 1 && EC.where, 'End card upcoming assessment: day, week, tag, domain line: ' + EC.ua.replace(/\s+/g, ' ').slice(0, 160));
 
   ok(!errs.length, 'no page errors: ' + errs.join(' | ').slice(0, 300));
   console.log(`one_calendar: ${passes} passed, ${fails} failed`);
