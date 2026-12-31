@@ -12,6 +12,7 @@ html[data-tk-theme="dark"] .wy { --pb-edge: #c8d6e6; --pb-mat: #16201a; --pb-zon
 .wyt .pb-card.sel .pb-cardb { stroke: var(--accent); stroke-width: 7; }
 .wyt .pb-card text { pointer-events: none; }
 .wyt .pb-qt { fill: var(--q); }
+.wyt .pb-zero { fill: #fff; stroke: #5b6675; stroke-width: 3; stroke-dasharray: 8 6; pointer-events: none; }
 .wyt .pb-slot rect { fill: var(--q-soft); stroke: var(--q); stroke-width: 3; stroke-dasharray: 10 7; cursor: pointer; }
 .wyt .pb-slot text { fill: var(--q); pointer-events: none; }
 .wyt .pb-slot.sel rect { stroke: var(--accent); stroke-width: 5; }
