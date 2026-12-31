@@ -2,7 +2,7 @@
 const { chromium } = require('playwright'); const path = require('path');
 (async () => {
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 900, height: 1200 } });
-  await p.goto('file://' + path.join(__dirname, 'book.html')); await p.evaluate(() => document.fonts.ready);
+  await p.goto('file://' + path.join(__dirname, 'book.html')); await p.emulateMedia({ media: 'print' }); await p.evaluate(() => document.fonts.ready);
   const bad = await p.evaluate(() => [...document.querySelectorAll('.page')].map(g => { const f = g.querySelector('.foot'), R = g.getBoundingClientRect(), lim = (f ? f.getBoundingClientRect().top : R.bottom) - 1; let y = 0, x = 0, last = 0;
     g.querySelectorAll('*').forEach(e => { if (e.closest('.foot,.shot,.gband,.art')) return; const r = e.getBoundingClientRect(); if (!r.height) return; y = Math.max(y, r.bottom - lim); x = Math.max(x, r.right - R.right + 40); });
     return g.dataset.n + ':' + g.id + (y > 0 ? ' too long ' + Math.round(y) : '') + (x > 0 ? ' too wide ' + Math.round(x) : ''); }).filter(x => x.includes('too')));

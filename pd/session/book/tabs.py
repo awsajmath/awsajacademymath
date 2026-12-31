@@ -34,4 +34,10 @@ def tabs(pid, html):
             r = d.new_tag('div'); r['class'] = 'gorow'; r.append(t); d.select(where)[0].insert_before(r)
     for k in d.select('.tagkey'): k.append(BeautifulSoup(' Go there and do the steps. ' + BACK + ' Come back to answer or tick.', 'html.parser'))
     return str(d)
-def foot(pid): return f'<a class="fgo" href="{SITE}">Open the site</a>' if pid in PLAN else ''
+NAV = [('today', '0'), ('a1', '1a'), ('a1b', '1b'), ('a2', '2'), ('a4', '2b'), ('a3', '3'), ('a3b', '3b'), None, ('a4b', '4a'), ('a4t', '4b'), ('a4s', '4c'), ('a4c', '4d'), ('a5', '5'), ('a6', '6'), ('a7', '7'), ('a8', '8'), ('exit', 'Exit')]
+def nav(pid):
+    """The row at the foot of every page of the PDF: each activity links to its page, and this page's number is filled in. Print only: the
+    book on the computer has a bar of its own. The numbers are those of the slides (no in live-link.js)."""
+    here = {'a5b': 'a5'}.get(pid, pid)
+    return ('<span class="nav">' + ''.join('<u></u>' if x is None else f'<a href="#{x[0]}"{" class=on" if x[0] == here else ""}>{x[1]}</a>' for x in NAV)
+            + f'<a class="fgo" href="{SITE}">Open the site</a></span>')

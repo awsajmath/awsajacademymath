@@ -6,7 +6,7 @@ When the PD date changes, make it again (first_steps.js), then the pictures (cap
 The look and the helpers come from the older book (pd/jan3/workbook), which stays as it was."""
 import os, json
 from marks import mark
-from tabs import tabs, foot as go_foot
+from tabs import tabs, nav
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.path.join(HERE, '..', 'img')
@@ -495,7 +495,7 @@ assert len(PAGES) % 4 == 0, 'a folded booklet needs a multiple of 4 pages'
 out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Jan 3 PD Static: Teacher</title><link rel="stylesheet" href="book.css"></head><body>']
 USED = set()   # the ids of the places to write in (marks.py)
 for n, (pid, cls, body, foot) in enumerate(PAGES, 1):
-    ft = f'<div class="foot"><span><b>Elementary Math</b> · PD book</span>{go_foot(pid)}<span class="pn">{n}</span></div>' if foot else ''
+    ft = f'<div class="foot"><span><b>Elementary Math</b> · PD book</span>{nav(pid)}<span class="pn">{n}</span></div>' if foot else f'<div class="foot navonly">{nav(pid)}</div>'
     out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}">{tabs(pid, mark(pid, body, USED))}{ft}</section>')
 open(os.path.join(HERE, 'book.html'), 'w').write('\n'.join(out) + '</body></html>\n')
 print(len(PAGES), 'pages')

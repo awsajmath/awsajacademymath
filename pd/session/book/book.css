@@ -253,5 +253,9 @@ h2 .act{border:0;padding:0}h2 .act .t{font-size:13px;padding:3px 12px}
 h2>.go,h2>.back{margin-left:auto}.card2.w>h2:has(>.go,>.back)::after{margin-left:0}
 .tagkey{margin:6px 0 0!important;line-height:1.75}#a4b .gorow+ol{margin-bottom:0}#a4b .fill td{height:42px!important}#a2 .fill td{height:34px!important}
 .gorow{margin:0 0 3px;line-height:1}.done .back,.sub .go,.lab .back{margin-right:7px}.lab .back{letter-spacing:.02em;text-transform:none}
-.foot .fgo{color:var(--blue);font:700 10px Archivo;text-decoration:underline;margin-left:auto;margin-right:14px}
+/* the row of activity numbers at the foot of the PDF (print only) */
+.foot{bottom:5.5mm;padding-top:4px;height:25px}.foot .nav{display:flex;align-items:center;gap:3px}.foot .nav a{color:var(--ink);text-decoration:none;font:800 10.5px/15px Archivo;min-width:20px;text-align:center;border:1.5px solid var(--ink);border-radius:5px;padding:0 3px;background:#fff}.foot .nav a.on{background:var(--ink);color:#FFD978}.foot .nav u{width:7px}
+.foot .nav a.fgo{border:0;background:none;color:var(--blue);text-decoration:underline;margin-left:7px}
+.navonly{border-top:0;justify-content:center}
+@media screen{.foot .nav,.navonly{display:none}}
 #a2 .steps li{padding:3.6px 0}#a2 .card2{margin-top:7px}
