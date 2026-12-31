@@ -5,6 +5,7 @@ first-steps.json: the first assessment and the first lesson of each grade, read 
 When the PD date changes, make it again (first_steps.js), then the pictures (capture.js), then this file and render.js.
 The look and the helpers come from the older book (pd/jan3/workbook), which stays as it was."""
 import os, json
+from marks import mark
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = os.path.join(HERE, '..', 'img')
@@ -170,7 +171,7 @@ page('a1b', act(1, 'Choose a pace', 'A grade level group follows one of three pa
 # ---------------------------------------------------------------- 2 groups
 ORDER = ['See where we are in the year', 'Give the strand assessment, Form A', 'Mark it. Find each starting grade', 'Make 1 to 3 groups', 'Teach the first lesson', 'Give the domain assessment']
 ORDER_MIX = (3, 0, 5, 2, 4, 1)
-def order(mix=False): return ('<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:5px">' + ''.join('<div style="border:2px solid var(--ink);border-radius:9px;padding:5px 6px 6px;font-size:12px;line-height:1.25;background:#fff">' + ('<i style="display:block;width:24px;height:22px;border:2px solid var(--ink);border-radius:5px"></i>' if mix else m(i + 1)) + f'<div style="margin-top:3px">{ORDER[i]}</div></div>' for i in (ORDER_MIX if mix else range(6))) + '</div>')
+def order(mix=False): return ('<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:5px">' + ''.join('<div style="border:2px solid var(--ink);border-radius:9px;padding:5px 6px 6px;font-size:12px;line-height:1.25;background:#fff">' + ('<i class="ordbox" style="display:block;width:24px;height:22px;border:2px solid var(--ink);border-radius:5px"></i>' if mix else m(i + 1)) + f'<div style="margin-top:3px">{ORDER[i]}</div></div>' for i in (ORDER_MIX if mix else range(6))) + '</div>')
 AGAIN = '<b>New domain or strand?</b> Assess again, then make new groups.'
 page('a2', act(2, 'How to make groups', 'Today is practice. Real groups come after the strand assessment.') +
      '<h2 style="margin-top:2px"><span class="sq">O</span>How groups are made: put it in order</h2><p style="margin:-3px 0 0;font-size:13px">Number the steps from 1 to 6. ' + AGAIN + '</p>' + order(True) +
@@ -482,7 +483,7 @@ def big(n, t, body): return f'<div style="display:flex;gap:10px;align-items:flex
 L3 = '<div class="wl" style="margin-left:0;height:29px"></div>' * 3
 page('exit', '<div class="kick">Last page · tear off · hand in at the door</div><h1>Exit ticket</h1>' + row(('Grades I teach', 1), ('Teacher or instructional assistant', 1.5)) +
      big(1, 'My first assessment is on this day. I make my real groups after it.', row(('Day', 1), ('My first lesson', 2))) + big(2, 'One thing I will try this week:', L3) + big(3, 'One question I still have:', L3) +
-     big(4, 'How ready do I feel to teach my first lesson?', '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px">' + ''.join(f'<div style="border:2px solid var(--ink);border-radius:10px;padding:12px 6px;text-align:center;font:600 15px Archivo"><span style="font:700 22px Fraunces;display:block">{n}</span>{t}</div>' for n, t in [(1, 'Not yet'), (2, 'A little'), (3, 'Mostly'), (4, 'Ready')]) + '</div>') +
+     big(4, 'How ready do I feel to teach my first lesson?', '<div class="rate" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px">' + ''.join(f'<div style="border:2px solid var(--ink);border-radius:10px;padding:12px 6px;text-align:center;font:600 15px Archivo"><span style="font:700 22px Fraunces;display:block">{n}</span>{t}</div>' for n, t in [(1, 'Not yet'), (2, 'A little'), (3, 'Mostly'), (4, 'Ready')]) + '</div>') +
      big(5, 'What would help me most next?', '<div style="margin-top:6px">' + ''.join(f'<span class="pk" style="font-size:14px;padding:4px 12px;margin:3px">{t}</span>' for t in ['Making groups', 'The lesson screen', 'Tools', 'Teaching in groups', 'Assessments', 'Number Fluency', 'Someone to watch a lesson']) + '</div>') +
      '<div style="margin-top:auto;text-align:center;font:400 italic 22px Fraunces;color:var(--blue)">Thank you. Have a great first week.</div>')
 
@@ -491,8 +492,9 @@ ids = [p[0] for p in PAGES]
 for k, v in PG.items(): assert ids.index(k) + 1 == v, (k, v, ids.index(k) + 1)
 assert len(PAGES) % 4 == 0, 'a folded booklet needs a multiple of 4 pages'
 out = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ready to teach Elementary Math with the site · PD book</title><link rel="stylesheet" href="book.css"></head><body>']
+USED = set()   # the ids of the places to write in (marks.py)
 for n, (pid, cls, body, foot) in enumerate(PAGES, 1):
     ft = f'<div class="foot"><span><b>Elementary Math</b> · PD book</span><span class="pn">{n}</span></div>' if foot else ''
-    out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}">{body}{ft}</section>')
+    out.append(f'<section class="page {cls}" id="{pid}" data-n="{n}">{mark(pid, body, USED)}{ft}</section>')
 open(os.path.join(HERE, 'book.html'), 'w').write('\n'.join(out) + '</body></html>\n')
 print(len(PAGES), 'pages')
