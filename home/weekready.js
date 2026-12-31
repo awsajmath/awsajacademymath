@@ -50,7 +50,7 @@
   function daysOf(wk) {
     var d = ((window.PACING || {}).weekDates || {})[wk], out = []; if (!d || !d.start) return out;
     var a = d.start.split('-'), x = new Date(+a[0], a[1] - 1, +a[2]);
-    for (var i = 0; i < 7; i++) { var s = x.getFullYear() + '-' + ('0' + (x.getMonth() + 1)).slice(-2) + '-' + ('0' + x.getDate()).slice(-2); if (s > (d.end || d.start)) break; out.push(s); x.setDate(x.getDate() + 1); }
+    for (var i = 0; i < 7; i++) { var s = x.getFullYear() + '-' + ('0' + (x.getMonth() + 1)).slice(-2) + '-' + ('0' + x.getDate()).slice(-2); if (s > (d.end || d.start)) break; if ((d.off || []).indexOf(s) < 0) out.push(s); x.setDate(x.getDate() + 1); }
     return typeof d.days === 'number' && d.days < out.length ? out.slice(0, Math.max(0, d.days)) : out;
   }
   function nextWeek(wk) { var W = (window.PACING || {}).weekDates || {}; return Object.keys(W).filter(function (k) { return W[k] && W[k].start && wn(k) > wn(wk) && daysOf(k).length; }).sort(function (a, b) { return wn(a) - wn(b); })[0] || ''; }

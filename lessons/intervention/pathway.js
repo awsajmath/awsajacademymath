@@ -654,7 +654,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     if (sdMemo) return sdMemo; const W = siteWeeks() || (calFile() || {}).weekDates; if (!W || !Object.keys(W).length) return null;
     const wn = k => parseInt(String(k).replace(/\D/g, ''), 10) || 0, out = [];
     Object.keys(W).filter(k => W[k] && W[k].start && !W[k].extra).sort((a, b) => wn(a) - wn(b)).forEach(k => { const w = W[k], d = [];
-      for (let x = toD(w.start), z = toD(w.end || w.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) d.push(ymd(x));
+      for (let x = toD(w.start), z = toD(w.end || w.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) if ((w.off || []).indexOf(ymd(x)) < 0) d.push(ymd(x));
       out.push(...(typeof w.days === 'number' && w.days >= 0 && w.days < d.length ? d.slice(0, w.days) : d)); });
     return (sdMemo = out);
   }

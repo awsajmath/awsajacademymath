@@ -78,7 +78,7 @@ function serve() {
       return { out, keys, units, sn };
     });
     const wd = {}; Object.keys(P.weekDates).forEach(k => { const w = P.weekDates[k]; if (!w || !w.start) return; const o = { start: w.start, end: w.end || w.start };
-      if (typeof w.days === 'number') o.days = w.days; if (w.extra) o.extra = w.extra; wd[k] = o; });
+      if (typeof w.days === 'number') o.days = w.days; if (w.off) o.off = w.off; if (w.extra) o.extra = w.extra; wd[k] = o; });
     const grades = got.out, data = { v: 1, src, weekDates: wd, grades, lk: got.keys, un: got.units, sn: got.sn };
     const txt = '/* The school calendar for the stand-alone strand pages (lessons/intervention/pathway.js loads it when the home app\'s\n' +
       '   data is not on the page). MADE BY lessons/_kit/build_calendar.js from index.html: do not edit by hand.\n' +
