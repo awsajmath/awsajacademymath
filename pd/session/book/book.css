@@ -244,3 +244,4 @@ h2 .act{border:0;padding:0}h2 .act .t{font-size:13px;padding:3px 12px}
 .yt{position:relative}.yt::after{content:"YOUR TURN";position:absolute;right:9px;top:8px;font:800 10px/1 Archivo;letter-spacing:.1em;background:var(--red);color:#fff;border-radius:999px;padding:4px 9px}
 #a5b .kick{display:inline-block;align-self:flex-start;border:2.5px solid var(--ink);border-radius:999px;background:#F6C96A;color:var(--ink);font:800 11.5px Archivo;letter-spacing:.04em;text-transform:none;padding:3px 12px;margin-bottom:6px}
 #a4s .card2,#a4s .tip{margin-top:8px}#a4s .card2{padding-bottom:6px}#a4s .fill td{height:36px!important;padding:3px 8px}#a4s .steps li{padding:3.5px 0}#a8 .fill td{height:29px;padding:2px 8px}#a8 .card2,#a8 .drive{margin-top:9px}#a4b .two{margin:6px 0}#a4b .card2{margin-top:7px}
+#today table td{padding:2.5px 6px}#today .card2{margin-top:8px}#today .steps li{padding:4px 0}#today .cols{margin-top:7px}
