@@ -19,7 +19,7 @@ const we = async q => { await tap(q, 'We Do'); await w(q, 1300); };
 const SHOTS = {
   'home-start': [0, H], 'setup1': [0, H, q => setup(q, 1)], 'setup3': [0, H, q => setup(q, 3)],
   'setup4': [0, H, async q => { await setup(q, 3); await tap(q, 'Make my groups now'); await w(q, 700); await tap(q, '+ Add a group'); await w(q, 700); await tap(q, '+ Add a group'); }],
-  'home': [1, H], 'myteaching': [1, H, q => tap(q, 'My Teaching'), 2000], 'week': [1, H, q => tap(q, 'Get this week ready')],
+  'home': [1, H], 'myteaching': [1, H, q => tap(q, 'My Teaching'), 2000], 'delgroups': [1, H, async q => { await tap(q, 'My Teaching'); await w(q, 900); await tap(q, 'My groups'); await w(q, 700); await q.locator('[data-act=delgroups]').click(); }], 'week': [1, H, q => tap(q, 'Get this week ready')],
   'lesson': [1, H, q => tap(q, 'Lesson')], 'show': [1, H, async q => { await tap(q, 'Lesson'); await w(q, 600); await exact(q, 'Extra'); }],
   'grouppop': [1, H, async q => { await tap(q, 'Lesson'); await w(q, 600); await tap(q, 'Group'); }],
   'grade': [1, H, q => q.evaluate(() => [...document.querySelectorAll('button')].filter(e => e.offsetParent && e.innerText.trim() === '3')[0].click())],
