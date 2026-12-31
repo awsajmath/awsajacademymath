@@ -131,11 +131,11 @@ slide('lp', 'The lesson player', 'a first look', '<div class="map"><div class="h
       notes='This is the screen they teach every lesson from. Tap each number. Ask the room what they think it does before you tap. One sentence each: they try it next. Guide, Support and Tools come back in Session 2.', cut='Show only 1, 2 and 5.')
 slide('lp', 'Take a tour', 'of your own first lesson', two(
       '<div class="hunt">' + ''.join(f'<label><input type="checkbox"><i class="n">{i}</i><span>{t}</span></label>' for i, t in enumerate((
-      'Open <b>your first lesson</b> from the pair page, number 2b.', 'Lesson parts: tap <b>We Do</b>. Then <b>Next</b> and <b>Back</b>.', 'Tap <b>PDF</b>, then <b>Both</b>, then <b>Slides</b>.',
+      'Open <b>your first lesson</b> from the pair page, number 2b. Do 4 tips open? Read them and tap <b>Next</b>.', 'Lesson parts: tap <b>We Do</b>. Then <b>Next</b> and <b>Back</b>.', 'Tap <b>PDF</b>, then <b>Both</b>, then <b>Slides</b>. Does a note open? Tap <b>Skip</b>.',
       'Tap the <b>Pen</b>. Circle something. Tap <b>Clear</b>.', 'Tap <b>Back to Home</b>.'), 1)) + '</div>',
       '<div class="side"><p class="tip"><b>In your book:</b> 3 things I found, and one thing I want to try.</p>'
-      '<p class="tip w"><b>Done early?</b> Look at the <b>Guide</b>. What does it tell you to say?</p></div>'), secs=120, who='Pairs', lab='2b',
-      notes='Only the way around today. The tools, the supports and teaching a We Do come in Session 2. Swap who is on the computer after number 3. If a pair is lost, Back to Home always works.', cut='Do 1, 2 and 5.')
+      '<p class="tip w"><b>Done early?</b> Look at the <b>Guide</b>. What does it tell you to say?</p></div>'), secs=150, who='Pairs', lab='2b',
+      notes='The first lesson on a computer opens with 4 short tips. Nothing else works until a pair reads them or taps Skip. A computer that has opened a lesson before shows no tips. In PDF, a note called Start the lesson can open: tap Skip. Only the way around today. The tools, the supports and teaching a We Do come in Session 2. Swap who is on the computer after number 3. If a pair is lost, Back to Home always works.', cut='Do 1, 2 and 5.')
 # ---------------------------------------------------------------- 3 Assessment
 QS = [('Strand assessment, before a strand is first taught', 0), ('Unit pre and post assessments', 1), ('Domain assessment, at the end of a domain', 0), ('Weekly quiz', 1)]
 slide('3', 'Required or suggested?', 'stand up for required', '<div class="rs">' + ''.join(
@@ -306,7 +306,7 @@ TASKS = [(['Open the site in its own tab. Bookmark it: Ctrl+D.', 'Tap your grade
  (['Tap Help, then Show me this page.', 'Send one real note with Feedback.'], '', ''),
  (['We both have our groups.', 'Our first assessment has a day.', 'We each taught one We Do.', 'Write your own exit ticket in your book.'], '', '')]
 assert len(TASKS) == len(PARTS)
-TOUR = (['Open your first lesson below.', 'Tap We Do in the lesson parts. Then Next and Back.', 'Tap PDF, then Both, then Slides.', 'Tap the Pen. Circle something. Tap Clear.', 'Tap Back to Home.'], 'less1', '')
+TOUR = (['Open your first lesson below. Do 4 tips open? Read them and tap Next.', 'Tap We Do in the lesson parts. Then Next and Back.', 'Tap PDF, then Both, then Slides. Does a note open? Tap Skip.', 'Tap the Pen. Circle something. Tap Clear.', 'Tap Back to Home.'], 'less1', '')
 def card(i, xs, u, l):
     return (f'<section class="t" data-t="{i}"><h2><i>{i}</i>{E(PARTS[int(i)] if i.isdigit() else "The lesson player")}</h2>' + ''.join(f'<label><input type="checkbox" data-c="{i}.{j}"><span>{E(x)}</span></label>' for j, x in enumerate(xs)) +
             (f'<div class="links" data-l="{u}"></div>' if u in ('tests', 'less', 'less1') else f'<div class="links"><a href="../../{u}" target="awsajsite">{l}</a></div>' if u else '') + '</section>')
