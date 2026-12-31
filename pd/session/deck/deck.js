@@ -26,8 +26,10 @@
   // stamps: {"4": ["K", "3"]}
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function flip(a, k) { var o = load(), l = o[a] || []; o[a] = l.indexOf(k) < 0 ? l.concat(k) : l.filter(function (x) { return x !== k; }); try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) { } draw(); }
+  // what the live view counted (pd/session/live.js): {"4": ["K"], all: ["4"]}. A team that is done there lights here too, beside the taps of the presenter, and the dot of an activity turns green when the whole group is there
+  function done() { var o = load(), l = {}; try { if (localStorage.getItem('awsaj_pd_live')) l = JSON.parse(localStorage.getItem('awsaj_pd_live_done')) || {}; } catch (e) { } for (var a in l) o[a] = (o[a] || []).concat(l[a]); return o; }
   function draw() {
-    var o = load();
+    var o = done(); $('#dots .dot').forEach(function (b) { b.classList.toggle('ok', (o.all || []).indexOf(b.dataset.go) >= 0); });
     $('.team').forEach(function (t) { $('button', t).forEach(function (b) { var on = (o[t.dataset.act] || []).indexOf(b.dataset.k) >= 0; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.style.background = on ? D.col[b.dataset.k] : ''; }); });
     $('.board').forEach(function (B) {
       var A = B.dataset.acts.split(',');
@@ -70,5 +72,8 @@
     e.preventDefault();
   });
   addEventListener('resize', fit); addEventListener('hashchange', function () { var n = parseInt(location.hash.slice(1), 10); if (n && n - 1 !== cur) go(n - 1); });
+  // the live code (pd/session/live.html), on the slide where people open their books, once the presenter has started it on this computer
+  function live() { var r = ''; try { r = (JSON.parse(localStorage.getItem('awsaj_pd_live')) || {}).room || ''; } catch (e) { } [].forEach.call(document.querySelectorAll('[data-live]'), function (e) { e.hidden = !r; e.textContent = 'Live code: ' + r; }); }
+  live(); addEventListener('storage', function () { live(); draw(); }); addEventListener('focus', live);
   window.AwsajDeck = { go: go, count: N }; fit(); go((parseInt(location.hash.slice(1), 10) || 1) - 1);
 })();
