@@ -51,6 +51,11 @@
     if ((a = q('a[data-site]'))) { var P = pd(); if (P && P.site && !/\.pdf$/.test(a.dataset.site)) { e.preventDefault(); P.site(a.dataset.site); } return; }
     if ((b = q('.chip'))) return chip(b);
     if ((b = q('.ch button'))) { var c = b.closest('[data-a]'), ok = b.dataset.i === c.dataset.a; b.className = ok ? 'yes' : 'no'; if (ok) c.classList.add('won'); return; }
+    if ((b = q('.ord button'))) {   // tap the steps in order: a right one gets its number; when all are in, they stand in order
+      var O = b.parentNode, at = $('.yes', O).length + 1; if (b.classList.contains('yes')) return; $('.no', O).forEach(function (x) { x.classList.remove('no'); });
+      if (+b.dataset.n !== at) return b.classList.add('no'); b.classList.add('yes'); $('i', b)[0].textContent = at;
+      if (at === $('button', O).length) $('button', O).sort(function (x, y) { return x.dataset.n - y.dataset.n; }).forEach(function (x) { O.appendChild(x); }); return;
+    }
     if ((b = q('.team button'))) return flip(b.closest('.team').dataset.act, b.dataset.k);
     if ((b = q('.board td'))) return flip(b.dataset.a, b.dataset.k);
     if ((b = q('.ht'))) { var m = b.closest('.map'), i = +b.dataset.h - 1; b.classList.toggle('on'); [$('.ring', m)[i], $('.mk', m)[i]].forEach(function (x) { x.classList.toggle('show', b.classList.contains('on')); }); return; }

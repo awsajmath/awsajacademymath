@@ -46,7 +46,7 @@
    ],
    "first": {
     "Standard": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -54,7 +54,7 @@
      "link": "lessons/k-measure-mass/"
     },
     "Priority": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -62,7 +62,7 @@
      "link": "lessons/k-heavier-and-lighter/"
     },
     "Essential": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -85,24 +85,24 @@
    ],
    "first": {
     "Standard": {
-     "day": "2027-01-06",
-     "teach": "2027-01-06",
+     "day": "2027-01-07",
+     "teach": "2027-01-07",
      "give": "2027-01-04",
      "given": false,
      "title": "Measure length using objects",
      "link": "lessons/k-measure-length-using-objects/"
     },
     "Priority": {
-     "day": "2027-01-06",
-     "teach": "2027-01-06",
+     "day": "2027-01-07",
+     "teach": "2027-01-07",
      "give": "2027-01-04",
      "given": false,
      "title": "Measure length with cubes",
      "link": "lessons/g1-measure-in-centimetres/"
     },
     "Essential": {
-     "day": "2027-01-06",
-     "teach": "2027-01-06",
+     "day": "2027-01-07",
+     "teach": "2027-01-07",
      "give": "2027-01-04",
      "given": false,
      "title": "Measure length using objects",
@@ -124,7 +124,7 @@
    ],
    "first": {
     "Standard": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -132,7 +132,7 @@
      "link": "lessons/g2-measure-and-estimate-in-inches-and-feet/"
     },
     "Priority": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -140,7 +140,7 @@
      "link": "lessons/g2-solve-longer-by-problems-using-bar-models/"
     },
     "Essential": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -159,7 +159,7 @@
    ],
    "first": {
     "Standard": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-12",
      "given": false,
@@ -167,7 +167,7 @@
      "link": "lessons/g3-find-the-rule-in-an-input-output-table/"
     },
     "Priority": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-10",
      "given": false,
@@ -175,7 +175,7 @@
      "link": "lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/"
     },
     "Essential": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-11",
      "given": false,
@@ -194,7 +194,7 @@
    ],
    "first": {
     "Standard": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -202,7 +202,7 @@
      "link": "lessons/g4-subtract-two-mixed-numbers/"
     },
     "Priority": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -210,7 +210,7 @@
      "link": "lessons/g3-subtract-two-fractions/"
     },
     "Essential": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-04",
      "given": true,
@@ -229,7 +229,7 @@
    ],
    "first": {
     "Standard": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-17",
      "given": false,
@@ -237,15 +237,15 @@
      "link": "lessons/g5-divide-a-whole-number-by-a-unit-fraction/"
     },
     "Priority": {
-     "day": "2027-01-06",
-     "teach": "2027-01-06",
-     "give": "2027-01-04",
+     "day": "2027-01-07",
+     "teach": "2027-01-07",
+     "give": "2027-01-05",
      "given": false,
      "title": "Metric measures",
      "link": "lessons/g5-metric-measures/"
     },
     "Essential": {
-     "day": "2027-01-03",
+     "day": "2027-01-04",
      "teach": "2027-01-04",
      "give": "2027-01-21",
      "given": false,
