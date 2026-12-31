@@ -8,7 +8,7 @@
   var DECK = { 0: ['today'], 1: ['a1', 'a1b'], 2: ['a2'], 3: ['a3', 'a3b'], 4: ['a4c'], 5: ['a5'], 6: ['a6'], 7: ['a7'] };
   var esc = function (t) { var d = document.createElement('i'); d.textContent = t == null ? '' : t; return d.innerHTML.replace(/"/g, '&quot;'); }, txt = function (e) { return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, put = function (k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) { } };
-  try { S = JSON.parse(get(KEY)); } catch (e) { } var at = +get(KEY + '_at') || 80;
+  try { S = JSON.parse(get(KEY)); } catch (e) { } var at = +get(KEY + '_green') || 80;
   var h = /^#(\d{6})\.([a-f0-9]{48})$/.exec(location.hash); if (h) { S = { room: h[1], key: h[2] }; keep(); history.replaceState(null, '', location.pathname); }
   function keep() { put(KEY, S ? JSON.stringify(S) : null); }
 
@@ -65,6 +65,8 @@
     lights();
   }
   function poll() { if (!S || sample || document.hidden) return; L.all(S.room, S.key).then(function (r) { ok = true; miss = 0; var n = JSON.stringify(r.books); if (n !== poll.last) { poll.last = n; books = r.books; draw(); } else if (poll.bad) draw(); poll.bad = false; }, function (e) { if (e === 403) { S = null; keep(); books = []; draw(); return; } if (++miss > 1 && ok !== false) { ok = false; poll.bad = true; draw(); } }); }
+  // the activity that the presenter started on the slides is the one that Answers opens
+  addEventListener('storage', function (e) { if (e.key !== 'awsaj_pd_live_at') return; var p = String(e.newValue || '').split(' ')[1], i = acts.findIndex(function (A) { return A.id === p; }); if (i >= 0) { act = i; draw(); } });
   function csv() {
     var R = [['Activity', 'Question', 'Answer', 'People']], c = function (x) { x = String(x); if (/^[=+\-@]/.test(x)) x = "'" + x; return '"' + x.replace(/"/g, '""') + '"'; };
     acts.forEach(function (A) { var N = A.no + ' ' + A.t; R.push([N, 'Done', 'Everyone', count(books, A) + ' of ' + books.length]); TEAMS.forEach(function (t) { var T = team(t); if (T.length) R.push([N, 'Done', 'Team ' + t, count(T, A) + ' of ' + T.length]); }); A.ticks.forEach(function (t) { R.push([N, 'Ticked', t[1], books.filter(function (b) { return b.v[t[0]]; }).length]); }); A.qs.forEach(function (Q) { var r = tally(Q); if (r.n && r.n < FEW) { R.push([N, Q.l, 'Too few answers to show', r.n]); return; } r.bars.forEach(function (b) { if (b[1]) R.push([N, Q.l, b[0], b[1]]); }); r.say.forEach(function (x) { R.push([N, Q.l, x, '']); }); }); });
@@ -72,7 +74,7 @@
   }
   document.addEventListener('click', function (e) {
     var b = e.target.closest('button'); if (!b) { if (!e.target.closest('#menu')) $('menu').hidden = true; return; }
-    if (b.id === 'tT' || b.id === 'tA') { view = b.id[1]; draw(); } else if (b.dataset.a) { act = +b.dataset.a; view = 'A'; draw(); } else if (b.dataset.s) { shown[b.dataset.s] = !shown[b.dataset.s]; draw(); } else if (b.dataset.h) { hid.push(b.dataset.h); put(KEY + '_hide', JSON.stringify(hid)); draw(); } else if (b.id === 'at') { at = at >= 100 ? 50 : at + 10; put(KEY + '_at', at); draw(); } else if (b.id === 'more') { $('menu').hidden = !$('menu').hidden; $('ms').textContent = ''; $('en').textContent = 'End and delete everything'; }
+    if (b.id === 'tT' || b.id === 'tA') { view = b.id[1]; draw(); } else if (b.dataset.a) { act = +b.dataset.a; view = 'A'; draw(); } else if (b.dataset.s) { shown[b.dataset.s] = !shown[b.dataset.s]; draw(); } else if (b.dataset.h) { hid.push(b.dataset.h); put(KEY + '_hide', JSON.stringify(hid)); draw(); } else if (b.id === 'at') { at = at >= 100 ? 50 : at + 10; put(KEY + '_green', at); draw(); } else if (b.id === 'more') { $('menu').hidden = !$('menu').hidden; $('ms').textContent = ''; $('en').textContent = 'End and delete everything'; }
     else if (b.id === 'go') { b.disabled = true; L.open().then(function (r) { S = r; keep(); draw(); poll(); }, function () { b.disabled = false; $('er').textContent = 'The live part does not answer now. Go on without it: the slides and the books work.'; }); }
     else if (b.id === 'sm') { location.search = '?sample'; }
     else if (b.id === 'cp') { var u = location.origin + location.pathname + '#' + (S ? S.room + '.' + S.key : ''); navigator.clipboard.writeText(u).then(function () { $('ms').textContent = 'Copied. Keep this link to yourself: it can end the live part.'; }, function () { $('ms').textContent = u; }); }
