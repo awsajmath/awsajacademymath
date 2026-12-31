@@ -60,9 +60,24 @@ def slide(sec, title, em, body, secs=0, who='', notes='', cut='', team=False, cl
     """sec: an id of RUN; lab: the activity as the book names it (4b); team: the last slide of an activity a team can tick"""
     S.append(dict(sec=sec, title=title, em=em, body=body, secs=secs, who=who, notes=notes, cut=cut, team=team, cls=cls, lab=lab))
 
+# ---------------------------------------------------------------- the look: pattern blocks (Ana picked look C, 31 Dec)
+def tiles(name, W, H, a, off):
+    """a floor of pattern blocks (hexagons, trapezoids, rhombuses, triangles) on a triangle grid"""
+    C, h, o, V = ['#E86A5C', '#F6C96A', '#9AB88B', '#7A9AC2', '#C291B8', '#7FBFB4'], a * .866, [], lambda pts, c: '<path d="M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in pts) + f'Z" fill="{c}"/>'
+    for c in range(-1, int(W / (1.5 * a)) + 2):
+        for r in range(-1, int(H / (2 * h)) + 2):
+            x, y, m, k = c * 1.5 * a + off, r * 2 * h + (h if c % 2 else 0) + h, (c * 2 + r * 3) % 4, c * 5 + r * 2
+            P, q, w, e = [(x + a, y), (x + a / 2, y - h), (x - a / 2, y - h), (x - a, y), (x - a / 2, y + h), (x + a / 2, y + h)], C[k % 6], C[(k + 2) % 6], C[(k + 4) % 6]
+            if m == 0: o.append(V(P, q))
+            elif m == 1: o += [V(P[:4], q), V(P[3:] + P[:1], w)]
+            elif m == 2: o += [V([(x, y)] + P[:3], q), V([(x, y)] + P[2:5], w), V([(x, y)] + P[4:] + P[:1], e)]
+            else: o += [V([(x, y), P[i], P[(i + 1) % 6]], (q, w, e)[i % 3]) for i in range(6)]
+    open(os.path.join(HERE, '..', 'img', name), 'w').write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" stroke="#1A1614" stroke-width="4" stroke-linejoin="round">' + ''.join(o) + '</svg>')
+tiles('blocks-side.svg', 88, 828, 44, 44); tiles('blocks-cover.svg', 700, 828, 96, 58)
+
 # ---------------------------------------------------------------- SESSION 1
 slide('0', 'Ready to', 'teach', '<p class="lead">Pathways, paces, your groups, the lesson player and your first assessment.<br>One computer for each pair. A book for each person. Sit with your grade level team.</p>', cls='cover',
-      notes='Have this on the board as people sit down. Seat grade level teams together. One computer between two people, one book for each person.')
+      notes='Have this on the board as people sit down. Seat grade level teams together. One computer between two people, one book for each person. If you practised with the pen, tap Clear, then Clear all.')
 slide('0', 'Leave with 3 things', 'ready to use',
       '<div class="three"><div class="b3 y"><u>Session 1</u><b>1</b><h2>Your groups</h2><p>1 to 3 groups, each with a pathway and a pace, saved on the site.</p></div>'
       '<div class="b3 k"><u>Session 1</u><b>2</b><h2>Your first assessment</h2><p>Opened, with the key, a day, and who gives it.</p></div>'
@@ -96,7 +111,7 @@ slide('1', 'Which pathway?', 'sort 4 students', '<div class="sort">' + ''.join(
 slide('1', '3 paces', 'one grade', two(
       '<div class="pcs"><p><b>Standard</b>every lesson</p><p><b>Priority</b>the priority lessons, more practice days</p><p><b>Essential</b>only the lessons every student must have</p></div>'
       + steps(['Open <b>your grade</b> page. Find the 3 paces, top right.', 'Tap each pace. <b>In your book, write the 3 lesson numbers.</b>', 'Look at the lessons below. What does Essential leave out?']),
-      shot('pace', 740, [('1', 1176, 148, 148, 94)], crop=(560, 0, 806, 480), alt='The Grade 4 page: Standard 42 lessons, Priority 32, Essential 23'))
+      shot('pace', 660, [('1', 1176, 148, 148, 94)], crop=(560, 0, 806, 480), alt='The Grade 4 page: Standard 42 lessons, Priority 32, Essential 23'))
       + '<div class="rule sm2"><b>All 3 are grade level</b>, and all 3 finish each domain together. The extra days are for practice, pre-teaching and review. <b>You can change the pace any week.</b></div>',
       secs=120, who='Pairs', lab='1b',
       notes='The numbers are for the domain being taught now. On January 3, Standard, Priority, Essential: ' + '; '.join(f'{k} {a}, {b}, {c}' for k, (a, b, c) in PACE.items()) + '. Ask: "What will you do with the extra days?" In some grades the gap is small, and that is fine.',
@@ -138,7 +153,7 @@ slide('lp', 'Take a tour', 'of your own first lesson', two(
       notes='The first lesson on a computer opens with 4 short tips. Nothing else works until a pair reads them or taps Skip. A computer that has opened a lesson before shows no tips. In PDF, a box called Start the lesson can open: tap Skip. Only the way around today. The tools, the supports and teaching a We Do come in Session 2. Swap who is on the computer after number 3. If a pair is lost, Back to Home always works.', cut='Do 1, 2 and 5.')
 # ---------------------------------------------------------------- 3 Assessment
 QS = [('Strand assessment, before a strand is first taught', 0), ('Unit pre and post assessments', 1), ('Domain assessment, at the end of a domain', 0), ('Weekly quiz', 1)]
-slide('3', 'Required or suggested?', 'stand up for required', '<div class="rs">' + ''.join(
+slide('3', 'Required or suggested?', 'stand up or sit', '<div class="rs">' + ''.join(
       f'<div class="rq" data-a="{a}"><b>{t}</b><span class="ch"><button type="button" data-i="0">Required</button><button type="button" data-i="1">Suggested</button></span></div>' for t, a in QS) +
       '</div><p class="tip">Intervention groups also take the <b>strand retest (Form B)</b> at the end of the domain. That one is required too.</p>', secs=45, who='Everyone', lab='3a',
       notes='Read each one. People stand for required, sit for suggested. Then tap the answer.')
@@ -215,7 +230,7 @@ slide('5', 'What would you tap?', '2 classrooms', '<div class="opts">' + ''.join
       notes='Teams answer out loud. Tap their choice. Then point at Show and Print: they use both on the next slide.', cut='Go straight to the next slide.')
 slide('5', 'Your first lesson', 'your way', two(
       '<div class="sup way">' + ''.join(f'<p><b>{a}</b><span>{b}</span></p>' for a, b in WAY) + '</div>' + steps(['In your lesson, tap your choice. Groups? Tap <b>Show</b>, then <b>Who does what</b>.', 'In your book: my choice, and <b>who leads each group</b>.', 'Tap <b>Print</b>. Look at the pages. Close it.']),
-      shot('who', 740, [('1', 886, 69, 80, 34)], crop=(5, 60, 965, 610), alt='Who does what for 3 groups: with you, practice, review')), secs=210, who='Pairs', team=True,
+      shot('who', 620, [('1', 886, 69, 80, 34)], crop=(5, 60, 965, 610), alt='Who does what for 3 groups: with you, practice, review')), secs=210, who='Pairs', team=True,
       notes='They look at Print, they do not print today. In the 3 group plan, the group that needs the most help is with the teacher first. For a first week, whole class is a good choice: say so. Teams with an assistant decide who leads each table.', cut='Choose together as a team, and write it.')
 # ---------------------------------------------------------------- 6 Number Fluency
 slide('6', 'Run one drill', 'every day, a few minutes', two(
