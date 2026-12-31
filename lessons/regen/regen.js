@@ -1456,7 +1456,31 @@
   }
   function norm(P) { P = Object.assign({}, P || {}); if (!P.grade) throw new Error('params.grade is required'); gi(P.grade); return P; }
 
+  // params.fit (30 Dec 2026): the operations of the lesson's own problem ("+", "−", "+−", "×", "÷", "<" for a comparison).
+  // A type that mixes operations (True or False: + and −; a missing number in 9 + [] = 10 or 5 − [] = 3) then only makes
+  // problems with one of them: the code's next numbers are tried until one fits, so a code still always gives the same problem.
+  function opsIn(s) { s = String(s || ''); return (/\+/.test(s) ? '+' : '') + (/\u2212/.test(s) ? '\u2212' : '') + (/×/.test(s) ? '×' : '') + (/÷/.test(s) ? '÷' : '') + (/[<>]/.test(s) ? '<' : ''); }
+  function opsOf(p) {      // one text for each sentence to judge, else one for the whole problem
+    var rows = p.choices && p.choices.rows;
+    if (rows) return rows.map(function (x) { return opsIn(x.text); });
+    var s = opsIn([p.story, p.prompt, p.frame].join(' '));
+    var w = [p.story, p.prompt].join(' ');      // counters and stories with no signs: how many are left, how many in all
+    if (!s) s = /\b(left|away|gone|eats?|gives?)\b/i.test(w) ? '\u2212' : /\b(in all|altogether|join|come)\b/i.test(w) ? '+' : '';
+    return [s || opsIn(p.answer) || opsIn(p.choices && p.choices.items ? p.choices.items.join(' ') : '')];
+  }
+  function fits(p, fit) { return opsOf(p).every(function (o) { return !!o && fit.split('').some(function (c) { return o.indexOf(c) >= 0; }); }); }
   function generate(type, params, level, seed) {
+    if (!params || !params.fit) return generateOne(type, params, level, seed);
+    var P = Object.assign({}, params), fit = P.fit; delete P.fit;
+    var code = codeOf(seed == null ? 1 : seed);
+    for (var i = 0; i < 60; i++) {
+      var p = generateOne(type, P, level, i ? 'v' + (fnv(code + '|fit|' + i) % 1000000 + 1) : code);
+      if (fits(p, fit)) { p.code = code; return p; }
+    }
+    throw new Error('Could not make a ' + type + ' problem with ' + fit);
+  }
+
+  function generateOne(type, params, level, seed) {
     if (!T[type]) throw new Error('Unknown type ' + type);
     level = level || 'same';
     if (['same', 'easier', 'harder'].indexOf(level) < 0) throw new Error('level must be same, easier or harder');
@@ -1540,7 +1564,7 @@
     list: function () { return Object.keys(T).map(function (k) { return { type: k, label: T[k].label, grades: T[k].grades }; }); },
     tiers: function (type, params) { return tiersFor(type, norm(params)); },
     levelTier: function (type, params, level) { var lt = levelTier(type, norm(params), level); return { index: lt.index, same: lt.same }; },
-    generate: generate, build: build, example: example, practicePage: practicePage, canEasier: canEasier, canHarder: canHarder, tierFor: tierFor, sizeOf: sizeOf, sizeKey: sizeKey, tierForSize: tierForSize,
+    generate: generate, opsOf: opsOf, fits: fits, build: build, example: example, practicePage: practicePage, canEasier: canEasier, canHarder: canHarder, tierFor: tierFor, sizeOf: sizeOf, sizeKey: sizeKey, tierForSize: tierForSize,
     parseCode: parseCode, codeOf: codeOf, studentText: studentText, signature: sig,
     util: { fmt: fmt, words: words, roundTo: roundTo, mulberry: mulberry, fnv: fnv }
   };
