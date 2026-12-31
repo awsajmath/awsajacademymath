@@ -680,7 +680,7 @@
   function when() {
     var wd = (window.PACING || {}).weekDates || {}, w = curWeek(), W = wd[w] || {}, t = iso(new Date());
     var days = W.days || 5, inWeek = W.start && W.start <= t && t <= W.end;
-    var d = inWeek ? Math.round((new Date(t + "T00:00:00") - new Date(W.start + "T00:00:00")) / 864e5) : 0;
+    var d = inWeek ? Math.round((new Date(t + "T00:00:00") - new Date(W.start + "T00:00:00")) / 864e5) - (W.off || []).filter(function (x) { return x < t; }).length : 0;   // off: closed days inside the week
     return { wk: w, start: W.start, end: W.end, days: days, inWeek: !!inWeek, day: Math.max(0, Math.min(days - 1, d)), today: t,
       head: inWeek ? "Today · " + dayName(t) : "This week starts " + (W.start ? dayName(W.start) : "soon") };
   }
@@ -894,7 +894,7 @@
   var SHORT_MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   function dayStr(d) { var x = new Date(d + "T00:00:00"); return SHORT_DAY[x.getDay()] + " " + x.getDate() + " " + SHORT_MON[x.getMonth()]; }
   function nextSchoolDay(d) { var x = new Date(d + "T00:00:00"); do { x.setDate(x.getDate() + 1); } while (x.getDay() === 5 || x.getDay() === 6); return iso(x); }
-  function lessonDate(e) { var W = weekInfo(e.wk); if (!W.start) return ""; var x = new Date(W.start + "T00:00:00"); x.setDate(x.getDate() + dIx(e, e.j, e.n, W.days)); return iso(x); }
+  function lessonDate(e) { var W = weekInfo(e.wk); if (!W.start) return ""; return dateAt(W, dIx(e, e.j, e.n, W.days)); }
   // each lesson takes days_per_step days (intervention_units.json, 2); when a level would end exactly on the unit's last
   // day, its last lesson gives up a day so the level's assessment still fits in the unit
   function groupPlan(c, U, g, N, dps) {
@@ -1014,8 +1014,10 @@
   // (index.json, weekly-quizzes.json, domain-exams.json): one PDF per weekly quiz (Tim, 13 Dec).
   function loadQuizzes() { var A = window.AwsajAssess; return A ? A.load("").then(function (x) { return ((x && x.W) || {}).quizzes || []; }) : Promise.resolve([]); }
   var SHORT_DAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-  function weekInfo(wkKey) { var W = ((window.PACING || {}).weekDates || {})[wkKey] || {}; return { start: W.start, days: W.days || 5 }; }
-  function dayOf(wkKey, d) { var W = weekInfo(wkKey); if (!W.start) return { d: d, label: "Day " + (d + 1) }; var x = new Date(W.start + "T00:00:00"); x.setDate(x.getDate() + d); return { d: d, label: SHORT_DAY[x.getDay()], date: iso(x) }; }
+  function weekInfo(wkKey) { var W = ((window.PACING || {}).weekDates || {})[wkKey] || {}; return { start: W.start, days: W.days || 5, off: W.off || [] }; }
+  // the date of school day d of a week: the closed days inside the week (off, as Tue 9 Feb 2027) are not counted
+  function dateAt(W, d) { var x = new Date(W.start + "T00:00:00"); for (var i = 0; ; x.setDate(x.getDate() + 1)) { if (W.off.indexOf(iso(x)) >= 0) continue; if (i++ >= d) return iso(x); } }
+  function dayOf(wkKey, d) { var W = weekInfo(wkKey); if (!W.start) return { d: d, label: "Day " + (d + 1) }; var s = dateAt(W, d), x = new Date(s + "T00:00:00"); return { d: d, label: SHORT_DAY[x.getDay()], date: s }; }
   // the school day a lesson falls on: lesson pos of n, spread over the week's days (the inverse of dayLesson)
   function posDay(pos, n, days) { return n ? Math.min(days - 1, Math.ceil(pos * days / n)) : 0; }
   // the school day of lesson e (j of n in its week): its own step's day on the pacing when known (Tim, 17 Dec: assessments

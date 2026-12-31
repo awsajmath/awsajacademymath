@@ -2,7 +2,7 @@
    Home, My Teaching, the grade page, the strand pages, the lesson player, the End of lesson card and the Assessments pages
    all ask this file the same questions, so they cannot disagree:
    - the school days (PACING.weekDates in the home app, else home/calendar.js AWSAJ_CAL.weekDates; a short week has only its
-     first "days" days; extra weeks are not school days), the school week of a day, and
+     first "days" days, not counting its "off" days: closed days inside the week, as Tue 9 Feb 2027; extra weeks are not school days), the school week of a day, and
      daysBefore(from, day): the school days from `from` (counted when it is a school day) up to the day, NOT counting the day
      (Sun 20 Dec or Mon 4 Jan -> Thu 7 Jan = 3: Mon 4, Tue 5, Wed 6);
    - a lesson's place: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4". The domain count is the
@@ -48,7 +48,7 @@
   function daysOf(wk) {
     var m = fresh(); if (m.days[wk]) return m.days[wk];
     var d = WD()[wk], out = []; if (!d || !d.start) return out;
-    for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) out.push(ymd(x));
+    for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) if ((d.off || []).indexOf(ymd(x)) < 0) out.push(ymd(x));
     if (typeof d.days === 'number' && d.days >= 0 && d.days < out.length) out = out.slice(0, d.days);
     return (m.days[wk] = out);
   }
