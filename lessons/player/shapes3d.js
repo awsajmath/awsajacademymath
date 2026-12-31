@@ -300,6 +300,8 @@
     // named only in the answer ("How many faces? □ faces", "A cube has 6 faces."): only when the card has no picture of
     // its own we could count on instead
     if (!found.length && !src.pic && !(keys.length === 1 && /\b(draw|make|name it|it is an?)\b/i.test(P))) found = find(A.replace(/^\s*answer:\s*/i, ''));
+    // the one solid the problem's own picture is marked with (data-solid)
+    if (!found.length && src.solid) found = find(src.solid);
     if (!found.length) return null;
     const names = found.map(x => x.k), word = {}; found.forEach(x => { word[x.k] = word[x.k] || x.w; });
     const dim = LIB[names[0]].dim, whats = whatOf(P, dim);
@@ -338,7 +340,8 @@
       }
       list.forEach((x, i) => { const first = i > 0 && x.hidden && !list[i - 1].hidden, lab = x.label ? ` (${x.label})` : '';
         script.push({ text: first ? `Now the hidden ${Wd} (dashed, at the back): ${i + 1}${lab}.` : `${i + 1}${lab}.`, say: first ? `Now the ${Wd} we cannot see. They are dashed. ${i + 1}.` : `${i + 1}.`, lit: [i + 1] }); views.push({ sg, n: i + 1 }); });
-      script.push({ text: `The ${nm} has ${K} ${K === 1 ? one : Wd}.${wh ? ' Word help: ' + wh : ''}`, say: `We counted ${K}. The ${nm} has ${K} ${K === 1 ? one : Wd}.${wh ? ' ' + wh : ''}`, fill: [j], lit: [K] }); views.push({ sg, n: K, final: true });
+      const fl = Wd === 'faces' && /\bflat faces?\b/i.test(P) ? 'flat ' : '';   // the problem's own words (a cone has 1 flat face)
+      script.push({ text: `The ${nm} has ${K} ${fl}${K === 1 ? one : Wd}.${wh ? ' Word help: ' + wh : ''}`, say: `We counted ${K}. The ${nm} has ${K} ${fl}${K === 1 ? one : Wd}.${wh ? ' ' + wh : ''}`, fill: [j], lit: [K] }); views.push({ sg, n: K, final: true });
     }
     const L = segs[segs.length - 1];
     return { kind: 'shape', vis: 'shape', segs, views, script, ans: keys.join(', '), why: 'Why? ' + (segs.length > 1 && segs.every(x => x.nm === segs[0].nm) ? segs.map(x => x.why).filter((w, i, a) => a.indexOf(w) === i).join(' ') : L.why) };

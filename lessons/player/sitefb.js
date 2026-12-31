@@ -99,6 +99,7 @@
 #sfbM textarea{height:110px;resize:vertical}#sfbM .row{display:flex;gap:8px;justify-content:flex-end;align-items:center}
 #sfbM .row a{margin-right:auto;font-size:13px;color:#1F5FA8}#sfbM .row button{font:14px system-ui,sans-serif;padding:8px 16px;border-radius:8px;border:1px solid #888;background:#f3f3f3;cursor:pointer}
 #sfbM .row button.go{background:#1F5FA8;color:#fff;border-color:#1F5FA8}#sfbM .msg{font-size:13px;min-height:16px;margin-top:6px;color:#B3261E}
+#sfbM .nm{margin:0 0 10px;font-size:15px;font-weight:700;color:#1a1614}
 #sfbM .wait{font-size:12px;color:#8a4b00;margin:-4px 0 8px}#sfbM .wait:empty{display:none}
 #sfbToast{position:fixed;left:50%;bottom:60px;transform:translateX(-50%);background:#222;color:#fff;padding:9px 16px;border-radius:10px;font:14px system-ui,sans-serif;z-index:2147483601;display:none}
 #sfbM::backdrop{background:none}
@@ -116,7 +117,7 @@
   m.innerHTML = `<div class="box" role="dialog" aria-label="Feedback"><h3>${FBI}Feedback</h3><div class="sub">About the site and the lesson player overall. (For one problem or tool, use the 💬 inside a lesson.)</div>
 <div class="tags"></div>
 <label>Your note<textarea id="sfbText" placeholder="What's wrong, what you like, or an idea to make it better."></textarea></label>
-<label id="sfbNameRow">Teacher name (optional)<input id="sfbName" placeholder="So we can ask you about it"></label><div class="wait" id="sfbWait"></div>
+<label id="sfbNameRow">Teacher name (optional)<input id="sfbName" placeholder="So we can ask you about it"></label><p class="nm">Do not write student names.</p><div class="wait" id="sfbWait"></div>
 <div class="row"><span></span><button type="button" id="sfbCancel">Cancel</button><button type="button" class="go" id="sfbSend">Send</button></div><div class="msg" id="sfbMsg"></div></div>`;
   const toastEl = document.createElement('div'); toastEl.id = 'sfbToast';
   const toast = t => { toastEl.textContent = t; toastEl.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => toastEl.style.display = 'none', 3200); };

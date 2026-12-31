@@ -314,7 +314,8 @@
   }
   // lengths: as many of them, and longer is longer in both. stand: the slide's things stand on a floor
   function rank(t, s, stand) {
-    if (t.length < 2 || t.length !== s.length || s.some(q => !q.n)) return null; const eq = (a, b) => Math.abs(a - b) <= Math.max(a, b) * .04;
+    if (t.length < 2 || t.length !== s.length || s.some(q => !q.n || (q.n === 'gray' && light(q.c) < .2))) return null;      // a black bracket or outline is not a thing's color: a black bar hides its number
+    const eq = (a, b) => Math.abs(a - b) <= Math.max(a, b) * .04;
     const cmp = (L, i, j) => eq(L[i].k, L[j].k) ? 0 : Math.sign(L[i].k - L[j].k), ok = S => t.every((_, i) => t.every((__, j) => cmp(t, i, j) === cmp(S, i, j)));
     let S = s; if (!ok(S)) { const o = t.map((g, i) => i).sort((a, b) => t[a].k - t[b].k), z = s.slice().sort((a, b) => a.k - b.k); S = []; o.forEach((i, k) => { S[i] = z[k]; }); if (!ok(S)) return null; }
     // things of one color ("the shorter tree"): the tool's words say taller and shorter where they said a color

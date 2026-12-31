@@ -154,12 +154,15 @@
     // 3/7 L of juice, Mariam drinks 4/5 of it: 12/35 L
     const l = [...tidy(text).matchAll(new RegExp(`(?<![\\d/])${F}(?![\\d/])`, 'g'))].map(x => x[1]), v = l.map(x => answers(x)[0]); return l.length === 2 && answers(key).some(x => near(x, v[0] * v[1])) && /\bof\b|area|long|each/i.test(text) ? { k: 'areamodel', mode: 'fraction', a: l[1], b: l[0] } : null; }
 
+  const FR_AS = /\d\/\d+ ?[+−] ?[\d(]|\d ?[+−] ?(?:\d+ )?\d+\/\d+(?!\d| of\b)/;      // a fraction or a mixed number that is added or taken away (3/5 of 10 + 1/5 of 10 is 6 + 2)
   function read(P) {
     const words = String(P.words || ''), key = String(P.key || '');
     // the sums in the words, else in the printed answer, else the story's own, else the ones the row's tools hold
     let L = written(words), from = 'words'; if (!L.length) { L = written(key).filter(z => !z.find); from = 'key'; } if (!L.length) { L = story(words, key) || []; from = 'story'; } if (!L.length) { L = ofRow(P.row, CUE.test(words)); from = 'row'; }
     // a missing number that the printed answer does not hold was read wrongly: the answer's own sum is the right one
     if (from === 'words' && L.every(z => z.find)) { const got = answers(key), K = written(key).filter(z => !z.find); if (K.length && got.length && !L.some(z => got.some(v => near(v, z.r)))) { L = K; from = 'key'; } }
+    // 3 1/5 − 4/5, or a story with fractions to add or subtract: a sum taken from its answer is only a part of the work (the wholes, or the tops), so no columns
+    if (from !== 'words' && FR_AS.test(tidy(words + ' ; ' + key))) L = L.filter(z => z.op !== '+' && z.op !== '-');
     const size = z => (z.nums || [z.a, z.b]).reduce((t, v) => t + String(fix(val(v))).replace('.', '').length, 0), md = L.filter(z => z.op === 'x' || z.op === '÷');
     const best = (l, f) => { let b = null, s = -1; l.forEach(z => { const c = f(z); if (c && size(z) > s) { b = c; s = size(z); } }); return b; };
     // words: the first sum with no answer yet, else the first one (a tool with several parts goes through all of them); a story in steps: its hardest sum
@@ -185,6 +188,9 @@
       let el = K.probEl(), more = ''; if (!el) return none; const probEl = el;
       // the choices of a Circle problem stand side by side with no space: "12 ÷ 3" "12 − 3"
       if (el.querySelector('.pp-circle > span')) { el = el.cloneNode(true); el.querySelectorAll('.pp-circle > span').forEach(x => x.after(document.createTextNode(' ; '))); }
+      // a fraction with an empty box on top (the missing numerators) is not its bottom number: ?/9 + ?/9, never 9 + 9
+      const bare = x => { const c = x.cloneNode(true); c.querySelectorAll('.kd').forEach(k => k.remove()); return c.textContent.trim(); }, half = f => { const p = [...f.children].map(bare); return p.length > 1 && !p[0] !== !p[p.length - 1]; };
+      if ([...el.querySelectorAll('.sfrac, .fr, .frac')].some(half)) { el = el === probEl ? el.cloneNode(true) : el; el.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { if (half(f)) [f.firstElementChild, f.lastElementChild].forEach(x => { if (!bare(x)) x.textContent = '?'; }); }); }
       const words = K.textOf(el, false, true), as = el.matches && el.matches('.answer') ? [el] : [...el.querySelectorAll(ANS)];
       let key = as.map(x => K.textOf(x, true)).join(' ').replace(/^\s*Answer\s*:?/i, '').trim();
       // a homework or assessment page keeps its answers apart from the question

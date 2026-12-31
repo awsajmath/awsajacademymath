@@ -777,7 +777,7 @@
     c.querySelectorAll('.st, .yw, .sch, svg').forEach(x => { x.before(document.createTextNode(' ')); x.after(document.createTextNode(' ')); });
     // blocks are separate lines ("Find 7 + 3." then "7 + 3 =" is not 3.7 + 3)
     c.querySelectorAll('div, p, li, td, th, h1, h2, h3, h4, br, button').forEach(x => x.after(document.createTextNode(' ')));
-    c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
+    c.querySelectorAll('.sfrac, .fr, .frac, .g3fr').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
   // every number in a text: "3/4", "2 1/3", "6,175", "0.25"

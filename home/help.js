@@ -9,6 +9,8 @@
      that opens another page goes on there (sessionStorage).
    All the words are in home/help-words.js (AREAS, CURR, TOOLS), loaded the first time Help is opened. Nothing is saved
    about anyone. Loaded by lessons/player/sitefb.js (website pages), home/howto.js and lessons/player/player.js (lessons).
+   A step of a job: [words, where, 'press' | 'go', any, hint]. `any` is a selector: when the teacher chooses (a grade, a lesson),
+   every button it finds can be pressed, while `where` is what is lit. `where` can also hold a function (all) => element.
    API: AwsajHelp.open(areaId?), .show(areaId), .job(areaId, n), .curriculum(step | 'map'), .close(), .here() */
 (function () {
   'use strict';
@@ -41,7 +43,7 @@
     return out.filter(e => seen(e) && (!txt || (e.innerText || e.getAttribute('aria-label') || '').toLowerCase().includes(txt.toLowerCase())));
   }
   function find(sels) {
-    for (const s of [].concat(sels || [])) { const a = all(s); if (a.length) return a.find(inView) || a[0]; }
+    for (const s of [].concat(sels || [])) { if (typeof s === 'function') { const e = s(all); if (e) return e; continue; } const a = all(s); if (a.length) return a.find(inView) || a[0]; }
     return null;
   }
 
@@ -94,7 +96,7 @@
   function show(id) { words(() => { const a = area(id) || here()[0]; start({ a, kind: 'show', name: nameOf(a), steps: a.see.map(s => ({ t: s[0], d: s[1], sel: s[2] })) }); }); }
   function job(id, n, i) {
     words(() => { const a = area(id), j = a && a.jobs[n]; if (!j) return;
-      start({ a, kind: 'job', n, name: j[0], steps: (typeof j[1] === 'function' ? j[1](find) : j[1]).map(s => ({ t: j[0], d: s[0], sel: s[1], press: s[2] === 'press' || s[2] === 'go', go: s[2] === 'go' })) }, i); });
+      start({ a, kind: 'job', n, name: j[0], steps: (typeof j[1] === 'function' ? j[1](find) : j[1]).map(s => ({ t: j[0], d: s[0], sel: s[1], press: s[2] === 'press' || s[2] === 'go', go: s[2] === 'go', any: s[3] || '', hint: s[4] || '' })) }, i); });
   }
   function start(r, i) {
     close(true); run = r; r.i = i || 0; r.el = null;
@@ -111,7 +113,7 @@
     card.innerHTML = head(r.kind === 'job' ? r.name + '?' : s.t, r.kind === 'job' ? 'How do I…' : r.name) + `<div class="ah-b"><p>${say(s.d)}</p><div class="ah-try" hidden></div>` +
       `<div class="ah-f"><span>Step ${i + 1} of ${n}</span><button type="button" data-ah="back"${i ? '' : ' disabled'}>‹ Back</button><button type="button" class="k" data-ah="next">${last ? 'Done' : 'Next ›'}</button></div>` +
       `<button type="button" class="ah-lk" data-ah="menu">All help</button></div>`;
-    r.press = () => { const p = card.querySelector('.ah-try'); p.hidden = !(s.press && r.el); p.textContent = 'Press the lit button. Go ahead, try it.'; };
+    r.press = () => { const p = card.querySelector('.ah-try'); p.hidden = !(s.press && r.el); p.textContent = s.hint || 'Press the lit button. Go ahead, try it.'; };
     r.press(); bring(); place();
     card.querySelector('[data-ah=next]').focus({ preventScroll: true });
   }
@@ -161,8 +163,8 @@
     // a press in Help, or on a Help button, is for Help only: a menu or a window under it stays open
     if ((box && path.includes(box)) || (ask && !run)) { if (e.type === 'pointerup') return; e.stopImmediatePropagation(); if (e.type === 'click') pressed(e, ask); return; }
     if (!run || !box) return;
-    const s = run.steps[run.i], on = !!run.el && path.includes(run.el);
-    if (e.type === 'pointerdown') began = on ? { r: run.el.getBoundingClientRect() } : null;
+    const s = run.steps[run.i], at = run.el && (s.any ? path.find(x => x.matches && x.matches(s.any)) : path.includes(run.el) && run.el), on = !!at;      // any: every button of the row can be pressed (all the grades), not only the lit one
+    if (e.type === 'pointerdown') began = on ? { r: at.getBoundingClientRect() } : null;
     const hit = on || (/^(pointerup|click)$/.test(e.type) && !!began && inside(e, began.r));
     if (e.type === 'pointerup') { if (hit && began && s.press) done(s); return; }
     if (hit && s.press) {
@@ -228,7 +230,7 @@
     else if (e.key === 'ArrowRight' && (run || page)) { if (run) step(1); else curriculum(cur + 1); }
     else if (e.key === 'ArrowLeft' && (run || page)) { if (run) step(-1); else curriculum(cur - 1); }
     else if (e.key === 'Tab') {
-      const f = [...box.querySelectorAll('button:not([disabled]),a[href]')]; if (run && run.el && run.steps[run.i].press) f.push(run.el);
+      const f = [...box.querySelectorAll('button:not([disabled]),a[href]')]; if (run && run.el && run.steps[run.i].press) f.push(...(run.steps[run.i].any ? all(run.steps[run.i].any) : [run.el]));
       const i = f.indexOf(document.activeElement); (f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length] || f[0]).focus();
     } else if (box.contains(document.activeElement) || !run) { if (!/^(Shift|Control|Alt|Meta)$/.test(e.key)) e.stopImmediatePropagation(); return; }
     else return;

@@ -3854,6 +3854,8 @@
   function cardExtras(src, el) {
     const v = el.querySelector('.wvis, .pvis, .cvis, .evis, .vis');
     try { const g = gridOf(v || el); if (g) src.grid = g; } catch (e) { }
+    // homework and warm-up papers name the one solid they draw ("How many edges?" under a picture)
+    { const so = v ? [...v.querySelectorAll('[data-solid]')] : []; if (so.length === 1) src.solid = so[0].getAttribute('data-solid'); }
     try { const pc = picOf(v); if (pc) src.pic = pc; } catch (e) { }
     try { const sp = splitOf(v); if (sp) src.split = sp; } catch (e) { }
     try { const rc = rcOf(v); if (rc) src.rc = rc; } catch (e) { }
@@ -4548,7 +4550,7 @@
     if ((m = /^how (?:much|many \w+) (longer|shorter|taller|heavier|lighter|more|less|fewer|older|younger|further|farther|wider)\s+(?:is|are|was|were)\s+(.+?)(\s+than\s+.+?)?\?$/i.exec(Q))) return `So ${m[2]} ${/^(is|are)$/i.test(m[2]) ? '' : /s$/.test(m[2].split(' ').pop()) && !/ss$/.test(m[2]) ? 'are' : 'is'} ${vu} ${m[1].toLowerCase()}${m[3] || ''}.`.replace(/\s+/g, ' ');
     if ((m = /how (?:many|much)\s+([a-z]+)\s+(are there|is there|were there|was there)\s*(.*?)[?.]$/i.exec(Q))) return `So there ${m[2].split(' ')[0].toLowerCase()} ${v} ${m[1]}${m[3] ? ' ' + m[3] : ''}.`;
     if ((m = /how (?:many|much)\s+([a-z]+(?: [a-z]+)?)\s+(do|does|did)\s+(.+)\s+([a-z]+)\s*[?.]$/i.exec(Q))) { const d = m[2].toLowerCase(), w = m[4].toLowerCase(), vb = d === 'does' ? (w === 'have' ? 'has' : w.replace(/(s|sh|ch|x)$/, '$1e') + 's') : w; return `So ${m[3]} ${vb} ${v} ${m[1]}.`; }
-    if ((m = /how (?:many|much)\s+(.+?)[?.]$/i.exec(Q)) && m[1].split(' ').length <= 3 && !/\b(are|is|were|was|have|has|had|do|does|did|can|will|make|makes|chose|like|likes|left|in|on|of|to|from|than)\b|ed\b/i.test(m[1])) return `So there ${/^(much)/i.test(Q.replace(/^.*?how /i, '')) ? 'is' : 'are'} ${v} ${m[1]}.`;
+    if ((m = /how (?:many|much)\s+(.+?)[?.]$/i.exec(Q)) && m[1].split(' ').length <= 3 && !/\b(are|is|were|was|have|has|had|do|does|did|can|will|make|makes|chose|like|likes|left|in|on|of|to|from|than)\b|ed\b/i.test(m[1])) return String(v).trim() === '1' && /[^s]s$/.test(m[1]) && !/ies$|ves$|ices$/.test(m[1]) ? `So there is 1 ${m[1].replace(/([a-z])s$/, '$1')}.` : `So there ${/^(much)/i.test(Q.replace(/^.*?how /i, '')) ? 'is' : 'are'} ${v} ${m[1]}.`;
     if ((m = /how (?:many|much)\s+([a-z]+)\s+(.+?)[?.]$/i.exec(Q))) return `So ${v} ${m[1]} ${m[2]}.`;
     if ((m = /^how (long|tall|heavy|wide|far|high|old|deep|light|short)\s+(?:is|are|was)\s+(.+?)\?$/i.exec(Q))) return `So ${m[2]} is ${vu} ${m[1].toLowerCase()}.`;
     if ((m = /^what is (.+?) worth\?$/i.exec(Q))) return `So ${m[1]} is worth ${vu}.`;

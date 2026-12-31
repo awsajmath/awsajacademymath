@@ -292,6 +292,14 @@
     return out;
   }
 
+  // The first school week after a break, with no lesson on this pacing (PK4, 4 to 7 January 2027): a group that has not taken the
+  // strand assessment of the domain it is on takes it on the first day back, so its groups are ready when the lessons start.
+  function backWeek(g, C, tests, t) {
+    var W = AW(); if (!W || !W.weekOf || !C) return; var wk = W.weekOf(t), d = daysOf(wk), p = d.length ? W.prevSchoolDay(d[0]) : ""; if (!p || p >= d[0]) return;
+    if ((new Date(d[0] + "T12:00:00") - new Date(p + "T12:00:00")) / 864e5 < 8 || C.lessons.some(function (x) { return x.wk === wk; }) || !C.lessons.some(function (x) { return wn(x.wk) > wn(wk); })) return;
+    tests.forEach(function (x) { if (x.kind === "strand" && !x.state && !x.moved && x.cal < d[0]) { x.cal = d[0]; stamp(g, x); } });
+  }
+
   /* Everything one group card needs: { g, lists, C (the block it is on), cal (the block the calendar is on), seq: [{x, key, date, pre}],
      tests, due, behind, back (lessons to come back to), ended (a block that stopped with lessons left: ask), next (a new block: confirm) } */
   function view(g, D) {
@@ -328,7 +336,8 @@
     var live = seq.filter(function (q) { return !q.pre; });
     var over = !iv && C.z < t && left(g, C).length > 0, stopped = over && !!g.stop[C.id], going = !!keep || (over && !!g.keep[C.id]);
     var done = live.filter(function (q) { return g.marks[q.key]; }).length, due0 = 0;
-    var tests = testsOf(g, C, D, seq, false, lists[lists.indexOf(C) + 1]), pi = lists.indexOf(C) - 1, P = pi >= 0 ? lists[pi] : null;
+    var tests = testsOf(g, C, D, seq, false, lists[lists.indexOf(C) + 1]); if (!iv && !own) backWeek(g, C, tests, t);
+    var pi = lists.indexOf(C) - 1, P = pi >= 0 ? lists[pi] : null;
     if (own) { var pw = (g.was || []).filter(function (x) { return x.path === "iv" && x.strand && x.strand !== g.strand; }).pop(); P = pw ? ownLists(Object.assign({}, g, pw, { was: g.was.slice(0, g.was.indexOf(pw)) }), D).find(function (L) { return L.strand === pw.strand; }) : null;
       if (P && P.z >= pw.u && AW()) P.z = AW().prevSchoolDay(pw.u); if (P && P.z < P.a) P = null; }   // left early: its retest is on its last day there
     // the block before: its end tests stay until given or skipped; an earlier block whose domain assessment is still to come

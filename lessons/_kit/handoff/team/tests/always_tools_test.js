@@ -22,7 +22,9 @@ const sum = c => !c ? '' : c.nums ? c.nums.join(' + ') : c.mode === 'divide' ? `
   ['One part is 4. The whole is 10 or less. Find 3 bonds. 4 + = 4 + = 4 + =', '0, 1, 4 and 5 also work for the other part.', '', ''],
   ['(−3, 4) is translated 5 squares right and 6 squares down. Write the new coordinates.', '(2, −2)', '', ''], ['Which is more: 1 or 7?', '7', '', ''],
   // no whole numbers or decimals to line up
-  ['1/2 + 3/4 =', '1 1/4', '', ''], ['What time is it? 3:45', '', '', ''], ['Round 345 to the nearest 10', '350', '', ''], ['Circle the shorter straw.', '', '', ''], ['7 − 9 =', '−2', '', '']
+  ['1/2 + 3/4 =', '1 1/4', '', ''],
+  // fractions to add or subtract: the wholes or the tops alone are only a part of the work (31 Dec 2026)
+  ['Find 3 1/5 − 4/5 .', '3 1/5 = 2 6/5 ; 6 − 4 = 2 ; 2 2/5', '', ''], ['Find 1 2/5 + 2 1/5 .', '1 + 2 = 3; 2/5 + 1/5 = 3/5; 3 3/5', '', ''], ['3/5 of 10 + 1/5 of 10 =', '6 + 2 = 8', '6 + 2', ''], ['3/8 + 2/8 = 5,204 − 1,368 =', '', '5204 − 1368', ''], ['What time is it? 3:45', '', '', ''], ['Round 345 to the nearest 10', '350', '', ''], ['Circle the shorter straw.', '', '', ''], ['7 − 9 =', '−2', '', '']
 ].forEach(([w, key, col, area]) => { const r = A.read({ words: w, key, row: [] }), sw = s => s.split(/ [×+] /).sort().join(); is(sw(sum(r.col)) === sw(col), `Column method for "${w}"`, r.col); is(sw(sum(r.area)) === sw(area), `Area model for "${w}"`, r.area); });
 
 // every MW4K problem of whole numbers and decimals: no sum without the two tools

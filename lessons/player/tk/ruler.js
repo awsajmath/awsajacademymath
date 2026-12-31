@@ -20,6 +20,7 @@
     if (k === 'stick') return `<rect class="ru-o" x="${x}" y="${y + h * 0.2}" width="${w}" height="${h * 0.6}" rx="${h * 0.3}" style="fill:${c}"/>`;
     return `<path class="ru-o" d="M${x} ${y + h / 2} l${tip} ${-h / 2} h${w - tip} v${h} h${-(w - tip)} z" style="fill:${c}"/><path class="ru-lead" d="M${x} ${y + h / 2} l${Math.min(14, w / 8)} ${-h * 0.17} v${h * 0.34} z"/>`;
   }
+  const MAX = s => (s.cm ? s.max || 30 : 12);      // a problem with 36 cm and 52 cm needs a longer ruler: up to a meter stick
   const P = s => Math.min(s.cm ? 90 : 140, 880 / s.len);          // drawing units per cm / inch (the ruler fills the width)
   const WOf = s => RX0 + s.len * P(s) + 60;                          // the drawing is as wide as the ruler (no empty margin)
   const D = s => s.cm ? (s.mm ? 10 : 2) : s.sub;                      // marks per unit
@@ -609,8 +610,8 @@
     key: 'ruler', title: 'Ruler', icon: '📏', place: 'overlay', kit: 'Line', ctrlAt: 'under', headH: 0, winId: 'p-ruler',
     winW: (ctx, AW) => Math.min(AW * 0.62, 960),
     init(cfg) {
-      const cm = /^c/i.test(cfg.unit || ''), len = clamp(int(cfg.length, cm ? 30 : 12), 2, cm ? 30 : 12);
-      const s = { cm, len, mm: !!cfg.mm, sub: cm ? 2 : [1, 2, 4, 8].includes(int(cfg.marks, 4)) ? int(cfg.marks, 4) : 4, object: OBJC[cfg.object] ? cfg.object : 'pencil', pins: [] };
+      const cm = /^c/i.test(cfg.unit || ''), far = Math.max(num(cfg.length) || 0, Math.ceil((num(cfg.end) || 0) / 10) * 10), max = cm && Math.max(num(cfg.length) || 0, num(cfg.end) || 0) > 30 ? clamp(far, 30, 100) : 30, len = clamp(max > 30 ? max : int(cfg.length, cm ? 30 : 12), 2, cm ? max : 12);
+      const s = { cm, len, max, mm: !!cfg.mm, sub: cm ? 2 : [1, 2, 4, 8].includes(int(cfg.marks, 4)) ? int(cfg.marks, 4) : 4, object: OBJC[cfg.object] ? cfg.object : 'pencil', pins: [] };
       const a = Number.isFinite(num(cfg.start)) ? num(cfg.start) : 0, z = Number.isFinite(num(cfg.end)) ? num(cfg.end) : Math.min(len - 1, cm ? 9 : 5);
       if (cfg.job) s.job = cfg.job; if (cfg.q) s.q = String(cfg.q);
       s.rx = RX0; s.ox = s.rx + clamp(a, 0, len) * P(s); s.olen = clamp(z - a, 1 / D(s), len);
@@ -626,7 +627,7 @@
       if (ctx.shown('l')) out.push(ftx(s, s.olen));
       return out;
     },
-    reset(s, o) { Object.assign(s, o); s.len = clamp(s.len, 2, s.cm ? 30 : 12); s.rx = RX0; s.ox = RX0; s.olen = Math.min(s.olen, s.len); s.pins = []; s.rev = {}; s.all = false; },
+    reset(s, o) { Object.assign(s, o); s.len = clamp(s.len, 2, MAX(s)); s.rx = RX0; s.ox = RX0; s.olen = Math.min(s.olen, s.len); s.pins = []; s.rev = {}; s.all = false; },
     start: s => snapU(s, val(s, s.ox)),
     controls(ctx) {
       const s = ctx.s, a = val(s, s.ox), lined = Math.abs(a) < 1e-6, two = Math.min(2, s.len - s.olen), at2 = Math.abs(a - two) < 1e-6;
@@ -634,7 +635,7 @@
         { t: 'btn', k: 'zero', label: 'Line up 0 with the ' + s.object, html: 'Line up 0', ic: 'tap', pri: !lined, dis: lined, why: 'It starts at 0 already', run: () => { s.rx = s.ox; } },
         { t: 'btn', k: 'two', label: 'Start it at ' + ftx(s, two), html: 'Start at ' + ftx(s, two), ic: 'next', dis: at2 || two <= 0, why: two <= 0 ? 'It is as long as the ruler' : 'It starts there already', run: () => { s.ox = s.rx + two * P(s); } },
         { t: 'seg', k: 'unit', label: 'Unit', val: s.cm ? 'cm' : 'in', opt: true, opts: [['in', 'inches'], ['cm', 'cm']], pick: v => { const cm = v === 'cm'; this.reset(s, { cm, len: cm ? 15 : 12, sub: cm ? 2 : 4, olen: cm ? 8 : 5 }); } },
-        { t: 'step', k: 'len', label: 'Ruler', val: s.len, min: 2, max: s.cm ? 30 : 12, opt: true, inc: () => this.reset(s, { len: s.len + 1 }), dec: () => this.reset(s, { len: s.len - 1 }) },
+        { t: 'step', k: 'len', label: 'Ruler', val: s.len, min: 2, max: MAX(s), opt: true, inc: () => this.reset(s, { len: s.len + 1 }), dec: () => this.reset(s, { len: s.len - 1 }) },
         s.cm ? { t: 'seg', k: 'sub', label: 'Marks', val: s.mm ? 'mm' : 'half', opt: true, opts: [['half', 'Half cm'], ['mm', 'mm']], pick: v => { s.mm = v === 'mm'; } }
           : { t: 'seg', k: 'sub', label: 'Marks', val: s.sub, opt: true, opts: MARKS_IN, pick: v => { s.sub = +v; s.olen = Math.max(1 / s.sub, snapU(s, s.olen)); s.pins = s.pins.map(u => snapU(s, u)); } },
         { t: 'step', k: 'olen', label: 'Length', val: s.olen, html: ctx.shown('l') ? W3.fracH(s.olen, D(s)) : '?', min: 1 / D(s), max: s.len, opt: true,
@@ -673,7 +674,7 @@
         const x = s.rx + k * p / D(s), d = D(s), whole = k % d === 0, half = !whole && (2 * k) % d === 0, q = !whole && !half && (4 * k) % d === 0;
         const h = whole ? 44 : half ? (s.cm && s.mm ? 30 : 32) : q ? 24 : 15;
         g += `<line class="ru-tick" x1="${x}" y1="${RY}" x2="${x}" y2="${RY + h}" stroke-width="${whole ? 3.2 : 2}"/>`;
-        if (whole) g += `<text class="ru-num" x="${x}" y="${RY + 70}" font-size="${p < 34 ? 22 : p < 60 ? 28 : 34}" text-anchor="middle" dominant-baseline="middle">${k / d}</text>`;
+        if (whole && (p > 26 || (k / d) % (p > 13 ? 5 : 10) === 0)) g += `<text class="ru-num" x="${x}" y="${RY + 70}" font-size="${p < 34 ? 22 : p < 60 ? 28 : 34}" text-anchor="middle" dominant-baseline="middle">${k / d}</text>`;
       }
       g += `<text class="ru-unit" x="${s.rx + s.len * p / 2}" y="${RY + 102}" font-size="22" text-anchor="middle" dominant-baseline="middle">${s.cm ? 'centimeters' : 'inches'}</text></g>`;
       // each unit of the object's length on the ruler, unseen until Show steps lights it (data-unit)
