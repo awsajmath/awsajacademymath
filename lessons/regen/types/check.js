@@ -246,7 +246,7 @@
   // ======================================================================== check_fraction
   function gcd(a, b) { while (b) { var t = a % b; a = b; b = t; } return a; }
   var FR = [{ k: 'same', g: ['G4', 'G5'] }, { k: 'times', g: ['G4', 'G5'] }, { k: 'rel', g: ['G4', 'G5'] }, { k: 'relsub', g: ['G5'] },
-    { k: 'mixtimes', g: ['G4', 'G5'] }, { k: 'divint', g: ['G5'] }];
+    { k: 'mixtimes', g: ['G4', 'G5'] }, { k: 'divint', g: ['G5'] }, { k: 'samesub', g: ['G4', 'G5'] }];
   function mixed(n, d) { var w = Math.floor(n / d), f = n % d; return w ? (f ? w + ' ' + f + '/' + d : String(w)) : f + '/' + d; }
   Regen.register('check_fraction', {
     label: 'True or False: a fraction sentence', ownOrder: 'all', grades: ['G4', 'G5'], defaults: {},
@@ -259,6 +259,10 @@
         if (t.k === 'same') {          // 2/7 + 3/7 = 5/7 (added the denominators: 5/14)
           var a = ri(r, 1, d - 1), b = ri(r, 1, d - 1);
           e = a + '/' + d + ' + ' + b + '/' + d; C = (a + b) + '/' + d; W = (a + b) + '/' + (2 * d); why = W + ' = added the denominators too.';
+        } else if (t.k === 'samesub') { // 7/9 - 2/9 = 5/9 (took away the denominators too: 5/0 is no fraction, so the wrong one adds them: 5/18, or adds: 9/9)
+          var s1 = ri(r, 2, d - 1), s2 = ri(r, 1, s1 - 1);
+          e = s1 + '/' + d + ' ' + MINUS + ' ' + s2 + '/' + d; C = (s1 - s2) + '/' + d;
+          if (s1 + s2 < d && r() < 0.5) { W = (s1 + s2) + '/' + d; why = W + ' = added, not subtracted.'; } else { W = (s1 - s2) + '/' + (2 * d); why = W + ' = added the denominators.'; }
         } else if (t.k === 'times') {  // 3/5 x 2 = 6/5 (multiplied the denominator too: 6/10)
           var n = ri(r, 1, d - 1), k = ri(r, 2, 6);
           e = n + '/' + d + ' ' + TIMES + ' ' + k; C = (n * k) + '/' + d; W = (n * k) + '/' + (d * k); why = W + ' = multiplied the denominator too.';

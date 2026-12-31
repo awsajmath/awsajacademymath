@@ -241,17 +241,22 @@
   // a desk of 17 cm is no desk: things from a story keep a true size
   const SIZE = { desk: 50, table: 40, bench: 50, bed: 90, sofa: 90, door: 60 }, THING = /\b(desk|table|bench|bed|sofa|door)\b[^.?!]{0,24}?\b(\d+) (?:cm|centimeters)\b/gi;
   const tooSmall = (D, p) => { const own = D.at.blocks, t = f => own.map((b, i) => bare(f(b, i))).join(' ; '), bad = s => [...s.matchAll(THING)].some(m => +m[2] < SIZE[m[1].toLowerCase()]); return bad(t((b, i) => p.blocks[i] == null ? b.html : p.blocks[i])) && !bad(t(b => b.html)); };
+  // Same keeps the size of the lesson's own numbers: double 16 does not turn into double 6, 253,471 does not turn into 5,620
+  const largest = t => Math.max(0, ...(t.replace(/(\d),(?=\d{3})/g, '$1').match(/\d+(?:\.\d+)?/g) || []).map(Number));
+  const near = (a, b) => a <= 5 || !b || Math.abs(a - b) <= 3 || (b >= a * .6 && b <= a * 1.7), inPics = h => (String(h).match(/<text[^>]*>[^<]*/g) || []).map(t => t.replace(/<[^>]*>/, '')).join(' ; ');
+  const spread = a => { const n = (a.map(inPics).join(' ; ').replace(/,(?=\d{3})/g, '').match(/\d+/g) || []).map(Number); return n.length ? Math.max(...n) - Math.min(...n) : 0; };      // a line from 750 to 760 stays a line of 10
+  const sameSize = (D, p) => { const own = D.at.blocks.map(b => b.html), now = p.blocks.map((h, i) => h == null ? own[i] : h), of = (a, f) => largest(a.map(f).join(' ; ')); return near(of(own, bare), of(now, bare)) && near(of(own, inPics), of(now, inPics)) && (D.at.type !== 'numberline' || spread(own) === spread(now)); };
   function makeAny(D, lv, seen, out) {
-    let best = null;
+    let best = null, off = null;
     for (let t = 0; t < 120; t++) {
       const p = D.K ? D.K.make(D, lv) : D.kind === 'plain' ? makePlain(D, lv) : makeLink(D, lv); if (!p) continue; if (D.K) { p.kit = true; p.lv = lv; p.harder0 = D.harder; }
       if (D.K ? mistakeIsRight(p) : p.rows.some(r => r.v && r.v.slice().sort((x, y) => x - y).join() === '2,2,4')) continue;      // 2 × 2 = 2 + 2: the common mistake would be the right answer
       if (out && out(p) || D.K && tooSmall(D, p)) continue;
       if (D.K && oneMany(D, p)) continue; if (D.K) { p.talk = tidy(p.talk); if (p.plain) p.plain = tidy(p.plain); }
       if (D.K && FIN && !FIN.finish(D, p)) continue;
-      if (!seen.has(p.key)) return p; best = best || p;
+      if (!seen.has(p.key)) { if (!D.K || lv !== D.lv || t > 60 || sameSize(D, p)) return p; off = off || p; continue; } best = best || p;
     }
-    return best;
+    return off || best;
   }
   function makeLink(D, lv) {
     const v = Object.assign({}, D.v), other = D.vary === 'a' ? 'b' : 'a'; v[D.vary] = pick(BAND[lv]);

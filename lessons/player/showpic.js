@@ -86,6 +86,19 @@
     for (let k = s; ; k = Math.max(least, k * .93)) { v.style.width = w * k + 'px'; v.style.height = h * k + 'px'; if (k === least || clash() <= was + 1) break; }
   }
 
+  // the words on a writing line are longer than the slide has room for: they go on 2 or more rows, as big as fits.
+  // All of it is on the span, so Hide answer (which takes the span away) leaves the line as it was
+  function fitWord(sec, s) {
+    const S = sec.getBoundingClientRect(), pad = S.width * .02, off = () => { const r = s.parentElement.getBoundingClientRect(); return r.right > S.right - pad || r.left < S.left + pad || r.bottom > S.bottom - pad; };
+    if (!S.width || !off()) return;
+    const own = parseFloat(getComputedStyle(s).fontSize), k = (s.offsetWidth || 1) / (s.getBoundingClientRect().width || 1);
+    s.style.whiteSpace = 'normal'; s.style.textAlign = 'left';
+    const fit = () => { for (const f of [1, .85, .72, .62, .54, .46, .4]) { s.style.fontSize = own * f + 'px'; for (const w of [.85, .75, .65, .55, .45, .35]) { s.style.maxWidth = S.width * w * k + 'px'; if (!off()) return true; } } return false; };
+    if (fit()) return;
+    // the empty line itself runs past the edge: a shorter line first
+    const L = s.parentElement, room = S.right - pad - L.getBoundingClientRect().left; if (room > S.width * .2) { L.style.maxWidth = room * k + 'px'; fit(); }
+  }
+
   // the "?" of the question's pictures ("? cm", "b = ?"): Show answer writes the number there in red.
   // "" = nothing (the finished picture has it), " " = only the "?" goes, ">3 cm" = starts where the "?" starts, "~4.20" = smaller, for a narrow box
   const asks = sec => pics(sec).flatMap(v => [...v.querySelectorAll('text')]).filter(t => !t.closest('[data-mg]') && /\?/.test(t.textContent));
@@ -124,6 +137,7 @@
     (d.q || []).length && fillAsks(sec, d.q);
     // the words on the writing lines ("because ____"), in order
     const lines = [...sec.querySelectorAll('.wline')].filter(e => !e.closest('.answer')); (d.w || []).forEach((w, i) => { if (!w || !lines[i] || lines[i].firstChild) return; const s = document.createElement('span'); s.className = 'mg-word'; s.setAttribute('data-mg', 'word'); try { window.AwsajMagic.ans.fracText(s, w); } catch (e) { s.textContent = w; } lines[i].appendChild(s); });
+    sec.querySelectorAll('.wline > .mg-word').forEach(s => fitWord(sec, s));
     const ch = choices(sec);
     (d.p || []).forEach(i => ch[i] && ch[i].classList.add('mg-pick')); (d.x || []).forEach(i => ch[i] && ch[i].classList.add('mg-out'));
     return true;
