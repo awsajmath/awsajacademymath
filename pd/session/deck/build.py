@@ -128,14 +128,14 @@ MAP = [('1', 'Lesson parts', 'Tap one to jump there.', 5, 68, 990, 36), ('2', 'B
        ('4', 'Pens', 'Write. Clear takes it off.', 3, 112, 64, 252), ('5', 'Guide, Support, Tools', 'Your help for this slide.', 937, 116, 232, 44), ('6', 'Show answer', 'Hidden until you tap.', 1147, 719, 159, 44)]
 slide('lp', 'The lesson player', 'a first look', '<div class="map"><div class="hs">' + ''.join(f'<button type="button" class="ht" data-h="{n}"><i class="n">{n}</i><span><b>{t}</b><em>{d}</em></span></button>' for n, t, d, *_ in MAP) + '</div>' +
       shot('regen', 960, [(n, x, y, w, h) for n, _, _, x, y, w, h in MAP], alt='The lesson player, a Grade 2 You Do slide').replace('<i class="ring"', '<i class="ring" data-r') + '</div>', secs=60, who='Everyone', lab='2b',
-      notes='This is the screen they teach every lesson from. Tap each number. Ask the room what they think it does before you tap. One sentence each: they try it next. Guide, Support and Tools come back in Session 2.', cut='Show only 1, 2 and 5.')
+      notes='This is the screen they teach every lesson from. Tap each number and say one sentence for each. Ask the room about only one or two of them. They try it next. Guide, Support and Tools come back in Session 2.', cut='Show only 1, 2 and 5.')
 slide('lp', 'Take a tour', 'of your own first lesson', two(
       '<div class="hunt">' + ''.join(f'<label><input type="checkbox"><i class="n">{i}</i><span>{t}</span></label>' for i, t in enumerate((
-      'Open <b>your first lesson</b> from the pair page, number 2b. Do 4 tips open? Read them and tap <b>Next</b>.', 'Lesson parts: tap <b>We Do</b>. Then <b>Next</b> and <b>Back</b>.', 'Tap <b>PDF</b>, then <b>Both</b>, then <b>Slides</b>. Does a note open? Tap <b>Skip</b>.',
+      'Open <b>your first lesson</b> from the pair page, number 2b. Do 4 tips open? Read them and tap <b>Next</b>.', 'Lesson parts: tap <b>We Do</b>. Then <b>Next</b> and <b>Back</b>.', 'Tap <b>PDF</b>, then <b>Both</b>, then <b>Slides</b>. Does a box open? Tap <b>Skip</b>.',
       'Tap the <b>Pen</b>. Circle something. Tap <b>Clear</b>.', 'Tap <b>Back to Home</b>.'), 1)) + '</div>',
-      '<div class="side"><p class="tip"><b>In your book:</b> 3 things I found, and one thing I want to try.</p>'
-      '<p class="tip w"><b>Done early?</b> Look at the <b>Guide</b>. What does it tell you to say?</p></div>'), secs=150, who='Pairs', lab='2b',
-      notes='The first lesson on a computer opens with 4 short tips. Nothing else works until a pair reads them or taps Skip. A computer that has opened a lesson before shows no tips. In PDF, a note called Start the lesson can open: tap Skip. Only the way around today. The tools, the supports and teaching a We Do come in Session 2. Swap who is on the computer after number 3. If a pair is lost, Back to Home always works.', cut='Do 1, 2 and 5.')
+      '<div class="side"><p class="tip"><b>In your book:</b> one thing I found, and one thing I want to try.</p>'
+      '<p class="tip w"><b>Done early?</b> Look at the <b>Guide</b>. What does it tell you to say?</p></div>'), secs=180, who='Pairs', lab='2b',
+      notes='The first lesson on a computer opens with 4 short tips. Nothing else works until a pair reads them or taps Skip. A computer that has opened a lesson before shows no tips. In PDF, a box called Start the lesson can open: tap Skip. Only the way around today. The tools, the supports and teaching a We Do come in Session 2. Swap who is on the computer after number 3. If a pair is lost, Back to Home always works.', cut='Do 1, 2 and 5.')
 # ---------------------------------------------------------------- 3 Assessment
 QS = [('Strand assessment, before a strand is first taught', 0), ('Unit pre and post assessments', 1), ('Domain assessment, at the end of a domain', 0), ('Weekly quiz', 1)]
 slide('3', 'Required or suggested?', 'stand up for required', '<div class="rs">' + ''.join(
@@ -158,10 +158,10 @@ slide('3', 'Get yours ready', 'paper, key, day', two(
       shot('set3', 760, [('4', 103, 648, 351, 47)], crop=(70, 330, 1230, 438), alt='The strand assessment buttons: Paper, On the board, Key and Assign')), secs=210, who='Pairs', team=True, lab='3c',
       notes='This is the part they take back to class. Look at each plan: day, who gives it, who marks it. Teams should agree on one day. Students start on January 4, so no day can be before that.', cut='Skip step 2.')
 slide('c1', 'Before you go', 'Session 1 check', '<div class="board" data-acts="0,1,2,3"></div><div class="exit"><b>In your book:</b><span>✓ My groups are saved.</span><span>✓ My assessment has a day.</span><span>One question for Session 2: ____</span></div>', secs=60, who='Teams',
-      notes='Teams with a gap name who will help them before Session 2. Ask for 2 or 3 questions aloud and write them down. Answer them at the start of Session 2. Leave the computers open on My Teaching.')
+      notes='Teams with a gap name who will help them before Session 2. Take 1 question aloud. The others stay in the book for Session 2. Leave the computers open on My Teaching.')
 # ---------------------------------------------------------------- SESSION 2
 slide('r2', 'Ready to', 'teach', '<p class="lead">Your first lesson: the tools, the supports, and teaching it.<br>Same partner, same computer, same book.</p>', cls='cover',
-      notes='Have this on the board as people come back. Pairs open their own first lesson from My Teaching or the pair page.')
+      notes='Have this on the board as people come back. Pairs open their own first lesson from the pair page.')
 REC = [('A Grade 5 student starts at Grade 3. Keeps up with help. Which pathway?', ('Grade level', 'Intervention'), 0, 'Grade level: can access it with help.'),
        ('2 missed grades in a row on the strand assessment. What now?', ('Keep going', 'Stop'), 1, 'Stop. Start at the first of the two.'),
        ('Where do you see your next lesson?', ('My Teaching', 'Number Fluency'), 0, 'My Teaching, on the Home page bar.')]
@@ -306,7 +306,7 @@ TASKS = [(['Open the site in its own tab. Bookmark it: Ctrl+D.', 'Tap your grade
  (['Tap Help, then Show me this page.', 'Send one real note with Feedback.'], '', ''),
  (['We both have our groups.', 'Our first assessment has a day.', 'We each taught one We Do.', 'Write your own exit ticket in your book.'], '', '')]
 assert len(TASKS) == len(PARTS)
-TOUR = (['Open your first lesson below. Do 4 tips open? Read them and tap Next.', 'Tap We Do in the lesson parts. Then Next and Back.', 'Tap PDF, then Both, then Slides. Does a note open? Tap Skip.', 'Tap the Pen. Circle something. Tap Clear.', 'Tap Back to Home.'], 'less1', '')
+TOUR = (['Open your first lesson below. Do 4 tips open? Read them and tap Next.', 'Tap We Do in the lesson parts. Then Next and Back.', 'Tap PDF, then Both, then Slides. Does a box open? Tap Skip.', 'Tap the Pen. Circle something. Tap Clear.', 'Tap Back to Home.'], 'less1', '')
 def card(i, xs, u, l):
     return (f'<section class="t" data-t="{i}"><h2><i>{i}</i>{E(PARTS[int(i)] if i.isdigit() else "The lesson player")}</h2>' + ''.join(f'<label><input type="checkbox" data-c="{i}.{j}"><span>{E(x)}</span></label>' for j, x in enumerate(xs)) +
             (f'<div class="links" data-l="{u}"></div>' if u in ('tests', 'less', 'less1') else f'<div class="links"><a href="../../{u}" target="awsajsite">{l}</a></div>' if u else '') + '</section>')
