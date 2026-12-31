@@ -20,6 +20,8 @@
   #pdbar { padding-right: 116px; } #pdbar [hidden] { display: none !important; }
   body > #sfbBtn, body > #awHelpBtn { position: fixed !important; top: 4px !important; bottom: auto !important; left: auto !important; width: 44px !important; height: 44px !important; min-width: 0 !important; padding: 0 !important; justify-content: center !important; border-radius: 12px !important; font-size: 0 !important; gap: 0 !important; box-shadow: none !important; margin: 0 !important; }
   body > #sfbBtn { right: 8px !important; opacity: 1 !important; } body > #awHelpBtn { right: 60px !important; } #sfbBtn > span:not(:has(svg)), #awHelpBtn > span:not(:first-child) { display: none; }
+  /* on the site, its own Help and Feedback show (those of the page on the board) */
+  body.vsite > #sfbBtn, body.vsite > #awHelpBtn { display: none !important; } body.vsite #pdbar { padding-right: 10px; }
   .seg svg, .x svg { width: 20px; height: 20px; }
   #pdbar .x2 { margin-left: 0 !important; }
   #pdbar .xi { min-width: 44px; padding: 0 12px; justify-content: center; }
@@ -91,7 +93,10 @@
   // a sample test as students take it online: the SAMPLE Google Form (Multiplication, Division, Operations strand test, pre).
   // Its own frame, so the site and the slides keep their place. It opens for anyone signed in to the school's Google account.
   var TEST = 'https://docs.google.com/forms/d/1W-kb4aY2_W-m82PJtme9i6wHqMEPW2oauokEsJ3cQz8/viewform?embedded=true';
-  fSite.src = start; fDeck.src = DECK;
+  fDeck.src = DECK;
+  // a page of the site in the frame looks for an outer page with Help and Feedback, and then hides its own. So the bar's two buttons are made
+  // first, their names are taken away, and only then the site opens (after 2.5 seconds at most)
+  var hf0 = Date.now(), hf = setInterval(function () { var ok = document.getElementById('sfbBtn') && document.getElementById('awHelpBtn'); if (!ok && Date.now() - hf0 < 2500) return; clearInterval(hf); delete window.AwsajHelp; delete window.AwsajSiteFb; if (!fSite.getAttribute('src')) fSite.src = start; }, 60);
   var view = again && again.view || (/^(site|test|book)$/.test(q.get('show')) ? q.get('show') : 'deck');
   bTest.hidden = deckId === 'session' && view !== 'test';   // the sample form goes with the older decks
   function place() { try { sessionStorage.setItem('awsaj_pd_place', JSON.stringify({ deck: deckId, n: deckAt, view: view, u: (function () { try { var l = fSite.contentWindow.location; return l.origin === location.origin ? l.pathname + l.search + l.hash : ''; } catch (e) { return ''; } })() })); } catch (e) { } }
@@ -103,7 +108,7 @@
     fSite.hidden = v !== 'site'; fDeck.hidden = v !== 'deck'; fTest.hidden = v !== 'test'; fBook.hidden = v !== 'book';
     bSite.setAttribute('aria-pressed', v === 'site'); bDeck.setAttribute('aria-pressed', v === 'deck'); bTest.setAttribute('aria-pressed', v === 'test'); bBook.setAttribute('aria-pressed', v === 'book');
     try { (v === 'site' ? fSite : v === 'test' ? fTest : v === 'book' ? fBook : fDeck).focus(); } catch (e) { }
-    look();
+    document.body.className = 'v' + v; look();
   }
   function fullscreen() {
     try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () { }); } catch (e) { }

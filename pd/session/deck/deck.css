@@ -71,3 +71,5 @@ h1{color:#1F4E8C;font-size:70px;font-weight:900;margin:2px 0 18px}h1 em{color:#B
 .real{background:#E6EFE0;border:3px solid var(--ink);border-radius:28px;padding:18px 26px}.real h2{margin:0 0 12px;font-size:36px}
 .gq{font-size:28px;margin-bottom:-8px}.gd~.opts .ch button.no::before{content:none}.gd~.opts{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.gd~.opts .op{display:flex;flex-direction:column}.gd~.opts b{font-size:26px;line-height:1.2}.gd~.opts .ch{gap:8px;margin-top:auto;padding-top:8px}.gd~.opts .ch button{font-size:23px;padding:8px 4px;white-space:nowrap}.gd~.opts small{margin-top:4px}.gd p{padding:6px 24px}
 .fold{background:#fff;border:3px solid var(--ink);border-radius:28px;padding:18px 26px;display:grid;gap:12px;font-size:29px;font-weight:700}.fold .ex{font-size:25px;color:var(--ink2)}.fold p{display:flex;align-items:center;gap:14px}.fold i{flex:none;width:44px;height:32px;background:var(--gold);border:3px solid var(--ink);border-radius:4px 8px 6px 6px;box-shadow:-0px -6px 0 -1px var(--ink)}
+
+.cover .back2{max-width:32em;margin-top:.5em;font-size:.86em}
