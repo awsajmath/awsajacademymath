@@ -69,11 +69,11 @@
 </div>
 <div id="show" role="status"><i></i><span></span><small></small><button type="button" id="shBack">Back</button><button type="button" id="shNext">Next thing</button><button type="button" id="shTurn"></button></div>
 <div id="frames">
-  <iframe id="fSite" title="Elementary Math site" allow="fullscreen; clipboard-write" allowfullscreen hidden></iframe>
-  <iframe id="fDeck" title="PD presentation" allow="fullscreen" allowfullscreen></iframe>
-  <iframe id="fBook" title="PD book" hidden></iframe>
-  <iframe id="fLive" title="Live: who is done" allow="clipboard-write" hidden></iframe>
-  <iframe id="fTest" title="Sample test" hidden></iframe>
+  <iframe id="fSite" aria-label="Elementary Math site" allow="fullscreen; clipboard-write" allowfullscreen hidden></iframe>
+  <iframe id="fDeck" aria-label="PD presentation" allow="fullscreen" allowfullscreen></iframe>
+  <iframe id="fBook" aria-label="PD book" hidden></iframe>
+  <iframe id="fLive" aria-label="Live: who is done" allow="clipboard-write" hidden></iframe>
+  <iframe id="fTest" aria-label="Sample test" hidden></iframe>
 </div>
 <script src="lessons/player/fullscreen-link.js"></script>
 <script src="pd/session/pen.js"></script>
@@ -149,7 +149,7 @@
   var sh = document.getElementById('show'), G = null, g = function (i) { return document.getElementById(i); };
   function showing() { sh.querySelector('span').textContent = (G.i + 1) + ' of ' + G.pts.length + ': ' + G.pts[G.i]; g('shBack').disabled = !G.i; g('shNext').hidden = G.i === G.pts.length - 1; g('shTurn').className = G.i === G.pts.length - 1 ? 'go' : ''; }
   function live(o) {
-    G = o; G.i = 0; sh.querySelector('i').textContent = 'LIVE' + (o.no ? ' ' + o.no : ''); sh.querySelector('small').textContent = ''; g('shTurn').textContent = o.turn; showing(); document.body.classList.add('golive'); fSite.src = o.u; show('site');
+    G = o; G.i = 0; sh.querySelector('i').textContent = 'LIVE' + (o.no ? ' ' + o.no : ''); sh.querySelector('small').textContent = ''; g('shTurn').textContent = o.turn; showing(); document.body.classList.add('golive'); var again = ''; try { again = fSite.contentWindow.location.pathname === new URL(o.u, location.href).pathname && /#/.test(o.u); } catch (e) { } fSite.src = o.u; if (again) setTimeout(function () { fSite.contentWindow.location.reload(); }, 60); show('site');   // the same lesson again: open it on its slide
     if (o.tap) fSite.addEventListener('load', function () { var k = 0, w = setInterval(function () { var b; try { b = fSite.contentDocument.querySelector(o.tap); } catch (e) { } if (b) b.click(); if (b || ++k > 40) clearInterval(w); }, 150); }, { once: true });
   }
   g('shBack').onclick = function () { G.i--; showing(); }; g('shNext').onclick = function () { G.i++; showing(); };

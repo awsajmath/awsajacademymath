@@ -137,7 +137,7 @@ slide('2', 'How groups are made', 'put it in order', '<div class="ord">' + ''.jo
       notes='Groups are made after students take the strand assessment, and again for each new domain or strand. Pairs number the six steps first. Then ask the room "What comes first?" and tap the cards in order. A right card gets its number. Ask: "Why can we not make groups before step 3?" Because the starting grades come from the assessment. Until there are groups, teach the whole class. A domain can go on after the break: Grade 3 and Grade 5 finish one now, so their next strand assessment comes later in January. An Intervention group also takes the strand retest, Form B, at the end.',
       cut='Do it together on the board.')
 slide('2', 'Practice making groups', 'step 4, on the site', two(
-      steps(['On <b>Home</b>, tap <b>Start</b>. Do steps 1 and 2.', 'At step 3, tap <b>Make my groups now</b>. It is only for practice.', '<b>Give each group a name.</b> Choose the <b>pathway</b>, then the <b>pace</b> or the <b>strand</b>. Your 3 students in the book help you.',
+      steps(['On <b>Home</b>, tap <b>Start</b>. Do steps 1 and 2.', 'At step 3, tap <b>Make my groups now</b>. It is only for practice.', 'Tap <b>Add a group</b>. <b>Give it a name.</b> Choose the <b>pathway</b>, then the <b>pace</b> or the <b>strand</b>. Your 3 students in the book help you.',
              'Swap. Your partner adds one more group.', 'Tap <b>Save and start teaching</b>. Gray? A group has no name yet.']),
       '<div class="side wide">' + shot('grp', 620, crop=GRP, alt='Step 4 of the set-up: a group with a name, a pathway, a grade and a pace') + '<p class="rule sm2"><b>Today is practice.</b> Real groups come after the strand assessment.</p>'
       '<p class="tip w"><b>Already have real groups on this computer?</b> Keep them. Practice on your partner’s computer, or only watch.</p></div>'), secs=240, who='Pairs', lab='2a',
@@ -299,18 +299,18 @@ def cue(k):
     return f'<div class="cue"><a {h} target="_blank" rel="noopener"><b>{a}</b><span>{w}</span></a><i>then</i><p><b>Back to My PD book</b><span>{b}</span></p></div>'
 
 # ---------------------------------------------------------------- Go live (Ana, 31 Dec: "I will be walking them through each part on the live site"): the presenter shows it on the site first. (the page of the site, or that page and the button to tap there; the page of the book; what to show, one by one)
-G2L, FPL, NAV = 'lessons/g2-measure-and-estimate-in-inches-and-feet/', 'lessons/g3-factor-pairs/', lambda n: f'index.html|[data-nav="{n}"]'   # the site opens where it was left, so Home is a tap too
+G2L, FPL, NAV = 'lessons/g2-measure-and-estimate-in-inches-and-feet/', 'lessons/g3-factor-pairs/', lambda n: f'index.html|[data-nav="{n}"]'; WD2 = '#slide=12&slides'   # We Do 2 is slide 12 in both; the site opens where it was left, so Home is a tap too
 LIVE = {('1', 'Two pathways'): (NAV('home'), 'a1', ['Grade level pathway: a button for each grade', 'Intervention pathway: a button for each strand']),
         ('1', '3 paces'): ('index.html|[data-grade="G4"]', 'a1b', ['The 3 paces, top right', 'Tap Priority, then Essential. The number of lessons changes', 'Look at the lessons below. What does Essential leave out?']),
-        ('2', 'Practice making groups'): (NAV('home'), 'a2', ['On Home, tap Start', 'Point at the 4 steps. On a real day, the assessment (step 3) comes first', 'Today: tap Make my groups now', 'Give the group a name, a pathway, and a pace or a strand', 'Tap Save and start teaching']),
+        ('2', 'Practice making groups'): (NAV('home'), 'a2', ['On Home, tap Start', 'Point at the 4 steps. On a real day, the assessment (step 3) comes first', 'Today: tap Make my groups now', 'Tap Add a group. Give it a name, a pathway, and a pace or a strand', 'Tap Save and start teaching']),
         ('2', 'Check it'): (NAV('track'), 'a2', ['Find the group names', 'Find Upcoming assessment and the next lesson', 'Tap My groups. Change one pace. Tap Save']),
-        ('lp', 'The lesson player'): (G2L, 'a4', ['Lesson parts: tap one to jump there', 'Back and Next', 'Slides, PDF, Both', 'Pens: write, then Clear', 'Guide, Support, Tools', 'Show answer']),
+        ('lp', 'The lesson player'): (G2L, 'a4', ['Tips open? Tap Skip. Lesson parts: tap one to jump there', 'Back and Next', 'Slides, PDF, Both', 'Pens: write, then Clear', 'Guide, Support, Tools', 'Show answer']),
         ('3', 'Your first assessment'): (NAV('assess'), 'a3', ['Assessments: a page for each grade and each strand', 'Tap one strand. Open the paper', 'Open the key', 'How to read it: 2 missed grades in a row? Stop']),
-        ('4', 'Tool hunt'): (FPL, 'a4b', ['Go to We Do 2. Read the SAY line in the Guide', 'Tap Show me in the Guide', 'Class echo: everyone says it', 'Tap the + on the problem: Harder, then Easier']),
-        ('4', 'Show me, Play, Try it'): (G2L, 'a4t', ['On We Do 2, tap Best tool 1', 'Show me: ask “What comes next?” Then tap Next step', 'Tap Play steps, then Pause', 'Try it: the tool checks each step']),
-        ('4', 'Support'): (G2L, 'a4s', ['Tap Support, next to Guide', 'Point at each kind of help. Who is it for?']),
-        ('4', 'No writing access'): (G2L, 'a4s', ['In Support, go down to No writing access', 'Tap On the board. Everyone shows the answer with fingers', 'Read Correct when, in Support']),
-        ('4', 'Watch one'): (G2L, 'a4c', ['Read the SAY line', 'Ask, then wait', 'Use one tool or one support', 'Class echo: everyone says it', 'Show answer comes last']),
+        ('4', 'Tool hunt'): (FPL + WD2, 'a4b', ['This is We Do 2. Read the SAY line in the Guide', 'Tap Show me in the Guide', 'Class echo: everyone says it', 'Tap the + on the problem: Harder, then Easier']),
+        ('4', 'Show me, Play, Try it'): (G2L + WD2, 'a4t', ['In the Guide, tap Best tool 1', 'Show me: ask “What comes next?” Then tap Next step', 'Tap Play steps, then Pause', 'Try it: the tool checks each step']),
+        ('4', 'Support'): (G2L + WD2, 'a4s', ['Tap Support, next to Guide', 'Point at each kind of help. Who is it for?']),
+        ('4', 'No writing access'): (G2L + WD2, 'a4s', ['In Support, go down to No writing access', 'Tap On the board. Everyone shows the answer with fingers', 'Read Correct when, in Support']),
+        ('4', 'Watch one'): (G2L + WD2, 'a4c', ['Read the SAY line', 'Ask, then wait', 'Use one tool or one support', 'Class echo: everyone says it', 'Show answer comes last']),
         ('5', 'Your first lesson'): (G2L, 'a5', ['Tap 2 groups or 3 groups, then Show', 'Tap Who does what', 'Tap Print. Look at the pages. Close it']),
         ('6', 'Run one drill'): ('number-fluency.html', 'a6', ['Tap a grade', 'Tap Settings. Turn on Class goal and confetti', 'Start 10 problems, 5 seconds each', 'Show the answer. Then Most got it, or Not yet']),
         ('7', 'Stuck? Tell us'): (NAV('home'), 'a7', ['Tap Help, then Show me this page', 'Tap Feedback. Show where to write the note']),
