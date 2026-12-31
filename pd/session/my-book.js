@@ -7,7 +7,9 @@
   function save() {
     B[who].at = Date.now(); var ok = put(KEY + who, JSON.stringify(B[who])); $('saved').textContent = ok ? '✓ Saved on this computer' : 'This browser cannot save. Download before you close.';
   }
-  B.A = load('A'); B.B = load('B'); ['A', 'B'].forEach(function (w) { B[w].v = B[w].v || {}; }); if (get(KEY + 'who') === 'B') who = 'B';
+  // the store is the book: every change reads it again first, so that a second tab with the same book never puts an old copy back
+  function pull() { ['A', 'B'].forEach(function (w) { if (!B[w] || get(KEY + w)) B[w] = load(w); B[w].v = B[w].v || {}; }); }
+  pull(); if (get(KEY + 'who') === 'B') who = 'B';
 
   // ---------- the pages: every place to fill in becomes a field. F[id] = {t: text|pick|tick|num, el, sec, set(v)}
   var CSS = 'html{background:#6B6158}body{margin:0}.page{margin:14px auto!important}[data-w]{position:relative}.mbf{position:absolute;inset:0;width:100%;height:100%;margin:0;border:0;padding:0 5px;resize:none;overflow:hidden;background:#FFF6D6;border-radius:5px;font:600 13px Archivo,sans-serif;color:#123F8C;outline:0;display:block}' +
@@ -39,7 +41,7 @@
       });
       [].forEach.call(sec.querySelectorAll('[data-pick]'), function (e) {
         var id = e.dataset.pick, os = [].slice.call(e.querySelectorAll('[data-o]')); F[id] = { t: 'pick', el: e, os: os, sec: pi, set: function (v) { os.forEach(function (o) { var on = (v || '').split(',').indexOf(o.dataset.o) >= 0; o.classList.toggle('on', on); o.setAttribute('aria-pressed', on); }); } };
-        os.forEach(function (o) { btn(o, function () { var k = o.dataset.o, a = (B[who].v[id] || '').split(',').filter(Boolean), i = a.indexOf(k), v; if (i >= 0) a.splice(i, 1); else if (MANY.indexOf(id) >= 0) a.push(k); else a = [k]; v = a.join(','); F[id].set(v); keep(id, v); }); });
+        os.forEach(function (o) { btn(o, function () { pull(); var k = o.dataset.o, a = (B[who].v[id] || '').split(',').filter(Boolean), i = a.indexOf(k), v; if (i >= 0) a.splice(i, 1); else if (MANY.indexOf(id) >= 0) a.push(k); else a = [k]; v = a.join(','); F[id].set(v); keep(id, v); }); });
       });
       [].forEach.call(sec.querySelectorAll('[data-tick]'), function (e) { var id = e.dataset.tick; F[id] = { t: 'tick', el: e, sec: pi, set: function (v) { e.classList.toggle('on', !!v); e.setAttribute('aria-pressed', !!v); } }; btn(e, function () { var v = e.classList.contains('on') ? '' : 1; F[id].set(v); keep(id, v); }); });
     });
@@ -48,18 +50,18 @@
   }
   function btn(e, f) { e.tabIndex = 0; e.setAttribute('role', 'button'); e.addEventListener('click', f); e.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(); } }); }
   // a page about the pair (practice groups, the first assessment and lesson, the plan) is saved in both books, so nobody types it twice
-  var OURS = /^(a2-(partner|step|ready)|a3-|a4b-|a5-|a6-(?!answer)|a7-|a8-|plan-|pk-|k-|g\d-|iv-)/, MINE = /notes$/;
+  var OURS = /^(a2-(partner|step|ready)|a3-|a4b-|a5-|a6-(?!answer)|a7-|a8-(?!the-first|i-)|plan-|pk-|k-|g\d-|iv-)/, MINE = /notes$/;
   function two() { return get(KEY + 'met') && !get(KEY + 'solo'); }
   function set1(w, id, v) { if (v) B[w].v[id] = v; else delete B[w].v[id]; }
   function keep(id, v) {
-    var o = who === 'A' ? 'B' : 'A', both = two() && OURS.test(id) && !MINE.test(id); set1(who, id, v); if (/^exit-/.test(id) && B[who].auto) delete B[who].auto[id];
+    var o = who === 'A' ? 'B' : 'A', both = two() && OURS.test(id) && !MINE.test(id); pull(); set1(who, id, v); if (/^exit-/.test(id)) (B[who].auto = B[who].auto || {})[id] = '~';   // ~ = the person changed or emptied it: leave it alone
     if (both) { set1(o, id, v); exits(o); put(KEY + o, JSON.stringify(B[o])); } exits(who); if (/^cover-/.test(id)) names(); save(); if (both) $('saved').textContent = '✓ Saved in both books';
   }
   // the exit ticket starts with what the book knows already: the grades, the day of the assessment and the first lesson. The person can change it
   function exits(w) {
-    var V = B[w].v, A = B[w].auto = B[w].auto || {}, S = { 'exit-grades-i-teach': V['cover-grades-i-teach'] };
+    var V = B[w].v, A = B[w].auto = B[w].auto || {}, S = { 'exit-grades-i-teach': V['cover-grades-i-teach'] || V['cover-my-grade-team'] };
     ['pk', 'k', 'g1', 'g2', 'g3', 'g4', 'g5', 'iv'].forEach(function (g) { S['exit-day'] = S['exit-day'] || V[g + '-day']; S['exit-my-first-lesson'] = S['exit-my-first-lesson'] || V[g + '-our-first-lesson']; ['standard', 'priority', 'essential'].forEach(function (p) { var k = g + '-' + p + '-ours'; if (V[k] && F[k] && !S['exit-my-first-lesson']) S['exit-my-first-lesson'] = F[k].el.closest('tr').children[1].textContent.trim(); }); });
-    for (var k in S) if (!V[k] || A[k] && A[k] === V[k]) { if (S[k]) { V[k] = A[k] = S[k]; } else if (A[k]) { delete V[k]; delete A[k]; } if (w === who && F[k]) F[k].set(V[k]); }
+    for (var k in S) if (A[k] !== '~' && (!V[k] || A[k] === V[k])) { if (S[k]) { V[k] = A[k] = S[k]; } else if (A[k]) { delete V[k]; delete A[k]; } if (w === who && F[k]) F[k].set(V[k]); }
   }
   function names() { $('wB').firstChild.textContent = get(KEY + 'solo') ? '+' : 'B'; ['A', 'B'].forEach(function (w) { var n = B[w].v[nameId()]; $('n' + w).textContent = n ? n.trim().slice(0, 24) : w === 'B' && get(KEY + 'solo') ? 'Add a partner' : 'Partner ' + w; }); }
   function nameId() { return 'cover-my-name'; }
@@ -91,13 +93,20 @@
   [].forEach.call(document.querySelectorAll('[data-team]'), function (b) { b.onclick = function () { team = b.dataset.team; mark1(); }; });
   function teamOn() { if (!team) return; put(KEY + 'team', team); ['A', 'B'].forEach(function (w) { B[w].v['cover-my-grade-team'] = NM[team] || 'Grade ' + team; }); var p = {}; try { p = JSON.parse(get('awsaj_pd_pair')) || {}; } catch (e) { } p.g = team; put('awsaj_pd_pair', JSON.stringify(p)); if ($('fPair').getAttribute('src')) $('fPair').src = './'; }
   $('hello').onsubmit = function (e) {
-    e.preventDefault(); teamOn(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
+    e.preventDefault(); pull(); teamOn(); var n = { A: $('inA').value.trim(), B: $('inB').value.trim() };
     ['A', 'B'].forEach(function (w) { var o = w === 'A' ? 'B' : 'A'; if (n[w]) B[w].v['cover-my-name'] = n[w]; if (n[o]) B[w].v['cover-my-partner'] = n[o]; put(KEY + w, JSON.stringify(B[w])); });
     if (n.B && get(KEY + 'solo')) for (var k in B.A.v) if (OURS.test(k) && !MINE.test(k) && !B.B.v[k]) B.B.v[k] = B.A.v[k];   // a partner who comes later gets the shared pages
-    put(KEY + 'B', JSON.stringify(B.B)); put(KEY + 'met', 1); put(KEY + 'solo', n.B ? '' : 1); if (!n.B) who = 'A'; $('hello').hidden = true; show(); save();
+    ['A', 'B'].forEach(function (w) { exits(w); put(KEY + w, JSON.stringify(B[w])); }); put(KEY + 'met', 1); put(KEY + 'solo', n.B ? '' : 1); if (!n.B) who = 'A'; $('hello').hidden = true; show(); save();
   };
-  $('clr').onclick = function () { $('sureN').textContent = $('n' + who).textContent; $('sure').hidden = false; $('no1').focus(); }; $('no1').onclick = function () { $('sure').hidden = true; };
-  $('yes1').onclick = function () { B[who] = { v: {} }; $('sure').hidden = true; show(); save(); $('saved').textContent = 'This book is empty now.'; };
+  $('clr').onclick = function () { $('sureN').textContent = $('n' + who).textContent; $('yes2').hidden = $('sureP').hidden = !two(); $('sure').hidden = false; $('no1').focus(); }; $('no1').onclick = function () { $('sure').hidden = true; };
+  $('yes1').onclick = function () {   // the pages about the pair come back from the partner's book, or the next answer there would replace the partner's
+    pull(); var o = B[who === 'A' ? 'B' : 'A'].v; var c = B[who].v; B[who] = { v: {} }; ['name', 'partner', 'grade-team'].forEach(function (k) { if (c['cover-my-' + k]) B[who].v['cover-my-' + k] = c['cover-my-' + k]; }); if (two()) { for (var k in o) if (OURS.test(k) && !MINE.test(k)) B[who].v[k] = o[k]; exits(who); } $('sure').hidden = true; show(); save(); $('saved').textContent = 'This book is empty now.';
+  };
+  $('yes2').onclick = function () { ['met', 'solo', 'team', 'pg', 'who'].forEach(function (k) { try { localStorage.removeItem(KEY + k); } catch (e) { } }); B = { A: { v: {} }, B: { v: {} } }; ['A', 'B'].forEach(function (w) { put(KEY + w, '{"v":{}}'); }); who = 'A'; got = {}; $('sure').hidden = true; show(); go(1); start(); };
+  // the same book in another tab: show here what was saved there (not in the place where this person types)
+  addEventListener('storage', function (e) {
+    if (!e.key || e.key.indexOf(KEY) || !doc) return; if (/(pg|who)$/.test(e.key)) return; pull(); var a = doc.hasFocus() && doc.activeElement; for (var k in F) if (F[k].el !== a) F[k].set(B[who].v[k]); names(); if (get(KEY + 'met')) $('hello').hidden = true; else if (e.key === KEY + 'met') { who = 'A'; show(); start(); }
+  });
 
   // ---------- the PDF: the answers of the open book, written on the book's own PDF
   function script(u) { return new Promise(function (y, n) { if (window.PDFLib) return y(); var s = document.createElement('script'); s.src = u; s.onload = y; s.onerror = n; document.head.appendChild(s); }); }
