@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My PD book · Elementary Math</title>
+<!-- The PD book that teachers fill in on the computer (Ana, 31 Dec 2026): tap or type on the pages, switch to the site, download the PDF with the notes.
+     Two books on one computer, Partner A and Partner B. The answers stay in this browser (localStorage awsaj_pd_mybook_A and _B); nothing is sent.
+     The pages are book/book.html itself: a place to fill in has data-w (text), data-pick with data-o (choices) or data-tick, made by book/build.py.
+     my-book.js fills them in and writes the same answers on book/book-small.pdf with vendor/pdf-lib.min.js. -->
+<link rel="stylesheet" href="my-book.css"></head><body>
+<div id="bar" role="toolbar" aria-label="My PD book">
+  <div class="seg" role="group" aria-label="Show"><button type="button" id="vBook" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>My PD book</span></button><button type="button" id="vPair" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.540.540l3-3a5 5 0 0 0-7.070-7.070l-1.720 1.710"/><path d="M14 11a5 5 0 0 0-7.540-.540l-3 3a5 5 0 0 0 7.070 7.070l1.710-1.710"/></svg><span>My links</span></button><button type="button" id="vSite" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Site</span></button></div>
+  <div class="seg who" role="group" aria-label="Whose book"><button type="button" id="wA" aria-pressed="true"><i>A</i><span id="nA">Partner A</span></button><button type="button" id="wB" aria-pressed="false"><i>B</i><span id="nB">Partner B</span></button></div>
+  <span id="saved" role="status"></span>
+  <button type="button" id="dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg><span>Download my book</span></button>
+</div>
+<div id="frames"><iframe id="fBook" title="My PD book" src="book/book.html"></iframe><iframe id="fPair" title="My links" hidden></iframe><iframe id="fSite" title="The site" hidden></iframe></div>
+<div id="nav"><button type="button" id="bk">Back</button><span id="no" aria-live="polite"></span><button type="button" id="nx">Next</button></div>
+<div id="taps" hidden role="group" aria-label="Tap an answer, or type your own"></div>
+<script src="my-book.js"></script><script src="../../lessons/player/tips.js"></script><script src="../../lessons/player/sitefb.js" defer></script></body></html>
