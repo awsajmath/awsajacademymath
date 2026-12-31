@@ -7,7 +7,14 @@ import re
 from bs4 import BeautifulSoup
 
 KEEP = {'a5-3-what-will-we-print-choose-all-you': 'a5-3-what-will-we-print-circle-it',
-        'cover-my-partner-if-you-have-one': 'cover-my-partner'}   # new words, old name
+        'cover-my-partner-if-you-have-one': 'cover-my-partner',
+        'today-step-open-ma3loomat-tap': 'today-step-open-a-new-tab-type-this',
+        'today-step-in-the-yellow-bar-at-the': 'today-step-bookmark-it-press-ctrl-and',
+        'today-step-tap-pair-page-at-the-top': 'today-step-in-a-second-tab-open-the',
+        's2-step-start-from-ma3loomat-again': 's2-step-open-home-from-your',
+        's2-step-tap-pair-page-tap-your-grade': 's2-step-open-the-pair-page-in-a',
+        'a8-we-can-open-the-site-from-yes': 'a8-the-site-is-bookmarked-yes',
+        'a8-we-can-open-the-site-from-not-yet-by': 'a8-the-site-is-bookmarked-not-yet-by'}   # new words, old name
 def slug(t, n=38):
     t = re.sub(r'[^a-z0-9]+', '-', t.lower().replace('’', '')).strip('-')
     return t if len(t) <= n else t[:n].rsplit('-', 1)[0]
