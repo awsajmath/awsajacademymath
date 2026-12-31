@@ -184,17 +184,17 @@ page('a2', act(2, 'Make your groups', 'Make 1 to 3 groups for your own class. A 
 
 # ---------------------------------------------------------------- 2b the lesson player, a first look
 page('a4', act(2, 'The lesson player: a first look', 'This is the screen you teach from. Look around first. You teach with it in Session 2.', 'b') +
-     shotp(P('player'), None, [(1, 172, 112), (2, 590, 112), (3, 1160, 172), (4, 1250, 172), (5, 1398, 172), (6, 72, 136), (7, 312, 872), (8, 1290, 872), (9, 1395, 17)]) +
+     shotp(P('player'), None, [(1, 590, 112), (2, 640, 838), (3, 312, 872), (4, 72, 136), (5, 1398, 172), (6, 1375, 838)]) +
      '<div class="cols" style="margin-top:6px"><div>' +
-     onscreen([(1, 'Whole class, 2 groups, 3 groups', 'Pick one.'), (2, 'Lesson parts', 'Tap one to jump to it.'), (3, 'Guide', 'What to say and ask.'),
-               (4, 'Support', 'Help for students who need it.'), (5, 'Tools', 'Every tool for this problem.')]) + '</div><div>' +
-     onscreen([(6, 'Pens', 'Write and color on the slide.'), (7, 'Slides, PDF, Both', 'PDF is the student sheet.'), (8, 'Clear, Show answer', 'Clear wipes the pen.'), (9, 'Print and Help', 'Print a part, or get help.')]) + '</div></div>'
+     onscreen([(1, 'Lesson parts', 'Tap one to jump to it.'), (2, 'Back and Next', 'Move one slide.'), (3, 'Slides, PDF, Both', 'PDF is the student sheet.')]) + '</div><div>' +
+     onscreen([(4, 'Pens', 'Write and color on the slide. Clear wipes it.'), (5, 'Guide, Support, Tools', 'What to say, help, and tools.'), (6, 'Show answer', 'Tap it after students try.')]) + '</div></div>'
+     '<p style="margin:5px 0 0"><b>Also here:</b> Whole class, 2 groups and 3 groups (top left). Print and Help (top right).</p>'
      '<div class="partbarv" style="margin-top:7px">' +
      ''.join(f'<div style="background:{c}">{n}<small>{d}</small></div>' for n, c, d in [('Warm-up', '#D9731A', 'What do we know?'), ('I Do', '#1F5FA8', 'I show.'), ('We Do', '#2E7D32', 'Together.'), ('You Do', '#C0392B', 'On your own.'), ('Exit', '#4A4F5A', 'Did we get it?')]) + '</div>'
-     '<h2 style="margin-top:9px"><span class="sq">5</span>Try 5 things in your own first lesson</h2><p style="margin:-2px 0 3px">On <b>Home</b>, tap <b>Lesson</b> beside your group. Tap <b>Slides</b>, then <b>Show</b>.</p><div class="cols" style="margin-top:0"><div>' +
+     '<h2 style="margin-top:9px"><span class="sq">5</span>Try 5 things in your own first lesson</h2><p style="margin:-2px 0 3px">On the <b>pair page</b>, open your first lesson (number 2b). Do 4 tips open? Read them and tap <b>Next</b>.</p><div class="cols" style="margin-top:0"><div>' +
      steps(['Tap <b>We Do</b> in the lesson parts.', 'At the bottom, tap <b>Next</b>, then <b>Back</b>.', 'Tap <b>PDF</b>, then <b>Both</b>, then <b>Slides</b>. Does a box open? Tap <b>Skip</b>.']) + '</div><div>' +
      steps(['Tap <b>Pen</b>. Draw on the slide. Tap <b>Clear</b>.', 'Tap <b>Back to Home</b>.']).replace(m(2), m(5)).replace(m(1), m(4)) + '</div></div>'
-     '<div class="card2"><div class="cols" style="margin-top:0"><div><b>3 things I found</b>' + '<div class="ln"><i></i></div>' * 3 + '</div><div><b>One thing I want to try</b>' + '<div class="ln"><i></i></div>' * 3 + '</div></div></div>' +
+     '<div class="card2"><div class="cols" style="margin-top:0"><div><b>One thing I found</b>' + '<div class="ln"><i></i></div>' * 2 + '</div><div><b>One thing I want to try</b>' + '<div class="ln"><i></i></div>' * 2 + '</div></div></div>' +
      done('both of you have opened your first lesson and come back to Home.'))
 
 # ---------------------------------------------------------------- 3 first assessment
@@ -235,7 +235,7 @@ page('s2', '<div class="kick">Start here</div><div class="act"><h1>Session 2: <i
 HUNT = [('Guide', 'Read the SAY line for this problem out loud.', 'It says:'), ('Show me', 'Tap it, then <b>Next step</b>. How many steps are there?', 'Steps:'),
         ('Class echo', 'One partner says the line. The other echoes it.', 'Key word:'), ('The + on a problem', 'Bottom corner of the problem: <b>Easier</b>, <b>Same</b>, <b>Harder</b>. Tap Easier.', 'What changed:')]
 page('a4b', act(4, 'Your first lesson: tool hunt', 'Four things you will use every day. Find each one on We Do 2 of your own first lesson.', 'a') +
-     '<ol style="font-size:13.8px;margin-top:0"><li>On <b>Home</b>, tap <b>Lesson</b> beside your group. Tap <b>Slides</b>, then <b>Show</b>.</li><li>Tap <b>We Do</b>. This is We Do 1, where partners talk. Tap <b>Next</b>. Stop at <b>We Do 2</b>.</li></ol>' +
+     '<ol style="font-size:13.8px;margin-top:0"><li>On the <b>pair page</b>, open your first lesson. (On a school day: Home, <b>Lesson</b>, <b>Slides</b>, <b>Show</b>.)</li><li>Tap <b>We Do</b>. This is We Do 1, where partners talk. Tap <b>Next</b>. Stop at <b>We Do 2</b>.</li></ol>' +
      roles('Find each tool and use it.', 'Read each line of the hunt. Change over after 2.', 'Write what you find, each in your own book.') +
      '<table class="fill"><tr><th style="width:5%"></th><th style="width:20%">Find</th><th>Do</th><th style="width:33%">Write</th><th style="width:7%"></th></tr>' +
      ''.join(f'<tr><td>{m(i + 1)}</td><td><b>{a}</b></td><td>{b}</td><td style="vertical-align:top;color:var(--ink3);font-size:11.5px;height:50px">{c}</td><td><i class="bxk" style="display:block;width:18px;height:18px;border:2px solid var(--ink);border-radius:4px"></i></td></tr>' for i, (a, b, c) in enumerate(HUNT)) + '</table>'
