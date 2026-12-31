@@ -1422,6 +1422,10 @@ function MaGradeLessons({ grade, tab, setTab }) {
   const bFirst = c => { const w = lw(c)[0]; return gpDay(w, 0); }, bLast = c => { const w = lw(c)[1]; return gpDay(w, (((PAC.weekDates || {})[w] || {}).days || 5) - 1); };
   const sNx = nx && nx.u.kind === "domain" ? sAt(bFirst(nxC), bLast(nxC))[0] || null : null;
   const nxD1 = sNx ? sNx.iso : "";
+  // another domain's own assessment that is still to come before those days (G3 Base Ten: weeks after its lessons)
+  const lateE = plan.order.filter(c => plan.blocks[c].u.kind === "domain" && plan.blocks[c].u.dom !== u.dom).map(c => ({ c, iso: at(gpYA.find(e => e.kind === "exam" && e.key === "exam:" + grade.id + ":" + c)) }))
+    .filter(x => x.iso && x.iso >= today && x.iso > bLast(x.c) && x.iso <= (nxD1 > endIso ? nxD1 : endIso)).sort((x, y) => (x.iso < y.iso ? -1 : 1));
+  const lateTx = L => L.map(x => h(React.Fragment, { key: x.c }, " \u00b7 " + shortN(plan.blocks[x.c].u.n) + " domain assessment, ", h("b", { "data-gp-late": x.c }, gpFmt(x.iso))));
   const cu = plan.blocks[cur], nowU = cu ? (cu.rows.find(r => r.wk === wkNow && !r.other && r.id) || {}).id || (cu.main || []).find(id => { const I = plan.unitInfo[id]; return I && maWn(I.first.wk) <= maWn(wkNow) && maWn(wkNow) <= maWn(I.end.wk); }) : "";
   const wkD = (maWkDate(wkNow) || "").split(" \u00b7 ")[0], noNew = !!cu && !plan.order.some(c => plan.blocks[c].rows.some(r => r.wk === wkNow));
   const tabBtn = (k, t) => h("button", { key: k, type: "button", role: "tab", "data-grade-tab": k, "aria-selected": tab === k, onClick: () => setTab && setTab(k) }, t);
@@ -1431,7 +1435,7 @@ function MaGradeLessons({ grade, tab, setTab }) {
     h("div", { className: "pc-pr aw-dark", "data-gp-countdown": endIso || "" },
       h("b", { className: "big", "data-gp-days": past ? "past" : isToday ? 0 : nLeft }, past ? "\u2713" : isToday ? "0" : nLeft),
       h("div", { className: "tx" }, h("span", { className: "serif" }, past ? (exE ? "Domain assessment given." : "These weeks are done.") : isToday ? (exE ? "Domain assessment today." : "Last lesson day today.") : (nLeft === 1 ? "school day before " : "school days before ") + endWord),
-        h("small", null, h("b", null, gpFmt(endIso)), " \u00b7 " + code(b, u) + " " + u.n, nxD1 && nxD1 > endIso ? h(React.Fragment, null, " \u00b7 then the new strand assessment, ", h("b", null, gpFmt(nxD1))) : null)),
+        h("small", null, h("b", null, gpFmt(endIso)), " \u00b7 " + code(b, u) + " " + u.n, lateTx(lateE), nxD1 && nxD1 > endIso ? h(React.Fragment, null, " \u00b7 then the new strand assessment, ", h("b", null, gpFmt(nxD1))) : null)),
       paceMenu),
     h("div", { className: "pc-tabs" }, h("div", { className: "tl", role: "tablist", "aria-label": "Grade page" }, tabBtn("teach", "Teach"), h("span", { className: "lab", role: "presentation" }, "Plan the year"), [["quarters", "Quarters"], ["units", "Units"], ["std", "Standards"], ["assess", "Assessments"]].map(q => tabBtn(q[0], q[1]))),
       h("div", { className: "r" }, downloads)));
