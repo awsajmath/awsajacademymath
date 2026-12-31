@@ -298,14 +298,17 @@
     // audit #42: a group with the one next step takes its domain, strand and lessons from home/nextstep.js, so this page and the card agree
     var ns = window.AwsajNext && AwsajNext.stepOf ? AwsajNext.stepOf(g) : null; if (ns) g = AwsajNext.viewGroup(g, ns);
     var own = ownPath(), t = today(), lists = own ? ownLists(g, D) : calLists(calGrade(g), g.pace, D); if (!lists.length) return { g: g, lists: [], C: null, seq: [], tests: [], due: [], back: [], behind: 0 };
-    var cal = byCalendar(lists, t), iv = g.path === "iv";
+    // a group made on a day with no school (a holiday, the PD day of 3 January 2027) starts on the next school day, so it belongs
+    // to the block of that day: no "unit finished" for a block it never had, no "new domain" question on its first day
+    var s0 = schoolDays().find(function (d) { return d >= g.since; }) || g.since;
+    var cal = byCalendar(lists, s0 > t ? s0 : t), iv = g.path === "iv";
     var keep = !iv && lists.find(function (L) { return L.z < t && L !== cal && g.keep[L.id] && left(g, L).length; });
     if (own) cal = lists.find(function (L) { return L.strand === g.strand && L.z >= t; }) || cal;
     var C = (ns && lists.find(function (L) { return L.id === ns.cur; })) || (own && lists.find(function (L) { return L.strand === g.strand; })) || (g.dom && lists.find(function (L) { return L.id === g.dom; })) || keep || cal;
     // a block whose lessons ended while this group was on it, with lessons left, and the teacher has not chosen yet
     var ended = null;
     if (!iv && !g.dom) lists.forEach(function (L) { if (L.z < t && L.z >= g.since && !g.stop[L.id] && !g.keep[L.id] && left(g, L).length) ended = L; });
-    var next = !ns && !keep && !ended && cal.a <= t && cal.a > g.since && !g.ok[cal.id] && !(own && cal === C) ? cal : null;
+    var next = !ns && !keep && !ended && cal.a <= t && cal.a > s0 && !g.ok[cal.id] && !(own && cal === C) ? cal : null;
     var seq = [];
     if (!iv) seq = sched(C).map(function (q) { return { x: q.x, key: q.key, date: q.date, pre: (q.date < g.since || added(q)) && !g.marks[q.key] }; });
     else {
@@ -412,7 +415,7 @@
     return (sdMemo = out);
   }
   // re-audit 20 Dec (R01): every page counts the school days BEFORE a day the same way (home/when.js daysBefore: today
-  // counts when it is a school day, the day itself does not: Sun 20 Dec or Sun 3 Jan -> Wed 6 Jan = 3)
+  // counts when it is a school day, the day itself does not: Sun 20 Dec or Mon 4 Jan -> Thu 7 Jan = 3)
   function AW() { return window.AwsajWhen; }
   function sdBetween(a, b) { if (AW()) return AW().daysBefore(a, b); var n = 0; schoolDays().forEach(function (s) { if (s >= a && s < b) n++; }); return n; }
   function whenTxt(d) { if (AW()) return AW().whenTxt(d); var t = today(); if (!d) return ""; if (d === t) return "today"; if (d > t) return "in " + plural(Math.max(1, sdBetween(t, d)), "school day"); return plural(Math.max(1, sdBetween(d, t)), "school day") + " ago"; }

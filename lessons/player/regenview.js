@@ -116,6 +116,8 @@
         }).join('');
     }).join('');
     return (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') + '<div class="rg-prompt">' + esc(p.prompt) + '</div>' +
+      // the question names a picture ("Look at the counters"): it is drawn above the sentences. Any other picture is only of one line, so it stays out
+      (p.picture && /\b(look at|use) the\b/i.test(p.prompt) ? '<div class="rg-pic rg-tfpic">' + p.picture + '</div>' : '') +
       '<div class="rg-pic rg-focus" style="--fs:1.6"><div class="rg-frame rg-tf' + (tap ? ' rg-tftap' : '') + '" role="group" aria-label="Circle one on each line">' + cells + '</div></div>' +
       (key && p.key.mistake ? '<div class="rg-keynote">Key: ' + esc(p.key.mistake) + '</div>' : '');
   }

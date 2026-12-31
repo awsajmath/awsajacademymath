@@ -518,7 +518,9 @@
 .wyt .cm-pad.cm-one button { flex: 1 1 0; min-width: 0; padding: 0; } .wyt .cm-pad.cm-one button.wide { flex: 0 0 auto; padding: 0 10px; }
 .wyt .cm-pad.cm-one button.go { background: var(--accent); color: var(--accent-ink); }
 .wyt.wy-side .cm-pad.cm-one { grid-column: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-self: start; }
-.wyt.wy-side .cm-pad.cm-one button { min-height: 52px; } .wyt.wy-side .cm-pad.cm-one button.wide { grid-column: span 2; }`;
+.wyt.wy-side .cm-pad.cm-one button { min-height: 52px; } .wyt.wy-side .cm-pad.cm-one button.wide { grid-column: span 2; }
+.wyt.wy-side .cm-pad.cm-tight button.wide { grid-column: span 1; padding: 0; font-size: 12px; } .wyt.wy-side .cm-pad.cm-tight button[data-pd="cross"] { grid-column: span 4; }
+.wyt.wy-side .cm-pad.cm-low button { min-height: 40px; }`;
     document.head.appendChild(e);
   }
   const def = {
@@ -699,11 +701,20 @@
     pad(ctx) {       // manual mode: the digit pad under the picture
       const s = ctx.s, m = ctx._m; let p = ctx.root.querySelector('.cm-pad');
       if (s.mode !== 'manual' || !m) { if (p) p.remove(); return; }
-      if (!p) { p = document.createElement('div'); p.className = 'cm-pad'; ctx.v.note.after(p); p.addEventListener('click', e => { const b = e.target.closest('[data-pd]'); if (b) this.padKey(ctx, b.dataset.pd); }); }
+      if (!p) { p = document.createElement('div'); p.className = 'cm-pad'; ctx.v.note.after(p); p.addEventListener('click', e => { const b = e.target.closest('[data-pd]'); if (b) this.padKey(ctx, b.dataset.pd); }); if (window.ResizeObserver) new ResizeObserver(() => { if (p.isConnected) this.padRoom(ctx, p); }).observe(p); }   // the side column is set after the pad is made
+     
       // with Show me: one row under the picture (4 columns in the side column), Check at its end, so the picture stays big
       const row = !!ctx.dplan; p.classList.toggle('cm-one', row); padStyle();
       p.innerHTML = '0123456789'.split('').map(d => `<button type="button" data-pd="${d}" aria-label="${d}">${d}</button>`).join('') +
         `<button type="button" class="wide" data-pd="erase">Erase</button>` + (m.cross ? `<button type="button" class="wide" data-pd="cross">Cross out</button>` : '') + (row ? `<button type="button" class="wide go" data-pd="check">Check</button>` : '');
+      this.padRoom(ctx, p);
+    },
+    // in the side column, a sum of 3 or more numbers can leave the keys too little room, and they would cover Show me | Try it:
+    // then Erase and Check go beside 8 and 9, and if that is not enough the keys get lower
+    padRoom(ctx, p) {
+      p.classList.remove('cm-tight', 'cm-low'); const sw = ctx.root.querySelector('.wy-mode'); if (!sw || !ctx.root.classList.contains('wy-side')) return;
+      const over = () => p.getBoundingClientRect().top < sw.getBoundingClientRect().bottom - 1;
+      if (over()) p.classList.add('cm-tight'); if (over()) p.classList.add('cm-low');
     },
     padKey(ctx, k) {
       const s = ctx.s;

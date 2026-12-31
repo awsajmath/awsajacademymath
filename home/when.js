@@ -4,7 +4,7 @@
    - the school days (PACING.weekDates in the home app, else home/calendar.js AWSAJ_CAL.weekDates; a short week has only its
      first "days" days; extra weeks are not school days), the school week of a day, and
      daysBefore(from, day): the school days from `from` (counted when it is a school day) up to the day, NOT counting the day
-     (Sun 20 Dec or Sun 3 Jan -> Wed 6 Jan = 3: Sun 3, Mon 4, Tue 5);
+     (Sun 20 Dec or Mon 4 Jan -> Thu 7 Jan = 3: Mon 4, Tue 5, Wed 6);
    - a lesson's place: "Week 15 · lesson 38 of 40 · Operations and Algebra, lesson 2 of 4". The domain count is the
      domain's LESSONS: a lesson the calendar lists twice (G3 OA repeats 4 lessons in W13) counts once, no assessment days;
      lessonAt(slug, grade, pace) finds it in home/calendar.js (made from My Teaching's own calendar by build_calendar.js);
