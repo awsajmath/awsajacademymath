@@ -634,3 +634,9 @@ html.hm2-lock{overflow:hidden}
 /* Tim, 27 Dec: a yellow group tile (Fractions, Kindergarten) must not be the colour of the box behind it. The box is pale yellow
    with a gold frame, so every strand and domain colour keeps its own shade and stands out */
 .hm2-row:not(.start):not(.wait){background:#FFF6DC}
+/* Delete my groups (31 Dec 2026): the set-up, step 4, and My groups. Quiet until tapped; then it asks, with the groups' names */
+.hm2-delg{margin-top:14px;padding-top:12px;border-top:2px dashed #CFC4B4}
+.hm2-delg p{margin:0 0 10px;font-size:17px;line-height:1.4}
+.hm2-delb{font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 16px;margin-right:10px;border-radius:10px;border:2px solid #A3261B;background:#fff;color:#A3261B;cursor:pointer}
+.hm2-delb.yes{background:#A3261B;color:#fff}
+.hm2-delb:focus-visible{outline:3px solid #1A1614;outline-offset:2px}
