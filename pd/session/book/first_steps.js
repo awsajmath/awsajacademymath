@@ -1,7 +1,6 @@
 // Writes first-steps.json: the first assessment (what Set up my groups names in step 3) and the first lesson of each grade
 // and pace on or after DAY, and lesson 1 of the short path for each starting grade of the strands in use.
-// teach = the first day students can have it: school starts on FIRST (Mon 4 Jan 2027), DAY is the PD day, and the site's
-// calendar dates some lessons on it.
+// teach = the first day students can have it: school starts on FIRST (Mon 4 Jan 2027), DAY is the PD day, the day before.
 // Run: DAY=2027-01-03 node first_steps.js, then capture.js, build.py and render.js. When the month changes, look at A below:
 // it holds the strands that step 3 of the set-up names for each grade.
 const { chromium } = require('playwright'), path = require('path'), fs = require('fs');

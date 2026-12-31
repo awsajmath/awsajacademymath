@@ -12,7 +12,7 @@ const MT = { v: 1, name: 'Ms Noor', grades: ['G2', 'G3'], groups: [G({ id: 'gT',
   G({ id: 'gF', name: 'Falcons', path: 'iv', strand: 'multiplication-division-operations', start: 'G2', follow: 'G3', way: 'short', ok: { 'd:1': 1 }, given: { 'strand:multiplication-division-operations:d:1': 'g' } })] };   // Form A is given and its start grade is chosen (ok), so the next step is a lesson (audit #42)
 async function open(b, w, h, ls, day) {
   const ctx = await b.newContext({ viewport: { width: w, height: h } });
-  await ctx.addInitScript(([ls, day]) => { window.AWSAJ_TODAY = day; if (!sessionStorage.getItem('ri')) { localStorage.clear(); for (const k in ls) localStorage.setItem(k, JSON.stringify(ls[k])); sessionStorage.setItem('ri', '1'); } }, [ls, day || '2027-01-05']);
+  await ctx.addInitScript(([ls, day]) => { window.AWSAJ_TODAY = day; if (!sessionStorage.getItem('ri')) { localStorage.clear(); for (const k in ls) localStorage.setItem(k, JSON.stringify(ls[k])); sessionStorage.setItem('ri', '1'); } }, [ls, day || '2027-01-06']);
   await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const p = await ctx.newPage(); p.errs = []; p.on('pageerror', e => p.errs.push(e.message));
   await p.goto(BASE + 'index.html'); await p.waitForSelector('#hm2Row:not(.wait)', { timeout: 30000 }); await p.waitForSelector('#maStrands [data-strand]'); await p.waitForTimeout(400);
@@ -36,9 +36,9 @@ async function open(b, w, h, ls, day) {
   ok(RW.nx.length === 2 && RW.nx.every(t => /^Next assessment:(Required|Suggested).+·\w{3} \d{1,2} \w{3}/.test(t)), 'S06: each row on a lesson day has "Next assessment: TAG name · day": ' + RW.nx.join(' | '));
   ok(RW.str === '\u00d7 \u00f7 from Grade 2' && /Falcons · Intervention · Multiplication and Division, from Grade 2/.test(RW.tip) && RW.bg === 'rgb(139, 127, 192)', 'S07: Falcons shows "× ÷ from Grade 2" on the strand colour, the full name in the tip: ' + JSON.stringify(RW));
   ok(await p.evaluate(() => { const e = document.querySelector('#maBanner .aw-rule span'); return /Required: the strand assessment/.test(e.innerText) && getComputedStyle(e).color === 'rgb(246, 238, 220)' && getComputedStyle(document.querySelector('#maBanner')).backgroundColor === 'rgba(0, 0, 0, 0)'; }), 'the rule reads light on the black heading');
-  // audit #11: Tue 5 Jan is Falcons' strand retest: its name once, Required, the paper on the button, then the next lesson
+  // audit #11: Wed 6 Jan is Falcons' strand retest: its name once, Required, the paper on the button, then the next lesson
   const AD = await p.evaluate(() => { const c = document.querySelector('[data-hm2-rc=gF]'); return { t: c.querySelector('.hm2-rl').innerText.replace(/\s+/g, ' '), pap: !!c.querySelector('a[data-hm2-paper][href$=".pdf"]'), les: !!c.querySelector('[data-hm2-lessonbtn]') }; });
-  ok(/^Give the strand retest \(Form B\): Multiplication and Division Required · Tue 5 Jan \(today\) Next: .+ · \w{3} \d{1,2} Jan$/.test(AD.t) && (AD.t.match(/retest/g) || []).length === 1 && AD.pap && !AD.les, 'an assessment day: its name once, Required, Paper, next lesson: ' + JSON.stringify(AD));
+  ok(/^Give the strand retest \(Form B\): Multiplication and Division Required · Wed 6 Jan \(today\) Next: .+ · \w{3} \d{1,2} Jan$/.test(AD.t) && (AD.t.match(/retest/g) || []).length === 1 && AD.pap && !AD.les, 'an assessment day: its name once, Required, Paper, next lesson: ' + JSON.stringify(AD));
   await p.click('[data-hm2-lessonbtn=gT]'); await p.waitForSelector('.hm2-lpop');
   const title = await p.textContent('.hm2-lpop .pwl-ph b');
   ok(await p.evaluate(() => { const e = document.querySelector('.hm2-lpop'), r = e.getBoundingClientRect(); return ['[data-sheet-lesson]', '[data-open-lesson]', '[data-more-res]', '[data-mt-do=t]', '[data-hm2-golesson]'].every(s => e.querySelector(s)) && r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight; }), 'Lesson: the pop-up has the full row, Taught | Skip and the link, on the screen');
@@ -57,7 +57,7 @@ async function open(b, w, h, ls, day) {
   await p.click('[data-act=opengroups]'); await p.waitForSelector('[data-hm2-group]'); await p.reload(); await p.waitForSelector('#hm2Row', { timeout: 20000 }); ok(!!(await p.$('#hm2Grade')), 'a new visit always opens on the tiles');
   await p.click('[data-act=opengroups]'); await p.click('[data-hm2-group=gT] [data-open-lesson]'); await p.click('#gpPop .gp-s'); await p.waitForURL(/lessons\//); await p.evaluate(() => sessionStorage.setItem('awsajBack', '1')); await p.goto(BASE + 'index.html');
   await p.waitForSelector('[data-hm2-group]', { timeout: 20000 }); ok(true, 'Back from a lesson opened there returns to the groups');
-  await p.context().close(); const q = await open(b, 1440, 760, { awsaj_my_teaching_v1: MT }, '2027-01-04');   // the day before: a lesson day
+  await p.context().close(); const q = await open(b, 1440, 760, { awsaj_my_teaching_v1: MT }, '2027-01-05');   // the day before: a lesson day
   await q.click('[data-hm2-lessonbtn=gF]'); await q.click('[data-hm2-golesson]'); await q.waitForURL(/intervention\/multiplication-division-operations\/#step-/); ok(true, 'an Intervention lesson opens its step on the strand page');
   ok(!p.errs.length && !q.errs.length, 'errors ' + p.errs + q.errs); await b.close();
   console.log(`home_row_test: ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

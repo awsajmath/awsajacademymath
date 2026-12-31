@@ -339,8 +339,8 @@ SL = {'Counting and Place Value': 'counting-place-value', 'Measurement': 'measur
 def band(big, h, sub, c): return f'<div class="gband" style="background:{c[0]};color:{c[1]}"><span class="big">{big}</span><div><div class="kick">Our ready page</div><h1>{h}</h1><p style="margin:3px 0 0;font-size:13px">{sub}</p></div></div>'
 NOTE = {'PK4': 'PK4 lessons start again on Sun 10 Jan. Use the first week, from Mon 4 Jan, for this one.',
         'Grade 1': 'Give it before the first Measurement lesson. Statistics and Data comes later, in February.', 'Grade 2': '<b>Not given yet?</b> Give it Mon 4 Jan, and teach lesson 1 on Tue 5 Jan. Home keeps the lesson until you tap Taught. Statistics and Data comes later, from late February.',
-        'Grade 3': 'The required <b>domain assessment</b> for Operations and Algebraic Thinking comes first (Wed 6 Jan on My Teaching). Then give this one, before Fractions starts.',
-        'Grade 5': 'The required <b>domain assessment</b> for Fractions is on Thu 14 Jan. <b>Priority</b> groups start Measurement on Wed 6 Jan, so they take this one first.',
+        'Grade 3': 'The required <b>domain assessment</b> for Operations and Algebraic Thinking comes first (Thu 7 Jan on My Teaching). Then give this one, before Fractions starts.',
+        'Grade 5': 'The required <b>domain assessment</b> for Fractions is on Thu 14 Jan. <b>Priority</b> groups start Measurement on Thu 7 Jan, so they take this one first.',
         'Kindergarten': 'Measurement and Data is the domain now. <b>Not given yet?</b> Give it Mon 4 Jan, and teach lesson 1 on Tue 5 Jan. Home keeps the lesson until you tap Taught. The domain assessment is on Tue 26 Jan.', 'Grade 4': 'Fractions is the domain now. <b>Not given yet?</b> Give it Mon 4 Jan, and teach lesson 1 on Tue 5 Jan. Home keeps the lesson until you tap Taught.'}
 def planner():
     return ('<div class="card2"><h2>' + m(3) + 'Who does what in lesson 1</h2><table class="fill tight" style="border-width:1.5px"><tr><th style="width:15%">Part</th><th style="width:42%">Teacher</th><th>Instructional assistant</th></tr>' +
@@ -361,7 +361,7 @@ for g in FS['grades']:
          '<div class="card2"><h2>' + m(2) + 'Our first lesson</h2><p style="margin:0 0 5px">Tick the pace of your group. Each pace can start with a different lesson.</p><table class="fill" style="border-width:1.5px"><tr><th style="width:15%">Pace</th><th>Lesson</th><th style="width:15%">First day</th><th style="width:9%">Ours</th></tr>' + rows + '</table>'
          '<div style="display:grid;grid-template-columns:1fr 38mm;gap:12px;align-items:start;margin-top:6px"><div>' + ln('The "I can" line', 'Tool or materials to get ready', 'Sheets to print') + row(('Copies', 1), ('Who prints', 1.6)) + '<p style="font-size:12.4px;margin-top:8px">Your words for We Do 2 or We Do 3 are on page ' + str(PG['a4c']) + '. The common mistake is always in the Guide.</p>' + '</div>'
          f'<div><img class="thumb" src="../img/book-l-{n.replace(" ", "").lower()}.jpg" alt=""><p class="cap">Student sheet, Standard pace</p></div></div></div>' + planner() +
-         '<p class="cap" style="margin-top:auto;font-size:11.2px">Students start on Monday, January 4. The site dates some of these lessons Sun 3 Jan, the PD day: teach them on Monday. Home keeps the lesson beside your group until you tap <b>Taught</b>.</p>')
+         '<p class="cap" style="margin-top:auto;font-size:11.2px">Students start on Monday, January 4. The dates here are the same as on the site. Home keeps the lesson beside your group until you tap <b>Taught</b>.</p>')
 
 IV = FS['intervention']; G7 = list(GC)
 page('iv', band('+', 'Intervention: our first assessment <i>and first lesson</i>', 'Any grade. Use this page for a group on the Intervention pathway.', ('#5B3FA0', '#fff')) +
