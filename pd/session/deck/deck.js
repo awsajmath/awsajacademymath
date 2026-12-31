@@ -73,7 +73,7 @@
   });
   addEventListener('resize', fit); addEventListener('hashchange', function () { var n = parseInt(location.hash.slice(1), 10); if (n && n - 1 !== cur) go(n - 1); });
   // the live code (pd/session/live.html), on the slide where people open their books, once the presenter has started it on this computer
-  function live() { var r = ''; try { r = (JSON.parse(localStorage.getItem('awsaj_pd_live')) || {}).room || ''; } catch (e) { } [].forEach.call(document.querySelectorAll('[data-live]'), function (e) { e.hidden = !r; e.textContent = 'Live code: ' + r; }); }
+  function live() { var r = ''; try { r = (JSON.parse(localStorage.getItem('awsaj_pd_live')) || {}).room || ''; } catch (e) { } [].forEach.call(document.querySelectorAll('[data-live]'), function (e) { e.hidden = !r; e.textContent = 'Type the live code: ' + r; }); }
   live(); addEventListener('storage', function () { live(); draw(); }); addEventListener('focus', live);
   window.AwsajDeck = { go: go, count: N }; fit(); go((parseInt(location.hash.slice(1), 10) || 1) - 1);
 })();

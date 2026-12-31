@@ -50,7 +50,7 @@
   }
   function btn(e, f) { e.tabIndex = 0; e.setAttribute('role', 'button'); e.addEventListener('click', f); e.addEventListener('keydown', function (k) { if (k.key === 'Enter' || k.key === ' ') { k.preventDefault(); f(); } }); }
   // a page about the pair (practice groups, the first assessment and lesson, the plan) is saved in both books, so nobody types it twice
-  var OURS = /^(a2-(partner|step|ready)|a3-|a4b-|a5-|a6-(?!answer)|a7-|a8-(?!the-first|i-)|plan-|pk-|k-|g\d-|iv-|[a-z0-9]+-(step|ready)(-|$))/, MINE = /notes$/;
+  var OURS = /^(a2-(partner|step|ready)|a3-|a4b-|a5-|a6-(?!answer)|a7-|a8-(?!the-first|i-)|plan-|pk-|k-|g\d-|iv-|[a-z0-9]+-step-|(today|s2|a4|a4t|a4c)-ready$)/, MINE = /notes$/;
   function two() { return get(KEY + 'met') && !get(KEY + 'solo'); }
   function set1(w, id, v) { if (v) B[w].v[id] = v; else delete B[w].v[id]; }
   function keep(id, v) {
@@ -89,13 +89,14 @@
   function leave() { ['A', 'B'].forEach(function (w) { clearTimeout(tm[w]); if (room) L.put(room, { id: lid(w), off: 1 }).catch(function () { }); }); room = ''; put(KEY + 'room', ''); lamp(false); }
   $('lv').onclick = function () { start(); $('inC').focus(); };
   // ---------- on the site: the next step of the page they are on, to tick without going back to the book
-  function steps() { return Object.keys(F).filter(function (k) { return F[k].t === 'tick' && F[k].sec === cur - 1 && /-(step|ready)(-|$)/.test(k); }); }
-  function words(e) { var x = e.closest('li,.done,tr') || e.parentNode, c = x.cloneNode(true); [].forEach.call(c.querySelectorAll('.m,textarea,i'), function (y) { y.remove(); }); return c.textContent.replace(/\s+/g, ' ').replace(/ Answers: page.*$/, '').trim(); }
+  function steps() { return Object.keys(F).filter(function (k) { return F[k].t === 'tick' && F[k].sec === cur - 1 && /^[a-z0-9]+-(step-|ready$)|^a4b-(guide|show-me|class-echo|the-on-a-problem)-$/.test(k); }); }
+  function words(e) { var x = e.closest('li,.done,tr') || e.parentNode, c = x.cloneNode(true); if (x.tagName === 'TR') { var d = x.children; return d[1].textContent.trim() + ': ' + d[2].textContent.trim(); } [].forEach.call(c.querySelectorAll('.m,textarea,i'), function (y) { y.remove(); }); return c.textContent.replace(/\s+/g, ' ').replace(/ (Example a|A)nswers: page.*$/, '').trim(); }
   function step() {
-    var a = steps(), n = a.filter(function (k) { return !B[who].v[k]; })[0], s = $('stp'); s.hidden = $('nav').hidden === false || !a.length; s.className = n ? '' : 'ok all'; s.dataset.k = n || ''; s.title = n ? 'Done? Tap to tick: ' + words(F[n].el) : '';
-    s.querySelector('span').textContent = n ? (/-ready$/.test(n) ? '' : 'Step ' + (a.indexOf(n) + 1) + ': ') + words(F[n].el) : 'All ticked. Back to my book'; s.setAttribute('aria-label', n ? 'Done? Tick ' + words(F[n].el) : 'All ticked. Back to my book');
+    var a = steps(), n = a.filter(function (k) { return !B[who].v[k]; })[0], s = $('stp'), t = n ? (L.no[pages[cur - 1].id] || '') + ' · ' + (/-ready$/.test(n) ? '' : 'Step ' + (a.indexOf(n) + 1) + ': ') + words(F[n].el) : 'All ticked. Back to my book'; s.hidden = $('nav').hidden === false || !a.length; s.className = n ? '' : 'ok all'; s.dataset.k = n || ''; s.title = n ? 'Done? Tap the box' : '';
+    s.querySelector('span').textContent = t; s.setAttribute('aria-label', n ? 'Done? Tick ' + t : t);
   }
-  $('stp').onclick = function () { var k = this.dataset.k, s = this; if (!k) return view('Book'); if (s.className) return; F[k].set(1); keep(k, 1); s.className = 'ok'; setTimeout(step, 700); };
+  // a long step shows 2 lines: a tap on the words opens it, a tap on the box ticks it
+  $('stp').onclick = function (e) { var k = this.dataset.k, s = this, w = s.querySelector('span'); if (!k) return view('Book'); if (s.className === 'ok') return; if (e.target === w && !s.className && w.scrollHeight > w.clientHeight + 2) { s.className = 'open'; return; } F[k].set(1); keep(k, 1); s.className = 'ok'; setTimeout(step, 700); };
   // ---------- where we are
   function size() { if (!doc) return; var z = Math.max(.9, Math.min(1.5, (innerWidth - 60) / 800)); doc.documentElement.style.zoom = z; Z = 1; }
   function go(n) { cur = Math.max(1, Math.min(pages.length, n)); pages[cur - 1].scrollIntoView(); mk(); }
