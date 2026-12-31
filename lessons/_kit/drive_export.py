@@ -716,6 +716,8 @@ class Export:
         d = os.path.join(self.root, 'preview', 'docs')
         for fn in sorted(os.listdir(d)):
             m = re.match(r'(Kindergarten|Grade-\d)-(.+)-2026-27\.pdf$', fn)
+            if 'CCSS-Build-Lessons' in fn:      # the old list of lessons still to be written: they are in the folders now
+                continue
             g = next((g for g in GRADES if m and GRADE_NAME[g] == m.group(1).replace('-', ' ')), None)
             if g:
                 self.add('preview/docs/' + fn, '%s/%s' % (CALENDAR_TOP, GRADE_FOLDER[g]), fn[:-4].replace('-', ' ').replace('2026 27', '2026-27') + '.pdf', 'pacing', g)
