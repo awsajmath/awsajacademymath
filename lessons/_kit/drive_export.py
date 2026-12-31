@@ -680,6 +680,8 @@ class Export:
                     m = re.match(r'guide-(\d+)-(.+)\.pdf$', fn)
                     name = '%02d %s' % (int(m.group(1)), m.group(2).replace('-', ' ').capitalize()) if m else 'All guides in one file'
                     self.add('%s/%s' % (rel, fn), '%s/%s' % (GUIDES_TOP, sub), name + '.pdf', 'teacher-guide')
+        if os.path.exists(os.path.join(self.root, 'pd/session/book/book.pdf')):
+            self.add('pd/session/book/book.pdf', GUIDES_TOP + '/Getting started', 'PD book - January 2027.pdf', 'teacher-guide')
 
     def where(self):
         """source path -> its place on Drive, for the calendars"""
