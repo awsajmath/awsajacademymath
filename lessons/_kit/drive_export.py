@@ -726,6 +726,9 @@ class Export:
             elif not fn.endswith('.json'):
                 self.add('preview/docs/' + fn, CALENDAR_TOP, fn.replace('-', ' ').replace('2026 27', '2026-27').replace('K 5', 'K-5'), 'pacing')
         where, by = self.where(), {r['slug']: r for r in self.lessons}
+        with open(os.path.join(self.root, 'lessons', '_kit', 'handoff', 'scripts', 'pacing.json'), encoding='utf-8') as f:
+            off = {w: d.get('off') or [] for w, d in json.load(f)['weekDates'].items()}      # a closed day inside a week
+        shut = lambda w: ' (no school %s)' % ', '.join(datetime.date.fromisoformat(x).strftime('%d %b') for x in off[w]) if off.get(w) else ''
         KIND = {'s': 'Strand assessment', 'pre': 'Unit pre-assessment', 'post': 'Unit post-assessment', 'l': 'Lesson', 'x': 'Domain assessment'}
         for g in GRADES:
             wb = Workbook()
@@ -749,10 +752,10 @@ class Export:
                         place = where.get(h) or self.blocks.get('copy_on_drive', {}).get(h, '')      # copied on the Drive itself, from Elementary Math Standards and Assessments
                         if not place:
                             self.issues['calendar item with no place on Drive'].append('%s %s %s' % (g, pace, h))
-                    rows.append([int(it['w'][1:]), '%s to %s' % (a.strftime('%d %b'), b.strftime('%d %b %Y')) if a else '', KIND.get(it['k'], it['k']),
+                    rows.append([int(it['w'][1:]), '%s to %s' % (a.strftime('%d %b'), b.strftime('%d %b %Y')) + shut(it['w']) if a else '', KIND.get(it['k'], it['k']),
                                  what, it.get('y', ''), std, unit, place])
                 self.sheet(wb, pace, ['Week', 'Dates', 'What', 'Lesson or assessment', 'Note', 'Standard', 'Unit', 'Where it is in this Drive folder'],
-                           rows, [7, 22, 21, 44, 16, 14, 34, 80])
+                           rows, [7, 42, 21, 44, 16, 14, 34, 80])
             self.put_book(wb, '%s/%s' % (CALENDAR_TOP, GRADE_FOLDER[g]), '%s calendar - Standard, Priority, Essential.xlsx' % GRADE_NAME[g], 'calendar', 'home/sequence.json (%s)' % g, g)
 
     def build_index(self):
