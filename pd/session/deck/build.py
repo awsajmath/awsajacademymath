@@ -89,7 +89,7 @@ slide('0', 'Leave with 3 things', 'ready to use',
 slide('0', 'Open the site', 'from Ma3loomat', two(
       steps(['Open <b>Ma3loomat</b>. Tap <b>Elementary</b>, then <b>Elementary Math</b>.', 'In the yellow bar at the top, tap <b>My PD book</b>. It opens in its own tab.',
              'Write your names. Tap your team.', 'Tap <b>Pair page</b>: it has your own links. Tap <b>Site</b> to see Home.'])
-      + '<p class="tip"><b>On Monday:</b> the same way, then tap <b>Open the site in its own tab</b>. Your groups are saved there.</p>',
+      + '<p class="tip"><b>On Monday:</b> the same way, then tap <b>Open the site in its own tab</b>. Your groups are saved there.</p><p class="note"><b>Paper book?</b> Do the same steps, and write on paper.</p>',
       shot('ma3', 740, [('1', 455, 325, 246, 56), ('2', 1095, 563, 240, 78)], crop=(0, 0, 1366, 794), alt='The Ma3loomat menu, and the yellow bar with My PD book')), secs=90, who='Pairs', team=True,
       notes=f'Walk around and check three things: the book is in its own tab, the names, and the team. The switch at the top of the book goes between the book, the pair page and the site, like yours. They tap most answers, and they can type. Notes and groups stay on that computer, in the site\'s own tab, so pairs keep the same computer and browser for Session 2. Groups made inside the Ma3loomat page may not show there. Ma3loomat does not open? Type {SITE.replace("https://", "")}/pd/book/ in a new tab. A computer that does not work? Give that pair two paper books.', cut='Skip the pair page for now.')
 # ---------------------------------------------------------------- 1 Pathways and paces
@@ -193,8 +193,8 @@ slide('3', 'Get yours ready', 'paper, key, day', two(
 slide('c1', 'Before you go', 'Session 1 check', '<div class="board" data-acts="0,1,2,3"></div><div class="exit"><b>In your book:</b><span>✓ I know the order: assess, mark, make groups, teach.</span><span>✓ My assessment has a day.</span><span>One question for Session 2: ____</span></div>', secs=60, who='Teams',
       notes='Teams with a gap name who will help them before Session 2. Take 1 question aloud. The others stay in the book for Session 2. Keep the practice groups until the end of Session 2.')
 # ---------------------------------------------------------------- SESSION 2
-slide('r2', 'Ready to', 'teach', '<p class="lead">Your first lesson: the tools, the supports, and teaching it.<br>Same partner, same computer, same book.</p>', cls='cover',
-      notes='Have this on the board as people come back. Pairs open their own first lesson from the pair page.')
+slide('r2', 'Ready to', 'teach', '<p class="lead">Your first lesson: the tools, the supports, and teaching it.</p><p class="tip back2"><b>Same partner, same computer, same browser.</b> Open <b>Ma3loomat</b>, Elementary, Elementary Math. Tap <b>My PD book</b>. Tap <b>Site</b>: are your practice groups there?</p>', cls='cover',
+      notes='Have this on the board as people come back. The books open with the notes of Session 1. No groups on Home? That pair is on another computer or browser, or made them inside the Ma3loomat page. They can go on: their first lesson opens from the pair page.')
 REC = [('A Grade 5 student starts at Grade 3. Keeps up with help. Which pathway?', ('Grade level', 'Intervention'), 0, 'Grade level: can access it with help.'),
        ('2 missed grades in a row on the strand assessment. What now?', ('Keep going', 'Stop'), 1, 'Stop. Start at the first of the two.'),
        ('When do you make your real groups?', ('Before the strand assessment', 'After the strand assessment'), 1, 'After it, and again for each new domain or strand.')]
@@ -333,7 +333,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #D6CD
 <ul><li><b>Backup:</b> save the PDF copy of the slides (PD page) and the PDF of the PD book on your computer, and print about 5 books. The slides and the book work without each other.</li><li><b>Before:</b> about 5 paper PD books as spares, paper for the drill, sound on, one computer for each pair, online. Practise the model We Do once (Session 2, 4d).</li>
 <li><b>Groups:</b> the groups made in the PD are practice. Every pair deletes them at the end of Session 2. Real groups come after the strand assessment, again for each new domain or strand.</li>
 <li><b>Partners:</b> one is on the computer, one reads the steps, both answer in their own book on the screen (A or B at the top). They swap at every new number.</li>
-<li><b>Links:</b> the site is {SITE.replace("https://", "")}. The PD books are {SITE.replace("https://", "")}/pd/book/ and the button Pair page is there. People reach them from Ma3loomat: Elementary, Elementary Math, then My PD book in the yellow bar.</li>
+<li><b>Links:</b> the site is {SITE.replace("https://", "")}. The PD books are {SITE.replace("https://", "")}/pd/book/ and the button Pair page is there. People reach them from Ma3loomat: Elementary, Elementary Math, then My PD book in the yellow bar. People with a paper book do the same and write on paper.</li>
 <li><b>Keys:</b> arrows move, T starts the timer, N shows these notes on the slide.</li></ul>
 <h2>Session 1</h2>{table(1)}<h2 class="nx">Session 2</h2>{table(2)}</body></html>
 ''')
