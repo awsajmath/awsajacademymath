@@ -1,5 +1,7 @@
 # Who is doing what (both accounts, read before starting work)
 
+> **History since 31 Dec. What is done and open now: `handoff/WHERE_WE_ARE.md`.**
+
 **New account? Start with `handoff/MASTER_PROMPT.md`.**
 
 Updated 4 Dec by the first account. Edit this file when you take or finish something.
