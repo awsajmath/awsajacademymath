@@ -268,8 +268,14 @@ slide('8', 'Delete your practice groups', 'real ones later', two(
       notes='Every pair does this now, before the ready check. Ask one person to say the order aloud: assess, mark, make groups, teach. Home then shows the class with no groups, its next lesson and Continue the set-up. So everyone is ready for Monday without groups, and Continue the set-up is where they make the real groups later. Read the names on the question first: it deletes every group on that computer.', cut='Do it on the board, then everyone does it on their computer. Do not skip it.')
 slide('8', 'Ready check', 'are we ready?', '<div class="board" data-acts="0,1,2,3,4,5,6,7"></div><div class="exit"><b>Exit ticket, in your book:</b><span>1. My first assessment is on ____. I make my real groups after it.</span><span>2. One thing I will try this week.</span><span>3. One question I still have.</span></div>', secs=150, who='Teams',
       notes='The board shows what each team ticked. Teams with a gap finish it now or name who will help them. Each person writes their own exit ticket. Read them the same day and answer the questions before the first lesson.')
-slide('8', 'Coming next', 'lessons in Google Drive', '<div class="soon"><b>Every lesson and assessment, as a PDF, in our school Drive.</b><p>Both pathways. The folders are being filled now. We will show you how to find a lesson when they are ready.</p></div><p class="lead">Until then, everything is on the site. Thank you!</p>',
-      notes='Close here. When the lessons are in the Drive, this slide becomes a short activity: find your first lesson in the Drive.')
+PATH = [('02 Lessons', 0), ('04 Grade 3', 1), ('01 Place Value', 2), ('01 Round to the nearest 10', 3)]
+slide('8', 'Find your lesson', 'in Google Drive. Thank you!', two(
+      steps(['In <b>Shared drives</b>, open the Awsaj Elementary hub, <b>Math Curriculum PK-5</b>, then <b>Awsaj Math Curriculum 2026-27</b>.', 'Open <b>01 Calendars and pacing</b>, your grade, then the calendar. Tap the tab for your pace.',
+             'Find this week. <b>The last column gives the lesson’s folder.</b>', 'Open that folder in <b>02 Lessons</b>. The slides, the PDF, the homework and the keys are there.'])
+      + '<p class="tip"><b>Know its name?</b> Type it in the Drive search box.</p>',
+      '<div class="side wide"><div class="fold"><b class="ex">For example</b>' + ''.join(f'<p style="margin-left:{34 * d}px"><i></i>{n}</p>' for n, d in PATH) + '</div>'
+      '<p class="tip w"><b>Intervention?</b> Folder 03. <b>Assessments?</b> Folder 04.</p></div>'), secs=75, who='Pairs',
+      notes='Show it once on the board with one grade, then pairs find their own first lesson. The shared drive is called Awsaj Elementary Curriclum Hub: the name is spelled that way. The Drive holds the same lessons and assessments as the site, so teachers can use it when the site is not open. The folder 00 Start here has an index of all the lessons and papers. Close here and thank everyone.', cut='Show it on the board only. The steps are in the book.')
 
 # ---------------------------------------------------------------- page
 def render():
