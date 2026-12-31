@@ -11,7 +11,7 @@ KEEP = {'a5-3-what-will-we-print-choose-all-you': 'a5-3-what-will-we-print-circl
         'today-step-open-ma3loomat-tap': 'today-step-open-a-new-tab-type-this',
         'today-step-in-the-yellow-bar-at-the': 'today-step-bookmark-it-press-ctrl-and',
         'today-step-tap-pair-page-at-the-top': 'today-step-in-a-second-tab-open-the',
-        's2-step-start-from-ma3loomat-again': 's2-step-open-home-from-your',
+        's2-step-book-not-open-start-from': 's2-step-open-home-from-your',
         's2-step-tap-pair-page-tap-your-grade': 's2-step-open-the-pair-page-in-a',
         'a8-we-can-open-the-site-from-yes': 'a8-the-site-is-bookmarked-yes',
         'a8-we-can-open-the-site-from-not-yet-by': 'a8-the-site-is-bookmarked-not-yet-by'}   # new words, old name
