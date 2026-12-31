@@ -1686,6 +1686,26 @@
     if (c.grade) save(c);
   }
 
+  // Ana, 31 Dec 2026: groups are made again for each domain or strand, after the strand assessment, and teachers practice making
+  // them at the PD. This takes every group off this computer; the class stays, and Your path goes back to the strand assessment.
+  // The button stands in the set-up (step 4) and in My groups (home/teaching.js), and asks first, with the names of the groups.
+  function deleteGroups() {
+    var t = TT(), s = mtGet(), c = load(); if (!t) return;
+    t.store.setUp(s.name, s.grades, []); syncClass(s.name, s.grades, []);
+    if (c && c.pace !== "Standard") { c = load(); c.pace = "Standard"; save(c); }   // the pace was a group's
+    sSet({ a: "", aDom: "", s4: 0, chk: {} });
+  }
+  function DeleteGroups(props) {
+    var ask = React.useState(false), gs = mtGet().groups, n = gs.length; if (!n) return null;
+    var names = gs.map(function (g) { return g.name; }), list = n === 1 ? names[0] : names.slice(0, -1).join(", ") + " and " + names[n - 1];
+    var k = gs.reduce(function (a, g) { return a + Object.keys(g.marks).filter(function (x) { return g.marks[x][0] === "t"; }).length; }, 0);
+    return h("div", { className: "hm2-delg", "data-hm2-del": ask[0] ? "ask" : "off" }, !ask[0]
+      ? h("button", { type: "button", className: "hm2-delb", "data-act": "delgroups", onClick: function () { ask[1](true); } }, "Delete my groups")
+      : h("div", { role: "alertdialog", "aria-label": "Delete my groups" }, h("p", null, h("b", null, "Delete " + list + "?"), " " + (k ? "Their " + plural(k, "lesson") + " marked Taught " + (k === 1 ? "goes" : "go") + " too. " : "") + "This cannot be undone. After the next strand assessment, make new groups."),
+        h("button", { type: "button", className: "hm2-delb yes", "data-act": "delgroupsyes", onClick: function () { deleteGroups(); props.onDone(); } }, "Yes, delete them"),
+        h("button", { type: "button", className: "hm2-delb", "data-act": "delgroupsno", autoFocus: true, onClick: function () { ask[1](false); } }, "Keep them")));
+  }
+
   // ---------- the set-up, step by step (34 A): one screen per step, in the bold look
   function yearOf(grade, D) {
     var t = TT(), td = tday(); if (!t || !t.lists || !D) return null;
@@ -1864,7 +1884,8 @@
             h("div", { className: "hm2-acts" },
               groups.length < 3 ? h("button", { type: "button", className: "hm2-white", "data-hm2-add": 1, onClick: add }, "+ Add a group (up to 3)") : null,
               h("button", { type: "button", className: "hm2-gold", "data-hm2-save": 1, disabled: !ok, onClick: saveAll }, "Save and start teaching \u203a"),
-              h("span", { className: "hm2-fine" }, ok ? "Saved on this computer only. No student names." : groups.length ? "Save wakes up when " + (String((groups[bad.findIndex(Boolean)] || {}).name || "").trim() || "each group") + " has " + bad.find(Boolean) + "." : "Add a group to start.")))),
+              h("span", { className: "hm2-fine" }, ok ? "Saved on this computer only. No student names." : groups.length ? "Save wakes up when " + (String((groups[bad.findIndex(Boolean)] || {}).name || "").trim() || "each group") + " has " + bad.find(Boolean) + "." : s0.groups.length ? "To take every group off, tap Delete my groups." : "Add a group to start.")),
+            h(DeleteGroups, { onDone: function () { props.onClose(true); } }))),
         h("div", { className: "hm2-card soft" }, h("div", { className: "hm2-ch" }, "After the strand assessment: how to group"), h("div", { className: "hm2-cb" }, h(Guide10c, null))));
     }
     var canNext = step === 0 ? f.grades.length > 0 : true;
@@ -1961,5 +1982,5 @@
     a.setAttribute("href", m[1] + (m[2] ? m[2] + "&" : "?") + "cg=" + c.getAttribute("data-cal-grade") + (m[3] || ""));
   }, true); });
 
-  window.AwsajHome = { switchGrade: switchGrade, load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, ownsLessons: true, openSetup2: openSetup2, setupState: sGet, go: function (o) { if (lastGo) lastGo(o); }, STEPS: STEPS, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
+  window.AwsajHome = { DeleteGroups: DeleteGroups, switchGrade: switchGrade, load: load, save: save, clean: clean, toHash: toHash, fromHash: fromHash, link: link, openSetup: openSetup, useClass: useClass, PaceChip: PaceChip, ClassCard: ClassCard, Today: Today, when: when, gradeWeek: gradeWeek, rungWeek: rungWeek, dayLesson: dayLesson, yearAssessments: yearAssessments, loadQuizzes: loadQuizzes, openCalendar: openCalendar, openParts: openParts, partsLesson: function () { return partsL; }, TeachParts: TeachParts, gradeSeq: gradeSeq, ivSeq: ivSeq, place: place, taughtAt: taughtAt, groupPlan: groupPlan, ownsLessons: true, openSetup2: openSetup2, setupState: sGet, go: function (o) { if (lastGo) lastGo(o); }, STEPS: STEPS, PACES: PACES, ASSESS: ASSESS, GROUPS: GROUPS };
 })();

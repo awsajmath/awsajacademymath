@@ -906,7 +906,8 @@
         h("button", { type: "button", className: "pg-btn pri", disabled: !ok, "data-mt-save": 1, onClick: function () { Store.setUp(f.name, f.grades, groups.map(function (g) { return Object.assign({}, g, { id: /^n\d+$/.test(g.id || "") ? "" : g.id }); })); props.onClose(); } }, "Save"),
         groups.length < 6 ? h("button", { type: "button", className: "pg-btn mt-add", "data-mt-add": 1, onClick: function () { set({ groups: groups.concat([{ id: "n" + (f.groups.length + 1 + Date.now() % 1000), name: "", path: "grade", pace: "Standard", color: COLORS[f.groups.length % COLORS.length] }]) }); } }, "+ Add a group") : null,
         h("button", { type: "button", className: "pg-btn", onClick: props.onClose }, "Cancel"),
-        h("span", { className: "mt-fine" }, ok ? "Saved on this computer only. No student names." : "Save wakes up when " + (groups[bad.findIndex(Boolean)] && txt(groups[bad.findIndex(Boolean)].name) || "each group") + " has " + (bad.find(Boolean) || "a name") + ".")));
+        h("span", { className: "mt-fine" }, ok ? "Saved on this computer only. No student names." : !groups.length ? (s0.groups.length ? "To take every group off, tap Delete my groups." : "Add a group to start.") : "Save wakes up when " + (groups[bad.findIndex(Boolean)] && txt(groups[bad.findIndex(Boolean)].name) || "each group") + " has " + (bad.find(Boolean) || "a name") + ".")),
+      window.AwsajHome && AwsajHome.DeleteGroups ? h(AwsajHome.DeleteGroups, { onDone: props.onClose }) : null);
   }
 
   // ---------- the pop-ups
