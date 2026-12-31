@@ -45,18 +45,21 @@ window.AwsajPen = function (opts) {
   }
   var last = null;                                   // the last place written on: Undo and Clear work there
   function bind(s) {
-    var on = null, el, p;
+    var on = null, el, p, id;
     function at(e) { var r = s.getBoundingClientRect(), q = s._q; return [Math.round((e.clientX - r.left) / r.width * q.w), Math.round((e.clientY - r.top) / r.height * q.h)]; }
+    // without this a tap right after a quick stroke is taken as the end of a swipe and does nothing (touch boards)
+    s.addEventListener('touchstart', function (e) { if (tool !== 'point') e.preventDefault(); }, { passive: false });
     s.addEventListener('pointerdown', function (e) {
-      if (tool === 'point' || e.button) return; e.preventDefault(); try { s.setPointerCapture(e.pointerId); } catch (x) { }
+      if (tool === 'point' || e.button || on) return; e.preventDefault(); id = e.pointerId;   // one finger writes: a second finger or a palm is left out
+      try { s.setPointerCapture(e.pointerId); } catch (x) { }
       var hi = tool === 'high', base = s._q.w === 1000 ? 4 : s._q.page ? 4 : 7; p = at(e);
       on = { c: hi ? '#FFD400' : color, w: hi ? base * 5 : base, p: p.slice() }; if (hi) on.h = 1; el = line(s, on);
     });
     s.addEventListener('pointermove', function (e) {
-      if (!on) return; (e.getCoalescedEvents && e.getCoalescedEvents().length ? e.getCoalescedEvents() : [e]).forEach(function (v) { var n = at(v); if (Math.abs(n[0] - p[0]) + Math.abs(n[1] - p[1]) > 2) { on.p.push(n[0], n[1]); p = n; } });
+      if (!on || e.pointerId !== id) return; (e.getCoalescedEvents && e.getCoalescedEvents().length ? e.getCoalescedEvents() : [e]).forEach(function (v) { var n = at(v); if (Math.abs(n[0] - p[0]) + Math.abs(n[1] - p[1]) > 2) { on.p.push(n[0], n[1]); p = n; } });
       el.setAttribute('d', dOf(on));
     });
-    function end() { if (!on) return; var q = s._q; (q.store[q.key] = q.store[q.key] || []).push(on); s._n = q.store[q.key].length; on = null; last = q; if (q.store === kept) save(); }
+    function end(e) { if (!on || e.pointerId !== id) return; var q = s._q; (q.store[q.key] = q.store[q.key] || []).push(on); s._n = q.store[q.key].length; on = null; last = q; if (q.store === kept) save(); }
     s.addEventListener('pointerup', end); s.addEventListener('pointercancel', end);
   }
   function refresh() { spots().forEach(layer); }
