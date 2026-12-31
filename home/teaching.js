@@ -37,7 +37,7 @@
   function daysOf(wk) {
     if (dayMemo[wk]) return dayMemo[wk];
     var d = WD()[wk], out = []; if (!d || !d.start) return out;
-    for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) out.push(ymd(x));
+    for (var x = toD(d.start), z = toD(d.end || d.start), i = 0; x <= z && i < 7; x.setDate(x.getDate() + 1), i++) if ((d.off || []).indexOf(ymd(x)) < 0) out.push(ymd(x));   // off: closed days inside the week
     // a short week (weekDates "days": 4, 1, ...) has only its first N school days, as Home's Today counts them (home.js weekInfo / dayOf)
     if (typeof d.days === "number" && d.days >= 0 && d.days < out.length) out = out.slice(0, d.days);
     return (dayMemo[wk] = out);
