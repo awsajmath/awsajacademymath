@@ -93,7 +93,10 @@
   // a sample test as students take it online: the SAMPLE Google Form (Multiplication, Division, Operations strand test, pre).
   // Its own frame, so the site and the slides keep their place. It opens for anyone signed in to the school's Google account.
   var TEST = 'https://docs.google.com/forms/d/1W-kb4aY2_W-m82PJtme9i6wHqMEPW2oauokEsJ3cQz8/viewform?embedded=true';
-  fSite.src = start; fDeck.src = DECK;
+  fDeck.src = DECK;
+  // a page of the site in the frame looks for an outer page with Help and Feedback, and then hides its own. So the bar's two buttons are made
+  // first, their names are taken away, and only then the site opens (after 2.5 seconds at most)
+  var hf0 = Date.now(), hf = setInterval(function () { var ok = document.getElementById('sfbBtn') && document.getElementById('awHelpBtn'); if (!ok && Date.now() - hf0 < 2500) return; clearInterval(hf); delete window.AwsajHelp; delete window.AwsajSiteFb; if (!fSite.getAttribute('src')) fSite.src = start; }, 60);
   var view = again && again.view || (/^(site|test|book)$/.test(q.get('show')) ? q.get('show') : 'deck');
   bTest.hidden = deckId === 'session' && view !== 'test';   // the sample form goes with the older decks
   function place() { try { sessionStorage.setItem('awsaj_pd_place', JSON.stringify({ deck: deckId, n: deckAt, view: view, u: (function () { try { var l = fSite.contentWindow.location; return l.origin === location.origin ? l.pathname + l.search + l.hash : ''; } catch (e) { return ''; } })() })); } catch (e) { } }
@@ -107,8 +110,6 @@
     try { (v === 'site' ? fSite : v === 'test' ? fTest : v === 'book' ? fBook : fDeck).focus(); } catch (e) { }
     document.body.className = 'v' + v; look();
   }
-  // a page of the site in the frame looks for an outer page with these names, and then hides its own Help and Feedback
-  var hf = setInterval(function () { if (!document.getElementById('sfbBtn') || !document.getElementById('awHelpBtn')) return; clearInterval(hf); setTimeout(function () { delete window.AwsajHelp; delete window.AwsajSiteFb; }, 300); }, 200);
   function fullscreen() {
     try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () { }); } catch (e) { }
   }
