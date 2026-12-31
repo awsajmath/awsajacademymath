@@ -331,14 +331,16 @@ page('a7', act(7, 'Help and feedback', 'You do not need to remember it all. Help
 
 # ---------------------------------------------------------------- 8 ready check + Drive
 page('a8', act(8, 'Ready check', 'Delete your practice groups. Then tick what is ready, and write a day beside anything that is not.') +
-     '<div class="card2"><h2><span class="sq">D</span>Delete your practice groups</h2><div style="display:grid;grid-template-columns:1fr 100mm;gap:12px;align-items:start"><div>' +
+     '<div class="card2"><h2><span class="sq">D</span>Delete your practice groups</h2><div style="display:grid;grid-template-columns:1fr 92mm;gap:12px;align-items:start"><div>' +
      steps(['Tap <b>My Teaching</b>, then <b>My groups</b>.', 'At the bottom, tap <b>Delete my groups</b>.', 'Read the names. Are they practice? Tap <b>Yes, delete them</b>.']) + '</div><div>' + shotp(P('delgroups'), DELBOX) + '</div></div><p style="margin:4px 0 0;font-size:13px">Home now shows your class with no groups. The next step is the strand assessment. <b>Real groups? Keep them.</b></p></div><div style="height:9px"></div>' +
-     '<table class="fill"><tr><th style="width:7%"></th><th>Ready to teach?</th><th style="width:12%">Yes</th><th style="width:26%">Not yet: by</th></tr>' +
+     '<table class="fill"><tr><th style="width:7%"></th><th>Ready to teach?</th><th style="width:8%">Yes</th><th style="width:19%">Not yet: by</th></tr>' +
      ''.join(f'<tr><td>{m(i + 1)}</td><td>{t}</td><td></td><td></td></tr>' for i, t in enumerate([
          'The site is bookmarked, and we open it from the bookmark.', 'My practice groups are deleted.', 'I know when I make my real groups.', 'Card 1 on our grade page is full: the day, who gives it and who marks it.', 'The assessment papers are printed, or we will show it on the board.',
          'We have opened our first lesson, and each of us taught one We Do.', 'We know who does what: teacher and instructional assistant.', 'We chose whole class, 2 groups or 3 groups.', 'We picked our Number Fluency level.', 'We know where Help and Feedback are.'])) + '</table>'
      '<div class="card2"><h2><span class="sq">1</span>Monday</h2>' + ln('The first thing I will do on Monday, January 4', 'I make my real groups on this day, after the strand assessment') + '</div>'
-     '<div class="drive"><div class="kick">Coming soon</div><h2 style="margin:3px 0 4px">Find the lessons on Google Drive</h2><p style="margin:0">The lesson papers and assessments are being loaded onto the school Google Drive. When they are ready, you will get the steps for this box. Until then, print from the site.</p>' + row(('The folder', 1), ('My grade&rsquo;s folder', 1)) + '</div>' + '<div style="height:8px"></div>'
+     '<div class="drive"><h2 style="margin:0 0 4px">Find the lessons on Google Drive</h2><p style="margin:0 0 3px">In <b>Shared drives</b>, open the Awsaj Elementary hub, then <b>Math Curriculum PK-5</b>, then <b>Awsaj Math Curriculum 2026-27</b>.</p>'
+     '<ol style="margin:0;font-size:13px"><li>Open <b>01 Calendars and pacing</b>, then your grade, then the calendar file. Choose the tab for your pace.</li><li>Find this week. The last column gives the lesson&rsquo;s folder.</li><li>Open that folder in <b>02 Lessons</b>: grade, then unit, then lesson.</li></ol>'
+     '<p style="margin:3px 0 0"><b>Intervention:</b> folder 03. <b>Assessments:</b> folder 04. <b>Know the name?</b> Type it in the Drive search box.</p></div><div style="height:8px"></div>'
      + done(f'every line above has a tick or a day. Then fill in the exit ticket (page {PG["exit"]}).'))
 
 # ---------------------------------------------------------------- grade pages
