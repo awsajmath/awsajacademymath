@@ -95,10 +95,10 @@
   }
   function title(i) { return pages[i].querySelector('h1,h2').textContent.replace(/\s+/g, ' ').replace(/^\d\w?\s?(?=[A-Z])/, '').trim(); }
   // the presenter shows it on the site first (Go live): nobody is moved
-  function watch(p) { var i = pages.findIndex(function (s) { return s.id === p; }); if (i < 0) return; say('Look at the board. Your presenter is showing: ' + title(i), '', null, 0, 'OK'); $('go').className = 'eyes'; }
+  function watch(p) { var i = pages.findIndex(function (s) { return s.id === p; }); if (i < 0) { if ($('go').className === 'eyes') $('go').hidden = true; return; } say('Look at the board. Your presenter is showing: ' + title(i), '', null, 0, 'OK'); $('go').className = 'eyes'; }
   function come(p, ask) {
-    var i = pages.findIndex(function (s) { return s.id === p; }), v = document.body.className || 'vBook', a = doc.activeElement; if (i < 0 || cur === i + 1 && v !== 'vBook') return; var lead1 = function () { next = SITE[p] || ''; };
-    var t = (L.no[p] || '').replace('↺', '').replace('✓', ''); t = (t ? t + '. ' : '') + title(i); if (cur === i + 1) { lead1(); if (!ask) return say('Now: ' + t, '', null, 6000); }
+    var i = pages.findIndex(function (s) { return s.id === p; }), v = document.body.className || 'vBook', a = doc.activeElement; if (i < 0) return; var lead1 = function () { next = SITE[p] || ''; };
+    var t = (L.no[p] || '').replace('↺', '').replace('✓', ''); t = (t ? t + '. ' : '') + title(i); if (cur === i + 1) { lead1(); if (!ask) return say((v === 'vBook' ? 'Now: ' : 'Your turn: ') + t, '', null, 6000); }
     var was = [v.slice(1), cur], to = function () { lead1(); view('Book'); go(i + 1); }; asked = 0; if (ask) { asked = i + 1; return say('Your presenter sends your team to ' + t, 'Go there', to, 0, 'Stay here'); }
     if (v === 'vBook' && a && /mbf/.test(a.className) && Date.now() - typed < 20000) { asked = i + 1; return say('Your presenter started ' + t, 'Go there', to, 0, 'Stay here'); }
     to(); say('Now: ' + t, 'Go back', function () { go(was[1]); view(was[0]); }, 12000);
@@ -113,13 +113,13 @@
     var c = (pages[cur - 1] || {}).id, at = room && get(KEY + 'atp'); if (c === 'a5b') c = 'a5'; if (at === 'a5b') at = 'a5'; [].forEach.call(A.querySelectorAll('button'), function (b) { var p = b.dataset.p, on = p === c; b.className = (on ? 'now ' : '') + (B[who].v[p + '-ready'] ? 'ok ' : '') + (p === at ? 'here' : ''); if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   }
   // when to go to the site, and when to come back: the site part of this page first, then its answers and its "ready" box
-  var OUT = { today: 'Site', a1b: 'Site', a2: 'Site', a4: 'Pair', a3: 'Pair', s2: 'Site', a4b: 'Pair', a4t: 'Pair', a4s: 'Pair', a4c: 'Pair', a5: 'Pair', a6: 'Site', a7: 'Site', a8: 'Site' };
+  var OUT = { today: 'Site', a1b: 'Site', a2: 'Site', a4: 'Pair', a3: 'Site', s2: 'Site', a4b: 'Pair', a4t: 'Pair', a4s: 'Pair', a4c: 'Pair', a5: 'Pair', a6: 'Site', a7: 'Site', a8: 'Site' };
   function where(p) { var v = OUT[p], u = ''; try { u = $('fSite').contentWindow.location.pathname; } catch (e) { } return v === 'Pair' && /\/lessons\//.test(u) ? 'Site' : v; }   // the lesson is open already: back to it
   function cue() {
     acts(); var c = $('cue'), s = pages[cur - 1], p = s && s.id, v = p && where(p), a = p ? steps() : [], r = p + '-ready'; if (!p || $('nav').hidden || !F[r]) { c.hidden = true; return; } c.hidden = false;
     var left = a.length ? a.some(function (k) { return !B[who].v[k]; }) : v && !been[p]; c.dataset.v = '';
     if (B[who].v[r]) { c.className = 'ok'; c.textContent = '\u2713 This page is done'; }
-    else if (v && left) { c.className = ''; c.dataset.v = v; c.textContent = v === 'Pair' ? '1. Tap Pair page and open your ' + (p === 'a3' ? 'assessment' : 'lesson') + '. Then come back here' : '1. Tap Site and do the steps there. Then come back here'; }
+    else if (v && left) { c.className = ''; c.dataset.v = v; c.textContent = v === 'Pair' ? '1. Tap Pair page and open your lesson. Then come back here' : '1. Tap Site and do the steps there. Then come back here'; }
     else { c.className = 'b'; c.textContent = (v ? '2. ' : '') + 'Answer here, then tick \u201cWe are ready\u201d'; }
   }
   $('cue').onclick = function () { var v = this.dataset.v, f = F[pages[cur - 1].id + '-ready']; if (v) { been[pages[cur - 1].id] = 1; view(v); } else f.el.scrollIntoView({ block: 'center' }); };

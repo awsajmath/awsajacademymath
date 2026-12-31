@@ -104,7 +104,7 @@
     P.live({ u: u[0], tap: u[1] || '', pts: b.dataset.pts.split('|'), no: h ? h.textContent : '', turn: st ? 'Your turn' : 'Back to the slides' });
     if (r) AwsajPdLive.start(r.room, r.key, b.dataset.pg, null).then(function () { try { localStorage.setItem('awsaj_pd_live_at', ''); } catch (e) { } starts(); P.told(true); }, function () { P.told(false); });
   }
-  function turn() { if (L0 && room()) start(L0); }
+  function turn() { var r = room(); if (L0 && r) start(L0); else if (r) AwsajPdLive.start(r.room, r.key, 'off', null).catch(function () { }); }   // off: only takes Look at the board away
   live(); lives(); addEventListener('storage', function () { live(); draw(); }); addEventListener('focus', live);
   window.AwsajDeck = { turn: turn, go: go, count: N }; fit(); go((parseInt(location.hash.slice(1), 10) || 1) - 1);
 })();
