@@ -33,8 +33,11 @@ window.AwsajPen = function (opts) {
       q.host.appendChild(s); bind(s);
     }
     if (q.page) {                                    // the whole page, so a mark scrolls with it
-      var E = d.documentElement, w = E.clientWidth, h = Math.max(E.clientHeight, d.body.scrollHeight, s._h || 0); q.w = w; q.h = s._h = h;
-      s.style.width = w + 'px'; s.style.height = h + 'px';
+      // sizes are what is seen on the screen: the home page is zoomed to 90%, so its own px are smaller than the screen's
+      var v = d.defaultView, E = d.documentElement, w = E.clientWidth, h = Math.ceil(Math.max(E.clientHeight, d.body.getBoundingClientRect().bottom + v.scrollY)), r;
+      if (s._w !== w || s._h !== h) { s.style.width = '1000px'; s.style.left = s.style.top = '0'; r = s.getBoundingClientRect(); var z = r.width / 1000 || 1;
+        s.style.width = w / z + 'px'; s.style.height = h / z + 'px'; s.style.left = -(r.left + v.scrollX) / z + 'px'; s.style.top = -(r.top + v.scrollY) / z + 'px'; s._w = w; s._h = h; }
+      q.w = w; q.h = h;
     } else s.style.height = q.host.id === 'deck' ? q.h + 'px' : '100%';
     s.setAttribute('viewBox', '0 0 ' + q.w + ' ' + q.h); s.style.pointerEvents = tool === 'point' ? 'none' : 'auto'; s.style.cursor = tool === 'point' ? '' : 'crosshair';
     if (s._k !== q.key || s._n !== (q.store[q.key] || []).length) { s.textContent = ''; (q.store[q.key] || []).forEach(function (x) { line(s, x); }); s._k = q.key; s._n = (q.store[q.key] || []).length; }
