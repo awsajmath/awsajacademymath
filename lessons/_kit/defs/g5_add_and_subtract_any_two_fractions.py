@@ -65,7 +65,7 @@ L = dict(
              work=choices(["2/7", "7/10", "2/10"]), a="7/10"),
         pfrac((1, 4), (5, 6), stars=2),
         pfrac((7, 8), (2, 3), "−", stars=2),
-        pfrac((1, 5), (3, 4), stars=2, prompt="Noor drinks 1/5 l of milk and 3/4 l of water. Find how much she drinks in all."),
+        pfrac((1, 5), (3, 4), stars=2, prompt="Noor drinks 1/5 L of milk and 3/4 L of water. Find how much she drinks in all."),
         pfrac((4, 5), (5, 4), stars=3, prompt="Find 4/5 + 5/4. Write the answer as a mixed number."),
         dict(stars=3, prompt="A tank is 5/6 full. Saad uses 1/4 of the tank. Then he adds 1/3 of the tank. Find how full it is now.", **WORK,
              svg=E((None, None), "full", fs=34), a="5/6 − 1/4 = 10/12 − 3/12 = 7/12; 7/12 + 1/3 = 7/12 + 4/12 = 11/12 full"),
