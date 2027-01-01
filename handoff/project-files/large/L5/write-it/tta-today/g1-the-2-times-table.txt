@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: words | source: engine
+  CARD: 1Add5 + 6 = 11
+  GUIDE Introduce: In this box we add 5 and 6.
+  GUIDE Teaching point: Make 10 first: 5 is 4 and 1.
+  GUIDE How to do it: Show 6 on a ten frame.Move 4 from the 5 to fill it.10 and 1 is 11.
+  GUIDE ELL Students say: Students say: “6 needs 4 / to *make 10*. / 5 is 4 and 1. | 6 + 4 = 10. / 10 + 1 = [11].”
+  TODAY goal: We find: 5 + 6 = ?
+  TODAY steps: Count the red counters. | Count on the yellow counters. | Fill the first ten frame. Make 10. | The last number tells how many in all.
+  TODAY why: 
+
+## warm-1 | Warm-up 2 | picture today: pic | source: guide
+  CARD: 2ShapesCircle the triangle.the triangle
+  GUIDE Introduce: In this box we find the triangle.
+  GUIDE Teaching point: A triangle has 3 sides.
+  GUIDE How to do it: Count the sides of each shape.The triangle has 3.Circle it.
+  GUIDE ELL Students say: Students say: “A *triangle* / has 3 sides. | I circle / [the triangle].”
+  TODAY goal: We circle the triangle.
+  TODAY steps: Count the sides of each shape. | The triangle has 3. | Circle it.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: words | source: guide
+  CARD: 3LengthCircle the longer line.the top line
+  GUIDE Introduce: In this box we find the longer line.
+  GUIDE Teaching point: Longer means it has more length.
+  GUIDE How to do it: Line up the starts.See which one goes further.Circle the top line.
+  GUIDE ELL Students say: Students say: “*Longer* means / more length. | The [top line] / is longer.”
+  TODAY goal: We circle the longer line.
+  TODAY steps: Line up the starts. | See which one goes further. | Circle the top line.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Add58 + 10 = 68
+  GUIDE Introduce: In this box we add 10 to 58.
+  GUIDE Teaching point: 10 more: the tens digit goes up 1.
+  GUIDE How to do it: 58 is 5 tens and 8 ones.Add 1 ten: 6 tens.Write 68.
+  GUIDE ELL Students say: Students say: “58 is 5 tens, 8 ones. / Add *1 ten*. | 58 + 10 = [68].”
+  TODAY goal: We find: 58 + 10 = ?
+  TODAY steps: 58 is 5 tens and 8 ones. | Add 1 ten: 6 tens. | So 58 + 10 = 68.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: seq | source: guide
+  CARD: 5Count in 2s: 2, 4, 6, 8
+  GUIDE Introduce: In this problem we count in 2s.
+  GUIDE Teaching point: Count in 2s.
+  GUIDE How to do it: Say 2, 4, 6.Add 2 more.Write 8.
+  GUIDE ELL Students say: Students say: “I *count in 2s*. | 2, 4, 6, [8].” Clap on each number.
+  TODAY goal: We count in 2s: 2, 4, 6, ?.
+  TODAY steps: Start at 2. | 2 + 2 = 4. | 4 + 2 = 6. | What comes next? Each number is 2 more. 6 + 2 = ? | 6 + 2 = 8. Write 8. So the numbers are 2, 4, 6, 8.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 6How many groups of 2?4
+  GUIDE Introduce: In this problem we count groups of 2.
+  GUIDE Teaching point: See groups of 2.
+  GUIDE How to do it: Touch each plate.Count the plates: 4.
+  GUIDE ELL Students say: Students say: “Each plate / is a *group of 2*. | There are [4] / groups of 2.”
+  TODAY goal: We find: how many groups of 2?
+  TODAY steps: Touch each plate. | Count the plates. So 4 groups of 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: words | source: guide
+  CARD: 7Write 2 + 2 + 2 with ×: 3 × 2
+  GUIDE Introduce: In this problem we write 2 + 2 + 2 with ×.
+  GUIDE Teaching point: Repeated addition to ×.
+  GUIDE How to do it: Count the 2s: 3.Write 3 × 2.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 2 + 2 + 2 / is 3 groups of 2. | 2 + 2 + 2 / = [3 × 2].” Touch each 2.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the 2s: 3. | Write 3 × 2.
+  TODAY why: 
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››The 2 times-table1Write the fact.3 × 2 = 6Answer: 3 × 2 = 6
+  GUIDE Introduce: In this problem we write a fact for 3 groups of 2.
+  GUIDE Teaching point: 3 × 2 is 3 groups of 2, so we count in 2s three times.
+  GUIDE How to do it: Touch each plate: 3 groups.Count in 2s: 2, 4, 6.Write 3 × 2 = 6.
+  GUIDE ELL Students say: Students say: “3 × 2 is / 3 *groups of 2*. | 2, 4, 6. / 3 × 2 = [6].” Point to each plate as you count.
+  TODAY goal: We find: ? × 2 = ?
+  TODAY steps: Touch each plate: 3 groups. | Count in 2s: 2, 4, 6. | Write 3 × 2 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››The 2 times-table2Each column has 2. Write the fact.4 × 2 = 8Answer: 4 × 2 = 8
+  GUIDE Introduce: In this problem we read an array.
+  GUIDE Teaching point: An array shows groups of 2 in its columns; 2 rows of 4 is the same total.
+  GUIDE How to do it: Each column has 2.Count the columns: 4.Count in 2s: 2, 4, 6, 8.Write 4 × 2 = 8.
+  GUIDE ELL Students say: Students say: “Each column / is a *group of 2*. | 4 × 2 = [8]. / 2 × 4 = [8] too.” Gesture: down for column, across for row.
+  TODAY goal: We find: ? × 2 = ?
+  TODAY steps: Each column has 2. | Count the columns: 4. | Count in 2s: 2, 4, 6, 8. | Write 4 × 2 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››The 2 times-table1Count the shoes. Write the fact.7 × 2 = 14Answer: 7 × 2 = 14
+  GUIDE Introduce: In this problem we count shoes in pairs.
+  GUIDE Teaching point: A pair is a group of 2.
+  GUIDE How to do it: Count the pairs: 7.Count in 2s: 2, 4 ... 14.Write 7 × 2 = 14.
+  GUIDE ELL Students say: Students say: “A *pair* / is a group of 2. | 7 groups of 2. / 7 × 2 = [14].”
+  TODAY goal: We find: ? × 2 = ?
+  TODAY steps: Count the pairs: 7. | Count in 2s: 2, 4 ... 14. | Write 7 × 2 = 14.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoThe 2 times-table2Count in 2s. Complete the number line.02412Answer: 6, 8, 10, 14, 16
+  GUIDE Introduce: In this problem we count in 2s on a number line.
+  GUIDE Teaching point: The 2 times-table numbers are even.
+  GUIDE How to do it: Start at 0.Jump on 2 each time: 2, 4, 6.Keep jumping on 2 to fill each gap.All the numbers are even.The missing numbers are 6, 8, 10, 14 and 16.
+  GUIDE ELL Students say: Students say: “I count in 2s. / 2s numbers are *even*. | The answers are [6], [8], [10], / [14] and [16].”
+  TODAY goal: We count in 2s.
+  TODAY steps: Start at 0. | Jump on 2 each time: 2, 4, 6. | Keep jumping on 2 to fill each gap. | All the numbers are even. | The missing numbers are 6, 8, 10, 14 and 16.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 1 | picture today: pic | source: guide
+  CARD: We DoThe 2 times-table3Each column has 2. Write the fact.5 × 2 = 10Answer: 5 × 2 = 10
+  GUIDE Introduce: In this problem we read an array.
+  GUIDE Teaching point: Each column has 2, so each column is a group of 2: 4 columns is 4 × 2.
+  GUIDE How to do it: Each column has 2.Count the columns: 5.Count in 2s to 10.Write 5 × 2 = 10.
+  GUIDE ELL Students say: Students say: “Each column / is a *group of 2*. | 5 columns of 2. / 5 × 2 = [10].” Gesture: down for column.
+  TODAY goal: We find: ? × 2 = ?
+  TODAY steps: Each column has 2. | Count the columns: 5. | Count in 2s to 10. | Write 5 × 2 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 2 | picture today: groups | source: guide
+  CARD: We DoThe 2 times-table4Count in 2s. Find the missing number.9 × 2 = 18Answer: 9
+  GUIDE Introduce: In this problem we find how many 2s make 18.
+  GUIDE Teaching point: Count in 2s to 18 and count the steps: 9 groups of 2 make 18.
+  GUIDE How to do it: Count in 2s to 18.Put up a finger for each 2.Count the fingers: 9.
+  GUIDE ELL Students say: Students say: “I count in 2s to 18. / I *count the 2s*. | [9] groups of 2 / is 18.”
+  TODAY goal: We find: ? × 2 = 18
+  TODAY steps: Count in 2s to 18. | Put up a finger for each 2. | Count the fingers. So 9 × 2 = 18.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoThe 2 times-table1★ Write the fact.5 × 2 = 10Answer: 5 × 2 = 10
+  GUIDE Introduce: In this problem we write a fact for 5 groups of 2.
+  GUIDE Teaching point: Each plate is a group of 2, so count in 2s: 5 groups is 5 × 2 = 10.
+  GUIDE How to do it: 1. Count the plates.2. Count in 2s.3. Write ___ × 2 = ___.
+  GUIDE ELL Students say: Students say: “Each plate / is a *group of 2*. | 2, 4, 6, 8, 10. / 5 × 2 = [10].”
+  TODAY goal: We find: ? × 2 = ?
+  TODAY steps: Count the plates. | Count in 2s. | Write ___ × 2 = ___. So 5 × 2 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | Extra Practice 3 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeThe 2 times-table3★ Each column has 2. Write the fact.3 × 2 = 6Answer: 6
+  GUIDE Introduce: In this problem we read an array.
+  GUIDE Teaching point: 3 columns of 2 are 3 groups of 2, so 3 × 2 = 6.
+  GUIDE How to do it: 1. Touch each column.2. Count in 2s.3. Write the total.
+  GUIDE ELL Students say: Students say: “3 columns of 2 / are 3 *groups of 2*. | 3 × 2 = [6].” Gesture: down for column.
+  TODAY goal: We find: 3 × 2 = ?
+  TODAY steps: Touch each column. | Count in 2s. | Write the total. So 3 × 2 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 4 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 2 times-table4★ Work it out.8 × 2 =Answer: 16
+  GUIDE Introduce: In this problem we find 8 × 2.
+  GUIDE Teaching point: 8 × 2 is 8 groups of 2: count in 2s 8 times, 1 finger for each group, to 16.
+  GUIDE How to do it: 1. 8 groups of 2.2. Count in 2s with 8 fingers.3. Write 16.
+  GUIDE ELL Students say: Students say: “8 × 2 is / 8 *groups of 2*. | 8 × 2 = [16].”
+  TODAY goal: We find: 8 × 2 = ?
+  TODAY steps: 8 groups of 2. | Count in 2s with 8 fingers. | Write 16.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 2 ★★ | picture today: words | source: guide
+  CARD: You DoThe 2 times-table2★★ Work it out.10 × 2 =Answer: 20
+  GUIDE Introduce: In this problem we find 10 × 2.
+  GUIDE Teaching point: ★★ 10 groups of 2 is 20, because 10 twos are the same as 2 tens.
+  GUIDE How to do it: 1. 10 groups of 2.2. Count in 2s 10 times.3. Write 20.
+  GUIDE ELL Students say: Students say: “10 twos / are the same as / *2 tens*. | 10 × 2 = [20].”
+  TODAY goal: We find: 10 × 2 = ?
+  TODAY steps: 10 groups of 2. | Count in 2s 10 times. | Write 20.
+  TODAY why: 
+
+## youdo-4 | Extra Practice 5 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 2 times-table5★★ Find the missing number.4 × 2 = 8Answer: 4
+  GUIDE Introduce: In this problem we find how many 2s make 8.
+  GUIDE Teaching point: ★★ Count in 2s to 8 and count the steps: 4 groups of 2 make 8.
+  GUIDE How to do it: 1. Count in 2s to 8.2. Count the fingers.3. Write 4.
+  GUIDE ELL Students say: Students say: “I count in 2s to 8. / I *count the 2s*, / not the last number. | [4] groups of 2 / is 8.”
+  TODAY goal: We find: ? × 2 = 8
+  TODAY steps: Count in 2s to 8. | Count the fingers. | So 4 × 2 = 8.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 6 ★★ | picture today: chips | source: guide
+  CARD: Extra PracticeThe 2 times-table6★★ Circle the numbers in the 2 times-table.712151620Answer: 12, 16, 20
+  GUIDE Introduce: In this problem we find numbers in the 2 times-table.
+  GUIDE Teaching point: ★★ The 2 times-table numbers are even.
+  GUIDE How to do it: 1. Count in 2s.2. Circle the numbers you say.3. Check: they are even.
+  GUIDE ELL Students say: Students say: “2s numbers / are *even*. | The answers are / [12], [16] and [20].”
+  TODAY goal: We circle the numbers in the 2 times-table.
+  TODAY steps: Count in 2s. | Circle the numbers you say. | Check: they are even.
+  TODAY why: Why? How do we know? 2s numbers are even.
+
+## youdo-6 | You Do 3 ★★★ | picture today: pic | source: guide
+  CARD: You DoThe 2 times-table3★★★ Omar has 8 stickers. Sara has 2 times as many. Find how many stickers Sara has.Omar8Sara88Sara has 16 stickers.Answer: 16
+  GUIDE Introduce: In this problem we find 2 times as many.
+  GUIDE Teaching point: ★★★ 2 times as many is 2 equal bars.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 8 and 2.Draw a Times as many bar.Write 8 × 2 = ?Solve: 8 × 2 = 16.Check: 16 ÷ 2 = 8.Why? Point to one bar.888one2 times?
+  GUIDE ELL Students say: Students say: “*2 times as many* / is 2 equal bars. | 8 + 8 = [16]. / Sara has [16] stickers.”
+  TODAY goal: We find how many stickers Sara has.
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 8 and 2. | Draw a Times as many bar. | Write 8 × 2 = ? | Solve: 8 × 2 = 16. | Check: 16 ÷ 2 = 8. | Why? Point to one bar. So 16 stickers Sara has.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 7 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 2 times-table7★★★ Is 11 × 2 odd or even? Circle it.oddeven11 × 2 = 22Answer: even · 22
+  GUIDE Introduce: In this problem we decide odd or even.
+  GUIDE Teaching point: ★★★ Groups of 2 always make pairs, so the answer is even.
+  GUIDE How to do it: 1. 11 × 2 = 22.2. 22 makes pairs.3. Circle even.
+  GUIDE ELL Students say: Students say: “Groups of 2 make pairs. / Pairs with none left / are *even*. | 11 × 2 = [22]. / 22 is [even].”
+  TODAY goal: We decide: is 11 × 2 odd or even?
+  TODAY steps: 11 × 2 = 22. | 22 makes pairs. | Circle even.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Count in 2s. Complete.6 × 2 = 12
+  GUIDE Introduce: In this problem we find 6 × 2.
+  GUIDE Teaching point: 6 × 2 is 6 groups of 2, so count in 2s 6 times: 12.
+  GUIDE How to do it: Count in 2s 6 times.Write 12.
+  GUIDE ELL Students say: Students say: “6 × 2 is / 6 *groups of 2*. | 6 × 2 = [12].” Read aloud.
+  TODAY goal: We find: 6 × 2 = ?
+  TODAY steps: Count in 2s 6 times. | So 6 × 2 = 12.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2Find the missing number.7 × 2 = 14
+  GUIDE Introduce: In this problem we find how many 2s make 14.
+  GUIDE Teaching point: Count in 2s to 14 and count the steps: 7 groups of 2 make 14.
+  GUIDE How to do it: Count in 2s to 14.Count the 2s: 7.
+  GUIDE ELL Students say: Students say: “I count in 2s to 14. / I *count the 2s*. | [7] groups of 2 / is 14.” Read aloud.
+  TODAY goal: We find: ? × 2 = 14
+  TODAY steps: Count in 2s to 14. | Count the 2s. So 7 × 2 = 14.
+  TODAY why: Why? Point to one group.

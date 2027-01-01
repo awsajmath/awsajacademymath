@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: groups | source: paper
+  CARD: 1Multiply4 × 5 = 20
+  GUIDE Introduce: In this box we multiply: 4 groups of 5.
+  GUIDE Teaching point: 4 × 5 is 4 equal groups of 5, so we count in 5s 4 times.
+  GUIDE How to do it: Count in 5s 4 times.5, 10, 15, 20.Write 20.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 4 × 5 = [20].”
+  TODAY goal: We find: 4 × 5 = ?
+  TODAY steps: 4 groups of 5. | Count in 5s 4 times. | 4 × 5 = 20.
+  TODAY why: Why? Point to one group.
+
+## warm-1 | Warm-up 2 | picture today: seq | source: guide
+  CARD: 2CountingCount in 3s: 3, 6, 9, 12, 153612
+  GUIDE Introduce: In this box we count in 3s.
+  GUIDE Teaching point: Counting in 3s adds 3 each time.
+  GUIDE How to do it: Read 3, 6.Add 3: 9.12, then add 3: 15.
+  GUIDE ELL Students say: Students say: “*Count in 3s* / adds 3 each time. | 3, 6, [9], 12, [15].” Choral count in 3s.
+  TODAY goal: We count in 3s: 3, 6, ? , 12, ?.
+  TODAY steps: Find the rule. 3 to 6 is + 3. | Start at 3. | 3 + 3 = 6. | What comes next? Each number is 3 more. 6 + 3 = ? | 6 + 3 = 9. Write 9. | Check: 9 + 3 = 12. It fits. | What comes next? Each number is 3 more. 12 + 3 = ? | 12 + 3 = 15. Write 15. So the numbers are 3, 6, 9, 12, 15.
+  TODAY why: Why? Point to one jump of the rule.
+
+## warm-2 | Warm-up 3 | picture today: words | source: guide
+  CARD: 3Subtract14 − 6 = 8
+  GUIDE Introduce: In this box we subtract: 14 − 6.
+  GUIDE Teaching point: Taking 6 in 2 parts (4 then 2) uses 10 as a stop.
+  GUIDE How to do it: Start at 14.Take 4 to get to 10.Take 2 more: 8.
+  GUIDE ELL Students say: Students say: “I take away 6 / in *2 parts*. / 6 is 4 and 2. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].”
+  TODAY goal: We find: 14 − 6 = ?
+  TODAY steps: Start at 14. | Take 4 to get to 10. | Take 2 more. So 14 − 6 = 8.
+  TODAY why: 
+
+## warm-3 | Warm-up 4 | picture today: hops | source: guide
+  CARD: 4Add46 + 30 = 76
+  GUIDE Introduce: In this box we add tens: 46 + 30.
+  GUIDE Teaching point: Adding 3 tens changes only the tens: 4 tens + 3 tens = 7 tens.
+  GUIDE How to do it: 30 is 3 tens.Count on in tens: 56, 66, 76.Write 76.
+  GUIDE ELL Students say: Students say: “Add 3 tens. / Only the *tens* change. | 56, 66, [76]. / 46 + 30 = [76].”
+  TODAY goal: We find: 46 + 30 = ?
+  TODAY steps: 30 is 3 tens. | Count on in tens: 56, 66, 76. | So 46 + 30 = 76.
+  TODAY why: Why? Point to one jump of 10.
+
+## pre-0 | Check 5 | picture today: groups | source: guide
+  CARD: 56 × 3 = 18
+  GUIDE Introduce: In this problem we use a 3 times fact.
+  GUIDE Teaching point: 6 groups of 3 is 18. We use 3 times facts to divide by 3.
+  GUIDE How to do it: 6 groups of 3.Count in 3s 6 times.18.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 6 groups of 3. | 6 × 3 = [18].”
+  TODAY goal: We find: 6 × 3 = ?
+  TODAY steps: 6 groups of 3. | Count in 3s 6 times. | So 6 × 3 = 18.
+  TODAY why: Why? Point to one group.
+
+## pre-1 | Check 6 | picture today: chips | source: guide
+  CARD: 6Circle all the multiples of 3: 14, 6, 10, 15
+  GUIDE Introduce: In this problem we find multiples of 3.
+  GUIDE Teaching point: Multiples of 3 are in the 3 times table: 6 and 15.
+  GUIDE How to do it: Count in 3s: 3, 6, 9, 12, 15.Circle each number you say.
+  GUIDE ELL Students say: Students say: “*Multiples* of 3 / are in the 3 times table. | 3, 6, 9, 12, 15. / [6] and [15] / are multiples of 3.”
+  TODAY goal: We circle all the multiples of 3: 14, 6, 10, 15.
+  TODAY steps: Count in 3s: 3, 6, 9, 12, 15. | Circle each number you say.
+  TODAY why: Why? How do we know? Multiples of 3 are in the 3 times table.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 712 cubes in rings of 3. How many groups of 3?4
+  GUIDE Introduce: In this problem we count groups of 3.
+  GUIDE Teaching point: Each ring is a group of 3: 4 rings make 12.
+  GUIDE How to do it: Look at one ring: 3.Count the rings: 4.
+  GUIDE ELL Students say: Students say: “Each ring / is a *group of 3*. | There are [4] groups. / 12 ÷ 3 = [4].”
+  TODAY goal: We find: how many groups of 3?
+  TODAY steps: Look at one ring: 3. | Count the rings. So 4 groups of 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Divide by 316 children make 3 equal teams. How many in each team?There are 2 in each team.6 ÷ 3 = 2Answer: 2 in each team. 6 ÷ 3 = 2.
+  GUIDE Introduce: In this problem we share 6 children into 3 teams.
+  GUIDE Teaching point: Sharing: give 1 to each team in turn until none are left. Each team gets 2.
+  GUIDE How to do it: Give 1 to each team.Again.Count 1 team: 2.6 ÷ 3 = 2.
+  GUIDE ELL Students say: Students say: “*Share* 1 to each team / in turn. | [2] in each team. / 6 ÷ 3 = [2].”
+  TODAY goal: We find: how many in each team?
+  TODAY steps: Give 1 to each team. | Again. | Count 1 team: 2. | 6 ÷ 3 = 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Divide by 3221 cakes. 3 cakes go on each plate. How many plates?There are 7 groups of 3.21 ÷ 3 = 7Answer: 7 groups of 3. 21 ÷ 3 = 7 plates.
+  GUIDE Introduce: In this problem we put 21 cakes in groups of 3.
+  GUIDE Teaching point: Grouping: 21 ÷ 3 asks how many groups of 3 make 21. 7 × 3 = 21.
+  GUIDE How to do it: 3 on each plate: ring 3.Count the rings: 7.21 ÷ 3 = 7 plates.Check: 7 × 3 = 21.
+  GUIDE ELL Students say: Students say: “How many *groups of 3* / make 21? | 7 × 3 = 21. / 21 ÷ 3 = [7] plates.”
+  TODAY goal: We find: how many plates?
+  TODAY steps: 3 on each plate: ring 3. | Count the rings: 7. | 21 ÷ 3 = 7 plates. | Check: 7 × 3 = 21.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Divide by 3124 tarts. 3 tarts fill a box. How many boxes? Count the jumps of 3.03691215182124+3+3+3+3+3+3+3+324 ÷ 3 = 8Answer: 8 jumps. 24 ÷ 3 = 8 boxes.
+  GUIDE Introduce: In this problem we count jumps of 3.
+  GUIDE Teaching point: Each jump is a box of 3 tarts. 8 jumps reach 24, so 24 ÷ 3 = 8.
+  GUIDE How to do it: Start at 0.Touch each jump: 1, 2 ... 8.24 ÷ 3 = 8.
+  GUIDE ELL Students say: Students say: “Each jump is 3. / I count the *jumps*. | [8] jumps. / 24 ÷ 3 = [8] boxes.”
+  TODAY goal: We find: how many boxes?
+  TODAY steps: Start at 0. | Touch each jump: 1, 2 ... 8. | 24 ÷ 3 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoDivide by 32Circle groups of 3. How many groups of 3 can be made from 18?18 ÷ 3 = 6Answer: 6 groups of 3. 18 ÷ 3 = 6.
+  GUIDE Introduce: In this problem we circle groups of 3.
+  GUIDE Teaching point: 18 in groups of 3 makes 6 groups: each row of 6 holds 2 groups.
+  GUIDE How to do it: Circle 3.Circle 3 more.Count the circles: 6.
+  GUIDE ELL Students say: Students say: “I circle / *groups of 3*. | [6] groups of 3. / 18 ÷ 3 = [6].”
+  TODAY goal: We find: how many groups of 3 can be made from 18?
+  TODAY steps: Circle 3. | Circle 3 more. | Count the circles. So 18 ÷ 3 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 1 | picture today: pic | source: guide
+  CARD: We DoDivide by 3330 is shared into 3 equal parts. Complete the bar model.3030 ÷ 3 = 10Answer: 10 in each part. 30 ÷ 3 = 10.
+  GUIDE Introduce: In this problem we use a bar model.
+  GUIDE Teaching point: The bar is 30 shared into 3 equal parts: each part is 10, because 3 × 10 = 30.
+  GUIDE How to do it: The whole is 30.3 equal parts.Each part: 10.
+  GUIDE ELL Students say: Students say: “30 shared into / 3 *equal parts*. / 3 × 10 = 30. | Each part is [10]. / 30 ÷ 3 = [10].”
+  TODAY goal: We find: 30 ÷ 3 = ?
+  TODAY steps: The whole is 30. | 3 equal parts. | Each part. So 30 ÷ 3 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 2 | picture today: groups | source: guide
+  CARD: We DoDivide by 34Circle True or False.15 ÷ 3 = 5 True False27 ÷ 3 = 8 True False30 ÷ 3 = 10 True FalseAnswer: True. False (27 ÷ 3 = 9). True.
+  GUIDE Introduce: In this problem we check 3 equations.
+  GUIDE Teaching point: 15 ÷ 3 = 5 true; 27 ÷ 3 = 9, so 8 is false; 30 ÷ 3 = 10 true.
+  GUIDE How to do it: Read one equation.Check with a 3 times fact.Circle True or False.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / I check with 3 times facts. | [True], [false], [true]. / 27 ÷ 3 = [9], not 8.” Teach True = right, False = not right.
+  TODAY goal: We decide: is it true? 15 ÷ 3 = 5 27 ÷ 3 = 8 30 ÷ 3 = 10.
+  TODAY steps: Read one equation. | Check with a 3 times fact. | Circle True or False.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoDivide by 31★ Share 15 pencils into 3 pots. Draw them.pot 1pot 2pot 3There are 5 pencils in each pot.15 ÷ 3 = 5Answer: 5 in each pot. 15 ÷ 3 = 5.
+  GUIDE Introduce: In this problem we share into 3 pots.
+  GUIDE Teaching point: ★ Give 1 to each pot in turn: 5 each.
+  GUIDE How to do it: Draw 1 line in each pot.Repeat until you draw 15.Count 1 pot.
+  GUIDE ELL Students say: Students say: “*Share* 1 to each pot / in turn. | [5] in each pot. / 15 ÷ 3 = [5].”
+  TODAY goal: We share 15 pencils into 3 pots.
+  TODAY steps: Draw 1 line in each pot. | Repeat until you draw 15. | Count 1 pot.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | Extra Practice 3 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeDivide by 33★ How many groups of 3?12 ÷ 3 = 4Answer: 4 groups. 12 ÷ 3 = 4.
+  GUIDE Introduce: In this problem we count groups of 3.
+  GUIDE Teaching point: ★ 4 rings of 3 make 12.
+  GUIDE How to do it: Count the rings.Write 12 ÷ 3.
+  GUIDE ELL Students say: Students say: “Each ring / is a *group of 3*. | There are [4] groups. / 12 ÷ 3 = [4].”
+  TODAY goal: We find: how many groups of 3?
+  TODAY steps: Count the rings. | Write 12 ÷ 3. So 12 ÷ 3 = 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 4 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 34★ 9 ÷ 3 =Answer: 3
+  GUIDE Introduce: In this problem we divide 9 by 3.
+  GUIDE Teaching point: ★ 3 × 3 = 9, so 9 ÷ 3 = 3.
+  GUIDE How to do it: Count in 3s to 9.Count the 3s: 3.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 3 × 3 = 9. | 9 ÷ 3 = [3].”
+  TODAY goal: We find: 9 ÷ 3 = ?
+  TODAY steps: Count in 3s to 9. | Count the 3s: 3.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 2 ★★ | picture today: groups | source: guide
+  CARD: You DoDivide by 32★★ 27 cakes. A box holds 3 cakes. Draw jumps of 3. How many boxes?036912151821242727 ÷ 3 = 9 boxesAnswer: 9 boxes. 27 ÷ 3 = 9.
+  GUIDE Introduce: In this problem we draw jumps of 3.
+  GUIDE Teaching point: ★★ 9 jumps of 3 reach 27: 9 boxes.
+  GUIDE How to do it: Start at 0.Jump on 3 each time.Stop at 27.Count the jumps. There are 9.So 27 ÷ 3 = 9 boxes.
+  GUIDE ELL Students say: Students say: “Each jump is 3. / I count the *jumps*. | [9] jumps to 27. / 27 ÷ 3 = [9] boxes.”
+  TODAY goal: We find: how many boxes?
+  TODAY steps: Start at 0. | Jump on 3 each time. | Stop at 27. | Count the jumps. There are 9. | So 27 ÷ 3 = 9 boxes.
+  TODAY why: Why? Point to one group.
+
+## youdo-4 | Extra Practice 5 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 35★★ How many groups of 3 can be made from 24?24 ÷ 3 = 8There are 8 groups.Answer: 8 groups. 24 ÷ 3 = 8.
+  GUIDE Introduce: In this problem we find groups of 3 with no picture.
+  GUIDE Teaching point: ★★ 8 × 3 = 24, so 8 groups of 3 can be made.
+  GUIDE How to do it: Count in 3s to 24.Count the 3s: 8.Or use 8 × 3 = 24.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 8 × 3 = 24. | [8] groups of 3. / 24 ÷ 3 = [8].”
+  TODAY goal: We find: how many groups of 3 can be made from 24?
+  TODAY steps: Count in 3s to 24. | Count the 3s: 8. | Or use 8 × 3 = 24.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 6 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 36★★ What is 18 ÷ 3? Circle.a) 5b) 6c) 15d) 21Answer: b) 6
+  GUIDE Introduce: In this problem we choose the answer.
+  GUIDE Teaching point: ★★ 6 × 3 = 18, so 18 ÷ 3 = 6: b.
+  GUIDE How to do it: Find 18 ÷ 3.Find it in the list.Circle 1 answer.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 6 × 3 = 18. | 18 ÷ 3 = [6]. / I circle [b].” Read each option aloud.
+  TODAY goal: We find: what is 18 ÷ 3? Then we circle it.
+  TODAY steps: Find 18 ÷ 3. | Find it in the list. | Circle 1 answer. So 18 ÷ 3 is b) 6. Circle b) 6.
+  TODAY why: Why? Point to one group.
+
+## youdo-6 | You Do 3 ★★★ | picture today: groups | source: guide
+  CARD: You DoDivide by 33★★★ Tiny says 15 ÷ 3 = 12. Is Tiny right? Explain why.Yes NoAnswer: No. Tiny took away 3. 15 in groups of 3 is 5 groups, so 15 ÷ 3 = 5.
+  GUIDE Introduce: In this problem we explain why.
+  GUIDE Teaching point: ★★★ 15 ÷ 3 is 5 groups of 3. Tiny took away 3 (15 − 3 = 12).
+  GUIDE How to do it: Find 15 ÷ 3: 5.Circle No.Write: “Tiny took away 3. 15 ÷ 3 = 5.”
+  GUIDE ELL Students say: Students say: “15 ÷ 3 is / *groups of 3*, / not take away 3. | Tiny is [not right]. / 15 ÷ 3 = [5].”
+  TODAY goal: We decide: is Tiny right?
+  TODAY steps: Find 15 ÷ 3: 5. | Circle No. | Write: “Tiny took away 3. 15 ÷ 3 = 5.”
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 7 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeDivide by 37★★★ A class has 15 boys and 12 girls. They make teams of 3. How many teams?Answer: 15 + 12 = 27. 27 ÷ 3 = 9 teams.
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: ★★★ First find all the children: 27. Then make teams of 3: 9.
+  GUIDE How to do it: Step 1: 15 + 12 = 27.Step 2: 27 ÷ 3 = 9.Write 9 teams.
+  GUIDE ELL Students say: Students say: “First find / *all the children*. / Then make teams of 3. | 15 + 12 = [27]. / 27 ÷ 3 = [9]. / There are [9] teams.”
+  TODAY goal: We find: how many teams?
+  TODAY steps: Step 1: 15 + 12 = 27. | Step 2: 27 ÷ 3 = 9. | Write 9 teams.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Esther shares 21 balloons into 3 bags. How many in each bag?21 ÷ 3 = 7
+  GUIDE Introduce: In this problem we share 21 balloons.
+  GUIDE Teaching point: 7: 7 × 3 = 21.
+  GUIDE How to do it: Share into 3 or use a 3 times fact.
+  GUIDE ELL Students say: Students say: “*Share* into 3 bags. / 7 × 3 = 21. | [7] in each bag. / 21 ÷ 3 = [7].” Read the question aloud.
+  TODAY goal: We find: how many in each bag?
+  TODAY steps: Share into 3 or use a 3 times fact. So 21 ÷ 3 = 7.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2How many groups of 3 can be made from 30?30 ÷ 3 = 10
+  GUIDE Introduce: In this problem we find groups of 3.
+  GUIDE Teaching point: 10: 10 × 3 = 30.
+  GUIDE How to do it: Count in 3s to 30.
+  GUIDE ELL Students say: Students say: “How many *groups of 3* / make 30? / 10 × 3 = 30. | 30 ÷ 3 = [10].” Read the question aloud.
+  TODAY goal: We find: how many groups of 3 can be made from 30?
+  TODAY steps: Count in 3s to 30. So 30 ÷ 3 = 10.
+  TODAY why: Why? Point to one group.

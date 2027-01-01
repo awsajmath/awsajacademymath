@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: hops | source: engine
+  CARD: 1Addition6 + 3 = 9
+  GUIDE Introduce: In this box we add 6 and 3.
+  GUIDE Teaching point: Count on from the bigger number.
+  GUIDE How to do it: Start at 6.Count on 3: 7, 8, 9.Write 9.
+  GUIDE ELL Students say: Students say: “I *count on* / from the greater number. | 7, 8, 9. / 6 + 3 = [9].”
+  TODAY goal: We find: 6 + 3 = ?
+  TODAY steps: Find 6 on the number line. | Count on 3: 7, 8, 9. So 6 + 3 = 9.
+  TODAY why: Why? Point to where we landed.
+
+## warm-1 | Warm-up 2 | picture today: words | source: guide
+  CARD: 2FractionsWrite the fraction that is shaded.1 half
+  GUIDE Introduce: In this box we name the fraction that is shaded.
+  GUIDE Teaching point: 2 equal parts: each part is one half.
+  GUIDE How to do it: Count the equal parts: 2.1 part is shaded.Write 1 over 2: one half.
+  GUIDE ELL Students say: Students say: “2 *equal parts*. / Each part is 1 half. | [1 half] is shaded.”
+  TODAY goal: We write the fraction that is shaded.
+  TODAY steps: Count the equal parts: 2. | 1 part is shaded. | Write 1 over 2: one half.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: b10 | source: guide
+  CARD: 3Place value4 tens and 3 ones = 43
+  GUIDE Introduce: In this box we make a number from tens and ones.
+  GUIDE Teaching point: Tens digit first, then ones.
+  GUIDE How to do it: 4 tens is 40.3 ones is 3.Write 43.
+  GUIDE ELL Students say: Students say: “4 tens is 40. / 3 ones is 3. / The *tens* come first. | 4 tens and 3 ones / is [43].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the tens. 10. | 20. | 30. | 40. 4 tens. | Count on the ones. 41. | 42. | 43. 3 ones. | The number is 43. Write 43.
+  TODAY why: Why? Point to the tens.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Number lineWrite the number the arrow is on.010203040506070809010070
+  GUIDE Introduce: In this box we read a number line in 10s.
+  GUIDE Teaching point: Each interval is 10.
+  GUIDE How to do it: Count the marks in 10s.Stop at the arrow.Write 70.
+  GUIDE ELL Students say: Students say: “I count / in *10s*. | 10, 20, 30, / 40, 50, 60, [70]. / The arrow is on [70].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the marks in 10s. | Stop at the arrow. | Write 70.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: pic | source: guide
+  CARD: 53 counters. Find how many more make 5.2
+  GUIDE Introduce: In this problem we find a bond to 5.
+  GUIDE Teaching point: 3 and 2 make 5.
+  GUIDE How to do it: Show 3 fingers.How many more to 5? 2.Write 2.
+  GUIDE ELL Students say: Students say: “3 and 2 *make 5*. | 3 + [2] = 5.”
+  TODAY goal: We find how many more make 5.
+  TODAY steps: Show 3 fingers. | How many more to 5? 2. | So 2 more make 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 64 red and 2 yellow. Count the counters.6
+  GUIDE Introduce: In this problem we add 2 parts on a ten frame.
+  GUIDE Teaching point: 4 red and 2 yellow make 6 altogether.
+  GUIDE How to do it: Count red: 4.Count on yellow: 5, 6.Write 6.
+  GUIDE ELL Students say: Students say: “4 and 2 / make 6 *altogether*. | 4, then 5, 6. / 4 + 2 = [6].”
+  TODAY goal: We count the counters.
+  TODAY steps: Count red: 4. | Count on yellow: 5, 6. | So there are 6 counters.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: words | source: guide
+  CARD: 71 full ten frame and 2. Write the number.12
+  GUIDE Introduce: In this problem we read a full ten frame and 2.
+  GUIDE Teaching point: A full frame is 10. 10 and 2 is 12.
+  GUIDE How to do it: A full frame is 10.Count on 2: 11, 12.10 and 2 is 12.
+  GUIDE ELL Students say: Students say: “A full ten frame / is *10*. | 10, then 11, 12. / 10 and 2 is [12].”
+  TODAY goal: We find the missing number.
+  TODAY steps: A full frame is 10. | Count on 2: 11, 12. | 10 and 2 is 12.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Bonds to 101Count the red. Count the yellow. Write the bond.7 + 3 = 10Answer: 7 + 3 = 10
+  GUIDE Introduce: In this problem a ten frame has red and yellow counters.
+  GUIDE Teaching point: 7 red and 3 yellow fill the frame: 7 and 3 make 10.
+  GUIDE How to do it: Count red: 7.Count yellow: 3.The frame is full: 10.Write 7 + 3 = 10.
+  GUIDE ELL Students say: Students say: “7 red and 3 yellow / fill the frame. / 7 and 3 *make 10*. | 7 + 3 = [10].”
+  TODAY goal: We count the red.
+  TODAY steps: Count red: 7. | Count yellow: 3. | The frame is full: 10. | Write 7 + 3 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Bonds to 102Find the bonds to 10. Start at 10 + 0.10 + 0 = 109 + = 108 + = 107 + = 10Answer: 1, 2, 3 (then 6 + 4, 5 + 5 ...)
+  GUIDE Introduce: In this problem we find the bonds to 10 in order.
+  GUIDE Teaching point: One part goes down 1, the other goes up 1, so the total stays 10.
+  GUIDE How to do it: Start: 10 + 0.Exchange 1 red for 1 yellow: 9 + 1.Again: 8 + 2, 7 + 3.Say the pattern.Students say“One part goes down 1. The other goes up 1. The whole stays 10. 9 + 1 = 10. 8 + 2 = 10. 7 + 3 = 10.”
+  GUIDE ELL Students say: Students say: “One part goes down 1. / The other goes up 1. / The *whole stays* 10. | 9 + [1] = 10. / 8 + [2] = 10. / 7 + [3] = 10.”
+  TODAY goal: We find: 10 + 0 = 10 9 + ? = 10 8 + ? = 10 7 + ? = 10
+  TODAY steps: Start: 10 + 0. | Exchange 1 red for 1 yellow: 9 + 1. | Again: 8 + 2, 7 + 3. | Say the pattern. So 10 + 0 = 10, 9 + 1 = 10, 8 + 2 = 10, 7 + 3 = 10.
+  TODAY why: 
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Bonds to 101Complete the number bonds.8 + 2 = 101 + 9 = 1010 = 5 + 5Answer: 2, 1, 5
+  GUIDE Introduce: In this problem we complete 3 bonds.
+  GUIDE Teaching point: Each bond is a full ten frame. The = can be at the start or the end.
+  GUIDE How to do it: 8: 2 empty squares, write 2.9: 1 more, write 1.10 = 5 + 5: write 5.
+  GUIDE ELL Students say: Students say: “2 parts / *make 10*. | 8 + [2] = 10. / [1] + 9 = 10. / 10 = 5 + [5].” Partner A says the bond, partner B writes.
+  TODAY goal: We find: 8 + ? = 10 ? + 9 = 10 10 = 5 + ?
+  TODAY steps: 8: 2 empty squares, write 2. | 9: 1 more, write 1. | 10 = 5 + 5: write 5. So 8 + 2 = 10, 1 + 9 = 10, 10 = 5 + 5.
+  TODAY why: 
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We DoBonds to 102Tiny writes 1 + 0 = 10. Find the missing number.1 + 9 = 10Answer: 9. 1 + 0 is 1, not 10.
+  GUIDE Introduce: In this problem Tiny writes 1 + 0 = 10.
+  GUIDE Teaching point: 1 + 0 is 1. Tiny read the digits 1 and 0 as 10. 1 and 9 make 10.
+  GUIDE How to do it: 1 counter on the frame.Count the empty squares: 9.Write 9.
+  GUIDE ELL Students say: Students say: “1 + 0 is 1, / not 10. / 1 and 9 *make 10*. | 1 + [9] = 10.”
+  TODAY goal: We find: 1 + ? = 10
+  TODAY steps: 1 counter on the frame. | Count the empty squares: 9. | So 1 + 9 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: words | source: guide
+  CARD: We DoBonds to 103Kim needs 8 more counters to make 10. Find how many counters Kim has.2 + 8 = 10Answer: 2
+  GUIDE Introduce: In this problem Kim needs 8 more to make 10.
+  GUIDE Teaching point: 8 is one part, 10 is the whole. The other part is 2.
+  GUIDE How to do it: Draw 8 counters.Count the empty squares: 2.Write 2.
+  GUIDE ELL Students say: Students say: “10 is the *whole*. / 8 is one part. | [2] and 8 make 10. / Kim has [2].”
+  TODAY goal: We find: ? + 8 = 10
+  TODAY steps: Draw 8 counters. | Count the empty squares: 2. | So 2 + 8 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 6 | picture today: words | source: guide
+  CARD: We DoBonds to 104Add or subtract. Write the answer under the line.64+103−Answer: 10, 7
+  GUIDE Introduce: In this problem the sums are in columns.
+  GUIDE Teaching point: A column sum is the same bond, written up and down.
+  GUIDE How to do it: Read the top number, then the bottom.6 + 4 = 10: write 10 under the line.10 − 3: 3 and 7 make 10, so 7.
+  GUIDE ELL Students say: Students say: “The same bond, / *up and down*. | 6 + 4 = [10]. / 3 and 7 make 10. / 10 − 3 = [7].”
+  TODAY goal: We add or subtract.
+  TODAY steps: Read the top number, then the bottom. | 6 + 4 = 10: write 10 under the line. | 10 − 3: 3 and 7 make 10, so 7.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: engine
+  CARD: 1★Complete the number bond.
+  GUIDE Introduce: In this problem 6 red, 4 yellow.
+  GUIDE Teaching point: 6 and 4 make 10.
+  GUIDE How to do it: Count red: 6.Count yellow: 4.Write 4.
+  GUIDE ELL Students say: Students say: “6 and 4 *make 10*. | 6 + [4] = 10.”
+  TODAY goal: We find: 6 + ? = 10
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: 
+
+## youdo-1 | Extra Practice 1 ★ | picture today: words | source: engine
+  CARD: Extra PracticeBonds to 101★ Find how many more make 10.9 + 1 = 10Answer: 1
+  GUIDE Introduce: In this problem 9 squares are full.
+  GUIDE Teaching point: 1 empty square: 9 and 1 make 10.
+  GUIDE How to do it: Count the empty squares: 1.Write 1.
+  GUIDE ELL Students say: Students say: “9 and 1 *make 10*. | 9 + [1] = 10.”
+  TODAY goal: We find: 9 + ? = 10
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: words | source: guide
+  CARD: Extra PracticeBonds to 102★ Complete the number bonds.5 + 5 = 103 + 7 = 10Answer: 5, 7
+  GUIDE Introduce: In this problem we recall 2 bonds.
+  GUIDE Teaching point: 5 and 5 make 10. 3 and 7 make 10.
+  GUIDE How to do it: Think of the ten frame.5: write 5.3: write 7.
+  GUIDE ELL Students say: Students say: “5 and 5 *make 10*. / 3 and 7 *make 10*. | 5 + [5] = 10. / 3 + [7] = 10.”
+  TODAY goal: We find: 5 + ? = 10 3 + ? = 10
+  TODAY steps: Think of the ten frame. | 5: write 5. | 3: write 7. So 5 + 5 = 10, 3 + 7 = 10.
+  TODAY why: 
+
+## youdo-3 | You Do 2 ★★ | picture today: hops | source: guide
+  CARD: 2★★Draw counters to make 10. Complete.
+  GUIDE Introduce: In this problem we draw counters to make 10.
+  GUIDE Teaching point: 2 and 8 make 10.
+  GUIDE How to do it: Draw 8 counters in the empty squares.Count them: 8.Write 8.
+  GUIDE ELL Students say: Students say: “2 and 8 *make 10*. | 2 + [8] = 10.”
+  TODAY goal: We find: 2 + ? = 10
+  TODAY steps: Find 2 on the number line. | Count on 8: 3, 4, 5, 6, 7, 8, 9, 10. | That is 8 jumps. So 2 + 8 = 10.
+  TODAY why: Why? Point to the jump we found.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeBonds to 103★★ Circle True or False.4 + 6 = 10 True False3 + 6 = 10 True False10 = 2 + 8 True FalseAnswer: True, False, True
+  GUIDE Introduce: In this problem we check equations.
+  GUIDE Teaching point: An equation is True when both sides are the same. 3 + 6 is 9, not 10.
+  GUIDE How to do it: 4 + 6 = 10: True.3 + 6 = 9: False.10 = 2 + 8: True.
+  GUIDE ELL Students say: Students say: “*Equal* means / the same amount. / 3 + 6 is 9, not 10. | 4 + 6 = 10 is [True]. / 3 + 6 = 10 is [False]. / 10 = 2 + 8 is [True].”
+  TODAY goal: We decide: is it true? 4 + 6 = 10 3 + 6 = 10 10 = 2 + 8.
+  TODAY steps: 4 + 6 = 10: True. | 3 + 6 = 9: False. | 10 = 2 + 8: True.
+  TODAY why: 
+
+## youdo-5 | Extra Practice 7 ★★ | picture today: pic | source: guide
+  CARD: Extra PracticeBonds to 107★★ Circle all the bonds to 10.3 + 75 + 48 + 26 + 31 + 9Answer: 3 + 7, 8 + 2 and 1 + 9
+  GUIDE Introduce: In this problem we find all the bonds to 10.
+  GUIDE Teaching point: 3 + 7, 8 + 2 and 1 + 9 make 10; 5 + 4 and 6 + 3 make 9.
+  GUIDE How to do it: Add each card.Is it 10?Circle 3 + 7, 8 + 2, 1 + 9.
+  GUIDE ELL Students say: Students say: “I add each card. / Is it *10*? | [3 + 7], [8 + 2] / and [1 + 9] / make 10.”
+  TODAY goal: We circle all the bonds to 10.
+  TODAY steps: Add each card. | Is it 10? | Circle 3 + 7, 8 + 2, 1 + 9.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-6 | You Do 3 ★★★ | picture today: words | source: guide
+  CARD: 3★★★Add or subtract. Write the answer under the line.
+  GUIDE Introduce: In this problem the sums are in columns.
+  GUIDE Teaching point: Column form is the same fact written up and down.
+  GUIDE How to do it: 6 + 2 = 8.7 − 4 = 3.14 − 8 = 6: 8 + 6 = 14.Write each answer under the line.
+  GUIDE ELL Students say: Students say: “The same fact, / *up and down*. | 6 + 2 = [8]. / 7 − 4 = [3]. / 14 − 8 = [6].” Read each one aloud.
+  TODAY goal: We add or subtract.
+  TODAY steps: 6 + 2 = 8. | 7 − 4 = 3. | 14 − 8 = 6: 8 + 6 = 14. | Write each answer under the line.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 4 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeBonds to 104★★★ Ali has 10 dates. Ali eats some. 3 are left. Find how many Ali ate.7 + 3 = 10Answer: 7. 7 and 3 make 10.
+  GUIDE Introduce: In this problem Ali eats some dates.
+  GUIDE Teaching point: 10 is the whole; 3 are left; the part Ali ate is 7.
+  GUIDE How to do it: 10 dates in all.3 are left: 3 counters on the frame.Count the empty squares: 7.Write 7.
+  GUIDE ELL Students say: Students say: “10 is the *whole*. / 3 are left. | 3 and [7] make 10. / Ali ate [7].”
+  TODAY goal: We find: ? + 3 = 10
+  TODAY steps: 10 dates in all. | 3 are left: 3 counters on the frame. | Count the empty squares: 7. | So 7 + 3 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: words | source: guide
+  CARD: 1Complete the number bonds.3 + 7 = 1010 = 6 + 4
+  GUIDE Introduce: In this problem we complete 2 bonds.
+  GUIDE Teaching point: 3 and 7 make 10. 6 and 4 make 10.
+  GUIDE How to do it: Write 7.Write 6.
+  GUIDE ELL Students say: Students say: “3 and 7 *make 10*. / 6 and 4 *make 10*. | 3 + [7] = 10. / 10 = [6] + 4.” Read the question aloud.
+  TODAY goal: We find: 3 + ? = 10 10 = ? + 4
+  TODAY steps: Write 7. | So 3 + 7 = 10, 10 = 6 + 4.
+  TODAY why: 
+
+## exit-1 | Extra Practice 5 | picture today: pic | source: guide
+  CARD: Extra PracticeBonds to 105Add or subtract. Write the answer under the line.28+106−Answer: 10, 4
+  GUIDE Introduce: In this problem the sums are in columns.
+  GUIDE Teaching point: 2 + 8 = 10. 10 − 6 = 4.
+  GUIDE How to do it: Add: 10.Subtract: 4.
+  GUIDE ELL Students say: Students say: “2 and 8 *make 10*. / 6 and 4 *make 10*. | 2 + 8 = [10]. / 10 − 6 = [4].” Read the question aloud.
+  TODAY goal: We add or subtract.
+  TODAY steps: Add: 10. | Subtract: 4.
+  TODAY why: Why? Point to the part of the picture that shows it.

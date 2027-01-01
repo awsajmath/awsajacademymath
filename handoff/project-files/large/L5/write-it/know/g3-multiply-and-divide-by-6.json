@@ -1,0 +1,189 @@
+{
+  "warm-0": {
+    "say": [
+      "4 groups of 3.",
+      "3, 6, 9, 12.",
+      "4 × 3 = 12."
+    ],
+    "answer": "4 × 3 = 12."
+  },
+  "warm-1": {
+    "say": [
+      "300 is 3 hundreds.",
+      "40 is 4 tens.",
+      "300 + 40 + 5 = 345."
+    ],
+    "answer": "300 + 40 + 5 = 345."
+  },
+  "warm-2": {
+    "say": [
+      "Ones: 6 + 7 = 13.",
+      "Exchange 10 ones for 1 ten.",
+      "Tens make 7.",
+      "46 + 27 = 73."
+    ],
+    "answer": "46 + 27 = 73."
+  },
+  "warm-3": {
+    "say": [
+      "Count in 10s, 5 times.",
+      "5 × 10 = 50.",
+      "50 is greater than 45."
+    ],
+    "answer": "5 × 10 > 45."
+  },
+  "pre-0": {
+    "say": [
+      "Count in 3s, 5 times.",
+      "3, 6, 9, 12, 15.",
+      "5 × 3 = 15."
+    ],
+    "answer": "5 × 3 = 15."
+  },
+  "pre-1": {
+    "say": [
+      "Count in 3s, 8 times.",
+      "That is 8 jumps.",
+      "8 × 3 = 24."
+    ],
+    "answer": "8 × 3 = 24."
+  },
+  "pre-2": {
+    "say": [
+      "12 counters.",
+      "Circle groups of 3.",
+      "That makes 4 groups."
+    ],
+    "answer": "12 in groups of 3 is 4 groups."
+  },
+  "ido-0": {
+    "say": [
+      "4 boxes, 6 in each.",
+      "Count in 6s: 6, 12, 18, 24.",
+      "4 × 6 = 24."
+    ],
+    "answer": "There are 4 boxes with 6 eggs in each, so 4 × 6 = 24."
+  },
+  "ido-1": {
+    "say": [
+      "9 × 3 = 27.",
+      "6 is double 3.",
+      "27 + 27 = 54.",
+      "9 × 6 = 54."
+    ],
+    "answer": "9 × 3 = 27 and 9 × 6 = 54."
+  },
+  "wedo-0": {
+    "say": [
+      "24 in 6 equal groups.",
+      "Deal 1 to each group.",
+      "Each group has 4.",
+      "24 ÷ 6 = 4."
+    ],
+    "answer": "There are 4 in each group, so 24 ÷ 6 = 4."
+  },
+  "wedo-1": {
+    "say": [
+      "6 rows of 7 is 42.",
+      "7 × 6 = 42.",
+      "42 ÷ 6 = 7.",
+      "42 ÷ 7 = 6."
+    ],
+    "answer": "6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6."
+  },
+  "wedo-2": {
+    "say": [
+      "3 × 6 and 6 × 3.",
+      "Both are 18. True.",
+      "42 ÷ 6 is 7.",
+      "6 ÷ 42 is not. False."
+    ],
+    "answer": "3 × 6 = 6 × 3 is true, and 42 ÷ 6 = 6 ÷ 42 is false."
+  },
+  "youdo-0": {
+    "say": [
+      "5 dice, 6 dots each.",
+      "6, 12, 18, 24, 30.",
+      "5 × 6 = 30."
+    ],
+    "answer": "5 × 6 = 30."
+  },
+  "youdo-1": {
+    "say": [
+      "30 apples, 6 in each bag.",
+      "Count up in 6s to 30.",
+      "That is 5 bags."
+    ],
+    "answer": "There are 5 bags, so 30 ÷ 6 = 5."
+  },
+  "youdo-2": {
+    "say": [
+      "6 is double 3.",
+      "7 × 3 = 21.",
+      "21 + 21 = 42.",
+      "7 × 6 = 42."
+    ],
+    "answer": "7 × 6 = 42."
+  },
+  "youdo-3": {
+    "say": [
+      "4 rows of 6 is 24.",
+      "6 × 4 = 24.",
+      "24 ÷ 4 = 6.",
+      "24 ÷ 6 = 4."
+    ],
+    "answer": "4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4."
+  },
+  "youdo-4": {
+    "say": [
+      "8 × 3 = 24.",
+      "6 is double 3.",
+      "24 + 24 = 48.",
+      "We circle c."
+    ],
+    "answer": "8 × 6 = 48, so we circle c) 48."
+  },
+  "youdo-5": {
+    "say": [
+      "66 children, 6 in each row.",
+      "10 rows of 6 is 60.",
+      "1 more row makes 66.",
+      "That is 11 rows."
+    ],
+    "answer": "There are 11 rows."
+  },
+  "youdo-6": {
+    "say": [
+      "Blue is 7 times 6 cm.",
+      "7 × 6 = 42.",
+      "42 + 6 = 48."
+    ],
+    "answer": "Blue is 42 cm, and the 2 ribbons are 48 cm together."
+  },
+  "youdo-7": {
+    "say": [
+      "6 groups of 4 is 24.",
+      "6 groups of 5 is 30.",
+      "25 is not in the 6s.",
+      "1 is left over."
+    ],
+    "answer": "6 × 4 = 24 and 6 × 5 = 30, so Tiny is wrong: 1 is left over."
+  },
+  "exit-0": {
+    "say": [
+      "6 × 3 = 18.",
+      "6 is double 3.",
+      "18 + 18 = 36.",
+      "6 × 6 = 36."
+    ],
+    "answer": "6 × 3 = 18 and 6 × 6 = 36."
+  },
+  "exit-1": {
+    "say": [
+      "Count up in 6s to 60.",
+      "That is 10 jumps.",
+      "60 ÷ 6 = 10."
+    ],
+    "answer": "60 ÷ 6 = 10."
+  }
+}

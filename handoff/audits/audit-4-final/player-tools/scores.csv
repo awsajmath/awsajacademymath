@@ -1,0 +1,28 @@
+part,area,score,reason
+5 Steps,Ease of use,4,Opens with one press. A long walk of small steps on easy problems.
+5 Steps,Visual,4,"Clear pictures, one idea at a time. Some extra tiny pictures repeat the problem."
+5 Steps,Teaching,4,"Each step asks one thing, and the reason comes at the end."
+5 Steps,Coherence,4,"The whole problem stays at the top, and the steps match the slide, but shape questions in homework get steps about tens and ones."
+5 Steps,Step by step,5,"4,054 Steps played to the end with no stuck step."
+5 Steps,ELL and SPED,4,"Short sentences, pictures and a class echo. The words are English only."
+5 Steps,Accuracy,4,"No false sum found in 4,054 Steps by script, and 6 read whole by eye. Edges taught as tens and ones on 3 homework questions (found when I opened the old faults again, so this score went from 5 to 4)."
+5 Steps,Talk,4,"Every one looked at ends with a class echo and a why, but few steps ask students to talk to each other."
+5 Steps,Accessibility,3,Good contrast and large sums. Small words shrink at 1366.
+6 Show me,Ease of use,4,"One button in the Guide, then Next step or Play steps."
+6 Show me,Visual,4,Large and clean at the board size. Tighter at 1366.
+6 Show me,Teaching,4,"The picture moves with the words, and the reason is shown."
+6 Show me,Coherence,4,Matches the slide in all 6 looked at by hand.
+6 Show me,Step by step,5,"Each press does one thing. Back, Again and All steps work."
+6 Show me,ELL and SPED,4,"Pictures carry the meaning, and there are sentence frames."
+6 Show me,Accuracy,5,Right in all 6 looked at by hand. The false tool sums are counted under Tools.
+6 Show me,Talk,4,A class echo ends each one.
+6 Show me,Accessibility,3,"About 12 px words in the side panel at 1366, and a hover tip that covers the class echo."
+7 Tools,Ease of use,4,"Best tools sit in the Guide, 1 to 6. Ruler and Angle maker cover the slide."
+7 Tools,Visual,4,About 85 kinds look clear. The near-black bars and one overlap are the exceptions.
+7 Tools,Teaching,4,Show me and Try it fit the lesson on nearly every kind.
+7 Tools,Coherence,3,Column method often works another sum than the slide on fractions. Three Try it pictures belong to other numbers.
+7 Tools,Step by step,5,"All kinds opened play to the end, one step a press."
+7 Tools,ELL and SPED,4,"Moveable pictures, few words, Try it with number keys."
+7 Tools,Accuracy,3,"False sums on fraction exit tickets, and one ruler. They are far fewer than 1 in 10 problems, but a class would see them."
+7 Tools,Talk,4,Class echo and why at the end of each.
+7 Tools,Accessibility,3,"Small words and 35 px buttons at 1366, and dark numbers on black bars."

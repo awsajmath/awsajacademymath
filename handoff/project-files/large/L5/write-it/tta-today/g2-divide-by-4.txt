@@ -1,0 +1,239 @@
+## warm-0 | Warm-up 1 | picture today: groups | source: guide
+  CARD: 1Multiply6 × 5 = 30
+  GUIDE Introduce: In this box we multiply 6 by 5.
+  GUIDE Teaching point: 6 × 5 is 6 groups of 5, so 6 jumps of 5.
+  GUIDE How to do it: Count in 5s 6 times.5, 10, 15, 20, 25, 30.Write 30.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, / 25, [30]. / 6 × 5 = [30].”
+  TODAY goal: We find: 6 × 5 = ?
+  TODAY steps: Count in 5s 6 times. | 5, 10, 15, 20, 25, 30. | So 6 × 5 = 30.
+  TODAY why: Why? Point to one group.
+
+## warm-1 | Warm-up 2 | picture today: pic | source: guide
+  CARD: 2Divide10 shared into 2 groups. How many in each?5
+  GUIDE Introduce: In this box we share 10 into 2 groups.
+  GUIDE Teaching point: Sharing equally gives the same number in each group: 5 and 5 make 10.
+  GUIDE How to do it: Deal 1 to each group, round and round.Count 1 group: 5.Write 5.
+  GUIDE ELL Students say: Students say: “*Share* means / the same in each group. | 5 and 5 make 10. / [5] in each group.”
+  TODAY goal: We find: how many in each?
+  TODAY steps: Deal 1 to each group, round and round. | Count 1 group: 5. | So 5 in each.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: bar | source: guide
+  CARD: 3HalvesHalf of 16 = 8
+  GUIDE Introduce: In this box we find half of 16.
+  GUIDE Teaching point: Half is 1 of 2 equal parts: 8 and 8 make 16.
+  GUIDE How to do it: Share 16 into 2 equal groups.8 in each.Write 8.
+  GUIDE ELL Students say: Students say: “*Half* means / 2 equal parts. | 8 + 8 = 16. / Half of 16 is [8].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Share 16 into 2 equal groups. | 8 in each. | So Half of 16 = 8.
+  TODAY why: Why? Point to the whole bar.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Subtract72 − 28 = 44
+  GUIDE Introduce: In this box we subtract 28 from 72.
+  GUIDE Teaching point: Take 28 in parts: tens first, then ones to 50, then the rest.
+  GUIDE How to do it: Take away 20: 52.Take away 2: 50.Take away 6: 44.
+  GUIDE ELL Students say: Students say: “I take away 28 / in *parts*. | 72 − 20 = [52]. / 52 − 2 = [50]. / 50 − 6 = [44].”
+  TODAY goal: We find: 72 − 28 = ?
+  TODAY steps: Take away 20: 52. | Take away 2: 50. | Take away 6. So 72 − 28 = 44.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: groups | source: guide
+  CARD: 55 × 4 = 20
+  GUIDE Introduce: In this problem we multiply by 4.
+  GUIDE Teaching point: 5 groups of 4: 20.
+  GUIDE How to do it: Count in 4s 5 times.Write 20.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 5 groups of 4. | 5 × 4 = [20].”
+  TODAY goal: We find: 5 × 4 = ?
+  TODAY steps: Count in 4s 5 times. | So 5 × 4 = 20.
+  TODAY why: Why? Point to one group.
+
+## pre-1 | Check 6 | picture today: seq | source: guide
+  CARD: 6Count in 4s: 4, 8, 12, 164812
+  GUIDE Introduce: In this problem we count in 4s.
+  GUIDE Teaching point: 4 more each time: 16.
+  GUIDE How to do it: Say 4, 8, 12.4 more: 16.
+  GUIDE ELL Students say: Students say: “*Count in 4s* / adds 4 each time. | 4, 8, 12, [16].” Chorus with a clap.
+  TODAY goal: We count in 4s: 4, 8, 12, ?.
+  TODAY steps: Start at 4. | 4 + 4 = 8. | 8 + 4 = 12. | What comes next? Each number is 4 more. 12 + 4 = ? | 12 + 4 = 16. Write 16. So the numbers are 4, 8, 12, 16.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-2 | Check 7 | picture today: bar | source: guide
+  CARD: 712 ÷ 2 = 6 (half of 12)
+  GUIDE Introduce: In this problem we halve 12.
+  GUIDE Teaching point: Half of 12 is 6: 2 equal groups.
+  GUIDE How to do it: Share 12 into 2.Write 6.
+  GUIDE ELL Students say: Students say: “*Half* means / 2 equal parts. | 6 + 6 = 12. / Half of 12 is [6].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Share 12 into 2. | So 12 ÷ 2 = 6 (half of 12).
+  TODAY why: Why? Point to the whole bar.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Divide by 41Share 12 cakes onto 4 plates.Each plate has 3 cakes.12 ÷ 4 = 3Answer: 3; 12 ÷ 4 = 3
+  GUIDE Introduce: In this problem we share 12 cakes onto 4 plates.
+  GUIDE Teaching point: Dealing 1 at a time keeps the plates equal: 3 on each, so 12 ÷ 4 = 3.
+  GUIDE How to do it: 12 altogether, 4 plates.Deal 1 to each plate, round and round.Count 1 plate: 3.Write 12 ÷ 4 = 3.
+  GUIDE ELL Students say: Students say: “*Share* 1 to each plate / in turn. | [3] on each plate. / 12 ÷ 4 = [3].”
+  TODAY goal: We share 12 cakes onto 4 plates.
+  TODAY steps: 12 altogether, 4 plates. | Deal 1 to each plate, round and round. | Count 1 plate: 3. | Write 12 ÷ 4 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Divide by 42Circle groups of 4.There are 16 groups of 4.16 ÷ 4 = 4Answer: 4; 16 ÷ 4 = 4
+  GUIDE Introduce: In this problem we make groups of 4.
+  GUIDE Teaching point: 16 in groups of 4 makes 4 groups: 16 ÷ 4 = 4. This is the other meaning of ÷ 4.
+  GUIDE How to do it: Ring 4.Ring 4 more until none are left.Count the rings: 4.
+  GUIDE ELL Students say: Students say: “I make / *groups of 4*. / I count the groups. | [4] groups of 4. / 16 ÷ 4 = [4].”
+  TODAY goal: We circle groups of 4.
+  TODAY steps: Ring 4. | Ring 4 more until none are left. | Count the rings: 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-2 | I Do 3 | picture today: groups | source: guide
+  CARD: I Do››Divide by 43Use the fact to divide.8 × 4 = 3232 ÷ 4 = 8Answer: 8
+  GUIDE Introduce: In this problem we use a 4s fact.
+  GUIDE Teaching point: 8 rows of 4 make 32, so 32 makes 8 groups of 4: 32 ÷ 4 = 8.
+  GUIDE How to do it: Read 8 × 4 = 32.Turn it round.32 ÷ 4 = 8.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 8 × 4 = 32. | 32 ÷ 4 = [8].”
+  TODAY goal: We find: 8 × 4 = 32 32 ÷ 4 = ?
+  TODAY steps: Read 8 × 4 = 32. | Turn it round. | 32 ÷ 4 = 8. So 8 × 4 = 32, 32 ÷ 4 = 8.
+  TODAY why: Why? Point to one group.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Divide by 4124 apples go into 4 bags equally. Find how many in each bag.6 apples in each bag24 ÷ 4 = 6Answer: 6; 24 ÷ 4 = 6
+  GUIDE Introduce: In this problem 24 apples go into 4 bags.
+  GUIDE Teaching point: Share into 4: 6 in each bag (6 × 4 = 24).
+  GUIDE How to do it: Draw 1 on each plate, round again.Stop at 24.Count 1 plate: 6.
+  GUIDE ELL Students say: Students say: “*Share* 1 to each bag / in turn. | [6] in each bag. / 24 ÷ 4 = [6].”
+  TODAY goal: We find how many in each bag.
+  TODAY steps: Draw 1 on each plate, round again. | Stop at 24. | Count 1 plate: 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoDivide by 4220 muffins. 4 muffins fit in 1 box. Find how many boxes.04812162045 boxes20 ÷ 4 = 5Answer: 5 boxes; 20 ÷ 4 = 5
+  GUIDE Introduce: In this problem muffins go in boxes of 4.
+  GUIDE Teaching point: Jumps of 4 back from 20 reach 0 in 5 jumps: 5 boxes.
+  GUIDE How to do it: Start at 20.Jump back 4 each time.Count the jumps: 5.
+  GUIDE ELL Students say: Students say: “Each jump is 4. / I count the *jumps*. | [5] jumps. / 20 ÷ 4 = [5] boxes.”
+  TODAY goal: We find how many boxes.
+  TODAY steps: Start at 20. | Jump back 4 each time. | Count the jumps: 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoDivide by 43Halve. Then halve again.16 ÷ 2 = 88 ÷ 2 = 416 ÷ 4 = 4Answer: 8. 4. 4.
+  GUIDE Introduce: In this problem we halve and halve again.
+  GUIDE Teaching point: Halving twice makes 4 equal parts: 16 → 8 → 4, so 16 ÷ 4 = 4.
+  GUIDE How to do it: Half of 16: 8.Half of 8: 4.16 ÷ 4 = 4.
+  GUIDE ELL Students say: Students say: “*Halve*, / then halve again. / That makes 4 equal parts. | Half of 16 is [8]. / Half of 8 is [4]. / 16 ÷ 4 = [4].”
+  TODAY goal: We find: 16 ÷ 2 = ? 8 ÷ 2 = ? 16 ÷ 4 = ?
+  TODAY steps: Half of 16: 8. | Half of 8: 4. | 16 ÷ 4 = 4. So 16 ÷ 2 = 8, 8 ÷ 2 = 4, 16 ÷ 4 = 4.
+  TODAY why: Why? Point to one group.
+
+## wedo-3 | Extra Practice 1 | picture today: choice | source: guide
+  CARD: We DoDivide by 44Mo says: “Every even number makes groups of 4.” Is Mo right? Explain with 10.Yes NoAnswer: No. 10 makes 2 groups of 4 and 2 are left over.
+  GUIDE Introduce: In this problem we check what Mo says.
+  GUIDE Teaching point: 10 makes 2 groups of 4 with 2 left over, so not every even number works.
+  GUIDE How to do it: Make groups of 4 from 10.2 are left over.Mo is not right.
+  GUIDE ELL Students say: Students say: “I make / *groups of 4* from 10. | 2 groups, [2] left over. / Mo is [not right].”
+  TODAY goal: We decide: is Mo right? Then we circle it.
+  TODAY steps: Read the choices: Yes, No. | Make groups of 4 from 10. | 2 are left over. | Circle No.
+  TODAY why: Why? Point to the right answer.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoDivide by 41★ Find how many groups of 4.20 ÷ 4 = 5Answer: 5
+  GUIDE Introduce: In this problem we count groups of 4.
+  GUIDE Teaching point: ★ 5 groups: 20 ÷ 4 = 5.
+  GUIDE How to do it: 1. Count the rings.2. Write 5.
+  GUIDE ELL Students say: Students say: “Each ring / is a *group of 4*. | [5] groups of 4. / 20 ÷ 4 = [5].”
+  TODAY goal: We find: 20 ÷ 4 = ?
+  TODAY steps: Count the rings. | So 20 ÷ 4 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | Extra Practice 2 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeDivide by 42★ Share 8 dots onto 4 plates. Draw them.8 ÷ 4 = 2Answer: 2 on each plate
+  GUIDE Introduce: In this problem we share 8 onto 4 plates.
+  GUIDE Teaching point: ★ 2 on each plate.
+  GUIDE How to do it: 1. Count 1 plate.2. Write 2.
+  GUIDE ELL Students say: Students say: “*Share* 1 to each plate / in turn. | [2] on each plate. / 8 ÷ 4 = [2].”
+  TODAY goal: We find: 8 ÷ 4 = ?
+  TODAY steps: Count 1 plate. | So 8 ÷ 4 = 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 3 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeDivide by 43★ Complete the bar model.2828 ÷ 4 = 7Answer: 7 (each part is 7)
+  GUIDE Introduce: In this problem we use a bar model.
+  GUIDE Teaching point: ★ 28 in 4 equal parts: 7 each (7 × 4 = 28).
+  GUIDE How to do it: 1. The whole is 28.2. 4 equal parts.3. Try 7: 7 × 4 = 28.
+  GUIDE ELL Students say: Students say: “28 in 4 / *equal parts*. / 7 × 4 = 28. | Each part is [7]. / 28 ÷ 4 = [7].”
+  TODAY goal: We find: 28 ÷ 4 = ?
+  TODAY steps: The whole is 28. | 4 equal parts. | Try 7: 7 × 4 = 28. So 28 ÷ 4 = 7.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 2 ★★ | picture today: groups | source: guide
+  CARD: You DoDivide by 42★★ Use the fact to divide.9 × 4 = 3636 ÷ 4 = 9Answer: 9
+  GUIDE Introduce: In this problem we use a 4s fact.
+  GUIDE Teaching point: ★★ 9 × 4 = 36, so 36 ÷ 4 = 9.
+  GUIDE How to do it: 1. Read the fact.2. Turn it round.3. Write 9.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 9 × 4 = 36. | 36 ÷ 4 = [9].”
+  TODAY goal: We find: 9 × 4 = 36 36 ÷ 4 = ?
+  TODAY steps: Read the fact. | Turn it round. | So 9 × 4 = 36, 36 ÷ 4 = 9.
+  TODAY why: Why? Point to one group.
+
+## youdo-4 | Extra Practice 4 ★★ | picture today: choice | source: guide
+  CARD: Extra PracticeDivide by 44★★ Circle how many groups of 4 you can make from 28.a) 4b) 7c) 24Answer: b) 7
+  GUIDE Introduce: In this problem we choose the number of groups.
+  GUIDE Teaching point: ★★ 28 makes 7 groups of 4 (an assessment format: circle 1 answer).
+  GUIDE How to do it: 1. Count in 4s to 28.2. Count the 4s: 7.3. Circle b.
+  GUIDE ELL Students say: Students say: “*Count in 4s* to 28. / I count the 4s. | [7] groups of 4. / 28 ÷ 4 = [7]. / I circle [b].” Read the 3 choices aloud.
+  TODAY goal: We circle how many groups of 4 you can make from 28. Then we circle it.
+  TODAY steps: Read the choices: a) 4, b) 7, c) 24. | Count in 4s to 28. | Count the 4s: 7. | Circle b) 7. So b) 7 groups of 4 you can make from 28.
+  TODAY why: Why? Point to the right answer.
+
+## youdo-5 | Extra Practice 5 ★★ | picture today: pwb | source: guide
+  CARD: Extra PracticeDivide by 45★★ 40 pencils go into 4 pots equally. Find how many in each pot.10 pencils40 ÷ 4 = 10Answer: 10 pencils
+  GUIDE Introduce: In this problem pencils go into 4 pots.
+  GUIDE Teaching point: ★★ 40 ÷ 4 = 10 (10 × 4 = 40).
+  GUIDE How to do it: 1. Total: 40.2. 4 pots.3. 10 × 4 = 40: 10 each.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 10 × 4 = 40. | 40 ÷ 4 = [10]. / [10] pencils in each pot.”
+  TODAY goal: We find how many in each pot.
+  TODAY steps: Total: 40. | 4 pots. | 10 × 4 = 40: 10 each.
+  TODAY why: Why? Point to one equal part.
+
+## youdo-6 | You Do 3 ★★★ | picture today: groups | source: guide
+  CARD: You DoDivide by 43★★★ Circle True or False for each one.24 ÷ 4 = 6 True False18 ÷ 4 = 4 True False48 ÷ 4 = 12 True FalseAnswer: True. False (18 does not make equal groups of 4). True.
+  GUIDE Introduce: In this problem we check 3 divisions.
+  GUIDE Teaching point: ★★★ True, false, true: 18 does not make equal groups of 4.
+  GUIDE How to do it: 1. Check each with the 4s.2. Circle True or False.
+  GUIDE ELL Students say: Students say: “I check / with *4 times facts*. | [True], [false], [true]. / 18 does [not] make / equal groups of 4.” Teach True = right, False = not right.
+  TODAY goal: We decide: is it true? 24 ÷ 4 = 6 18 ÷ 4 = 4 48 ÷ 4 = 12.
+  TODAY steps: Check each with the 4s. | Circle True or False.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 6 ★★★ | picture today: pwb | source: guide
+  CARD: Extra PracticeDivide by 46★★★ Sara has 20 stickers. She buys 12 more. She puts them in 4 equal rows. Find how many stickers are in each row.Answer: 20 + 12 = 32; 32 ÷ 4 = 8 stickers
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: ★★★ 20 + 12 = 32, then 32 ÷ 4 = 8.
+  GUIDE How to do it: Step 1: 20 + 12 = 32.Step 2: 32 ÷ 4 = 8.Write 8 stickers.
+  GUIDE ELL Students say: Students say: “First find / *all the stickers*. / Then share into 4 rows. | 20 + 12 = [32]. / 32 ÷ 4 = [8]. / [8] stickers in each row.”
+  TODAY goal: We find how many stickers are in each row.
+  TODAY steps: Step 1: 20 + 12 = 32. | Step 2: 32 ÷ 4 = 8. | Write 8 stickers.
+  TODAY why: Why? Point to one equal part.
+
+## exit-0 | Exit 1 | picture today: chips | source: guide
+  CARD: 1Complete.44 shared into 4 equal groups is 11 .There are 11 groups of 4 in 44.
+  GUIDE Introduce: In this problem we divide 44 both ways.
+  GUIDE Teaching point: 11 and 11 (11 × 4 = 44).
+  GUIDE How to do it: Share; then group.
+  GUIDE ELL Students say: Students say: “Share into 4 groups, / or make *groups of 4*. / 11 × 4 = 44. | [11] in each group. / [11] groups of 4.” Read the question aloud.
+  TODAY goal: We find the missing number.
+  TODAY steps: Share; then group.
+  TODAY why: Why? How do we know? Share into 4 groups, or make groups of 4. 11 × 4 = 44.
+
+## exit-1 | Extra Practice 7 | picture today: words | source: guide
+  CARD: Extra PracticeDivide by 47Use halving to find 32 ÷ 4.32 ÷ 2 = 1616 ÷ 2 = 832 ÷ 4 = 8Answer: 16. 16 ÷ 2 = 8. 8.
+  GUIDE Introduce: In this problem we halve twice.
+  GUIDE Teaching point: 16, then 8.
+  GUIDE How to do it: Halve 32.Halve 16.
+  GUIDE ELL Students say: Students say: “*Halve*, / then halve again. | 32 ÷ 2 = [16]. / 16 ÷ 2 = [8]. / 32 ÷ 4 = [8].” Read the question aloud.
+  TODAY goal: We find: 32 ÷ 2 = ? ? ÷ 2 = ? 32 ÷ 4 = ?
+  TODAY steps: Halve 32. | Halve 16. So 32 ÷ 2 = 16, 16 ÷ 2 = 8, 32 ÷ 4 = 8.
+  TODAY why: 

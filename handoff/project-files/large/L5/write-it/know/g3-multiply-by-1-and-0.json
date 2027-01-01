@@ -1,0 +1,201 @@
+{
+  "warm-0": {
+    "say": [
+      "Count in 3s, 8 times.",
+      "That is 8 jumps.",
+      "8 × 3 = 24."
+    ],
+    "answer": "8 × 3 = 24."
+  },
+  "warm-1": {
+    "say": [
+      "Ones: 6 + 7 = 13.",
+      "Exchange 10 ones for 1 ten.",
+      "Tens make 8.",
+      "56 + 27 = 83."
+    ],
+    "answer": "56 + 27 = 83."
+  },
+  "warm-2": {
+    "say": [
+      "Not enough ones. 0 tens.",
+      "Exchange 1 hundred, then 1 ten.",
+      "13 − 8 = 5.",
+      "503 − 128 = 375."
+    ],
+    "answer": "503 − 128 = 375."
+  },
+  "warm-3": {
+    "say": [
+      "238 is between 200 and 300.",
+      "3 tens. Round down.",
+      "238 rounds to 200."
+    ],
+    "answer": "238 to the nearest 100 is 200."
+  },
+  "pre-0": {
+    "say": [
+      "Count in 3s, 4 times.",
+      "3, 6, 9, 12.",
+      "4 × 3 = 12."
+    ],
+    "answer": "4 × 3 = 12."
+  },
+  "pre-1": {
+    "say": [
+      "Start at 12.",
+      "Add 0. We stay.",
+      "12 + 0 = 12."
+    ],
+    "answer": "12 + 0 = 12."
+  },
+  "pre-2": {
+    "say": [
+      "Start at 12.",
+      "Jump on 1.",
+      "12 + 1 = 13."
+    ],
+    "answer": "12 + 1 = 13."
+  },
+  "ido-0": {
+    "say": [
+      "4 plates, 1 on each.",
+      "4 groups of 1 is 4.",
+      "1 group of 4 is 4."
+    ],
+    "answer": "4 × 1 = 4 and 1 × 4 = 4."
+  },
+  "ido-1": {
+    "say": [
+      "4 plates, 0 on each.",
+      "Nothing to count.",
+      "4 × 0 = 0."
+    ],
+    "answer": "4 × 0 = 0."
+  },
+  "ido-2": {
+    "say": [
+      "5 × 1 = 5.",
+      "1 does not change it.",
+      "5 × 3 = 15."
+    ],
+    "answer": "5 × 1 = 5 and 5 × 3 = 15, so 5 × 1 × 3 = 15."
+  },
+  "wedo-0": {
+    "say": [
+      "6 plates, 1 on each.",
+      "6 groups of 1.",
+      "6 × 1 = 6."
+    ],
+    "answer": "6 × 1 = 6."
+  },
+  "wedo-1": {
+    "say": [
+      "8 vases, 0 in each.",
+      "8 groups of 0.",
+      "8 × 0 = 0."
+    ],
+    "answer": "8 × 0 = 0."
+  },
+  "wedo-2": {
+    "say": [
+      "9 groups of 0.",
+      "Each group is empty.",
+      "9 × 0 = 0, not 9.",
+      "Tiny is wrong."
+    ],
+    "answer": "Tiny is wrong, so it is False, because 9 × 0 = 0."
+  },
+  "wedo-3": {
+    "say": [
+      "379 × 0 = 0.",
+      "1 × 7 = 7.",
+      "7 is greater."
+    ],
+    "answer": "1 × 7 is greater, so we circle b)."
+  },
+  "youdo-0": {
+    "say": [
+      "5 plates, 1 on each.",
+      "5 groups of 1.",
+      "5 × 1 = 5."
+    ],
+    "answer": "5 × 1 = 5."
+  },
+  "youdo-1": {
+    "say": [
+      "3 × 1 = 3.",
+      "1 × 9 = 9.",
+      "7 groups of 0 is 0."
+    ],
+    "answer": "3 × 1 = 3, 1 × 9 = 9, 7 × 0 = 0."
+  },
+  "youdo-2": {
+    "say": [
+      "× 1 keeps the number.",
+      "1 × 14 = 14.",
+      "Only × 0 makes 0.",
+      "12 × 0 = 0."
+    ],
+    "answer": "1 × 14 = 14 and 12 × 0 = 0."
+  },
+  "youdo-3": {
+    "say": [
+      "95 × 0 = 0.",
+      "0 × 16 = 0.",
+      "Circle b and c."
+    ],
+    "answer": "We circle b) 95 × 0 and c) 0 × 16."
+  },
+  "youdo-4": {
+    "say": [
+      "Only × 0 makes 0.",
+      "37 × 0 = 0.",
+      "Only × 1 keeps the number.",
+      "25 × 1 = 25."
+    ],
+    "answer": "In 37 × b = 0, b = 0, and in 25 × b = 25, b = 1."
+  },
+  "youdo-5": {
+    "say": [
+      "1 group of 8 is 8.",
+      "8 is not 9. False.",
+      "Eva added 1 + 8."
+    ],
+    "answer": "Eva is wrong, so it is False, because 1 × 8 = 8."
+  },
+  "youdo-6": {
+    "say": [
+      "Same factors: 3, 6 and 8.",
+      "Only the grouping changes.",
+      "b = 3."
+    ],
+    "answer": "B = 3."
+  },
+  "youdo-7": {
+    "say": [
+      "Find the 0.",
+      "Any number × 0 is 0.",
+      "The product is 0."
+    ],
+    "answer": "The product is 0, because one card is 0."
+  },
+  "exit-0": {
+    "say": [
+      "11 groups of 1 is 11.",
+      "11 × 1 = 11.",
+      "11 groups of 0 is 0.",
+      "11 × 0 = 0."
+    ],
+    "answer": "11 × 1 = 11 and 11 × 0 = 0."
+  },
+  "exit-1": {
+    "say": [
+      "15 groups of 0.",
+      "Each group is empty.",
+      "15 × 0 = 0, not 15.",
+      "It is false."
+    ],
+    "answer": "15 × 0 = 15 is false, because 15 × 0 = 0."
+  }
+}

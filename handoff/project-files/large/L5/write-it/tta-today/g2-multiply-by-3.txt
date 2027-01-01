@@ -1,0 +1,209 @@
+## warm-0 | Warm-up 1 | picture today: words | source: guide
+  CARD: 1Subtract50 − 20 = 30
+  GUIDE Introduce: In this box we subtract 20 from 50.
+  GUIDE Teaching point: We subtract tens like ones: 5 − 2 = 3, so 5 tens − 2 tens = 3 tens.
+  GUIDE How to do it: 50 is 5 tens.Take away 2 tens.3 tens: 30.
+  GUIDE ELL Students say: Students say: “I subtract *tens* like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens. / 50 − 20 = [30].”
+  TODAY goal: We find: 50 − 20 = ?
+  TODAY steps: 50 is 5 tens. | Take away 2 tens. | 3 tens. So 50 − 20 = 30.
+  TODAY why: 
+
+## warm-1 | Warm-up 2 | picture today: b10pic | source: guide
+  CARD: 2Place valueWrite the number: 1 hundred, 4 tens, 9 ones. 149Hundreds100Tens10101010Ones111111111
+  GUIDE Introduce: In this box we write a 3-digit number.
+  GUIDE Teaching point: Each place shows how many: 1 hundred, 4 tens, 9 ones make 149.
+  GUIDE How to do it: Count the hundreds: 1.Count the tens: 4.Count the ones: 9.Write 149.
+  GUIDE ELL Students say: Students say: “The digit's *place* / gives its value. | 1 hundred, 4 tens, 9 ones / is [149].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Count the hundreds. 100. 1 hundred. | Count on the tens. 110. | 120. | 130. | 140. 4 tens. | Count on the ones. 141. | 142. | Keep counting: 143, 144, 145, 146, 147, 148, 149. 9 ones. | The number is 149. Write 149.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: coins | source: guide
+  CARD: 3MoneyCount the money: 25 dh, 10 dh, 10 dh, 10 dh. 55 dirhams25dh10dh10dh10dh
+  GUIDE Introduce: In this box we count dirham coins.
+  GUIDE Teaching point: Count on from the biggest coin, then in 10s.
+  GUIDE How to do it: Start with 25.Count on in 10s: 35, 45, 55.Write 55.
+  GUIDE ELL Students say: Students say: “I start with / the *greatest* coin, / then count in 10s. | 25, [35], [45], [55]. / There are [55] dirhams.”
+  TODAY goal: We count the money: 25 dh, 10 dh, 10 dh, 10 dh.
+  TODAY steps: Start with 25. | Count on in 10s: 35, 45, 55. | So the money is 55 dirhams.
+  TODAY why: Why? Point to the coin worth the most.
+
+## warm-3 | Warm-up 4 | picture today: clock | source: guide
+  CARD: 4TimeWrite the time. Half past 5 or 5 o’clock?123456789101112half past 5
+  GUIDE Introduce: In this box we read the time.
+  GUIDE Teaching point: The long hand on 6 is half way round the clock, so it is half past.
+  GUIDE How to do it: The long hand is on 6: half past.The short hand is past 5.Circle half past 5.
+  GUIDE ELL Students say: Students say: “The long hand on 6 / is *half past*. | It is [half past 5].”
+  TODAY goal: We find: half past 5 or 5 o’clock?
+  TODAY steps: The long hand is on 6: half past. | The short hand is past 5. | Circle half past 5.
+  TODAY why: Why? Point to the hour hand.
+
+## pre-0 | Check 5 | picture today: seq | source: own
+  CARD: 5Count in 3s: 6, 9, 12
+  GUIDE Introduce: In this problem we count on in 3s from 6.
+  GUIDE Teaching point: Count on in 3s. Each step adds one more group of 3.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Each step adds / *one more* 3. | 6, 9, [12].”
+  TODAY goal: We count in 3s: 6, 9, ?.
+  TODAY steps: Start at 6. | 6 + 3 = 9. | What comes next? Each number is 3 more. 9 + 3 = ? | 9 + 3 = 12. Write 12. So the numbers are 6, 9, 12.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: groups | source: example
+  CARD: 6How many groups of 3?4
+  GUIDE Introduce: In this problem we count the groups of 3.
+  GUIDE Teaching point: Count the groups, not the counters. The number of groups is not the total.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “I count the *groups*, / not the counters. | There are [4] groups of 3.”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the groups. | Count in one group. | Count in 5s. | Write the multiplication.
+  TODAY why: Why? Point to one group.
+
+## ido-0 | I Do 1 | picture today: groups | source: example
+  CARD: I Do››Multiply by 31Find how many altogether.5 groups of 33 + 3 + 3 + 3 + 3 = 155 × 3 = 15Answer: 5 groups of 3. 3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15
+  GUIDE Introduce: In this problem we find how many altogether in 5 groups of 3.
+  GUIDE Teaching point: Equal groups of 3 to repeated addition to × 3. 5 groups of 3 is 3 added 5 times, so 5 × 3 is a short way to write 3 + 3 + 3 + 3 + 3.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “5 *equal groups* of 3 / is 3 added 5 times. | 3 + 3 + 3 / + 3 + 3 = [15]. / 5 × 3 = [15].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the groups. | Count in one group. | Count in 5s. | Write the multiplication.
+  TODAY why: Why? Point to one group.
+
+## wedo-0 | We Do 1 | picture today: groups | source: example
+  CARD: We Do››Multiply by 318 boxes. 3 counters in each box. Find how many counters.8 groups of 38 × 3 = 24Answer: 8 groups of 3. 8 × 3 = 24
+  GUIDE Introduce: In this problem we count 8 boxes of 3 counters.
+  GUIDE Teaching point: Count equal groups in 3s. Counting in 3s counts one whole group at a time.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “I count in 3s: / *one group* at a time. | 8 equal groups of 3. / 8 × 3 = [24].” Partners say the stem together, then one alone.
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the groups. | Count in one group. | Count in 3s. | Write the multiplication.
+  TODAY why: Why? Point to one group.
+
+## wedo-1 | We Do 2 | picture today: groups | source: example
+  CARD: We DoMultiply by 32Write two multiplication sentences for the array.5 × 3 = 153 × 5 = 15Answer: 5 × 3 = 15, 3 × 5 = 15
+  GUIDE Introduce: In this problem we write two multiplications for an array.
+  GUIDE Teaching point: Read an array both ways: 5 × 3 = 3 × 5. Rows and columns are the same counters, so 5 × 3 = 3 × 5.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Rows and columns are / the *same counters*. | 5 × 3 = [15]. / 3 × 5 = [15].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the rows. Count one row. | Write rows times one row. | Swap the factors. The total stays the same.
+  TODAY why: Why? Point to one group.
+
+## wedo-2 | Extra Practice 1 | picture today: count | source: example
+  CARD: We DoMultiply by 33Complete the number line.036912+3+3+3+3+3+3+3+3+39 × 3 = 27Answer: 15, 18, 21, 24, 27. 9 × 3 = 27
+  GUIDE Introduce: In this problem we jump in 3s on a number line.
+  GUIDE Teaching point: Each jump is 3; count the jumps. Each jump is one group of 3; the number of jumps is the number of groups.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Each jump is / *one group* of 3. | [15], [18], [21], [24], [27]. / 9 × 3 = [27].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the rule. | Count on in 1s. | Fill the empty boxes.
+  TODAY why: Why? Point to the last one we counted.
+
+## wedo-3 | Extra Practice 7 | picture today: groups | source: example
+  CARD: We DoMultiply by 34Jack knows 5 × 3 = 15. Use it to find 6 × 3.6 columns of 35 × 3 = 156 × 3 = 15 + 3 = 18Answer: 6 × 3 = 15 + 3 = 18
+  GUIDE Introduce: In this problem we use 5 × 3 to find 6 × 3.
+  GUIDE Teaching point: Use a known fact: 6 × 3 is one more 3 than 5 × 3. 6 groups of 3 is 1 more group of 3 than 5 groups, so add 3.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “6 groups of 3 / is *one more* 3 / than 5 groups. | 5 × 3 = 15. / 15 + 3 = [18]. / So 6 × 3 = [18].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: 7 × 4 is 1 group of 4 more. | Add 1 group of 4. | Work it out.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoMultiply by 31★ Complete.2 groups of 32 × 3 = 6Answer: 2 groups of 3. 2 × 3 = 6
+  GUIDE Introduce: In this problem we write the multiplication for 2 groups of 3.
+  GUIDE Teaching point: Equal groups of 3 to a × fact.
+  GUIDE How to do it: 1. Count the groups. 2. Count in one group. 3. Count in 3s: “3, 6.” 4. Write “groups × 3”.
+  GUIDE ELL Students say: Students say: “*Equal groups* of 3 / make a × fact. | 3, 6. / 2 groups of 3. / 2 × 3 = [6].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the groups. | Count in one group. | Count in 3s: “3, 6.” | Write “groups × 3”.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: seq | source: guide
+  CARD: You DoMultiply by 32★ Count in 3s. Write the missing numbers.361221Answer: 9, 15, 18, 24
+  GUIDE Introduce: In this problem we count in 3s to fill the track.
+  GUIDE Teaching point: Count on in 3s on a track.
+  GUIDE How to do it: 1. Read the numbers you have. 2. Add 3 to get the next one. 3. Check with the next number given.
+  GUIDE ELL Students say: Students say: “Each step / *adds 3*. | 3, 6, [9], 12, / [15], [18], 21, [24].”
+  TODAY goal: We count in 3s.
+  TODAY steps: Find the rule. 3 to 6 is + 3. | Start at 3. | 3 + 3 = 6. | What comes next? Each number is 3 more. 6 + 3 = ? | 6 + 3 = 9. Write 9. | Check: 9 + 3 = 12. It fits. | What comes next? Each number is 3 more. 12 + 3 = ? | 12 + 3 = 15. Write 15. | What comes next? Each number is 3 more. 15 + 3 = ? | 15 + 3 = 18. Write 18. | Check: 18 + 3 = 21. It fits. | What comes next? Each number is 3 more. 21 + 3 = ? | 21 + 3 = 24. Write 24.
+  TODAY why: Why? Point to one jump of the rule.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: words | source: guide
+  CARD: Extra PracticeMultiply by 32★ Write the addition and the multiplication.3 + 3 + 3 = 93 × 3 = 9Answer: 3 + 3 + 3 = 9. 3 × 3 = 9
+  GUIDE Introduce: In this problem we write the addition and the multiplication.
+  GUIDE Teaching point: Repeated addition and × 3.
+  GUIDE How to do it: 1. Count the groups. 2. Write one 3 for each group. 3. Add. 4. Write groups × 3.
+  GUIDE ELL Students say: Students say: “3 *equal groups* of 3. | 3 + 3 + 3 = [9]. / 3 × 3 = [9].”
+  TODAY goal: We find: 3 + 3 + 3 = ? ? × 3 = ?
+  TODAY steps: Count the groups. | Write one 3 for each group. | Add. | Write groups × 3. So 3 + 3 + 3 = 9, 3 × 3 = 9.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 3 ★★ | picture today: pic | source: guide
+  CARD: You DoMultiply by 33★★ Write two multiplication sentences for the bar model.33333337 × 3 = 213 × 7 = 21Answer: 7 × 3 = 21, 3 × 7 = 21
+  GUIDE Introduce: In this problem we write two multiplications for a bar model.
+  GUIDE Teaching point: ★★ Bar model: 7 parts of 3.
+  GUIDE How to do it: 1. Count the parts. 2. Each part is 3. 3. Count in 3s to find the total. 4. Write it both ways.
+  GUIDE ELL Students say: Students say: “7 parts of 3 / is *7 groups* of 3. | 7 × 3 = [21]. / 3 × 7 = [21].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the parts. | Each part is 3. | Count in 3s to find the total. | Write it both ways.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeMultiply by 33★★ Complete the number line.03612182427+3+3+3+3+3+3+3+3+3+310 × 3 = 30Answer: 9, 15, 21, 30. 10 × 3 = 30
+  GUIDE Introduce: In this problem we fill the number line in 3s.
+  GUIDE Teaching point: ★★ Number line in 3s to 30.
+  GUIDE How to do it: 1. Start at 0. 2. Add 3 for each jump. 3. Fill the boxes. 4. Count the jumps for 10 × 3.
+  GUIDE ELL Students say: Students say: “Each jump / *adds 3*. | [9], [15], [21], [30]. / 10 × 3 = [30].”
+  TODAY goal: We find: 10 × 3 = ?
+  TODAY steps: Start at 0. | Add 3 for each jump. | Fill the boxes. | Count the jumps for 10 × 3. So 10 × 3 = 30.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply by 34★★ Draw 6 equal groups of 3.6 × 3 = 18Answer: 3 + 3 + 3 + 3 + 3 + 3 = 18. 6 × 3 = 18
+  GUIDE Introduce: In this problem we draw 6 equal groups of 3.
+  GUIDE Teaching point: ★★ Draw equal groups for a fact.
+  GUIDE How to do it: 1. Draw 6 circles. 2. Put 3 dots in each. 3. Write 3 + 3 + 3 + 3 + 3 + 3. 4. Write 6 × 3.
+  GUIDE ELL Students say: Students say: “6 *equal groups* / with 3 in each. | 3 + 3 + 3 + 3 / + 3 + 3 = [18]. / 6 × 3 = [18].”
+  TODAY goal: We find: ? × 3 = 18
+  TODAY steps: Draw 6 circles. | Put 3 dots in each. | Write 3 + 3 + 3 + 3 + 3 + 3. | Write 6 × 3. So 6 × 3 = 18.
+  TODAY why: Why? Point to one group.
+
+## youdo-6 | You Do 4 ★★★ | picture today: words | source: guide
+  CARD: You DoMultiply by 34★★★ Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct? Circle Yes or No.Dora:6 groups of 3 is 6 morethan 5 groups of 3.Yes NoIt is 18 more.Answer: No. It is 3 more (15, then 18)
+  GUIDE Introduce: In this problem we check what Dora says.
+  GUIDE Teaching point: ★★★ One more group of 3 is 3 more, not 6 more.
+  GUIDE How to do it: 1. Find 5 × 3. 2. Find 6 × 3. 3. How many more? 4. Say if Dora is correct.Students say“One more group of 3 is 3 more. 15, then 18. It is 3 more, not 6. I circle No.”
+  GUIDE ELL Students say: Students say: “*One more* group of 3 / is 3 more. | 15, then [18]. / It is [3] more, not 6. / I circle [No].”
+  TODAY goal: We decide: is Dora correct? Then we circle it.
+  TODAY steps: Find 5 × 3. | Find 6 × 3. | How many more? | Say if Dora is correct. Circle No.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeMultiply by 35★★★ Use 10 × 3 = 30 to find 12 × 3.33333333333310 × 3 = 30, then 2 more 3s12 × 3 = 30 + 6 = 36Answer: 12 × 3 = 30 + 6 = 36
+  GUIDE Introduce: In this problem we use 10 × 3 to find 12 × 3.
+  GUIDE Teaching point: ★★★ Derive 12 × 3 from 10 × 3.
+  GUIDE How to do it: 1. Start with 10 × 3 = 30. 2. Two more 3s is 6. 3. Add: 30 + 6.
+  GUIDE ELL Students say: Students say: “12 groups of 3 / is *2 more* 3s / than 10 groups. | 10 × 3 = 30. / 30 + 6 = [36]. / So 12 × 3 = [36].”
+  TODAY goal: We find: 12 × 3 = 30 + ? = ?
+  TODAY steps: Start with 10 × 3 = 30. | Two more 3s is 6. | Add: 30 + 6. So 12 × 3 = 30 + 6 = 36.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: groups | source: example
+  CARD: 1There are 4 equal groups of 3. Write the addition and the multiplication.3 + 3 + 3 + 3 = 124 × 3 = 12
+  GUIDE Introduce: In this problem we write the addition and multiplication for 4 groups of 3.
+  GUIDE Teaching point: Groups of 3 to addition to × 3.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “4 *equal groups* of 3. | 3 + 3 + 3 + 3 / = [12]. / 4 × 3 = [12].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Count the groups. | Count in one group. | Count in 5s. | Write the multiplication.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Extra Practice 6 | picture today: count | source: example
+  CARD: Extra PracticeMultiply by 36Count in 3s. Write the missing numbers. Then complete 6 × 3.036+3+3+3+3+3+36 × 3 = 18Answer: 9, 12, 15, 18 · 6 × 3 = 18
+  GUIDE Introduce: In this problem we count in 3s to find 6 × 3.
+  GUIDE Teaching point: Number line in 3s to 6 × 3.
+  GUIDE How to do it: 
+  GUIDE ELL Students say: Students say: “Each jump / *adds 3*. | [9], [12], [15], [18]. / 6 × 3 = [18].”
+  TODAY goal: We look at a worked example.
+  TODAY steps: Find the rule. | Count on in 3s. | Fill the empty boxes.
+  TODAY why: Why? Point to the last one we counted.

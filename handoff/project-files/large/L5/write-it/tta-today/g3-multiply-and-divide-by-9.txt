@@ -1,0 +1,219 @@
+## warm-0 | Warm-up 1 | picture today: arr | source: guide
+  CARD: 1Multiply4 × 8 = 32
+  GUIDE Introduce: In this box we multiply by 8.
+  GUIDE Teaching point: 4 × 8 is 4 groups of 8. × 4 is double, then double again.
+  GUIDE How to do it: Read 4 × 8.Double 8: 16.Double 16: 32.
+  GUIDE ELL Students say: Students say: “× 4 is *double*, / then double again. | Double 8 is 16. / Double 16 is [32]. / 4 × 8 = [32].”
+  TODAY goal: We find: 4 × 8 = ?
+  TODAY steps: Read 4 × 8. | Double 8: 16. | Double 16: 32. | Back to the whole: 4 × 8 = 32. | Check: count up in 4s to 32. So 4 × 8 = 32.
+  TODAY why: Why? Point to one row of 8.
+
+## warm-1 | Warm-up 2 | picture today: column | source: guide
+  CARD: 2Place value500 + 62 = 562
+  GUIDE Introduce: In this box we make a number from its parts.
+  GUIDE Teaching point: 500 is 5 hundreds; 62 is 6 tens and 2 ones. Each digit goes in its place.
+  GUIDE How to do it: Read 500 + 62.5 hundreds, 6 tens, 2 ones.Write 562.
+  GUIDE ELL Students say: Students say: “The digit's *place* / gives its value. | 5 hundreds, 6 tens, 2 ones. / 500 + 62 = [562].”
+  TODAY goal: We find: 500 + 62 = ?
+  TODAY steps: Read 500 + 62. | 5 hundreds, 6 tens, 2 ones. | So 500 + 62 = 562.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: column | source: guide
+  CARD: 3Add75 + 18 = 93
+  GUIDE Introduce: In this box we add.
+  GUIDE Teaching point: When the ones make 10 or more, we exchange 10 ones for 1 ten.
+  GUIDE How to do it: Write 75 + 18 in columns.Ones: 5 + 8 = 13. Exchange 10 ones for 1 ten.Tens: 7 + 1 + 1 = 9.Write 93.
+  GUIDE ELL Students say: Students say: “I *exchange* 10 ones / for 1 ten. | 5 + 8 = 13. / 7 + 1 + 1 = [9]. / 75 + 18 = [93].”
+  TODAY goal: We find: 75 + 18 = ?
+  TODAY steps: Line up the digits. Ones under ones. | Ones: 5 + 8 = 13. | Exchange 10 ones for 1 ten. Write 3. | Write the new 1 above the tens. | Tens: 7 + 1 + 1 = 9. Write 9. So 75 + 18 = 93.
+  TODAY why: Why? Point to the 1 we wrote above the tens.
+
+## warm-3 | Warm-up 4 | picture today: chips | source: guide
+  CARD: 4Time30 minutes after 4:15 is 445
+  GUIDE Introduce: In this box we find a time.
+  GUIDE Teaching point: 30 minutes is half an hour. 15 + 30 = 45 minutes past 4.
+  GUIDE How to do it: Start at 4:15.30 minutes: the minute hand goes half way round.Write 4:45.
+  GUIDE ELL Students say: Students say: “30 minutes is / *half* an hour. | 15 + 30 = 45. / 30 minutes after 4:15 / is [4:45].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Start at 4:15. | 30 minutes: the minute hand goes half way round. | Write 4. So 30 minutes after 4:15 is 4:45.
+  TODAY why: Why? How do we know? 30 minutes is half an hour.
+
+## pre-0 | Check 5 | picture today: words | source: guide
+  CARD: 54 × 10 = 40
+  GUIDE Introduce: In this problem we multiply by 10.
+  GUIDE Teaching point: 4 tens = 40.
+  GUIDE How to do it: 4 groups of 10.Write 40.
+  GUIDE ELL Students say: Students say: “4 *groups* of 10. / 10 ones make 1 ten. | 4 tens is [40]. / 4 × 10 = [40].”
+  TODAY goal: We find: 4 × 10 = ?
+  TODAY steps: 4 groups of 10. | So 4 × 10 = 40.
+  TODAY why: 
+
+## pre-1 | Check 6 | picture today: hops | source: guide
+  CARD: 640 − 4 = 36
+  GUIDE Introduce: In this problem we subtract.
+  GUIDE Teaching point: 40 − 4: back 4 from 40 is 36.
+  GUIDE How to do it: Start at 40.Count back 4.
+  GUIDE ELL Students say: Students say: “*Take away* makes it less. / I count back 4. | 40 − 4 = [36].”
+  TODAY goal: We find: 40 − 4 = ?
+  TODAY steps: Start at 40. | Count back 4. So 40 − 4 = 36.
+  TODAY why: Why? Point to the jump of 4.
+
+## pre-2 | Check 7 | picture today: groups | source: guide
+  CARD: 73 × 3 = 9
+  GUIDE Introduce: In this problem we use the 3 times-table.
+  GUIDE Teaching point: 3 groups of 3 = 9.
+  GUIDE How to do it: 3, 6, 9.
+  GUIDE ELL Students say: Students say: “3 *groups* of 3. | 3, 6, 9. / 3 × 3 = [9].”
+  TODAY goal: We find: 3 × 3 = ?
+  TODAY steps: 3, 6, 9. So 3 × 3 = 9.
+  TODAY why: Why? Point to one group.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Multiply and divide by 91Count the counters. Each ten frame has 9.4 groups4 × 9 = 36Answer: 4 groups; 36
+  GUIDE Introduce: In this problem we count groups of 9.
+  GUIDE Teaching point: Each ten frame holds 9: 1 box is empty. 4 groups of 9: 9, 18, 27, 36.
+  GUIDE How to do it: Count the ten frames: 4.Each has 9.Count in 9s: 36.
+  GUIDE ELL Students say: Students say: “Each ten frame has 9. / *10 take away 1* is 9. | 9, 18, 27, 36. / [4] groups of 9. / 4 × 9 = [36].”
+  TODAY goal: We count the counters.
+  TODAY steps: Count the ten frames: 4. | Each has 9. | Count in 9s: 36.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Multiply and divide by 92Find 6 × 9. Find 6 × 10, then take away 6.6 × 10 = 6060 − 6 = 54Answer: 60; 54
+  GUIDE Introduce: In this problem we use × 10, then take away 1 group.
+  GUIDE Teaching point: 9 is 1 less than 10. 6 × 10 = 60; each of the 6 rows has 1 extra, so take away 6: 54.
+  GUIDE How to do it: 6 × 10 = 60.Take away 6 (1 from each row).54.Students say“9 is 1 less than 10. I take 1 from each row. 6 × 10 = 60. 60 − 6 = 54. 6 × 9 = 54.”
+  GUIDE ELL Students say: Students say: “9 is *1 less* than 10. / I take 1 from each row. | 6 × 10 = [60]. / 60 − 6 = [54]. / 6 × 9 = [54].”
+  TODAY goal: We find: 6 × 10 = ? 60 − 6 = ?
+  TODAY steps: 6 × 10 = 60. | Take away 6 (1 from each row). | So 6 × 10 = 60, 60 − 6 = 54.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Multiply and divide by 91Share 27 fish into 9 tanks. How many fish in each tank?27 ÷ 9 = 3Answer: 3
+  GUIDE Introduce: In this problem we share into 9 groups.
+  GUIDE Teaching point: 27 fish shared into 9 tanks: 3 in each, because 9 × 3 = 27.
+  GUIDE How to do it: Read it two times.Circle 27 and 9.Draw an Equal groups bar.Write 27 ÷ 9 = ?Solve: 27 ÷ 9 = 3.Check: 3 × 9 = 27.Why? Point to one group.27?????????
+  GUIDE ELL Students say: Students say: “*Divide* is sharing equally. / 27 fish, 9 tanks. | 9 × 3 = 27, / so 27 ÷ 9 = [3]. / Each tank has [3].”
+  TODAY goal: We find: how many fish in each tank?
+  TODAY steps: Read it two times. | Circle 27 and 9. | Draw an Equal groups bar. | Write 27 ÷ 9 = ? | Solve: 27 ÷ 9 = 3. | Check: 3 × 9 = 27. | Why? Point to one group. So 27 ÷ 9 = 3.
+  TODAY why: 
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoMultiply and divide by 92Complete the fact family for the array.3 × 9 = 279 × 3 = 2727 ÷ 3 = 927 ÷ 9 = 3Answer: 27; 27; 9; 3
+  GUIDE Introduce: In this problem we write a fact family.
+  GUIDE Teaching point: 3 rows of 9 = 27, 9 columns of 3 = 27; 27 ÷ 3 = 9, 27 ÷ 9 = 3.
+  GUIDE How to do it: Rows: 3. In each row: 9.Write the × facts.Write the ÷ facts.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 3 rows of 9. / 3 × 9 = 9 × 3. | 3 × 9 = [27]. / 27 ÷ 3 = [9]. / 27 ÷ 9 = [3].” Partners point to rows and columns.
+  TODAY goal: We find: 3 × 9 = ? 9 × 3 = ? 27 ÷ 3 = ? 27 ÷ 9 = ?
+  TODAY steps: Rows: 3. In each row: 9. | Write the × facts. | Write the ÷ facts. So 3 × 9 = 27, 9 × 3 = 27, 27 ÷ 3 = 9, 27 ÷ 9 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoMultiply and divide by 93True or False? Circle.9 × 3 = 3 × 9 True False9 × 4 = 35 True FalseAnswer: True; False (36)
+  GUIDE Introduce: In this problem we check true or false.
+  GUIDE Teaching point: 9 × 3 = 3 × 9: same array turned. 9 × 4 = 36 (40 − 4), not 35.
+  GUIDE How to do it: Turn the array: true.40 − 4 = 36: false.
+  GUIDE ELL Students say: Students say: “Multiply *turns around*. / 9 × 3 = 3 × 9. / 9 × 4 is 40 − 4. | The first is [True]. / 9 × 4 = [36], not 35. / The second is [False].”
+  TODAY goal: We decide: is it true? 9 × 3 = 3 × 9 9 × 4 = 35.
+  TODAY steps: Turn the array: true. | 40 − 4 = 36: false.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoMultiply and divide by 91★ Count the counters. Complete the sentence.2 × 9 = 18Answer: 18
+  GUIDE Introduce: In this problem we count 2 groups of 9.
+  GUIDE Teaching point: 2 ten frames of 9: 9 + 9 = 18.
+  GUIDE How to do it: Count 1 frame: 9.Double: 18.
+  GUIDE ELL Students say: Students say: “Each ten frame has 9. / 2 *groups* of 9. | 9 + 9 = [18]. / 2 × 9 = [18].”
+  TODAY goal: We find: 2 × 9 = ?
+  TODAY steps: Count 1 frame: 9. | Double. So 2 × 9 = 18.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: words | source: guide
+  CARD: You DoMultiply and divide by 92★ There are 9 players in a team. How many players are in 7 teams?7 × 9 = 63Answer: 63
+  GUIDE Introduce: In this problem we find players in 7 teams.
+  GUIDE Teaching point: 7 teams of 9: 7 × 10 = 70, take away 7: 63.
+  GUIDE How to do it: Read it two times.Circle 9 and 7.Draw an Equal groups bar.Write 9 × 7 = ?Solve: 9 × 7 = 63.Check: 63 ÷ 7 = 9.Why? Point to one group.?9999999
+  GUIDE ELL Students say: Students say: “9 is *1 less* than 10. / 7 × 10, then take away 7. | 7 × 10 = 70. / 70 − 7 = [63]. / 7 × 9 = [63] players.”
+  TODAY goal: We find: how many players are in 7 teams?
+  TODAY steps: Read it two times. | Circle 9 and 7. | Draw an Equal groups bar. | Write 9 × 7 = ? | Solve: 9 × 7 = 63. | Check: 63 ÷ 7 = 9. | Why? Point to one group. So 7 × 9 = 63.
+  TODAY why: 
+
+## youdo-2 | You Do 3 ★ | picture today: arr | source: guide
+  CARD: You DoMultiply and divide by 93★ Find the answer.90 ÷ 9 =Answer: 10
+  GUIDE Introduce: In this problem we divide by 9.
+  GUIDE Teaching point: 90 ÷ 9: how many 9s make 90? 10 × 9 = 90, so 90 ÷ 9 = 10.
+  GUIDE How to do it: Think: ___ × 9 = 90.10 × 9 = 90.Write 10.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / How many 9s make 90? | 10 × 9 = 90, / so 90 ÷ 9 = [10].”
+  TODAY goal: We find: 90 ÷ 9 = ?
+  TODAY steps: Think: ___ × 9 = 90. | 10 × 9 = 90. | Write 10.
+  TODAY why: Why? Count the rows.
+
+## youdo-3 | You Do 4 ★★ | picture today: pic | source: guide
+  CARD: You DoMultiply and divide by 94★★ A prism has 9 edges. How many edges do 5 prisms have?5 × 9 = 45Answer: 45
+  GUIDE Introduce: In this problem we find edges of prisms.
+  GUIDE Teaching point: Each prism has 9 edges. 5 prisms: 5 × 9 = 45.
+  GUIDE How to do it: Read it two times.Circle 9 and 5.Draw an Equal groups bar.Write 9 × 5 = ?Solve: 9 × 5 = 45.Check: 45 ÷ 5 = 9.Why? Point to one group.?555555555
+  GUIDE ELL Students say: Students say: “1 prism has 9 edges. / 5 *groups* of 9. | 5 × 10 = 50. / 50 − 5 = [45]. / 5 × 9 = [45] edges.”
+  TODAY goal: We find: how many edges do 5 prisms have?
+  TODAY steps: Read it two times. | Circle 9 and 5. | Draw an Equal groups bar. | Write 9 × 5 = ? | Solve: 9 × 5 = 45. | Check: 45 ÷ 5 = 9. | Why? Point to one group. So 5 × 9 = 45.
+  TODAY why: 
+
+## youdo-4 | You Do 5 ★★ | picture today: pwb | source: guide
+  CARD: You DoMultiply and divide by 95★★ There are 81 players. 9 players are in each team. How many teams?81 ÷ 9 = 9Answer: 9
+  GUIDE Introduce: In this problem we group into 9s.
+  GUIDE Teaching point: Teams of 9: how many 9s in 81? 9 × 9 = 81, so 9 teams.
+  GUIDE How to do it: Read it two times.Circle 81 and 9.Draw an Equal groups bar.Write 81 ÷ 9 = ?Solve: 81 ÷ 9 = 9.Check: 9 × 9 = 81.Why? Point to one group.81?????????
+  GUIDE ELL Students say: Students say: “I make *groups* of 9. / How many 9s make 81? | 9 × 9 = 81, / so 81 ÷ 9 = [9]. / There are [9] teams.”
+  TODAY goal: We find: how many teams?
+  TODAY steps: Read it two times. | Circle 81 and 9. | Draw an Equal groups bar. | Write 81 ÷ 9 = ? | Solve: 81 ÷ 9 = 9. | Check: 9 × 9 = 81. | Why? Point to one group. So 81 ÷ 9 = 9.
+  TODAY why: 
+
+## youdo-5 | You Do 6 ★★ | picture today: words | source: guide
+  CARD: You DoMultiply and divide by 96★★ Which is 11 × 9? Circle.a) 20b) 90c) 99d) 119Answer: c) 99 (110 − 11)
+  GUIDE Introduce: In this problem we choose the answer.
+  GUIDE Teaching point: 11 × 9 = 110 − 11 = 99: × 10, then take away 1 group of 11.
+  GUIDE How to do it: 11 × 10 = 110.110 − 11 = 99.Circle c).
+  GUIDE ELL Students say: Students say: “9 is *1 less* than 10. / 11 × 10, then take away 11. | 110 − 11 = [99]. / 11 × 9 = [99]. / I circle [c].”
+  TODAY goal: We find: which is 11 × 9? Then we circle it.
+  TODAY steps: 11 × 10 = 110. | 110 − 11 = 99. | Circle c). So: which is 11 × 9? c) 99.
+  TODAY why: 
+
+## youdo-6 | You Do 7 ★★★ | picture today: words | source: guide
+  CARD: You DoMultiply and divide by 97★★★ Sara has 4 boxes of 9 pens. She gives away 6 pens. How many pens does Sara have now?4 × 9 = ___ − 6 = Answer: 36; 30
+  GUIDE Introduce: In this problem we multiply, then subtract.
+  GUIDE Teaching point: 4 boxes of 9: 36 pens. She gives away 6: 36 − 6 = 30.
+  GUIDE How to do it: Read it two times.Circle 4, 9 and 6.Draw an Equal groups bar.Step 1: 4 × 9 = 36.Draw a Take away bar.Step 2: 36 − 6 = 30.Why? Point to 36 in both bars.
+  GUIDE ELL Students say: Students say: “4 boxes of 9. / *Multiply*, then *take away*. | 4 × 9 = [36]. / 36 − 6 = [30]. / Sara has [30] pens.”
+  TODAY goal: We find: how many pens does Sara have now?
+  TODAY steps: Read it two times. | Circle 4, 9 and 6. | Draw an Equal groups bar. | Step 1: 4 × 9 = 36. | Draw a Take away bar. | Step 2: 36 − 6 = 30. | Why? Point to 36 in both bars.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 1 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeMultiply and divide by 91★★★ Max says: “7 × 9 = 70 − 7.” Is Max right? Circle. Explain why.True False7 × 10 = 7070 − 7 = 63Answer: True. 7 × 10 = 70 is 7 groups of 10; take 1 from each group: 70 − 7 = 63 = 7 × 9.
+  GUIDE Introduce: In this problem we explain.
+  GUIDE Teaching point: 7 × 10 = 70 is 7 groups of 10. 9 is 1 less than 10, so take 1 from each of the 7 groups: 70 − 7 = 63. True.
+  GUIDE How to do it: 7 × 10 = 70.70 − 7 = 63.Circle True.
+  GUIDE ELL Students say: Students say: “9 is *1 less* than 10. / I take 1 from each / of the 7 groups. | 7 × 10 = [70]. / 70 − 7 = [63]. / Max is [right]: [True].”
+  TODAY goal: We decide: is Max right?
+  TODAY steps: 7 × 10 = 70. | 70 − 7 = 63. | Circle True.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: words | source: guide
+  CARD: 1A prism has 9 edges. How many edges do 8 prisms have?8 × 9 = 72
+  GUIDE Introduce: In this problem we multiply by 9.
+  GUIDE Teaching point: 8 prisms of 9 edges: 8 × 9 = 80 − 8 = 72.
+  GUIDE How to do it: Read it two times.Circle 9 and 8.Draw an Equal groups bar.Write 9 × 8 = ?Solve: 9 × 8 = 72.Check: 72 ÷ 8 = 9.Why? Point to one group.?888888888
+  GUIDE ELL Students say: Students say: “9 is *1 less* than 10. / 8 × 10, then take away 8. | 80 − 8 = [72]. / 8 × 9 = [72] edges.” Read the question aloud.
+  TODAY goal: We find: how many edges do 8 prisms have?
+  TODAY steps: Read it two times. | Circle 9 and 8. | Draw an Equal groups bar. | Write 9 × 8 = ? | Solve: 9 × 8 = 72. | Check: 72 ÷ 8 = 9. | Why? Point to one group. So 8 × 9 = 72.
+  TODAY why: 
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2Complete the fact family.5 × 9 = 9 × 5 = 45 ÷ 5 = 45 ÷ 9 =
+  GUIDE Introduce: In this problem we complete a fact family.
+  GUIDE Teaching point: 5 × 9 = 45, 9 × 5 = 45, 45 ÷ 5 = 9, 45 ÷ 9 = 5.
+  GUIDE How to do it: Find 5 × 9.Write the other facts.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 5 × 9 = 9 × 5. | 5 × 9 = [45]. / 45 ÷ 5 = [9]. / 45 ÷ 9 = [5].” Read the question aloud.
+  TODAY goal: We find: 5 × 9 = ? 9 × 5 = ? 45 ÷ 5 = ? 45 ÷ 9 = ?
+  TODAY steps: Find 5 × 9. | Write the other facts.
+  TODAY why: Why? Point to one group.

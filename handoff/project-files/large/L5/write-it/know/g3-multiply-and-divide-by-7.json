@@ -1,0 +1,194 @@
+{
+  "warm-0": {
+    "say": [
+      "Count in 5s, 6 times.",
+      "5, 10, 15, 20, 25, 30.",
+      "6 × 5 = 30."
+    ],
+    "answer": "6 × 5 = 30."
+  },
+  "warm-1": {
+    "say": [
+      "Start at 6:30.",
+      "30 + 15 = 45 minutes.",
+      "The time is 6:45."
+    ],
+    "answer": "15 minutes after 6:30 is 6:45."
+  },
+  "warm-2": {
+    "say": [
+      "Half means 2 equal groups.",
+      "Share 18 into 2 groups.",
+      "Half of 18 is 9."
+    ],
+    "answer": "Half of 18 = 9."
+  },
+  "warm-3": {
+    "say": [
+      "72 is 7 tens, 2 ones.",
+      "Take away 3 tens.",
+      "72 − 30 = 42."
+    ],
+    "answer": "72 − 30 = 42."
+  },
+  "pre-0": {
+    "say": [
+      "Count in 5s, 4 times.",
+      "5, 10, 15, 20.",
+      "4 × 5 = 20."
+    ],
+    "answer": "4 × 5 = 20."
+  },
+  "pre-1": {
+    "say": [
+      "Count in 2s, 4 times.",
+      "2, 4, 6, 8.",
+      "4 × 2 = 8."
+    ],
+    "answer": "4 × 2 = 8."
+  },
+  "pre-2": {
+    "say": [
+      "Count the 5s: 3.",
+      "3 groups of 5.",
+      "That is 3 × 5."
+    ],
+    "answer": "5 + 5 + 5 = 3 × 5."
+  },
+  "ido-0": {
+    "say": [
+      "4 groups of 7.",
+      "7, 14, 21, 28.",
+      "4 × 7 = 28."
+    ],
+    "answer": "7 + 7 + 7 + 7 = 28 and 4 × 7 = 28."
+  },
+  "ido-1": {
+    "say": [
+      "Split 7 into 5 and 2.",
+      "5 × 6 = 30.",
+      "2 × 6 = 12.",
+      "30 + 12 = 42."
+    ],
+    "answer": "5 × 6 = 30, 2 × 6 = 12, and 30 + 12 = 42."
+  },
+  "wedo-0": {
+    "say": [
+      "1 week is 7 days.",
+      "3 × 7 = 21.",
+      "21 days in 3 weeks."
+    ],
+    "answer": "There are 21 days in 3 weeks."
+  },
+  "wedo-1": {
+    "say": [
+      "Split 7 into 5 + 2.",
+      "5 × 3 = 15.",
+      "2 × 3 = 6.",
+      "15 + 6 = 21."
+    ],
+    "answer": "5 × 3 = 15, 2 × 3 = 6, 7 × 3 = 21."
+  },
+  "wedo-2": {
+    "say": [
+      "35 ÷ 7 = 5.",
+      "Add 1 more row of 7.",
+      "35 + 7 = 42.",
+      "42 ÷ 7 = 6."
+    ],
+    "answer": "42 ÷ 7 = 6."
+  },
+  "wedo-3": {
+    "say": [
+      "5 × 4 = 20.",
+      "2 × 4 = 8.",
+      "20 + 8 = 28.",
+      "Not 22. Tiny is wrong."
+    ],
+    "answer": "Tiny is wrong, so it is False, because 7 × 4 = 28."
+  },
+  "youdo-0": {
+    "say": [
+      "5 groups of 7.",
+      "7, 14, 21, 28, 35.",
+      "5 × 7 = 35.",
+      "7 × 5 = 35."
+    ],
+    "answer": "5 × 7 = 35 and 7 × 5 = 35."
+  },
+  "youdo-1": {
+    "say": [
+      "2 × 7 = 14.",
+      "10 groups of 7 is 70.",
+      "10 × 7 = 70."
+    ],
+    "answer": "2 × 7 = 14 and 10 × 7 = 70."
+  },
+  "youdo-2": {
+    "say": [
+      "Each jump is 7.",
+      "14 + 7 = 21.",
+      "28 + 7 = 35."
+    ],
+    "answer": "The missing numbers are 21 and 35."
+  },
+  "youdo-3": {
+    "say": [
+      "Split 7 into 5 + 2.",
+      "5 × 8 = 40.",
+      "2 × 8 = 16.",
+      "40 + 16 = 56."
+    ],
+    "answer": "5 × 8 = 40, 2 × 8 = 16, 7 × 8 = 56."
+  },
+  "youdo-4": {
+    "say": [
+      "Count up in 7s.",
+      "To 14 is 2 jumps.",
+      "To 63 is 9 jumps."
+    ],
+    "answer": "14 ÷ 7 = 2 and 63 ÷ 7 = 9."
+  },
+  "youdo-5": {
+    "say": [
+      "7 × 9 is 7 nines.",
+      "5 nines and 2 nines.",
+      "That is b."
+    ],
+    "answer": "Choice b) 5 × 9 + 2 × 9 is the same as 7 × 9."
+  },
+  "youdo-6": {
+    "say": [
+      "6 teams of 7.",
+      "6 × 7 = 42.",
+      "42 − 10 = 32."
+    ],
+    "answer": "32 players are left."
+  },
+  "youdo-7": {
+    "say": [
+      "Sara is 4 weeks old.",
+      "4 × 7 = 28 days.",
+      "30 is more than 28.",
+      "Ali is older."
+    ],
+    "answer": "Ali is older: Sara is 28 days and Ali is 30 days."
+  },
+  "exit-0": {
+    "say": [
+      "Split 7 into 5 + 2.",
+      "5 × 7 = 35.",
+      "2 × 7 = 14.",
+      "35 + 14 = 49."
+    ],
+    "answer": "5 × 7 = 35, 2 × 7 = 14, 7 × 7 = 49."
+  },
+  "exit-1": {
+    "say": [
+      "Count up in 7s.",
+      "To 21 is 3 jumps.",
+      "To 56 is 8 jumps."
+    ],
+    "answer": "21 ÷ 7 = 3 and 56 ÷ 7 = 8."
+  }
+}

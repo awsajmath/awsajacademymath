@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: hops | source: engine
+  CARD: 1Add8 + 2 = 10
+  GUIDE Introduce: In this box we add 8 and 2.
+  GUIDE Teaching point: 8 and 2 is a bond to 10.
+  GUIDE How to do it: Show 8 on a ten frame.Add 2.The frame is full: 10.
+  GUIDE ELL Students say: Students say: “8 and 2 *make 10*. | 8 + 2 = [10].”
+  TODAY goal: We find: 8 + 2 = ?
+  TODAY steps: Find 8 on the number line. | Count on 2: 9, 10. So 8 + 2 = 10.
+  TODAY why: Why? Point to where we landed.
+
+## warm-1 | Warm-up 2 | picture today: b10pic | source: guide
+  CARD: 2MoneyHow much money? 2 coins of 10 dh.10dh10dh20
+  GUIDE Introduce: In this box we count 10 dh coins.
+  GUIDE Teaching point: Equal coins: count in 10s.
+  GUIDE How to do it: Each coin is 10 dh.10, 20.Write 20.
+  GUIDE ELL Students say: Students say: “Each coin is 10 dh. / I *count in 10s*. | 10, 20. / That is [20] dirhams.”
+  TODAY goal: We find: how much money?
+  TODAY steps: Count the tens. 10. | 20. 2 tens. | The number is 20. Write 20. So there is 20 money.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: pv | source: guide
+  CARD: 3CompareCircle the greater number.755775
+  GUIDE Introduce: In this box we find the greater number.
+  GUIDE Teaching point: More tens means a greater number.
+  GUIDE How to do it: Look at the tens.75 has 7 tens; 57 has 5 tens.Circle 75.
+  GUIDE ELL Students say: Students say: “75 has 7 tens. / 57 has 5 tens. / *More tens* is greater. | [75] is greater / than 57.”
+  TODAY goal: We circle the greater number. Then we circle it.
+  TODAY steps: Look at the tens. | 75 has 7 tens; 57 has 5 tens. | Circle 75.
+  TODAY why: Why? Point to the tens.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4Arrays2 rows of 3. 2 × 3 = 6
+  GUIDE Introduce: In this box we count an array.
+  GUIDE Teaching point: An array shows equal rows: 2 rows of 3 is 6.
+  GUIDE How to do it: 2 rows of 3.Count each row: 3, 6.2 × 3 = 6.
+  GUIDE ELL Students say: Students say: “An *array* / has equal rows. | 2 rows of 3. / 3, 6. / 2 × 3 = [6].”
+  TODAY goal: We find: 2 × 3 = ?
+  TODAY steps: 2 rows of 3. | Count each row: 3, 6. | 2 × 3 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: seq | source: guide
+  CARD: 5Count in 5s: 5, 10, 15, 20
+  GUIDE Introduce: In this problem we count in 5s.
+  GUIDE Teaching point: Count in 5s.
+  GUIDE How to do it: Say 5, 10, 15.5 more is 20.Circle 20.
+  GUIDE ELL Students say: Students say: “I *count in 5s*. | 5, 10, 15, [20].” Show a hand for each 5.
+  TODAY goal: We count in 5s: 5, 10, 15, ?.
+  TODAY steps: Start at 5. | 5 + 5 = 10. | 10 + 5 = 15. | What comes next? Each number is 5 more. 15 + 5 = ? | 15 + 5 = 20. Write 20. So the numbers are 5, 10, 15, 20.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 62 groups of 5. How many?10
+  GUIDE Introduce: In this problem we count 2 groups of 5.
+  GUIDE Teaching point: Equal groups of 5.
+  GUIDE How to do it: Each plate has 5.5, 10.
+  GUIDE ELL Students say: Students say: “Each group has 5. / *Equal groups* of 5. | 5, 10. / 2 groups of 5 / is [10].”
+  TODAY goal: We find: how many?
+  TODAY steps: Each plate has 5. | 5, 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: hops | source: guide
+  CARD: 75 + 5 + 5 = 15
+  GUIDE Introduce: In this problem we add 5 three times.
+  GUIDE Teaching point: Repeated addition.
+  GUIDE How to do it: 5 + 5 = 10.10 + 5 = 15.
+  GUIDE ELL Students say: Students say: “*Add* 5 / three times. | 5 + 5 = 10. / 10 + 5 = [15].” Count on fingers.
+  TODAY goal: We find: 5 + 5 + 5 = ?
+  TODAY steps: 5 + 5 = 10. | 10 + 5 = 15. So 5 + 5 + 5 = 15.
+  TODAY why: Why? How do we know? Add 5 three times.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››The 5 times-table1How many fingers? Count in 5s.5103 groups of 5 = 153 × 5 = 15Answer: 15 · 3 × 5 = 15
+  GUIDE Introduce: In this problem we count fingers in 5s.
+  GUIDE Teaching point: 3 × 5 means 3 groups of 5.
+  GUIDE How to do it: Each hand has 5.Count: 5, 10, 15.3 groups of 5 = 15.3 × 5 = 15.
+  GUIDE ELL Students say: Students say: “Each hand has 5. / 3 × 5 is / 3 *groups of 5*. | 5, 10, 15. / 3 × 5 = [15].”
+  TODAY goal: We find: how many fingers?
+  TODAY steps: Each hand has 5. | Count: 5, 10, 15. | 3 groups of 5 = 15. | 3 × 5 = 15. So 3 groups of 5 = 15, 3 × 5 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››The 5 times-table2Complete the number line. Count in 5s.0+55+5+515+5+525+5+5357 × 5 = 35Answer: 10, 20, 30 · 7 × 5 = 35
+  GUIDE Introduce: In this problem we fill the gaps on a 5s number line.
+  GUIDE Teaching point: Each jump of 5 is one group: 7 jumps is 7 × 5.
+  GUIDE How to do it: Each jump is 5.Fill 10, 20, 30.Count the jumps: 7.7 × 5 = 35.
+  GUIDE ELL Students say: Students say: “Each *jump* is 5. / 7 jumps is 7 × 5. | The gaps are / [10], [20] and [30]. / 7 × 5 = [35].”
+  TODAY goal: We find: 7 × 5 = ?
+  TODAY steps: Each jump is 5. | Fill 10, 20, 30. | Count the jumps: 7. | 7 × 5 = 35.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››The 5 times-table1How much money?5dh5dh5dh5dh5dh5dh6 × 5 = 3030 dirhamsAnswer: 30 · 30 dirhams
+  GUIDE Introduce: In this problem we count 5 dh coins.
+  GUIDE Teaching point: Money in 5s: 6 coins of 5 dh is 6 × 5.
+  GUIDE How to do it: Each coin is 5 dh.Count in 5s: 5 ... 30.6 × 5 = 30.30 dirhams.
+  GUIDE ELL Students say: Students say: “Each coin is 5 dh. / I *count in 5s*. | 6 × 5 = [30]. / That is [30] dirhams.”
+  TODAY goal: We find: how much money?
+  TODAY steps: Each coin is 5 dh. | Count in 5s: 5 ... 30. | 6 × 5 = 30. | 30 dirhams. So 6 × 5 = 30, 30 dirhams.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: groups | source: guide
+  CARD: We DoThe 5 times-table2Draw a picture to show 4 × 5.4 × 5 = 20Answer: 4 groups of 5 (or 4 rows of 5). 20.
+  GUIDE Introduce: In this problem we draw 4 × 5.
+  GUIDE Teaching point: A drawing shows what × means.
+  GUIDE How to do it: 4 × 5 means 4 groups of 5.Draw 4 groups of 5 dots.Count in 5s: 20.
+  GUIDE ELL Students say: Students say: “4 × 5 is / 4 *groups of 5*. | I draw [4] groups of 5. / 4 × 5 = [20].”
+  TODAY goal: We find: 4 × 5 = ?
+  TODAY steps: 4 × 5 means 4 groups of 5. | Draw 4 groups of 5 dots. | Count in 5s. So 4 × 5 = 20.
+  TODAY why: Why? Point to one group.
+
+## wedo-2 | Extra Practice 1 | picture today: groups | source: guide
+  CARD: We DoThe 5 times-table3Compare. Circle <, > or =.7 × 5 ? 5 × 8<>=Answer: < (7 fives is less than 8 fives)
+  GUIDE Introduce: In this problem we compare multiplications.
+  GUIDE Teaching point: More groups of 5 is more. Swapping the numbers keeps the answer.
+  GUIDE How to do it: 7 groups of 5 or 8 groups of 5?8 groups is more.7 × 5 < 5 × 8: circle <.
+  GUIDE ELL Students say: Students say: “7 fives or 8 fives. / *More groups* of 5 / is more. | 7 × 5 is [less] / than 5 × 8.” Teach   (greater than): the open side faces the bigger.
+  TODAY goal: We decide: <, > or =? Then we circle it.
+  TODAY steps: 7 groups of 5 or 8 groups of 5? | 8 groups is more. | 7 × 5 < 5 × 8: circle <.
+  TODAY why: Why? Point to one group.
+
+## wedo-3 | Extra Practice 7 | picture today: groups | source: guide
+  CARD: We DoThe 5 times-table4Find the missing numbers.45 = 9 × 540 = 5 × 8Answer: 45 · 8
+  GUIDE Introduce: In this problem we find missing numbers.
+  GUIDE Teaching point: = means “is the same as”, so the answer can come first.
+  GUIDE How to do it: Count 9 fives: 45.How many 5s make 40? 8.
+  GUIDE ELL Students say: Students say: “*Equal* means / the same amount. | [45] = 9 × 5. / 40 = 5 × [8].”
+  TODAY goal: We find: ? = 9 × 5 40 = 5 × ?
+  TODAY steps: Count 9 fives: 45. | How many 5s make 40? So 45 = 9 × 5, 40 = 5 × 8.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoThe 5 times-table1★ How many stars?2 × 5 = 10Answer: 10
+  GUIDE Introduce: In this problem we count 2 rows of 5 stars.
+  GUIDE Teaching point: ★ 2 groups of 5.
+  GUIDE How to do it: 2 rows of 5.5, 10.2 × 5 = 10.
+  GUIDE ELL Students say: Students say: “2 rows of 5 / are 2 *groups of 5*. | 5, 10. / 2 × 5 = [10].”
+  TODAY goal: We find: how many stars?
+  TODAY steps: 2 rows of 5. | 5, 10. | 2 × 5 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: pic | source: guide
+  CARD: You DoThe 5 times-table2★ Count the jumps.0+55+510+515+5204 × 5 = 20Answer: 20
+  GUIDE Introduce: In this problem we count jumps of 5.
+  GUIDE Teaching point: ★ Jumps of 5.
+  GUIDE How to do it: Count the jumps. There are 4.Count in 5s: 5, 10, 15, 20.So 4 × 5 = 20.
+  GUIDE ELL Students say: Students say: “Each *jump* is 5. / 4 jumps. | 5, 10, 15, 20. / 4 × 5 = [20].” Point to each jump.
+  TODAY goal: We find: 4 × 5 = ?
+  TODAY steps: Count the jumps. There are 4. | Count in 5s: 5, 10, 15, 20. | So 4 × 5 = 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: seq | source: guide
+  CARD: Extra PracticeThe 5 times-table2★ Complete the track. Count in 5s.5101530Answer: 20, 25
+  GUIDE Introduce: In this problem we count in 5s on a track.
+  GUIDE Teaching point: ★ Count in 5s.
+  GUIDE How to do it: 5, 10, 15.20, 25.Check: 30.
+  GUIDE ELL Students say: Students say: “I *count in 5s*. | 5, 10, 15, / [20], [25], 30.” Say the count aloud.
+  TODAY goal: We count in 5s.
+  TODAY steps: Find the rule. 5 to 10 is + 5. | Start at 5. | 5 + 5 = 10. | 10 + 5 = 15. | What comes next? Each number is 5 more. 15 + 5 = ? | 15 + 5 = 20. Write 20. | What comes next? Each number is 5 more. 20 + 5 = ? | 20 + 5 = 25. Write 25. | Check: 25 + 5 = 30. It fits.
+  TODAY why: Why? Point to one jump of the rule.
+
+## youdo-3 | You Do 3 ★★ | picture today: groups | source: guide
+  CARD: You DoThe 5 times-table3★★ Find the missing numbers.55 = 11 × 535 = 7 × 55 × 0 = 010 = 5 × 2Answer: 55 · 7 · 0 · 2
+  GUIDE Introduce: In this problem we find missing numbers.
+  GUIDE Teaching point: ★★ Facts in any order; 0 groups is 0.
+  GUIDE How to do it: 11 × 5 = 55.35 is 7 fives.5 × 0 = 0.10 is 2 fives.
+  GUIDE ELL Students say: Students say: “I count in 5s. / *0 groups* is 0. | The answers are / [55], [7], / [0] and [2].”
+  TODAY goal: We find: ? = 11 × 5 35 = ? × 5 5 × 0 = ? 10 = 5 × ?
+  TODAY steps: 11 × 5 = 55. | 35 is 7 fives. | 5 × 0 = 0. | 10 is 2 fives. So 55 = 11 × 5, 35 = 7 × 5, 5 × 0 = 0, 10 = 5 × 2.
+  TODAY why: Why? Point to one group.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: pic | source: guide
+  CARD: Extra PracticeThe 5 times-table3★★ Which times-table does the number line show? Circle it.0+55+510+515a) 1 times-tableb) 2 times-tablec) 5 times-tableAnswer: c) 5 times-table: the jumps are 5
+  GUIDE Introduce: In this problem we choose the times-table. Assessments ask it this way.
+  GUIDE Teaching point: ★★ The size of the jump tells the table.
+  GUIDE How to do it: Look at the jumps: 0, 5, 10, 15.Each jump is 5.Circle c).
+  GUIDE ELL Students say: Students say: “Each *jump* is 5. / The jump tells the table. | It is the [5 times-table]. / I circle [c)].” Read each choice aloud.
+  TODAY goal: We find: which times-table does the number line show?
+  TODAY steps: Look at the jumps: 0, 5, 10, 15. | Each jump is 5. | Circle c).
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeThe 5 times-table4★★ Compare. Circle <, > or =.6 × 5 ? 4 × 5 + 2 × 5<>=Answer: = (both are 30)
+  GUIDE Introduce: In this problem we compare. Find each side.
+  GUIDE Teaching point: ★★ 4 fives and 2 fives make 6 fives.
+  GUIDE How to do it: 4 × 5 + 2 × 5 = 20 + 10 = 30.6 × 5 = 30.Both are 30: circle =.
+  GUIDE ELL Students say: Students say: “4 fives and 2 fives / make *6 fives*. | 20 + 10 = 30. / 6 × 5 = 30. / Both sides are [equal].” Teach =: the same.
+  TODAY goal: We decide: <, > or =?
+  TODAY steps: 4 × 5 + 2 × 5 = 20 + 10 = 30. | 6 × 5 = 30. | Both are 30: circle =.
+  TODAY why: 
+
+## youdo-6 | You Do 4 ★★★ | picture today: pwb | source: guide
+  CARD: You DoThe 5 times-table4★★★ A sandwich costs 5 dh. Jack buys 4 sandwiches. Jack pays with 50 dh. How much change does Jack get?Answer: 30 dh. 4 × 5 = 20, 50 − 20 = 30.
+  GUIDE Introduce: In this problem we solve a money story in 2 steps.
+  GUIDE Teaching point: ★★★ Multiply, then find the change.
+  GUIDE How to do it: Step 1: 4 × 5 = 20 dh.Step 2: 50 − 20 = 30 dh.Write: Jack gets 30 dh change.
+  GUIDE ELL Students say: Students say: “*Multiply*, / then take away. | 4 × 5 = [20]. / 50 − 20 = [30]. / Jack gets [30] dh change.”
+  TODAY goal: We find: how much change does Jack get?
+  TODAY steps: Step 1: 4 × 5 = 20 dh. | Step 2: 50 − 20 = 30 dh. | Write: Jack gets 30 dh change. So Jack gets 30. change.
+  TODAY why: Why? Point to the whole bar.
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: pic | source: guide
+  CARD: Extra PracticeThe 5 times-table5★★★ Tiny says: “5 × 7 = 30.” Is Tiny right?0+55+510+515+520+525+530+535Yes No5 × 7 = 35Answer: No. 7 jumps of 5: 35.
+  GUIDE Introduce: In this problem we check Tiny. Is 5 × 7 = 30?
+  GUIDE Teaching point: ★★★ 5 × 7 = 35.
+  GUIDE How to do it: 5 × 7 = 7 × 5: 7 jumps of 5.Count: 35.Circle No.
+  GUIDE ELL Students say: Students say: “5 × 7 is / 7 *jumps of 5*. | 5 × 7 = [35], not 30. / I circle [No].”
+  TODAY goal: We decide: is Tiny right? Then we circle it.
+  TODAY steps: 5 × 7 = 7 × 5: 7 jumps of 5. | Count: 35. | Circle No.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: words | source: guide
+  CARD: 1Find the missing numbers.10 × 5 = 503 × 5 = 15
+  GUIDE Introduce: In this problem we find missing numbers.
+  GUIDE Teaching point: Facts in the 5 times-table.
+  GUIDE How to do it: 10 × 5 = 50.15 is 3 fives.
+  GUIDE ELL Students say: Students say: “I *count in 5s*. | 10 × 5 = [50]. / [3] × 5 = 15.” Read aloud.
+  TODAY goal: We find: 10 × 5 = ? ? × 5 = 15
+  TODAY steps: 10 × 5 = 50. | 15 is 3 fives. So 10 × 5 = 50, 3 × 5 = 15.
+  TODAY why: 
+
+## exit-1 | Extra Practice 6 | picture today: pic | source: guide
+  CARD: Extra PracticeThe 5 times-table6How much money?5dh5dh5dh5dh5dh5 × 5 = 25Answer: 25 (25 dirhams)
+  GUIDE Introduce: In this problem we count 5 dh coins.
+  GUIDE Teaching point: Money in 5s.
+  GUIDE How to do it: 5 coins of 5 dh.5 × 5 = 25.
+  GUIDE ELL Students say: Students say: “Each coin is 5 dh. / I *count in 5s*. | 5 × 5 = [25]. / That is [25] dirhams.” Read aloud.
+  TODAY goal: We find: how much money?
+  TODAY steps: 5 coins of 5 dh. | 5 × 5 = 25.
+  TODAY why: Why? Point to the part of the picture that shows it.

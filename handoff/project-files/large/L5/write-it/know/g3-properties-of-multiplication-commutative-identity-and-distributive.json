@@ -1,0 +1,221 @@
+{
+  "warm-0": {
+    "say": [
+      "74 is between 70 and 80.",
+      "4 ones. Round down.",
+      "74 rounds to 70."
+    ],
+    "answer": "74 to the nearest 10 is 70."
+  },
+  "warm-1": {
+    "say": [
+      "Count up in 3s to 24.",
+      "That is 8 jumps.",
+      "24 ÷ 3 = 8."
+    ],
+    "answer": "24 ÷ 3 = 8."
+  },
+  "warm-2": {
+    "say": [
+      "4 equal parts.",
+      "1 part is shaded.",
+      "That is 1 fourth."
+    ],
+    "answer": "1/4 is shaded, which is 1 fourth."
+  },
+  "warm-3": {
+    "say": [
+      "Exchange 1 ten for 10 ones.",
+      "12 − 7 = 5.",
+      "Tens: 4 − 2 = 2.",
+      "352 − 27 = 325."
+    ],
+    "answer": "352 − 27 = 325."
+  },
+  "pre-0": {
+    "say": [
+      "Count in 4s, 6 times.",
+      "4, 8, 12, 16, 20, 24.",
+      "6 × 4 = 24."
+    ],
+    "answer": "6 × 4 = 24."
+  },
+  "pre-1": {
+    "say": [
+      "3 rows of 5.",
+      "5, 10, 15.",
+      "3 × 5 = 15."
+    ],
+    "answer": "3 rows of 5 is 15, so 3 × 5 = 15."
+  },
+  "pre-2": {
+    "say": [
+      "Start at 5.",
+      "Count on: 6, 7.",
+      "5 + 2 = 7."
+    ],
+    "answer": "5 + 2 = 7."
+  },
+  "ido-0": {
+    "say": [
+      "4 rows of 6 is 24.",
+      "Turn the array.",
+      "6 rows of 4 is 24."
+    ],
+    "answer": "4 × 6 = 24 and 6 × 4 = 24."
+  },
+  "ido-1": {
+    "say": [
+      "1 row of 9 is 9.",
+      "9 rows of 1 is 9.",
+      "× 1 keeps the number."
+    ],
+    "answer": "1 × 9 = 9 and 9 × 1 = 9."
+  },
+  "ido-2": {
+    "say": [
+      "Split into 5 rows and 2 rows.",
+      "5 × 6 = 30.",
+      "2 × 6 = 12.",
+      "30 + 12 = 42."
+    ],
+    "answer": "5 × 6 = 30, 2 × 6 = 12, 7 × 6 = 42."
+  },
+  "wedo-0": {
+    "say": [
+      "3 × 8 = 24.",
+      "Switch the factors.",
+      "8 × 3 = 24."
+    ],
+    "answer": "8 × 3 = 24."
+  },
+  "wedo-1": {
+    "say": [
+      "× 1 keeps the number.",
+      "12 groups of 1 is 12.",
+      "12 × 1 = 12."
+    ],
+    "answer": "12 × 1 = 12."
+  },
+  "wedo-2": {
+    "say": [
+      "Split into 5 rows and 3 rows.",
+      "5 × 4 = 20.",
+      "3 × 4 = 12.",
+      "20 + 12 = 32."
+    ],
+    "answer": "5 × 4 = 20, 3 × 4 = 12, 8 × 4 = 32."
+  },
+  "wedo-3": {
+    "say": [
+      "6 × 9 and 9 × 6.",
+      "Same factors, switched.",
+      "That is commutative."
+    ],
+    "answer": "6 × 9 = 9 × 6 shows commutative."
+  },
+  "youdo-0": {
+    "say": [
+      "2 rows of 5 is 10.",
+      "5 rows of 2 is 10.",
+      "Same counters, turned."
+    ],
+    "answer": "2 × 5 = 10 and 5 × 2 = 10."
+  },
+  "youdo-1": {
+    "say": [
+      "65 groups of 1.",
+      "× 1 keeps the number.",
+      "65 × 1 = 65."
+    ],
+    "answer": "65 × 1 = 65."
+  },
+  "youdo-2": {
+    "say": [
+      "4 × 9 = 36.",
+      "Switch the factors.",
+      "9 × 4 = 36."
+    ],
+    "answer": "9 × 4 = 36."
+  },
+  "youdo-3": {
+    "say": [
+      "5 + 2 is 7.",
+      "3 rows of 7 is 21.",
+      "Split each row into 5 and 2.",
+      "Same array, same dots."
+    ],
+    "answer": "(3 × 5) + (3 × 2) = 21."
+  },
+  "youdo-4": {
+    "say": [
+      "Split into 5 rows and 1 row.",
+      "5 × 6 = 30.",
+      "1 × 6 = 6.",
+      "30 + 6 = 36."
+    ],
+    "answer": "5 × 6 = 30, 1 × 6 = 6, 6 × 6 = 36."
+  },
+  "youdo-5": {
+    "say": [
+      "4 + 5 is 9.",
+      "3 rows of 9 is 27.",
+      "Split each row into 4 and 5.",
+      "Same array, same dots."
+    ],
+    "answer": "(3 × 4) + (3 × 5) = 27."
+  },
+  "youdo-6": {
+    "say": [
+      "9 × 1 = 9.",
+      "× 1 keeps the number.",
+      "That is identity."
+    ],
+    "answer": "9 × 1 = 9 shows identity."
+  },
+  "youdo-7": {
+    "say": [
+      "5 × 7 = 35.",
+      "Turn it: 7 × 5.",
+      "Same counters, same product.",
+      "7 × 5 = 35."
+    ],
+    "answer": "7 × 5 = 35."
+  },
+  "youdo-8": {
+    "say": [
+      "Split into 5 rows and 2 rows.",
+      "5 × 8 = 40.",
+      "2 × 8 = 16.",
+      "40 + 16 = 56."
+    ],
+    "answer": "7 × 8 = 56."
+  },
+  "youdo-9": {
+    "say": [
+      "Split into 5 rows and 4 rows.",
+      "5 × 6 = 30.",
+      "4 × 6 = 24.",
+      "30 + 24 = 54."
+    ],
+    "answer": "5 × 6 = 30, 4 × 6 = 24, 9 × 6 = 54."
+  },
+  "exit-0": {
+    "say": [
+      "Split into 5 rows and 2 rows.",
+      "5 × 4 = 20.",
+      "2 × 4 = 8.",
+      "20 + 8 = 28."
+    ],
+    "answer": "7 × 4 = (5 × 4) + (2 × 4) = 28."
+  },
+  "exit-1": {
+    "say": [
+      "7 + 5 is 12.",
+      "4 rows of 12 is 48.",
+      "Split the 12 into 7 and 5.",
+      "Same array, same answer."
+    ],
+    "answer": "(4 × 7) + (4 × 5) = 48."
+  }
+}

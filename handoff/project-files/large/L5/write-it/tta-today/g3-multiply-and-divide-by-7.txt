@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: groups | source: guide
+  CARD: 15 times-table6 × 5 = 30
+  GUIDE Introduce: In this box we multiply 6 by 5.
+  GUIDE Teaching point: 6 × 5 is 6 groups of 5.
+  GUIDE How to do it: Read 6 × 5.Count in 5s 6 times.Write 30.
+  GUIDE ELL Students say: Students say: “6 × 5 is / 6 *groups* of 5. | 5, 10, 15, 20, 25, 30. / 6 × 5 = [30].”
+  TODAY goal: We find: 6 × 5 = ?
+  TODAY steps: Read 6 × 5. | Count in 5s 6 times. | So 6 × 5 = 30.
+  TODAY why: Why? Point to one group.
+
+## warm-1 | Warm-up 2 | picture today: clock | source: guide
+  CARD: 2Time15 minutes after 6:30 is 645
+  GUIDE Introduce: In this box we find a time 15 minutes later.
+  GUIDE Teaching point: Count on in minutes: 30 + 15 = 45.
+  GUIDE How to do it: Show 6:30 on the clock.Move the minute hand 15 minutes.Write 6:45.
+  GUIDE ELL Students say: Students say: “I *count on* / 15 minutes. | 30 + 15 = 45. / 15 minutes after 6:30 / is [6:45].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Show 6:30 on the clock. | Move the minute hand 15 minutes. | Write 6. So 15 minutes after 6:30 is 6:45.
+  TODAY why: Why? Point to the hour hand.
+
+## warm-2 | Warm-up 3 | picture today: bar | source: paper
+  CARD: 3FractionsHalf of 18 = 9
+  GUIDE Introduce: In this box we find half of 18.
+  GUIDE Teaching point: Half of 18 is one of 2 equal parts: 9 + 9 = 18.
+  GUIDE How to do it: Half means 2 equal groups.Share 18 into 2 groups.Write 9.
+  GUIDE ELL Students say: Students say: “*Half* is 1 of 2 / equal parts. | 9 + 9 = 18. / Half of 18 is [9].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Half means 2 equal parts. | What doubles to make 18? | Half of 18 is 9. So Half of 18 = 9.
+  TODAY why: Why? Point to the whole bar.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Subtract72 − 30 = 42
+  GUIDE Introduce: In this box we subtract 30 from 72.
+  GUIDE Teaching point: Subtracting tens changes only the tens digit.
+  GUIDE How to do it: 72 is 7 tens and 2 ones.Take away 3 tens: 4 tens.Write 42.
+  GUIDE ELL Students say: Students say: “I take away *tens*. / Only the tens digit changes. | 7 tens − 3 tens / = [4] tens. / 72 − 30 = [42].”
+  TODAY goal: We find: 72 − 30 = ?
+  TODAY steps: 72 is 7 tens and 2 ones. | Take away 3 tens: 4 tens. | So 72 − 30 = 42.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: groups | source: guide
+  CARD: 54 × 5 = 20
+  GUIDE Introduce: In this problem we recall a 5s fact.
+  GUIDE Teaching point: 4 × 5 = 20.
+  GUIDE How to do it: Count in 5s.
+  GUIDE ELL Students say: Students say: “4 *groups* of 5. | 5, 10, 15, 20. / 4 × 5 = [20].”
+  TODAY goal: We find: 4 × 5 = ?
+  TODAY steps: Count in 5s. So 4 × 5 = 20.
+  TODAY why: Why? Point to one group.
+
+## pre-1 | Check 6 | picture today: groups | source: guide
+  CARD: 64 × 2 = 8
+  GUIDE Introduce: In this problem we recall a 2s fact.
+  GUIDE Teaching point: 4 × 2 = 8.
+  GUIDE How to do it: Count in 2s.
+  GUIDE ELL Students say: Students say: “4 *groups* of 2. | 2, 4, 6, 8. / 4 × 2 = [8].”
+  TODAY goal: We find: 4 × 2 = ?
+  TODAY steps: Count in 2s. So 4 × 2 = 8.
+  TODAY why: Why? Point to one group.
+
+## pre-2 | Check 7 | picture today: arr | source: guide
+  CARD: 75 + 5 + 5 = 3 × 5
+  GUIDE Introduce: In this problem we link + and ×.
+  GUIDE Teaching point: 3 fives: 3 × 5.
+  GUIDE How to do it: Count the 5s: 3.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / I count the 5s. | 5 + 5 + 5 / = [3] × 5.”
+  TODAY goal: We find: 5 + 5 + 5 = ? × 5
+  TODAY steps: Count the 5s. So 5 + 5 + 5 = 3 × 5.
+  TODAY why: Why? Count the groups.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Multiply and divide by 71There are 4 groups of 7. Find the total.7 + 7 + 7 + 7 = 284 × 7 = 28Answer: 28; 28
+  GUIDE Introduce: In this problem we count groups of 7.
+  GUIDE Teaching point: 4 rows of 7: 28. Turned, 7 × 4 is also 28.
+  GUIDE How to do it: Add 7 four times.Write 4 × 7 = 28.
+  GUIDE ELL Students say: Students say: “4 *groups* of 7. / Multiply turns around. | 7, 14, 21, 28. / 4 × 7 = [28]. / 7 × 4 = [28].”
+  TODAY goal: We find: 7 + 7 + 7 + 7 = ? 4 × 7 = ?
+  TODAY steps: Add 7 four times. | Write 4 × 7 = 28. So 7 + 7 + 7 + 7 = 28, 4 × 7 = 28.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: groups | source: guide
+  CARD: I Do››Multiply and divide by 72Split 7 into 5 + 2.525 × 6 = 2 × 6 = 7 × 6 is 30 + 12.30 + 12 = Answer: 30; 12; 42
+  GUIDE Introduce: In this problem we split 7.
+  GUIDE Teaching point: Red 5 × 6 = 30, blue 2 × 6 = 12; 30 + 12 = 42.
+  GUIDE How to do it: Red total.Blue total.Add.
+  GUIDE ELL Students say: Students say: “I *split* 7 / into 5 and 2. / Then I add. | 5 × 6 = [30]. / 2 × 6 = [12]. / 30 + 12 = [42].”
+  TODAY goal: We split 7 into 5 + 2.
+  TODAY steps: Red total. | Blue total. | Add.
+  TODAY why: Why? Point to one group.
+
+## wedo-0 | We Do 1 | picture today: pwb | source: guide
+  CARD: We Do››Multiply and divide by 711 week is 7 days. Find the days in 3 weeks.3 × 7 = 21 daysAnswer: 21 days
+  GUIDE Introduce: In this problem we use weeks.
+  GUIDE Teaching point: 3 weeks = 3 groups of 7 days = 21.
+  GUIDE How to do it: 3 × 7.21 days.
+  GUIDE ELL Students say: Students say: “1 week is 7 days. / 3 *groups* of 7. | 3 × 7 = [21]. / 3 weeks is [21] days.”
+  TODAY goal: We find the days in 3 weeks.
+  TODAY steps: 3 × 7. | 21 days.
+  TODAY why: Why? Point to one equal part.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoMultiply and divide by 72Split 7 into 5 + 2.525 × 3 = 15 2 × 3 = 67 × 3 = 21Answer: 15; 6; 21
+  GUIDE Introduce: In this problem we split 7.
+  GUIDE Teaching point: 15 + 6 = 21.
+  GUIDE How to do it: 5 × 3.2 × 3.Add.
+  GUIDE ELL Students say: Students say: “I *split* 7 / into 5 and 2. / Then I add. | 5 × 3 = [15]. / 2 × 3 = [6]. / 7 × 3 = [21].” Partners say the stem.
+  TODAY goal: We find: 5 × 3 = ? 2 × 3 = ? 7 × 3 = ?
+  TODAY steps: 5 × 3. | 2 × 3. | Add. So 5 × 3 = 15, 2 × 3 = 6, 7 × 3 = 21.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoMultiply and divide by 73Use 35 ÷ 7 = 5. Add 1 row of 7.42 ÷ 7 = 6Answer: 6
+  GUIDE Introduce: In this problem we divide from a known fact.
+  GUIDE Teaching point: 35 ÷ 7 = 5; 1 more row of 7 makes 42, so 42 ÷ 7 = 6.
+  GUIDE How to do it: 5 rows of 7 is 35.Add 1 more row of 7 to make 42.That is 6 rows, so 42 ÷ 7 = 6.
+  GUIDE ELL Students say: Students say: “35 ÷ 7 = 5. / *1 more row* of 7 / makes 42. | 6 × 7 = 42, / so 42 ÷ 7 = [6].”
+  TODAY goal: We find: 42 ÷ 7 = ?
+  TODAY steps: 5 rows of 7 is 35. | Add 1 more row of 7 to make 42. | That is 6 rows, so 42 ÷ 7 = 6.
+  TODAY why: Why? Point to one group.
+
+## wedo-3 | Extra Practice 1 | picture today: words | source: guide
+  CARD: We DoMultiply and divide by 74Tiny says: “7 × 4 = 5 × 4 + 2 = 22.” Circle True or False.True FalseAnswer: False. 5 × 4 + 2 × 4 = 20 + 8 = 28.
+  GUIDE Introduce: In this problem we check Tiny.
+  GUIDE Teaching point: Tiny added 2, not 2 × 4. 20 + 8 = 28. False.
+  GUIDE How to do it: 5 × 4 = 20.2 × 4 = 8.28.
+  GUIDE ELL Students say: Students say: “I multiply *both* parts. / 5 × 4 = 20. / 2 × 4 = 8, not 2. | 7 × 4 = [28]. / Tiny is [false].”
+  TODAY goal: We decide: is it true? 7 × 4 = 5 × 4 + 2 = 22.
+  TODAY steps: 5 × 4 = 20. | 2 × 4 = 8. | 28.
+  TODAY why: 
+
+## youdo-0 | You Do 1 ★ | picture today: groups | source: guide
+  CARD: You DoMultiply and divide by 71★ Count the groups of 7.5 × 7 = 35 7 × 5 = 35Answer: 35; 35
+  GUIDE Introduce: In this problem we count groups.
+  GUIDE Teaching point: 5 × 7 = 35 = 7 × 5.
+  GUIDE How to do it: 5 rows of 7.
+  GUIDE ELL Students say: Students say: “5 *groups* of 7. / Multiply turns around. | 5 × 7 = [35]. / 7 × 5 = [35].”
+  TODAY goal: We find: 5 × 7 = ? 7 × 5 = ?
+  TODAY steps: 5 rows of 7. So 5 × 7 = 35, 7 × 5 = 35.
+  TODAY why: Why? Point to one group.
+
+## youdo-1 | Extra Practice 2 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply and divide by 72★ Find the answers.2 × 7 = 1410 × 7 = 70Answer: 14; 70
+  GUIDE Introduce: In this problem we multiply.
+  GUIDE Teaching point: 14; 70.
+  GUIDE How to do it: 2 × 7.10 × 7.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 2 groups of 7. / 10 groups of 7. | 2 × 7 = [14]. / 10 × 7 = [70].”
+  TODAY goal: We find: 2 × 7 = ? 10 × 7 = ?
+  TODAY steps: 2 × 7. | 10 × 7. So 2 × 7 = 14, 10 × 7 = 70.
+  TODAY why: Why? Point to one group.
+
+## youdo-2 | Extra Practice 3 ★ | picture today: seq | source: guide
+  CARD: Extra PracticeMultiply and divide by 73★ Count in 7s. Write the missing numbers.7142842Answer: 21; 35
+  GUIDE Introduce: In this problem we count in 7s.
+  GUIDE Teaching point: 21; 35.
+  GUIDE How to do it: Add 7.
+  GUIDE ELL Students say: Students say: “I count in 7s. / I *add 7* each time. | 7, 14, [21], / 28, [35], 42.”
+  TODAY goal: We count in 7s.
+  TODAY steps: Find the rule. 7 to 14 is + 7. | Start at 7. | 7 + 7 = 14. | What comes next? Each number is 7 more. 14 + 7 = ? | 14 + 7 = 21. Write 21. | Check: 21 + 7 = 28. It fits. | What comes next? Each number is 7 more. 28 + 7 = ? | 28 + 7 = 35. Write 35. | Check: 35 + 7 = 42. It fits.
+  TODAY why: Why? Point to one jump of the rule.
+
+## youdo-3 | You Do 2 ★★ | picture today: arr | source: guide
+  CARD: You DoMultiply and divide by 72★★ Split 7 into 5 + 2.5 × 8 = 40 2 × 8 = 167 × 8 = 56Answer: 40; 16; 56
+  GUIDE Introduce: In this problem we split 7.
+  GUIDE Teaching point: 40 + 16 = 56.
+  GUIDE How to do it: 5 × 8.2 × 8.Add.
+  GUIDE ELL Students say: Students say: “I *split* 7 / into 5 and 2. / Then I add. | 5 × 8 = [40]. / 2 × 8 = [16]. / 7 × 8 = [56].”
+  TODAY goal: We find: 5 × 8 = ? 2 × 8 = ? 7 × 8 = ?
+  TODAY steps: 5 × 8. | 2 × 8. | Add. | Back to the whole: 7 × 8 = 56. | Check: count up in 7s to 56. So 5 × 8 = 40, 2 × 8 = 16, 7 × 8 = 56.
+  TODAY why: Why? Point to the step that found the answer.
+
+## youdo-4 | Extra Practice 4 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply and divide by 74★★ Divide by 7.14 ÷ 7 = 263 ÷ 7 = 9Answer: 2; 9
+  GUIDE Introduce: In this problem we divide by 7.
+  GUIDE Teaching point: 2; 7.
+  GUIDE How to do it: Think × 7.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 2 × 7 = 14. / 9 × 7 = 63. | 14 ÷ 7 = [2]. / 63 ÷ 7 = [9].”
+  TODAY goal: We find: 14 ÷ 7 = ? 63 ÷ 7 = ?
+  TODAY steps: Think × 7. So 14 ÷ 7 = 2, 63 ÷ 7 = 9.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 5 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeMultiply and divide by 75★★ Which is the same as 7 × 9? Circle.a) 5 × 9 + 2b) 5 × 9 + 2 × 9c) 7 + 9d) 5 + 2 × 9Answer: b) 5 × 9 + 2 × 9
+  GUIDE Introduce: In this problem we choose.
+  GUIDE Teaching point: 7 × 9 = 5 × 9 + 2 × 9.
+  GUIDE How to do it: Split 7.Circle b).
+  GUIDE ELL Students say: Students say: “I *split* 7 into 5 and 2. / I multiply *both* parts by 9. | 5 × 9 + 2 × 9 / is 7 × 9. / I circle [b].”
+  TODAY goal: We find: which is the same as 7 × 9?
+  TODAY steps: Split 7. | Circle b). So: which is the same as 7 × 9? b) 5 × 9 + 2 × 9.
+  TODAY why: 
+
+## youdo-6 | You Do 3 ★★★ | picture today: groups | source: guide
+  CARD: You DoMultiply and divide by 73★★★ A team has 7 players. There are 6 teams. 10 players go home. How many players are left?6 × 7 = 4242 − 10 = 32 playersAnswer: 42; 42 − 10 = 32 players
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: 42 players; 42 − 10 = 32.
+  GUIDE How to do it: Multiply.Subtract.
+  GUIDE ELL Students say: Students say: “6 teams of 7. / *Multiply*, then *take away*. | 6 × 7 = [42]. / 42 − 10 = [32]. / [32] players are left.”
+  TODAY goal: We find: how many players are left?
+  TODAY steps: Multiply. | Subtract.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 6 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply and divide by 76★★★ Sara is 4 weeks old. Ali is 30 days old. Who is older? Explain.4 × 7 = 28 days28 is older.Answer: 28 days; Ali is older (30 days is more than 28 days).
+  GUIDE Introduce: In this problem we compare ages.
+  GUIDE Teaching point: 4 weeks = 28 days. 30 > 28, so Ali is older.
+  GUIDE How to do it: Change weeks to days.Compare.
+  GUIDE ELL Students say: Students say: “1 week is 7 days. / I change weeks / to *days* first. | 4 × 7 = [28] days. / 30 is greater than 28. / [Ali] is older.”
+  TODAY goal: We find: who is older?
+  TODAY steps: Change weeks to days. | Compare.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Split 7 into 5 + 2.5 × 7 = 35 2 × 7 = 14 7 × 7 = 49
+  GUIDE Introduce: In this problem we split 7.
+  GUIDE Teaching point: 5 × 7 = 35 and 2 × 7 = 14, so 7 × 7 = 49.
+  GUIDE How to do it: 5s, 2s, add.
+  GUIDE ELL Students say: Students say: “I *split* 7 / into 5 and 2. / Then I add. | 5 × 7 = [35]. / 2 × 7 = [14]. / 7 × 7 = [49].” Read aloud.
+  TODAY goal: We find: 5 × 7 = ? 2 × 7 = ? 7 × 7 = ?
+  TODAY steps: 5s, 2s, add. So 5 × 7 = 35, 2 × 7 = 14, 7 × 7 = 49.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2Divide by 7.21 ÷ 7 = 3 56 ÷ 7 = 8
+  GUIDE Introduce: In this problem we divide by 7.
+  GUIDE Teaching point: 3; 8.
+  GUIDE How to do it: × facts.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 3 × 7 = 21. / 8 × 7 = 56. | 21 ÷ 7 = [3]. / 56 ÷ 7 = [8].” Read aloud.
+  TODAY goal: We find: 21 ÷ 7 = ? 56 ÷ 7 = ?
+  TODAY steps: × facts. So 21 ÷ 7 = 3, 56 ÷ 7 = 8.
+  TODAY why: Why? Point to one group.

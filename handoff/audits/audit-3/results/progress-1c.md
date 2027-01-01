@@ -1,0 +1,9 @@
+# Reader 1c progress (lines 186 to 250 of list1.txt)
+Last lesson read: line 196, g1-compare-objects (11 of 65).
+Patterns so far: Guide on You Do answers slide names a problem that is not there: g1-make-the-same-amount 17, g1-four-operations-with-mass 18 (medium). Box or picture in Steps wrong or unfinished at the last step: g1-estimate 18, g1-make-the-same-amount 24 (serious: 2525). Guide says box A or C, boxes are 5 to 7: 3 lessons (small).
+Last lesson read: line 205, k-count-in-5s (20 of 65). Guide on You Do answers names a problem that is not there: also pk-find-a-balance 17, g1-make-equal-groups-sharing 19 (4 so far). Red ring on a given number: pk-continue-patterns 11 and 12 (light case).
+Helpers: results/work1c/b.sh SLUG:SLIDE[:answers] (large slides), s.sh SLUG:SLIDE:KEY (slow Steps, the 1.2 s capture catches moving pictures).
+Last lesson read: line 217, k-missing-number-problems (32 of 65). New medium: k-1-more 16 (cube not added), g1-multiplication-sentences 11 and 21 (Steps say draw circles, picture is a number line), k-subtraction-on-a-number-line 21 (2 different second ways), g1-compare-volume 18 (Guide), Talk first gives the answer: pk-decompose 10, pk-find-2-d 10.
+- Line 234 (pk-take-away) read, 49 lessons. New: ? stays in the main picture after Show answer (4: g1-four-operations-with-lengths, g1-minutes-in-an-hour, k-months-of-the-year, pk-verbal-counting exit). Guide names other pictures or numbers (pk-compare-numbers 15, g1-two-step 7 and 18). 1 more light red ring on given numbers (k-estimate-to-50 slide 8).
+- Line 243 (g1-count-vertices-on-3d-shapes) read, 58 lessons. New: 2 red rings on given numbers (g1-draw-pictograms 16, 21); 2 weak Talk first (pk-compare-height, pk-match-objects).
+- Line 250 (g1-make-patterns-with-2d-and-3d-shapes) read, 65 lessons. DONE. New: red rings on given numbers (g1-tables 15, 25); You Do answers Guide (g1-compare-lengths 18, k-count-objects 17); ? stays (g1-word-problems-put-together 19).

@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: hops | source: engine
+  CARD: 1Add7 + 3 = 10
+  GUIDE Introduce: In this box we add 7 and 3.
+  GUIDE Teaching point: 7 and 3 is a bond to 10.
+  GUIDE How to do it: Show 7 on a ten frame.Add 3.The frame is full: 10.
+  GUIDE ELL Students say: Students say: “7 and 3 *make 10*. | 7 + 3 = [10].”
+  TODAY goal: We find: 7 + 3 = ?
+  TODAY steps: Find 7 on the number line. | Count on 3: 8, 9, 10. So 7 + 3 = 10.
+  TODAY why: Why? Point to where we landed.
+
+## warm-1 | Warm-up 2 | picture today: b10pic | source: guide
+  CARD: 2MoneyHow much money? 3 coins of 10 dh.10dh10dh10dh30
+  GUIDE Introduce: In this box we count 10 dh coins.
+  GUIDE Teaching point: Equal coins: count in 10s.
+  GUIDE How to do it: Each coin is 10 dh.10, 20, 30.Write 30.
+  GUIDE ELL Students say: Students say: “Each coin is 10 dh. / I *count in 10s*. | 10, 20, 30. / That is [30] dirhams.”
+  TODAY goal: We find: how much money?
+  TODAY steps: Count the tens. 10. | 20. | 30. 3 tens. | The number is 30. Write 30. So there is 30 money.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: pv | source: guide
+  CARD: 3CompareCircle the smaller number.688668
+  GUIDE Introduce: In this box we find the smaller number.
+  GUIDE Teaching point: Fewer tens means a smaller number.
+  GUIDE How to do it: Look at the tens.68 has 6 tens; 86 has 8 tens.Circle 68.
+  GUIDE ELL Students say: Students say: “68 has 6 tens. / 86 has 8 tens. / *Fewer tens* is less. | [68] is less / than 86.”
+  TODAY goal: We circle the smaller number. Then we circle it.
+  TODAY steps: Look at the tens. | 68 has 6 tens; 86 has 8 tens. | Circle 68.
+  TODAY why: Why? Point to the tens.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Related facts30 + 40 = 70
+  GUIDE Introduce: In this box we add tens.
+  GUIDE Teaching point: 3 + 4 = 7 helps: 3 tens and 4 tens make 7 tens.
+  GUIDE How to do it: 3 + 4 = 7.So 3 tens + 4 tens = 7 tens.Write 70.
+  GUIDE ELL Students say: Students say: “Add *tens* like ones. / 3 + 4 = 7. | 3 tens + 4 tens / = [7] tens / = [70].”
+  TODAY goal: We find: 30 + 40 = ?
+  TODAY steps: 3 + 4 = 7. | So 3 tens + 4 tens = 7 tens. | So 30 + 40 = 70.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: hops | source: guide
+  CARD: 55 + 5 + 5 = 15
+  GUIDE Introduce: In this problem we add 5 three times.
+  GUIDE Teaching point: Repeated addition.
+  GUIDE How to do it: 5 + 5 = 10.10 + 5 = 15.
+  GUIDE ELL Students say: Students say: “*Add* 5 / three times. | 5 + 5 = 10. / 10 + 5 = [15].” Count in 5s on fingers.
+  TODAY goal: We find: 5 + 5 + 5 = ?
+  TODAY steps: 5 + 5 = 10. | 10 + 5 = 15. So 5 + 5 + 5 = 15.
+  TODAY why: Why? How do we know? Add 5 three times.
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 63 groups of 2 = 6
+  GUIDE Introduce: In this problem we count 3 groups of 2.
+  GUIDE Teaching point: Equal groups.
+  GUIDE How to do it: Each plate has 2.Count in 2s: 2, 4, 6.
+  GUIDE ELL Students say: Students say: “Each plate has 2. / *Equal groups* of 2. | 2, 4, 6. / 3 groups of 2 / is [6].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Each plate has 2. | Count in 2s: 2, 4, 6. So 3 groups of 2 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 7Is it a row or a column?
+  GUIDE Introduce: In this problem we decide: row or column?
+  GUIDE Teaching point: A row goes across.
+  GUIDE How to do it: It goes across.Across is a row.
+  GUIDE ELL Students say: Students say: “A *row* goes across. / A column goes down. | It goes across. / It is a [row].”
+  TODAY goal: We decide: is it a row or a column?
+  TODAY steps: It goes across. | Across is a row.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Use arrays1How many apples? Read the rows.5 + 5 + 5 = 153 × 5 = 15Answer: 15 · 3 × 5 = 15
+  GUIDE Introduce: In this problem we read the rows of apples.
+  GUIDE Teaching point: 3 rows of 5 is 5 added 3 times: 3 × 5.
+  GUIDE How to do it: Loop each row: 3 rows.Each row has 5.5 + 5 + 5 = 15.3 × 5 = 15.
+  GUIDE ELL Students say: Students say: “3 rows of 5 / is 5 added 3 times. / *Multiply* is equal groups. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].”
+  TODAY goal: We find: how many apples?
+  TODAY steps: Loop each row: 3 rows. | Each row has 5. | 5 + 5 + 5 = 15. | 3 × 5 = 15. So 5 + 5 + 5 = 15, 3 × 5 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Use arrays2Same apples. Read the columns.3 + 3 + 3 + 3 + 3 = 155 × 3 = 15Answer: 15 · 5 × 3 = 15
+  GUIDE Introduce: In this problem we read the columns of the same apples.
+  GUIDE Teaching point: The same array read down: 5 × 3 = 15, the same total.
+  GUIDE How to do it: Loop each column: 5 columns.Each column has 3.3 + 3 + 3 + 3 + 3 = 15.5 × 3 = 15.
+  GUIDE ELL Students say: Students say: “Same array, / read the *columns*. / 5 columns of 3. | 5 × 3 = [15]. / The total is [the same].”
+  TODAY goal: We find: 3 + 3 + 3 + 3 + 3 = ? 5 × 3 = ?
+  TODAY steps: Loop each column: 5 columns. | Each column has 3. | 3 + 3 + 3 + 3 + 3 = 15. | 5 × 3 = 15. So 3 + 3 + 3 + 3 + 3 = 15, 5 × 3 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Use arrays1How many stars?6 + 6 = 122 × 6 = 12Answer: 12 · 2 × 6 = 12
+  GUIDE Introduce: In this problem we count the stars in rows.
+  GUIDE Teaching point: Rows give the addition and the multiplication.
+  GUIDE How to do it: 2 rows of 6.6 + 6 = 12.2 × 6 = 12.
+  GUIDE ELL Students say: Students say: “Each *row* / is a group of 6. | 6 + 6 = [12]. / 2 × 6 = [12].” Partners say the stem.
+  TODAY goal: We find: how many stars?
+  TODAY steps: 2 rows of 6. | 6 + 6 = 12. | 2 × 6 = 12. So 6 + 6 = 12, 2 × 6 = 12.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoUse arrays2Write 2 multiplications for the array.3 × 4 = 124 × 3 = 12Answer: 3 × 4 = 12 · 4 × 3 = 12
+  GUIDE Introduce: In this problem we write 2 multiplications for one array.
+  GUIDE Teaching point: One array, two multiplications, same total.
+  GUIDE How to do it: Rows: 3 rows of 4: 3 × 4 = 12.Columns: 4 columns of 3: 4 × 3 = 12.
+  GUIDE ELL Students say: Students say: “One array, / *two* multiplications, / same total. | 3 × 4 = [12]. / 4 × 3 = [12].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Rows: 3 rows of 4: 3 × 4 = 12. | Columns: 4 columns of 3: 4 × 3 = 12.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 1 | picture today: words | source: guide
+  CARD: We DoUse arrays3Draw an array to show 3 + 3 + 3 + 3 + 3 = 15.5 × 3 = 15Answer: 5 rows of 3 (or 3 rows of 5). 5 × 3 = 15.
+  GUIDE Introduce: In this problem we draw an array for 3 + 3 + 3 + 3 + 3. Assessments ask it this way.
+  GUIDE Teaching point: Each 3 in the addition is one row of 3.
+  GUIDE How to do it: Count the 3s: 5.Draw 5 rows of 3.Count: 15.5 × 3 = 15.
+  GUIDE ELL Students say: Students say: “Each 3 / is one *row* of 3. | I draw [5] rows of 3. / 5 × 3 = [15].” Point to each 3 and draw one row for it.
+  TODAY goal: We find: ? × 3 = 15
+  TODAY steps: Count the 3s: 5. | Draw 5 rows of 3. | Count: 15. | 5 × 3 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 7 | picture today: groups | source: guide
+  CARD: We DoUse arrays4Draw an array to show 7 × 3.7 × 3 = 21Answer: 7 rows of 3 (or 3 rows of 7). 21.
+  GUIDE Introduce: In this problem we draw an array for 7 × 3.
+  GUIDE Teaching point: A multiplication tells you the array: 7 rows of 3.
+  GUIDE How to do it: 7 × 3: 7 rows of 3.Draw 7 rows of 3 dots.Count in 3s: 21.
+  GUIDE ELL Students say: Students say: “7 × 3 is / 7 *rows* of 3. | I draw [7] rows of 3. / 7 × 3 = [21].”
+  TODAY goal: We find: 7 × 3 = ?
+  TODAY steps: 7 × 3: 7 rows of 3. | Draw 7 rows of 3 dots. | Count in 3s. So 7 × 3 = 21.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: arr | source: guide
+  CARD: 1★How many counters?
+  GUIDE Introduce: In this problem we count 2 rows of 5.
+  GUIDE Teaching point: ★ Rows to addition and multiplication.
+  GUIDE How to do it: 2 rows. 5 in each.5 + 5 = 10.2 × 5 = 10.
+  GUIDE ELL Students say: Students say: “Each *row* / is a group of 5. | 5 + 5 = [10]. / 2 × 5 = [10].”
+  TODAY goal: We find: how many counters?
+  TODAY steps: 2 rows. 5 in each. | 5 + 5 = 10. | 2 × 5 = 10.
+  TODAY why: Why? Point to one row of 5.
+
+## youdo-1 | You Do 2 ★ | picture today: words | source: guide
+  CARD: 2★Read the columns.
+  GUIDE Introduce: In this problem we read the columns.
+  GUIDE Teaching point: ★ Columns go down.
+  GUIDE How to do it: 4 columns. 2 in each.2 + 2 + 2 + 2 = 8.4 × 2 = 8.
+  GUIDE ELL Students say: Students say: “*Columns* go down. / 4 columns of 2. | 2, 4, 6, [8]. / 4 × 2 = [8].”
+  TODAY goal: We find: 2 + 2 + 2 + 2 = ? 4 × 2 = ?
+  TODAY steps: 4 columns. 2 in each. | 2 + 2 + 2 + 2 = 8. | 4 × 2 = 8.
+  TODAY why: 
+
+## youdo-2 | Extra Practice 2 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeUse arrays2★ How many eggs?There are 2 rows of 3.2 × 3 = 6Answer: 2 rows of 3. 6.
+  GUIDE Introduce: In this problem we count the eggs.
+  GUIDE Teaching point: ★ Object arrays.
+  GUIDE How to do it: 2 rows of 3.2 × 3 = 6.
+  GUIDE ELL Students say: Students say: “Each *row* / is a group of 3. | 2 rows of 3. / 2 × 3 = [6].”
+  TODAY goal: We find: how many eggs?
+  TODAY steps: 2 rows of 3. | 2 × 3 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 3 ★★ | picture today: arr | source: guide
+  CARD: 3★★Write 2 multiplications for the array.
+  GUIDE Introduce: In this problem we write 2 multiplications.
+  GUIDE Teaching point: ★★ One array, two multiplications.
+  GUIDE How to do it: Rows: 2 × 9 = 18.Columns: 9 × 2 = 18.
+  GUIDE ELL Students say: Students say: “One array, / *two* multiplications. | 2 × 9 = [18]. / 9 × 2 = [18].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Rows: 2 × 9 = 18. | Columns: 9 × 2 = 18.
+  TODAY why: Why? Point to one row of 9.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: pic | source: guide
+  CARD: Extra PracticeUse arrays3★★ Which matches the array? Circle it.a) 4 × 3 = 12b) 4 + 3 = 7c) 3 × 3 = 9Answer: a) 4 × 3 = 12
+  GUIDE Introduce: In this problem we choose the multiplication. Assessments ask it this way.
+  GUIDE Teaching point: ★★ Match a multiplication to an array.
+  GUIDE How to do it: 4 rows of 3.4 × 3 = 12.Circle a).
+  GUIDE ELL Students say: Students say: “Each *row* / is a group of 3. / 4 rows of 3. | 4 × 3 = [12]. / I circle [a)].” Read each choice aloud.
+  TODAY goal: We find: which matches the array?
+  TODAY steps: 4 rows of 3. | 4 × 3 = 12. | Circle a). So: which matches the array? 12.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeUse arrays4★★ Draw an array to show 2 + 2 + 2 = 6.3 × 2 = 6Answer: 3 rows of 2. 3 × 2 = 6.
+  GUIDE Introduce: In this problem we draw an array for 2 + 2 + 2.
+  GUIDE Teaching point: ★★ Repeated addition to an array.
+  GUIDE How to do it: Count the 2s: 3.Draw 3 rows of 2.3 × 2 = 6.
+  GUIDE ELL Students say: Students say: “Each 2 / is one *row* of 2. | I draw [3] rows of 2. / 3 × 2 = [6].” Point to each 2: one row.
+  TODAY goal: We find: ? × 2 = 6
+  TODAY steps: Count the 2s: 3. | Draw 3 rows of 2. | 3 × 2 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-6 | You Do 4 ★★★ | picture today: words | source: guide
+  CARD: 4★★★A box has 3 rows of 4 cakes. Sam eats 2 cakes. How many cakes are left?
+  GUIDE Introduce: In this problem we solve a story in 2 steps.
+  GUIDE Teaching point: ★★★ Use the array, then take away.
+  GUIDE How to do it: Step 1: 3 rows of 4: 3 × 4 = 12.Step 2: Sam eats 2: 12 − 2 = 10.Write: 10 cakes are left.
+  GUIDE ELL Students say: Students say: “*Multiply*, / then take away. | 3 × 4 = [12]. / 12 − 2 = [10]. / [10] cakes are left.”
+  TODAY goal: We find: how many cakes are left?
+  TODAY steps: Step 1: 3 rows of 4: 3 × 4 = 12. | Step 2: Sam eats 2: 12 − 2 = 10. | Write: 10 cakes are left.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: pic | source: guide
+  CARD: Extra PracticeUse arrays5★★★ Can you see 5 × 4 and 4 × 5 in this array?Yes No5 × 4 = 204 × 5 = 20Answer: Yes. 4 rows of 5 and 5 columns of 4. Both 20.
+  GUIDE Introduce: In this problem we look for 5 × 4 and 4 × 5.
+  GUIDE Teaching point: ★★★ Both multiplications are in one array.
+  GUIDE How to do it: Rows: 4 rows of 5: 4 × 5 = 20.Columns: 5 columns of 4: 5 × 4 = 20.Circle Yes.
+  GUIDE ELL Students say: Students say: “One array, / *two* multiplications. | 4 × 5 = [20]. / 5 × 4 = [20]. / I circle [Yes].”
+  TODAY goal: We decide: can you see 5 × 4 and 4 × 5 in this array? Then we circle it.
+  TODAY steps: Rows: 4 rows of 5: 4 × 5 = 20. | Columns: 5 columns of 4: 5 × 4 = 20. | Circle Yes.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: words | source: guide
+  CARD: 1How many counters?6 + 6 + 6 = 183 × 6 = 18
+  GUIDE Introduce: In this problem we read 3 rows of 6.
+  GUIDE Teaching point: Array to addition and multiplication.
+  GUIDE How to do it: 6 + 6 + 6 = 18.3 × 6 = 18.
+  GUIDE ELL Students say: Students say: “Each *row* / is a group of 6. | 6 + 6 + 6 = [18]. / 3 × 6 = [18].” Read aloud.
+  TODAY goal: We find: how many counters?
+  TODAY steps: 6 + 6 + 6 = 18. | 3 × 6 = 18. So 6 + 6 + 6 = 18, 3 × 6 = 18.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-1 | Extra Practice 6 | picture today: groups | source: guide
+  CARD: Extra PracticeUse arrays6True or false? Circle.4 × 2 = 2 × 4 True False2 × 5 = 5 + 5 True False3 × 3 = 6 True FalseAnswer: True · True · False (3 × 3 = 9)
+  GUIDE Introduce: In this problem we decide true or false.
+  GUIDE Teaching point: Link × to repeated addition.
+  GUIDE How to do it: Check each one with an array.3 × 3 = 9, not 6.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / I check with an array. | [True], [true]. / 3 × 3 = 9, / so [false].”
+  TODAY goal: We decide: is it true? 4 × 2 = 2 × 4 2 × 5 = 5 + 5 3 × 3 = 6.
+  TODAY steps: Check each one with an array. | 3 × 3 = 9, not 6.
+  TODAY why: Why? Point to one group.

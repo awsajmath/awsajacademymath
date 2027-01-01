@@ -1,0 +1,426 @@
+## add-by-making-10 warm | Warm-up | None None
+  I: In this warm-up we practice 4 skills from before.
+  (no steps)
+## add-by-making-10 learn | Learn | None None
+  I: In this part we learn 3 words: make 10, number bond, partition.
+  (no steps)
+## add-by-making-10 warm-0 | Warm-up 1 | hops engine
+  I: In this box we add the double 5 + 5.
+  P: 5 + 5 = 
+  G: We find: 5 + 5 = ?
+  S: Find 5 on the number line. | Count on 5: 6, 7, 8, 9, 10. So 5 + 5 = 10.
+  W: Why? Point to where we landed.
+## add-by-making-10 warm-1 | Warm-up 2 | words engine
+  I: In this box we find the bond to 10 for 7.
+  P: 7 + 
+  G: We find: 7 + ? = 10
+  S: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  W: 
+## add-by-making-10 warm-2 | Warm-up 3 | b10 guide
+  I: In this box we make a number from tens and ones.
+  P: 4 tens and 3 ones = 
+  G: We find the missing number.
+  S: Count the tens. 10. | 20. | 30. | 40. 4 tens. | Count on the ones. 41. | 42. | 43. 3 ones. | The number is 43. Write 43.
+  W: Why? Point to the tens.
+## add-by-making-10 warm-3 | Warm-up 4 | hops engine
+  I: In this box we take 4 from 9.
+  P: 9 − 4 = 
+  G: We find: 9 − 4 = ?
+  S: Find 9 on the number line. | Count back 4: 8, 7, 6, 5. So 9 − 4 = 5.
+  W: Why? Point to where we landed.
+## add-by-making-10 pre-0 | Check 5 | words engine
+  I: In this problem we find a bond to 10.
+  P: 6 + 
+  G: We find: 6 + ? = 10
+  S: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  W: 
+## add-by-making-10 pre-1 | Check 6 | hops guide
+  I: In this problem we add 10 and ones.
+  P: 10 + 3 = 
+  G: We find: 10 + 3 = ?
+  S: Say 10. | Count on 3: 11, 12, 13. | So 10 + 3 = 13.
+  W: Why? Point to where we landed.
+## add-by-making-10 pre-2 | Check 7 | words engine
+  I: In this problem we partition 5.
+  P: 5 = 2 + 
+  G: We find: 5 = 2 + ?
+  S: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part. So 5 = 2 + 3.
+  W: 
+## add-by-making-10 ido-0 | I Do 1 | words guide
+  I: In this problem we fill the ten frame.
+  P: Find 8 + 5. Fill the ten frame first. 8 + 
+  G: We find: 8 + ? = 10 10 + ? = ?
+  S: Show 8 red. | Move 2 blue to fill the frame. | 3 blue are left. | 10 + 3 = 13. So 8 + 2 = 10, 10 + 3 = 13.
+  W: Why? Point to the part of the picture that shows it.
+## add-by-making-10 ido-1 | I Do 2 | hops guide
+  I: In this problem we jump to 10.
+  P: Find 9 + 4. Jump to 10 first. 4 = 1 + 
+  G: We find: 4 = 1 + ? 9 + 4 = ?
+  S: Jump +1 to 10. | 4 = 1 + 3. | Jump +3 to 13. | So 4 = 1 + 3, 9 + 4 = 13.
+  W: Why? Point to the 10 we made.
+## add-by-making-10 wedo-0 | We Do 1 | words guide
+  I: In this problem we add 7 and 6.
+  P: Find 7 + 6. Fill the ten frame first. 7 + 
+  G: We find: 7 + ? = 10 10 + ? = ?
+  S: 7 + 3 = 10. | 3 are left. | 10 + 3 = 13. So 7 + 3 = 10, 10 + 3 = 13.
+  W: Why? Point to the part of the picture that shows it.
+## add-by-making-10 wedo-1 | We Do 2 | words guide
+  I: In this problem we say it as 10 + ___.
+  P: Complete the sentence. 9 + 7 is the same as 10 + 
+  G: We find the missing numbers.
+  S: How many fill the 10? | How many are left? | Write the number left.
+  W: 
+## add-by-making-10 wedo-2 | Extra Practice 1 | words guide
+  I: In this problem we check 2 facts.
+  P: Circle True or False. 8 + 6 = 10 + 5 True False 9 + 3 = 10 + 2 True False
+  G: We decide: is it true? 8 + 6 = 10 + 5 9 + 3 = 10 + 2.
+  S: Fill the frame. | Count what is left. | Circle False, then True.
+  W: 
+## add-by-making-10 youdo-0 | You Do 1 ★ | words guide
+  I: In this problem we fill the ten frame.
+  P: Find 9 + 3. Fill the ten frame first. 9 + 
+  G: We find: 9 + ? = 10 10 + ? = ?
+  S: 9 + 1 = 10. | 2 are left. | 10 + 2 = 12. So 9 + 1 = 10, 10 + 2 = 12.
+  W: Why? Point to the part of the picture that shows it.
+## add-by-making-10 youdo-1 | Extra Practice 2 ★ | words guide
+  I: In this problem we fill the ten frame.
+  P: Find 6 + 5. Fill the ten frame first. 6 + 
+  G: We find: 6 + ? = 10 10 + ? = ?
+  S: 6 + 4 = 10. | 1 is left. | 10 + 1 = 11. So 6 + 4 = 10, 10 + 1 = 11.
+  W: Why? Point to the part of the picture that shows it.
+## add-by-making-10 youdo-2 | Extra Practice 3 ★ | words engine
+  I: In this problem we read 2 jumps.
+  P: Complete. 8 + 7 = 
+  G: We find: 8 + 7 = ?
+  S: Count the red counters. | Count on the yellow counters. | Fill the first ten frame. Make 10. | The last number tells how many in all.
+  W: Why? Point to the part of the picture that shows it.
+## add-by-making-10 youdo-3 | You Do 2 ★★ | words guide
+  I: In this problem we write 10 + ___.
+  P: Complete the sentence. 7 + 5 is the same as 10 + 
+  G: We find the missing numbers.
+  S: How many fill the 10? | How many are left?
+  W: 
+## add-by-making-10 youdo-4 | Extra Practice 4 ★★ | words guide
+  I: In this problem we add in a column.
+  P: Add. Make 10 to help
+  G: We add.
+  S: 9 + 1 = 10. | 4 are left: 14. | Write 1 in tens, 4 in ones.
+  W: Why? Point to the part of the picture that shows it.
+## add-by-making-10 youdo-5 | Extra Practice 5 ★★ | words guide
+  I: In this problem we circle all that make 13.
+  P: Circle all that make 13. 
+  G: We circle all that make 13.
+  S: Make 10 for each. | Is it 10 + 3? | Circle a), b) and d).
+  W: 
+## add-by-making-10 youdo-6 | You Do 3 ★★★ | hops guide
+  I: In this problem we add 3 numbers.
+  P: There are 9 red cars and 5 blue cars. Then 2 more cars come. Find how many cars there are now. 9 + 5 = 
+  G: We find: 9 + 5 = ? ? + 2 = ?
+  S: 9 + 5 = 14. | 14 + 2 = 16. | 16 cars. So 9 + 5 = 14, 14 + 2 = 16.
+  W: Why? Point to where we landed.
+## add-by-making-10 youdo-7 | Extra Practice 6 ★★★ | hops guide
+  I: In this problem we explain.
+  P: Find 9 + 6 and 10 + 5. Explain which is easier. 9 + 6 = 
+  G: We find: 9 + 6 = ? 10 + 5 = ?
+  S: 9 + 6 = 15. | 10 + 5 = 15. | Say why 10 + 5 is easier. So 9 + 6 = 15, 10 + 5 = 15.
+  W: Why? Point to the 10 we made.
+## add-by-making-10 exit-0 | Exit 1 | words guide
+  I: In this problem we make 10 to add.
+  P: Make 10 to add 8 + 5. 8 + 
+  G: We find: 8 + ? = 10 10 + ? = ?
+  S: 8 + 2 = 10, 10 + 3 = 13.
+  W: 
+## add-by-making-10 exit-1 | Exit 2 | words guide
+  I: In this problem we fill in the blank.
+  P: Complete the sentence. 9 + 7 is the same as 10 + 
+  G: We find the missing number.
+  S: 9 + 1 = 10, 6 left.
+  W: 
+## add-across-a-10 warm | Warm-up | None None
+  I: In this warm-up we practice 4 skills from before.
+  (no steps)
+## add-across-a-10 learn | Learn | None None
+  I: 
+  (no steps)
+## add-across-a-10 warm-0 | Warm-up 1 | hops engine
+  I: In this box we add 6 and 4.
+  P: 6 + 4 = 
+  G: We find: 6 + 4 = ?
+  S: Find 6 on the number line. | Count on 4: 7, 8, 9, 10. So 6 + 4 = 10.
+  W: Why? Point to where we landed.
+## add-across-a-10 warm-1 | Warm-up 2 | b10 guide
+  I: In this box we count tens and ones.
+  P: Count the tens and ones: 1 ten and 5 ones. 
+  G: We count the tens and ones: 1 ten and 5 ones.
+  S: Count the tens. 10. 1 ten. | Count on the ones. 11. | 12. | 13. | 14. | 15. 5 ones. | The number is 15. Write 15. So there are 15 tens and ones.
+  W: Why? Point to the tens.
+## add-across-a-10 warm-2 | Warm-up 3 | words guide
+  I: In this box we count the tens and ones.
+  P: Count the tens and ones
+  G: We count the tens and ones.
+  S: Count the rods in 10s: 10, 20, 30, 40, 50. | Count the cubes: 2. | Write 5 tens 2 ones.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 warm-3 | Warm-up 4 | hops guide
+  I: In this box we add 40 and 30.
+  P: 40 + 30 = 
+  G: We find: 40 + 30 = ?
+  S: 40 is 4 tens. 30 is 3 tens. | 4 tens + 3 tens = 7 tens. | So 40 + 30 = 70.
+  W: Why? How do we know 40 + 30 = 70? Add tens like ones. 4 + 3 = 7.
+## add-across-a-10 pre-0 | Check 5 | words example
+  I: In this problem we find the bond to 10 for 8.
+  P: Find the missing part. 
+  G: We look at a worked example.
+  S: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  W: 
+## add-across-a-10 pre-1 | Check 6 | None None
+  I: In this problem we split 5 into 2 parts.
+  (no steps)
+## add-across-a-10 pre-2 | Check 7 | words example
+  I: In this problem we add 10 + 3.
+  P: Find 72 + 5. 72 + 5 = 
+  G: We look at a worked example.
+  S: Look at the ones digit. | Add 5 ones. | Write the new number.
+  W: 
+## add-across-a-10 ido-0 | I Do 1 | words guide
+  I: In this problem we find 6 + 5. We make the ten first.
+  P: Find 6 + 5. Make the ten first. 6 + 4 = 
+  G: We find: 6 + 4 = ? 10 + 1 = ?
+  S: 6 needs 4. | Split 5: 4 and 1. | 6 + 4 = 10. | 10 + 1 = 11. So 6 + 4 = 10, 10 + 1 = 11.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 ido-1 | I Do 2 | words example
+  I: In this problem we find 18 + 7. We jump to 20 first.
+  P: Find 72 + 5. 72 + 5 = 
+  G: We look at a worked example.
+  S: Look at the ones digit. | Add 5 ones. | Write the new number.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 wedo-0 | We Do 1 | words example
+  I: In this problem we find 8 + 4 on ten frames.
+  P: How many in all? 9 + 7 = 
+  G: We look at a worked example.
+  S: Count the red counters. | Count on the yellow counters. | Fill the first ten frame. Make 10. | The last number tells how many in all.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 wedo-1 | We Do 2 | words guide
+  I: In this problem we add 27 + 6 in columns. Tests write sums this way.
+  P: Find 27 + 6. Write it in columns
+  G: We find 27 + 6.
+  S: Write 27. Write 6 under the 7: ones under ones. | Add the ones: 7 + 6 = 13. | 13 is 1 ten and 3 ones. Write 3 in the ones. | Add the tens: 2 + 1 = 3. Write 3. The answer is 33.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 wedo-2 | Extra Practice 6 | None None
+  I: In this problem we find 25 + 7 on a number line.
+  (no steps)
+## add-across-a-10 wedo-3 | Extra Practice 5 | None None
+  I: In this problem we help Jack finish 78 + 6.
+  (no steps)
+## add-across-a-10 youdo-0 | You Do 1 ★ | words guide
+  I: In this problem we jump on the number line from 16.
+  P: Use the number line. 16 + 4 = 
+  G: We find: 16 + 4 = ? 16 + 5 = ? 16 + 6 = ?
+  S: Start at 16. | Jump 4 to 20. | For +5 and +6, jump 1 or 2 more. So 16 + 4 = 20, 16 + 5 = 21, 16 + 6 = 22.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 youdo-1 | Extra Practice 1 ★ | hops guide
+  I: In this problem we find 7 + 5 with ten frames.
+  P: Find 7 + 5. Make the ten first. 7 + 3 = 
+  G: We find: 7 + 3 = ? 10 + ? = ?
+  S: 7 needs 3. | 5 is 3 and 2. | 7 + 3 = 10. | 10 + 2 = 12. So 7 + 3 = 10, 10 + 2 = 12.
+  W: Why? Point to the 10 we made.
+## add-across-a-10 youdo-2 | Extra Practice 9 ★ | words guide
+  I: In this problem we split 6 to find 9 + 6.
+  P: Find 9 + 6. Make the ten first. 9 + 
+  G: We find: 9 + ? = 10 10 + ? = ?
+  S: 9 needs 1. | 6 is 1 and 5. | 10 + 5 = 15. So 9 + 1 = 10, 10 + 5 = 15.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 youdo-3 | You Do 2 ★★ | words guide
+  I: In this problem we add 38 + 5 in columns.
+  P: Find 38 + 5. Write it in columns
+  G: We find 38 + 5.
+  S: Ones under ones: 5 under the 8. | 8 + 5 = 13: 1 ten and 3 ones. | Write 3 ones. 3 tens + 1 ten = 4 tens. | 38 + 5 = 43. Check: 38 + 2 = 40, 40 + 3 = 43.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 youdo-4 | Extra Practice 2 ★★ | words guide
+  I: In this problem we show the same sum as 10 plus a number.
+  P: Complete. Make the ten first. 5 + 6 = 10 + 
+  G: We find: 5 + 6 = 10 + ? 8 + 7 = 10 + ? 9 + 4 = 10 + ?
+  S: 5 needs 5 to make 10. | 6 is 5 and 1. | So 5 + 6 = 10 + 1. | Then 8 + 7 = 10 + 5, and 9 + 4 = 10 + 3. So 5 + 6 = 10 + 1, 8 + 7 = 10 + 5, 9 + 4 = 10 + 3.
+  W: 
+## add-across-a-10 youdo-5 | Extra Practice 8 ★★ | words guide
+  I: In this problem we make the ten with no picture.
+  P: Complete the additions. 14 + 7 = 
+  G: We find: 14 + 7 = ? 13 + 9 = ? 19 + 6 = ? 4 + 19 = ?
+  S: Bond for the ones. | Split the second number. | Ten plus the rest. So 14 + 7 = 21, 13 + 9 = 22, 19 + 6 = 25, 4 + 19 = 23.
+  W: 
+## add-across-a-10 youdo-6 | Extra Practice 7 ★★ | words guide
+  I: In this problem we find 47 + 5 with base 10.
+  P: Find 47 + 5. 47 + 
+  G: We find: 47 + ? = ? ? + ? = ?
+  S: 47 needs 3. 2. 5 is 3 and | 3. 47 + 3 = 50. 4. 50 + 2 = 52. So 47 + 3 = 50, 50 + 2 = 52.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 youdo-7 | You Do 3 ★★★ | words guide
+  I: In this problem we check Max. Is 17 + 5 = 21?
+  P: Max says: “17 + 5 = 21.” Circle Yes or No. 
+  G: We find: 17 + 5 = ?
+  S: 17 needs 3. | 5 is 3 and 2. | 20 + 2 = 22. | Circle No. So 17 + 5 = 22.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 youdo-8 | Extra Practice 3 ★★★ | words guide
+  I: In this problem we find 76 + 8 with 2 jumps.
+  P: Find 76 + 8. Show your jumps. 76 + 
+  G: We find: 76 + ? = ? ? + ? = ? 76 + 8 = ?
+  S: 76 needs 4. | 8 is 4 and 4. | 76 + 4 = 80. | 80 + 4 = 84. So 76 + 4 = 80, 80 + 4 = 84, 76 + 8 = 84.
+  W: Why? Point to the part of the picture that shows it.
+## add-across-a-10 exit-0 | Exit 1 | None None
+  I: In this problem we find 8 + 5. We make a ten.
+  (no steps)
+## add-across-a-10 exit-1 | Extra Practice 4 | words engine
+  I: In this problem we find 18 + 4.
+  P: Find 18 + 4. 18 + 4 = 
+  G: We find: 18 + 4 = ?
+  S: Look at the ones digit. | 8 + 4 = 12 ones. | Exchange 10 ones for 1 ten. | Write the new number.
+  W: Why? Point to the part of the picture that shows it.
+## subtract-across-10 warm | Warm-up | None None
+  I: In this warm-up we practice 4 skills from before.
+  (no steps)
+## subtract-across-10 learn | Learn | None None
+  I: In this part we learn 3 words: subtract, partition and get to 10.
+  (no steps)
+## subtract-across-10 warm-0 | Warm-up 1 | hops engine
+  I: In this box we add 6 and 3.
+  P: 6 + 3 = 
+  G: We find: 6 + 3 = ?
+  S: Find 6 on the number line. | Count on 3: 7, 8, 9. So 6 + 3 = 9.
+  W: Why? Point to where we landed.
+## subtract-across-10 warm-1 | Warm-up 2 | words engine
+  I: In this box we add across 10.
+  P: 8 + 5 = 
+  G: We find: 8 + 5 = ?
+  S: Count the red counters. | Count on the yellow counters. | Fill the first ten frame. Make 10. | The last number tells how many in all.
+  W: 
+## subtract-across-10 warm-2 | Warm-up 3 | words guide
+  I: In this box we find the ones in 15.
+  P: 15 = 10 + 
+  G: We find: 15 = 10 + ?
+  S: 15 is 1 ten and some ones. | Count the ones: 5. | So 15 = 10 + 5.
+  W: 
+## subtract-across-10 warm-3 | Warm-up 4 | words guide
+  I: In this box we find a bond to 10.
+  P: 10 = 
+  G: We find: 10 = ? + 7
+  S: Show 7 on a ten frame. | Count the empty boxes: 3. | So 10 = 3 + 7.
+  W: 
+## subtract-across-10 pre-0 | Check 5 | pic guide
+  I: In this problem we partition 5.
+  P: 5 is 4 and 
+  G: We find the missing number.
+  S: Look at the whole: 5. | 1 part is 4. | 4 and 1 make 5. So 5 is 4 and 1.
+  W: Why? Point to the part of the picture that shows it.
+## subtract-across-10 pre-1 | Check 6 | words engine
+  I: In this problem we find a bond to 10.
+  P: 10 = 
+  G: We find: 10 = ? + 8
+  S: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part. So 10 = 2 + 8.
+  W: 
+## subtract-across-10 pre-2 | Check 7 | hops guide
+  I: In this problem we take away the ones.
+  P: 14 − 4 = 
+  G: We find: 14 − 4 = ?
+  S: 14 is 10 and 4. | Take away 4. So 14 − 4 = 10.
+  W: Why? How do we know 14 − 4 = 10? 14 is 10 and 4. I take away the ones. 10 is left.
+## subtract-across-10 ido-0 | I Do 1 | hops guide
+  I: In this problem we land on 10.
+  P: Find 18 − 8. What do you notice? 18 − 8 = 
+  G: We find: what do you notice?
+  S: Find 18 on the number line. | Count back 8: 17, 16, 15, 14, 13, 12, 11, 10. So 18 − 8 = 10.
+  W: Why? Point to where we landed.
+## subtract-across-10 ido-1 | I Do 2 | words guide
+  I: In this problem we get to 10 first.
+  P: Find 14 − 6. Get to 10 first. 14 − 4 = 
+  G: We find: 14 − 4 = ? 10 − 2 = ?
+  S: Partition 6: 4 and 2. | 14 − 4 = 10. | 10 − 2 = 8. So 14 − 4 = 10, 10 − 2 = 8.
+  W: Why? Point to the part of the picture that shows it.
+## subtract-across-10 ido-2 | I Do 3 | words guide
+  I: In this problem we jump back on a number line.
+  P: Find 13 − 7 on the number line. 13 − 3 = 
+  G: We find: 13 − 3 = ? 10 − 4 = ?
+  S: Jump −3 to 10. | Jump −4. | Land on 6. So 13 − 3 = 10, 10 − 4 = 6.
+  W: Why? Point to the part of the picture that shows it.
+## subtract-across-10 wedo-0 | We Do 1 | hops guide
+  I: In this problem we subtract 4 from 12.
+  P: Find 12 − 4. Get to 10 first. 12 − 2 = 
+  G: We find: 12 − 2 = ? 10 − ? = ?
+  S: Partition 4: 2 and 2. | 12 − 2 = 10. | 10 − 2 = 8. So 12 − 2 = 10, 10 − 2 = 8.
+  W: Why? How do we know? I take away 2 to get to 10. 4 is 2 and 2.
+## subtract-across-10 wedo-1 | We Do 2 | hops guide
+  I: In this problem we partition 8.
+  P: Find 12 − 8. Partition 8. 12 − 2 = 10 10 − 
+  G: We find: 12 − 2 = 10 10 − ? = ?
+  S: 8 is 2 and 6. | 12 − 2 = 10. | 10 − 6 = 4. So 12 − 2 = 10, 10 − 6 = 4.
+  W: Why? Point to the 10 we made.
+## subtract-across-10 wedo-2 | Extra Practice 1 | words guide
+  I: In this problem we draw the jumps.
+  P: Find 16 − 7. Draw the jumps. 16 − 6 = 
+  G: We find: 16 − 6 = ? 10 − 1 = ?
+  S: Draw −6 to 10. | Draw −1. | Land on 9. So 16 − 6 = 10, 10 − 1 = 9.
+  W: Why? Point to the part of the picture that shows it.
+## subtract-across-10 wedo-3 | Extra Practice 7 | words guide
+  I: In this problem we test Jo.
+  P: Jo works out 13 − 9: 13 − 3 = 10, 10 + 6 = 16. Circle True or False. Explain. 
+  G: We decide: is it true? Jo works out 13 − 9: 13 − 3 = 10, 10 + 6 = 16.
+  S: Is 16 more than 13? | Fix: 10 − 6 = 4. | Circle False. So it is false: Jo works out 13 − 9: 13 − 3 = 10, 10 + 6 = 16.
+  W: 
+## subtract-across-10 youdo-0 | You Do 1 ★ | words guide
+  I: In this problem we get to 10 first.
+  P: Find 15 − 7. Get to 10 first. 15 − 5 = 
+  G: We find: 15 − 5 = ? 10 − 2 = ?
+  S: 15 − 5 = 10. | 10 − 2 = 8. So 15 − 5 = 10, 10 − 2 = 8.
+  W: Why? Point to the part of the picture that shows it.
+## subtract-across-10 youdo-1 | Extra Practice 2 ★ | hops guide
+  I: In this problem we partition 4.
+  P: ✓
+  G: We find: 11 − 1 = ? 10 − ? = ?
+  S: Partition 4: 1 and 3. | 11 − 1 = 10. | 10 − 3 = 7. So 11 − 1 = 10, 10 − 3 = 7.
+  W: Why? How do we know? I take away 1 to get to 10. 4 is 1 and 3.
+## subtract-across-10 youdo-2 | Extra Practice 3 ★ | hops guide
+  I: In this problem we use a number line.
+  P: Find 14 − 5. Draw the jumps. 14 − 5 = 
+  G: We find: 14 − 5 = ?
+  S: Jump back 4 to 10. | Jump back 1. | So 14 − 5 = 9.
+  W: Why? Point to the 10 we made.
+## subtract-across-10 youdo-3 | You Do 2 ★★ | hops guide
+  I: In this problem we find a pattern.
+  P: Complete. What do you notice? 11 − 4 = 
+  G: We find: what do you notice?
+  S: Get to 10. | Take the rest. | Look at the answers. So 11 − 4 = 7, 13 − 6 = 7, 15 − 8 = 7.
+  W: Why? Point to the 10 we made.
+## subtract-across-10 youdo-4 | Extra Practice 4 ★★ | pic guide
+  I: In this problem we subtract in columns.
+  P: Subtract
+  G: We subtract.
+  S: Read the top number. | Take away the bottom. | Write under the line.
+  W: Why? Point to the part of the picture that shows it.
+## subtract-across-10 youdo-5 | Extra Practice 5 ★★ | words guide
+  I: In this problem we find a missing number.
+  P: Eva sees 15 birds. Some fly away. Now there are 7. How many fly away? 15 − 
+  G: We find: how many fly away?
+  S: 15 − 5 = 10. | 10 − 3 = 7. | 5 + 3 = 8. So 15 − 8 = 7.
+  W: 
+## subtract-across-10 youdo-6 | You Do 3 ★★★ | words guide
+  I: In this problem we check Amir.
+  P: Amir finds 17 − 8. Amir partitions 8 into 7 and 1. Is Amir right? Circle True or False. 
+  G: We decide: is it true? Amir finds 17 − 8.
+  S: 17 − 7 = 10. | 10 − 1 = 9. | Circle True. So it is true: Amir finds 17 − 8.
+  W: 
+## subtract-across-10 youdo-7 | Extra Practice 6 ★★★ | hops guide
+  I: In this problem we subtract 2 times.
+  P: Sara has 12 stickers. Sara gives 3 to Ali. Then Sara gives 5 to Mona. How many stickers are left? 
+  G: We find: how many stickers are left?
+  S: 12 − 3 = 9. | 9 − 5 = 4. | So 4 stickers are left.
+  W: Why? Point to where we landed.
+## subtract-across-10 exit-0 | Exit 1 | words guide
+  I: In this problem we get to 10 first.
+  P: Find 13 − 5. Get to 10 first. 13 − 5 = 
+  G: We find: 13 − 5 = ?
+  S: Get to 10. | Take the rest. So 13 − 5 = 8.
+  W: 
+## subtract-across-10 exit-1 | Exit 2 | pic guide
+  I: In this problem we add and subtract in columns.
+  P: Add or subtract
+  G: We add or subtract.
+  S: Read the sign. | Work it out. | Write under the line.
+  W: Why? Point to the part of the picture that shows it.

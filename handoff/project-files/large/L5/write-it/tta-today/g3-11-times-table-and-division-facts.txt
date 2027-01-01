@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: shift | source: guide
+  CARD: 1Multiply by 106 × 10 = 60
+  GUIDE Introduce: In this box we multiply by 10.
+  GUIDE Teaching point: × 10 makes each digit worth 10 times more: 6 ones become 6 tens.
+  GUIDE How to do it: Read 6 × 10.6 tens.Write 60.
+  GUIDE ELL Students say: Students say: “× 10 makes each digit / *10 times* greater. | 6 ones become 6 tens. / 6 × 10 = [60].”
+  TODAY goal: We find: 6 × 10 = ?
+  TODAY steps: Read 6 × 10. | 6 tens. | So 6 × 10 = 60.
+  TODAY why: Why? Point to the step that found the answer.
+
+## warm-1 | Warm-up 2 | picture today: words | source: guide
+  CARD: 2Add60 + 6 = 66
+  GUIDE Introduce: In this box we add.
+  GUIDE Teaching point: 60 is 6 tens and 6 is 6 ones. Put them together: 66.
+  GUIDE How to do it: Read 60 + 6.6 tens and 6 ones.Write 66.
+  GUIDE ELL Students say: Students say: “60 is 6 *tens*. / 6 is 6 *ones*. | 60 + 6 = [66].”
+  TODAY goal: We find: 60 + 6 = ?
+  TODAY steps: Read 60 + 6. | 6 tens and 6 ones. | So 60 + 6 = 66.
+  TODAY why: 
+
+## warm-2 | Warm-up 3 | picture today: round | source: guide
+  CARD: 3Place valueRound 67 to the nearest 10: 70
+  GUIDE Introduce: In this box we round to the nearest 10.
+  GUIDE Teaching point: 67 is closer to 70 than to 60, so it rounds to 70.
+  GUIDE How to do it: 67 is between 60 and 70.Look at the ones digit: 7.7 is 5 or more: round up.Write 70.
+  GUIDE ELL Students say: Students say: “67 is between 60 and 70. / 7 ones: I *round up*. | 67 rounds to [70].”
+  TODAY goal: We find: 67 to the nearest 10
+  TODAY steps: Circle the tens digit: 6. | Underline the decider next to it: 7. | You decide: is 7 Rest or Up? | 7 is 5 or more: Up! 6 tens rolls up to 7 tens. | Every digit after it turns to 0. So 67 rounds to 70.
+  TODAY why: Why? Check on the number line: 67 is nearer 70 than 60.
+
+## warm-3 | Warm-up 4 | picture today: groups | source: guide
+  CARD: 46 times-table54 ÷ 6 = 9
+  GUIDE Introduce: In this box we divide by 6.
+  GUIDE Teaching point: Division undoes ×: 6 × 9 = 54, so 54 ÷ 6 = 9.
+  GUIDE How to do it: Read 54 ÷ 6.Think: 6 × what is 54?6 × 9 = 54.Write 9.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 6 × 9 = 54. | 54 ÷ 6 = [9].”
+  TODAY goal: We find: 54 ÷ 6 = ?
+  TODAY steps: Read 54 ÷ 6. | Think: 6 × what is 54? | 6 × 9 = 54. | So 54 ÷ 6 = 9.
+  TODAY why: Why? Point to one group.
+
+## pre-0 | Check 5 | picture today: shift | source: guide
+  CARD: 510 × 7 = 70
+  GUIDE Introduce: In this problem we multiply by 10.
+  GUIDE Teaching point: 10 × 7 is 10 groups of 7, or 7 tens. 7 tens is 70.
+  GUIDE How to do it: Say 7 tens.Write 70.
+  GUIDE ELL Students say: Students say: “10 groups of 7 / is *7 tens*. | 10 × 7 = [70].”
+  TODAY goal: We find: 10 × 7 = ?
+  TODAY steps: Say 7 tens. | So 10 × 7 = 70.
+  TODAY why: Why? Point to the step that found the answer.
+
+## pre-1 | Check 6 | picture today: groups | source: guide
+  CARD: 61 × 7 = 7
+  GUIDE Introduce: In this problem we multiply by 1.
+  GUIDE Teaching point: 1 group of 7 is 7. × 1 keeps the number the same.
+  GUIDE How to do it: 1 group of 7.Write 7.
+  GUIDE ELL Students say: Students say: “1 group of 7 is 7. / × 1 keeps the number *the same*. | 1 × 7 = [7].”
+  TODAY goal: We find: 1 × 7 = ?
+  TODAY steps: 1 group of 7. | So 1 × 7 = 7.
+  TODAY why: Why? Point to one group.
+
+## pre-2 | Check 7 | picture today: pv | source: guide
+  CARD: 744 = 40 + 4
+  GUIDE Introduce: In this problem we partition.
+  GUIDE Teaching point: 44 is 4 tens and 4 ones: 44 = 40 + 4. 11 × 4 makes the same parts.
+  GUIDE How to do it: Tens: 40.Ones: 4.
+  GUIDE ELL Students say: Students say: “44 is 4 *tens* / and 4 *ones*. | 44 = [40] + [4].”
+  TODAY goal: We find: 44 = ? + ?
+  TODAY steps: Tens: 40. | Ones. So 44 = 40 + 4.
+  TODAY why: Why? Point to the tens.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››11 times-table and division facts1Split each row into 10 and 1.10110 × 7 = 1 × 7 = 11 × 7 = Answer: 70; 7; 77
+  GUIDE Introduce: In this problem we split an array.
+  GUIDE Teaching point: Each row of 11 is 10 and 1. Red 10 × 7 = 70, blue 1 × 7 = 7, together 77.
+  GUIDE How to do it: Red: 10 × 7 = 70.Blue: 1 × 7 = 7.Add: 70 + 7 = 77.
+  GUIDE ELL Students say: Students say: “Each row of 11 / is *10 and 1*. | 10 × 7 = [70]. / 1 × 7 = [7]. / 11 × 7 = [77].”
+  TODAY goal: We find: 10 × 7 = ? 1 × 7 = ? 11 × 7 = ?
+  TODAY steps: Red: 10 × 7 = 70. | Blue: 1 × 7 = 7. | Add: 70 + 7 = 77.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››11 times-table and division facts2Group into 11s.11223333 ÷ 11 = 3Answer: 3
+  GUIDE Introduce: In this problem we divide by grouping.
+  GUIDE Teaching point: Dividing by 11 asks: how many groups of 11? 11, 22, 33: 3 groups. So 33 ÷ 11 = 3 and 3 × 11 = 33.
+  GUIDE How to do it: Count in 11s to 33.Count the groups: 3.
+  GUIDE ELL Students say: Students say: “*Divide* by 11 asks, / how many 11s? / 11, 22, 33. | 33 ÷ 11 = [3].”
+  TODAY goal: We find: 33 ÷ 11 = ?
+  TODAY steps: Count in 11s to 33. | Count the groups. So 33 ÷ 11 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››11 times-table and division facts1Complete the table.10 × 51 × 511 × 5505?11 × 5 = 55Answer: 55
+  GUIDE Introduce: In this problem we complete a table.
+  GUIDE Teaching point: 11 × 5 is 10 × 5 and 1 × 5: 50 + 5 = 55.
+  GUIDE How to do it: Read 10 × 5 = 50.Read 1 × 5 = 5.Add: 55.
+  GUIDE ELL Students say: Students say: “11 × 5 is / *10 × 5 and 1 × 5*. | 50 + 5 = [55]. / 11 × 5 = [55].” Partners say the stem.
+  TODAY goal: We find: 11 × 5 = ?
+  TODAY steps: Read 10 × 5 = 50. | Read 1 × 5 = 5. | Add. So 11 × 5 = 55.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: arr | source: guide
+  CARD: We Do11 times-table and division facts2Find 11 × 12. Split 11 into 10 + 1.10 × 12 = 1 × 12 = 11 × 12 = Answer: 120; 12; 132
+  GUIDE Introduce: In this problem we find 11 × 12.
+  GUIDE Teaching point: 11 is 10 + 1, so 11 × 12 is 10 × 12 and 1 × 12: 120 + 12 = 132.
+  GUIDE How to do it: 10 × 12 = 120.1 × 12 = 12.Add: 132.
+  GUIDE ELL Students say: Students say: “11 is *10 and 1*. / I multiply 12 by 10 / and by 1. | 10 × 12 = [120]. / 1 × 12 = [12]. / 11 × 12 = [132].”
+  TODAY goal: We find: 10 × 12 = ? 1 × 12 = ? 11 × 12 = ?
+  TODAY steps: 10 × 12 = 120. | 1 × 12 = 12. | Add: 132. | Back to the whole: 11 × 12 = 132. | Check: count up in 11s to 132.
+  TODAY why: Why? 12 jumps of 11 make 132.
+
+## wedo-2 | We Do 3 | picture today: words | source: guide
+  CARD: We Do11 times-table and division facts3Divide by 11.88 ÷ 11 = 866 ÷ 11 = 6Answer: 8; 6
+  GUIDE Introduce: In this problem we divide by 11.
+  GUIDE Teaching point: Division undoes ×: 8 × 11 = 88, so 88 ÷ 11 = 8. 6 × 11 = 66, so 66 ÷ 11 = 6.
+  GUIDE How to do it: Think: 11 × what is 88?Think: 11 × what is 66?
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / I count in 11s. | 88 ÷ 11 = [8]. / 66 ÷ 11 = [6].”
+  TODAY goal: We find: 88 ÷ 11 = ? 66 ÷ 11 = ?
+  TODAY steps: Think: 11 × what is 88? | Think: 11 × what is 66? So 88 ÷ 11 = 8, 66 ÷ 11 = 6.
+  TODAY why: 
+
+## wedo-3 | We Do 4 | picture today: words | source: guide
+  CARD: We Do11 times-table and division facts4Tiny says: “The 11s always have 2 digits the same.” Circle True or False.99110121True FalseAnswer: False. 110 and 121 do not repeat the digits.
+  GUIDE Introduce: In this problem we check a pattern.
+  GUIDE Teaching point: 11 to 99 repeat the digit, but 110 and 121 do not. One example that breaks it makes it False.
+  GUIDE How to do it: Look at 110.Circle False.
+  GUIDE ELL Students say: Students say: “1 example that breaks it / makes it *false*. | 110 and 121 do not repeat. / It is [false].”
+  TODAY goal: We decide: is it true? The 11s always have 2 digits the same. Then we circle it.
+  TODAY steps: Look at 110. | Circle False. So it is false: the 11s always have 2 digits the same.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: arr | source: guide
+  CARD: You Do11 times-table and division facts1★ Use 10 and 1.10 × 3 = 1 × 3 = 11 × 3 = Answer: 30; 3; 33
+  GUIDE Introduce: In this problem we use 10 and 1.
+  GUIDE Teaching point: 11 × 3 is 10 groups of 3 and 1 more group: 30 + 3 = 33.
+  GUIDE How to do it: 10 × 3 = 30.1 × 3 = 3.Add: 33.
+  GUIDE ELL Students say: Students say: “11 × 3 is / 10 groups of 3 / and *1 more group*. | 10 × 3 = [30]. / 1 × 3 = [3]. / 11 × 3 = [33].”
+  TODAY goal: We find: 10 × 3 = ? 1 × 3 = ? 11 × 3 = ?
+  TODAY steps: 10 × 3 = 30. | 1 × 3 = 3. | Add: 33. | Back to the whole: 11 × 3 = 33. | Check: count up in 11s to 33.
+  TODAY why: Why? 3 jumps of 11 make 33.
+
+## youdo-1 | Extra Practice 1 ★ | picture today: words | source: guide
+  CARD: Extra Practice11 times-table and division facts1★ Find the answers.6 × 11 = 662 × 11 = 22Answer: 66; 22
+  GUIDE Introduce: In this problem we multiply.
+  GUIDE Teaching point: 6 × 11 is 6 × 10 and 6 more: 60 + 6 = 66. 2 × 11 is 20 + 2 = 22.
+  GUIDE How to do it: Multiply by 10: 6 × 10 = 60.Add 1 more group: 60 + 6 = 66.Do the same for 2 × 11: 20 + 2 = 22.So 6 × 11 = 66 and 2 × 11 = 22.
+  GUIDE ELL Students say: Students say: “11 is *10 and 1*. / × 10, then add 1 more group. | 6 × 11 = [66]. / 2 × 11 = [22].”
+  TODAY goal: We find: 6 × 11 = ? 2 × 11 = ?
+  TODAY steps: Multiply by 10: 6 × 10 = 60. | Add 1 more group: 60 + 6 = 66. | Do the same for 2 × 11: 20 + 2 = 22. | So 6 × 11 = 66 and 2 × 11 = 22.
+  TODAY why: 
+
+## youdo-2 | Extra Practice 2 ★ | picture today: seq | source: guide
+  CARD: Extra Practice11 times-table and division facts2★ Count in 11s. Write the missing multiples.113355Answer: 22; 44; 66
+  GUIDE Introduce: In this problem we count in 11s.
+  GUIDE Teaching point: Each multiple is 11 more: 1 ten and 1 one more. 22; 44; 66.
+  GUIDE How to do it: Add 11 each time.Write the missing numbers.
+  GUIDE ELL Students say: Students say: “Each jump is *11 more*: / 1 ten and 1 one. | 11, [22], 33, / [44], 55, [66].”
+  TODAY goal: We count in 11s.
+  TODAY steps: Start at 11. | What comes next? Each number is 11 more. 11 + 11 = ? | 11 + 11 = 22. Write 22. | Check: 22 + 11 = 33. It fits. | What comes next? Each number is 11 more. 33 + 11 = ? | 33 + 11 = 44. Write 44. | Check: 44 + 11 = 55. It fits. | What comes next? Each number is 11 more. 55 + 11 = ? | 55 + 11 = 66. Write 66.
+  TODAY why: Why? Point to one jump of the rule.
+
+## youdo-3 | You Do 2 ★★ | picture today: arr | source: guide
+  CARD: You Do11 times-table and division facts2★★ Fill in each blank.11 × 7 = 7744 ÷ 11 = 4Answer: 7; 44
+  GUIDE Introduce: In this problem we find unknown numbers.
+  GUIDE Teaching point: × and ÷ are inverses. 11 × 7 = 77, so the blank is 7. 4 × 11 = 44, so 44 ÷ 11 = 4.
+  GUIDE How to do it: 11 × what is 77?4 × 11 = 44.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. | 11 × [7] = 77. / [44] ÷ 11 = 4.”
+  TODAY goal: We find: 11 × ? = 77 ? ÷ 11 = 4
+  TODAY steps: 11 × what is 77? | 4 × 11 = 44. So 11 × 7 = 77, 44 ÷ 11 = 4.
+  TODAY why: Why? Point to one group of 11.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: choice | source: guide
+  CARD: Extra Practice11 times-table and division facts3★★ Circle all the multiples of 11.a) 22b) 45c) 88d) 121Answer: a) 22, c) 88 and d) 121
+  GUIDE Introduce: In this problem we find multiples of 11.
+  GUIDE Teaching point: A multiple of 11 is in the 11s count: 22, 88 and 121 (11 × 11). 45 is not: 44 then 55.
+  GUIDE How to do it: Count in 11s.Circle each one.
+  GUIDE ELL Students say: Students say: “A *multiple* of 11 / is in the 11s count. | [22], [88] and [121]. / 45 is not.”
+  TODAY goal: We circle all the multiples of 11.
+  TODAY steps: Read the choices: a) 22, b) 45, c) 88, d) 121. | Count in 11s. | Circle a) 22.
+  TODAY why: Why? Point to the right answer.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra Practice11 times-table and division facts4★★ Circle True or False.11 × 8 = 88 True False11 × 10 = 1,010 True False99 ÷ 11 = 9 True FalseAnswer: True; False (110); True
+  GUIDE Introduce: In this problem we check facts.
+  GUIDE Teaching point: 11 × 8 = 80 + 8 = 88, True. 11 × 10 = 110 (10 tens and 1 ten), not 1,010: False. 9 × 11 = 99, so 99 ÷ 11 = 9: True.
+  GUIDE How to do it: Work out each side.Same? Circle True.
+  GUIDE ELL Students say: Students say: “I check *each side*. / 11 × 10 is 10 tens / and 1 ten. | 11 × 8 = 88: [true]. / 11 × 10 = 1,010: [false]. / 99 ÷ 11 = 9: [true].”
+  TODAY goal: We decide: is it true? 11 × 8 = 88 11 × 10 = 1,010 99 ÷ 11 = 9.
+  TODAY steps: Work out each side. | Same? Circle True.
+  TODAY why: 
+
+## youdo-6 | You Do 3 ★★★ | picture today: words | source: guide
+  CARD: You Do11 times-table and division facts3★★★ A team has 11 players. 4 teams play. 2 players are hurt. How many players can still play?4 × 11 = 4444 − 2 = 42 playersAnswer: 44; 44 − 2 = 42 players
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: First the total: 4 teams of 11 is 44. Then take away the 2 who are hurt: 42.
+  GUIDE How to do it: Multiply: 4 × 11 = 44.Subtract: 44 − 2 = 42.
+  GUIDE ELL Students say: Students say: “First I *multiply*. / Then I take away 2. | 4 × 11 = [44]. / 44 − 2 = [42]. / [42] players can play.”
+  TODAY goal: We find: how many players can still play?
+  TODAY steps: Multiply: 4 × 11 = 44. | Subtract: 44 − 2 = 42.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: words | source: guide
+  CARD: Extra Practice11 times-table and division facts5★★★ Explain how 10 × 11 helps you find 11 × 11.10 × 11 = 110110 + 11 = 121Answer: 110; 110 + 11 = 121. 11 groups of 11 is 10 groups of 11 add 1 more 11.
+  GUIDE Introduce: In this problem we explain.
+  GUIDE Teaching point: 11 groups of 11 is 10 groups of 11 and 1 more 11: 110 + 11 = 121.
+  GUIDE How to do it: 10 × 11 = 110.Add 11: 121.
+  GUIDE ELL Students say: Students say: “11 groups of 11 is / 10 groups of 11 / and *1 more 11*. | 10 × 11 = [110]. / 110 + 11 = [121]. / 11 × 11 = [121].”
+  TODAY goal: We find: 10 × 11 = ? ? + 11 = ?
+  TODAY steps: 10 × 11 = 110. | Add 11. So 10 × 11 = 110, 110 + 11 = 121.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: words | source: guide
+  CARD: 1Use 10 and 1.10 × 9 = 90 11 × 9 = 99
+  GUIDE Introduce: In this problem we use 10 and 1.
+  GUIDE Teaching point: 11 × 9 is 10 groups of 9 and 1 more group: 90 + 9 = 99.
+  GUIDE How to do it: 10 × 9 = 90.Add 1 more 9: 99.
+  GUIDE ELL Students say: Students say: “11 × 9 is 10 × 9 / and *1 more 9*. | 10 × 9 = [90]. / 11 × 9 = [99].” Read aloud.
+  TODAY goal: We find: 10 × 9 = ? 11 × 9 = ?
+  TODAY steps: 10 × 9 = 90. | Add 1 more 9. So 10 × 9 = 90, 11 × 9 = 99.
+  TODAY why: 
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2Divide by 11.55 ÷ 11 = 5 44 ÷ 11 = 4
+  GUIDE Introduce: In this problem we divide by 11.
+  GUIDE Teaching point: 55 is 5 groups of 11, so 55 ÷ 11 = 5. 4 × 11 = 44, so 44 ÷ 11 = 4.
+  GUIDE How to do it: How many 11s in 55?How many 11s in 44?
+  GUIDE ELL Students say: Students say: “*Divide* by 11 asks, / how many 11s? | 55 ÷ 11 = [5]. / 44 ÷ 11 = [4].” Read aloud.
+  TODAY goal: We find: 55 ÷ 11 = ? 44 ÷ 11 = ?
+  TODAY steps: How many 11s in 55? | How many 11s in 44? So 55 ÷ 11 = 5, 44 ÷ 11 = 4.
+  TODAY why: Why? Point to one group.

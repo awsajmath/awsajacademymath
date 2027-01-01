@@ -1,0 +1,189 @@
+## warm-0 | Warm-up 1 | picture today: pic | source: guide
+  CARD: 1CountingCount the apples.7
+  GUIDE Introduce: Count the apples.
+  GUIDE Teaching point: The last number we say tells how many.
+  GUIDE How to do it: Touch each apple once.Say one number for each apple.Write 7.
+  GUIDE ELL Students say: Students say: “I touch each apple *once*. / The last number is how many. | There are [7] apples.”
+  TODAY goal: We count the apples.
+  TODAY steps: Touch each apple once. | Say one number for each apple. | So there are 7 apples.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-1 | Warm-up 2 | picture today: words | source: guide
+  CARD: 2LengthCircle the shortest line.the bottom line
+  GUIDE Introduce: Which line is the shortest?
+  GUIDE Teaching point: Line up the ends. The shortest one stops first.
+  GUIDE How to do it: The lines start at the same place.Look at the other end.Circle the one that stops first.
+  GUIDE ELL Students say: Students say: “The ends *line up*. / The shortest / stops first. | The [bottom line] / is the shortest.”
+  TODAY goal: We circle the shortest line.
+  TODAY steps: The lines start at the same place. | Look at the other end. | Circle the one that stops first.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: seq | source: guide
+  CARD: 3CountingCount in 10s. 10, 20, 30, 40102040
+  GUIDE Introduce: Count in 10s.
+  GUIDE Teaching point: Counting in 10s adds a whole ten each time.
+  GUIDE How to do it: Say 10, 20.Say the next ten: 30.Write 30.
+  GUIDE ELL Students say: Students say: “Counting in 10s / adds *1 ten* each time. | 10, 20, / [30].” Choral count with a clap on each ten.
+  TODAY goal: We count in 10s.
+  TODAY steps: Find the rule. 10 to 20 is + 10. | Start at 10. | 10 + 10 = 20. | What comes next? Each number is 10 more. 20 + 10 = ? | 20 + 10 = 30. Write 30. | Check: 30 + 10 = 40. It fits. So 10, 20, 30, 40.
+  TODAY why: Why? Point to one jump of the rule.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4ShapeCircle the triangle.the triangle (3rd shape)
+  GUIDE Introduce: Find the triangle.
+  GUIDE Teaching point: A triangle has 3 straight sides and 3 corners.
+  GUIDE How to do it: Look at each shape.Count the sides: 3.Circle the triangle.
+  GUIDE ELL Students say: Students say: “A *triangle* has / 3 sides and 3 corners. | The triangle is / [the 3rd shape].”
+  TODAY goal: We circle the triangle.
+  TODAY steps: Look at each shape. | Count the sides: 3. | Circle the triangle.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: words | source: engine
+  CARD: 52 and 2 make 4.
+  GUIDE Introduce: In this problem we find what goes with 2 to make 4.
+  GUIDE Teaching point: Bonds within 10: what goes with 2 to make 4?
+  GUIDE How to do it: Count the red: 2.Count the empty circles: 2.Write 2.
+  GUIDE ELL Students say: Students say: “2 and 2 *make 4*. | 2 and [2] make 4. / 2 + 2 = 4.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part. So 2 and 2 make 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 65 red and 1 yellow. How many in all?6
+  GUIDE Introduce: In this problem we count 5 red and 1 yellow: the whole.
+  GUIDE Teaching point: The whole is all of it: both parts together.
+  GUIDE How to do it: Count the red: 5.Count on the yellow: 6.Write 6.
+  GUIDE ELL Students say: Students say: “The *whole* is all of it, / both parts together. | 5 + 1 = [6].”
+  TODAY goal: We find: how many in all?
+  TODAY steps: Count the red: 5. | Count on the yellow: 6. | So 6 in all.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 7The parts are 4 and 4. What is the whole?44
+  GUIDE Introduce: In this problem the parts are 4 and 4. We find the whole.
+  GUIDE Teaching point: Find the whole: put the parts together.
+  GUIDE How to do it: Point to the parts: 4 and 4.Count on from 4: 5, 6, 7, 8.Write 8.
+  GUIDE ELL Students say: Students say: “The *whole* is / the parts together. | 4 + 4 = [8]. / The whole is [8].”
+  TODAY goal: We find: what is the whole?
+  TODAY steps: Point to the parts: 4 and 4. | Count on from 4: 5, 6, 7, 8. | So the whole is 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Find a part15 coins. 4 are out. Find the coins under the cup.?11114 + 1 = 5Answer: 1 coin. 4 + 1 = 5
+  GUIDE Introduce: In this problem there are 5 coins. Some are under a cup.
+  GUIDE Teaching point: A hidden part: the whole is 5, we see 4, the bond gives the other part.
+  GUIDE How to do it: Say the whole: 5.Say the part you see: 4.Think of the bond: 4 and 1 make 5.Lift the cup to check.
+  GUIDE ELL Students say: Students say: “The whole is 5. / I see 4. / The bond gives the *other part*. | 4 and [1] make 5. / 4 + 1 = 5.”
+  TODAY goal: We find: 4 + ? = 5
+  TODAY steps: Say the whole: 5. | Say the part you see: 4. | Think of the bond: 4 and 1 make 5. | Lift the cup to check. So 4 + 1 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: engine
+  CARD: I Do››Find a part2The whole is 10. One part is 6. Find the other part.106 + 4 = 10Answer: 4. 6 + 4 = 10
+  GUIDE Introduce: In this problem the whole is 10 and one part is 6.
+  GUIDE Teaching point: Read a part-whole model: whole 10, part 6, the other part is empty.
+  GUIDE How to do it: Point to the whole.Point to the part.Use the bond to 10.Draw the counters and write 6 + 4 = 10.
+  GUIDE ELL Students say: Students say: “The whole is 10. / 1 part is 6. / I use the *bond to 10*. | 6 and [4] make 10. / 6 + 4 = 10.” Point to each circle: whole, part, the other part. Students echo.
+  TODAY goal: We find: 6 + ? = 10
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Find a part110 counters. 3 are out. Find the hidden part.103 + 7 = 10Answer: 7. 3 + 7 = 10
+  GUIDE Introduce: In this problem 10 counters: 3 are out. We find the hidden part.
+  GUIDE Teaching point: Hide-a-part: use the bond to 10, not counting.
+  GUIDE How to do it: The whole is 10.3 is a part.3 and ___ make 10: 7.Write 7.
+  GUIDE ELL Students say: Students say: “The whole is 10. / 3 are out. / I use the *bond to 10*. | 3 and [7] make 10. / 3 + 7 = 10.” Partners take turns: one hides, one says the stem.
+  TODAY goal: We find: 3 + ? = 10
+  TODAY steps: The whole is 10. | 3 is a part. | 3 and ___ make 10: 7. | So 3 + 7 = 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We DoFind a part27 children. 2 wear glasses. Find how many do not.722 + 5 = 7Answer: 5 children. 2 + 5 = 7
+  GUIDE Introduce: In this problem 7 children: 2 wear glasses.
+  GUIDE Teaching point: Map a story onto the part-whole model.
+  GUIDE How to do it: The whole is 7 children.2 wear glasses: a part.2 and ___ make 7: 5.Write 5.
+  GUIDE ELL Students say: Students say: “7 children is the *whole*. / 2 with glasses is a part. | 2 and [5] make 7. / [5] children.”
+  TODAY goal: We find: 2 + ? = 7
+  TODAY steps: The whole is 7 children. | 2 wear glasses: a part. | 2 and ___ make 7: 5. | So 2 + 5 = 7.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: words | source: engine
+  CARD: We DoFind a part3Tiny thinks of a number. Find the number.4 more thanmy number is 6Tiny2 + 4 = 6Answer: 2. 2 + 4 = 6
+  GUIDE Introduce: In this problem we find Tiny's number.
+  GUIDE Teaching point: Find the number: the whole is 6, 4 is a part.
+  GUIDE How to do it: 6 is the whole.4 is a part.4 and ___ make 6: 2.Tiny's number is 2.
+  GUIDE ELL Students say: Students say: “6 is the *whole*. / 4 is a part. | 4 and [2] make 6. / Tiny's number is [2].”
+  TODAY goal: We find: ? + 4 = 6
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part. So 2 + 4 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: guide
+  CARD: You DoFind a part1★ 8 marbles. 5 are out. Find the marbles in the cup.?3 + 5 = 8Answer: 3 marbles. 3 + 5 = 8
+  GUIDE Introduce: In this problem there are 8 marbles. 5 are out.
+  GUIDE Teaching point: Hidden part: the whole is 8, 5 are out.
+  GUIDE How to do it: The whole is 8.5 are out.The bond to 8 for 5 is 3.
+  GUIDE ELL Students say: Students say: “The whole is 8. / 5 are out. / The bond gives the *other part*. | 5 and [3] make 8. / [3] marbles.”
+  TODAY goal: We find: ? + 5 = 8
+  TODAY steps: The whole is 8. | 5 are out. | The bond to 8 for 5 is 3. So 3 + 5 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★★ | picture today: words | source: guide
+  CARD: You DoFind a part2★★ 8 crayons. 6 are red. Find the blue crayons.862 + 6 = 8Answer: 2 blue crayons. 2 + 6 = 8
+  GUIDE Introduce: In this problem 8 crayons: 6 are red. We find the blue crayons.
+  GUIDE Teaching point: ★★ A story on a part-whole model on its side.
+  GUIDE How to do it: The whole is 8 crayons.6 are red.The blue are the other part.
+  GUIDE ELL Students say: Students say: “8 crayons is the *whole*. / 6 red is a part. | 6 and [2] make 8. / [2] blue crayons.”
+  TODAY goal: We find: ? + 6 = 8
+  TODAY steps: The whole is 8 crayons. | 6 are red. | The blue are the other part. So 2 + 6 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | You Do 3 ★★ | picture today: words | source: guide
+  CARD: You DoFind a part3★★ The whole is 5. One part is 1. Find the missing part.155 = 4 + 1Answer: 4. 5 = 4 + 1
+  GUIDE Introduce: In this problem the whole 5 is first. One part is 1.
+  GUIDE Teaching point: ★★ Upside-down model and the whole first: 5 = ___ + 1.
+  GUIDE How to do it: Find the whole: 5.One part is 1.1 and 4 make 5.
+  GUIDE ELL Students say: Students say: “The *whole* can go first. / The whole is 5. | 1 and [4] make 5. / 5 = [4] + 1.”
+  TODAY goal: We find: 5 = ? + 1
+  TODAY steps: Find the whole: 5. | One part is 1. | 1 and 4 make 5. So 5 = 4 + 1.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 4 ★★★ | picture today: words | source: engine
+  CARD: You DoFind a part4★★★ Kim thinks of a number. Find the number.2 more thanmy number is 9Kim7 + 2 = 9Answer: 7. 7 + 2 = 9
+  GUIDE Introduce: In this problem we find Kim's number.
+  GUIDE Teaching point: ★★★ “2 more than my number is 9”: the whole is 9, 2 is a part.
+  GUIDE How to do it: The whole is 9.2 is a part.Kim's number is the other part: 7.
+  GUIDE ELL Students say: Students say: “9 is the *whole*. / 2 is a part. / Kim's number is the other part. | 2 and [7] make 9. / Kim's number is [7].” Read the cloud twice. Act it out with 9 cubes.
+  TODAY goal: We find: ? + 2 = 9
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part. So 7 + 2 = 9.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 1 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeFind a part1★★★ The whole is 9. One part is 3. The other part is 5. Circle True or False.93True False3 + 6 = 9Answer: False. 3 + 6 = 9, so the other part is 6
+  GUIDE Introduce: In this problem we check: is the other part 5?
+  GUIDE Teaching point: ★★★ Check a part: does 3 + 5 make 9?
+  GUIDE How to do it: The whole is 9.One part is 3.Check: 3 + 5 = 8, not 9.Circle false. The other part is 6.
+  GUIDE ELL Students say: Students say: “9 is the *whole*. / 3 is a part. / I check 3 + 5. | 3 + 5 = 8, not 9. / It is [false]. / The other part is [6].”
+  TODAY goal: We decide: is it true? The whole is 9.
+  TODAY steps: The whole is 9. | One part is 3. | Check: 3 + 5 = 8, not 9. | Circle false. The other part is 6. So it is false: the whole is 9.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: pic | source: guide
+  CARD: 1The whole is 5. One part is 2. Find the other part.52If the whole is 5 and 2 is a part, then the other part is 3 .
+  GUIDE Introduce: In this problem the whole is 5 and one part is 2.
+  GUIDE Teaching point: Find a part with the stem.
+  GUIDE How to do it: The whole is 5.One part is 2.2 and ___ make 5: 3.Write 3.
+  GUIDE ELL Students say: Students say: “5 is the *whole*. / 2 is a part. | 2 and [3] make 5. / 2 + 3 = 5.” Read the stem aloud.
+  TODAY goal: We find the other part.
+  TODAY steps: The whole is 5. | One part is 2. | 2 and ___ make 5: 3. | Write 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-1 | Extra Practice 2 | picture today: words | source: engine
+  CARD: Extra PracticeFind a part2Complete the number sentence.733 + 4 = 7Answer: 4. 3 + 4 = 7, the bond to 7 for 3 is 4
+  GUIDE Introduce: In this problem we complete 3 + ___ = 7.
+  GUIDE Teaching point: Use a bond, not adding: 3 + ___ = 7.
+  GUIDE How to do it: The whole is 7.One part is 3.3 and ___ make 7: 4.Write 4.
+  GUIDE ELL Students say: Students say: “7 is the *whole*. / 3 is a part. | 3 and [4] make 7. / 3 + 4 = 7.”
+  TODAY goal: We find: 3 + ? = 7
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part.
+  TODAY why: Why? Point to the part of the picture that shows it.

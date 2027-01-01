@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Lexend;src:url(file:///home/claude/repo/lessons/player/fonts/lexend-400.woff);font-weight:400}
+@font-face{font-family:Lexend;src:url(file:///home/claude/repo/lessons/player/fonts/lexend-700.woff);font-weight:700}
+@font-face{font-family:Andika;src:url(file:///home/claude/repo/lessons/player/fonts/andika-400.woff);font-weight:400}
+@font-face{font-family:Andika;src:url(file:///home/claude/repo/lessons/player/fonts/andika-700.woff);font-weight:700}
+*{box-sizing:border-box;margin:0}
+body{background:#fff;font-family:Andika,sans-serif;color:#1d2433}
+.page{padding:22px 26px 30px;width:2196px}
+h1{font-family:Lexend;font-weight:700;font-size:34px;margin-bottom:14px}
+.cols{display:grid;grid-template-columns:1048px 1048px;column-gap:48px;position:relative}
+.cols:before{content:'';position:absolute;left:1070px;top:0;bottom:0;width:3px;background:#B8BEC8}
+.hd{font-family:Lexend;font-weight:700;font-size:34px;margin:0 0 12px}
+.hd.t{color:#B00020}.hd.a{color:#0B7A2B}
+.hd small{font-size:17px;font-weight:400;color:#6B7280;margin-left:10px}
+.cap{font-family:Lexend;font-size:17px;font-weight:700;color:#4B5563;margin:16px 0 6px}
+.cap:first-of-type{margin-top:0}
+.shot{width:1048px;border:1px solid #E5E7EB;display:block}
+.fr{width:1048px;height:520px;border:3px solid #C98A00;padding:18px 22px 18px;display:flex;flex-direction:column;background:#fff}
+.top{display:flex;align-items:center}
+.goal{font-family:Lexend;font-weight:700;font-size:15px;color:#1565C0;background:#EAF2FC;border-radius:16px;padding:5px 13px}
+.sp{flex:1}
+.cb{width:50px;height:50px;border-radius:50%;border:2px solid #D3D8DF;display:inline-flex;align-items:center;justify-content:center;font-size:22px;color:#4B5563;margin-left:8px;font-family:Lexend}
+.q{font-size:23px;line-height:1.45;margin-top:6px;text-wrap:balance}
+.q b{color:#1565C0}
+.nw{white-space:nowrap}
+.ab{display:inline-block;min-width:40px;height:32px;border:2px solid #A3ABB8;border-radius:7px;vertical-align:-7px;text-align:center;line-height:27px;padding:0 6px}
+.ab.f{border-color:#1565C0;color:#1565C0;font-weight:700}
+.ab.fr2{height:56px;min-width:38px;vertical-align:middle;line-height:1;padding:3px 7px;display:inline-flex;align-items:center;justify-content:center}
+.fq{display:inline-flex;flex-direction:column;align-items:center;font-weight:700;color:#1565C0;font-size:20px;line-height:1}
+.fq i{display:block;width:20px;border-top:2.5px solid #1565C0;margin:2px 0}
+.main{flex:1;display:grid;grid-template-columns:548px 1fr;column-gap:26px;align-items:center;min-height:0}
+.vis{height:100%;display:flex;align-items:center;justify-content:center;min-height:0}
+.vis svg{width:548px;height:100%;max-height:390px}
+.vis svg text{font-family:Lexend}
+.rp{display:flex;flex-direction:column;justify-content:center}
+.prog{font-family:Lexend;font-weight:700;font-size:15px;color:#1565C0;display:flex;align-items:center;gap:6px;margin-bottom:12px}
+.prog .seg{display:flex;gap:5px;margin-left:8px}.prog .seg i{display:block;height:5px;border-radius:3px;background:#D6DFEC}
+.prog .seg i.on{background:#1565C0}
+.done{font-size:15px;color:#6B7280;margin:0 0 6px;display:flex;gap:6px;align-items:flex-start;line-height:1.3}
+.done .n{flex:none;width:17px;height:17px;border:1.5px solid #9CA3AF;border-radius:50%;font-size:11px;display:inline-flex;align-items:center;justify-content:center;margin-top:1px;font-family:Lexend}
+.stg{font-family:Lexend;font-weight:700;font-size:12px;letter-spacing:.3px;border-radius:9px;padding:2px 9px;align-self:flex-start;margin:6px 0 6px}
+.card{background:#EEF4FC;border-left:5px solid #1565C0;border-radius:10px;padding:15px 18px;display:flex;gap:12px;align-items:flex-start}
+.card .n{flex:none;width:30px;height:30px;border-radius:50%;background:#1565C0;color:#fff;font-family:Lexend;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.card .t{font-weight:700;font-size:26px;line-height:1.3;text-wrap:balance}
+.nav{display:flex;gap:14px;align-items:center;margin-top:14px}
+.bk{width:52px;height:52px;border-radius:50%;border:2px solid #D3D8DF;display:flex;align-items:center;justify-content:center;font-size:26px;color:#4B5563}
+.nx{background:#1565C0;color:#fff;font-family:Lexend;font-weight:700;font-size:16px;border-radius:28px;padding:15px 24px}
+.all{display:flex;flex-direction:column;gap:5px}
+.all .g{font-family:Lexend;font-weight:700;font-size:11.5px;margin:4px 0 0 2px}
+.all .r{border:1.5px solid #D6DFEC;border-radius:6px;padding:4px 10px;font-size:15.5px;display:flex;gap:8px;align-items:center;line-height:1.3}
+.all .r .n{flex:none;width:18px;height:18px;border-radius:50%;background:#1565C0;color:#fff;font-family:Lexend;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center}
+.all .r b.a{color:#1565C0}
+</style></head><body><div class="page"><h1>05 Fraction of a shape, G2: two thirds</h1>
+<div class="cols"><div><div class="hd t">TODAY <small>the real Steps view: G2 Understand the numerators of non-unit fractions, slide 7, I Do 1, step 1 of 3</small></div><img class="shot" src="file:///tmp/l6v3/today-frac.png"></div>
+<div><div class="hd a">AFTER <small>Make it, See it, Write it</small></div><div class="cap">Make it, step 2 of 6: a paper circle cut into 3 equal parts, 2 colored</div><div class="fr"><div class="top"><span class="goal">&#9678; Goal: write the fraction that is shaded</span><span class="sp"></span><span class="cb">&#8635;</span><span class="cb">&#10005;</span></div>
+<div class="q">Write the fraction that is shaded. <span class="ab fr2 "></span></div><div class="main"><div class="vis"><svg viewBox="0 0 590 390" preserveAspectRatio="xMidYMid meet"><defs>
+<marker id="aG" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#C98A00"/></marker>
+<marker id="aI" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#1d2433"/></marker>
+<marker id="aB" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#1565C0"/></marker>
+<marker id="aY" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#9CA3AF"/></marker>
+</defs><g transform="translate(12.1,-7.0)"><path d="M295,195 L295.0,37.0 A158,158 0 0 1 431.8,274.0 Z" fill="#9DCBEA" stroke="#1d2433" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(0.0,14.0)"><path d="M295,195 L431.8,274.0 A158,158 0 0 1 158.2,274.0 Z" fill="#9DCBEA" stroke="#1d2433" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(-12.1,-7.0)"><path d="M295,195 L158.2,274.0 A158,158 0 0 1 295.0,37.0 Z" fill="#fff" stroke="#1d2433" stroke-width="3" stroke-linejoin="round"/></g></svg></div><div class="rp"><div class="prog">Step 2 of 6<span class="seg"><i class="on" style="width:43px"></i><i class="on" style="width:43px"></i><i class="" style="width:43px"></i><i class="" style="width:43px"></i><i class="" style="width:43px"></i><i class="" style="width:43px"></i></span></div><div class="done"><span class="n">1</span><span>Cut a paper circle into 3 equal parts.</span></div><span class="stg" style="color:#0F766E;background:#E6F4F1">Make it</span><div class="card"><span class="n">2</span><span class="t">Color 2 parts.</span></div><div class="nav"><span class="bk">&#8249;</span><span class="nx">Next step &nbsp;&#8250;</span></div></div></div></div><div class="cap">See it, step 3 of 6: its own picture, a bar in 3 equal parts</div><div class="fr"><div class="top"><span class="goal">&#9678; Goal: write the fraction that is shaded</span><span class="sp"></span><span class="cb">&#8635;</span><span class="cb">&#10005;</span></div>
+<div class="q">Write the fraction that is shaded. <span class="ab fr2 "></span></div><div class="main"><div class="vis"><svg viewBox="0 0 590 390" preserveAspectRatio="xMidYMid meet"><defs>
+<marker id="aG" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#C98A00"/></marker>
+<marker id="aI" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#1d2433"/></marker>
+<marker id="aB" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#1565C0"/></marker>
+<marker id="aY" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#9CA3AF"/></marker>
+</defs><rect x="80.0" y="140.0" width="143.3" height="100.0" rx="0" fill="#9DCBEA" stroke="#1d2433" stroke-width="4"/><rect x="223.3" y="140.0" width="143.3" height="100.0" rx="0" fill="#9DCBEA" stroke="#1d2433" stroke-width="4"/><rect x="366.7" y="140.0" width="143.3" height="100.0" rx="0" fill="#fff" stroke="#1d2433" stroke-width="4"/><path d="M80,118 v-14 h430 v14" fill="none" stroke="#1d2433" stroke-width="2.5"/><text x="295.0" y="90.0" font-size="24" font-weight="700" text-anchor="middle" fill="#1d2433">3 equal parts</text><path d="M80,262 v14 h286.6666666666667 v-14" fill="none" stroke="#0E6BA8" stroke-width="2.5"/><text x="223.3" y="308.0" font-size="24" font-weight="700" text-anchor="middle" fill="#0E6BA8">2 shaded</text></svg></div><div class="rp"><div class="prog">Step 3 of 6<span class="seg"><i class="on" style="width:43px"></i><i class="on" style="width:43px"></i><i class="on" style="width:43px"></i><i class="" style="width:43px"></i><i class="" style="width:43px"></i><i class="" style="width:43px"></i></span></div><div class="done"><span class="n">1</span><span>Cut a paper circle into 3 equal parts.</span></div><div class="done"><span class="n">2</span><span>Color 2 parts.</span></div><span class="stg" style="color:#7C3AED;background:#F1EAFE">See it</span><div class="card"><span class="n">3</span><span class="t">Draw a bar in 3 equal parts. Shade 2.</span></div><div class="nav"><span class="bk">&#8249;</span><span class="nx">Next step &nbsp;&#8250;</span></div></div></div></div><div class="cap">Last step: all the steps</div><div class="fr"><div class="top"><span class="goal">&#9678; Goal: write the fraction that is shaded</span><span class="sp"></span><span class="cb">&#8635;</span><span class="cb">&#10005;</span></div>
+<div class="q">Write the fraction that is shaded. <span class="ab fr2 f"><span class="fq">2<i></i>3</span></span></div><div class="main"><div class="vis"><svg viewBox="0 0 590 390" preserveAspectRatio="xMidYMid meet"><defs>
+<marker id="aG" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#C98A00"/></marker>
+<marker id="aI" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#1d2433"/></marker>
+<marker id="aB" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#1565C0"/></marker>
+<marker id="aY" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,1 L13,7 L0,13 z" fill="#9CA3AF"/></marker>
+</defs><path d="M175,195 L175.0,45.0 A150,150 0 0 1 304.9,270.0 Z" fill="#9DCBEA" stroke="#1d2433" stroke-width="4" stroke-linejoin="round"/><path d="M175,195 L304.9,270.0 A150,150 0 0 1 45.1,270.0 Z" fill="#9DCBEA" stroke="#1d2433" stroke-width="4" stroke-linejoin="round"/><path d="M175,195 L45.1,270.0 A150,150 0 0 1 175.0,45.0 Z" fill="#fff" stroke="#1d2433" stroke-width="4" stroke-linejoin="round"/><circle cx="175" cy="195" r="150" fill="none" stroke="#1d2433" stroke-width="5"/><text x="405.0" y="160.0" font-size="64" font-weight="700" text-anchor="middle" fill="#1565C0">2</text><line x1="365.0" y1="186.0" x2="445.0" y2="186.0" stroke="#1565C0" stroke-width="5" /><text x="405.0" y="256.0" font-size="64" font-weight="700" text-anchor="middle" fill="#1565C0">3</text><text x="457.0" y="146.0" font-size="20" font-weight="700" text-anchor="start" fill="#0E6BA8">shaded</text><text x="457.0" y="168.0" font-size="20" font-weight="700" text-anchor="start" fill="#0E6BA8">parts</text><text x="457.0" y="232.0" font-size="20" font-weight="700" text-anchor="start" fill="#1d2433">all the</text><text x="457.0" y="254.0" font-size="20" font-weight="700" text-anchor="start" fill="#1d2433">parts</text><text x="435.0" y="330.0" font-size="24" font-weight="700" text-anchor="middle" fill="#1d2433">two thirds</text></svg></div><div class="rp"><div class="all"><div class="g" style="color:#0F766E">Make it</div><div class="r"><span class="n">1</span><span>Cut a paper circle into <b>3</b> equal parts.</span></div><div class="r"><span class="n">2</span><span>Color <b>2</b> parts.</span></div><div class="g" style="color:#7C3AED">See it</div><div class="r"><span class="n">3</span><span>Draw a bar in <b>3</b> equal parts. Shade <b>2</b>.</span></div><div class="g" style="color:#1565C0">Write it</div><div class="r"><span class="n">4</span><span>Count all the parts: <b>3</b>. Write <b class="a">3</b> on the bottom.</span></div><div class="r"><span class="n">5</span><span>Count the shaded parts: <b>2</b>. Write <b class="a">2</b> on top.</span></div><div class="r"><span class="n">6</span><span>Say “two thirds”.</span></div></div></div></div></div></div></div></div></body></html>

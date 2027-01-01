@@ -1,0 +1,193 @@
+{
+ "warm-0": {
+  "say": [
+   "4 groups of 5.",
+   "Count in 5s.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "warm-1": {
+  "say": [
+   "Count in 3s.",
+   "Add 3 each time.",
+   "3, 6, 9, 12, 15."
+  ],
+  "answer": "The numbers are 3, 6, 9, 12, 15."
+ },
+ "warm-2": {
+  "say": [
+   "6 is 4 and 2.",
+   "14 − 4 = 10.",
+   "10 − 2 = 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-3": {
+  "say": [
+   "Add 3 tens.",
+   "56, 66, 76.",
+   "46 + 30 = 76."
+  ],
+  "answer": "46 + 30 = 76."
+ },
+ "pre-0": {
+  "say": [
+   "6 groups of 3.",
+   "Count in 3s 6 times.",
+   "6 × 3 = 18."
+  ],
+  "answer": "6 × 3 = 18."
+ },
+ "pre-1": {
+  "say": [
+   "Count in 3s.",
+   "3, 6, 9, 12, 15.",
+   "6 and 15 are multiples of 3."
+  ],
+  "answer": "6 and 15 are multiples of 3."
+ },
+ "pre-2": {
+  "say": [
+   "Each ring is a group of 3.",
+   "Count the rings.",
+   "There are 4 groups."
+  ],
+  "answer": "There are 4 groups of 3."
+ },
+ "ido-0": {
+  "say": [
+   "Share 1 to each team.",
+   "2 in each team.",
+   "6 ÷ 3 = 2."
+  ],
+  "answer": "There are 2 children in each team."
+ },
+ "ido-1": {
+  "say": [
+   "Ring 3 for each plate.",
+   "Count the rings.",
+   "21 ÷ 3 = 7."
+  ],
+  "answer": "There are 7 plates."
+ },
+ "wedo-0": {
+  "say": [
+   "Each jump is 3.",
+   "Count the jumps.",
+   "8 jumps.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "There are 8 boxes."
+ },
+ "wedo-1": {
+  "say": [
+   "Circle groups of 3.",
+   "6 groups of 3.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "6 groups of 3 can be made."
+ },
+ "wedo-2": {
+  "say": [
+   "30 is 3 tens.",
+   "1 ten in each part.",
+   "Each part is 10.",
+   "30 ÷ 3 = 10."
+  ],
+  "answer": "Each part is 10."
+ },
+ "wedo-3": {
+  "say": [
+   "Check with 3 times facts.",
+   "True, false, true.",
+   "27 ÷ 3 = 9, not 8."
+  ],
+  "answer": "15 ÷ 3 = 5 is true, 27 ÷ 3 = 8 is false, and 30 ÷ 3 = 10 is true."
+ },
+ "youdo-0": {
+  "say": [
+   "Share 1 to each pot.",
+   "5 in each pot.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "There are 5 pencils in each pot."
+ },
+ "youdo-1": {
+  "say": [
+   "Each ring is a group of 3.",
+   "There are 4 groups.",
+   "12 ÷ 3 = 4."
+  ],
+  "answer": "There are 4 groups."
+ },
+ "youdo-2": {
+  "say": [
+   "Count in 3s to 9.",
+   "3, 6, 9.",
+   "9 ÷ 3 = 3."
+  ],
+  "answer": "9 ÷ 3 = 3."
+ },
+ "youdo-3": {
+  "say": [
+   "Each jump is 3.",
+   "9 jumps to 27.",
+   "27 ÷ 3 = 9."
+  ],
+  "answer": "There are 9 boxes."
+ },
+ "youdo-4": {
+  "say": [
+   "Count in 3s to 24.",
+   "8 jumps.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "8 groups of 3 can be made."
+ },
+ "youdo-5": {
+  "say": [
+   "Count in 3s to 18.",
+   "6 jumps.",
+   "18 ÷ 3 = 6.",
+   "Circle b."
+  ],
+  "answer": "18 ÷ 3 = 6, so the answer is b) 6."
+ },
+ "youdo-6": {
+  "say": [
+   "Divide is groups of 3.",
+   "Not take away 3.",
+   "15 ÷ 3 = 5.",
+   "Tiny is not right."
+  ],
+  "answer": "No, Tiny is not right, because 15 ÷ 3 = 5."
+ },
+ "youdo-7": {
+  "say": [
+   "First find all the children.",
+   "15 + 12 = 27.",
+   "27 ÷ 3 = 9.",
+   "There are 9 teams."
+  ],
+  "answer": "There are 9 teams."
+ },
+ "exit-0": {
+  "say": [
+   "Share into 3 bags.",
+   "7 in each bag.",
+   "21 ÷ 3 = 7."
+  ],
+  "answer": "There are 7 balloons in each bag."
+ },
+ "exit-1": {
+  "say": [
+   "Count in 3s to 30.",
+   "10 jumps.",
+   "30 ÷ 3 = 10."
+  ],
+  "answer": "10 groups of 3 can be made."
+ }
+}

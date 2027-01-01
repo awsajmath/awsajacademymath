@@ -1,0 +1,148 @@
+{
+ "warm-0": {
+  "say": [
+   "20 is 2 tens.",
+   "Only the tens change.",
+   "36, 46, 56.",
+   "36 + 20 = 56."
+  ],
+  "answer": "36 + 20 = 56."
+ },
+ "warm-1": {
+  "say": [
+   "6 hundreds is 600.",
+   "1 ten, 2 ones.",
+   "The number is 612."
+  ],
+  "answer": "The number is 612."
+ },
+ "warm-2": {
+  "say": [
+   "Start with the greatest coin.",
+   "50, 60, 61, 62, 63.",
+   "There are 63 dirhams."
+  ],
+  "answer": "The money is 63 dirhams."
+ },
+ "warm-3": {
+  "say": [
+   "Mark the first side.",
+   "Count each side once.",
+   "The shape has 8 sides."
+  ],
+  "answer": "The shape has 8 sides."
+ },
+ "pre-0": {
+  "say": [
+   "Each number is 4 more.",
+   "8, 12, 16."
+  ],
+  "answer": "The numbers are 8, 12, 16."
+ },
+ "pre-1": {
+  "say": [
+   "Double is 2 groups.",
+   "6 + 6 = 12.",
+   "Double 6 is 12."
+  ],
+  "answer": "Double 6 is 12."
+ },
+ "pre-2": {
+  "say": [
+   "Count the groups.",
+   "Not the counters.",
+   "There are 3 groups of 4."
+  ],
+  "answer": "There are 3 groups of 4."
+ },
+ "ido-0": {
+  "say": [
+   "8 groups of 4.",
+   "Count in 4s.",
+   "8 × 4 = 32."
+  ],
+  "answer": "There are 32 counters."
+ },
+ "ido-1": {
+  "say": [
+   "× 4 is double, double again.",
+   "Double 7 is 14.",
+   "Double 14 is 28.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 2 = 14 and 7 × 4 = 28."
+ },
+ "wedo-0": {
+  "say": [
+   "Each jump is 4.",
+   "12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "The missing numbers are 12, 16, 20, and 5 × 4 = 20."
+ },
+ "wedo-1": {
+  "say": [
+   "4 rows of 10.",
+   "4 × 10 = 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "4 × 10 = 40 and 10 × 4 = 40."
+ },
+ "youdo-0": {
+  "say": [
+   "5 boxes, 4 in each.",
+   "4, 8, 12, 16, 20.",
+   "20 in total."
+  ],
+  "answer": "There are 5 boxes, 4 in each box, and 20 in total."
+ },
+ "youdo-1": {
+  "say": [
+   "4 towers of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "There are 12 cubes."
+ },
+ "youdo-2": {
+  "say": [
+   "7 groups of 4.",
+   "Count in 4s.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "youdo-3": {
+  "say": [
+   "Double, then double again.",
+   "11, 22, 44.",
+   "11 × 4 = 44."
+  ],
+  "answer": "The doubles are 22 and 44, and 11 × 4 = 44."
+ },
+ "youdo-4": {
+  "say": [
+   "Double, then double again.",
+   "5, 10, 20.",
+   "5 × 4 = 20.",
+   "Ron is correct."
+  ],
+  "answer": "Yes, Ron is correct, because 5 × 4 = 20."
+ },
+ "youdo-5": {
+  "say": [
+   "7 × 4 = 28.",
+   "28 is less than 30.",
+   "7 bottles are not enough."
+  ],
+  "answer": "No, 7 bottles are not enough, because 7 × 4 = 28 liters."
+ },
+ "exit-0": {
+  "say": [
+   "4 rows of 5.",
+   "4 × 5 = 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "4 × 5 = 20 and 5 × 4 = 20."
+ }
+}

@@ -1,0 +1,239 @@
+## warm-0 | Warm-up 1 | picture today: pwb | source: guide
+  CARD: 1Multiply4 × 10 = 40
+  GUIDE Introduce: Box 1: we multiply 4 by 10.
+  GUIDE Teaching point: 4 groups of 10 is 4 tens: 40.
+  GUIDE How to do it: 4 × 10 is 4 groups of 10.Count in 10s: 10, 20, 30, 40.Write 40.
+  GUIDE ELL Students say: Students say: “4 groups of 10 / is *4 tens*. | 10, 20, 30, [40]. / 4 × 10 = [40].”
+  TODAY goal: We find: 4 × 10 = ?
+  TODAY steps: 4 × 10 is 4 groups of 10. | Count in 10s: 10, 20, 30, 40. | So 4 × 10 = 40.
+  TODAY why: Why? Point to one equal part.
+
+## warm-1 | Warm-up 2 | picture today: groups | source: guide
+  CARD: 2Divide20 ÷ 5 = 4
+  GUIDE Introduce: Box 2: we divide 20 by 5.
+  GUIDE Teaching point: 20 ÷ 5 asks how many 5s make 20: 4 × 5 = 20.
+  GUIDE How to do it: Make groups of 5 from 20.Count the groups: 4.Write 4.
+  GUIDE ELL Students say: Students say: “How many *groups of 5* / make 20? / 4 × 5 = 20. | 20 ÷ 5 = [4].”
+  TODAY goal: We find: 20 ÷ 5 = ?
+  TODAY steps: Make groups of 5 from 20. | Count the groups: 4. | So 20 ÷ 5 = 4.
+  TODAY why: Why? Point to one group.
+
+## warm-2 | Warm-up 3 | picture today: pic | source: guide
+  CARD: 3GroupingHow many groups of 2?4
+  GUIDE Introduce: Box 3: we count groups of 2.
+  GUIDE Teaching point: Each ring is a group of 2, so we count the rings, not the dots.
+  GUIDE How to do it: Touch each ring.Count: 1, 2, 3, 4.Write 4.
+  GUIDE ELL Students say: Students say: “Each ring / is a *group of 2*. / I count the rings. | There are [4] groups of 2.”
+  TODAY goal: We find: how many groups of 2?
+  TODAY steps: Touch each ring. | Count: 1, 2, 3, 4. | So 4 groups of 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: column | source: guide
+  CARD: 4Add65 + 27 = 92
+  GUIDE Introduce: Box 4: we add 65 and 27.
+  GUIDE Teaching point: Tens with tens, ones with ones; 12 ones make 1 ten and 2 ones.
+  GUIDE How to do it: Tens: 60 + 20 = 80.Ones: 5 + 7 = 12.80 + 12 = 92.
+  GUIDE ELL Students say: Students say: “Tens with tens, / *ones with ones*. / 12 ones is 1 ten, 2 ones. | 60 + 20 = [80]. / 5 + 7 = [12]. / 65 + 27 = [92].”
+  TODAY goal: We find: 65 + 27 = ?
+  TODAY steps: Line up the digits. Ones under ones. | Ones: 5 + 7 = 12. | Exchange 10 ones for 1 ten. Write 2. | Write the new 1 above the tens. | Tens: 6 + 2 + 1 = 9. Write 9. So 65 + 27 = 92.
+  TODAY why: Why? Point to the 1 we wrote above the tens.
+
+## pre-0 | Check 5 | picture today: arr | source: guide
+  CARD: 53 × 8 = 24
+  GUIDE Introduce: In this problem we multiply by 8.
+  GUIDE Teaching point: 3 groups of 8: 24.
+  GUIDE How to do it: Count in 8s 3 times.Write 24.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 3 groups of 8. | 8, 16, [24]. / 3 × 8 = [24].”
+  TODAY goal: We find: 3 × 8 = ?
+  TODAY steps: Count in 8s 3 times. | So 3 × 8 = 24.
+  TODAY why: Why? Point to one row of 8.
+
+## pre-1 | Check 6 | picture today: groups | source: guide
+  CARD: 612 ÷ 4 = 3
+  GUIDE Introduce: In this problem we divide by 4.
+  GUIDE Teaching point: 12 in groups of 4: 3 groups.
+  GUIDE How to do it: Count in 4s to 12.Count the 4s: 3.
+  GUIDE ELL Students say: Students say: “How many *groups of 4* / make 12? | 4, 8, 12. / 12 ÷ 4 = [3].”
+  TODAY goal: We find: 12 ÷ 4 = ?
+  TODAY steps: Count in 4s to 12. | Count the 4s. So 12 ÷ 4 = 3.
+  TODAY why: Why? Point to one group.
+
+## pre-2 | Check 7 | picture today: words | source: paper
+  CARD: 78 + 8 = 16
+  GUIDE Introduce: In this problem we add 8 and 8.
+  GUIDE Teaching point: Double 8 is 16.
+  GUIDE How to do it: 8 and 8.Write 16.
+  GUIDE ELL Students say: Students say: “8 and 8 / is *double 8*. | 8 + 8 = [16].”
+  TODAY goal: We find: 8 + 8 = ?
+  TODAY steps: Make 10: 8 needs 2. | 8 is 2 and 6. | 10 and 6 more. So 8 + 8 = 16.
+  TODAY why: 
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Divide by 8116 flowers. 8 flowers in each vase. How many vases?There are 2 vases.16 ÷ 8 = 2Answer: 2; 16 ÷ 8 = 2
+  GUIDE Introduce: In this problem flowers go into vases of 8.
+  GUIDE Teaching point: We know the group size (8). 2 groups of 8 make 16, so 16 ÷ 8 = 2.
+  GUIDE How to do it: 16 altogether, 8 in each vase.Ring 8, then 8 more.Count the groups: 2.
+  GUIDE ELL Students say: Students say: “I make / *groups of 8*. / I count the groups. | [2] groups of 8. / 16 ÷ 8 = [2].”
+  TODAY goal: We find: how many vases?
+  TODAY steps: 16 altogether, 8 in each vase. | Ring 8, then 8 more. | Count the groups: 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Divide by 82Share 16 cups onto 8 trays.Each tray has 2 cups.16 ÷ 8 = 2Answer: 2; 16 ÷ 8 = 2
+  GUIDE Introduce: In this problem we share 16 cups onto 8 trays.
+  GUIDE Teaching point: Deal 1 at a time to 8 trays: 2 on each. The same answer: 16 ÷ 8 = 2.
+  GUIDE How to do it: 16 altogether, 8 trays.Deal 1 to each tray, then again.Count 1 tray: 2.
+  GUIDE ELL Students say: Students say: “*Share* 1 to each tray / in turn. | [2] on each tray. / 16 ÷ 8 = [2].”
+  TODAY goal: We share 16 cups onto 8 trays.
+  TODAY steps: 16 altogether, 8 trays. | Deal 1 to each tray, then again. | Count 1 tray: 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-2 | I Do 3 | picture today: groups | source: guide
+  CARD: I Do››Divide by 83Use the array.40 ÷ 8 = 540 ÷ 5 = 8Answer: 5. 8.
+  GUIDE Introduce: In this problem we use an array.
+  GUIDE Teaching point: 5 rows of 8 make 40: 40 ÷ 8 = 5 (groups of 8) and 40 ÷ 5 = 8 (in each row).
+  GUIDE How to do it: Count the rows: 5.Count 1 row: 8.40 ÷ 8 = 5; 40 ÷ 5 = 8.
+  GUIDE ELL Students say: Students say: “5 rows of 8 / make 40. / *Divide undoes multiply*. | 40 ÷ 8 = [5]. / 40 ÷ 5 = [8].”
+  TODAY goal: We find: 40 ÷ 8 = ? 40 ÷ 5 = ?
+  TODAY steps: Count the rows: 5. | Count 1 row: 8. | 40 ÷ 8 = 5; 40 ÷ 5 = 8.
+  TODAY why: Why? Point to one group.
+
+## wedo-0 | We Do 1 | picture today: groups | source: guide
+  CARD: We Do››Divide by 8132 coins are shared between 8 people. How many coins does each person get?4 coins each32 ÷ 8 = 4Answer: 4 coins; 32 ÷ 8 = 4
+  GUIDE Introduce: In this problem coins are shared between 8 people.
+  GUIDE Teaching point: Share into 8: 4 each (4 × 8 = 32).
+  GUIDE How to do it: Total 32, 8 people.Ring a column of 4 for each person.4 each.
+  GUIDE ELL Students say: Students say: “*Share* 32 / between 8 people. / 4 × 8 = 32. | [4] coins each. / 32 ÷ 8 = [4].”
+  TODAY goal: We find: how many coins does each person get?
+  TODAY steps: Total 32, 8 people. | Ring a column of 4 for each person. | 4 each.
+  TODAY why: Why? Point to one group.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoDivide by 82Complete the bar model.2424 ÷ 8 = 3Answer: 3 (each part is 3)
+  GUIDE Introduce: In this problem we use a bar model.
+  GUIDE Teaching point: 24 in 8 equal parts: 3 each (3 × 8 = 24).
+  GUIDE How to do it: The whole: 24.8 equal parts.Try 3: 3 × 8 = 24.
+  GUIDE ELL Students say: Students say: “24 in 8 / *equal parts*. / 3 × 8 = 24. | Each part is [3]. / 24 ÷ 8 = [3].”
+  TODAY goal: We find: 24 ÷ 8 = ?
+  TODAY steps: The whole: 24. | 8 equal parts. | Try 3: 3 × 8 = 24. So 24 ÷ 8 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoDivide by 8340 kg of potatoes go into 8 kg bags. How many bags?5 bags40 ÷ 8 = 5Answer: 5 bags; 5 × 8 = 40
+  GUIDE Introduce: In this problem potatoes go into 8 kg bags.
+  GUIDE Teaching point: Groups of 8 kg: 5 bags (5 × 8 = 40).
+  GUIDE How to do it: Total 40 kg.8 kg in each bag.Count in 8s to 40: 5.
+  GUIDE ELL Students say: Students say: “Each bag / is a *group of 8* kg. / 5 × 8 = 40. | 40 ÷ 8 = [5]. / [5] bags.”
+  TODAY goal: We find: how many bags?
+  TODAY steps: Total 40 kg. | 8 kg in each bag. | Count in 8s to 40: 5.
+  TODAY why: Why? Point to one group.
+
+## wedo-3 | We Do 4 | picture today: chips | source: guide
+  CARD: We DoDivide by 84Circle all the numbers that divide by 8 exactly.2328326465Answer: 32 and 64
+  GUIDE Introduce: In this problem we circle numbers that divide by 8.
+  GUIDE Teaching point: Count in 8s: 8, 16, 24, 32 … 64. Only 32 and 64 are 8s numbers.
+  GUIDE How to do it: Count in 8s.Check each number.Circle 32 and 64.
+  GUIDE ELL Students say: Students say: “*Count in 8s*. / Which numbers do we land on? | 8, 16, 24, 32. / I circle [32] / and [64].”
+  TODAY goal: We circle all the numbers that divide by 8 exactly.
+  TODAY steps: Count in 8s. | Check each number. | Circle 32 and 64.
+  TODAY why: Why? How do we know? Count in 8s. Which numbers do we land on?.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoDivide by 81★ How many groups of 8?24 ÷ 8 = 3Answer: 3
+  GUIDE Introduce: In this problem we count groups of 8.
+  GUIDE Teaching point: ★ Each ring is a group of 8, so counting the rings tells how many 8s are in 24: 3.
+  GUIDE How to do it: 1. Count the rings.2. Write 3.
+  GUIDE ELL Students say: Students say: “Each ring / is a *group of 8*. | [3] groups of 8. / 24 ÷ 8 = [3].”
+  TODAY goal: We find: how many groups of 8?
+  TODAY steps: Count the rings. | So 24 ÷ 8 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | Extra Practice 1 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeDivide by 81★ Share 8 onto 8 plates.8 ÷ 8 = 1Answer: 1
+  GUIDE Introduce: In this problem we share 8 onto 8 plates.
+  GUIDE Teaching point: ★ 8 shared onto 8 plates gives 1 to each plate, because 1 × 8 = 8.
+  GUIDE How to do it: 1. Count 1 plate.2. Write 1.
+  GUIDE ELL Students say: Students say: “*Share* 1 to each plate / in turn. / 1 × 8 = 8. | [1] on each plate. / 8 ÷ 8 = [1].”
+  TODAY goal: We find: 8 ÷ 8 = ?
+  TODAY steps: Count 1 plate. | So 8 ÷ 8 = 1.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 82★ Use the fact to divide.6 × 8 = 4848 ÷ 8 = 6Answer: 6
+  GUIDE Introduce: In this problem we use an 8s fact.
+  GUIDE Teaching point: ★ Division undoes multiplication: 6 groups of 8 make 48, so 48 has 6 eights.
+  GUIDE How to do it: 1. Read the fact.2. Turn it round.3. Write 6.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 6 × 8 = 48. | 48 ÷ 8 = [6].”
+  TODAY goal: We find: 6 × 8 = 48 48 ÷ 8 = ?
+  TODAY steps: Read the fact. | Turn it round. | So 6 × 8 = 48, 48 ÷ 8 = 6.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 2 ★★ | picture today: pic | source: guide
+  CARD: You DoDivide by 82★★ Complete the bar model.88883232 ÷ 8 = 432 ÷ 4 = 8Answer: 4. 8.
+  GUIDE Introduce: In this problem we use a bar model.
+  GUIDE Teaching point: ★★ The bar shows 32 as 4 equal parts of 8, so 32 has 4 eights and 32 split into 4 parts is 8 each.
+  GUIDE How to do it: 1. Count the parts: 4.2. Each part: 8.3. Write 4 and 8.
+  GUIDE ELL Students say: Students say: “32 is 4 *equal parts* / of 8. | 32 ÷ 8 = [4]. / 32 ÷ 4 = [8].”
+  TODAY goal: We find: 32 ÷ 8 = ? 32 ÷ 4 = ?
+  TODAY steps: Count the parts: 4. | Each part: 8. | Write 4 and 8. So 32 ÷ 8 = 4, 32 ÷ 4 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 83★★ How many groups of 8 can you make from 56? Circle 1.a) 6b) 7c) 8Answer: b) 7
+  GUIDE Introduce: In this problem we choose the number of groups.
+  GUIDE Teaching point: ★★ Groups of 8 from 56: count in 8s to 56; 7 × 8 = 56, so 7 groups (an assessment format: circle 1 answer).
+  GUIDE How to do it: 1. 7 × 8 = 56.2. Circle b.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 7 × 8 = 56. | [7] groups of 8. / 56 ÷ 8 = [7]. / I circle [b].” Read the 3 choices aloud.
+  TODAY goal: We find: how many groups of 8 can you make from 56? Then we circle it.
+  TODAY steps: 7 × 8 = 56. | Circle b. So b) 7 groups of 8 can you make from 56. Circle b) 7.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeDivide by 84★★ 72 pencils go into boxes of 8. How many boxes?9 boxes72 ÷ 8 = 9Answer: 9 boxes
+  GUIDE Introduce: In this problem pencils go into boxes of 8.
+  GUIDE Teaching point: ★★ Each box holds a group of 8, so the boxes are the number of 8s in 72: 9 × 8 = 72, so 9 boxes.
+  GUIDE How to do it: 1. Count in 8s to 72.2. Count the 8s: 9.
+  GUIDE ELL Students say: Students say: “Each box / is a *group of 8*. / 9 × 8 = 72. | 72 ÷ 8 = [9]. / [9] boxes.”
+  TODAY goal: We find: how many boxes?
+  TODAY steps: Count in 8s to 72. | Count the 8s: 9.
+  TODAY why: 
+
+## youdo-6 | You Do 3 ★★★ | picture today: words | source: guide
+  CARD: You DoDivide by 83★★★ Circle True or False for each one.80 ÷ 8 = 10 True False36 ÷ 8 = 4 True False8 ÷ 8 = 0 True FalseAnswer: True. False (36 does not divide by 8 exactly). False (8 ÷ 8 = 1).
+  GUIDE Introduce: In this problem we check 3 divisions.
+  GUIDE Teaching point: ★★★ Check each with its 8s fact: 10 × 8 = 80 (true); 4 × 8 = 32, not 36 (false); 8 is 1 group of 8, so 8 ÷ 8 = 1 (false).
+  GUIDE How to do it: 1. Check each with the 8s.2. Circle True or False.
+  GUIDE ELL Students say: Students say: “I check / with *8 times facts*. | [True], [false], [false]. / 4 × 8 = 32, not 36. / 8 ÷ 8 = [1].” Teach True = right, False = not right.
+  TODAY goal: We decide: is it true? 80 ÷ 8 = 10 36 ÷ 8 = 4 8 ÷ 8 = 0.
+  TODAY steps: Check each with the 8s. | Circle True or False.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: pwb | source: guide
+  CARD: Extra PracticeDivide by 85★★★ A shop has 50 eggs. 2 eggs break. The rest go in boxes of 8. How many boxes?Answer: 50 − 2 = 48; 48 ÷ 8 = 6 boxes
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: ★★★ Only the eggs that are left go in boxes, so first 50 − 2 = 48, then 48 ÷ 8 = 6 boxes.
+  GUIDE How to do it: Step 1: 50 − 2 = 48.Step 2: 48 ÷ 8 = 6.Write 6 boxes.
+  GUIDE ELL Students say: Students say: “First take away / the *broken* eggs. / Then make groups of 8. | 50 − 2 = [48]. / 48 ÷ 8 = [6]. / [6] boxes.”
+  TODAY goal: We find: how many boxes?
+  TODAY steps: Step 1: 50 − 2 = 48. | Step 2: 48 ÷ 8 = 6. | Write 6 boxes.
+  TODAY why: Why? Point to one equal part.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 132 coins are shared between 8 people. How many each?4 coins each32 ÷ 8 = 4
+  GUIDE Introduce: In this problem we share 32 between 8.
+  GUIDE Teaching point: Sharing into 8 equal groups: 4 each, because 4 × 8 = 32.
+  GUIDE How to do it: Share into 8.4 × 8 = 32, so 4 each.
+  GUIDE ELL Students say: Students say: “*Share* 32 / between 8 people. / 4 × 8 = 32. | [4] coins each. / 32 ÷ 8 = [4].” Read the question aloud.
+  TODAY goal: We find: how many each?
+  TODAY steps: Share into 8. | 4 × 8 = 32, so 4 each.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 25 × 8 = 40. Find 40 ÷ 8. Explain.40 ÷ 8 = 5
+  GUIDE Introduce: In this problem we use 5 × 8 = 40.
+  GUIDE Teaching point: Division undoes multiplication: 5 groups of 8 make 40, so 40 ÷ 8 = 5.
+  GUIDE How to do it: Read the fact.Turn the fact round: 40 ÷ 8 = 5.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 5 × 8 = 40. | 40 ÷ 8 = [5]. / [5] groups of 8 / make 40.” Read the question aloud.
+  TODAY goal: We find: 40 ÷ 8 = ?
+  TODAY steps: Read the fact. | Turn the fact round: 40 ÷ 8 = 5.
+  TODAY why: Why? Point to one group.

@@ -1,0 +1,4 @@
+{"passed": 180, "total": 182, "fixes": [
+{"slug": "k-add-ones-using-number-bonds", "q": "wedo-3", "problem": "say chunk \"10 + 6 and 13 + 3 too.\" is 8 spoken words (max 7)", "replace": {"say": ["The ones must make 6.", "14 + 2 makes 16.", "10 + 6 makes 16.", "13 + 3 makes 16."]}},
+{"slug": "k-find-and-make-number-bonds-to-20", "q": "youdo-6", "problem": "say chunk \"10 + 10, 18 + 2, 15 + 5.\" is 9 spoken words (max 7) and is not a sentence", "replace": {"say": ["10 + 10 makes 20.", "18 + 2 makes 20.", "15 + 5 makes 20.", "13 + 6 is 19."]}}
+]}
