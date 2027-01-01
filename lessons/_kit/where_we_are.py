@@ -85,7 +85,8 @@ def one(slug, dry=False):
     m = LESSON_RE.search(t)
     js = m.group(1)
     L = json.loads(js)
-    if json.dumps(L, ensure_ascii=False) != js: raise ValueError(f'{slug}: LESSON does not round-trip')
+    dump = lambda d, esc='<\\/' in js: json.dumps(d, ensure_ascii=False).replace('</', '<\\/' if esc else '</')   # a page may keep "</" as "<\\/"
+    if dump(L) != js and json.dumps(L, ensure_ascii=False) != js.replace('<\\/', '</'): raise ValueError(f'{slug}: LESSON does not round-trip')
     new = {'notes': info['note'], 'guideSlides': info['guide_html'], 'guideIntros': ''}
     for k in PER_SLIDE:
         v = L.get(k)
@@ -93,7 +94,7 @@ def one(slug, dry=False):
             if len(v) != nsec: raise ValueError(f'{slug}: LESSON.{k} has {len(v)} entries for {nsec} slides')
             v.insert(pos, new[k])
     other = [k for k, v in L.items() if isinstance(v, list) and len(v) == nsec and k not in PER_SLIDE]
-    t = t[:m.start(1)] + json.dumps(L, ensure_ascii=False) + t[m.end(1):]
+    t = t[:m.start(1)] + dump(L) + t[m.end(1):]
     t = add_tag(t)
     writes = [(ip, t)]
     # 3. guide3
