@@ -52,7 +52,21 @@
   function fits(n) { return n >= 3 ? "short" : "catch"; }
   function ckOf(g, G) { return "post:" + g.strand + ":" + G; }
   function missed(g, k) { var m = (g.chk || {})[k]; return Array.isArray(m) ? +m[0] || 0 : 0; }
+  // two lessons of one grade with the same title (Lines of symmetry, from Grade 3 and from Grade 4): a few words tell them apart
+  function twins(pw, ix) {
+    if (!pw || pw.twins || !Object.keys(ix || {}).length) return; pw.twins = 1;
+    var home = function (st) { var l = ix[(st.lessons || [])[0]]; return l ? l.grade : ""; };
+    (pw.strands || []).forEach(function (s) { s.rungs.forEach(function (R) { var by = {};
+      R.steps.forEach(function (st) { var k = String(st.title).toLowerCase(); (by[k] = by[k] || []).push(st); });
+      Object.keys(by).forEach(function (k) { var L = by[k], gs = L.map(home); if (L.length < 2) return;
+        L.forEach(function (st, i) { st.tell = gs.every(function (x, j) { return x && gs.indexOf(x) === j; }) ? "(from " + GN[gs[i]] + ")" : "(" + (i + 1) + " of " + L.length + ")"; }); }); }); });
+  }
+  // a grade with no Catch-up lesson in this strand (PK4 in Statistics and Data) uses the Short path there
+  function noCatch(g, X, G) { var S = ((X.pw || {}).strands || []).filter(function (s) { return s.id === g.strand; })[0], c = ((X.cu || {}).strands || {})[g.strand];
+    return !!c && !(c[G] || []).length && !!S && S.rungs.some(function (R) { return R.grade === G && R.steps.some(function (st) { return st.short; }); }); }
   function steps(g, X, G, w) {   // one grade's lessons on path w
+    twins(X.pw, X.ix);
+    if (w === "catch" && noCatch(g, X, G)) return steps(g, X, G, "short").map(function (q) { q.whole = 1; return q; });
     if (w === "catch") {
       if (!X.by) { X.by = {}; Object.keys(X.ix || {}).forEach(function (id) { X.by[slugOf(X.ix[id].path)] = X.ix[id]; }); }
       return ((((X.cu || {}).strands || {})[g.strand] || {})[G] || []).map(function (s) { var l = X.by[s] || {}; return { key: s, title: ((X.cu.lessons || {})[s] || {}).t || l.title || s, grade: G, path: l.path || "lessons/" + s + "/", sheet: "" }; });
@@ -62,7 +76,7 @@
       R.steps.forEach(function (st) { if (w === "short" && !st.short) return;
         var l = (st.lessons || []).map(function (x) { return (X.ix || {})[x]; }).filter(Boolean)[0] || null;
         // the same key My Teaching marks a lesson with (home/teaching.js kOf)
-        out.push({ key: l ? slugOf(l.path) : "t:" + String(st.title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 80), title: st.title, grade: G, path: l ? l.path : "", sheet: l ? l.sheet || "" : "", step: st.step }); }); });
+        out.push({ key: l ? slugOf(l.path) : "t:" + String(st.title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 80), title: st.title + (st.tell ? " " + st.tell : ""), grade: G, path: l ? l.path : "", sheet: l ? l.sheet || "" : "", step: st.step }); }); });
     return out;
   }
   function lessons(g, X) {
@@ -161,16 +175,18 @@
     again = again || goesOn;
     var sKey = "strand:" + sl + ":" + b.id, sGiven = again || !!gv[sKey], rKey = retKey(sl, b), rd = retDay(sl, b), dd = b.domain;
     var A = function (kind, o) { o.kind = kind; o.late = !!(o.date && o.date < t); o.strand = o.strand || sl; o.block = b.name; o.req = o.req == null ? kind === "start" || kind === "retest" || kind === "domain" : o.req; return o; };
-    var ret = function (s, k) { return A("retest", { key: retKey(s, k), strand: s, date: retDay(s, k), title: "Give the strand retest (Form B): " + nm(s), why: "Same strand, " + (k.own ? "on the last day of its weeks" : "at the end of the domain") + ". Compare it with Form A to see growth." }); };
+    // no Form A for this group in strand s (a group made in the last days of a domain): Form B is its first score, with nothing to compare
+    var hadA = function (s, k) { return s === sl && k === b ? sGiven && gv[sKey] !== "x" : Object.keys(gv).some(function (x) { return gv[x] === "g" && (x.indexOf("strand:" + s + ":") === 0 || x.indexOf("strand2:" + s + ":") === 0) && x !== retKey(s, k); }); };
+    var ret = function (s, k) { return A("retest", { key: retKey(s, k), strand: s, date: retDay(s, k), title: "Give the strand retest (Form B): " + nm(s), why: "Same strand, " + (k.own ? "on the last day of its weeks" : "at the end of the domain") + ". " + (hadA(s, k) ? "Compare it with Form A to see growth." : "No Form A is marked given for this group. Use this score as its start.") }); };
     var exam = function (k) { return A("domain", { key: k.end, date: k.domain, dom: k.end.split(":")[2], title: "Give the " + GN[g.follow] + " domain assessment: " + k.name, why: "Intervention groups take it too, the school day after the retest." }); };
     var r = null;
+    var L = lessons(g, X);
+    // a group made in the middle of a domain: "I have given it" in the set-up counts, and so do lessons it was already taught
+    if (!sGiven && b.a <= g.since && sl === g.strand && (X.gave || (b.a < g.since && L.some(function (q) { return (g.marks || {})[q.key]; })))) { sGiven = true; var preset = sKey; }
     // 1. an end test of an earlier domain that is still not marked given
     for (var i = 0; i < c && !r; i++) { var k = B[i], ws = strandWas(g, k, b, i === c - 1);
       if (ws && retDay(ws, k) >= g.since && retDay(ws, k) <= t && !gv[retKey(ws, k)]) r = ret(ws, k);
       else if (k.end && k.domain >= g.since && k.domain <= t && !gv[k.end]) r = exam(k); }
-    var L = lessons(g, X);
-    // a group made in the middle of a domain: "I have given it" in the set-up counts, and so do lessons it was already taught
-    if (!sGiven && b.a <= g.since && sl === g.strand && (X.gave || (b.a < g.since && L.some(function (q) { return (g.marks || {})[q.key]; })))) { sGiven = true; var preset = sKey; }
     // the start grade is asked after Form A, also the first time (the one in the set-up was a guess). Not when its lessons have begun, or
     // when the set-up says Form A was given before (its grade is then from the results) and the path is chosen too
     var asked = !!(g.ok || {})[b.id] && !(g.ok || {})["pop:" + b.id], ask = own0() && sGiven && !again && !asked && !(preset && g.way) && !begun(g, X);
@@ -202,7 +218,7 @@
             why: "Full path for " + GN[q.grade] + ". " + (left === 1 ? "This is the 1 lesson" : "These are the " + left + " lessons") + " the group has not had. Then give the step check again (Form " + (missed(g, ckOf(g, q.grade)) % 2 ? "B" : "A") + "). When it is passed, the group goes " + (!steps(g, X, ORDER[ORDER.indexOf(q.grade) + 1], wayOf(g)).length || (!ownX(X) && q.grade === g.follow) ? "on to the next step." : "back to the " + way + ".") }); }
         else if (q) { var ny = wayOf(g) === "catch" && passed(g, X, q.key) === "n", gl = L.filter(function (x) { return x.grade === q.grade; }), ps = must && last && last.grade !== q.grade && gv[ckOf(g, last.grade)] === "g";
           r = A(ny ? "full" : "lesson", { key: q.key, lesson: q, title: (ny ? "Teach the full lesson: " : "Teach: ") + q.title,
-            why: ny ? "The group did not pass the short check yet. Teach the full lesson, then try the check again." : (ps ? GN[last.grade] + " is passed. " : "") + way + " \u00b7 " + GN[q.grade] + ", lesson " + (gl.indexOf(q) + 1) + " of " + gl.length }); }
+            why: ny ? "The group did not pass the short check yet. Teach the full lesson, then try the check again." : (q.whole ? GN[q.grade] + " has no Catch-up lessons in this strand, so it uses the Short path. " : "") + (ps ? GN[last.grade] + " is passed. " : "") + (q.whole ? WAYS.short : way) + " \u00b7 " + GN[q.grade] + ", lesson " + (gl.indexOf(q) + 1) + " of " + gl.length }); }
         else { var ownEnd = !ownX(X) && L.length && !!G0, short = ownEnd && last.grade !== g.follow, stay = "stay:" + sl + ":" + b.id;   // short: a strand that stops before the group's own grade
           if (ownEnd && !(g.ok || {})[stay]) r = A("move", { stay: stay, title: (short ? "This strand" : G0) + " is done. Move to the grade level lessons",
             why: g.name + " finished " + (short ? "every lesson" : "their own grade") + " in " + nm(sl) + ". They can join the " + G0 + " group now." });
@@ -219,6 +235,12 @@
       { name: "Teach", sub: WAYS[wayOf(g)] + (own && r.kind !== "place" && fromG(g, X) ? " from " + GN[fromG(g, X)] : ""), date: "" },
       { name: "Retest", sub: "Form B, same strand", date: retDay(os, ob) },
       { name: "Domain assessment", sub: GN[g.follow] + ", " + ob.name, date: ob.domain }].slice(0, ob.end ? 4 : 3).map(function (o, i) { o.state = i < at ? "done" : i === at ? "now" : "later"; return o; });
+    // a step the group never had keeps its number: no tick
+    if (at >= 2) {
+      if (!hadA(os, ob)) { r.order[0].state = "later"; r.order[0].sub = "Form A is not marked given"; r.order[0].date = ""; }
+      if (!begun(os === g.strand ? g : Object.assign({}, g, { strand: os }), X)) { r.order[1].state = "later"; r.order[1].sub = "No lessons marked taught"; }
+      if (at >= 3 && gv[retKey(os, ob)] !== "g") { r.order[2].state = "later"; r.order[2].sub = "Form B is not marked given"; }
+    }
     r.orderOf = nm(os); r.t = t; r.block_id = ob.id;
     r.cur = b.id; r.curA = b.a; r.sl = sl; r.set = set && !ask; r.preset = preset || "";   // for My Teaching: the block, its strand, and whether the teacher has set it
     return r;
@@ -346,7 +368,7 @@
   function files(g, r, X) {   // [[class, small word, name, href, title]]
     var A = window.AwsajAssess, as = X.as || {}, root = X.root || "", o = {}, u = function (h) { return !h ? "" : /^https?:/.test(h) ? h : root + h; };
     if (r.lesson) { var p = r.lesson.path, pw = "&pw=" + encodeURIComponent(g.strand); if (!p) return [];
-      if (wayOf(g) === "catch" && r.kind === "lesson" && !r.extra) { var q = root + "lessons/intervention/catchup-paper.html?l=" + encodeURIComponent(r.key);
+      if (wayOf(g) === "catch" && r.kind === "lesson" && !r.extra && !r.lesson.whole) { var q = root + "lessons/intervention/catchup-paper.html?l=" + encodeURIComponent(r.key);
         return [["p", "Print", "Paper", q, "The short lesson's paper"], ["b", "Start", "15 minute lesson", root + p + "#slides" + pw + "&catch=" + encodeURIComponent(g.strand), "Open the short lesson on the board"], ["k", "Check", "Key", q + "&key", "The answers"]]; }
       return [r.lesson.sheet || wayOf(g) === "catch" ? ["p", "Student", "PDF", root + p + "#sheet" + pw, "The student sheet, in the lesson"] : null, ["b", "Teach", "Slides", root + p + "#slides" + pw, "The lesson slides"], ["w", "Small groups", "Group", root + p + "#slides&group" + pw, "The short lesson for 2 or 3 groups"]].filter(Boolean); }
     if (!A) return [];
@@ -364,7 +386,7 @@
     ckpass: "The group passed the step check. It goes on.", cknot: "Not passed yet. The group gets the lessons of this grade it has not had. Then the check comes again.", ready: "The lessons are taught again. Show the step check.",
     move: "The group moves to the grade level pathway. Its marks stay, and both tests stay on its card.", stay: "Practice until the strand retest. You can move the group later.", unstay: "Show the choices again: move the group, or join a group" };
   function html(g, r, X, o, pk) {
-    var w = W(), b = function (k, lab, cls) { return '<button type="button" class="ns-do ' + (cls || "") + '" data-ns-do="' + k + '" title="' + esc(TIP[k] || "") + '">' + lab + "</button>"; }, L = files(g, r, X), acts = "", catching = wayOf(g) === "catch" && !r.extra, plan2 = "";
+    var w = W(), b = function (k, lab, cls) { return '<button type="button" class="ns-do ' + (cls || "") + '" data-ns-do="' + k + '" title="' + esc(TIP[k] || "") + '">' + lab + "</button>"; }, L = files(g, r, X), acts = "", teach = "", catching = wayOf(g) === "catch" && !r.extra && !(r.lesson || {}).whole, plan2 = "";
     if (L.length) acts += '<span class="ns-3" role="group" aria-label="Open it">' + L.map(function (x) { return '<a class="' + x[0] + '" href="' + esc(x[3]) + '"' + NEW + ' title="' + esc(x[4]) + '"><small>' + x[1] + "</small><b>" + x[2] + "</b></a>"; }).join("") + "</span>";
     // Fractions in Grades 4 and 5: the step check has a second paper (decimals and percents)
     var L2 = r.kind === "check" ? files(g, Object.assign({}, r, { part: 1 }), X) : [];
@@ -383,12 +405,14 @@
       if (G1) { var free = ownX(X) || fi < 0, n = behind(g, X, G1), fit = free ? "" : fits(n), w1 = WAYS[pk.way] ? pk.way : fit || wayOf(g);
         plan2 = '<p class="ns-w ns-fit">' + (free ? "Choose the path." : "<b>" + GN[G1] + (n ? " is " + n_(n, "grade") + " behind " + GN[g.follow] : " is the group\u2019s own grade") + ".</b> The " + WAYS[fit] + " fits best. You can change it.") + "</p>" +
           '<div class="ns-pw" role="group" aria-label="The path">' + Object.keys(WAYS).map(function (k) { return '<button type="button" class="' + (k === w1 ? "on" : "") + '" aria-pressed="' + (k === w1) + '" data-ns-do="pway" data-ns-val="' + k + '"><b>' + WAYS[k] + "</b>" + (k === fit ? "<em>Suggested</em>" : "") + "<small>" + SAY[k] + ". " + FIT[k] + "</small></button>"; }).join("") + "</div>" +
-          '<div class="ns-a"><button type="button" class="ns-do y" data-ns-do="place" data-ns-val="' + G1 + " " + w1 + '" title="The lessons start here">Start: ' + GN[G1] + ", " + WAYS[w1] + "</button></div>"; } }
+          '<div class="ns-a"><button type="button" class="ns-do y" data-ns-do="place" data-ns-val="' + G1 + " " + w1 + '" title="The lessons start here">Start: ' + GN[G1] + ", " + WAYS[w1] + "</button></div>"; }
+      // step 2 of the order names the grade and the path chosen above it, not the path the group had before
+      teach = G1 ? WAYS[w1] + " from " + GN[G1] : g.way ? WAYS[wayOf(g)] : "Choose the grade and the path"; }
     var way = /^(lesson|full|practice)$/.test(r.kind) ? '<label class="ns-way">Path <select data-ns-way title="' + esc("The path this group follows. " + Object.keys(WAYS).map(function (k) { return WAYS[k] + ": " + SAY[k].toLowerCase() + "."; }).join(" ")) + '">' + Object.keys(WAYS).map(function (k) { return '<option value="' + k + '"' + (k === wayOf(g) ? " selected" : "") + ">" + WAYS[k] + "</option>"; }).join("") + "</select></label>" : "";
     var when = r.date && r.kind !== "wait" ? '<p class="ns-when' + (r.late ? " late" : "") + '"><b>' + esc(w.nice(r.date)) + "</b> \u00b7 " + esc(w.whenTxt(r.date)) + (r.late ? " \u00b7 not marked given yet" : "") + "</p>" : "";
     return '<div class="ns-k"><span>Next step for ' + esc(g.name) + "</span>" + (r.kind === "check" && !r.must ? w.tagHtml(false) : r.req ? w.tagHtml(true) : "") + "</div>" +
       '<h4 class="ns-t" data-ns-title>' + esc(r.title) + "</h4>" + when + '<p class="ns-w">' + (r.lead && r.why.indexOf(r.lead) === 0 ? "<b>" + esc(r.lead) + "</b>" + esc(r.why.slice(r.lead.length)) : esc(r.why)) + "</p>" + (acts || way ? '<div class="ns-a">' + acts + way + "</div>" : "") + plan2 +
-      '<p class="ns-ok">In this order <span>' + esc(r.orderOf) + '</span></p><ol class="ns-o">' + r.order.map(function (x, i) { return '<li class="' + x.state + '"><i>' + (x.state === "done" ? "\u2713" : i + 1) + "</i><b>" + x.name + "</b><small>" + esc(x.sub) + "</small>" + (x.date ? "<em>" + esc(w.nice(x.date)) + "</em>" : "") + "</li>"; }).join("") + "</ol>";
+      '<p class="ns-ok">In this order <span>' + esc(r.orderOf) + '</span></p><ol class="ns-o">' + r.order.map(function (x, i) { return '<li class="' + x.state + '"><i>' + (x.state === "done" ? "\u2713" : i + 1) + "</i><b>" + x.name + "</b><small>" + esc(teach && i === 1 ? teach : x.sub) + "</small>" + (x.date ? "<em>" + esc(w.nice(x.date)) + "</em>" : "") + "</li>"; }).join("") + "</ol>";
   }
   // the teacher's groups on the grade level pathway of this group's own grade
   function joinable(g) { var L = T() ? T().store.get().groups : read(MKEY).groups; return (Array.isArray(L) ? L : []).filter(function (x) { return x && x.id !== g.id && x.name && x.path !== "iv" && x.grade === g.follow && !x.join; }); }

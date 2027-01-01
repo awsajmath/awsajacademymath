@@ -342,8 +342,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const stK = (r, st) => (st.lessons.length ? st.lessons : [st.step]).filter(id => isK(r, id)).length;
     // a grade's lessons in chain order ({st: its step, id: the lesson}); crit: the Critical path view's lessons only
     const lessonsOf = (r, crit) => { const out = []; r.steps.forEach(st => { if (crit && !isC(st)) return; (st.lessons.length ? st.lessons : [st.step]).forEach(id => out.push({ st, id })); }); return out; };
+    // two lessons of one grade with the same title: "(from Grade 3)" or "(1 of 2)" after it, the same words as the next step card (home/nextstep.js twins)
+    const tell = st => { const r = s.rungs.find(x => x.steps.includes(st)), T = r ? r.steps.filter(x => x.title.toLowerCase() === st.title.toLowerCase()) : []; if (T.length < 2) return '';
+      const H = T.map(x => (by[x.lessons[0]] || {}).grade); return ' ' + (H.every((x, i) => x && H.indexOf(x) === i) ? `(from ${GNAME[H[T.indexOf(st)]]})` : `(${T.indexOf(st) + 1} of ${T.length})`); };
     const allOf = crit => s.rungs.reduce((a, r) => a.concat(lessonsOf(r, crit)), []);
     const nLP = allOf(true).length, nLA = allOf(false).length, nLC = allOf(false).filter(x => x.st.critical).length;
+    const noCu = nCU ? s.rungs.filter(r => !cuL(r).length && r.steps.some(isC)).map(r => GNAME[r.grade] || r.grade) : [];   // grades the Catch-up path has no lesson for
     const nR = s.rungs.length;
     const nLes = (r, crit) => r.steps.filter(st => !crit || isC(st)).reduce((a, st) => a + Math.max(1, st.lessons.length), 0);
     const cnt = (r, w) => `<span class="pwl-nc">${plural(nLes(r, true), w)}</span><span class="pwl-nf">${plural(nLes(r, false), w)}</span><span class="pwl-nk">${plural(cuL(r).length, w)}</span>`;
@@ -353,7 +357,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // what it builds on or is needed for (a small chip that opens the list), then every button. Less room: PDF, Slides and More
     const num = (c, f, k) => (c === f && (!k || k === c) ? c : `<span class="pwl-nc">${c}</span><span class="pwl-nf">${f}</span>${k ? `<span class="pwl-nk">${k}</span>` : ''}`);
     const row = (st, id, r, nc, nf, nk) => {
-      const l = by[id], many = st.lessons.length > 1, name = US(many && l ? l.title : st.title), nl = (st.builds_on || []).length + (st.needed_for || []).length;
+      const l = by[id], many = st.lessons.length > 1, name = US(many && l ? l.title : st.title) + (many ? '' : tell(st)), nl = (st.builds_on || []).length + (st.needed_for || []).length;
       const t = `<div class="pc-t t" title="${esc(name)}"><b role="button" tabindex="0" data-pc-big="1" aria-expanded="true" title="Back to one line">${esc(name)}</b>` + (l && window.AwsajTwoDays ? window.AwsajTwoDays.chip(slugOf(l.path)) : '') +
         (st.critical ? `<span class="pwl-tag c pwl-nf" title="${st.critical_from ? 'Essential pacing step (no power standards are marked for this grade)' : 'Power standard on the pacing guide'}">Critical</span>` : '') +
         (nl ? `<button type="button" class="pc-lk${(st.needed_for || []).length ? '' : ' bo'}" data-pw-links="${esc(st.step)}" aria-haspopup="dialog" aria-expanded="false" title="What this lesson builds on, and what it is needed for">Links</button>` : '') + (nk ? `<span class="cu-ask" data-cu-ask="${esc(slugOf(l.path))}"></span>` : '') + ((st.builds_on || []).length ? `<div class="pc-bo">${links('Builds on:', st.builds_on)}</div>` : '') + '</div>';
@@ -420,7 +424,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
     const sHtml = sf.A || sf.B ? (A.block3 ? A.block3([['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) : A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]])) : '';
     const before = `<section class="pc-one pw-start pwl-strand" data-before="${esc(s.id)}" data-strand-test="${esc(s.id)}">` +
-      test(true, 'Start here: strand assessment', 'before the strand is first taught', 'Stop after 2 missed grades in a row (0 or 1 right). Start at the first of the two. Use teacher judgement too.', [['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) + '</section>';
+      test(true, 'Start here: strand assessment', 'before the strand is first taught', 'Stop after 2 missed grades in a row (0 or 1 right). Start at the first of the two. It is a guide: use your judgment.', [['Form A', sf.A, sf.AKey], ['Form B', sf.B, sf.BKey]]) + '</section>';
     // Tim, 25 Dec ("Both tests"): at the end of a domain an Intervention group takes the strand retest AND the grade level test
     const after = `<section class="pc-one pw-end pwl-strand" data-after="${esc(s.id)}">` +
       test(true, '<span data-end-title>End of the domain, test 1: strand retest</span>', '<span data-end-day="1">the school day before the domain assessment</span>', 'Compare it with the first strand assessment to see growth.', [['Form B', sf.B, sf.BKey]]) +
@@ -491,7 +495,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // Connections are not shown here (they stay in the lesson rows below). The taught marks come from the class Progress
     // page (window.AwsajProgress); paint() fills them in. Every block, grade and end opens its pop-up on a tap or click.
     const F = (ctx.AT && ctx.AT.F) || {};
-    const lt = x => (by[x.id] ? US(by[x.id].title) : x.st.title);
+    const lt = x => (by[x.id] ? US(by[x.id].title) : x.st.title) + tell(x.st);
     const keyOf = id => (by[id] ? slugOf(by[id].path) : '');
     const COL = SC(s.id) || ['#9AA5B4', '#1A1614', '#E8ECF1'], gvars = glanceVars(COL[0], COL[2]);
     // an assessment end of a bar; label is site HTML (constant words), keys: the Progress keys it stands for (all given = given)
@@ -591,7 +595,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       (s.about ? `<p class="pwp-ab">${esc(US(s.about))}</p>` : '') +
       `<div class="pwp-tools">${views}</div></div>` +
       `<div class="pwp-r" data-pw-count="${esc(s.id)}" aria-live="polite"><div class="pwp-ck mono"><span>Countdown</span></div><p class="pwp-wait">Counting the school days…</p></div></header>`;
-    return poster + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.<span class="pwl-nk"> Each lesson is about 15 minutes.</span></span><div class="cu" data-cu="${esc(s.id)}"></div></div><div class="cu-msg" data-cu-msg role="status" hidden></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}${nCU ? '<p class="cu-note">Passed: about 8 of every 10 students got both check questions right. Marks are for the group, saved on this computer only. No student names.</p>' : ''}</div>` + map;
+    return poster + `<div class="pc pw-ladder" style="--sh:${COLP[0]}">${before}<div class="pc-bar"><h2>The strand, in order</h2><span>Tap a grade, then a unit.<span class="pwl-nk"> Each lesson is about 15 minutes.</span></span><div class="cu" data-cu="${esc(s.id)}"></div></div><div class="cu-msg" data-cu-msg role="status" hidden></div><div class="pc-one">${grades}${s.rungs.map(card).join('')}</div>${after}${ruleLine()}${noCu.length ? `<p class="cu-note" data-cu-none><b>${esc(noCu.join(' and '))}</b> ${noCu.length > 1 ? 'have' : 'has'} no Catch-up lessons in this strand. Use the Short path there: press <b>Short path</b> above.</p>` : ''}${nCU ? '<p class="cu-note">Passed: about 8 of every 10 students got both check questions right. Marks are for the group, saved on this computer only. No student names.</p>' : ''}</div>` + map;
   }
 
   // ---- wave 2 (Tim, 20 Dec): one grade per screen, and the countdown in the poster's black block
@@ -693,7 +697,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const open = !!el.__paceOpen, lab = mode === 'grade' ? (GNAME[G] || G) + ' calendar' : mode === 'path' ? 'The pathway itself' : 'My own dates';
       const head = `<div class="pwp-ck mono"><span>${g ? esc(g.name) + ' · ' : ''}Countdown</span><button type="button" class="pwp-pace" data-pw-pace aria-expanded="${open}" aria-haspopup="true">Pacing with: <b>${esc(lab)}</b>${ic('chevron-down', 16)}</button></div>`;
       let big;
-      if (R.na) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>No school calendar here.</i><small>The countdown uses the site's school calendar. <a href="${esc(ctx.root + 'index.html')}">Open Elementary Math</a>, or pick My own dates.</small></span></div>`;
+      if (R.say) big = `<div class="pwp-big pwp-na"><b class="pwp-n">0</b><span><i>${esc(R.say)}</i><small>${esc(R.sub)}</small></span></div>`;
+      else if (R.na) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>No school calendar here.</i><small>The countdown uses the site's school calendar. <a href="${esc(ctx.root + 'index.html')}">Open Elementary Math</a>, or pick My own dates.</small></span></div>`;
       else if (R.wait) big = `<p class="pwp-wait">Counting the school days…</p>`;
       else if (R.ask) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>Pick your stop day.</i><small>Open Pacing with and choose the start and stop dates.</small></span></div>`;
       else { const n = R.n, w = Math.floor(n / 5), d = n % 5;
@@ -751,9 +756,19 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return (C.t && S[C.t.exam]) || (TT && TT.examDay && C.tAt ? TT.examDay(C) : '') || C.z; };
     const endOf = C => (xOf(C) > C.z ? xOf(C) : C.z);
     // the block with the next stop from today (G3 Base Ten's domain assessment comes after the OA block: Tim, 15 Dec)
+    // no group on this strand yet: the page says which domain the grade is in now, and counts to the day the grade starts this strand.
+    // The retest and the domain assessment of a domain that does not teach this strand are not its dates. Gives the domain to count to, or null when the words are drawn here
+    const AWn = window.AwsajWhen, slugsOf = B => B.s || (B.start || []).map(x => (String(x.key).indexOf('strand:') === 0 ? x.key.slice(7) : '')).filter(Boolean);
+    const firstOf = (B, D) => (B.l && AWn && AWn.strandDay ? AWn.strandDay(G, B, s.id) : D && TT && TT.strandDay ? TT.strandDay(B, s.id, D) : B.a);
+    const noGroup = (L, C, D) => { const gn = GNAME[G] || G, now = `${gn} is in ${C.name} now.`;
+      const K = L.find(x => slugsOf(x).includes(s.id) && endOf(x) >= t); if (K === C) return C;
+      if (!K) { draw({ say: 'lessons of this strand now.', sub: now + (L.some(x => slugsOf(x).includes(s.id)) ? ` Its ${s.name} lessons are done for this year.` : ` It has no ${s.name} lessons this year.`) + ' Pick another grade in Pacing with.' }); return null; }
+      const a = firstOf(K, D); if (a < t) return K; endTests(K, xOf(K));
+      draw({ n: daysTo(t, a), stop: a, stopLab: 'This strand starts: strand assessment (Form A)', stopReq: true, stopWhere: AWn ? AWn.whereLine({ grade: G, dom: K.name }) : '', before: 'this strand starts', sub: esc(now + ` It starts this strand on ${niceD(a)}`) }); return null; };
     const stopOf = (L, vC, moved, D) => { let i = -1; L.forEach((x, k) => { if (endOf(x) >= t && (i < 0 || xOf(x) < xOf(L[i]))) i = k; });
       if (i < 0) return draw({ n: 0, stop: xOf(L[L.length - 1]) || t, stopLab: 'Last domain assessment', sub: 'The school year\'s domains are done' });
-      const C = L[i], ek = ekOf(C), md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : xOf(C), N = L[i + 1];
+      const C0 = L[i]; if (!g) { const k = noGroup(L, C0, D); if (!k) return; i = L.indexOf(k); }
+      const C = L[i], ek = ekOf(C), md = vC && vC.id === C.id && ek && moved ? moved[ek] : '', stop = okDay(md) ? md : xOf(C), N = C === C0 ? L[i + 1] : L.find(x => x.a > t);
       // the next domain's first unit: from My Teaching's lists (rows) or from home/calendar.js (l + un)
       const CFu = window.AWSAJ_CAL, u1 = !N ? '' : N.rows ? ((N.rows.find(r => r.id !== '_') || {}).name || '') : (() => { const r = (N.l || []).find(x => x[2] >= 0); const U = r && CFu && CFu.un && CFu.un[G] ? CFu.un[G][r[2]] : null; return U ? U[1] : ''; })();
       const AW = window.AwsajWhen, wh = o => (AW ? AW.whereLine(Object.assign({ grade: G }, o)) : '');
@@ -765,7 +780,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (!ek) return draw({ n: daysTo(t, stop), stop, stopLab: 'Stop: last lesson day', stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the end of these weeks', sub: 'No domain assessment here: stop on the last lesson day, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
         nextLab: N ? 'Next block' : 'End of the year', next: N ? N.a : '', nextSub: N ? N.name : '' });
       endTests(C, stop);
-      draw({ n: daysTo(t, stop), stop, retest: retestDay(stop) >= t ? retestDay(stop) : '', stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
+      draw({ n: daysTo(t, stop), stop, retest: retestDay(stop) >= t && C === C0 ? retestDay(stop) : '', stopLab: 'Stop: domain assessment', stopReq: true, stopWhere: wh({ dom: C.name, strand: s.name }), before: 'the domain assessment', sub: 'Stop for the domain assessment, ' + niceD(stop) + ' · ' + esc(GNAME[G] || G) + ', ' + esc(C.name),
         nextLab: 'New strand assessment', nextReq: N ? true : null, nextWhere: N ? wh({ dom: N.name, unit: u1 }) : '', next: nDay, nextSub: (AW && AW.WHEN_STRAND ? AW.WHEN_STRAND : 'Before the strand is first taught').toLowerCase() }); };
     const CF = calFile();
     if ((!TT || !TT.view || !PP || !PP.loadAll) && CF && CF.grades && schoolDays()) {
@@ -953,7 +968,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
       document.title = 'Intervention pathway';
-      main.innerHTML = top + `<h1>Intervention pathway</h1>` + banner + `<div class="pw-tiles">` + pw.strands.map(x => `<a class="pw-tile${SC(x.id) ? ' sc' : ''}" href="${up}${x.id}/" data-strand="${x.id}"${scStyle(x.id)}>${ic(x.icon, 30)}<b>${esc(x.name)}</b><span>${x.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical || t.connection).length, 0)} critical · ${x.rungs.reduce((a, r) => a + r.steps.length, 0)} in the full chain</span></a>`).join('') + `</div>`;
+      main.innerHTML = top + `<h1>Intervention pathway</h1>` + banner + `<div class="pw-tiles">` + pw.strands.map(x => `<a class="pw-tile${SC(x.id) ? ' sc' : ''}" href="${up}${x.id}/" data-strand="${x.id}"${scStyle(x.id)}>${ic(x.icon, 30)}<b>${esc(x.name)}</b><span>Short path ${x.rungs.reduce((a, r) => a + r.steps.filter(t => t.short).reduce((n, t) => n + Math.max(1, t.lessons.length), 0), 0)} · Full path ${x.rungs.reduce((a, r) => a + r.steps.reduce((n, t) => n + Math.max(1, t.lessons.length), 0), 0)} lessons</span></a>`).join('') + `</div>`;
       return;
     }
     document.title = s.name + ' · Intervention pathway';
