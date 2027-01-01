@@ -554,7 +554,7 @@ window.AwsajToolsOff = {
 "k-build-and-draw-shapes": {"ks80sw":["xgkzxal"],"7mpb1y":["x1910gym","x15zyiw1"],"1u1ko0h":["x1910gym"],"65xpwr":["x1910gym"],"vulk7k":["x1910gym"],"12yyzja":["x1910gym","xs8z2si"]},
 "k-compare-capacity": {"1dq5xe3":["x16ggu5j"],"1dt0on5":["x1849g3c"],"13vcsy":["x11jn7ao","xkg00ja"],"wvf17x":["xdfkqls","xo3mvue"],"13osz0a":["x2t1h1v","xl807md"],"1onsufm":["xdfkqmp","xfdggrb"],"1xil9eb":["xdfkqmp","x1doyfh3"],"118g916":["x1s5fdsj","x1rgo3v9"],"xgple3":["xdfkqls","xm3otyu"],"h9cofs":["xr6h7tj"]},
 "k-compare-lengths-and-heights": {"1erjhgn":["xok7dhg"],"1m0lb4l":["x1p4w5h4"]},
-"k-compare-mass": {"e74s2u":["x16ggu5j"],"14bm0le":["xmla6b0"],"lyzl6b":["x65wjti"],"10loxir":["x1as2owe"],"92qq89":["x1mt6d10"],"f9j3t8":["x1eruahy","x1kq5czg"],"11qsd74":["x1723ikc"],"hb194f":["xr2ija6"],"qgwy27":["xgwv7i3"],"rwi9cf":["x2ehoci"],"9x93pq":["xhh986b","x5wlccg"],"1se494y":["x1cma6vp"],"k9zzzz":["x1eadhct"],"1hg7fh3":["xtbz66o"],"s1rh2f":["x2ehoci"],"1mnrv9i":["x18r7c7v","x1m3vjiq"]},
+"k-compare-mass": {"e74s2u":["x16ggu5j"],"14bm0le":["xmla6b0"],"10loxir":["x1as2owe"],"92qq89":["x1mt6d10"],"f9j3t8":["x1eruahy","x1kq5czg"],"11qsd74":["x1723ikc"],"hb194f":["xr2ija6"],"qgwy27":["xgwv7i3"],"rwi9cf":["x2ehoci"],"9x93pq":["xhh986b","x5wlccg"],"k9zzzz":["x1eadhct"],"s1rh2f":["x2ehoci"],"1mnrv9i":["x18r7c7v","x1m3vjiq"]},
 "k-compare-numbers": {"7drvfx":["xskvrus"],"t229kr":["x1pblqcd","x1pblqs3"],"1rlj4t1":["x1pblqr6"],"zln77":["x1ep127n","x1ue6w6t"],"16oqwxk":["xnvqi2q"]},
 "k-compare-numbers-to-20": {"6pm4ic":["xy4d4u8"],"i8v5oo":["xgkzxal"]},
 "k-compare-numbers-with-the-same-number-of-tens": {"xaud2w":["xzo0nl0"],"g21xx0":["xi8porz"],"7q0vux":["x19gny2r"],"10n6wpi":["xjv84ha"]},

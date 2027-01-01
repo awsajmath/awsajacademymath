@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "Let's find how much heavier.",
-   "ask": "How much heavier is the book?",
+   "ask": "How many more cubes does the book have?",
    "look_for": {
     "right": "6",
-    "mistake": "Says 12: adds 9 + 3, not takes away."
+    "mistake": "Says 9: counts all the book cubes, not only the extra ones."
    }
   },
   {
@@ -202,10 +202,10 @@
   {
    "n": 23,
    "say": "Let's find how much heavier.",
-   "ask": "How much heavier is the melon?",
+   "ask": "How many more cubes does the melon have?",
    "look_for": {
     "right": "5",
-    "mistake": "Says 9: adds 7 + 2, not takes away."
+    "mistake": "Says 7: counts all the melon cubes, not only the extra ones."
    }
   },
   {
@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "Let's find how much heavier the book is.",
-   "ask": "How much heavier is the book?",
+   "ask": "How many more cubes does the book have?",
    "look_for": {
     "right": "4",
-    "mistake": "Writes 12: adds 8 + 4, not takes away."
+    "mistake": "Says 8: counts all the book cubes, not only the extra ones."
    }
   },
   {

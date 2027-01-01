@@ -195,16 +195,16 @@
    "Draw a row of 9 cubes for the book.",
    "Draw a row of 3 cubes under it.",
    "Match them 1 to 1.",
-   "Count the cubes with no match.",
-   "So 9 − 3 = 6. The book is 6 cubes heavier."
+   "Count the cubes with no match: 1, 2, 3, 4, 5, 6.",
+   "So the book has 6 more cubes. It is 6 cubes heavier."
   ],
   "why": "The cubes with no match show how much heavier the book is.",
   "say": [
    "Match 1 to 1.",
    "Count the cubes with no match.",
-   "9 − 3 = 6."
+   "6 more cubes."
   ],
-  "answer": "9 − 3 = 6. The book is 6 cubes heavier."
+  "answer": "6 more cubes. The book is 6 cubes heavier."
  },
  "wedo-1": {
   "asks": {"n": 4, "3": "Is the balloon heavier or lighter?"},
@@ -313,16 +313,16 @@
    "Draw a row of 7 cubes for the melon.",
    "Draw a row of 2 cubes under it.",
    "Match them 1 to 1.",
-   "Count the cubes with no match.",
-   "So 7 − 2 = 5. The melon is 5 cubes heavier."
+   "Count the cubes with no match: 1, 2, 3, 4, 5.",
+   "So the melon has 5 more cubes. It is 5 cubes heavier."
   ],
   "why": "The cubes with no match show how much heavier the melon is.",
   "say": [
    "Match 1 to 1.",
    "Count the cubes with no match.",
-   "7 − 2 = 5."
+   "5 more cubes."
   ],
-  "answer": "7 − 2 = 5. The melon is 5 cubes heavier."
+  "answer": "5 more cubes. The melon is 5 cubes heavier."
  },
  "youdo-5": {
   "asks": {"n": 4, "3": "Which is lighter: the balloon or the ball?"},
@@ -411,16 +411,16 @@
    "Draw a row of 8 cubes for the book.",
    "Draw a row of 4 cubes under it.",
    "Match them 1 to 1.",
-   "Count the cubes with no match.",
-   "So 8 − 4 = 4. The book is 4 cubes heavier."
+   "Count the cubes with no match: 1, 2, 3, 4.",
+   "So the book has 4 more cubes. It is 4 cubes heavier."
   ],
   "why": "The cubes with no match show how much heavier the book is.",
   "say": [
    "Match 1 to 1.",
    "Count the cubes with no match.",
-   "8 − 4 = 4."
+   "4 more cubes."
   ],
-  "answer": "8 − 4 = 4. The book is 4 cubes heavier."
+  "answer": "4 more cubes. The book is 4 cubes heavier."
  },
  "pre-1": {
   "goal": "We decide: which number is bigger, 5 or 8.",
