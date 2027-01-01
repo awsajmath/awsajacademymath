@@ -1184,13 +1184,7 @@
 ]
 ]
 },
-"17by0x8": {
-"pt": "Compare the two 8s in 880.",
-"ans": "10 times 80",
-"r": [
-1
-]
-},
+"17by0x8": {"pt": "Compare the two 8s in 880.", "ans": "10 times 80", "r": [0]},
 "1vnr44u": {
 "pt": "1 pound = 16 ounces. Convert 5 pounds to ounces.",
 "ans": "80",
@@ -2384,24 +2378,8 @@
 ]
 ]
 },
-"110hwq4": {
-"pt": "Circle all the ways to show 14.",
-"ans": "1 ten and 4 ones, fourteen, 10 + 4",
-"r": [
-1,
-2,
-3
-]
-},
-"1rsyqu5": {
-"pt": "Circle all the expressions with a value of 24.",
-"ans": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
-"r": [
-1,
-2,
-3
-]
-},
+"110hwq4": {"pt": "Circle all the ways to show 14.", "ans": "1 ten and 4 ones, fourteen, 10 + 4", "r": [0, 1, 3]},
+"1rsyqu5": {"pt": "Circle all the expressions with a value of 24.", "ans": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)", "r": [0, 2, 3]},
 "6toi21": {
 "pt": "Circle all the ways to show 45,060.",
 "ans": "40,000 + 5,000 + 60; forty-five thousand, sixty; 45 thousands, 6 tens",
@@ -4364,5 +4342,15 @@
 "3ms0ca": {"pt": "Circle add or subtract. “How many altogether?”", "ans": "add", "r": [0]},
 "3sc4y1": {"pt": "Circle + (add) or − (subtract).", "ans": "add · subtract · subtract", "r": [0, 3, 5]},
 "1t4l81c": {"pt": "Mo scores 45 points, then 32 points. Find Mo's total.", "ans": "Add: 77", "b": [[0, "+"], [1, "77"]], "r": [0]},
-"25gd9": {"pt": "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether.", "ans": "Add: 91", "b": [[0, "+"], [1, "+"], [2, "91"]], "r": [0]}
+"25gd9": {"pt": "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether.", "ans": "Add: 91", "b": [[0, "+"], [1, "+"], [2, "91"]], "r": [0]},
+"1diy0ut": {"pt": "What makes a polygon regular? Circle the answer.", "ans": "b) all sides equal and all angles equal", "r": [1]},
+"1vwr27k": {"pt": "List the factors of 64 and of 48. Circle the number with more factors.", "ans": "64: 1, 2, 4, 8, 16, 32, 64 (7). 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 (10). 48 has more.", "b": [[0, "7"], [1, "10"]], "r": [1]},
+"fwy4ol": {"pt": "Rashid and Amir work out 15 × 6. Use both ways. Who has fewer steps?", "ans": "Rashid: 60 + 30 = 90. Amir: 30 × 3 = 90. Amir has fewer steps.", "b": [[0, "90"]], "r": [1]},
+"16kq59o": {"pt": "Noor must count out 4 cubes. Noor takes all the cubes. Noor says: “I have 4 cubes.” Circle True or False.", "ans": "False. Noor has 7 cubes. Noor needs only 4 cubes.", "b": [[0, "4"]], "r": [1]},
+"19pqv78": {"pt": "A box has 12 eggs. A cafe needs 100 eggs. How many boxes does the cafe need?", "ans": "96; 108; 9 boxes (8 boxes is only 96 eggs).", "b": [[0, "96"], [1, "108"], [2, "9"]]},
+"a4z2tt": {"pt": "Write mm, cm or m to make it true. Find 3 ways.", "ans": "8 cm > 8 mm · 8 m > 8 cm · 8 m > 8 mm. These are the only 3 ways.", "b": [[0, "cm"], [1, "mm"], [2, "m"], [3, "cm"], [4, "m"], [5, "mm"]]},
+"etyopl": {"pt": "Explain why 5,002,000 needs 2 zeros between the 5 and the 2.", "ans": "hundred thousands and ten thousands. Without the zeros the 5 moves to the wrong place (fifty-two thousand).", "b": [[0, "hundred thousands"], [1, "ten thousands"]]},
+"17xwa0f": {"pt": "2 children share 7 cakes. How much cake each?", "ans": "7 ÷ 2 = 3 r 1. Share it: 3 1/2 cakes each.", "b": [[0, "3 r 1"], [1, "3 1/2"]], "r": [3]},
+"1oq4es8": {"pt": "How much taller is the first plant?", "ans": "4 1/8 − 2 1/2 = 33/8 − 20/8 = 13/8 = 1 5/8 inches", "b": [[0, "1 5/8"]]},
+"7szaek": {"pt": "How much taller is the sunflower?", "ans": "21/4 − 10/4 = 11/4 = 2 3/4 feet", "b": [[0, "2 3/4"]]}
 }

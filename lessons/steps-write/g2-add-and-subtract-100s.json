@@ -113,7 +113,7 @@
    "400 is 4 hundreds.",
    "5 hundreds take away 4 hundreds is 1 hundred.",
    "The tens and ones stay: 4 tens and 7 ones.",
-   "Ahmed took away the 4 tens too.",
+   "Ahmed took away 4 tens, not 4 hundreds.",
    "So circle False. 547 − 400 = 147."
   ],
   "why": "Only the hundreds change. The 4 tens stay, so it is 147.",

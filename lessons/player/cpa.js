@@ -155,9 +155,16 @@
     // a problem with a picture for each written step only (an exit ticket of a lesson, asked on an assessment): the written steps with those pictures
     if (ty && !make.length && !see.length) { const hold = [{ stage: 'see', text: '', pic: () => '' }]; keepList(el, make, hold, ty.type); return { lines: [], fold: [], hold, mode: 'pill', type: ty.type }; }
     if (ty) keepList(el, make, see, ty.type);
-    if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
-    if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)
-    return { lines: make.concat(see), fold: [], mode: c.mode, type: ty && ty.type };
+    // no type, but a picture made for each written step: those pictures (Compare decimals drew 3.04 as two counters, 3 and 4)
+    const mine = ty ? [] : ownWrite(el);
+    if (c.mode === 'quick') return { lines: see, fold: [], mine, mode: c.mode, type: ty && ty.type };
+    if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mine, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)
+    return { lines: make.concat(see), fold: [], mine, mode: c.mode, type: ty && ty.type };
+  }
+  // a problem of no type with its own picture for each written step: one See it entry that only draws those (keepPic)
+  function ownWrite(el) {
+    const G = window.AwsajGaps, K = G && G.data && (G.data(el) || {}).keep; if (!K || !K.some(k => k && typeof k === 'object')) return [];
+    const x = [{ stage: 'see', text: '', pic: () => '' }]; keepList(el, [], x, null); return x[0].always === 'all' ? x : [];
   }
   // keep (steps-write, 23 Dec): a typed problem whose Write it picture is not what the written step says names the picture of each written step:
   // a See it picture (its place, from 0), a Make it picture ("m0") or its own picture spec; -1 leaves the type's own. A type that draws its written steps itself wins
@@ -323,7 +330,7 @@
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
     const k = st.ask && st.k && (st.ask.own || st.k === st.data.plan.M - 1) ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
-    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.keep || [], st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own || host.querySelector('.ps-frac-top')) return;   // fraction × whole number: its pieces go on fraction bars (probsteps.js drawFrac)
+    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.keep || [], st.pre.fold, st.pre.hold || [], st.pre.mine || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own || host.querySelector('.ps-frac-top')) return;   // fraction × whole number: its pieces go on fraction bars (probsteps.js drawFrac)
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one

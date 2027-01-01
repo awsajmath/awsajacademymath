@@ -18,7 +18,7 @@
   "warm-1": {"k": 1, "ask": "How many sides do you count around the shape?", "n": 4, "step": "Count each side once: 1, 2, 3, 4, 5.", "w": "4f37d2f5"},
   "warm-2": {"k": 1, "ask": "Start at 25. What do we say for each 10 dh?", "n": 3, "step": "Count on: 35, 45 dh.", "w": "ddc8bed8"},
   "pre-2": {"k": 5, "ask": "We have 500. What do we say for one more ten?", "n": 8, "step": "Count on the tens. 510.", "w": "3b9290ac"},
-  "wedo-2": {"k": 3, "ask": "What mistake did Ahmed make?", "n": 5, "step": "Ahmed took away the 4 tens too.", "w": "d00d9a97"}
+  "wedo-2": {"k": 3, "ask": "What mistake did Ahmed make?", "n": 5, "step": "Ahmed took away 4 tens, not 4 hundreds.", "w": "e17c9af4"}
  },
  "g2-add-and-subtract-10s": {
   "warm-1": {"k": 1, "ask": "Count on from 10. What do we say for the other coins?", "n": 3, "step": "Count on: 20, 25, 26 dh.", "w": "cba6f6ac"},
