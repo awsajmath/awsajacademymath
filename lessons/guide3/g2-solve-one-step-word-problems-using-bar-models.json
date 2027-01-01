@@ -69,7 +69,7 @@
    "say": "Both parts are known, so add to find the whole.",
    "ask": "How many apples are there altogether?",
    "look_for": {
-    "right": "24 + 15 = ? · ? = 39 apples",
+    "right": "24 + 15 = 39 apples",
     "mistake": "Writes 24 − 15: does not see that both parts are known."
    }
   },
@@ -87,7 +87,7 @@
    "say": "Asma's bar is longer; find the gap: 52 − 36.",
    "ask": "How many more stickers does Asma have?",
    "look_for": {
-    "right": "52 − 36 = ? · ? = 16 more stickers",
+    "right": "52 − 36 = 16 more stickers",
     "mistake": "Adding 52 + 36 because of the word more."
    }
   },
@@ -96,7 +96,7 @@
    "say": "Talk to your partner about who is right and why.",
    "ask": "How many children are on the bus now?",
    "look_for": {
-    "right": "Reem: 27 + 18 = ? · ? = 45",
+    "right": "Reem: 27 + 18 = 45",
     "mistake": "Ali: takes away, but more children get on."
    }
   },
@@ -114,7 +114,7 @@
    "say": "65 is the whole and 40 is a part.",
    "ask": "How many more dirhams does Laith need?",
    "look_for": {
-    "right": "65 − 40 = ? · ? = 25 dirhams",
+    "right": "65 − 40 = 25 dirhams",
     "mistake": "Writes 105: adds 65 + 40 because of the word more."
    }
   },
@@ -132,7 +132,7 @@
    "say": "Start at the first star and go as far as you can.",
    "ask": "How many animals are there altogether?",
    "look_for": {
-    "right": "34 + 25 = ? · ? = 59",
+    "right": "34 + 25 = 59",
     "mistake": "Writes 9: takes 25 from 34 instead of adding."
    }
   },
@@ -159,7 +159,7 @@
    "say": "Let's check your You Do answers.",
    "ask": "Problem 1: How many animals are there altogether?",
    "look_for": {
-    "right": "1: 34 + 25 = ? · ? = 59 · 2: 38 + ? = 60 and 60 − 38 = ? · ? = 22 · 3: 38 + 22 = 60, 60 − 38 = 22. Check: your 2 parts add to 60.",
+    "right": "1: 34 + 25 = 59 · 2: 38 + ? = 60 and 60 − 38 = ? · ? = 22 · 3: 38 + 22 = 60, 60 − 38 = 22. Check: your 2 parts add to 60.",
     "mistake": "Problem 1: Writes 9: takes 25 from 34 instead of adding."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Work alone, then check how you feel.",
    "ask": "How many fish are left?",
    "look_for": {
-    "right": "Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35",
+    "right": "Bar: 63 on top, 28 and ? below. 63 − 28 = 35",
     "mistake": "Writes 91: adds 63 + 28, but 63 is the whole."
    }
   },
@@ -177,7 +177,7 @@
    "say": "Draw the bar, then check if 56 − 31 matches the story.",
    "ask": "Does 56 − 31 match the story?",
    "look_for": {
-    "right": "True: 56 is the whole, 31 is a part, so subtract. 56 − 31 = ? · ? = 25",
+    "right": "True: 56 is the whole, 31 is a part, so subtract. 56 − 31 = 25",
     "mistake": "Circling False because there is no take away word."
    }
   },
@@ -186,7 +186,7 @@
    "say": "Both parts are known, so the whole goes on top.",
    "ask": "How many children are there?",
    "look_for": {
-    "right": "Bar: ? on top, 23 and 14 below. 23 + 14 = ? · ? = 37",
+    "right": "Bar: ? on top, 23 and 14 below. 23 + 14 = 37",
     "mistake": "Puts 23 on top: thinks the bigger number is the whole."
    }
   },
@@ -195,7 +195,7 @@
    "say": "85 is the whole and 50 is a part.",
    "ask": "How many more dirhams does Sara need?",
    "look_for": {
-    "right": "85 − 50 = ? · ? = 35 dirhams",
+    "right": "85 − 50 = 35 dirhams",
     "mistake": "Writes 135: adds 85 + 50 because of the word more."
    }
   },
@@ -222,7 +222,7 @@
    "say": "Draw a bar for each ribbon, then find the gap.",
    "ask": "How much longer is the red ribbon?",
    "look_for": {
-    "right": "45 − 28 = ? · ? = 17 cm",
+    "right": "45 − 28 = 17 cm",
     "mistake": "Writes 73: adds because the story says longer."
    }
   },
@@ -240,7 +240,7 @@
    "say": "Draw a bar for Khawla and a bar for Tariq.",
    "ask": "How many books does Tariq have?",
    "look_for": {
-    "right": "44 + 19 = ? · ? = 63 books",
+    "right": "44 + 19 = 63 books",
     "mistake": "Writes 25: takes 19 from 44 instead of adding 19 more."
    }
   },

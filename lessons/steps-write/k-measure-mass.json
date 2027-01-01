@@ -232,7 +232,7 @@
   "steps": [
    "Look at the scale. No side is lower.",
    "Level means the bottle and the cubes have the same mass.",
-   "Count the 2 full rows: 3, 6. Then count on.",
+   "Count the 3 full rows: 3, 6, 9.",
    "So the mass of the bottle is 9 cubes. Write 9."
   ],
   "why": "The scale is level, so the bottle is the same as 9 cubes.",
@@ -435,7 +435,7 @@
   "steps": [
    "Look at the scale. No side is lower.",
    "Level means the melon and the cubes have the same mass.",
-   "Count the 2 full rows: 3, 6. Then count on.",
+   "Count the 3 full rows: 3, 6, 9.",
    "So the mass of the melon is 8 cubes. Write 8."
   ],
   "why": "The scale is level, so the melon is the same as 8 cubes.",

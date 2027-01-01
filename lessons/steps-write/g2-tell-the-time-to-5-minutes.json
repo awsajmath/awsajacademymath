@@ -65,19 +65,19 @@
   "answer": "60 − 24 = 36."
  },
  "pre-1": {
-  "goal": "We find: 7 × 5 = ?",
+  "goal": "We find: 25, 30, ?",
   "steps": [
-   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
-   "That is 7 jumps.",
-   "So 7 × 5 = 35."
+    "We count in 5s: 5, 10, 15, 20, 25, 30.",
+    "5 more than 30 is 35.",
+    "So the next number is 35."
   ],
-  "why": "7 jumps of 5 land on 35.",
+  "why": "Each number is 5 more.",
   "say": [
-   "Count in 5s, 7 times.",
-   "7 × 5 = 35."
+    "Count in 5s.",
+    "25, 30, 35."
   ],
-  "answer": "7 × 5 = 35."
- },
+  "answer": "25, 30, 35."
+},
  "pre-2": {
   "asks": {"n": 3, "1": "How many minutes is a quarter of the way around?"},
   "goal": "We find: where the minute hand points at quarter past 3.",

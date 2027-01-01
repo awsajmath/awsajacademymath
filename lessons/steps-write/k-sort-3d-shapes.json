@@ -1,19 +1,18 @@
 {
  "warm-0": {
-  "goal": "We find: 4 + 1 = ?",
+  "goal": "We find: 1 more than 46.",
   "steps": [
-   "Count the red counters: 4.",
-   "Keep counting the blue: 5.",
-   "So 4 + 1 = 5."
+    "Find 46.",
+    "Step 1 to the right.",
+    "So 1 more than 46 is 47."
   ],
-  "why": "4 and 1 more make 5.",
+  "why": "47 comes just after 46.",
   "say": [
-   "4 and 1 more.",
-   "I count them all.",
-   "4 + 1 = 5."
+    "1 more is 1 step right.",
+    "1 more than 46 is 47."
   ],
-  "answer": "4 + 1 = 5."
- },
+  "answer": "1 more than 46 is 47."
+},
  "warm-1": {
   "asks": {"n": 3, "2": "What number did you say last?"},
   "goal": "We find: how many bears?",

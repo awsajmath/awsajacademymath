@@ -43,7 +43,7 @@
    "ask": "What is 50 + 30?",
    "look_for": {
     "right": "5: 80 · 6: 3 · 7: 15",
-    "mistake": "7: writes 8, adding 3 and 5."
+    "mistake": "7: writes 11, counting on 1, not 5."
    }
   },
   {

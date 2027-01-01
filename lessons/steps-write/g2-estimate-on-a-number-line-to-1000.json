@@ -398,37 +398,36 @@
   "answer": "250 is less than halfway. Draw the arrow halfway between 0 and 500."
  },
  "pre-2": {
-  "goal": "We find: 1,000 ÷ 2 = ?",
+  "goal": "We find: half of 1,000.",
   "steps": [
-   "÷ 2 means half.",
-   "1,000 is 10 hundreds.",
-   "Half of 10 hundreds is 5 hundreds.",
-   "So 1,000 ÷ 2 = 500."
+    "Half means 2 equal parts.",
+    "1,000 is 10 hundreds.",
+    "Half of 10 hundreds is 5 hundreds.",
+    "So half of 1,000 = 500."
   ],
-  "why": "500 + 500 = 1,000.",
+  "why": "500 and 500 make 1,000.",
   "say": [
-   "1,000 is 10 hundreds.",
-   "Half is 5 hundreds.",
-   "1,000 ÷ 2 = 500."
+    "1,000 is 10 hundreds.",
+    "Half is 5 hundreds.",
+    "Half of 1,000 is 500."
   ],
-  "answer": "1,000 ÷ 2 = 500."
- },
+  "answer": "Half of 1,000 = 500."
+},
  "pre-1": {
-  "goal": "We find: 100 ÷ 2.",
+  "goal": "We find: half of 100.",
   "steps": [
-   "100 is 10 tens.",
-   "10 tens ÷ 2 = 5 tens.",
-   "So 100 ÷ 2 = 50."
+    "100 is 10 tens.",
+    "Half of 10 tens is 5 tens.",
+    "So half of 100 = 50."
   ],
-  "why": "Share the tens like ones: 10 ÷ 2 = 5.",
+  "why": "50 and 50 make 100.",
   "say": [
-   "Count in tens.",
-   "Share them into 2 groups.",
-   "50 in each."
+    "100 is 10 tens.",
+    "Half is 5 tens.",
+    "Half of 100 is 50."
   ],
-  "answer": "100 ÷ 2 = 50.",
-  "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[1, "5 tens", "b"], [1, "5 tens", "b"]]]], {"top": "10 tens"}], ["eq", "100 ÷ 2 = {b:50}", 38]]}]
- },
+  "answer": "Half of 100 = 50."
+},
  "warm-3": {
   "goal": "We find: 150, 200, 250, ?",
   "steps": [

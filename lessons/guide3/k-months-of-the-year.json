@@ -13,10 +13,10 @@
   {
    "n": 2,
    "say": "Do the 4 warm-up boxes.",
-   "ask": "What is 3 + 2?",
+   "ask": "What is 1 more than 15?",
    "look_for": {
-    "right": "1: 5 · 2: 12 · 3: Tuesday · 4: the circle",
-    "mistake": "Box 1: writes 32, puts the 3 and 2 side by side."
+    "right": "1: 16 · 2: 12 · 3: Tuesday · 4: the circle",
+    "mistake": "Box 1: writes 14, steps back, not on."
    }
   },
   {
@@ -24,7 +24,7 @@
    "say": "Let's check the warm-up boxes.",
    "ask": "Which day comes after Monday?",
    "look_for": {
-    "right": "1: 5 · 2: 12 · 3: Tuesday · 4: the circle",
+    "right": "1: 16 · 2: 12 · 3: Tuesday · 4: the circle",
     "mistake": "Circles Sunday (the day before)."
    }
   },

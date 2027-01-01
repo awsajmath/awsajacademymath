@@ -48,20 +48,19 @@
   "answer": "36 + 42 = 78."
  },
  "pre-2": {
-  "goal": "We find: 2 × 7 = ?",
+  "goal": "We find: 7 + 7 = ?",
   "steps": [
-   "Count in 7s, 2 times: 7, 14.",
-   "That is 2 jumps.",
-   "So 2 × 7 = 14."
+    "Start at 7.",
+    "Jump 7 more: 3 to 10, then 4 more.",
+    "So 7 + 7 = 14."
   ],
-  "why": "2 jumps of 7 land on 14.",
+  "why": "7 and 7 is a double.",
   "say": [
-   "Count in 7s, 2 times.",
-   "7, 14.",
-   "2 × 7 = 14."
+    "7 and 7 is a double.",
+    "7 + 7 = 14."
   ],
-  "answer": "2 × 7 = 14."
- },
+  "answer": "7 + 7 = 14."
+},
  "ido-0": {
   "goal": "We find: the days in 2 weeks.",
   "steps": [

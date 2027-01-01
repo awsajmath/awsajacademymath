@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes.",
    "ask": "How many stars are there?",
    "look_for": {
-    "right": "1: 8 · 2: 3 · 3: 30 · 4: 9",
+    "right": "1: 8 · 2: 3 · 3: 30 · 4: 7",
     "mistake": "Counts a star twice."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Let's check the warm-up boxes.",
    "ask": "What number comes after 29?",
    "look_for": {
-    "right": "1: 8 · 2: 3 · 3: 30 · 4: 9",
+    "right": "1: 8 · 2: 3 · 3: 30 · 4: 7",
     "mistake": "3: says twenty-ten after 29, not 30."
    }
   },

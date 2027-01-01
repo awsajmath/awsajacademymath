@@ -15,7 +15,7 @@
    "say": "Do the 4 warm-up boxes.",
    "ask": "How many apples are there?",
    "look_for": {
-    "right": "1: 9 · 2: wake up · 3: 40 · 4: 5",
+    "right": "1: 9 · 2: wake up · 3: 40 · 4: 8",
     "mistake": "Counts an apple twice."
    }
   },
@@ -24,7 +24,7 @@
    "say": "Let's check the warm-up boxes.",
    "ask": "What number is missing?",
    "look_for": {
-    "right": "1: 9 · 2: wake up · 3: 40 · 4: 5",
+    "right": "1: 9 · 2: wake up · 3: 40 · 4: 8",
     "mistake": "Writes 30 after 39, not 40."
    }
   },
