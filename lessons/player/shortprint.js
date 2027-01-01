@@ -434,6 +434,9 @@ document.querySelectorAll('.shs .ecell').forEach(function(c){var f=[].slice.call
   for(k=100;k>=20&&over();k-=20)f.forEach(function(e){e.style.marginTop=k+'px';});
   for(z=.95;z>.5&&over();z-=.05)c.querySelectorAll('.evis').forEach(function(e){e.style.zoom=z;});
   for(z=.95;z>.5&&over();z-=.05)f.forEach(function(e){e.style.zoom=z;});});
+// any other slide whose boxes reach past its foot: the writing line is drawn smaller
+document.querySelectorAll('.tpage .shw').forEach(function(w){var f=[].slice.call(w.querySelectorAll('.frame')),z,over=function(){var B=w.getBoundingClientRect().bottom-3;return [].some.call(w.querySelectorAll('.frame *,.box,.pick,.ch'),function(e){var r=e.getBoundingClientRect();return r.width&&r.bottom>B;});};
+  if(!w.querySelector('.ecell'))for(z=.95;z>.5&&over();z-=.05)f.forEach(function(e){e.style.zoom=z;});});
 document.querySelectorAll('.fold .fm').forEach(function(fm){var i=fm.querySelector('.fmi');if(!i)return;i.style.zoom=1;var q=i.querySelector('[data-q]');if(q&&(i.scrollWidth>q.offsetWidth+4||i.scrollHeight>q.offsetHeight+4)){i.style.width=q.offsetWidth+'px';i.style.height=q.offsetHeight+'px';i.style.overflow='hidden';}var W=fm.clientWidth-8,H=fm.clientHeight-8,w=i.scrollWidth,h=i.scrollHeight;if(q&&i.style.overflow==='hidden'){w=q.offsetWidth;h=q.offsetHeight;}if(!w||!h)return;var k=Math.min(W/w,H/h,2.8);i.style.zoom=Math.max(.3,k);fm.dataset.zoom=k.toFixed(2);
   // words in the picture under 8 points: the picture goes over the writing, or the picture of a slide grows, and it stays only when the words grow
   var svgs=[].slice.call(i.querySelectorAll('.vis svg, section svg')).filter(function(v){return v.viewBox&&v.viewBox.baseVal&&v.viewBox.baseVal.width&&v.querySelector('text');});
