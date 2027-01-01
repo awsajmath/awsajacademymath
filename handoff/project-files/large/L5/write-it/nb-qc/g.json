@@ -1,0 +1,85 @@
+{
+ "passed": 204,
+ "total": 209,
+ "fixes": [
+  {
+   "slug": "g1-bonds-to-10",
+   "q": "youdo-5",
+   "problem": "Steps bundle two cards in one step (a non-bond and a bond together); rule is one check and verdict per card.",
+   "replace": {
+    "steps": [
+     "3 + 7 = 10. It is a bond to 10.",
+     "5 + 4 = 9. Not a bond to 10.",
+     "8 + 2 = 10. It is a bond to 10.",
+     "6 + 3 = 9. Not a bond to 10.",
+     "1 + 9 = 10. It is a bond to 10.",
+     "So 3 + 7, 8 + 2 and 1 + 9 are bonds to 10."
+    ]
+   }
+  },
+  {
+   "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+   "q": "wedo-3",
+   "problem": "So line gives only 15 children; the card has 2 boxes (6 + 9 = 15 and 15 − 9 = 6), second answer missing from the So line.",
+   "replace": {
+    "steps": [
+     "There are 6 girls and 9 boys. These are the parts.",
+     "The whole is missing. We add the parts.",
+     "Start at 9. Count on 6: 10, 11, 12, 13, 14, 15.",
+     "Start with the whole. Take away 9: 6 are left.",
+     "So there are 15 children. 6 + 9 = 15 and 15 − 9 = 6."
+    ]
+   }
+  },
+  {
+   "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+   "q": "youdo-4",
+   "problem": "Two facts checked in one step, and 10 = 7 + 3 is called right with no reason (the card's teaching point); one check per fact.",
+   "replace": {
+    "steps": [
+     "The whole is 10. The parts are 3 and 7.",
+     "3 + 7 = 10: the parts make the whole. Right.",
+     "10 = 7 + 3: = means the same as. Right.",
+     "7 − 3 = 10: does not start with 10. Wrong.",
+     "3 − 10 = 7: does not start with 10. Wrong.",
+     "So cross out 7 − 3 = 10 and 3 − 10 = 7."
+    ]
+   }
+  },
+  {
+   "slug": "g2-partition-numbers-to-100",
+   "q": "youdo-5",
+   "problem": "Choices c) and d) are checked in one step; one check and verdict per choice.",
+   "replace": {
+    "steps": [
+     "58 is 5 tens and 8 ones.",
+     "a) 5 + 8 = 13. No.",
+     "b) 50 + 8 = 58. Yes.",
+     "c) 80 + 5 = 85. No.",
+     "d) 58 + 10 = 68. No.",
+     "So b) 50 + 8 is the same as 58."
+    ]
+   }
+  },
+  {
+   "slug": "g2-partition-the-whole",
+   "q": "exit-1",
+   "problem": "Card asks about 'the numerator and the denominator'; goal and steps swap in 'top and bottom', so they do not match the words on the card (goal must use the problem's own words).",
+   "replace": {
+    "goal": "We decide: true or false, when the numerator and the denominator are the same, the fraction is 1.",
+    "steps": [
+     "The numerator and the denominator are the same, like 4/4.",
+     "4 of 4 equal parts is every part.",
+     "Every part is 1 whole.",
+     "So it is true."
+    ],
+    "why": "The same numerator and denominator means we have all the equal parts: 1 whole.",
+    "say": [
+     "All the equal parts is 1 whole.",
+     "Same numerator and denominator is 1.",
+     "It is true."
+    ]
+   }
+  }
+ ]
+}

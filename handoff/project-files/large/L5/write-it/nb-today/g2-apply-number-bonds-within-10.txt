@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: groups | source: guide
+  CARD: 1Multiply3 × 5 = 15
+  GUIDE Introduce: In this box we multiply: 3 groups of 5.
+  GUIDE Teaching point: 3 × 5 means 3 equal groups of 5, so we count in 5s three times.
+  GUIDE How to do it: Make 3 groups of 5.Count in 5s: 5, 10, 15.Write 15.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 3 × 5 = [15].”
+  TODAY goal: We find: 3 × 5 = ?
+  TODAY steps: Make 3 groups of 5. | Count in 5s: 5, 10, 15. | So 3 × 5 = 15.
+  TODAY why: Why? Point to one group.
+
+## warm-1 | Warm-up 2 | picture today: coins | source: guide
+  CARD: 2MoneyCount the money: 10 dh, 10 dh, 5 dh, 1 dh. 26 dirhams10dh10dh5dh1dh
+  GUIDE Introduce: In this box we count money.
+  GUIDE Teaching point: Start with the biggest coins so the counting is short.
+  GUIDE How to do it: Start with the 10 dh coins: 10, 20.Count on 5: 25.Count on 1: 26.
+  GUIDE ELL Students say: Students say: “Count the *10s* first. / Then count on. | 10, 20, 25, 26. / There are [26] dirhams.”
+  TODAY goal: We count the money: 10 dh, 10 dh, 5 dh, 1 dh.
+  TODAY steps: Start with the 10 dh coins: 10, 20. | Count on 5: 25. | Count on 1. So the money is 26 dirhams.
+  TODAY why: Why? Point to the coin worth the most.
+
+## warm-2 | Warm-up 3 | picture today: words | source: guide
+  CARD: 3FractionsThe bar is split into equal parts: halves, thirds or fourths?fourths
+  GUIDE Introduce: In this box we name the equal parts of a bar.
+  GUIDE Teaching point: The bar is split into 4 equal parts: fourths. 1 part is a fourth (a quarter).
+  GUIDE How to do it: Count the equal parts: 4.4 equal parts are fourths (quarters).Circle fourths.
+  GUIDE ELL Students say: Students say: “4 *equal parts* / are fourths. | The bar is split / into [fourths].”
+  TODAY goal: We find: the bar is split into equal parts: halves, thirds or fourths?
+  TODAY steps: Count the equal parts: 4. | 4 equal parts are fourths (quarters). | Circle fourths.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: pic | source: guide
+  CARD: 4Odd and evenIs 7 odd or even?odd (1 dot has no pair)
+  GUIDE Introduce: In this box we find if 7 is odd or even.
+  GUIDE Teaching point: Even numbers make pairs with none left over. 7 has 1 left over, so it is odd.
+  GUIDE How to do it: Make pairs with the dots.1 dot has no pair.Circle odd.
+  GUIDE ELL Students say: Students say: “*Even* numbers / make pairs, none left over. | 1 dot has no pair. / 7 is [odd].”
+  TODAY goal: We decide: is 7 odd or even?
+  TODAY steps: Make pairs with the dots. | 1 dot has no pair. | Circle odd.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-0 | Check 5 | picture today: words | source: guide
+  CARD: 510 − 7 = 3
+  GUIDE Introduce: In this problem we find 10 − 7. We use a bond to 10.
+  GUIDE Teaching point: Recall a bond to 10: 7 and 3 make 10, so 10 − 7 = 3.
+  GUIDE How to do it: Show 10 on a ten frame.Take away 7.Count what is left: 3.
+  GUIDE ELL Students say: Students say: “7 and 3 *make 10*. | 10 − 7 = [3].”
+  TODAY goal: We find: 10 − 7 = ?
+  TODAY steps: Show 10 on a ten frame. | Take away 7. | Count what is left. So 10 − 7 = 3.
+  TODAY why: 
+
+## pre-1 | Check 6 | picture today: pic | source: guide
+  CARD: 6The whole is 8. One part is 5. Find the other part.85
+  GUIDE Introduce: In this problem we find a missing part. The whole is 8.
+  GUIDE Teaching point: The parts make the whole, so the missing part is 8 − 5 = 3.
+  GUIDE How to do it: Point to the whole: 8.Point to the part: 5.5 and what make 8? Write 3.
+  GUIDE ELL Students say: Students say: “The parts make / the *whole*. | 5 and [3] make 8. / 8 − 5 = [3].”
+  TODAY goal: We find the other part.
+  TODAY steps: Point to the whole: 8. | Point to the part: 5. | 5 and what make 8? Write 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-2 | Check 7 | picture today: b10pic | source: guide
+  CARD: 7Count the tens. 4 tens = 4010101010
+  GUIDE Introduce: In this problem we count tens counters.
+  GUIDE Teaching point: Each counter is 10, so 4 tens is 40.
+  GUIDE How to do it: Touch each counter.Count in tens: 10, 20, 30, 40.Write 40.
+  GUIDE ELL Students say: Students say: “Each counter is *10*. | 10, 20, 30, 40. / 4 tens is [40].”
+  TODAY goal: We count the tens.
+  TODAY steps: Count the tens. 10. | 20. | 30. | 40. 4 tens. | The number is 40. Write 40. So there are 40 tens.
+  TODAY why: Why? Point to the tens.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Apply number bonds within 1015 ones + 2 ones = 7 ones. Now count the tens.11111+111010101010+10105 tens + 2 tens = 7 tens = 70Answer: 7 tens = 70
+  GUIDE Introduce: In this problem we add ones, then tens.
+  GUIDE Teaching point: 5 ones + 2 ones = 7 ones, so 5 tens + 2 tens = 7 tens. The fact stays the same because only the unit changes.
+  GUIDE How to do it: Add the ones: 5 + 2 = 7 ones.Exchange to tens: same picture.Say “5 tens + 2 tens = 7 tens.”Write 70.
+  GUIDE ELL Students say: Students say: “Same fact, / *bigger unit*. / 5 + 2 = 7. | 5 tens + 2 tens / = [7] tens = [70].” Say the unit every time: ones, tens. Gesture small for ones, big for tens.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Add the ones: 5 + 2 = 7 ones. | Exchange to tens: same picture. | Say “5 tens + 2 tens = 7 tens.” | So 5 tens + 2 tens = 7 tens = 70.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Apply number bonds within 102Use the fact you know. Write the wholes.6242040200400I know 2 + 4 = 6, so 20 + 40 = 60Answer: 60 · 600 · 20 + 40 = 60
+  GUIDE Introduce: In this problem we use 2 + 4 = 6 to find 20 + 40 and 200 + 400.
+  GUIDE Teaching point: One fact gives the tens and hundreds facts, because 2 tens and 4 tens is 6 tens.
+  GUIDE How to do it: Say: “I know 2 + 4 = 6.”2 tens + 4 tens = 6 tens. Write 60.2 hundreds + 4 hundreds = 6 hundreds. Write 600.Say the stem.
+  GUIDE ELL Students say: Students say: “I know 2 + 4 = 6. / Same fact, *bigger unit*. | 20 + 40 = [60]. / 200 + 400 = [600].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Say: “I know 2 + 4 = 6.” | 2 tens + 4 tens = 6 tens. Write 60. | 2 hundreds + 4 hundreds = 6 hundreds. Write 600. | Say the stem.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Apply number bonds within 101Use 3 + 1 = 4.300 + 100 = 400Answer: 400
+  GUIDE Introduce: In this problem we use 3 + 1 = 4 to find 300 + 100.
+  GUIDE Teaching point: Ones, tens, hundreds: same digits, because 3 hundreds and 1 hundred is 4 hundreds.
+  GUIDE How to do it: Say 3 + 1 = 4.Say it in tens: 30 + 10 = 40.Say it in hundreds: 300 + 100 = 400.Write 400.
+  GUIDE ELL Students say: Students say: “I know 3 + 1 = 4. / Same fact, *bigger unit*. | 30 + 10 = [40]. / 300 + 100 = [400].” Partners say the stem in turn.
+  TODAY goal: We find: 300 + 100 = ?
+  TODAY steps: Say 3 + 1 = 4. | Say it in tens: 30 + 10 = 40. | Say it in hundreds: 300 + 100 = 400. | So 300 + 100 = 400.
+  TODAY why: 
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We DoApply number bonds within 102Cross out 2 in each group. Complete.1111111111010101010101010109 − 2 = 790 − 20 = 70Answer: 7 · 70
+  GUIDE Introduce: In this problem we subtract. 9 − 2 helps with 90 − 20.
+  GUIDE Teaching point: Subtraction works the same way: 9 tens − 2 tens = 7 tens.
+  GUIDE How to do it: Cross out 2 ones: 7 left.Cross out 2 tens: 7 tens left.Write 70.
+  GUIDE ELL Students say: Students say: “I know 9 − 2 = 7. / Same fact, *bigger unit*. | 9 − 2 = [7]. / 90 − 20 = [70].”
+  TODAY goal: We find: 9 − 2 = ? 90 − 20 = ?
+  TODAY steps: Cross out 2 ones: 7 left. | Cross out 2 tens: 7 tens left. | So 9 − 2 = 7, 90 − 20 = 70.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: words | source: guide
+  CARD: We DoApply number bonds within 103Kim has 400 pencils. Kim buys 500 more. Find how many pencils now.?400500Kim has 900 pencils.Answer: 900 pencils (4 + 5 = 9, so 400 + 500 = 900)
+  GUIDE Introduce: In this problem we find how many pencils Kim has now.
+  GUIDE Teaching point: Use a bond in a story. Kim gets more, so we add the parts to find the whole.
+  GUIDE How to do it: Find the fact: 4 + 5 = 9.4 hundreds + 5 hundreds = 9 hundreds.Write 900.
+  GUIDE ELL Students say: Students say: “Kim gets more, / so I *add*. / 4 + 5 = 9. | 400 + 500 = [900]. / Kim has [900] pencils.”
+  TODAY goal: We find how many pencils now.
+  TODAY steps: Find the fact: 4 + 5 = 9. | 4 hundreds + 5 hundreds = 9 hundreds. | So there are 900 pencils now.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 1 | picture today: words | source: guide
+  CARD: We DoApply number bonds within 104Complete the part-whole model.10070Answer: 30
+  GUIDE Introduce: In this problem we find the missing part. The whole is 100.
+  GUIDE Teaching point: A bond to 10 gives a bond to 100, because 10 tens is 100: 70 and 30 make 100.
+  GUIDE How to do it: Point to the whole: 100. Point to the part: 70.Say the bond: 7 and 3 make 10.So 7 tens and 3 tens make 10 tens.Write 30.
+  GUIDE ELL Students say: Students say: “7 and 3 *make 10*. / 10 tens is 100. | 70 and [30] / make 100.”
+  TODAY goal: We find the answer.
+  TODAY steps: Point to the whole: 100. Point to the part: 70. | Say the bond: 7 and 3 make 10. | So 7 tens and 3 tens make 10 tens. | Write 30.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: column | source: guide
+  CARD: You DoApply number bonds within 101★ Count the tens. Complete.10101010+10101040 + 30 = 70Answer: 70 (4 tens + 3 tens = 7 tens)
+  GUIDE Introduce: In this problem we add tens: 4 tens + 3 tens.
+  GUIDE Teaching point: 4 + 3 = 7, so 4 tens + 3 tens = 7 tens = 70.
+  GUIDE How to do it: Count the tens in each group.Say: “4 tens + 3 tens = 7 tens.”Write 70.
+  GUIDE ELL Students say: Students say: “I know 4 + 3 = 7. / Same fact, *bigger unit*. | 4 tens + 3 tens / = [7] tens. / 40 + 30 = [70].”
+  TODAY goal: We find: 40 + 30 = ?
+  TODAY steps: Count the tens in each group. | Say: “4 tens + 3 tens = 7 tens.” | So 40 + 30 = 70.
+  TODAY why: Why? Point to the tens.
+
+## youdo-1 | Extra Practice 2 ★ | picture today: column | source: guide
+  CARD: Extra PracticeApply number bonds within 102★ Count the hundreds. Find 200 + 500.100100+100100100100100700Answer: 700 (2 hundreds + 5 hundreds = 7 hundreds)
+  GUIDE Introduce: In this problem we add hundreds: 2 hundreds + 5 hundreds.
+  GUIDE Teaching point: 2 + 5 = 7, so 2 hundreds + 5 hundreds = 7 hundreds = 700.
+  GUIDE How to do it: Count the hundreds in each group.Say: “2 hundreds + 5 hundreds = 7 hundreds.”Write 700.
+  GUIDE ELL Students say: Students say: “I know 2 + 5 = 7. / Same fact, *bigger unit*. | 2 hundreds + 5 hundreds / = [7] hundreds. / 200 + 500 = [700].”
+  TODAY goal: We count the hundreds.
+  TODAY steps: Count the hundreds in each group. | Say: “2 hundreds + 5 hundreds = 7 hundreds.” | So there are 700 hundreds.
+  TODAY why: Why? Point to the tens.
+
+## youdo-2 | Extra Practice 3 ★ | picture today: words | source: guide
+  CARD: Extra PracticeApply number bonds within 103★ Use 8 − 5 = 3.80 − 50 = 30800 − 500 = 300Answer: 30 · 300
+  GUIDE Introduce: In this problem we use 8 − 5 = 3 to find 80 − 50 and 800 − 500.
+  GUIDE Teaching point: 8 − 5 = 3, so 800 − 500 = 300, because 8 hundreds − 5 hundreds = 3 hundreds.
+  GUIDE How to do it: Say: “8 − 5 = 3.”Say it in tens: 8 tens − 5 tens = 3 tens. Write 30.Say it in hundreds: 8 hundreds − 5 hundreds = 3 hundreds. Write 300.
+  GUIDE ELL Students say: Students say: “I know 8 − 5 = 3. / Same fact, *bigger unit*. | 80 − 50 = [30]. / 800 − 500 = [300].”
+  TODAY goal: We find: 80 − 50 = ? 800 − 500 = ?
+  TODAY steps: Say: “8 − 5 = 3.” | Say it in tens: 8 tens − 5 tens = 3 tens. Write 30. | Say it in hundreds: 8 hundreds − 5 hundreds = 3 hundreds. Write 300. So 80 − 50 = 30, 800 − 500 = 300.
+  TODAY why: 
+
+## youdo-3 | You Do 2 ★★ | picture today: words | source: guide
+  CARD: You DoApply number bonds within 102★★ Complete the part-whole models.100609020Answer: 40 · 70
+  GUIDE Introduce: In this problem we find the missing parts.
+  GUIDE Teaching point: Bonds to 10 give bonds to 100, because 6 tens and 4 tens make 10 tens.
+  GUIDE How to do it: Read the whole.Say the bond in ones: 6 + 4 = 10.Write the tens part: 40.Do the same for 90 and 20.
+  GUIDE ELL Students say: Students say: “6 and 4 *make 10*. / 10 tens is 100. | 60 and [40] make 100. / 20 and [70] make 90.”
+  TODAY goal: We find the answer.
+  TODAY steps: Read the whole. | Say the bond in ones: 6 + 4 = 10. | Write the tens part: 40. | Do the same for 90 and 20.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 4 ★★ | picture today: column | source: guide
+  CARD: Extra PracticeApply number bonds within 104★★ Write one addition and one subtraction.60204020 + 40 = 6060 − 20 = 40Answer: 20 + 40 = 60 (or 40 + 20) · 60 − 20 = 40 (or 60 − 40 = 20)
+  GUIDE Introduce: In this problem we write an addition and a subtraction from one bar.
+  GUIDE Teaching point: ★★ One bar gives addition and subtraction facts, because the parts make the whole.
+  GUIDE How to do it: Find the whole: 60.Add the parts: 20 + 40 = 60.Subtract: whole first. 60 − 20 = 40.
+  GUIDE ELL Students say: Students say: “The parts make / the *whole*. | 20 + 40 = [60]. / 60 − 20 = [40].”
+  TODAY goal: We find: ? + ? = 60 60 − ? = ?
+  TODAY steps: Find the whole: 60. | Add the parts: 20 + 40 = 60. | Subtract: whole first. 60 − 20 = 40. So 20 + 40 = 60, 60 − 20 = 40.
+  TODAY why: Why? Point to the tens.
+
+## youdo-5 | Extra Practice 5 ★★ | picture today: column | source: guide
+  CARD: Extra PracticeApply number bonds within 105★★ Complete.400 + 300 = 700900 − 300 = 600Answer: 400 · 300
+  GUIDE Introduce: In this problem we find the missing numbers.
+  GUIDE Teaching point: ★★ Missing numbers: the bond in ones tells us the hundreds.
+  GUIDE How to do it: Find the ones fact: 4 + 3 = 7.Say it in hundreds: 400 + 300 = 700.Do the same for 900 − 300 = 600.
+  GUIDE ELL Students say: Students say: “I know 4 + 3 = 7. / Same fact, *bigger unit*. | [400] + 300 = 700. / 900 − [300] = 600.”
+  TODAY goal: We find: ? + 300 = 700 900 − ? = 600
+  TODAY steps: Find the ones fact: 4 + 3 = 7. | Say it in hundreds: 400 + 300 = 700. | Do the same for 900 − 300 = 600. So 400 + 300 = 700, 900 − 300 = 600.
+  TODAY why: Why? Point to the tens.
+
+## youdo-6 | You Do 3 ★★★ | picture today: pv | source: guide
+  CARD: You DoApply number bonds within 103★★★ Max adds two tens numbers. The total is 70. Write 3 different additions.___ + = 70___ + = 70___ + = 70Answer: Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 (from bonds to 7)
+  GUIDE Introduce: In this problem we find 3 ways to make 70 with tens.
+  GUIDE Teaching point: ★★★ Bonds to 7 give tens to 70, because 7 tens can split in many ways.
+  GUIDE How to do it: Think of bonds to 7: 1 + 6, 2 + 5, 3 + 4.Make them tens.Write three.
+  GUIDE ELL Students say: Students say: “I use *bonds to 7*. / 7 tens is 70. | [10 + 60], [20 + 50], / [30 + 40] / make 70.”
+  TODAY goal: We find: ___ + ? = 70 ___ + ? = 70 ___ + ? = 70
+  TODAY steps: Think of bonds to 7: 1 + 6, 2 + 5, 3 + 4. | Make them tens. | Write three. So ___ + Any 3, e.g. 10 + 60, 20 + 50, 30 + 40 = 70 ___ + 10 = 70 ___ + 60 = 70.
+  TODAY why: Why? Point to the tens.
+
+## youdo-7 | Extra Practice 6 ★★★ | picture today: column | source: guide
+  CARD: Extra PracticeApply number bonds within 106★★★ There are 400 girls. There are 100 more boys than girls. Find how many children altogether.Girls400Boys?100Boys: 400 + 100 = 500Altogether: 400 + 500 = 900Answer: Boys 500. Altogether 400 + 500 = 900
+  GUIDE Introduce: In this problem we find the boys, then all the children.
+  GUIDE Teaching point: ★★★ Two steps: find the boys, then add.
+  GUIDE How to do it: Boys: 400 + 100 = 500.Add girls and boys: 400 + 500.Use 4 + 5 = 9: 900.Students say“Two steps. Find the boys, then add. Boys: 400 + 100 = 500. 400 + 500 = 900 children.”
+  GUIDE ELL Students say: Students say: “*Two steps*. / Find the boys, / then add. | Boys: 400 + 100 = [500]. / 400 + 500 = [900] children.”
+  TODAY goal: We find how many children altogether.
+  TODAY steps: Boys: 400 + 100 = 500. | Add girls and boys: 400 + 500. | Use 4 + 5 = 9: 900.
+  TODAY why: Why? Point to the tens.
+
+## exit-0 | Exit 1 | picture today: words | source: guide
+  CARD: 1Use 7 + 2 = 9.700 + 200 = 900
+  GUIDE Introduce: In this problem we use 7 + 2 = 9 for tens and hundreds.
+  GUIDE Teaching point: Use the bond for tens and hundreds.
+  GUIDE How to do it: 7 tens + 2 tens = 9 tens: 90.7 hundreds + 2 hundreds = 9 hundreds: 900.
+  GUIDE ELL Students say: Students say: “I know 7 + 2 = 9. / Same fact, *bigger unit*. | 7 hundreds + 2 hundreds / = 9 hundreds. / 700 + 200 = [900].”
+  TODAY goal: We find: 700 + 200 = ?
+  TODAY steps: 7 tens + 2 tens = 9 tens: 90. | 7 hundreds + 2 hundreds = 9 hundreds. So 700 + 200 = 900.
+  TODAY why: 
+
+## exit-1 | Extra Practice 7 | picture today: column | source: guide
+  CARD: Extra PracticeApply number bonds within 107Tiny says 30 + 5 = 80. Is Tiny right? Circle. Then fix it.Yes No30 + 50 = 80Answer: No. 3 + 5 = 8, so 30 + 50 = 80
+  GUIDE Introduce: In this problem we check Tiny's work and fix it.
+  GUIDE Teaching point: Spot the unit error: both numbers must be tens.
+  GUIDE How to do it: Is 5 a ten? No.3 + 5 = 8, so 3 tens + 5 tens = 8 tens.Write 50.
+  GUIDE ELL Students say: Students say: “Both numbers / must be *tens*. | Tiny is [not right]. / 3 + 5 = 8, / so 30 + [50] = 80.”
+  TODAY goal: We decide: is Tiny right?
+  TODAY steps: Is 5 a ten? No. | 3 + 5 = 8, so 3 tens + 5 tens = 8 tens. | Write 50.
+  TODAY why: Why? Point to the tens.

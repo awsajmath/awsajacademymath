@@ -1,0 +1,259 @@
+## warm-0 | Warm-up 1 | picture today: hops | source: engine
+  CARD: 1Add7 + 3 = 10
+  GUIDE Introduce: In this box we add 7 and 3.
+  GUIDE Teaching point: 7 and 3 is a number bond to 10: they fill a ten frame.
+  GUIDE How to do it: Start at 7.Count on 3: 8, 9, 10.Write 10.
+  GUIDE ELL Students say: Students say: “7 and 3 *make 10*. | 7 + 3 = [10].”
+  TODAY goal: We find: 7 + 3 = ?
+  TODAY steps: Find 7 on the number line. | Count on 3: 8, 9, 10. So 7 + 3 = 10.
+  TODAY why: Why? Point to where we landed.
+
+## warm-1 | Warm-up 2 | picture today: seq | source: guide
+  CARD: 2CountingCount on: 88, 89, 908889
+  GUIDE Introduce: In this box we count on from 88.
+  GUIDE Teaching point: After 89 the ones go back to 0 and we have 1 more ten: 90.
+  GUIDE How to do it: Say 88, 89.Next is 90.Write 90.
+  GUIDE ELL Students say: Students say: “After 89, / the ones go back to 0: / *1 more ten*. | 88, 89, [90].”
+  TODAY goal: We count on: 88, 89, ?.
+  TODAY steps: Start at 88. | 88 + 1 = 89. | What comes next? Each number is 1 more. 89 + 1 = ? | 89 + 1 = 90. Write 90. So the numbers are 88, 89, 90.
+  TODAY why: Why? Point to one jump of the rule.
+
+## warm-2 | Warm-up 3 | picture today: words | source: guide
+  CARD: 3LengthWhich line is longer: the top line or the bottom line?the bottom line
+  GUIDE Introduce: In this box we find the longer line.
+  GUIDE Teaching point: Lines that start together: the one that goes further is longer.
+  GUIDE How to do it: Look where the lines start.Look where they end.Circle the longer line.
+  GUIDE ELL Students say: Students say: “Same *start*. / The one that goes further / is longer. | The [bottom] line / is longer.”
+  TODAY goal: We find: which line is longer: the top line or the bottom line?
+  TODAY steps: Look where the lines start. | Look where they end. | Circle the longer line.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: column | source: guide
+  CARD: 4Subtract50 − 20 = 30
+  GUIDE Introduce: In this box we subtract 20 from 50.
+  GUIDE Teaching point: We subtract tens like ones: 5 − 2 = 3, so 5 tens − 2 tens = 3 tens, 30.
+  GUIDE How to do it: 50 is 5 tens.Take away 2 tens.3 tens is 30.Write 30.
+  GUIDE ELL Students say: Students say: “Subtract *tens* like ones. / 5 − 2 = 3. | 5 tens − 2 tens / = [3] tens / = [30].”
+  TODAY goal: We find: 50 − 20 = ?
+  TODAY steps: 50 is 5 tens. | Take away 2 tens. | 3 tens is 30. | So 50 − 20 = 30.
+  TODAY why: Why? Point to the tens.
+
+## pre-0 | Check 5 | picture today: b10pic | source: guide
+  CARD: 53 tens and 5 ones. What number is shown?35
+  GUIDE Introduce: In this problem we read a number from base 10.
+  GUIDE Teaching point: Count the tens, then the ones.
+  GUIDE How to do it: Count the rods in tens: 10, 20, 30.Count on the cubes: 31 ... 35.Write 35.
+  GUIDE ELL Students say: Students say: “3 tens is 30. / 5 *ones* more. | 3 tens and 5 ones / is [35].”
+  TODAY goal: We find: what number is shown?
+  TODAY steps: Count the tens. 10. | 20. | 30. 3 tens. | Count on the ones. 31. | 32. | 33. | 34. | 35. 5 ones. | The number is 35. Write 35. So the number shown is 35.
+  TODAY why: Why? Point to the tens.
+
+## pre-1 | Check 6 | picture today: pv | source: guide
+  CARD: 6How many tens are in 67?6
+  GUIDE Introduce: In this problem we find the tens in 67.
+  GUIDE Teaching point: The tens digit tells how many tens.
+  GUIDE How to do it: Say 67.The first digit is the tens: 6.Write 6 tens.
+  GUIDE ELL Students say: Students say: “The *tens digit* / tells how many tens. | 67 has [6] tens.”
+  TODAY goal: We find: how many tens are in 67?
+  TODAY steps: Say 67. | The first digit is the tens: 6. | Write 6 tens. So 6 tens are in 67.
+  TODAY why: Why? Point to the tens.
+
+## pre-2 | Check 7 | picture today: words | source: guide
+  CARD: 7The whole is 17. One part is 5. What is the other part?175
+  GUIDE Introduce: In this problem we find a missing part.
+  GUIDE Teaching point: whole − part = part.
+  GUIDE How to do it: The whole is 17.One part is 5.17 − 5 = 12.
+  GUIDE ELL Students say: Students say: “*Whole − part* / = part. | 17 − 5 = [12].”
+  TODAY goal: We find: what is the other part?
+  TODAY steps: The whole is 17. | One part is 5. | 17 − 5 = 12. So the other part is 12.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Partition numbers to 1001Partition 25.25Answer: 20 and 5 (25 = 20 + 5)
+  GUIDE Introduce: In this problem we partition 25 into tens and ones.
+  GUIDE Teaching point: The parts are the tens and the ones.
+  GUIDE How to do it: Count the rods: 2 tens is 20.Count the cubes: 5 ones.Write 20 and 5 in the parts.Say: “25 = 20 + 5.”
+  GUIDE ELL Students say: Students say: “The parts are / the *tens* and the ones. | 25 = [20] + [5].”
+  TODAY goal: We find the answer.
+  TODAY steps: Count the rods: 2 tens is 20. | Count the cubes: 5 ones. | Write 20 and 5 in the parts. | Say: “25 = 20 + 5.”
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››Partition numbers to 1002Partition 63. Write the parts as numbers.636 tens3 ones6 tens = 3 ones = Answer: 60 · 3 (63 = 60 + 3)
+  GUIDE Introduce: In this problem we swap words for numbers: 6 tens is 60.
+  GUIDE Teaching point: Write the value of the tens, not the digit.
+  GUIDE How to do it: Read the parts: 6 tens, 3 ones.6 tens is worth 60.3 ones is worth 3.Say: “63 = 60 + 3.”
+  GUIDE ELL Students say: Students say: “*6 tens* is worth 60, / not 6. | 6 tens = [60]. / 3 ones = [3]. / 63 = 60 + 3.”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Read the parts: 6 tens, 3 ones. | 6 tens is worth 60. | 3 ones is worth 3. | Say: “63 = 60 + 3.”
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Partition numbers to 1001Partition 56.56505 tens is 50. Now the ones.Answer: 6 (56 = 50 + 6)
+  GUIDE Introduce: In this problem we finish the last step.
+  GUIDE Teaching point: The tens are one part (50). The ones are the other part (6).
+  GUIDE How to do it: Count the rods: 5 tens is 50.Count the cubes: 6.Write 50 and 6.
+  GUIDE ELL Students say: Students say: “5 tens is 50. / Now the *ones*. | 56 = 50 + [6].”
+  TODAY goal: We find the answer.
+  TODAY steps: Count the rods: 5 tens is 50. | Count the cubes: 6. | Write 50 and 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoPartition numbers to 1002Complete the part-whole model.48Answer: 40 · 8
+  GUIDE Introduce: In this problem we partition 48.
+  GUIDE Teaching point: Base 10 shows the 2 parts.
+  GUIDE How to do it: Count 4 rods: 40.Count 8 cubes: 8.Write 40 and 8.Say: “48 = 40 + 8.”
+  GUIDE ELL Students say: Students say: “The parts are / the *tens* and the ones. | 48 = [40] + [8].” Partners: A says the tens, B says the ones.
+  TODAY goal: We find the answer.
+  TODAY steps: Count 4 rods: 40. | Count 8 cubes: 8. | Write 40 and 8. | Say: “48 = 40 + 8.”
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: words | source: guide
+  CARD: We DoPartition numbers to 1003Complete the sentence.79 has 7 tens and 9 ones.Answer: 7 tens and 9 ones (79 = 70 + 9)
+  GUIDE Introduce: In this problem we partition 79 with no picture.
+  GUIDE Teaching point: The digits tell the tens and ones; the tens are worth 70.
+  GUIDE How to do it: The tens digit is 7: 7 tens.The ones digit is 9: 9 ones.Say: “79 = 70 + 9.”
+  GUIDE ELL Students say: Students say: “The *digits* tell / the tens and ones. | 79 has [7] tens / and [9] ones. / 79 = 70 + 9.” Point to each digit on a T | O chart.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: The tens digit is 7: 7 tens. | The ones digit is 9: 9 ones. | Say: “79 = 70 + 9.” So 79 has 7 tens and 9 ones.
+  TODAY why: 
+
+## wedo-3 | Extra Practice 7 | picture today: words | source: guide
+  CARD: We DoPartition numbers to 1004Tiny partitions 32 into 3 and 2. Is Tiny right? Circle.3232Yes No32 = 30 + 2Answer: No. 32 = 30 + 2
+  GUIDE Introduce: In this problem we check Tiny's parts.
+  GUIDE Teaching point: The parts must add back to the whole.
+  GUIDE How to do it: Add Tiny's parts: 3 + 2 = 5.5 is not 32: Tiny is wrong.3 tens is worth 30.Write 32 = 30 + 2.
+  GUIDE ELL Students say: Students say: “The parts must / *add back* to the whole. | 3 + 2 = 5, not 32. / I circle [No]. / 32 = [30] + 2.”
+  TODAY goal: We decide: is Tiny right?
+  TODAY steps: Add Tiny's parts: 3 + 2 = 5. | 5 is not 32: Tiny is wrong. | 3 tens is worth 30. | Write 32 = 30 + 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-4 | Extra Practice 6 | picture today: words | source: guide
+  CARD: We DoPartition numbers to 1005Circle the one that makes 87.8 + 7 80 + 7 70 + 8Answer: 80 + 7
+  GUIDE Introduce: In this problem we find the parts of 87.
+  GUIDE Teaching point: 80 + 7 is the tens and the ones of 87.
+  GUIDE How to do it: 87 has 8 tens: 80.87 has 7 ones: 7.Circle 80 + 7.
+  GUIDE ELL Students say: Students say: “87 is *8 tens* / and 7 ones. | 87 = [80 + 7].” Read each choice aloud.
+  TODAY goal: We circle the one that makes 87.
+  TODAY steps: 87 has 8 tens: 80. | 87 has 7 ones: 7. | Circle 80 + 7.
+  TODAY why: 
+
+## youdo-0 | You Do 1 ★ | picture today: pv | source: guide
+  CARD: 1★Complete the part-whole model.
+  GUIDE Introduce: In this problem we partition 34.
+  GUIDE Teaching point: ★ Tens in one part, ones in the other.
+  GUIDE How to do it: Count the rods: 3 tens is 30.Count the cubes: 4.Write 30 and 4.
+  GUIDE ELL Students say: Students say: “The parts are / the *tens* and the ones. | 34 = [30] + [4].”
+  TODAY goal: We find the answer.
+  TODAY steps: Count the rods: 3 tens is 30. | Count the cubes: 4. | Write 30 and 4.
+  TODAY why: Why? Point to the tens.
+
+## youdo-1 | You Do 2 ★ | picture today: pv | source: guide
+  CARD: 2★Complete the part-whole model.
+  GUIDE Introduce: In this problem we partition 41.
+  GUIDE Teaching point: ★ Tens in one part, ones in the other: 41 = 40 + 1.
+  GUIDE How to do it: Count the rods: 4 tens is 40.Count the cubes: 1.Write 40 and 1.
+  GUIDE ELL Students say: Students say: “The parts are / the *tens* and the ones. | 41 = [40] + [1].”
+  TODAY goal: We find the answer.
+  TODAY steps: Count the rods: 4 tens is 40. | Count the cubes: 1. | Write 40 and 1.
+  TODAY why: Why? Point to the tens.
+
+## youdo-2 | You Do 3 ★ | picture today: pv | source: guide
+  CARD: 3★Complete the part-whole model.
+  GUIDE Introduce: In this problem we partition 72.
+  GUIDE Teaching point: ★ Tens in one part, ones in the other: 72 = 70 + 2.
+  GUIDE How to do it: Count the rods: 7 tens is 70.Count the cubes: 2.Write 70 and 2.
+  GUIDE ELL Students say: Students say: “The parts are / the *tens* and the ones. | 72 = [70] + [2].”
+  TODAY goal: We find the answer.
+  TODAY steps: Count the rods: 7 tens is 70. | Count the cubes: 2. | Write 70 and 2.
+  TODAY why: Why? Point to the tens.
+
+## youdo-3 | Extra Practice 1 ★ | picture today: b10pic | source: guide
+  CARD: Extra PracticePartition numbers to 1001★ Count the base 10.There are 5 tens and 2 ones.The number is 52.Answer: 5 tens and 2 ones · 52
+  GUIDE Introduce: In this problem we count base 10 and write the number.
+  GUIDE Teaching point: ★ Tens and ones make the number.
+  GUIDE How to do it: Count the rods: 5 tens.Count the cubes: 2 ones.Write 52.
+  GUIDE ELL Students say: Students say: “5 tens is 50. / 2 *ones* more. | [5] tens and [2] ones / is [52].”
+  TODAY goal: We count the base 10.
+  TODAY steps: Count the tens. 10. | 20. | 30. | 40. | 50. 5 tens. | Count on the ones. 51. | 52. 2 ones. | The number is 52. Write 52.
+  TODAY why: Why? Point to the tens.
+
+## youdo-4 | Extra Practice 2 ★ | picture today: words | source: guide
+  CARD: Extra PracticePartition numbers to 1002★ Find the missing part.868086 = 80 + 6Answer: 6
+  GUIDE Introduce: In this problem we find the ones in 86.
+  GUIDE Teaching point: ★ The missing part is the ones.
+  GUIDE How to do it: The whole is 86.One part is 80: the tens.The other part is the ones: 6.
+  GUIDE ELL Students say: Students say: “86 is 80 / and the *ones*. | 86 = 80 + [6].”
+  TODAY goal: We find: 86 = 80 + ?
+  TODAY steps: The whole is 86. | One part is 80: the tens. | The other part is the ones. So 86 = 80 + 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 3 ★★ | picture today: pv | source: guide
+  CARD: Extra PracticePartition numbers to 1003★★ Complete the sentences.93 has 9 tens and 3 ones.85 has 8 tens and 5 ones.Answer: 9 tens and 3 ones · 85
+  GUIDE Introduce: In this problem we partition 93 and build 85 from its parts.
+  GUIDE Teaching point: ★★ Partition, then put back together.
+  GUIDE How to do it: 93: 9 tens and 3 ones.8 tens and 5 ones: 80 + 5.Write 85.
+  GUIDE ELL Students say: Students say: “The *digits* tell / the tens and ones. | 93 has [9] tens / and [3] ones. / 8 tens and 5 ones is [85].” Read both lines aloud first.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: 93: 9 tens and 3 ones. | 8 tens and 5 ones: 80 + 5. | Write 85.
+  TODAY why: Why? Point to the tens.
+
+## youdo-6 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra PracticePartition numbers to 1004★★ Find the whole.50950 + 9 = 59Answer: 59
+  GUIDE Introduce: In this problem we find the whole from 50 and 9.
+  GUIDE Teaching point: ★★ Put the tens and ones together.
+  GUIDE How to do it: The parts are 50 and 9.50 is 5 tens, 9 is 9 ones.The whole is 59.
+  GUIDE ELL Students say: Students say: “I *put the parts* / back together. | 50 + 9 = [59].”
+  TODAY goal: We find: 50 + 9 = ?
+  TODAY steps: The parts are 50 and 9. | 50 is 5 tens, 9 is 9 ones. | The whole is 59. So 50 + 9 = 59.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-7 | Extra Practice 9 ★★ | picture today: words | source: guide
+  CARD: Extra PracticePartition numbers to 1009★★ Tiny says the whole is 39. Is Tiny right? Circle.39903Yes NoThe whole is 93.Answer: No. 90 + 3 = 93
+  GUIDE Introduce: In this problem we check Tiny's whole.
+  GUIDE Teaching point: ★★ The tens part decides the tens digit.
+  GUIDE How to do it: 90 is 9 tens. 3 is 3 ones.9 tens and 3 ones is 93.Tiny is wrong: write 93.
+  GUIDE ELL Students say: Students say: “90 is *9 tens*. / 3 is 3 ones. | 90 + 3 = [93], not 39. / I circle [No].”
+  TODAY goal: We decide: is Tiny right?
+  TODAY steps: 90 is 9 tens. 3 is 3 ones. | 9 tens and 3 ones is 93. | Tiny is wrong: write 93.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-8 | Extra Practice 5 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticePartition numbers to 1005★★★ Circle the models that show 45.A454 tens5 onesB45405C45504D455 ones4 tensA B C DAnswer: A, B and D
+  GUIDE Introduce: In this problem we find every model that shows 45.
+  GUIDE Teaching point: ★★★ Words or numbers, either order: the parts still make 45.
+  GUIDE How to do it: 45 is 4 tens and 5 ones: 40 and 5.Check each model.The order of the parts does not matter.Circle A, B and D.
+  GUIDE ELL Students say: Students say: “45 is 4 tens and 5 ones. / The *order* of the parts / does not matter. | I circle [A], [B] / and [D].” Read each model aloud.
+  TODAY goal: We circle the models that show 45.
+  TODAY steps: 45 is 4 tens and 5 ones: 40 and 5. | Check each model. | The order of the parts does not matter. | Circle A, B and D.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-9 | Extra Practice 8 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticePartition numbers to 1008★★★ Use 2 cards. Make a number. Partition it.15915 = 10 + 5Answer: 15 = 10 + 5, 19 = 10 + 9, 51 = 50 + 1, 59 = 50 + 9, 91 = 90 + 1 or 95 = 90 + 5
+  GUIDE Introduce: In this problem we make a number with 2 cards and partition it.
+  GUIDE Teaching point: ★★★ The place of a digit gives its value.
+  GUIDE How to do it: Pick 2 cards: a tens digit and a ones digit.Say the number.Write it as tens + ones.
+  GUIDE ELL Students say: Students say: “The *place* of a digit / gives its value. | For example, / [59] = [50] + [9].”
+  TODAY goal: We make a number.
+  TODAY steps: Pick 2 cards: a tens digit and a ones digit. | Say the number. | Write it as tens + ones.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: pv | source: guide
+  CARD: 1Partition 74.74 has 7 tens and 4 ones.74 = 70 + 4
+  GUIDE Introduce: In this problem we partition 74.
+  GUIDE Teaching point: Partitions into tens and ones.
+  GUIDE How to do it: 7 tens and 4 ones.7 tens is 70.Write 74 = 70 + 4.
+  GUIDE ELL Students say: Students say: “The parts are / the *tens* and the ones. | 74 has [7] tens / and [4] ones. / 74 = [70] + 4.” Read aloud.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: 7 tens and 4 ones. | 7 tens is 70. | Write 74 = 70 + 4.
+  TODAY why: Why? Point to the tens.
+
+## exit-1 | Exit 2 | picture today: b10 | source: guide
+  CARD: 2Find the number.58 has 5 tens and 8 ones.
+  GUIDE Introduce: In this problem we find the number with 5 tens and 8 ones.
+  GUIDE Teaching point: Puts the parts back together.
+  GUIDE How to do it: 5 tens is 50.8 ones is 8.Write 58.
+  GUIDE ELL Students say: Students say: “I *put the parts* / back together. | 5 tens is 50. / 50 + 8 = [58].” Read aloud.
+  TODAY goal: We find the number.
+  TODAY steps: Count the tens. 10. | 20. | 30. | 40. | 50. 5 tens. | Count on the ones. 51. | 52. | Keep counting: 53, 54, 55, 56, 57, 58. 8 ones. | The number is 58. Write 58. So the number is 58 has 5 tens and 8 ones.
+  TODAY why: Why? Point to the tens.

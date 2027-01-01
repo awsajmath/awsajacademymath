@@ -1,0 +1,109 @@
+Older browser tests, 30 Dec 2026 (PR 626)
+
+These tests are run by hand, not on publish.
+
+pass now (68)
+  ask_first
+  assign_nf
+  base10_calm
+  besttools
+  bigview
+  draw_tools
+  exchange_digits
+  exit_corrections
+  feedback_everywhere
+  find_all_boxes
+  fullscreen_link
+  group_lesson
+  guide_step_scroll
+  help
+  lines
+  magic_fill
+  mastery
+  mastery_paper
+  menus
+  more_pics
+  nf_asktime
+  nf_rundrill
+  nf_today
+  nopencil
+  packed_lessons
+  papers_land
+  parts
+  problems
+  probmenu_tip
+  probsteps2
+  probsteps3
+  share_group_steps
+  short_steps
+  short_view
+  showme_arr
+  showme_count
+  showme_frac
+  showme_line
+  showme_part
+  showme_place
+  simplify_bar
+  simplify_coach
+  simplify_guide
+  simplify_partbar
+  simplify_stems
+  slide_fill_pilot
+  steps_ask
+  strand_poster
+  talk_first
+  tenframe_round2
+  tenframe_takeaway
+  tool_check
+  tools_planned_a
+  tools_preload
+  tools_replace
+  tools_smd
+  tools_w0
+  tools_w1a
+  tools_w1b
+  tools_w2
+  tools_w4
+  tryit_arr
+  tryit_count
+  tryit_part
+  tryit_place
+  wordcards
+  xp_live
+  xpsheet
+
+passed or were mended earlier (16)
+  barmodel_round2
+  base10_move
+  bubble_close
+  catchup
+  challenge
+  clear_main_bar
+  ell_box
+  equalgroups_round2
+  grid_round2
+  intervention_calendar
+  inverse_steps
+  magic_tools
+  must_say
+  nf_classgrade
+  print_builder
+  search
+
+taken out (4), and why
+  startgrade: the start-grade chip is hidden while lesson tracking is off, and its page was rebuilt
+  strips: the at-a-glance strips are hidden while lesson tracking is off, and their pages were rebuilt
+  glance_b2: the at-a-glance panel is hidden while lesson tracking is off
+  aplus: it tested the old top bar, which teachers no longer have
+  Also taken out: the "each tool by hand" part of tools_w0, w1a, w1b, w2, w3 and w4. It used the keypad and bubbles of the old tool window.
+  The touch tools have neither. tools_touch, tool_window and the tryit tests use the tools by hand now.
+
+still fail, because the fault is real (5)
+  tools_aplus: some tool text is 15 px and not 16, and some tool pictures get smaller when the text is made bigger
+  pl1_player: slide 18 of Grade 5 Solve multi-step problems runs over its edge at 1366 px wide
+  probsteps: Grade 3 Represent numbers to 1,000: 11 Advanced Practice problems have a step that leaves the picture the same
+  probsteps_guidefit: Grade 4 Equivalent fractions and decimals (hundredths): 5 Advanced Practice problems open no Steps
+  tools_w3: the ruler pictures of 6 lessons hold an empty strip. Nobody can see it, but the browser reports an error
+
+Some long tests were run on a part of the lessons only: lines (1 in 60), problems (1 in 40), mastery (10 lessons), nopencil (2 lessons), tools_preload (1 in 4),
+ask_first (all lessons before its last mend, 2 lessons after it).

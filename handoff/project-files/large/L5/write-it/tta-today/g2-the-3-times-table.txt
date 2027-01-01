@@ -1,0 +1,229 @@
+## warm-0 | Warm-up 1 | picture today: clock | source: guide
+  CARD: 1TimeCircle the time.1234567891011122 o’clockhalf past 22 o’clock
+  GUIDE Introduce: In this box we read the time.
+  GUIDE Teaching point: When the long hand points to 12, it is o’clock.
+  GUIDE How to do it: The long hand points to 12: o’clock.The short hand points to 2.2 o’clock.
+  GUIDE ELL Students say: Students say: “The long hand on 12 / means *o'clock*. | It is [2] o'clock.”
+  TODAY goal: We circle the time. Then we circle it.
+  TODAY steps: The long hand points to 12: o’clock. | The short hand points to 2. | 2 o’clock. Circle 2 o’clock.
+  TODAY why: Why? Point to the hour hand.
+
+## warm-1 | Warm-up 2 | picture today: coins | source: guide
+  CARD: 2MoneyCount the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh. 47 dirhams25dh10dh10dh1dh1dh
+  GUIDE Introduce: In this box we count the money.
+  GUIDE Teaching point: Count the biggest coins first, then count on.
+  GUIDE How to do it: Start with 25.Count on: 35, 45, 46, 47.Write 47 dirhams.
+  GUIDE ELL Students say: Students say: “I start with the *greatest* coin. / Then I count on. | 25, 35, 45, 46, 47. / There are [47] dirhams.”
+  TODAY goal: We count the money: 25 dh, 10 dh, 10 dh, 1 dh, 1 dh.
+  TODAY steps: Start with 25. | Count on: 35, 45, 46, 47. | Write 47 dirhams. So the money is 47 dirhams.
+  TODAY why: Why? Point to the coin worth the most.
+
+## warm-2 | Warm-up 3 | picture today: pic | source: guide
+  CARD: 3LengthHow long is the pencil? 7 cm0123456789
+  GUIDE Introduce: In this box we measure the pencil.
+  GUIDE Teaching point: Start at 0, count the cm spaces.
+  GUIDE How to do it: Put one end on 0.Read the number at the other end.7 cm.
+  GUIDE ELL Students say: Students say: “I start at *0*. / I count the cm spaces. | The pencil is [7] cm long.”
+  TODAY goal: We find: how long is the pencil?
+  TODAY steps: Put one end on 0. | Read the number at the other end. | 7 cm. So the pencil is 7 cm long.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-3 | Warm-up 4 | picture today: column | source: guide
+  CARD: 4Word problemsAli has 34 stickers. Ali gets 25 more. How many now??342559
+  GUIDE Introduce: In this box we add 25 stickers to 34.
+  GUIDE Teaching point: Put together: add.
+  GUIDE How to do it: 34 + 25.Ones: 4 + 5 = 9. Tens: 3 + 2 = 5.59 stickers.
+  GUIDE ELL Students say: Students say: “*Add* makes it more. / Ones, then tens. | 4 + 5 = [9]. / 30 + 20 = [50]. / 34 + 25 = [59].”
+  TODAY goal: We find: how many now?
+  TODAY steps: 34 + 25. | Ones: 4 + 5 = 9. Tens: 3 + 2 = 5. | 59 stickers. So there are 59 now.
+  TODAY why: Why? Point to the tens.
+
+## pre-0 | Check 5 | picture today: seq | source: guide
+  CARD: 5Count in 3s: 12, 15, 18, 21121518
+  GUIDE Introduce: In this problem we count in 3s from 12.
+  GUIDE Teaching point: Counting in 3s adds 3 each time: 12, 15, 18, then 18 + 3 = 21.
+  GUIDE How to do it: Read 12, 15, 18.Add 3 to 18.Write 21.
+  GUIDE ELL Students say: Students say: “Count in 3s: / *add 3* each time. | 12, 15, 18. / 18 + 3 = [21].”
+  TODAY goal: We count in 3s: 12, 15, 18, ?.
+  TODAY steps: Start at 12. | 12 + 3 = 15. | 15 + 3 = 18. | What comes next? Each number is 3 more. 18 + 3 = ? | 18 + 3 = 21. Write 21. So the numbers are 12, 15, 18, 21.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: groups | source: paper
+  CARD: 65 × 3 = 15
+  GUIDE Introduce: In this problem we find 5 × 3. It is 5 groups of 3.
+  GUIDE Teaching point: 5 × 3 is 5 groups of 3: count in 3s five times, 3, 6, 9, 12, 15.
+  GUIDE How to do it: Read 5 × 3 as 5 groups of 3.Count in 3s: 3, 6, 9, 12, 15.Write 15.
+  GUIDE ELL Students say: Students say: “5 × 3 is / 5 *groups of 3*. | 3, 6, 9, 12, [15]. / 5 × 3 = [15].”
+  TODAY goal: We find: 5 × 3 = ?
+  TODAY steps: 5 groups of 3. | Count in 3s 5 times. | 5 × 3 = 15.
+  TODAY why: Why? Point to one group.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 7How many groups of 3?4
+  GUIDE Introduce: In this problem we count the groups of 3.
+  GUIDE Teaching point: Each circle is one group of 3, so the number of circles is the number of groups: 4 × 3.
+  GUIDE How to do it: Point to each group of 3.Count the groups: 1, 2, 3, 4.Write 4 × 3.
+  GUIDE ELL Students say: Students say: “Each circle is / *1 group* of 3. | There are [4] groups. / It is [4] × 3.”
+  TODAY goal: We find: how many groups of 3?
+  TODAY steps: Point to each group of 3. | Count the groups: 1, 2, 3, 4. | Write 4 × 3. So 4 groups of 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››The 3 times table1Here is an array: 4 groups of 3. Write 4 facts.4 columns of 34 × 3 = 12 3 × 4 = 1212 ÷ 3 = 4 12 ÷ 4 = 3Answer: 4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, 12 ÷ 4 = 3
+  GUIDE Introduce: In this problem we write 4 facts. The array is 4 groups of 3.
+  GUIDE Teaching point: One array, four facts: two × and two ÷.
+  GUIDE How to do it: Point down each column: a group of 3.Count in 3s: 3, 6, 9, 12. Write 4 × 3 = 12.Read the rows: 3 × 4 = 12.Divide: 12 ÷ 3 = 4 and 12 ÷ 4 = 3.
+  GUIDE ELL Students say: Students say: “*One array* gives 4 facts. / 4 × 3 = 3 × 4. | 4 × 3 = [12]. / 12 ÷ 3 = [4]. / 12 ÷ 4 = [3].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Point down each column: a group of 3. | Count in 3s: 3, 6, 9, 12. Write 4 × 3 = 12. | Read the rows: 3 × 4 = 12. | Divide: 12 ÷ 3 = 4 and 12 ÷ 4 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››The 3 times table2What is 12 × 3? Use 10 × 3 and 2 × 3.10 groups of 3, then 2 more10 × 3 = 30 2 × 3 = 6 12 × 3 = 36Answer: 10 × 3 = 30, 2 × 3 = 6, so 12 × 3 = 36
+  GUIDE Introduce: In this problem we use 10 × 3 and 2 × 3 to find 12 × 3.
+  GUIDE Teaching point: Build a new fact from known facts: 12 × 3 = 10 × 3 + 2 × 3.
+  GUIDE How to do it: Find 10 groups of 3: 10 × 3 = 30.Find 2 more groups of 3: 2 × 3 = 6.Add: 30 + 6 = 36.Write 12 × 3 = 36.
+  GUIDE ELL Students say: Students say: “12 groups of 3 is / *10 groups and 2 groups*. | 10 × 3 = [30]. / 2 × 3 = [6]. / So 12 × 3 = [36].”
+  TODAY goal: We find: what is 12 × 3?
+  TODAY steps: Find 10 groups of 3: 10 × 3 = 30. | Find 2 more groups of 3: 2 × 3 = 6. | Add: 30 + 6 = 36. | Write 12 × 3 = 36. So 10 × 3 = 30, 2 × 3 = 6, 12 × 3 = 36.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: seq | source: guide
+  CARD: We Do››The 3 times table1Count in 3s. Fill in the track.3612182733Answer: 9, 15, 21, 24, 30, 36
+  GUIDE Introduce: In this problem we count in 3s to fill the track.
+  GUIDE Teaching point: Count on in 3s: add 3 each time.
+  GUIDE How to do it: Put your finger on 3.Add 3 for each box.Write the missing multiples of 3.Check: the last box is 36.
+  GUIDE ELL Students say: Students say: “Count in 3s: / *add 3* each time. | The answers are [9], [15], [21], / [24], [30] and [36].”
+  TODAY goal: We count in 3s.
+  TODAY steps: Find the rule. 3 to 6 is + 3. | Start at 3. | 3 + 3 = 6. | What comes next? Each number is 3 more. 6 + 3 = ? | 6 + 3 = 9. Write 9. | Check: 9 + 3 = 12. It fits. | What comes next? Each number is 3 more. 12 + 3 = ? | 12 + 3 = 15. Write 15. | Check: 15 + 3 = 18. It fits. | What comes next? Each number is 3 more. 18 + 3 = ? | 18 + 3 = 21. Write 21. | What comes next? Each number is 3 more. 21 + 3 = ? | 21 + 3 = 24. Write 24. | Check: 24 + 3 = 27. It fits. | What comes next? Each number is 3 more. 27 + 3 = ? | 27 + 3 = 30. Write 30. | Check: 30 + 3 = 33. It fits. | What comes next? Each number is 3 more. 33 + 3 = ? | 33 + 3 = 36. Write 36.
+  TODAY why: Why? Point to one jump of the rule.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoThe 3 times table2How many counters? Write the × fact.7 × 3 = 21Answer: 7 groups of 3. 7 × 3 = 21
+  GUIDE Introduce: In this problem we count the counters in groups of 3.
+  GUIDE Teaching point: 7 equal groups with 3 in each is 7 × 3: count in 3s seven times to 21.
+  GUIDE How to do it: Count the groups: 7.Each group has 3.Count in 3s to 21.Say: “7 groups of 3 = 7 × 3 = 21.”
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 7 groups, 3 in each. | 7 × 3 = [21].” Partners say the stem together, then one alone.
+  TODAY goal: We find: how many counters?
+  TODAY steps: Count the groups: 7. | Each group has 3. | Count in 3s to 21. | Say: “7 groups of 3 = 7 × 3 = 21.”
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: pic | source: guide
+  CARD: We DoThe 3 times table3Shade the 3 times table.123456789101112131415161718192021222324252627282930Answer: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30
+  GUIDE Introduce: In this problem we shade the multiples of 3 on the 1 to 30 square.
+  GUIDE Teaching point: Every third number is a multiple of 3, because we add 3 each time: the shading makes a pattern.
+  GUIDE How to do it: Start at 3. Shade it.Add 3. Shade each multiple of 3.Stop at 30.Look for a pattern.
+  GUIDE ELL Students say: Students say: “Every third number / is a *multiple of 3*. | [3], [6], [9], [12], [15], / [18], [21], [24], [27], [30].”
+  TODAY goal: We shade the 3 times table.
+  TODAY steps: Start at 3. Shade it. | Add 3. Shade each multiple of 3. | Stop at 30. | Look for a pattern.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 6 | picture today: groups | source: guide
+  CARD: We DoThe 3 times table4Complete.9 × 3 = 2718 ÷ 3 = 63 × 10 = 30Answer: 9 · 6 · 10
+  GUIDE Introduce: In this problem we find the missing numbers with groups of 3.
+  GUIDE Teaching point: × and ÷ are inverse: 9 groups of 3 make 27, so 27 ÷ 3 = 9; use the × fact to find the missing number.
+  GUIDE How to do it: ___ × 3 = 27: count in 3s to 27.Count the groups: 9.18 ÷ 3: how many groups of 3 in 18? 6.3 × ___ = 30: 10 groups of 3.
+  GUIDE ELL Students say: Students say: “Divide *undoes* multiply. / I count in 3s. | [9] × 3 = 27. / 18 ÷ 3 = [6]. / 3 × [10] = 30.”
+  TODAY goal: We find: ? × 3 = 27 18 ÷ 3 = ? 3 × ? = 30
+  TODAY steps: ___ × 3 = 27: count in 3s to 27. | Count the groups: 9. | 18 ÷ 3: how many groups of 3 in 18? 6. | 3 × ___ = 30: 10 groups of 3. So 9 × 3 = 27, 18 ÷ 3 = 6, 3 × 10 = 30.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoThe 3 times table1★ Count the groups of 3. Write the × fact.5 × 3 = 15Answer: 5 groups of 3. 5 × 3 = 15
+  GUIDE Introduce: In this problem we write the × fact for 5 groups of 3.
+  GUIDE Teaching point: 5 equal groups with 3 in each is 5 × 3: count in 3s five times to 15.
+  GUIDE How to do it: Count the groups: 5.Count the counters in one group: 3.Count in 3s to the total: 15.Write 5 groups of 3 = 5 × 3 = 15.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 5 groups, 3 in each. | 5 × 3 = [15].”
+  TODAY goal: We find: ? × 3 = ?
+  TODAY steps: Count the groups: 5. | Count the counters in one group: 3. | Count in 3s to the total: 15. | Write 5 groups of 3 = 5 × 3 = 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: seq | source: guide
+  CARD: You DoThe 3 times table2★ Count in 3s. Fill in the missing numbers.03615Answer: 9, 12, 18, 21
+  GUIDE Introduce: In this problem we count in 3s from 0 to fill the track.
+  GUIDE Teaching point: Start at 0 and add 3 each time: 0, 3, 6, 9 ... each number is 3 more.
+  GUIDE How to do it: Read 0, 3, 6.Add 3 each time: 9, 12.Check: 12 and 3 more is 15.Add 3 each time: 18, 21.
+  GUIDE ELL Students say: Students say: “Count in 3s: / *add 3* each time. | 0, 3, 6, [9], [12], 15, / [18], [21].”
+  TODAY goal: We count in 3s.
+  TODAY steps: Find the rule. 0 to 3 is + 3. | Start at 0. | 0 + 3 = 3. | 3 + 3 = 6. | What comes next? Each number is 3 more. 6 + 3 = ? | 6 + 3 = 9. Write 9. | What comes next? Each number is 3 more. 9 + 3 = ? | 9 + 3 = 12. Write 12. | Check: 12 + 3 = 15. It fits. | What comes next? Each number is 3 more. 15 + 3 = ? | 15 + 3 = 18. Write 18. | What comes next? Each number is 3 more. 18 + 3 = ? | 18 + 3 = 21. Write 21.
+  TODAY why: Why? Point to one jump of the rule.
+
+## youdo-2 | Extra Practice 1 ★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 3 times table1★ Complete.2 × 3 = 66 × 3 = 1810 × 3 = 30Answer: 6 · 18 · 30
+  GUIDE Introduce: In this problem we find 2 × 3, 6 × 3 and 10 × 3.
+  GUIDE Teaching point: 2 × 3 is double 3; 6 × 3 is double 3 × 3; 10 × 3 is 10 groups of 3 = 30. Known facts build new ones.
+  GUIDE How to do it: Read 2 × 3 as 2 groups of 3.Count in 3s: 6.Do the same for 6 × 3 and 10 × 3.
+  GUIDE ELL Students say: Students say: “*Count in 3s* / for each fact. | 2 × 3 = [6]. / 6 × 3 = [18]. / 10 × 3 = [30].”
+  TODAY goal: We find: 2 × 3 = ? 6 × 3 = ? 10 × 3 = ?
+  TODAY steps: Read 2 × 3 as 2 groups of 3. | Count in 3s: 6. | Do the same for 6 × 3 and 10 × 3. So 2 × 3 = 6, 6 × 3 = 18, 10 × 3 = 30.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 3 ★★ | picture today: pic | source: guide
+  CARD: You DoThe 3 times table3★★ Write one × fact and one ÷ fact.5 × 3 = 1515 ÷ 3 = 5Answer: 5 × 3 = 15 (or 3 × 5 = 15), 15 ÷ 3 = 5 (or 15 ÷ 5 = 3)
+  GUIDE Introduce: In this problem we write a × fact and a ÷ fact. The array has 3 rows of 5.
+  GUIDE Teaching point: ★★ 5 columns of 3 make 15, so 5 × 3 = 15; shared into groups of 3 it makes 5 groups, so 15 ÷ 3 = 5.
+  GUIDE How to do it: Count the rows: 3. Count the columns: 5.Write 5 × 3 = 15.Divide: start with the total, 15.Write 15 ÷ 3 = 5.
+  GUIDE ELL Students say: Students say: “Both facts use / the *same 3 numbers*. | 5 × 3 = [15]. / 15 ÷ 3 = [5].”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the rows: 3. Count the columns: 5. | Write 5 × 3 = 15. | Divide: start with the total, 15. | Write 15 ÷ 3 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 2 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 3 times table2★★ Complete.15 ÷ 3 = 53 × 8 = 240 × 3 = 0Answer: 15 · 8 · 0
+  GUIDE Introduce: In this problem we find the missing numbers. One fact has a 0.
+  GUIDE Teaching point: ★★ × and ÷ are inverse: 5 groups of 3 make 15; 3 × 8 = 24; 0 groups of 3 is 0.
+  GUIDE How to do it: ___ ÷ 3 = 5: 5 groups of 3 is 15.3 × ___ = 24: count in 3s to 24.Count the groups: 8.___ × 3 = 0: 0 groups of 3 is 0.
+  GUIDE ELL Students say: Students say: “Divide *undoes* multiply. / 0 groups of 3 is 0. | [15] ÷ 3 = 5. / 3 × [8] = 24. / [0] × 3 = 0.”
+  TODAY goal: We find: ? ÷ 3 = 5 3 × ? = 24 ? × 3 = 0
+  TODAY steps: ___ ÷ 3 = 5: 5 groups of 3 is 15. | 3 × ___ = 24: count in 3s to 24. | Count the groups: 8. | ___ × 3 = 0: 0 groups of 3 is 0. So 15 ÷ 3 = 5, 3 × 8 = 24, 0 × 3 = 0.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 3 ★★ | picture today: pic | source: guide
+  CARD: Extra PracticeThe 3 times table3★★ Work out the missing value.3333336 × 3 = 18Answer: 18
+  GUIDE Introduce: In this problem we find the whole. The bar has 6 parts of 3.
+  GUIDE Teaching point: ★★ The bar has 6 equal parts of 3, so the whole is 6 × 3 = 18.
+  GUIDE How to do it: Count the parts: 6.Each part is 3.Count in 3s to the total: 18.
+  GUIDE ELL Students say: Students say: “6 equal *parts* of 3. / The whole is 6 × 3. | 6 × 3 = [18].”
+  TODAY goal: We find: 6 × 3 = ?
+  TODAY steps: Count the parts: 6. | Each part is 3. | Count in 3s to the total. So 6 × 3 = 18.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-6 | You Do 4 ★★★ | picture today: groups | source: guide
+  CARD: You DoThe 3 times table4★★★ Mo has 7 packets of 3 stickers. Eva has 3 packets of 9 stickers. Who has more?Mo: 7 × 3 = 21Eva: 3 × 9 = 27MoEvaAnswer: 21 · 27 · Eva
+  GUIDE Introduce: In this problem we compare. Who has more stickers: Mo or Eva?
+  GUIDE Teaching point: ★★★ Work out each product first, then compare: 7 × 3 = 21 and 3 × 9 = 27, 27 is more.
+  GUIDE How to do it: Find Mo's total: 7 × 3 = 21.Find Eva's total: 3 × 9 = 27.Compare: 27 is greater than 21.Circle Eva.Students say“I find each total. The greater number is more. 7 × 3 = 21. 3 × 9 = 27. So Eva has more.”
+  GUIDE ELL Students say: Students say: “I find each total. / The *greater* number is more. | 7 × 3 = [21]. / 3 × 9 = [27]. / So [Eva] has more.”
+  TODAY goal: We find: who has more? Then we circle it.
+  TODAY steps: Find Mo's total: 7 × 3 = 21. | Find Eva's total: 3 × 9 = 27. | Compare: 27 is greater than 21. | Circle Eva.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 4 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeThe 3 times table4★★★ Use 12 × 3 = 36 to work these out.13 × 3 = 3911 × 3 = 333 × 15 = 45Answer: 39 · 33 · 45
+  GUIDE Introduce: In this problem we use 12 × 3 = 36 to find new facts.
+  GUIDE Teaching point: ★★★ 13 × 3 is one more group of 3 than 12 × 3 (36 + 3); 11 × 3 is one fewer (36 − 3).
+  GUIDE How to do it: Start at 36.13 × 3 is 1 more group of 3: 39.11 × 3 is 1 fewer group of 3: 33.15 × 3 is 3 more groups of 3: 45.
+  GUIDE ELL Students say: Students say: “13 × 3 is *1 more* 3. / 11 × 3 is *1 fewer* 3. | 36 + 3 = [39]. / 36 − 3 = [33]. / 3 × 15 = [45].”
+  TODAY goal: We find: 13 × 3 = ? 11 × 3 = ? 3 × 15 = ?
+  TODAY steps: Start at 36. | 13 × 3 is 1 more group of 3: 39. | 11 × 3 is 1 fewer group of 3: 33. | 15 × 3 is 3 more groups of 3. So 13 × 3 = 39, 11 × 3 = 33, 3 × 15 = 45.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: pic | source: guide
+  CARD: 1An array has 6 groups of 3. Write one × fact and one ÷ fact.6 columns of 36 × 3 = 1818 ÷ 3 = 6
+  GUIDE Introduce: In this problem we write a × fact and a ÷ fact. The array has 6 groups of 3.
+  GUIDE Teaching point: 6 groups of 3 make 18, so 6 × 3 = 18; the same array shared into groups of 3 gives 18 ÷ 3 = 6.
+  GUIDE How to do it: Count in 3s down the columns: 18.Write 6 × 3 = 18.Divide: start with the total, 18.Write 18 ÷ 3 = 6.
+  GUIDE ELL Students say: Students say: “6 groups of 3. / Both facts use / the *same 3 numbers*. | 6 × 3 = [18]. / 18 ÷ 3 = [6].” Read the prompt aloud. Point to × and ÷.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count in 3s down the columns: 18. | Write 6 × 3 = 18. | Divide: start with the total, 18. | Write 18 ÷ 3 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-1 | Extra Practice 5 | picture today: groups | source: guide
+  CARD: Extra PracticeThe 3 times table5Use 12 × 3 = 36 to find 14 × 3.12 groups of 3, then 2 more14 × 3 = 36 + 6 = 42Answer: 36 + 6 = 42
+  GUIDE Introduce: In this problem we use 12 × 3 = 36 to find 14 × 3.
+  GUIDE Teaching point: 14 groups of 3 is 12 groups and 2 more groups, so 14 × 3 = 36 + 6 = 42.
+  GUIDE How to do it: Start at 36.14 × 3 is 2 more groups of 3.2 × 3 = 6.Add: 36 + 6 = 42.
+  GUIDE ELL Students say: Students say: “14 groups is 12 groups / and *2 more groups*. | 2 × 3 = [6]. / 36 + 6 = [42]. / So 14 × 3 = [42].”
+  TODAY goal: We find: 14 × 3 = 36 + ? = ?
+  TODAY steps: Start at 36. | 14 × 3 is 2 more groups of 3. | 2 × 3 = 6. | Add: 36 + 6 = 42. So 14 × 3 = 36 + 6 = 42.
+  TODAY why: Why? Point to one group.

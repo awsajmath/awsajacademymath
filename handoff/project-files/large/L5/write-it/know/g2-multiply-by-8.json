@@ -1,0 +1,197 @@
+{
+ "warm-0": {
+  "say": [
+   "5 groups of 4.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "warm-1": {
+  "say": [
+   "Add 1 ten each time.",
+   "30, 40, 50, 60, 70."
+  ],
+  "answer": "The numbers are 30, 40, 50, 60, 70."
+ },
+ "warm-2": {
+  "say": [
+   "Double is 2 groups.",
+   "6 + 6 = 12.",
+   "Double 6 is 12."
+  ],
+  "answer": "Double 6 is 12."
+ },
+ "warm-3": {
+  "say": [
+   "40 + 30 = 70.",
+   "7 + 5 = 12.",
+   "70 + 12 = 82."
+  ],
+  "answer": "47 + 35 = 82."
+ },
+ "pre-0": {
+  "say": [
+   "Double 4 is 4 + 4.",
+   "4 + 4 = 8.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8."
+ },
+ "pre-1": {
+  "say": [
+   "3 groups of 4.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "pre-2": {
+  "say": [
+   "5 groups of 2.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
+ },
+ "ido-0": {
+  "say": [
+   "4 groups of 8.",
+   "8, 16, 24, 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "There are 32 apples."
+ },
+ "ido-1": {
+  "say": [
+   "5 parts of 8.",
+   "8, 16, 24, 32, 40.",
+   "The whole is 40."
+  ],
+  "answer": "The whole is 40."
+ },
+ "ido-2": {
+  "say": [
+   "3 × 4 = 12.",
+   "8 is double 4.",
+   "Double 12 is 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 × 4 = 12 and 3 × 8 = 24."
+ },
+ "wedo-0": {
+  "say": [
+   "2 rows of 8.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "2 × 8 = 16."
+ },
+ "wedo-1": {
+  "say": [
+   "6 groups of 8.",
+   "Count in 8s.",
+   "6 × 8 = 48."
+  ],
+  "answer": "There are 48 counters."
+ },
+ "wedo-2": {
+  "say": [
+   "6 × 4 = 24.",
+   "Double 24 is 48.",
+   "6 × 8 = 48.",
+   "Jack is right."
+  ],
+  "answer": "Yes, Jack is right, because 6 × 8 = 48."
+ },
+ "wedo-3": {
+  "say": [
+   "First find Ron's packets.",
+   "10 − 4 = 6.",
+   "6 × 8 = 48."
+  ],
+  "answer": "Ron has 48 seeds."
+ },
+ "youdo-0": {
+  "say": [
+   "2 groups of 8.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "There are 16 counters."
+ },
+ "youdo-1": {
+  "say": [
+   "3 parts of 8.",
+   "8, 16, 24.",
+   "The whole is 24."
+  ],
+  "answer": "The whole is 24."
+ },
+ "youdo-2": {
+  "say": [
+   "5 groups of 8.",
+   "8, 16, 24, 32, 40.",
+   "5 × 8 = 40."
+  ],
+  "answer": "5 × 8 = 40."
+ },
+ "youdo-3": {
+  "say": [
+   "4 × 4 = 16.",
+   "Double 16 is 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "4 × 4 = 16 and 4 × 8 = 32."
+ },
+ "youdo-4": {
+  "say": [
+   "3 groups of 8.",
+   "8, 16, 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 spiders have 24 legs."
+ },
+ "youdo-5": {
+  "say": [
+   "Multiply in any order.",
+   "7 × 8 = 8 × 7.",
+   "Circle b."
+  ],
+  "answer": "8 × 7 is the same as 7 × 8, so the answer is b) 8 × 7."
+ },
+ "youdo-6": {
+  "say": [
+   "Check each fact.",
+   "True, true, false.",
+   "6 × 8 = 48, not 42."
+  ],
+  "answer": "2 × 8 = 16 is true, 8 × 3 = 3 × 8 is true, and 6 × 8 = 42 is false."
+ },
+ "youdo-7": {
+  "say": [
+   "First multiply.",
+   "3 × 8 = 24.",
+   "Then take away.",
+   "24 − 5 = 19."
+  ],
+  "answer": "19 pens are left."
+ },
+ "exit-0": {
+  "say": [
+   "7 groups of 8.",
+   "Count in 8s.",
+   "7 × 8 = 56."
+  ],
+  "answer": "There are 56 dates."
+ },
+ "exit-1": {
+  "say": [
+   "9 × 4 = 36.",
+   "× 8 is double × 4.",
+   "Double 36 is 72.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ }
+}

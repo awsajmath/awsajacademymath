@@ -1,0 +1,9 @@
+const {chromium}=require('playwright'),fs=require('fs');const [,,I,O]=process.argv;const u=f=>'data:image/png;base64,'+fs.readFileSync(I+'/'+f+'.png').toString('base64');
+const CSS=`body{margin:0;padding:36px;background:#fff;font:20px Arial;color:#1A1614}h1{font-size:34px;margin:0 0 22px}.r{display:flex;gap:36px;align-items:flex-start}.c{width:900px}h2{font-size:26px;margin:0 0 4px}p{margin:0 0 14px;font-size:20px;min-height:48px;line-height:1.25}.b h2{color:#9A3412}.a h2{color:#1E6B2E}img{width:100%;display:block;border:2px solid #ccc}.k{overflow:hidden;border:2px solid #ccc}.k img{border:0}`;
+const col=(c,h,t,f,crop)=>`<div class="c ${c}"><h2>${h}</h2><p>${t}</p>${crop?`<div class="k" style="height:${crop[1]}px"><img src="${u(f)}" style="margin-top:-${crop[0]}px"></div>`:`<img src="${u(f)}">`}</div>`;
+(async()=>{const b=await chromium.launch();const k=900/1366;
+const m=JSON.parse(fs.readFileSync(I+'/pos.json'));const cr=(y,h)=>[y*k,h*k];
+for(const [n,t,h] of [['1-before-after','Catch-up path, Multiplication and Division',col('b','Before','Every lesson of every grade in one long list, most marked "later".','before')+col('a','After (mockup)','The same chart as the Short and Full paths. One grade at a time, here Kindergarten.','after')],
+['2-move-to-next-grade','When the group passes the step check',col('b','1. End of Kindergarten','Tap Passed and the page goes to Grade 1. The yellow button goes there any time.','after',cr(m.k0,m.k1-m.k0))+col('a','2. Grade 1 opens by itself','Kindergarten gets a tick. "Back to Kindergarten" or any grade box takes you back.','moved',cr(m.g0,m.g1-m.g0))]]){
+const p=await b.newPage({viewport:{width:1912,height:800},deviceScaleFactor:1.5});await p.setContent(`<style>${CSS}</style><h1>${t}</h1><div class="r">${h}</div>`);await p.waitForTimeout(300);await p.screenshot({path:O+'/'+n+'.png',fullPage:true});}
+await b.close()})()

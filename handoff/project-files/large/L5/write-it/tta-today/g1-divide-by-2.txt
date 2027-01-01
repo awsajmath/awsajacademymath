@@ -1,0 +1,219 @@
+## warm-0 | Warm-up 1 | picture today: groups | source: guide
+  CARD: 1Multiply5 × 2 = 10
+  GUIDE Introduce: In this box we find 5 groups of 2.
+  GUIDE Teaching point: 5 groups of 2 is 10.
+  GUIDE How to do it: 5 × 2 means 5 groups of 2.Count in 2s: 2, 4, 6, 8, 10.Write 10.
+  GUIDE ELL Students say: Students say: “*Multiply* is / equal groups. | 2, 4, 6, 8, 10. / 5 × 2 = [10].”
+  TODAY goal: We find: 5 × 2 = ?
+  TODAY steps: 5 × 2 means 5 groups of 2. | Count in 2s: 2, 4, 6, 8, 10. | So 5 × 2 = 10.
+  TODAY why: Why? Point to one group.
+
+## warm-1 | Warm-up 2 | picture today: seq | source: guide
+  CARD: 2CountingCount in 2s: 2, 4, 6, 8, 10, 1224610
+  GUIDE Introduce: In this box we count in 2s.
+  GUIDE Teaching point: Counting in 2s: 2 more each time.
+  GUIDE How to do it: Say 2, 4, 6.Add 2 each time.The missing numbers are 8 and 12.
+  GUIDE ELL Students say: Students say: “Count in 2s / is *2 more* each time. | 2, 4, 6, [8], / 10, [12].”
+  TODAY goal: We count in 2s: 2, 4, 6, ? , 10, ?.
+  TODAY steps: Find the rule. 2 to 4 is + 2. | Start at 2. | 2 + 2 = 4. | 4 + 2 = 6. | What comes next? Each number is 2 more. 6 + 2 = ? | 6 + 2 = 8. Write 8. | Check: 8 + 2 = 10. It fits. | What comes next? Each number is 2 more. 10 + 2 = ? | 10 + 2 = 12. Write 12. So the numbers are 2, 4, 6, 8, 10, 12.
+  TODAY why: Why? Point to one jump of the rule.
+
+## warm-2 | Warm-up 3 | picture today: words | source: engine
+  CARD: 3Add8 + 7 = 15
+  GUIDE Introduce: In this box we add 8 and 7.
+  GUIDE Teaching point: Make 10 first: 7 is 2 and 5.
+  GUIDE How to do it: Show 8 on a ten frame.Move 2 from the 7 to fill it.10 and 5 is 15.
+  GUIDE ELL Students say: Students say: “8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].”
+  TODAY goal: We find: 8 + 7 = ?
+  TODAY steps: Count the red counters. | Count on the yellow counters. | Fill the first ten frame. Make 10. | The last number tells how many in all.
+  TODAY why: 
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Add43 + 20 = 63
+  GUIDE Introduce: In this box we add 2 tens to 43.
+  GUIDE Teaching point: Adding tens changes only the tens digit.
+  GUIDE How to do it: 43 is 4 tens and 3 ones.Add 2 tens: 6 tens.The ones stay 3: 63.
+  GUIDE ELL Students say: Students say: “Add *tens*: / the ones stay 3. | 4 tens + 2 tens / = [6] tens. / 43 + 20 = [63].”
+  TODAY goal: We find: 43 + 20 = ?
+  TODAY steps: 43 is 4 tens and 3 ones. | Add 2 tens: 6 tens. | The ones stay 3. So 43 + 20 = 63.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: seq | source: guide
+  CARD: 5Count in 2s: 0, 2, 4, 6, 80248
+  GUIDE Introduce: In this problem we count in 2s.
+  GUIDE Teaching point: Counting in 2s counts groups of 2: we use it to divide.
+  GUIDE How to do it: Say 0, 2, 4.The next is 6.Then 8.
+  GUIDE ELL Students say: Students say: “Count in 2s / is *2 more* each time. | 0, 2, 4, [6].” Clap on each number.
+  TODAY goal: We count in 2s: 0, 2, 4, ? , 8.
+  TODAY steps: Find the rule. 0 to 2 is + 2. | Start at 0. | 0 + 2 = 2. | 2 + 2 = 4. | What comes next? Each number is 2 more. 4 + 2 = ? | 4 + 2 = 6. Write 6. | Check: 6 + 2 = 8. It fits. So the numbers are 0, 2, 4, 6, 8.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: groups | source: guide
+  CARD: 66 × 2 = 12
+  GUIDE Introduce: In this problem we use a 2 times fact.
+  GUIDE Teaching point: 6 groups of 2 is 12. We will use this fact to divide.
+  GUIDE How to do it: 6 groups of 2.Count in 2s 6 times.12.
+  GUIDE ELL Students say: Students say: “*Multiply* is / equal groups. | 6 groups of 2. / 6 × 2 = [12].”
+  TODAY goal: We find: 6 × 2 = ?
+  TODAY steps: 6 groups of 2. | Count in 2s 6 times. | So 6 × 2 = 12.
+  TODAY why: Why? Point to one group.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 78 counters in rings. Are these groups of 2?
+  GUIDE Introduce: In this problem we check groups of 2.
+  GUIDE Teaching point: Each ring has 2 counters, so these are groups of 2.
+  GUIDE How to do it: Look at one ring.Count: 2.Check every ring.
+  GUIDE ELL Students say: Students say: “*Equal groups* / have the same number. | Each ring has 2. / Groups of 2: [Yes].”
+  TODAY goal: We decide: are these groups of 2?
+  TODAY steps: Look at one ring. | Count: 2. | Check every ring. So: are these groups of 2? Yes.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Divide by 218 apples. 2 apples go in each bag. How many bags?There are 4 groups of 2.8 ÷ 2 = 4Answer: 4 groups of 2. 8 ÷ 2 = 4 bags.
+  GUIDE Introduce: In this problem we put 8 apples in bags of 2.
+  GUIDE Teaching point: Grouping: 8 ÷ 2 asks how many groups of 2 make 8. Each ring is a bag.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 8 and 2.Draw an Equal groups bar.Write 8 ÷ 2 = ?Solve: 8 ÷ 2 = 4.Check: 4 × 2 = 8.Why? Point to one group.82? groups
+  GUIDE ELL Students say: Students say: “*Divide* by 2 asks: / how many groups of 2? | [4] groups of 2. / 8 ÷ 2 = [4] bags.”
+  TODAY goal: We find: how many bags?
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 8 and 2. | Draw an Equal groups bar. | Write 8 ÷ 2 = ? | Solve: 8 ÷ 2 = 4. | Check: 4 × 2 = 8. | Why? Point to one group.
+  TODAY why: 
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Divide by 226 children. They make 2 equal teams. How many in each team?There are 3 in each team.6 ÷ 2 = 3Answer: 3 in each team. 6 ÷ 2 = 3.
+  GUIDE Introduce: In this problem we share 6 children into 2 teams.
+  GUIDE Teaching point: Sharing: give 1 to each team in turn until none are left. Each team gets 3.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 6 and 2.Draw an Equal groups bar.Write 6 ÷ 2 = ?Solve: 6 ÷ 2 = 3.Check: 3 × 2 = 6.Why? Point to one group.6??
+  GUIDE ELL Students say: Students say: “*Divide* is / sharing equally. | 6 shared by 2 / is [3] each. / 6 ÷ 2 = [3].”
+  TODAY goal: We find: how many in each team?
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 6 and 2. | Draw an Equal groups bar. | Write 6 ÷ 2 = ? | Solve: 6 ÷ 2 = 3. | Check: 3 × 2 = 6. | Why? Point to one group.
+  TODAY why: 
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Divide by 21Count the jumps of 2. How many jumps to 12?024681012+2+2+2+2+2+212 ÷ 2 = 6Answer: 6 jumps. 12 ÷ 2 = 6.
+  GUIDE Introduce: In this problem we count jumps of 2.
+  GUIDE Teaching point: Each jump is a group of 2. 6 jumps reach 12, so 12 ÷ 2 = 6.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 12 and 2.Draw an Equal groups bar.Write 12 ÷ 2 = ?Solve: 12 ÷ 2 = 6.Check: 6 × 2 = 12.Why? Point to one group.12??
+  GUIDE ELL Students say: Students say: “Each jump is / *1 group of 2*. | [6] jumps of 2 / make 12. / 12 ÷ 2 = [6].”
+  TODAY goal: We find: how many jumps to 12?
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 12 and 2. | Draw an Equal groups bar. | Write 12 ÷ 2 = ? | Solve: 12 ÷ 2 = 6. | Check: 6 × 2 = 12. | Why? Point to one group. So 12 ÷ 2 = 6.
+  TODAY why: 
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoDivide by 22Circle groups of 2. How many groups?14 ÷ 2 = 7Answer: 7 groups of 2. 14 ÷ 2 = 7.
+  GUIDE Introduce: In this problem we circle groups of 2.
+  GUIDE Teaching point: 14 in groups of 2 makes 7 groups.
+  GUIDE How to do it: Circle 2 counters.Circle 2 more.Count the circles: 7.
+  GUIDE ELL Students say: Students say: “*Divide* by 2 asks: / how many groups of 2? | [7] groups of 2. / 14 ÷ 2 = [7].”
+  TODAY goal: We find: how many groups?
+  TODAY steps: Circle 2 counters. | Circle 2 more. | Count the circles. So 14 ÷ 2 = 7.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 7 | picture today: pic | source: guide
+  CARD: We DoDivide by 23Use the array. Complete.2 × 5 = 1010 ÷ 2 = 5Answer: 2 × 5 = 10. 10 ÷ 2 = 5.
+  GUIDE Introduce: In this problem we use an array.
+  GUIDE Teaching point: 2 rows of 5 is 10, so 10 split into 2 rows is 5 in each row: ÷ 2 undoes × 2.
+  GUIDE How to do it: Count the rows: 2.Count 1 row: 5.2 × 5 = 10.10 ÷ 2 = 5.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. | 2 × 5 = [10], / so 10 ÷ 2 = [5].”
+  TODAY goal: We find: 2 × 5 = ? 10 ÷ 2 = ?
+  TODAY steps: Count the rows: 2. | Count 1 row: 5. | 2 × 5 = 10. | 10 ÷ 2 = 5. So 2 × 5 = 10, 10 ÷ 2 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoDivide by 21★ 12 cherries. 2 in each group. How many groups?There are 6 groups.12 ÷ 2 = 6Answer: 6 groups. 12 ÷ 2 = 6.
+  GUIDE Introduce: In this problem we count groups of 2.
+  GUIDE Teaching point: ★ 6 rings of 2 make 12.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 12 and 2.Draw an Equal groups bar.Write 12 ÷ 2 = ?Solve: 12 ÷ 2 = 6.Check: 6 × 2 = 12.Why? Point to one group.122? groups
+  GUIDE ELL Students say: Students say: “*Divide* by 2 asks: / how many groups of 2? | [6] groups of 2. / 12 ÷ 2 = [6].”
+  TODAY goal: We find: how many groups?
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 12 and 2. | Draw an Equal groups bar. | Write 12 ÷ 2 = ? | Solve: 12 ÷ 2 = 6. | Check: 6 × 2 = 12. | Why? Point to one group.
+  TODAY why: 
+
+## youdo-1 | Extra Practice 1 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeDivide by 21★ Share 10 counters onto 2 plates. Draw them.10 ÷ 2 = 5Answer: 5 on each plate. 10 ÷ 2 = 5.
+  GUIDE Introduce: In this problem we share onto 2 plates.
+  GUIDE Teaching point: ★ Give 1 to each plate in turn: 5 each.
+  GUIDE How to do it: Draw 1 dot on each plate.Repeat until you draw 10.Count 1 plate.
+  GUIDE ELL Students say: Students say: “*Divide* is / sharing equally. | 10 shared by 2 / is [5] each. / 10 ÷ 2 = [5].”
+  TODAY goal: We find: 10 ÷ 2 = ?
+  TODAY steps: Draw 1 dot on each plate. | Repeat until you draw 10. | Count 1 plate. So 10 ÷ 2 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: groups | source: paper
+  CARD: Extra PracticeDivide by 22★ 6 ÷ 2 =Answer: 3
+  GUIDE Introduce: In this problem we divide 6 by 2.
+  GUIDE Teaching point: ★ 3 × 2 = 6, so 6 ÷ 2 = 3.
+  GUIDE How to do it: Count in 2s to 6.Count the 2s: 3.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. | [3] × 2 = 6, / so 6 ÷ 2 = [3].”
+  TODAY goal: We find: 6 ÷ 2 = ?
+  TODAY steps: How many 2s make 6? | Count in 2s to 6. | 6 ÷ 2 = 3.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 2 ★★ | picture today: pic | source: guide
+  CARD: You DoDivide by 22★★ Use the array. Complete.8 × 2 = 1616 ÷ 2 = 8Answer: 8 × 2 = 16. 16 ÷ 2 = 8.
+  GUIDE Introduce: In this problem we use an array.
+  GUIDE Teaching point: ★★ 8 columns of 2 make 16, so 16 ÷ 2 = 8.
+  GUIDE How to do it: Count 1 row: 8.8 × 2 = 16.16 ÷ 2 = 8.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. | 8 × 2 = [16], / so 16 ÷ 2 = [8].”
+  TODAY goal: We find: ? × 2 = 16 16 ÷ 2 = ?
+  TODAY steps: Count 1 row: 8. | 8 × 2 = 16. | 16 ÷ 2 = 8. So 8 × 2 = 16, 16 ÷ 2 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 23★★ Draw jumps of 2 from 0 to 18. Count the jumps.02468101214161818 ÷ 2 = 9Answer: 9 jumps. 18 ÷ 2 = 9.
+  GUIDE Introduce: In this problem we draw jumps of 2.
+  GUIDE Teaching point: ★★ 9 jumps of 2 reach 18.
+  GUIDE How to do it: Start at 0.Jump on 2 each time: 2, 4, 6, 8.Keep jumping on 2 until you reach 18.Count the jumps. There are 9.So 18 ÷ 2 = 9.
+  GUIDE ELL Students say: Students say: “Each jump is / *1 group of 2*. | [9] jumps of 2 / make 18. / 18 ÷ 2 = [9].”
+  TODAY goal: We find: 18 ÷ 2 = ?
+  TODAY steps: Start at 0. | Jump on 2 each time: 2, 4, 6, 8. | Keep jumping on 2 until you reach 18. | Count the jumps. There are 9. | So 18 ÷ 2 = 9.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeDivide by 24★★ Circle True or False.10 ÷ 2 = 5 True False14 ÷ 2 = 6 True False20 ÷ 2 = 10 True FalseAnswer: True. False (14 ÷ 2 = 7). True.
+  GUIDE Introduce: In this problem we check 3 equations.
+  GUIDE Teaching point: ★★ 10 ÷ 2 = 5 true; 14 ÷ 2 = 7, so 6 is false; 20 ÷ 2 = 10 true.
+  GUIDE How to do it: Read one equation.Check it with a 2 times fact.Circle True or False.
+  GUIDE ELL Students say: Students say: “I check with / a *2 times fact*. | 10 ÷ 2 = 5: [True]. / 14 ÷ 2 = [7]: [False]. / 20 ÷ 2 = 10: [True].” Teach True = right, False = not right.
+  TODAY goal: We decide: is it true? 10 ÷ 2 = 5 14 ÷ 2 = 6 20 ÷ 2 = 10.
+  TODAY steps: Read one equation. | Check it with a 2 times fact. | Circle True or False.
+  TODAY why: Why? Point to one group.
+
+## youdo-6 | You Do 3 ★★★ | picture today: groups | source: guide
+  CARD: You DoDivide by 23★★★ Tiny says: “I know 9 × 2 = 18. So 18 ÷ 2 = 9.” Is Tiny right? Explain why.Yes NoAnswer: Yes. 9 groups of 2 make 18, so 18 in groups of 2 is 9 groups.
+  GUIDE Introduce: In this problem we explain why.
+  GUIDE Teaching point: ★★★ 9 groups of 2 make 18, so 18 in groups of 2 makes 9 groups: × 2 and ÷ 2 undo each other.
+  GUIDE How to do it: Read what Tiny says.Check: 9 × 2 = 18.Circle Yes.Write: “9 groups of 2 make 18.”
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. | 9 × 2 = 18, / so 18 ÷ 2 = [9]. / I circle [Yes].”
+  TODAY goal: We decide: is Tiny right? Then we circle it.
+  TODAY steps: Read what Tiny says. | Check: 9 × 2 = 18. | Circle Yes. | Write: “9 groups of 2 make 18.” Circle Yes.
+  TODAY why: Why? Point to one group.
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeDivide by 25★★★ Jo has 10 grapes. Mo has 6 grapes. They put all the grapes in pairs. How many pairs?Answer: 10 + 6 = 16. 16 ÷ 2 = 8 pairs.
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: ★★★ First add the grapes: 16. Then make pairs: 16 ÷ 2 = 8.
+  GUIDE How to do it: Step 1: 10 + 6 = 16.Step 2: 16 ÷ 2 = 8.Write 8 pairs.
+  GUIDE ELL Students say: Students say: “*2 steps*: / add, then divide. | 10 + 6 = [16]. / 16 ÷ 2 = [8] pairs.”
+  TODAY goal: We find: how many pairs?
+  TODAY steps: Step 1: 10 + 6 = 16. | Step 2: 16 ÷ 2 = 8. | Write 8 pairs.
+  TODAY why: 
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Find 16 ÷ 2. Show jumps of 2 or a 2 times fact.16 ÷ 2 = 8
+  GUIDE Introduce: In this problem we divide 16 by 2.
+  GUIDE Teaching point: 8: 8 × 2 = 16.
+  GUIDE How to do it: Jumps of 2 or the 2 times fact.
+  GUIDE ELL Students say: Students say: “I use / a *2 times fact*. | [8] × 2 = 16, / so 16 ÷ 2 = [8].” Read the question aloud.
+  TODAY goal: We find: 16 ÷ 2 = ?
+  TODAY steps: Jumps of 2 or the 2 times fact. So 16 ÷ 2 = 8.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Extra Practice 6 | picture today: pic | source: guide
+  CARD: Extra PracticeDivide by 2610 counters. 2 equal groups. How many in each group? Circle grouping or sharing.There are 5 in each group.grouping sharingAnswer: 5 in each group. Sharing.
+  GUIDE Introduce: In this problem we share 10 into 2 groups.
+  GUIDE Teaching point: 5 in each group. It is sharing.
+  GUIDE How to do it: Read it two times. Class echo: teacher reads, class says it back.Circle 10 and 2.Draw an Equal groups bar.Write 10 ÷ 2 = ?Solve: 10 ÷ 2 = 5.Check: 5 × 2 = 10.Why? Point to one group.10??
+  GUIDE ELL Students say: Students say: “*Divide* is / sharing equally. | [5] in each group. / 10 ÷ 2 = [5]. / It is [sharing].” Read the question aloud.
+  TODAY goal: We find: how many in each group? Then we circle it.
+  TODAY steps: Read it two times. Class echo: teacher reads, class says it back. | Circle 10 and 2. | Draw an Equal groups bar. | Write 10 ÷ 2 = ? | Solve: 10 ÷ 2 = 5. | Check: 5 × 2 = 10. | Why? Point to one group. So 5 in each group. Circle sharing.
+  TODAY why: 

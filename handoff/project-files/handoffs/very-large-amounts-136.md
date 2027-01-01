@@ -1,0 +1,140 @@
+# Materials lines with very large amounts (over 150)
+
+These come from steps that ask for very large builds. The lesson steps may need changing.
+
+- g1-count-on-to-120 · You Do (slide 20): 337 straws (33 bundles of 10 and 7), 1 set of number cards
+- g2-add-and-subtract-1s · We Do (slide 11): 1 set of number cards (470 to 480)
+- g2-compare-numbers-to-1000 · We Do (slide 11): 1 number line (0 to 1,000), 1 set of number cards
+- g2-compare-numbers-to-1000 · We Do (slide 13): 1 number line (150 to 170)
+- g2-compare-numbers-to-1000 · Exit 2: 1 number line (0 to 1,000)
+- g2-compare-numbers-to-1000 · You Do (slide 20): 1 number line (0 to 1,000), 1 set of number cards
+- g2-count-in-50s · We Do (slide 13): 1 floor number line (200 to 700) for the class
+- g2-count-in-50s · You Do (slide 25): 1 floor number line (200 to 700) for the class
+- g2-count-in-50s · You Do (slide 29): 1 floor number line (500 to 1,000) for the class
+- g2-minutes-and-seconds · We Do (slide 11): 164 linking cubes
+- g2-minutes-and-seconds · We Do (slide 12): 327 linking cubes
+- g2-minutes-and-seconds · You Do (slide 15): 282 linking cubes
+- g2-minutes-and-seconds · 2 · ★★: 282 linking cubes
+- g2-minutes-and-seconds · Exit 2: 327 linking cubes
+- g2-minutes-and-seconds · You Do (slide 23): 183 linking cubes
+- g2-units-of-time · You Do (slide 16): 162 counters
+- g2-units-of-time · 3 · ★★★: 162 counters
+- g2-use-scales · I Do (slide 9): 1 paper strip (0 to 200)
+- g3-add-and-subtract-1s-10s-100s-and-1000s · You Do (slide 20): 15 notes (QR 1,000, QR 100, QR 10, QR 1)
+- g3-checking-strategies · Warm-up 2: 1 counter, 1 number line (400 to 500)
+- g3-checking-strategies · I Do (slide 9): 6 notes (QR 1,000 and QR 100)
+- g3-describe-translation-on-a-grid · Warm-up 4: 1 floor number line (360 to 370) for the class
+- g3-divide-a-3-digit-number-by-a-1-digit-number · You Do (slide 16): 365 counters, 5 cups
+- g3-divide-a-3-digit-number-by-a-1-digit-number · 5 · ★★★: 365 counters, 5 cups
+- g3-equivalent-lengths-kilometres-and-metres · Check 6: 4 number cards (1,000)
+- g3-equivalent-lengths-kilometres-and-metres · You Do (slide 15): 8 number cards (1,000)
+- g3-equivalent-lengths-kilometres-and-metres · 2 · ★: 8 number cards (1,000)
+- g3-hours-minutes-and-seconds · I Do (slide 7): 180 counters, 3 bags
+- g3-hours-minutes-and-seconds · We Do (slide 10): 240 counters, 4 bags
+- g3-hours-minutes-and-seconds · Exit 1: 240 counters, 4 bags
+- g3-hours-minutes-and-seconds · You Do (slide 23): 490 counters, 4 bags
+- g3-measure-in-kilometres-and-metres · I Do (slide 8): 2 place value cards (4,000 and 800)
+- g3-measure-in-kilometres-and-metres · We Do (slide 10): 2 place value cards (7,000 and 350)
+- g3-measure-in-kilometres-and-metres · You Do (slide 13): 2 place value cards (2,000 and 400)
+- g3-measure-in-kilometres-and-metres · 2 · ★: 2 place value cards (2,000 and 400)
+- g3-multiply-and-divide-by-6 · Warm-up 2: 3 place value cards (300, 40, 5)
+- g3-multiply-by-1-and-0 · Warm-up 4: 1 counter, 1 number line (200 to 300)
+- g3-multiply-three-numbers · You Do (slide 15): 180 linking cubes
+- g3-multiply-three-numbers · 2 · ★★: 180 linking cubes
+- g3-number-line-to-1000 · You Do (slide 21): 4 paper strips (250 each)
+- g3-understand-angles-as-turns · Warm-up 4: 1 floor number line (400 to 500) for the class
+- g3-write-money-using-decimals · Warm-up 4: 1 floor number line (340 to 350) for the class
+- g3-years-months-weeks-and-days · You Do (slide 18): 1 number line (2020 to 2032)
+- g3-years-months-weeks-and-days · 5 · ★★★: 1 number line (2020 to 2032)
+- g4-common-multiples · I Do (slide 7): 200 linking cubes
+- g4-common-multiples · Exit 2: 160 linking cubes
+- g4-compare-fractions-less-than-1 · You Do (slide 17): 176 linking cubes, 2 bags
+- g4-compare-fractions-less-than-1 · 4 · ★★★: 176 linking cubes, 2 bags
+- g4-convert-units-of-time · We Do (slide 12): 180 counters
+- g4-convert-units-of-time · You Do (slide 17): 240 counters
+- g4-convert-units-of-time · 4 · ★★: 240 counters
+- g4-convert-units-of-time · You Do (slide 23): 604 counters, 5 paper strips
+- g4-cube-numbers · Exit 1: 343 linking cubes
+- g4-divide-a-4-digit-number-by-a-1-digit-number · You Do (slide 18): 196 place value counters, 1 place value chart
+- g4-divide-a-4-digit-number-by-a-1-digit-number · 5 · ★★★: 196 place value counters, 1 place value chart
+- g4-divide-with-remainders · We Do (slide 13): 254 counters
+- g4-efficient-division · I Do (slide 9): 252 counters
+- g4-efficient-division · We Do (slide 11): 168 counters
+- g4-efficient-division · We Do (slide 13): 468 counters
+- g4-efficient-division · You Do (slide 17): 216 counters
+- g4-efficient-division · 4 · ★★: 216 counters
+- g4-efficient-division · Exit 1: 396 counters
+- g4-efficient-division · You Do (slide 21): 342 counters
+- g4-find-missing-numbers · We Do (slide 11): 170 linking cubes
+- g4-fraction-of-an-amount · Exit 2: 180 counters
+- g4-measurement-word-problems-distance-time-mass-money-and-capacity · We Do (slide 13): 180 linking cubes
+- g4-mental-strategies · You Do (slide 17): play notes (QR 5,300 and QR 3,000)
+- g4-mental-strategies · 4 · ★★★: play notes (QR 5,300 and QR 3,000)
+- g4-multi-step-addition-and-subtraction-problems · We Do (slide 11): play notes (QR 1,000)
+- g4-multi-step-addition-and-subtraction-problems · You Do (slide 15): play notes (QR 3,600)
+- g4-multi-step-addition-and-subtraction-problems · 2 · ★★: play notes (QR 3,600)
+- g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model · Warm-up 3: 1 floor number line (4,300 to 4,400) for the class
+- g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model · You Do (slide 23): play notes (QR 576 in total)
+- g4-multiply-a-3-digit-number-by-a-2-digit-number · You Do (slide 14): play notes (QR 3,000 in total)
+- g4-multiply-a-3-digit-number-by-a-2-digit-number · 3 · ★★★: play notes (QR 3,000 in total)
+- g4-multiply-a-4-digit-number-by-a-2-digit-number · Warm-up 3: 1 floor number line (47,000 to 48,000) for the class
+- g4-multiply-a-4-digit-number-by-a-2-digit-number · We Do (slide 13): 208 place value counters
+- g4-multiply-a-4-digit-number-by-a-2-digit-number · You Do (slide 19): play notes (QR 30,000 in total)
+- g4-multiply-a-4-digit-number-by-a-2-digit-number · 6 · ★★: play notes (QR 30,000 in total)
+- g4-multiply-by-10-100-and-1000 · Warm-up 3: 1 floor number line (4,000 to 5,000) for the class
+- g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number · You Do (slide 18): play notes (QR 5,000)
+- g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number · 5 · ★★★: play notes (QR 5,000)
+- g4-order-and-compare-decimals-same-number-of-decimal-places · We Do (slide 12): 1 floor number line (3.620 to 3.640) for the class
+- g4-solve-problems-with-multiplication · You Do (slide 24): 416 linking cubes
+- g4-thousandths-on-a-place-value-chart · You Do (slide 23): 408 place value counters
+- g5-add-and-subtract-integers · You Do (slide 20): play QR notes (enough for QR 22,325)
+- g5-convert-customary-units-of-length-inches-feet-yards-miles · You Do (slide 19): 1760 linking cubes
+- g5-division-using-factors · We Do (slide 12): 256 counters, 32 linking cubes
+- g5-end-of-year-investigation-projects · I Do (slide 8): play notes (QR 200)
+- g5-end-of-year-investigation-projects · You Do (slide 18): play notes (QR 350)
+- g5-fraction-of-an-amount-find-the-whole · I Do (slide 8): 180 counters
+- g5-fraction-of-an-amount-find-the-whole · I Do (slide 9): 250 counters
+- g5-fraction-of-an-amount-find-the-whole · We Do (slide 11): 500 counters
+- g5-imperial-measures · I Do (slide 9): 240 counters, 16 linking cubes, 1 bag
+- g5-imperial-measures · Exit 2: 160 counters, 16 linking cubes, 1 bag
+- g5-introduction-to-long-division · 3 · ★: 184 linking cubes
+- g5-introduction-to-long-division · 7 · ★★★: 1,488 counters (589 stars, 899 hearts)
+- g5-long-division-with-remainders · We Do (slide 11): 238 place value counters
+- g5-long-division-with-remainders · 4 · ★★: 496 place value counters
+- g5-long-division-with-remainders · 6 · ★★: 235 place value counters
+- g5-long-division-with-remainders · 8 · ★★★: 1,571 counters
+- g5-long-division-with-remainders · Exit 1: 197 place value counters
+- g5-long-division-with-remainders · Exit 2: 190 place value counters
+- g5-measure-and-classify-angles · Warm-up 3: 3 bags of 1,000 cubes
+- g5-mental-calculations-and-estimation · I Do (slide 9): 180 counters
+- g5-mental-calculations-and-estimation · We Do (slide 13): 210 counters
+- g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number · You Do (slide 14): 164 place value counters
+- g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number · You Do (slide 16): 625 square tiles
+- g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number · 3 · ★: 164 place value counters
+- g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number · 5 · ★★★: 625 square tiles
+- g5-percentages-missing-values · I Do (slide 7): 500 linking cubes
+- g5-percentages-missing-values · I Do (slide 8): 1000 linking cubes
+- g5-percentages-missing-values · I Do (slide 9): 210 counters
+- g5-percentages-missing-values · We Do (slide 10): 3420 linking cubes
+- g5-percentages-missing-values · We Do (slide 11): 2000 linking cubes
+- g5-percentages-missing-values · 1 · ★: 240 linking cubes
+- g5-percentages-missing-values · 2 · ★★: 400 linking cubes
+- g5-percentages-missing-values · 3 · ★★★: 188 counters
+- g5-percentages-missing-values · Exit 1: 180 linking cubes
+- g5-percentages-missing-values · You Do (slide 17): 684 linking cubes
+- g5-percentages-missing-values · You Do (slide 20): 300 counters
+- g5-pie-charts-with-percentages · I Do (slide 8): 200 counters
+- g5-pie-charts-with-percentages · We Do (slide 13): 300 counters
+- g5-pie-charts-with-percentages · Exit 1: 200 counters
+- g5-pie-charts-with-percentages · You Do (slide 20): 200 counters
+- g5-problem-solving-across-strands · You Do (slide 18): 240 counters
+- g5-short-division · 5 · ★★: 759 counters
+- g5-solve-problems-with-two-unknowns · You Do (slide 20): 184 linking cubes
+- g5-square-and-cube-numbers · 8 · ★★★: 196 square tiles
+- g5-square-and-cube-numbers · Exit 1: 64 square tiles, 216 linking cubes
+- g5-volume-of-a-cuboid · I Do (slide 8): 192 linking cubes
+- g5-volume-of-a-cuboid · Exit 2: 504 linking cubes
+- g5-volume-of-a-cuboid · You Do (slide 19): 240 linking cubes
+- pk-continue-patterns-beyond-10-14-20 · I Do (slide 7): 165 linking cubes
+- pk-continue-patterns-beyond-10-14-20 · I Do (slide 8): 165 linking cubes
+- pk-continue-patterns-beyond-10-14-20 · We Do (slide 9): 165 linking cubes

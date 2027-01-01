@@ -1,0 +1,202 @@
+{
+ "warm-0": {
+  "say": [
+   "6 groups of 5.",
+   "Count in 5s.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "warm-1": {
+  "say": [
+   "Share means the same in each group.",
+   "5 and 5 make 10.",
+   "5 in each group."
+  ],
+  "answer": "There are 5 in each group."
+ },
+ "warm-2": {
+  "say": [
+   "Half means 2 equal parts.",
+   "8 + 8 = 16.",
+   "Half of 16 is 8."
+  ],
+  "answer": "Half of 16 is 8."
+ },
+ "warm-3": {
+  "say": [
+   "72 − 20 = 52.",
+   "52 − 2 = 50.",
+   "50 − 6 = 44.",
+   "72 − 28 = 44."
+  ],
+  "answer": "72 − 28 = 44."
+ },
+ "pre-0": {
+  "say": [
+   "5 groups of 4.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "pre-1": {
+  "say": [
+   "Count in 4s.",
+   "Add 4 each time.",
+   "4, 8, 12, 16."
+  ],
+  "answer": "The numbers are 4, 8, 12, 16."
+ },
+ "pre-2": {
+  "say": [
+   "Half means 2 equal parts.",
+   "6 + 6 = 12.",
+   "Half of 12 is 6."
+  ],
+  "answer": "12 ÷ 2 = 6, so half of 12 is 6."
+ },
+ "ido-0": {
+  "say": [
+   "Share 1 to each plate.",
+   "3 on each plate.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "Each plate has 3 cakes."
+ },
+ "ido-1": {
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "4 groups of 4.",
+   "16 ÷ 4 = 4."
+  ],
+  "answer": "There are 4 groups of 4."
+ },
+ "ido-2": {
+  "say": [
+   "Divide undoes multiply.",
+   "8 × 4 = 32.",
+   "32 ÷ 4 = 8."
+  ],
+  "answer": "32 ÷ 4 = 8."
+ },
+ "wedo-0": {
+  "say": [
+   "Share 1 to each bag.",
+   "6 in each bag.",
+   "24 ÷ 4 = 6."
+  ],
+  "answer": "There are 6 apples in each bag."
+ },
+ "wedo-1": {
+  "say": [
+   "Each jump is 4.",
+   "Count the jumps.",
+   "5 jumps.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "There are 5 boxes."
+ },
+ "wedo-2": {
+  "say": [
+   "Halve, then halve again.",
+   "Half of 16 is 8.",
+   "Half of 8 is 4.",
+   "16 ÷ 4 = 4."
+  ],
+  "answer": "16 ÷ 2 = 8, 8 ÷ 2 = 4, and 16 ÷ 4 = 4."
+ },
+ "wedo-3": {
+  "say": [
+   "Make groups of 4 from 10.",
+   "2 groups, 2 left over.",
+   "Mo is not right."
+  ],
+  "answer": "No, Mo is not right, because 10 makes 2 groups of 4 and 2 left over."
+ },
+ "youdo-0": {
+  "say": [
+   "Each ring is a group of 4.",
+   "5 groups of 4.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "There are 5 groups of 4."
+ },
+ "youdo-1": {
+  "say": [
+   "Share 1 to each plate.",
+   "2 on each plate.",
+   "8 ÷ 4 = 2."
+  ],
+  "answer": "There are 2 dots on each plate."
+ },
+ "youdo-2": {
+  "say": [
+   "28 in 4 equal parts.",
+   "Share 1 to each part.",
+   "Each part is 7.",
+   "28 ÷ 4 = 7."
+  ],
+  "answer": "Each part is 7."
+ },
+ "youdo-3": {
+  "say": [
+   "Divide undoes multiply.",
+   "9 × 4 = 36.",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
+ "youdo-4": {
+  "say": [
+   "Count in 4s to 28.",
+   "7 groups of 4.",
+   "Circle b."
+  ],
+  "answer": "You can make 7 groups of 4, so the answer is b) 7."
+ },
+ "youdo-5": {
+  "say": [
+   "Share 1 to each pot.",
+   "10 in each pot.",
+   "40 ÷ 4 = 10."
+  ],
+  "answer": "There are 10 pencils in each pot."
+ },
+ "youdo-6": {
+  "say": [
+   "Check with 4 times facts.",
+   "True, false, true.",
+   "4 × 4 = 16, not 18."
+  ],
+  "answer": "24 ÷ 4 = 6 is true, 18 ÷ 4 = 4 is false, and 48 ÷ 4 = 12 is true."
+ },
+ "youdo-7": {
+  "say": [
+   "First find all the stickers.",
+   "20 + 12 = 32.",
+   "32 ÷ 4 = 8.",
+   "8 stickers in each row."
+  ],
+  "answer": "There are 8 stickers in each row."
+ },
+ "exit-0": {
+  "say": [
+   "44 is 4 tens, 4 ones.",
+   "11 in each group.",
+   "11 groups of 4."
+  ],
+  "answer": "44 shared into 4 equal groups is 11, and there are 11 groups of 4 in 44."
+ },
+ "exit-1": {
+  "say": [
+   "Halve, then halve again.",
+   "32 ÷ 2 = 16.",
+   "16 ÷ 2 = 8.",
+   "32 ÷ 4 = 8."
+  ],
+  "answer": "32 ÷ 2 = 16, 16 ÷ 2 = 8, and 32 ÷ 4 = 8."
+ }
+}

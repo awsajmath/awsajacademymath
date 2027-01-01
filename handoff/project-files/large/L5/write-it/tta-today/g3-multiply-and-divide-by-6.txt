@@ -1,0 +1,219 @@
+## warm-0 | Warm-up 1 | picture today: arr | source: paper
+  CARD: 1Multiply4 × 3 = 12
+  GUIDE Introduce: In this box we multiply 4 by 3.
+  GUIDE Teaching point: 4 × 3 is 4 groups of 3.
+  GUIDE How to do it: Read 4 × 3.Count in 3s 4 times: 3, 6, 9, 12.Write 12.
+  GUIDE ELL Students say: Students say: “4 × 3 is / 4 *groups* of 3. | 3, 6, 9, 12. / 4 × 3 = [12].”
+  TODAY goal: We find: 4 × 3 = ?
+  TODAY steps: Count the jumps. | Each jump is 3. | Count in 3s. | 4 × 3 = 12.
+  TODAY why: Why? Point to one row of 3.
+
+## warm-1 | Warm-up 2 | picture today: words | source: guide
+  CARD: 2Place value300 + 40 + 5 = 345
+  GUIDE Introduce: In this box we put the parts together.
+  GUIDE Teaching point: Each part goes in its own place: hundreds, tens, ones.
+  GUIDE How to do it: 300 is 3 hundreds.40 is 4 tens. 5 is 5 ones.Write 345.
+  GUIDE ELL Students say: Students say: “The digit's *place* / gives its value. | 3 hundreds, 4 tens, 5 ones. / 300 + 40 + 5 = [345].”
+  TODAY goal: We find: 300 + 40 + 5 = ?
+  TODAY steps: 300 is 3 hundreds. | 40 is 4 tens. 5 is 5 ones. | So 300 + 40 + 5 = 345.
+  TODAY why: 
+
+## warm-2 | Warm-up 3 | picture today: column | source: guide
+  CARD: 3Add46 + 27 = 73
+  GUIDE Introduce: In this box we add 46 and 27.
+  GUIDE Teaching point: 13 ones is 1 ten and 3 ones, so the tens go up by 1.
+  GUIDE How to do it: Ones: 6 + 7 = 13. Exchange 10 ones.Tens: 4 + 2 + 1 = 7.Write 73.
+  GUIDE ELL Students say: Students say: “I *exchange* 10 ones / for 1 ten. | 6 + 7 = 13. / 4 + 2 + 1 = [7]. / 46 + 27 = [73].”
+  TODAY goal: We find: 46 + 27 = ?
+  TODAY steps: Line up the digits. Ones under ones. | Ones: 6 + 7 = 13. | Exchange 10 ones for 1 ten. Write 3. | Write the new 1 above the tens. | Tens: 4 + 2 + 1 = 7. Write 7. So 46 + 27 = 73.
+  TODAY why: Why? Point to the 1 we wrote above the tens.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Compare5 × 10 45>
+  GUIDE Introduce: In this box we compare.
+  GUIDE Teaching point: Work out each side first, then compare the numbers.
+  GUIDE How to do it: Work out 5 × 10 = 50.Compare 50 and 45.50 is greater: write >.
+  GUIDE ELL Students say: Students say: “I work out / each side *first*. | 5 × 10 = [50]. / 50 is [greater than] 45.”
+  TODAY goal: We find: 5 × 10 ? 45
+  TODAY steps: Work out 5 × 10 = 50. | Compare 50 and 45. | 50 is greater: write >. So 5 × 10 > 45.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: arr | source: guide
+  CARD: 55 × 3 = 15
+  GUIDE Introduce: In this problem we use the 3 times-table.
+  GUIDE Teaching point: 5 groups of 3: 3, 6, 9, 12, 15.
+  GUIDE How to do it: Count in 3s 5 times.Write 15.
+  GUIDE ELL Students say: Students say: “5 *groups* of 3. | 3, 6, 9, 12, 15. / 5 × 3 = [15].”
+  TODAY goal: We find: 5 × 3 = ?
+  TODAY steps: Count in 3s 5 times. | So 5 × 3 = 15.
+  TODAY why: Why? Point to one row of 3.
+
+## pre-1 | Check 6 | picture today: arr | source: guide
+  CARD: 68 × 3 = 24
+  GUIDE Introduce: In this problem we use the 3 times-table.
+  GUIDE Teaching point: 8 × 3 = 24: 4 × 3 = 12, double it: 24.
+  GUIDE How to do it: Find 4 × 3 = 12.Double: 24.
+  GUIDE ELL Students say: Students say: “8 × 3 is / *double* 4 × 3. | 4 × 3 = 12. / Double 12 is [24]. / 8 × 3 = [24].”
+  TODAY goal: We find: 8 × 3 = ?
+  TODAY steps: Find 4 × 3 = 12. | Double: 24. | Back to the whole: 8 × 3 = 24. | Check: count up in 8s to 24. So 8 × 3 = 24.
+  TODAY why: Why? Point to one row of 3.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 712 in groups of 3: 4 groups
+  GUIDE Introduce: In this problem we put counters in groups.
+  GUIDE Teaching point: 12 counters, 3 in each group: 4 groups. 4 × 3 = 12.
+  GUIDE How to do it: Circle 3 counters.Repeat.Count the groups.
+  GUIDE ELL Students say: Students say: “I make *groups* of 3. | 12 in groups of 3 / is [4] groups. / 4 × 3 = 12.”
+  TODAY goal: We find the missing number.
+  TODAY steps: Circle 3 counters. | Repeat. | Count the groups. So 12 in groups of 3: 4 groups.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Multiply and divide by 61Count the eggs. Complete the sentences.4 boxes6 in each box4 × 6 = 24Answer: 4 boxes; 6 eggs; 4 × 6 = 24
+  GUIDE Introduce: In this problem we count equal groups of 6.
+  GUIDE Teaching point: Each box is a group of 6. 4 groups of 6: 6, 12, 18, 24. 4 × 6 = 24.
+  GUIDE How to do it: Count the boxes: 4.Count the eggs in 1 box: 6.Count in 6s: 6, 12, 18, 24.
+  GUIDE ELL Students say: Students say: “Each box is / a *group* of 6. | 6, 12, 18, 24. / [4] boxes, [6] in each. / 4 × 6 = [24].”
+  TODAY goal: We count the eggs.
+  TODAY steps: Count the boxes: 4. | Count the eggs in 1 box: 6. | Count in 6s: 6, 12, 18, 24.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: groups | source: guide
+  CARD: I Do››Multiply and divide by 62Find 9 × 3. Double it to find 9 × 6.9 × 3 = 279 × 6 = 54Answer: 27; 54
+  GUIDE Introduce: In this problem we double the 3s to get the 6s.
+  GUIDE Teaching point: 6 is double 3, so 9 × 6 is double 9 × 3. The dashed line splits each row of 6 into 2 rows of 3.
+  GUIDE How to do it: 9 × 3 = 27.Double 27: 54.Check: 10 × 6 = 60, 60 − 6 = 54.Students say“6 is double 3. I double the 3s fact. 9 × 3 = 27. Double 27 is 54. 9 × 6 = 54.”
+  GUIDE ELL Students say: Students say: “6 is *double* 3. / I double the 3s fact. | 9 × 3 = [27]. / Double 27 is [54]. / 9 × 6 = [54].”
+  TODAY goal: We find: 9 × 3 = ? 9 × 6 = ?
+  TODAY steps: 9 × 3 = 27. | Double 27: 54. | Check: 10 × 6 = 60, 60 − 6 = 54. So 9 × 3 = 27, 9 × 6 = 54.
+  TODAY why: Why? Point to one group.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Multiply and divide by 61Share 24 strawberries into 6 equal groups. How many in each group?24 ÷ 6 = 4Answer: 4
+  GUIDE Introduce: In this problem we share into 6 equal groups.
+  GUIDE Teaching point: Sharing: 6 plates, give 1 to each plate until all 24 are gone. 4 each, because 6 × 4 = 24.
+  GUIDE How to do it: Read it two times.Circle 24 and 6.Draw an Equal groups bar.Write 24 ÷ 6 = ?Solve: 24 ÷ 6 = 4.Check: 4 × 6 = 24.Why? Point to one group.24??????
+  GUIDE ELL Students say: Students say: “*Divide* is sharing equally. / 6 groups, 1 at a time. | 6 × 4 = 24, / so 24 ÷ 6 = [4]. / Each group has [4].”
+  TODAY goal: We find: how many in each group?
+  TODAY steps: Read it two times. | Circle 24 and 6. | Draw an Equal groups bar. | Write 24 ÷ 6 = ? | Solve: 24 ÷ 6 = 4. | Check: 4 × 6 = 24. | Why? Point to one group. So 24 ÷ 6 = 4.
+  TODAY why: 
+
+## wedo-1 | We Do 2 | picture today: arr | source: guide
+  CARD: We DoMultiply and divide by 62Complete the fact family for the array.6 × 7 = 427 × 6 = 4242 ÷ 6 = 742 ÷ 7 = 6Answer: 42; 42; 7; 6
+  GUIDE Introduce: In this problem we write a fact family.
+  GUIDE Teaching point: One array gives 4 facts: 6 rows of 7 and 7 columns of 6 make 42; 42 ÷ 6 = 7, 42 ÷ 7 = 6.
+  GUIDE How to do it: Count rows: 6. Count in each row: 7.6 × 7 = 42, 7 × 6 = 42.42 ÷ 6 = 7, 42 ÷ 7 = 6.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 6 rows of 7. / 6 × 7 = 7 × 6. | 6 × 7 = [42]. / 42 ÷ 6 = [7]. / 42 ÷ 7 = [6].” Partners point to rows, then columns.
+  TODAY goal: We find: 6 × 7 = ? 7 × 6 = ? 42 ÷ 6 = ? 42 ÷ 7 = ?
+  TODAY steps: Count rows: 6. Count in each row: 7. | 6 × 7 = 42, 7 × 6 = 42. | 42 ÷ 6 = 7, 42 ÷ 7 = 6. So 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6.
+  TODAY why: Why? Count the rows.
+
+## wedo-2 | We Do 3 | picture today: groups | source: guide
+  CARD: We DoMultiply and divide by 63True or False? Circle.3 × 6 = 6 × 3 True False42 ÷ 6 = 6 ÷ 42 True FalseAnswer: True; False
+  GUIDE Introduce: In this problem we check true or false.
+  GUIDE Teaching point: × turns around (same array both ways); ÷ does not: 42 shared into 6 is 7, 6 shared into 42 is not.
+  GUIDE How to do it: Look at the array 3 × 6 and 6 × 3: same total. True.42 ÷ 6 = 7. 6 ÷ 42 is not 7. False.
+  GUIDE ELL Students say: Students say: “Multiply *turns around*. / Divide does *not*. | 3 × 6 = 6 × 3. / That is [True]. / The ÷ fact is [False].”
+  TODAY goal: We decide: is it true? 3 × 6 = 6 × 3 42 ÷ 6 = 6 ÷ 42.
+  TODAY steps: Look at the array 3 × 6 and 6 × 3: same total. True. | 42 ÷ 6 = 7. 6 ÷ 42 is not 7. False.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoMultiply and divide by 61★ Count the dice. Complete the sentence.5 × 6 = 30Answer: 30
+  GUIDE Introduce: In this problem we count dice of 6.
+  GUIDE Teaching point: 5 dice, 6 dots each: 6, 12, 18, 24, 30.
+  GUIDE How to do it: Count the dice: 5.Count in 6s.Write 30.
+  GUIDE ELL Students say: Students say: “5 dice, / 6 dots on each. / 5 *groups* of 6. | 6, 12, 18, 24, 30. / 5 × 6 = [30].”
+  TODAY goal: We find: 5 × 6 = ?
+  TODAY steps: Count the dice: 5. | Count in 6s. | So 5 × 6 = 30.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: pic | source: guide
+  CARD: You DoMultiply and divide by 62★ 30 apples go into bags of 6. How many bags?30 ÷ 6 = 5Answer: 5 bags
+  GUIDE Introduce: In this problem we group into 6s.
+  GUIDE Teaching point: Grouping: bags of 6. 6, 12, 18, 24, 30: 5 bags. 30 ÷ 6 = 5.
+  GUIDE How to do it: Ring 6 apples.Repeat.Count the rings: 5.
+  GUIDE ELL Students say: Students say: “I make *groups* of 6. / Each bag has 6. | 6, 12, 18, 24, 30. / 30 ÷ 6 = [5] bags.”
+  TODAY goal: We find: how many bags?
+  TODAY steps: Ring 6 apples. | Repeat. | Count the rings. So 30 ÷ 6 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | You Do 3 ★ | picture today: groups | source: guide
+  CARD: You DoMultiply and divide by 63★ Find the answer.7 × 6 =Answer: 42
+  GUIDE Introduce: In this problem we multiply on grid paper.
+  GUIDE Teaching point: 7 × 3 = 21, double: 42.
+  GUIDE How to do it: 7 × 3 = 21.Double: 42.
+  GUIDE ELL Students say: Students say: “6 is *double* 3. / I double the 3s fact. | 7 × 3 = 21. / Double 21 is [42]. / 7 × 6 = [42].”
+  TODAY goal: We find: 7 × 6 = ?
+  TODAY steps: 7 × 3 = 21. | Double: 42.
+  TODAY why: Why? Point to one group.
+
+## youdo-3 | You Do 4 ★★ | picture today: pic | source: guide
+  CARD: You DoMultiply and divide by 64★★ Complete the facts for the array.4 × 6 = 246 × 4 = 2424 ÷ 4 = 624 ÷ 6 = 4Answer: 24; 24; 6; 4
+  GUIDE Introduce: In this problem we write 4 facts for an array.
+  GUIDE Teaching point: 4 rows of 6 = 24; 6 × 4 = 24; 24 ÷ 6 = 4; 24 ÷ 4 = 6.
+  GUIDE How to do it: Rows: 4. In each row: 6.Write the 2 × facts.Write the 2 ÷ facts: start with 24.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. / 4 rows of 6. / 4 × 6 = 6 × 4. | 4 × 6 = [24]. / 24 ÷ 4 = [6]. / 24 ÷ 6 = [4].”
+  TODAY goal: We find: 4 × 6 = ? 6 × 4 = ? 24 ÷ 4 = ? 24 ÷ 6 = ?
+  TODAY steps: Rows: 4. In each row: 6. | Write the 2 × facts. | Write the 2 ÷ facts: start with 24. So 4 × 6 = 24, 6 × 4 = 24, 24 ÷ 4 = 6, 24 ÷ 6 = 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-4 | Extra Practice 1 ★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply and divide by 61★★ 8 × 3 = 24. Which is 8 × 6? Circle.a) 12b) 30c) 48d) 86Answer: c) 48 (double 24)
+  GUIDE Introduce: In this problem we double a 3s fact.
+  GUIDE Teaching point: 6 is double 3, so 8 × 6 is double 8 × 3: double 24 is 48.
+  GUIDE How to do it: Find 8 × 3 = 24.Double: 48.Circle c).
+  GUIDE ELL Students say: Students say: “6 is *double* 3. / I double the 3s fact. | 8 × 3 = 24. / Double 24 is [48]. / I circle [c].”
+  TODAY goal: We find: which is 8 × 6? Then we circle it.
+  TODAY steps: Find 8 × 3 = 24. | Double: 48. | Circle c). So: which is 8 × 6? c) 48.
+  TODAY why: Why? Point to one group.
+
+## youdo-5 | Extra Practice 2 ★★ | picture today: words | source: guide
+  CARD: Extra PracticeMultiply and divide by 62★★ There are 66 children. 6 children sit in each row. How many rows?66 ÷ 6 = 11 rowsAnswer: 11 rows
+  GUIDE Introduce: In this problem we find how many rows.
+  GUIDE Teaching point: 6 in each row: grouping. 66 ÷ 6 = 11 because 11 × 6 = 66.
+  GUIDE How to do it: Read it two times.Circle 66 and 6.Draw an Equal groups bar.Write 66 ÷ 6 = ?Solve: 66 ÷ 6 = 11.Check: 11 × 6 = 66.Why? Point to one group.666? groups
+  GUIDE ELL Students say: Students say: “I make *groups* of 6. / 10 × 6 = 60, / then 1 more 6. | 11 × 6 = 66, / so 66 ÷ 6 = [11]. / There are [11] rows.”
+  TODAY goal: We find: how many rows?
+  TODAY steps: Read it two times. | Circle 66 and 6. | Draw an Equal groups bar. | Write 66 ÷ 6 = ? | Solve: 66 ÷ 6 = 11. | Check: 11 × 6 = 66. | Why? Point to one group. So there are 11 rows.
+  TODAY why: 
+
+## youdo-6 | You Do 5 ★★★ | picture today: groups | source: guide
+  CARD: You DoMultiply and divide by 65★★★ A red ribbon is 6 cm long. A blue ribbon is 7 times as long. How long are the 2 ribbons together?7 × 6 = cm___ + 6 = cmAnswer: 42 cm; 48 cm
+  GUIDE Introduce: In this problem we multiply, then add.
+  GUIDE Teaching point: 7 times as long: 7 × 6 = 42 cm. Together: 42 + 6 = 48 cm.
+  GUIDE How to do it: Read it two times.Circle 6 cm and 7 times.Draw a Times as many bar.Step 1: 6 × 7 = 42.Draw a Put together bar.Step 2: 42 + 6 = 48.Why? Point to the whole.66666666redblue?
+  GUIDE ELL Students say: Students say: “7 *times as long* / is 7 × 6. / Then I add the red. | 7 × 6 = [42] cm. / 42 + 6 = [48] cm.”
+  TODAY goal: We find: how long are the 2 ribbons together?
+  TODAY steps: Read it two times. | Circle 6 cm and 7 times. | Draw a Times as many bar. | Step 1: 6 × 7 = 42. | Draw a Put together bar. | Step 2: 42 + 6 = 48. | Why? Point to the whole.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 3 ★★★ | picture today: groups | source: guide
+  CARD: Extra PracticeMultiply and divide by 63★★★ Tiny says: “I can share 25 counters into 6 equal groups.” Explain why Tiny is wrong.6 × 4 = 246 × 5 = 30Answer: 24; 30. 25 is not in the 6 times-table, so 1 counter is left over.
+  GUIDE Introduce: In this problem we explain.
+  GUIDE Teaching point: 25 is between 24 and 30, so it is not in the 6s: 6 groups of 4 is 24, 1 is left over.
+  GUIDE How to do it: 6 × 4 = 24.6 × 5 = 30.25 is not there.
+  GUIDE ELL Students say: Students say: “25 is *between* / 24 and 30. / It is not in the 6s. | 6 × 4 = [24]. / 6 × 5 = [30]. / [1] counter is left over.”
+  TODAY goal: We find: 6 × 4 = ? 6 × 5 = ?
+  TODAY steps: 6 × 4 = 24. | 6 × 5 = 30. | 25 is not there. So 6 × 4 = 24, 6 × 5 = 30.
+  TODAY why: Why? Point to one group.
+
+## exit-0 | Exit 1 | picture today: arr | source: engine
+  CARD: 1Find 6 × 6. Use a 3s fact.6 × 3 = 186 × 6 = 36
+  GUIDE Introduce: In this problem we use a 3s fact.
+  GUIDE Teaching point: 6 × 3 = 18, double: 36.
+  GUIDE How to do it: 6 × 3 = 18.Double: 36.
+  GUIDE ELL Students say: Students say: “6 is *double* 3. / I double the 3s fact. | 6 × 3 = [18]. / Double 18 is [36]. / 6 × 6 = [36].” Read the question aloud.
+  TODAY goal: We find: 6 × 3 = ? 6 × 6 = ?
+  TODAY steps: Find 6 × 3. | The 6s are double the 3s. | Double 18. | Back to the whole: 6 × 6 = 36. | Check: count up in 6s to 36. So 6 × 3 = 18, 6 × 6 = 36.
+  TODAY why: Why? Point to the step that found the answer.
+
+## exit-1 | Exit 2 | picture today: groups | source: guide
+  CARD: 2Find the answer.60 ÷ 6 = 10
+  GUIDE Introduce: In this problem we divide by 6.
+  GUIDE Teaching point: 6 × 10 = 60, so 60 ÷ 6 = 10.
+  GUIDE How to do it: Think: 6 × ___ = 60.Write 10.
+  GUIDE ELL Students say: Students say: “*Divide undoes multiply*. | 6 × 10 = 60, / so 60 ÷ 6 = [10].” Read the question aloud.
+  TODAY goal: We find: 60 ÷ 6 = ?
+  TODAY steps: Think: 6 × ___ = 60. | So 60 ÷ 6 = 10.
+  TODAY why: Why? Point to one group.

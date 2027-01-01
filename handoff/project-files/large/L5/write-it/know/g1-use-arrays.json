@@ -1,0 +1,201 @@
+{
+ "warm-0": {
+  "say": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-1": {
+  "say": [
+   "Each coin is 10 dirhams.",
+   "Count in 10s: 10, 20, 30.",
+   "That is 30 dirhams."
+  ],
+  "answer": "The 3 coins make 30 dirhams."
+ },
+ "warm-2": {
+  "say": [
+   "68 has 6 tens.",
+   "86 has 8 tens.",
+   "Fewer tens is less.",
+   "68 is smaller."
+  ],
+  "answer": "68 is the smaller number."
+ },
+ "warm-3": {
+  "say": [
+   "3 + 4 = 7.",
+   "3 tens + 4 tens.",
+   "That is 7 tens.",
+   "30 + 40 = 70."
+  ],
+  "answer": "30 + 40 = 70."
+ },
+ "pre-0": {
+  "say": [
+   "Add 5 three times.",
+   "5 + 5 = 10.",
+   "10 + 5 = 15."
+  ],
+  "answer": "5 + 5 + 5 = 15."
+ },
+ "pre-1": {
+  "say": [
+   "Each plate has 2.",
+   "Count in 2s: 2, 4, 6.",
+   "3 groups of 2 is 6."
+  ],
+  "answer": "3 groups of 2 = 6."
+ },
+ "pre-2": {
+  "say": [
+   "A row goes across.",
+   "A column goes down.",
+   "It goes across.",
+   "It is a row."
+  ],
+  "answer": "It is a row."
+ },
+ "ido-0": {
+  "say": [
+   "3 rows of 5.",
+   "5 + 5 + 5 = 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "There are 15 apples. 3 × 5 = 15."
+ },
+ "ido-1": {
+  "say": [
+   "Same array, read the columns.",
+   "5 columns of 3.",
+   "Add the 3s: 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 = 15. 5 × 3 = 15."
+ },
+ "wedo-0": {
+  "say": [
+   "2 rows of 6.",
+   "6 + 6 = 12.",
+   "2 × 6 = 12."
+  ],
+  "answer": "There are 12 stars. 2 × 6 = 12."
+ },
+ "wedo-1": {
+  "say": [
+   "One array, two multiplications.",
+   "3 rows of 4.",
+   "3 × 4 = 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "3 × 4 = 12 and 4 × 3 = 12."
+ },
+ "wedo-2": {
+  "say": [
+   "Each 3 is one row.",
+   "Draw 5 rows of 3.",
+   "Count in 3s to 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "The array is 5 rows of 3. 5 × 3 = 15."
+ },
+ "wedo-3": {
+  "say": [
+   "7 rows of 3.",
+   "Draw 7 rows of 3.",
+   "Count in 3s to 21.",
+   "7 × 3 = 21."
+  ],
+  "answer": "The array is 7 rows of 3. 7 × 3 = 21."
+ },
+ "youdo-0": {
+  "say": [
+   "2 rows of 5.",
+   "5 + 5 = 10.",
+   "2 × 5 = 10."
+  ],
+  "answer": "There are 10 counters. 2 × 5 = 10."
+ },
+ "youdo-1": {
+  "say": [
+   "Columns go down.",
+   "4 columns of 2.",
+   "Add the 2s: 8.",
+   "4 × 2 = 8."
+  ],
+  "answer": "2 + 2 + 2 + 2 = 8. 4 × 2 = 8."
+ },
+ "youdo-2": {
+  "say": [
+   "2 rows of 3.",
+   "Count in 3s: 3, 6.",
+   "2 × 3 = 6.",
+   "There are 6 eggs."
+  ],
+  "answer": "There are 6 eggs. 2 × 3 = 6."
+ },
+ "youdo-3": {
+  "say": [
+   "One array, two multiplications.",
+   "2 rows of 9.",
+   "2 × 9 = 18.",
+   "9 × 2 = 18."
+  ],
+  "answer": "2 × 9 = 18 and 9 × 2 = 18."
+ },
+ "youdo-4": {
+  "say": [
+   "4 rows of 3.",
+   "Count in 3s: 3, 6, 9, 12.",
+   "4 × 3 = 12.",
+   "I circle a)."
+  ],
+  "answer": "a) 4 × 3 = 12 matches the array."
+ },
+ "youdo-5": {
+  "say": [
+   "Each 2 is one row.",
+   "Draw 3 rows of 2.",
+   "Count in 2s: 2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "The array is 3 rows of 2. 3 × 2 = 6."
+ },
+ "youdo-6": {
+  "say": [
+   "Multiply, then take away.",
+   "3 × 4 = 12.",
+   "12 − 2 = 10.",
+   "10 cakes are left."
+  ],
+  "answer": "10 cakes are left."
+ },
+ "youdo-7": {
+  "say": [
+   "4 rows of 5.",
+   "4 × 5 = 20.",
+   "5 × 4 = 20.",
+   "We see both. Yes."
+  ],
+  "answer": "Yes, we can see both 4 × 5 and 5 × 4."
+ },
+ "exit-0": {
+  "say": [
+   "3 rows of 6.",
+   "6 + 6 + 6 = 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "There are 18 counters. 3 × 6 = 18."
+ },
+ "exit-1": {
+  "say": [
+   "Both sides are 8: true.",
+   "Both sides are 10: true.",
+   "3 × 3 = 9, not 6.",
+   "True, true, false."
+  ],
+  "answer": "4 × 2 = 2 × 4 is true, 2 × 5 = 5 + 5 is true, and 3 × 3 = 6 is false."
+ }
+}

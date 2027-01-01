@@ -1,0 +1,22 @@
+.page{--s:#1F4E8C;--t:#E6EEF8;padding:0 12mm 14mm}.page:has(.s2){--s:#23672D;--t:#E4F0E3}
+.foot{left:12mm;right:12mm}
+.hd{margin:0 -12mm;padding:8mm 12mm 11px;background:var(--s);color:#fff;position:relative;overflow:hidden}
+.kick{display:none}
+.act{gap:16px;align-items:center}
+.act .n{background:none;width:auto;height:auto;font:900 82px/.78 Archivo;color:#F6C96A;letter-spacing:-.05em}
+.act h1{font-size:40px;color:#fff}.act .t{background:#fff!important;color:var(--s)!important;font-size:15px;padding:6px 15px}
+.sub{color:#fff!important;font-size:15.5px!important;font-weight:500;margin:9px 0 0!important}
+h2{font-size:18.5px;font-weight:800;letter-spacing:-.01em;color:var(--s)}h2 .sq{display:none}
+.sec.box,.card2,.drive{border:0;border-left:9px solid var(--s);border-radius:0 12px 12px 0;background:var(--t);padding:8px 12px 9px;margin-top:9px}
+.sec.box>h2,.card2>h2,.drive>h2{margin:0 0 3px!important}
+.sec.box.write,.card2.write{background:#FFF0C9;border-left-color:#E0A21B}.write>h2{color:#6B4300}
+.card2.note,.drive{background:#F1EDE5;border-left-color:#6B6158}.note>h2,.drive>h2{color:var(--ink)}
+.sec.box>p:first-of-type{margin:0 0 5px!important;font-size:13.6px!important}
+.ordg>div{border:0!important;border-radius:9px!important;font-weight:600;box-shadow:0 0 0 1.5px var(--s)}.ordg>div>i{border-color:var(--s)!important;border-width:2.5px!important}
+.two{gap:0;border-radius:11px;overflow:hidden;margin:9px 0 5px}.role{border:0;border-radius:0;padding:6px 12px}.role.d{background:#F6C96A}.role.g{background:var(--s);color:#fff}.role:last-child{background:#E5DED1}.role b{font-weight:800;font-size:14.5px}
+.m,.mk{background:var(--s)}.steps .m{width:25px;height:25px;font-size:14px;font-weight:800}.steps li{padding:4px 0;font-size:13.6px}.steps .bxk{border-color:var(--s)}
+.shot{border:2px solid var(--s)}
+.fill{border:0;background:#fff;border-radius:9px}.fill th{background:var(--s)}.write .fill th{background:#6B4300}.fill .c{background:#fff}
+.sec.write .cap{color:#3B322A}
+.done{background:var(--s);color:#fff;border:0;padding:9px 13px;font-size:14.5px;border-radius:10px}.done i{border-color:#fff}
+.shot{border:0;box-shadow:0 0 0 2px var(--s)}.ordg>div{padding:7px 7px 8px!important}.card2.note{margin-top:10px}.card2.note>h2{font-size:16px}.done{font-size:14px}#a2 .ordg>div{font-size:13.6px!important;line-height:1.22!important;padding:8px 8px 9px!important}#a2 .ordg>div>i{width:30px!important;height:30px!important}#a2 .fill td{height:44px}#a2 .steps li{font-size:14.2px;padding:5px 0}#a2 .role{font-size:13.6px}

@@ -1,0 +1,61 @@
+Card and guide issues found while writing L5 Steps (not fixed by L5; cards are the card sweep's job).
+
+g1-divide-by-2 pre-2: card has no answer key; used the guide (Yes)
+g1-divide-by-5 warm-1: guide shares 12 onto 2 plates; Steps count up in 2s (Q3 bare fact)
+g1-divide-by-5 warm-2: card says 'Count the coins' but the answer 30 is the money (30 dh), not the number of coins; today Steps said '30 coins'
+g1-the-2-times-table wedo-2: guide teaching point says '4 columns is 4 × 2'; card shows 5 columns, 5 × 2 = 10
+g1-use-arrays pre-2: card has no answer key; used the guide (row)
+g1-use-arrays youdo-0: card text has no numbers or answer key; used the guide (2 rows of 5, 10)
+g1-use-arrays youdo-1: card text has no numbers or answer key; used the guide (4 columns of 2, 8)
+g1-use-arrays youdo-3: card text has no numbers or answer key; used the guide (2 rows of 9, 18)
+g1-use-arrays youdo-6: card shows no answer key; used the guide (10 cakes)
+g2-divide-by-4 ido-1: CARD text reads 'There are 16 groups of 4.' but the key is 16 ÷ 4 = 4; the sentence should say 4 groups of 4. Check the card.
+g2-divide-by-4 wedo-1: GUIDE jumps back in 4s from 20; Steps count up in 4s from 0 (Q3 'fit in' = groups, and the card number line runs 0 to 20). Same answer.
+g2-multiply-by-3 pre-0: CARD text shows no blank; entry treats 12 as the missing number, as TODAY does.
+g2-multiply-by-3 youdo-6: CARD shows the line 'It is 18 more.' but the key says 3 more (15, then 18); the 18 looks wrong on the card.
+g2-multiply-by-4 pre-0: CARD text shows no blank; entry treats 16 as the missing number, as TODAY does.
+g2-multiply-by-8 warm-0: GUIDE reads 5 × 4 as '4 groups of 5' (count in 5s); the lessons read a × b as a groups of b. Steps count in 4s 5 times. Same answer; check the guide.
+g2-the-2-4-and-8-times-tables wedo-1: card's printed lines read '12 ÷ 2 = 6' and '8 ÷ 2 = 6'; they should be 24 ÷ 2 = 12 and 12 ÷ 2 = 6 (answer key 24; 12; 6 is right)
+g2-the-4-times-table ido-0: no picture and no Steps today; card text does not say rows or columns, so 4 rows of 8 is assumed: check the slide array
+g2-the-4-times-table wedo-2: no picture and no Steps today; card text does not say rows or columns, so 4 rows of 6 is assumed: check the slide array
+g2-the-4-times-table youdo-3: card text does not say rows or columns; 4 rows of 5 is assumed: check against the picture
+g2-the-8-times-table wedo-0: card number line is labelled only to 48; the 7th jump lands on 56, past the last label: check the line goes to 56
+g2-use-arrays wedo-0: card prints '3 × 4 = 12' twice; the answer key's second fact is 4 × 3 = 12 (4 columns of 3)
+g2-use-arrays youdo-5: card text shows '25' after the cards; unclear if it is a card or a stray label. It does not match 20
+g3-11-times-table-and-division-facts wedo-3: Tiny's claim is loose: 110 and 121 each do have two 1s. Consider wording it as 'every 11s number repeats one digit, like 33'.
+g3-9-times-table-and-division-facts warm-2: Card key shows only 75 after the = sign; the total is QR 1 and 75 dh (GUIDE agrees). Check the box label on the slide.
+g3-multiply-and-divide-by-6 pre-1: guide doubles 4 × 3 = 12; Steps skip count on the number line (Q2 Check facts)
+g3-multiply-and-divide-by-7 youdo-4: guide teaching point says '2; 7' but the card answer is 2; 9 (63 ÷ 7 = 9); followed the card
+g3-multiply-and-divide-by-7 youdo-7: card text reads '28 is older.' but the answer key says Ali is older; check the sentence frame on the card
+g3-multiply-and-divide-by-9 exit-1: card text shows no answer key (boxes empty); answers taken from the guide
+g3-multiply-by-1-and-0 youdo-5: card answer says '1 lot of 8'; brief rule is 'groups of' (suggest '1 group of 8')
+g3-properties-of-multiplication-commutative-identity-and-distributive pre-2: card does not show which box is blank; guide counts on from 5 to 7, so written as 5 + ? = 7
+g3-related-facts-multiplication-and-division warm-0: guide splits 7 × 6 into 5 × 6 + 2 × 6; this lesson does not teach the split, so Steps skip count (Q2)
+g1-bonds-to-10 youdo-0: CARD shows no numbers and no answer key; numbers (6 red, 4 yellow) taken from GUIDE.
+g1-bonds-to-10 youdo-3: CARD shows no numbers and no answer key; numbers (2, draw 8) taken from GUIDE.
+g1-bonds-to-10 youdo-6: CARD shows no numbers and no answer key; facts (6 + 2, 7 − 4, 14 − 8) taken from GUIDE.
+g1-bonds-to-100-tens youdo-0: CARD shows no numbers and no answer key; numbers (60 + 40) taken from GUIDE.
+g1-bonds-to-100-tens youdo-3: CARD shows no numbers and no answer key; facts and answers (90, 60, 80) taken from GUIDE. TODAY So line had 100 = 40 + 80, which is wrong.
+g1-bonds-to-100-tens youdo-6: CARD shows no answer key; answer (No) taken from GUIDE.
+g1-bonds-to-100-tens youdo-7: Open answer: any 3 bonds of tens to 100 are correct.
+g1-fact-families-addition-and-subtraction-bonds-within-20 youdo-6: Open answer: 5 + 2 = 7, 2 + 5 = 7, 7 + 6 = 13 or 6 + 7 = 13 are all correct.
+g1-partition-numbers-to-100 youdo-0: CARD shows no numbers and no answer key; number (34) taken from GUIDE.
+g1-partition-numbers-to-100 youdo-1: CARD shows no numbers and no answer key; number (41) taken from GUIDE.
+g1-partition-numbers-to-100 youdo-2: CARD shows no numbers and no answer key; number (72) taken from GUIDE.
+g1-partition-numbers-to-100 youdo-9: Open answer: 15, 19, 51, 59, 91 or 95, each split into tens + ones, are all correct.
+g2-apply-number-bonds-within-10 youdo-4: Open answer: 40 + 20 = 60 and 60 − 40 = 20 are also correct.
+g2-apply-number-bonds-within-10 youdo-6: Open answer: any 3 additions of two tens numbers that make 70 are correct. TODAY So line was garbled (answer key pasted into the blanks).
+g2-partition-the-whole pre-0: GUIDE teaching point says 'today the whole is 1'; on this card the whole is 10.
+g2-partition-the-whole exit-0: CARD shows no answer key; answer (4/9) taken from GUIDE.
+g2-partition-the-whole exit-1: CARD shows no answer key; answer (True) taken from GUIDE.
+k-add-ones-using-number-bonds youdo-2: card sets 14 + 3 in a column; steps keep ones under ones but use the bond, no column routine (K)
+k-fact-families-the-eight-facts pre-0: today Steps show a make-10 worked example, not this problem
+k-fact-families-the-eight-facts wedo-0: today Steps show a make-10 counting example, not this problem
+k-fact-families-the-eight-facts wedo-2: today Steps show a cross-out take-away example, not this problem
+k-fact-families-the-eight-facts youdo-4: card fact text reads '6 = 9 − 6' and '3 = 9 − 3' (false); answer key 3 = 9 − 6, 6 = 9 − 3 used. TODAY So line repeats the error
+k-fact-families-the-eight-facts exit-0: today Steps show a generic find-a-part example, not these 2 subtract facts
+k-number-bonds-to-10 wedo-2: CARD shows the sentence as 0 + 10 = 10, but the story is 10 red and 0 yellow and the answer key says 10 + 0 = 10. I followed the answer key; the card sentence should read 10 + 0 = 10.
+k-number-bonds-to-10 youdo-5: CARD answer box says "Mo has 6 sweets." but the question says candies. Change "sweets" to "candies" (US English).
+k-number-bonds-within-10 wedo-2: CARD shows 3 + 1 = 4 in both answer boxes; the two ways should differ (e.g. 3 + 1 = 4 and 2 + 2 = 4, as the answer key says).
+k-number-bonds-within-10 youdo-2: CARD boxes read "___ + = 6" (one blank shown as ___, the other missing); both parts should be blanks: ___ + ___ = 6.
+k-systematic-number-bonds-within-10 pre-1: card text shows no answer key; 7 is from the guide

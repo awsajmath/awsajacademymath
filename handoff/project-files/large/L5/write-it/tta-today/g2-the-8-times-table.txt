@@ -1,0 +1,239 @@
+## warm-0 | Warm-up 1 | picture today: groups | source: guide
+  CARD: 1Multiply7 × 2 = 14
+  GUIDE Introduce: In this box we multiply: 7 groups of 2.
+  GUIDE Teaching point: 7 × 2 is double 7.
+  GUIDE How to do it: Count in 2s 7 times.2, 4 … 14.Write 14.
+  GUIDE ELL Students say: Students say: “7 × 2 is / *double* 7. | 7 × 2 = [14].”
+  TODAY goal: We find: 7 × 2 = ?
+  TODAY steps: Count in 2s 7 times. | 2, 4 … 14. | So 7 × 2 = 14.
+  TODAY why: Why? Point to one group.
+
+## warm-1 | Warm-up 2 | picture today: groups | source: guide
+  CARD: 2Divide40 ÷ 10 = 4
+  GUIDE Introduce: In this box we divide 40 by 10.
+  GUIDE Teaching point: 40 ÷ 10 asks how many tens make 40.
+  GUIDE How to do it: 40 is 4 tens.How many 10s in 40? 4.Write 4.
+  GUIDE ELL Students say: Students say: “40 ÷ 10 asks: / how many *tens* make 40? | 40 is [4] tens. / 40 ÷ 10 = [4].”
+  TODAY goal: We find: 40 ÷ 10 = ?
+  TODAY steps: 40 is 4 tens. | How many 10s in 40? 4. | So 40 ÷ 10 = 4.
+  TODAY why: Why? Point to one group.
+
+## warm-2 | Warm-up 3 | picture today: arr | source: guide
+  CARD: 3Multiply3 × 5 = 15
+  GUIDE Introduce: In this box we multiply: 3 groups of 5.
+  GUIDE Teaching point: 3 × 5 is 3 equal groups of 5.
+  GUIDE How to do it: Count in 5s 3 times.5, 10, 15.Write 15.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 3 × 5 = [15].”
+  TODAY goal: We find: 3 × 5 = ?
+  TODAY steps: Count in 5s 3 times. | 5, 10, 15. | So 3 × 5 = 15.
+  TODAY why: Why? Point to one row of 5.
+
+## warm-3 | Warm-up 4 | picture today: words | source: guide
+  CARD: 4Subtract83 − 46 = 37
+  GUIDE Introduce: In this box we subtract 83 − 46.
+  GUIDE Teaching point: Taking 46 as 40, 3 and 3 uses 40 as a stop.
+  GUIDE How to do it: 83 − 40 = 43.43 − 3 = 40.40 − 3 = 37.
+  GUIDE ELL Students say: Students say: “46 is 40, 3 and 3. / I *stop at 40*. | 83 − 40 = [43]. / 43 − 3 = [40]. / 40 − 3 = [37].”
+  TODAY goal: We find: 83 − 46 = ?
+  TODAY steps: 83 − 40 = 43. | 43 − 3 = 40. | 40 − 3 = 37. So 83 − 46 = 37.
+  TODAY why: 
+
+## pre-0 | Check 5 | picture today: groups | source: guide
+  CARD: 52 × 8 = 16
+  GUIDE Introduce: In this problem we multiply by 8.
+  GUIDE Teaching point: 2 groups of 8: 16.
+  GUIDE How to do it: 8, 16.Write 16.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 2 groups of 8. | 8, [16]. / 2 × 8 = [16].”
+  TODAY goal: We find: 2 × 8 = ?
+  TODAY steps: 8, 16. | So 2 × 8 = 16.
+  TODAY why: Why? Point to one group.
+
+## pre-1 | Check 6 | picture today: groups | source: guide
+  CARD: 616 ÷ 8 = 2
+  GUIDE Introduce: In this problem we divide by 8.
+  GUIDE Teaching point: 16 in groups of 8: 2.
+  GUIDE How to do it: Count in 8s to 16.Count the 8s: 2.
+  GUIDE ELL Students say: Students say: “Divide is / *sharing equally*. / How many 8s in 16? | 8, 16. / 16 ÷ 8 = [2].”
+  TODAY goal: We find: 16 ÷ 8 = ?
+  TODAY steps: Count in 8s to 16. | Count the 8s. So 16 ÷ 8 = 2.
+  TODAY why: Why? Point to one group.
+
+## pre-2 | Check 7 | picture today: arr | source: guide
+  CARD: 74 × 4 = 16
+  GUIDE Introduce: In this problem we multiply by 4.
+  GUIDE Teaching point: 4 groups of 4: 16.
+  GUIDE How to do it: 4, 8, 12, 16.Write 16.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 4 groups of 4. | 4, 8, 12, [16]. / 4 × 4 = [16].”
+  TODAY goal: We find: 4 × 4 = ?
+  TODAY steps: 4, 8, 12, 16. | So 4 × 4 = 16.
+  TODAY why: Why? Point to one row of 4.
+
+## ido-0 | I Do 1 | picture today: seq | source: guide
+  CARD: I Do››The 8 times-table1Count in 8s. Complete the track.081624Answer: 32, 40, 48, 56, 64
+  GUIDE Introduce: In this problem we count in 8s.
+  GUIDE Teaching point: Each number is 8 more: 32, 40, 48, 56, 64. 8 more is 10 more, 2 less.
+  GUIDE How to do it: Start at 0.Add 8 each time.Check: 4 × 8 = double 16 = 32.
+  GUIDE ELL Students say: Students say: “Count in 8s: / *add 8* each time. | The answers are [32], [40], / [48], [56] and [64].” Chorus the 8s with a clap.
+  TODAY goal: We count in 8s.
+  TODAY steps: Start at 0. | 0 + 8 = 8. | 8 + 8 = 16. | 16 + 8 = 24. | What comes next? Each number is 8 more. 24 + 8 = ? | 24 + 8 = 32. Write 32. | What comes next? Each number is 8 more. 32 + 8 = ? | 32 + 8 = 40. Write 40. | What comes next? Each number is 8 more. 40 + 8 = ? | 40 + 8 = 48. Write 48. | What comes next? Each number is 8 more. 48 + 8 = ? | 48 + 8 = 56. Write 56. | What comes next? Each number is 8 more. 56 + 8 = ? | 56 + 8 = 64. Write 64.
+  TODAY why: Why? Point to one jump of the rule.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››The 8 times-table2Write 2 × and 2 ÷ facts.3 × 8 = 248 × 3 = 2424 ÷ 8 = 324 ÷ 3 = 8Answer: 24. 24. 3. 8.
+  GUIDE Introduce: In this problem we find a fact family.
+  GUIDE Teaching point: 3 rows of 8 is 24, so 3 × 8, 8 × 3, 24 ÷ 8 and 24 ÷ 3 all use the same 3 numbers.
+  GUIDE How to do it: Count the rows: 3.8 in each row: 24.Turn it round: 8 × 3.Divide: 24 ÷ 8 = 3, 24 ÷ 3 = 8.
+  GUIDE ELL Students say: Students say: “A *fact family* / uses the same 3 numbers. / 3 × 8 = 8 × 3. | 3 × 8 = [24]. / 24 ÷ 8 = [3]. / 24 ÷ 3 = [8].”
+  TODAY goal: We find: 3 × 8 = ? 8 × 3 = ? 24 ÷ 8 = ? 24 ÷ 3 = ?
+  TODAY steps: Count the rows: 3. | 8 in each row: 24. | Turn it round: 8 × 3. | Divide: 24 ÷ 8 = 3, 24 ÷ 3 = 8. So 3 × 8 = 24, 8 × 3 = 24, 24 ÷ 8 = 3, 24 ÷ 3 = 8.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-2 | I Do 3 | picture today: arr | source: guide
+  CARD: I Do››The 8 times-table3Use a fact you know.5 × 8 = 407 × 8 = 56Answer: 56
+  GUIDE Introduce: In this problem we use a fact we know.
+  GUIDE Teaching point: 7 × 8 is 2 more 8s than 5 × 8: 40 + 16 = 56.
+  GUIDE How to do it: Start at 5 × 8 = 40.2 more 8s: 16.40 + 16 = 56.
+  GUIDE ELL Students say: Students say: “7 × 8 is 5 × 8 / and *2 more* 8s. | 5 × 8 = 40. / 2 × 8 = [16]. / 40 + 16 = [56].”
+  TODAY goal: We find: 5 × 8 = 40 7 × 8 = ?
+  TODAY steps: Start at 5 × 8 = 40. | 2 more 8s: 16. | 40 + 16 = 56. | Back to the whole: 7 × 8 = 56. | Check: count up in 7s to 56. So 5 × 8 = 40, 7 × 8 = 56.
+  TODAY why: Why? Point to the step that found the answer.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››The 8 times-table1Amir draws 7 jumps of 8. Where does he end?0816243240487 × 8 = 56Answer: 56
+  GUIDE Introduce: In this problem we jump in 8s from 0.
+  GUIDE Teaching point: 7 jumps of 8 from 0 end on 56.
+  GUIDE How to do it: Start at 0.Count the jumps: 7.Write 56.
+  GUIDE ELL Students say: Students say: “7 *jumps* of 8 from 0. | 7 × 8 = [56].”
+  TODAY goal: We find: where does he end?
+  TODAY steps: Start at 0. | Count the jumps: 7. | So 7 × 8 = 56.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: groups | source: guide
+  CARD: We DoThe 8 times-table2Complete.6 × 8 = 487 × 8 = 5672 ÷ 8 = 9Answer: 48. 7. 9.
+  GUIDE Introduce: In this problem we use 8s facts.
+  GUIDE Teaching point: 48, 7 and 9.
+  GUIDE How to do it: 6 × 8: double 24 = 48.Which × 8 is 56? 7.72 ÷ 8: 9 × 8 = 72.
+  GUIDE ELL Students say: Students say: “× 8 is *double* × 4. / Divide undoes multiply. | 6 × 8 = [48]. / [7] × 8 = 56. / 72 ÷ 8 = [9].”
+  TODAY goal: We find: 6 × 8 = ? ? × 8 = 56 72 ÷ 8 = ?
+  TODAY steps: 6 × 8: double 24 = 48. | Which × 8 is 56? 7. | 72 ÷ 8: 9 × 8 = 72. So 6 × 8 = 48, 7 × 8 = 56, 72 ÷ 8 = 9.
+  TODAY why: Why? Point to one group.
+
+## wedo-2 | Extra Practice 1 | picture today: groups | source: guide
+  CARD: We DoThe 8 times-table35 boats. 8 people in each boat. How many people?40 people5 × 8 = 40Answer: 40 people
+  GUIDE Introduce: In this problem boats hold 8 people.
+  GUIDE Teaching point: 5 groups of 8: 40.
+  GUIDE How to do it: 5 boats.8 in each.5 × 8 = 40.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 5 boats, 8 in each. | 5 × 8 = [40]. / There are [40] people.”
+  TODAY goal: We find: how many people?
+  TODAY steps: 5 boats. | 8 in each. | 5 × 8 = 40.
+  TODAY why: Why? Point to one group.
+
+## wedo-3 | Extra Practice 2 | picture today: groups | source: guide
+  CARD: We DoThe 8 times-table4Kim says: “32 is in the 4 times-table and the 8 times-table.” Is Kim right? Explain.Yes NoAnswer: Yes. 8 × 4 = 32 and 4 × 8 = 32.
+  GUIDE Introduce: In this problem we check what Kim says.
+  GUIDE Teaching point: 32 is 8 × 4 and 4 × 8, so it is in both tables. Kim is right.
+  GUIDE How to do it: Count in 4s to 32.Count in 8s to 32.Explain.
+  GUIDE ELL Students say: Students say: “32 is 8 × 4 / and *4 × 8*. | 8 × 4 = [32]. / 4 × 8 = [32]. / Kim is [right].”
+  TODAY goal: We decide: is Kim right?
+  TODAY steps: Count in 4s to 32. | Count in 8s to 32. | Explain.
+  TODAY why: Why? Point to one group.
+
+## youdo-0 | You Do 1 ★ | picture today: seq | source: guide
+  CARD: You DoThe 8 times-table1★ Count back in 8s. Complete the track.968880Answer: 72, 64, 56, 48
+  GUIDE Introduce: In this problem we count back in 8s.
+  GUIDE Teaching point: ★ 72, 64, 56, 48.
+  GUIDE How to do it: 1. 8 less each time.2. Write each number.
+  GUIDE ELL Students say: Students say: “Count back in 8s: / *8 less* each time. | The answers are [72], [64], / [56] and [48].” Chorus back.
+  TODAY goal: We count back in 8s.
+  TODAY steps: Start at 96. | 96 − 8 = 88. | 88 − 8 = 80. | What comes next? Each number is 8 less. 80 − 8 = ? | 80 − 8 = 72. Write 72. | What comes next? Each number is 8 less. 72 − 8 = ? | 72 − 8 = 64. Write 64. | What comes next? Each number is 8 less. 64 − 8 = ? | 64 − 8 = 56. Write 56. | What comes next? Each number is 8 less. 56 − 8 = ? | 56 − 8 = 48. Write 48.
+  TODAY why: Why? Point to one jump of the rule.
+
+## youdo-1 | Extra Practice 3 ★ | picture today: arr | source: guide
+  CARD: Extra PracticeThe 8 times-table3★ Complete.4 × 8 = 328 × 8 = 64Answer: 32. 64.
+  GUIDE Introduce: In this problem we use 8s facts.
+  GUIDE Teaching point: ★ 32 and 64.
+  GUIDE How to do it: 1. Double 4 × 4: 32.2. Double 8 × 4: 64.
+  GUIDE ELL Students say: Students say: “× 8 is *double* × 4. | 4 × 8 = [32]. / 8 × 8 = [64].”
+  TODAY goal: We find: 4 × 8 = ? 8 × 8 = ?
+  TODAY steps: Double 4 × 4: 32. | Double 8 × 4: 64. | Back to the whole: 8 × 8 = 64. | Check: count up in 8s to 64. So 4 × 8 = 32, 8 × 8 = 64.
+  TODAY why: Why? Point to the step that found the answer.
+
+## youdo-2 | Extra Practice 4 ★ | picture today: pic | source: guide
+  CARD: Extra PracticeThe 8 times-table4★ How many?4 × 8 = 32Answer: 32
+  GUIDE Introduce: In this problem we count groups of 8.
+  GUIDE Teaching point: ★ 4 groups of 8: 32.
+  GUIDE How to do it: 1. Count the groups: 4.2. 4 × 8 = 32.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 4 groups of 8. | 4 × 8 = [32].”
+  TODAY goal: We find: how many?
+  TODAY steps: Count the groups: 4. | 4 × 8 = 32.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 2 ★★ | picture today: groups | source: guide
+  CARD: You DoThe 8 times-table2★★ Complete.40 ÷ 8 = 58 × 10 = 80Answer: 40. 10.
+  GUIDE Introduce: In this problem numbers are missing.
+  GUIDE Teaching point: ★★ 40 ÷ 8 = 5 and 8 × 10 = 80.
+  GUIDE How to do it: 1. Which number ÷ 8 is 5? 5 × 8.2. 8 × what = 80? 10.
+  GUIDE ELL Students say: Students say: “Divide *undoes* multiply. | 5 × 8 = 40, / so [40] ÷ 8 = 5. / 8 × [10] = 80.”
+  TODAY goal: We find: ? ÷ 8 = 5 8 × ? = 80
+  TODAY steps: Which number ÷ 8 is 5? 5 × 8. | 8 × what = 80? So 40 ÷ 8 = 5, 8 × 10 = 80.
+  TODAY why: Why? Point to one group.
+
+## youdo-4 | Extra Practice 5 ★★ | picture today: arr | source: guide
+  CARD: Extra PracticeThe 8 times-table5★★ Ali plants 8 rows of seeds. Each row has 4 seeds. How many seeds does Ali plant?32 seeds8 × 4 = 32Answer: 32 seeds
+  GUIDE Introduce: In this problem Ali plants rows of seeds.
+  GUIDE Teaching point: ★★ 8 rows of 4: 32 seeds (an assessment item: rows with no picture).
+  GUIDE How to do it: 1. 8 rows.2. 4 in each row.3. 8 × 4 = 32.
+  GUIDE ELL Students say: Students say: “*Multiply* is equal groups. / 8 rows, 4 in each. | 8 × 4 = [32]. / Ali plants [32] seeds.”
+  TODAY goal: We find: how many seeds does Ali plant?
+  TODAY steps: 8 rows. | 4 in each row. | 8 × 4 = 32.
+  TODAY why: Why? Point to one row of 4.
+
+## youdo-5 | Extra Practice 6 ★★ | picture today: choice | source: guide
+  CARD: Extra PracticeThe 8 times-table6★★ Which number is in the 8 times-table? Circle 1.a) 36b) 48c) 60Answer: b) 48
+  GUIDE Introduce: In this problem we find an 8s number.
+  GUIDE Teaching point: ★★ 48 = 6 × 8 (an assessment format: circle 1 answer).
+  GUIDE How to do it: 1. Count in 8s.2. 48 is there.3. Circle b.
+  GUIDE ELL Students say: Students say: “I *count in 8s*. / 8, 16, 24, 32, 40, 48. | 6 × 8 = 48. / I circle [b], [48].” Read the 3 choices aloud.
+  TODAY goal: We find: which number is in the 8 times-table? Then we circle it.
+  TODAY steps: Read the choices: a) 36, b) 48, c) 60. | Count in 8s. | 48 is there. | Circle b) 48.
+  TODAY why: Why? Point to the right answer.
+
+## youdo-6 | You Do 3 ★★★ | picture today: words | source: guide
+  CARD: You DoThe 8 times-table3★★★ Circle True or False for each one.9 × 8 = 72 True False64 ÷ 8 = 7 True False6 × 8 = 8 × 6 True FalseAnswer: True. False (64 ÷ 8 = 8). True.
+  GUIDE Introduce: In this problem we check 3 sentences.
+  GUIDE Teaching point: ★★★ True, false, true.
+  GUIDE How to do it: 1. Check each fact.2. Circle True or False.
+  GUIDE ELL Students say: Students say: “I check *each fact*. / 64 ÷ 8 = 8. | 9 × 8 = 72, [true]. / 64 ÷ 8 = 7, [false]. / The last is [true].” Teach True = right, False = not right.
+  TODAY goal: We decide: is it true? 9 × 8 = 72 64 ÷ 8 = 7 6 × 8 = 8 × 6.
+  TODAY steps: Check each fact. | Circle True or False.
+  TODAY why: 
+
+## youdo-7 | Extra Practice 7 ★★★ | picture today: pwb | source: guide
+  CARD: Extra PracticeThe 8 times-table7★★★ 5 big boats hold 8 people each. 8 small boats hold 4 people each. How many people is that altogether?Answer: 5 × 8 = 40; 8 × 4 = 32; 40 + 32 = 72 people
+  GUIDE Introduce: In this problem we solve a 2-step problem.
+  GUIDE Teaching point: ★★★ 5 × 8 = 40, 8 × 4 = 32, 40 + 32 = 72.
+  GUIDE How to do it: Step 1: 5 × 8 = 40.Step 2: 8 × 4 = 32.Step 3: 40 + 32 = 72.
+  GUIDE ELL Students say: Students say: “I find each part, / then *add* them. | 5 × 8 = [40]. / 8 × 4 = [32]. / 40 + 32 = [72] people.”
+  TODAY goal: We find: how many people is that altogether?
+  TODAY steps: Step 1: 5 × 8 = 40. | Step 2: 8 × 4 = 32. | Step 3: 40 + 32 = 72.
+  TODAY why: Why? Point to the whole bar.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Complete.8 × 6 = 4848 ÷ 8 = 6
+  GUIDE Introduce: In this problem we recall a fact and its inverse.
+  GUIDE Teaching point: 48 and 6: 8 × 6 = 48, so 48 ÷ 8 = 6.
+  GUIDE How to do it: Double 4 × 6 = 24: 48.48 ÷ 8: 6 × 8 = 48, so 6.
+  GUIDE ELL Students say: Students say: “Divide *undoes* multiply. | 8 × 6 = [48]. / 48 ÷ 8 = [6].” Read the question aloud.
+  TODAY goal: We find: 8 × 6 = ? 48 ÷ 8 = ?
+  TODAY steps: Double 4 × 6 = 24: 48. | 48 ÷ 8: 6 × 8 = 48, so 6. So 8 × 6 = 48, 48 ÷ 8 = 6.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: words | source: guide
+  CARD: 210 × 8 = 80. Use it to find 9 × 8. Explain.9 × 8 = 72
+  GUIDE Introduce: In this problem we use 10 × 8 = 80.
+  GUIDE Teaching point: 72: 9 × 8 is 1 less 8 than 10 × 8.
+  GUIDE How to do it: 1 less 8: 80 − 8.
+  GUIDE ELL Students say: Students say: “9 × 8 is / *1 less 8* than 10 × 8. | 80 − 8 = [72]. / 9 × 8 = [72].” Read the question aloud.
+  TODAY goal: We find: 9 × 8 = ?
+  TODAY steps: 1 less 8: 80 − 8. So 9 × 8 = 72.
+  TODAY why: 

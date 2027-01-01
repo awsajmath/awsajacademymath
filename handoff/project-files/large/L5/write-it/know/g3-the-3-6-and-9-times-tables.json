@@ -1,0 +1,193 @@
+{
+  "warm-0": {
+    "say": [
+      "Count in 10s, 7 times.",
+      "That is 7 jumps.",
+      "7 × 10 = 70."
+    ],
+    "answer": "7 × 10 = 70."
+  },
+  "warm-1": {
+    "say": [
+      "Not enough ones.",
+      "Exchange 1 ten for 10 ones.",
+      "12 − 8 = 4.",
+      "62 − 28 = 34."
+    ],
+    "answer": "62 − 28 = 34."
+  },
+  "warm-2": {
+    "say": [
+      "The note is QR 1.",
+      "The coins make 35 dh.",
+      "QR 1 and 35 dh."
+    ],
+    "answer": "The total is QR 1 and 35 dh."
+  },
+  "warm-3": {
+    "say": [
+      "Add the tens: 7 tens.",
+      "Keep the 5 ones.",
+      "45 + 30 = 75."
+    ],
+    "answer": "45 + 30 = 75."
+  },
+  "pre-0": {
+    "say": [
+      "Count in 3s, 5 times.",
+      "3, 6, 9, 12, 15.",
+      "5 × 3 = 15."
+    ],
+    "answer": "5 × 3 = 15."
+  },
+  "pre-1": {
+    "say": [
+      "Same as 2 × 12.",
+      "Count in 12s: 12, 24.",
+      "12 × 2 = 24."
+    ],
+    "answer": "12 × 2 = 24."
+  },
+  "pre-2": {
+    "say": [
+      "Count in 3s to 18.",
+      "18 is in the count.",
+      "18 is a multiple of 3."
+    ],
+    "answer": "Yes, 18 is a multiple of 3."
+  },
+  "ido-0": {
+    "say": [
+      "4 × 3 = 12.",
+      "Double 12 is 24.",
+      "Treble 12 is 36."
+    ],
+    "answer": "4 × 3 = 12, 4 × 6 = 24, 4 × 9 = 36."
+  },
+  "ido-1": {
+    "say": [
+      "Split 9 into 6 + 3.",
+      "6 × 4 = 24.",
+      "3 × 4 = 12.",
+      "24 + 12 = 36."
+    ],
+    "answer": "6 × 4 = 24, 3 × 4 = 12, 9 × 4 = 36."
+  },
+  "wedo-0": {
+    "say": [
+      "5 × 3 = 15.",
+      "Double 15 is 30.",
+      "Treble 15 is 45."
+    ],
+    "answer": "5 × 6 = 30 and 5 × 9 = 45."
+  },
+  "wedo-1": {
+    "say": [
+      "8 × 3 = 24.",
+      "Double 24 is 48.",
+      "8 × 6 = 48.",
+      "48 ÷ 6 = 8."
+    ],
+    "answer": "8 × 6 = 48 and 48 ÷ 6 = 8."
+  },
+  "wedo-2": {
+    "say": [
+      "Count in 6s to 30.",
+      "12 and 24 are there.",
+      "Circle 12 and 24."
+    ],
+    "answer": "We circle a) 12 and c) 24."
+  },
+  "wedo-3": {
+    "say": [
+      "9 is in the 3s.",
+      "9 is not in the 6s.",
+      "Tiny is wrong."
+    ],
+    "answer": "Tiny is wrong, so we circle False."
+  },
+  "youdo-0": {
+    "say": [
+      "2 × 3 = 6.",
+      "Double 6 is 12.",
+      "Treble 6 is 18."
+    ],
+    "answer": "2 × 6 = 12 and 2 × 9 = 18."
+  },
+  "youdo-1": {
+    "say": [
+      "7 × 3 = 21.",
+      "Double 21 is 42.",
+      "3 × 3 = 9.",
+      "Treble 9 is 27."
+    ],
+    "answer": "7 × 6 = 42 and 3 × 9 = 27."
+  },
+  "youdo-2": {
+    "say": [
+      "10 × 3 = 30.",
+      "Double 30 is 60.",
+      "Treble 30 is 90."
+    ],
+    "answer": "10 × 6 = 60 and 10 × 9 = 90."
+  },
+  "youdo-3": {
+    "say": [
+      "Count up in 6s.",
+      "To 36 is 6 jumps.",
+      "Count up in 9s.",
+      "To 63 is 7 jumps."
+    ],
+    "answer": "36 ÷ 6 = 6 and 63 ÷ 9 = 7."
+  },
+  "youdo-4": {
+    "say": [
+      "6 × 3 = 18.",
+      "Double 18 is 36.",
+      "6 × 6 = 36. Circle b."
+    ],
+    "answer": "6 × 6 is double 6 × 3, so we circle b."
+  },
+  "youdo-5": {
+    "say": [
+      "6 × 6 = 36. True.",
+      "4 × 9 = 36. False.",
+      "27 is 3 × 9. True."
+    ],
+    "answer": "6 × 6 = 36 is true, 4 × 9 = 32 is false, and 27 is a multiple of 3 and 9 is true."
+  },
+  "youdo-6": {
+    "say": [
+      "7 boxes of 6.",
+      "7 × 3 = 21.",
+      "Double 21 is 42.",
+      "42 − 12 = 30."
+    ],
+    "answer": "There are 30 muffins left."
+  },
+  "youdo-7": {
+    "say": [
+      "3 × 8 = 24.",
+      "Double 24 is 48.",
+      "The 6s are double, not half."
+    ],
+    "answer": "Tiny is wrong, because 6 × 8 = 48, not 12."
+  },
+  "exit-0": {
+    "say": [
+      "9 × 3 = 27.",
+      "Double 27 is 54.",
+      "Treble 27 is 81."
+    ],
+    "answer": "9 × 6 = 54 and 9 × 9 = 81."
+  },
+  "exit-1": {
+    "say": [
+      "Count up in 6s.",
+      "To 18 is 3 jumps.",
+      "Count up in 9s.",
+      "To 72 is 8 jumps."
+    ],
+    "answer": "18 ÷ 6 = 3 and 72 ÷ 9 = 8."
+  }
+}

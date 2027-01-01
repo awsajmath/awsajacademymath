@@ -1,0 +1,198 @@
+{
+ "warm-0": {
+  "say": [
+   "Start at 10.",
+   "Count back 3: 9, 8, 7.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
+ },
+ "warm-1": {
+  "say": [
+   "Count in 2s to 12.",
+   "That is 6 jumps.",
+   "12 ÷ 2 = 6."
+  ],
+  "answer": "12 ÷ 2 = 6."
+ },
+ "warm-2": {
+  "say": [
+   "Each coin is 10 dirhams.",
+   "Count in 10s: 10, 20, 30.",
+   "I have 30 dirhams."
+  ],
+  "answer": "The 3 coins make 30 dirhams."
+ },
+ "warm-3": {
+  "say": [
+   "Each number is 10 more.",
+   "60 + 10 = 70.",
+   "The missing number is 70."
+  ],
+  "answer": "The missing number is 70."
+ },
+ "pre-0": {
+  "say": [
+   "Each number is 5 more.",
+   "15 + 5 = 20.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "The missing number is 20."
+ },
+ "pre-1": {
+  "say": [
+   "4 groups of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "pre-2": {
+  "say": [
+   "Each plate has 5.",
+   "Count the plates: 1, 2, 3.",
+   "There are 3 groups of 5."
+  ],
+  "answer": "There are 3 groups of 5."
+ },
+ "ido-0": {
+  "say": [
+   "Ring groups of 5.",
+   "Count the groups: 3.",
+   "3 × 5 = 15.",
+   "So 15 ÷ 5 = 3."
+  ],
+  "answer": "There are 3 groups. 15 ÷ 5 = 3."
+ },
+ "ido-1": {
+  "say": [
+   "Share 10 into 5 groups.",
+   "Deal 1 to each group.",
+   "That is 2 each.",
+   "10 ÷ 5 = 2."
+  ],
+  "answer": "There are 2 in each group. 10 ÷ 5 = 2."
+ },
+ "ido-2": {
+  "say": [
+   "Jump in 5s to 30.",
+   "6 jumps of 5 make 30.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "wedo-0": {
+  "say": [
+   "Each coin is 5 dirhams.",
+   "Count in 5s to 25.",
+   "5 × 5 = 25.",
+   "So 25 ÷ 5 = 5."
+  ],
+  "answer": "There are 5 coins. 25 ÷ 5 = 5."
+ },
+ "wedo-1": {
+  "say": [
+   "4 rows of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "4 × 5 = 20.",
+   "So 20 ÷ 5 = 4."
+  ],
+  "answer": "4 × 5 = 20 and 20 ÷ 5 = 4."
+ },
+ "wedo-2": {
+  "say": [
+   "Count in 5s to 35.",
+   "That is 7 jumps, not 6.",
+   "7 × 5 = 35.",
+   "So it is false."
+  ],
+  "answer": "It is false. 35 ÷ 5 = 7."
+ },
+ "youdo-0": {
+  "say": [
+   "Ring groups of 5.",
+   "Count the groups: 2.",
+   "10 ÷ 5 = 2."
+  ],
+  "answer": "There are 2 groups. 10 ÷ 5 = 2."
+ },
+ "youdo-1": {
+  "say": [
+   "Each hand has 5 fingers.",
+   "Count in 5s to 30.",
+   "6 × 5 = 30.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "answer": "There are 6 hands. 30 ÷ 5 = 6."
+ },
+ "youdo-2": {
+  "say": [
+   "Count in 5s to 45.",
+   "That is 9 jumps.",
+   "9 × 5 = 45.",
+   "So 45 ÷ 5 = 9."
+  ],
+  "answer": "45 ÷ 5 = 9."
+ },
+ "youdo-3": {
+  "say": [
+   "5 children share 50 riyals.",
+   "Deal 1 to each child.",
+   "Each child gets 10 riyals."
+  ],
+  "answer": "Each child gets 10 riyals."
+ },
+ "youdo-4": {
+  "say": [
+   "6 groups of 5.",
+   "Count in 5s 6 times.",
+   "6 × 5 = 30.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "answer": "6 × 5 = 30 and 30 ÷ 5 = 6."
+ },
+ "youdo-5": {
+  "say": [
+   "Divide undoes multiply.",
+   "Look for a × fact.",
+   "7 × 5 = 35 helps."
+  ],
+  "answer": "a) 7 × 5 = 35 helps."
+ },
+ "youdo-6": {
+  "say": [
+   "Share 25 by 5 children.",
+   "Each child has 5.",
+   "Then 5 − 2 = 3.",
+   "Each child has 3 stickers."
+  ],
+  "answer": "Each child has 3 stickers now."
+ },
+ "youdo-7": {
+  "say": [
+   "Check with a × fact.",
+   "20 ÷ 5 = 4 is true.",
+   "50 ÷ 5 = 10 is true.",
+   "The other 2 are false."
+  ],
+  "answer": "20 ÷ 5 = 4 and 50 ÷ 5 = 10 are true."
+ },
+ "exit-0": {
+  "say": [
+   "20 birds in groups of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "That is 4 groups.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "There are 4 groups. 20 ÷ 5 = 4."
+ },
+ "exit-1": {
+  "say": [
+   "5 children share 40 pencils.",
+   "Deal 1 to each child.",
+   "Each child gets 8.",
+   "40 ÷ 5 = 8."
+  ],
+  "answer": "Each child gets 8 pencils. 40 ÷ 5 = 8."
+ }
+}

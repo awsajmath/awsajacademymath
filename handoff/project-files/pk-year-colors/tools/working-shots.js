@@ -1,0 +1,9 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();
+await Promise.all([['PK','old'],['PK','new'],['K','old'],['K','new'],['IV','new']].map(async([g,v])=>{const p=await b.newPage({serviceWorkers:'block',viewport:{width:1500,height:1100},deviceScaleFactor:g=='IV'||v=='dark'?1:2});
+if(v=='old')await p.route(u=>/^\/(index\.html|home\/(help\.css|pacing\.(css|js)))$/.test(u.pathname),(r)=>r.fulfill({path:'/tmp/w/old'+new URL(r.request().url()).pathname}));
+await p.goto('http://localhost:8123/index.html?layout=aplus&bar=simple');await p.evaluate(g=>localStorage.setItem('awsaj_route',JSON.stringify({g})),g=='IV'?'K':g);await p.reload();await p.waitForSelector('.do .pc-cell');await p.waitForTimeout(1200);
+if(g=='IV'){await p.click('[data-top-pathway=intervention]');await p.waitForTimeout(1500);await p.locator('[data-strand="counting-place-value"]').first().click();await p.waitForTimeout(2500);await p.locator('.do .pc-cell').first().scrollIntoViewIfNeeded();await p.evaluate(()=>document.querySelector('.pc-one').scrollIntoView());await p.waitForTimeout(400);await p.screenshot({path:'/tmp/w/f-iv.png'});return}
+if(v=='dark'){await p.click('[data-nav=school]').catch(()=>{});await p.waitForTimeout(400);const d=p.locator('#sbMore [data-lk=dark],[data-lk=dark]').first();if(await d.count())await d.evaluate(e=>e.click());else console.log('no dark');await p.waitForTimeout(500);await p.keyboard.press('Escape');await p.mouse.click(700,90)}
+if(g=='PK'){await p.locator('.gp-pace button',{hasText:'Essential'}).click();await p.waitForTimeout(300);await p.evaluate(()=>document.querySelectorAll('.do .pc-cell')[11].click())}
+await p.waitForTimeout(500);await p.evaluate(()=>document.querySelectorAll('body *').forEach(e=>{if(getComputedStyle(e).position==='fixed'&&e.id!=='maTop')e.style.visibility='hidden'}));
+await p.screenshot({path:`/tmp/w/f-${g}-${v}.png`,clip:{x:0,y:0,width:1500,height:g=='PK'?1010:770}})}));await b.close()})()

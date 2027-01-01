@@ -1,0 +1,239 @@
+## warm-0 | Warm-up 1 | picture today: arr | source: guide
+  CARD: 1Multiplication facts4 × 7 = 28
+  GUIDE Introduce: In this box we multiply.
+  GUIDE Teaching point: 4 × 7 is 4 groups of 7. × 4 is double, then double again.
+  GUIDE How to do it: Read 4 × 7.Think 4 groups of 7.Double 7 is 14. Double 14 is 28.Write 28.
+  GUIDE ELL Students say: Students say: “× 4 is *double*, / then double again. | Double 7 is 14. / Double 14 is 28. / 4 × 7 = [28].”
+  TODAY goal: We find: 4 × 7 = ?
+  TODAY steps: Read 4 × 7. | Think 4 groups of 7. | Double 7 is 14. Double 14 is 28. | Write 28. | Back to the whole: 4 × 7 = 28. | Check: count up in 4s to 28. So 4 × 7 = 28.
+  TODAY why: Why? Point to one row of 7.
+
+## warm-1 | Warm-up 2 | picture today: column | source: guide
+  CARD: 2Place value10 more than 485 = 495
+  GUIDE Introduce: In this box we find 10 more.
+  GUIDE Teaching point: 10 more changes the tens digit. The hundreds and ones stay the same.
+  GUIDE How to do it: Read 10 more than 485.Find the tens digit: 8.1 more ten: 9 tens.Write 495.
+  GUIDE ELL Students say: Students say: “*10 more* changes / the tens digit. | 8 tens become 9 tens. / 10 more than 485 / is [495].”
+  TODAY goal: We find the missing number.
+  TODAY steps: Read 10 more than 485. | Find the tens digit: 8. | 1 more ten: 9 tens. | Write 495.
+  TODAY why: Why? Point to the tens.
+
+## warm-2 | Warm-up 3 | picture today: column | source: guide
+  CARD: 3Add 3-digit numbers356 + 247 = 603
+  GUIDE Introduce: In this box we add 3-digit numbers.
+  GUIDE Teaching point: We exchange 10 ones for 1 ten and 10 tens for 1 hundred.
+  GUIDE How to do it: Write 356 + 247 in columns.Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten.Tens: 5 + 4 + 1 = 10. Exchange 10 tens for 1 hundred.Hundreds: 3 + 2 + 1 = 6: 603.
+  GUIDE ELL Students say: Students say: “I *exchange* 10 ones / for 1 ten, / and 10 tens for 1 hundred. | 356 + 247 = [603].”
+  TODAY goal: We find: 356 + 247 = ?
+  TODAY steps: Line up the digits. Ones under ones. | Ones: 6 + 7 = 13. | Exchange 10 ones for 1 ten. Write 3. | Write the new 1 above the tens. | Tens: 5 + 4 + 1 = 10. | Exchange 10 tens for 1 hundred. Write 0. | Write the new 1 above the hundreds. | Hundreds: 3 + 2 + 1 = 6. Write 6. So 356 + 247 = 603.
+  TODAY why: Why? Point to the 1 we wrote above the tens.
+
+## warm-3 | Warm-up 4 | picture today: round | source: guide
+  CARD: 4RoundingRound 467 to the nearest 10.470
+  GUIDE Introduce: In this box we round to the nearest 10.
+  GUIDE Teaching point: 467 is between 460 and 470. It is 3 away from 470, so it rounds to 470.
+  GUIDE How to do it: Find the tens before and after: 460 and 470.Is 467 closer to 460 or 470?7 ones: round up.Write 470.
+  GUIDE ELL Students say: Students say: “467 is between / 460 and 470. / 7 ones: I *round up*. | 467 rounds to [470].”
+  TODAY goal: We find: 467 to the nearest 10
+  TODAY steps: Circle the tens digit: 6. | Underline the decider next to it: 7. | You decide: is 7 Rest or Up? | 7 is 5 or more: Up! 6 tens rolls up to 7 tens. | Every digit after it turns to 0. So 467 rounds to 470.
+  TODAY why: Why? Check on the number line: 467 is nearer 470 than 460.
+
+## pre-0 | Check 5 | picture today: shift | source: guide
+  CARD: 57 × 10 = 70
+  GUIDE Introduce: In this problem we multiply by 10.
+  GUIDE Teaching point: 7 tens are 70: the 7 moves to the tens place.
+  GUIDE How to do it: Say “7 tens.”Write 70.
+  GUIDE ELL Students say: Students say: “7 tens is 70. / The 7 moves to the *tens* place. | 7 × 10 = [70].”
+  TODAY goal: We find: 7 × 10 = ?
+  TODAY steps: Say “7 tens.” | So 7 × 10 = 70.
+  TODAY why: Why? Point to the step that found the answer.
+
+## pre-1 | Check 6 | picture today: arr | source: guide
+  CARD: 67 × 2 = 14
+  GUIDE Introduce: In this problem we multiply by 2.
+  GUIDE Teaching point: 7 × 2 is double 7: 14.
+  GUIDE How to do it: 7 and 7 more.14.
+  GUIDE ELL Students say: Students say: “× 2 is *double*. | Double 7 is [14]. / 7 × 2 = [14].”
+  TODAY goal: We find: 7 × 2 = ?
+  TODAY steps: 7 and 7 more. | So 7 × 2 = 14.
+  TODAY why: Why? Point to one row of 7.
+
+## pre-2 | Check 7 | picture today: pv | source: guide
+  CARD: 7Double 18 = 36
+  GUIDE Introduce: In this problem we double.
+  GUIDE Teaching point: Double 18: double 10 is 20, double 8 is 16. 20 + 16 = 36.
+  GUIDE How to do it: Double the tens: 20.Double the ones: 16.Add: 36.
+  GUIDE ELL Students say: Students say: “I double the *tens*, / then the *ones*. | Double 10 is 20. / Double 8 is 16. / 20 + 16 = [36].”
+  TODAY goal: We double 18 = ?.
+  TODAY steps: Double the tens: 20. | Double the ones: 16. | Add. So Double 18 = 36.
+  TODAY why: Why? Point to the tens.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››12 times-table and division facts1Find 3 × 12. Each 12 is 1 ten and 2 ones.3 × 12 = 36Answer: 36
+  GUIDE Introduce: In this problem we find 3 × 12 with base 10.
+  GUIDE Teaching point: Each 12 is 1 ten and 2 ones. 3 tens = 30, 6 ones = 6. 30 + 6 = 36.
+  GUIDE How to do it: Point to each 12: “1 ten, 2 ones.”Count the tens: 30.Count the ones: 6.Add: 36.
+  GUIDE ELL Students say: Students say: “Each 12 is 1 *ten* / and 2 *ones*. | 3 tens = [30]. / 6 ones = [6]. / 3 × 12 = [36].”
+  TODAY goal: We find: 3 × 12 = ?
+  TODAY steps: Point to each 12: “1 ten, 2 ones.” | Count the tens: 30. | Count the ones: 6. | Add. So 3 × 12 = 36.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: guide
+  CARD: I Do››12 times-table and division facts2Find 6 × 12. Partition 12 into 10 and 2.TensOnes101110111011TensOnes1011101110116 × 10 = 606 × 2 = 1260 + 12 = 72Answer: 60, 12, 72
+  GUIDE Introduce: In this problem we find 6 × 12.
+  GUIDE Teaching point: 6 rows of 10, 1, 1. 6 tens = 60. 6 twos = 12. 60 + 12 = 72.
+  GUIDE How to do it: 6 × 10 = 60.6 × 2 = 12.60 + 12 = 72.
+  GUIDE ELL Students say: Students say: “I split 12 / into *10 and 2*. | 6 × 10 = [60]. / 6 × 2 = [12]. / 60 + 12 = [72].”
+  TODAY goal: We find: 6 × 10 = ? 6 × 2 = ? 60 + 12 = ?
+  TODAY steps: 6 × 10 = 60. | 6 × 2 = 12. | 60 + 12 = 72. So 6 × 10 = 60, 6 × 2 = 12, 60 + 12 = 72.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-2 | I Do 3 | picture today: pic | source: guide
+  CARD: I Do››12 times-table and division facts31 box holds 12 eggs. How many boxes for 24 eggs?24 ÷ 12 = 2Answer: 2 boxes
+  GUIDE Introduce: In this problem we divide by 12 by grouping.
+  GUIDE Teaching point: How many 12s make 24? 2 boxes of 12 make 24, so 24 ÷ 12 = 2.
+  GUIDE How to do it: Read: 24 eggs, 12 in a box.Ask: “How many 12s?”2 × 12 = 24.24 ÷ 12 = 2.
+  GUIDE ELL Students say: Students say: “*Divide* by 12 asks, / how many 12s? | 24 ÷ 12 = [2]. / There are [2] boxes.”
+  TODAY goal: We find: how many boxes for 24 eggs?
+  TODAY steps: Read: 24 eggs, 12 in a box. | Ask: “How many 12s?” | 2 × 12 = 24. | 24 ÷ 12 = 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››12 times-table and division facts112s are double 6s. Use 3 × 6 to find 3 × 12.6s6121824303612s122436486072double3 × 6 = 3 × 12 = Answer: 18, 36 (double 18 = 36)
+  GUIDE Introduce: In this problem we double the 6s.
+  GUIDE Teaching point: 12 is double 6, so 3 × 12 is double 3 × 6. 3 × 6 = 18. Double 18 = 36.
+  GUIDE How to do it: 3 × 6 = 18.Double 18: 36.3 × 12 = 36.
+  GUIDE ELL Students say: Students say: “12 is *double 6*. / So 12s are double 6s. | 3 × 6 = [18]. / Double 18 is [36]. / 3 × 12 = [36].”
+  TODAY goal: We find: 3 × 6 = ? 3 × 12 = ?
+  TODAY steps: 3 × 6 = 18. | Double 18: 36. | 3 × 12 = 36. So 3 × 6 = 18, 3 × 12 = 36.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: words | source: guide
+  CARD: We Do12 times-table and division facts2Which bar model shows 84 ÷ 12 as groups of 12? Circle it.84121212121212121212121212A12121212121212B121212121212Ca) Ab) Bc) CAnswer: B: 7 groups of 12 make 84, so 84 ÷ 12 = 7.
+  GUIDE Introduce: In this problem we choose a bar model.
+  GUIDE Teaching point: 84 ÷ 12 as grouping: groups of 12 that make 84. 7 × 12 = 84, so bar B.
+  GUIDE How to do it: Check each bar: parts × 12.A: 12 × 12 = 144.B: 7 × 12 = 84.Circle B.
+  GUIDE ELL Students say: Students say: “*Divide* by 12 asks, / how many 12s make 84? | [7] groups of 12 make 84. / 84 ÷ 12 = [7]. / I circle [B].”
+  TODAY goal: We find: which bar model shows 84 ÷ 12 as groups of 12?
+  TODAY steps: Check each bar: parts × 12. | A: 12 × 12 = 144. | B: 7 × 12 = 84. | Circle B.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: pic | source: guide
+  CARD: We Do12 times-table and division facts3Circle groups of 12. Each group is 1 ten and 2 ones.101010101111111148 ÷ 12 = 4Answer: 4
+  GUIDE Introduce: In this problem we circle groups of 12.
+  GUIDE Teaching point: Each 12 is 1 ten and 2 ones. 4 tens and 8 ones make 4 groups: 48 ÷ 12 = 4.
+  GUIDE How to do it: Circle 1 ten and 2 ones.Again until none are left.Count the groups: 4.
+  GUIDE ELL Students say: Students say: “Each 12 is 1 *ten* / and 2 *ones*. | There are [4] groups. / 48 ÷ 12 = [4].”
+  TODAY goal: We find: 48 ÷ 12 = ?
+  TODAY steps: Circle 1 ten and 2 ones. | Again until none are left. | Count the groups. So 48 ÷ 12 = 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | We Do 4 | picture today: words | source: guide
+  CARD: We Do12 times-table and division facts4Tiny says 7 × 12 = 7 × 10 + 2. Circle True or False. Explain.True False7 × 12 = 70 + 14= 84Answer: False. Both parts get 7: 7 × 10 + 7 × 2 = 70 + 14 = 84.
+  GUIDE Introduce: In this problem we check Tiny's work.
+  GUIDE Teaching point: 7 rows of 10, 1, 1: 7 tens and 7 twos. 70 + 14 = 84. Tiny added only 2.
+  GUIDE How to do it: 7 × 10 = 70.7 × 2 = 14.Write 70 + 14 = 84.84 is not 72, so False.
+  GUIDE ELL Students say: Students say: “I multiply *both parts* / by 7. / 7 × 10 and 7 × 2. | 70 + 14 = [84]. / Tiny is [false].”
+  TODAY goal: We decide: is it true? Tiny says 7 × 12 = 7 × 10 + 2.
+  TODAY steps: 7 × 10 = 70. | 7 × 2 = 14. | Write 70 + 14 = 84. | 84 is not 72, so False. So it is false: Tiny says 7 × 12 = 7 × 10 + 2.
+  TODAY why: 
+
+## youdo-0 | You Do 1 ★ | picture today: groups | source: guide
+  CARD: You Do12 times-table and division facts1★ 5 × 12 =Answer: 60 (50 + 10)
+  GUIDE Introduce: In this problem we multiply 5 by 12.
+  GUIDE Teaching point: 5 × 10 = 50, 5 × 2 = 10. 50 + 10 = 60.
+  GUIDE How to do it: 5 × 10 = 50.5 × 2 = 10.Add: 60.
+  GUIDE ELL Students say: Students say: “12 is *10 and 2*. | 5 × 10 = [50]. / 5 × 2 = [10]. / 5 × 12 = [60].”
+  TODAY goal: We find: 5 × 12 = ?
+  TODAY steps: 5 × 10 = 50. | 5 × 2 = 10. | Add: 60.
+  TODAY why: Why? Point to one group.
+
+## youdo-1 | Extra Practice 1 ★ | picture today: arr | source: guide
+  CARD: Extra Practice12 times-table and division facts1★ Find 4 × 12. Use the counters.10111011101110114 × 10 = 404 × 2 = 84 × 12 = 48Answer: 40, 8, 48
+  GUIDE Introduce: In this problem we use counters for 4 × 12.
+  GUIDE Teaching point: 4 tens = 40. 4 twos = 8. 40 + 8 = 48.
+  GUIDE How to do it: Count the tens.Count the ones.Add.
+  GUIDE ELL Students say: Students say: “Each 12 is 1 *ten* / and 2 *ones*. | 4 tens = [40]. / 4 twos = [8]. / 40 + 8 = [48].”
+  TODAY goal: We find: 4 × 10 = ? 4 × 2 = ? 4 × 12 = ?
+  TODAY steps: Count the tens. | Count the ones. | Add. | Back to the whole: 4 × 12 = 48. | Check: count up in 4s to 48. So 4 × 10 = 40, 4 × 2 = 8, 4 × 12 = 48.
+  TODAY why: Why? Point to the step that found the answer.
+
+## youdo-2 | Extra Practice 2 ★ | picture today: pic | source: guide
+  CARD: Extra Practice12 times-table and division facts2★ 1 box holds 12 eggs. How many boxes for 36 eggs?36 ÷ 12 = 3Answer: 3 boxes
+  GUIDE Introduce: In this problem we divide eggs into boxes.
+  GUIDE Teaching point: How many 12s in 36? 3 × 12 = 36, so 3 boxes.
+  GUIDE How to do it: Ask: how many 12s?3 × 12 = 36.3 boxes.
+  GUIDE ELL Students say: Students say: “*Divide* by 12 asks, / how many 12s? | 36 ÷ 12 = [3]. / There are [3] boxes.”
+  TODAY goal: We find: how many boxes for 36 eggs?
+  TODAY steps: Ask: how many 12s? | 3 × 12 = 36. | 3 boxes. So 36 ÷ 12 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | You Do 2 ★★ | picture today: words | source: guide
+  CARD: You Do12 times-table and division facts2★★ Circle all the facts that equal 96.a) 8 × 12b) 12 × 8c) 9 × 12d) 10 × 12Answer: a) 8 × 12 and b) 12 × 8
+  GUIDE Introduce: In this problem we circle all facts that equal 96.
+  GUIDE Teaching point: 8 × 12 = 80 + 16 = 96. 12 × 8 is the same. 9 × 12 = 108, 10 × 12 = 120.
+  GUIDE How to do it: Work out each fact.Circle every 96.
+  GUIDE ELL Students say: Students say: “The numbers change places. / The *answer stays* the same. | 8 × 12 = [96]. / 12 × 8 = [96]. / I circle [a] and [b].”
+  TODAY goal: We circle all the facts that equal 96.
+  TODAY steps: Work out each fact. | Circle every 96.
+  TODAY why: 
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: words | source: guide
+  CARD: Extra Practice12 times-table and division facts3★★ Complete. Partition 12 into 10 and 2.9 × 12 = 9 × 10 + 9 × 2= 90 + 18 = 108Answer: 90 + 18 = 108
+  GUIDE Introduce: In this problem we partition 9 × 12.
+  GUIDE Teaching point: 9 × 10 = 90. 9 × 2 = 18. 90 + 18 = 108.
+  GUIDE How to do it: 9 × 10.9 × 2.Add.
+  GUIDE ELL Students say: Students say: “I split 12 / into *10 and 2*. | 9 × 10 = [90]. / 9 × 2 = [18]. / 90 + 18 = [108].”
+  TODAY goal: We find: 9 × 12 = 9 × 10 + 9 × 2 = ? + ? = ?
+  TODAY steps: 9 × 10. | 9 × 2. | Add. So 9 × 12 = 9 × 10 + 9 × 2 = 90 + 18 = 108.
+  TODAY why: 
+
+## youdo-5 | Extra Practice 4 ★★ | picture today: words | source: guide
+  CARD: Extra Practice12 times-table and division facts4★★ 1 pack has 12 pens. The teacher buys 6 packs. The teacher gives 20 pens to Class A. How many pens are left?52 pensAnswer: 52 pens (6 × 12 = 72, 72 − 20 = 52)
+  GUIDE Introduce: In this problem we find the pens left.
+  GUIDE Teaching point: 6 packs of 12: 60 + 12 = 72 pens. 72 − 20 = 52 pens left.
+  GUIDE How to do it: 6 × 12 = 72.72 − 20 = 52.
+  GUIDE ELL Students say: Students say: “First I *multiply*. / Then I take away 20. | 6 × 12 = [72]. / 72 − 20 = [52]. / [52] pens are left.”
+  TODAY goal: We find: how many pens are left?
+  TODAY steps: 6 × 12 = 72. | 72 − 20 = 52. So 52 pens are left.
+  TODAY why: 
+
+## youdo-6 | You Do 3 ★★★ | picture today: column | source: guide
+  CARD: You Do12 times-table and division facts3★★★ Use Tiny's method: 13 × 12 = 13 × 10 + 13 × 2.13 × 12 = 130 + 26 = 156Answer: 130 + 26 = 156
+  GUIDE Introduce: In this problem we use Tiny's method for 13 × 12.
+  GUIDE Teaching point: 13 × 10 = 130. 13 × 2 = 26. 130 + 26 = 156.
+  GUIDE How to do it: 13 × 10 = 130.13 × 2 = 26.Add: 156.
+  GUIDE ELL Students say: Students say: “I split 12 / into *10 and 2*. | 13 × 10 = [130]. / 13 × 2 = [26]. / 130 + 26 = [156].”
+  TODAY goal: We find: 13 × 12 = ? + ? = ?
+  TODAY steps: 13 × 10 = 130. | 13 × 2 = 26. | Add. So 13 × 12 = 130 + 26 = 156.
+  TODAY why: Why? Point to the tens.
+
+## youdo-7 | Extra Practice 5 ★★★ | picture today: column | source: guide
+  CARD: Extra Practice12 times-table and division facts5★★★ 1 notebook costs QR 12. Ali buys 3 notebooks. Ali pays with QR 50. How much change does Ali get?QR 14Answer: QR 14 (3 × 12 = 36, 50 − 36 = 14)
+  GUIDE Introduce: In this problem we find the change.
+  GUIDE Teaching point: 3 notebooks: 3 × 12 = QR 36. Change: 50 − 36 = QR 14.
+  GUIDE How to do it: 3 × 12 = 36.50 − 36 = 14.
+  GUIDE ELL Students say: Students say: “First I *multiply*. / Then I take it from 50. | 3 × 12 = [36]. / 50 − 36 = [14]. / The change is QR [14].”
+  TODAY goal: We find: how much change does Ali get?
+  TODAY steps: 3 × 12 = 36. | 50 − 36 = 14. So Ali gets 14 change.
+  TODAY why: Why? Point to the tens.
+
+## exit-0 | Exit 1 | picture today: groups | source: guide
+  CARD: 1Multiply or divide.5 × 7 = 35 24 ÷ 8 = 312 × 10 = 120 90 ÷ 9 = 10
+  GUIDE Introduce: In this problem we check mixed facts.
+  GUIDE Teaching point: 5 × 7 = 35. 24 ÷ 8 = 3 because 8 × 3 = 24. 12 × 10 = 120. 90 ÷ 9 = 10 because 9 × 10 = 90. ÷ undoes ×.
+  GUIDE How to do it: Read the sign first.For ÷, think of the × fact.Write each answer.
+  GUIDE ELL Students say: Students say: “I read the *sign* first. / *Divide undoes multiply*. | The answers are / [35], [3], [120] / and [10].” Read each fact aloud.
+  TODAY goal: We find: 5 × 7 = ? 24 ÷ 8 = ? 12 × 10 = ? 90 ÷ 9 = ?
+  TODAY steps: Read the sign first. | For ÷, think of the × fact. | Write each answer. So 5 × 7 = 35, 24 ÷ 8 = 3, 12 × 10 = 120, 90 ÷ 9 = 10.
+  TODAY why: Why? Point to one group.
+
+## exit-1 | Exit 2 | picture today: words | source: guide
+  CARD: 2Find 11 × 12. Partition 12 into 10 and 2.11 × 10 + 11 × 2= 110 + 22 = 132
+  GUIDE Introduce: In this problem we partition 11 × 12.
+  GUIDE Teaching point: 12 is 10 and 2, so 11 × 12 is 11 × 10 and 11 × 2: 110 + 22 = 132.
+  GUIDE How to do it: 11 × 10 = 110.11 × 2 = 22.Add: 132.
+  GUIDE ELL Students say: Students say: “I split 12 / into *10 and 2*. | 11 × 10 = [110]. / 11 × 2 = [22]. / 110 + 22 = [132].” Read the question aloud.
+  TODAY goal: We find: 11 × 10 + 11 × 2 = ? + ? = ?
+  TODAY steps: 11 × 10 = 110. | 11 × 2 = 22. | Add. So 11 × 10 + 11 × 2 = 110 + 22 = 132.
+  TODAY why: 

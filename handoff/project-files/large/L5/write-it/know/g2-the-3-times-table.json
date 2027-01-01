@@ -1,0 +1,194 @@
+{
+ "warm-0": {
+  "say": [
+   "The long hand is on 12.",
+   "That means o'clock.",
+   "It is 2 o'clock."
+  ],
+  "answer": "The time is 2 o'clock."
+ },
+ "warm-1": {
+  "say": [
+   "Start with the greatest coin.",
+   "25, 35, 45, 46, 47.",
+   "There are 47 dirhams."
+  ],
+  "answer": "The money is 47 dirhams."
+ },
+ "warm-2": {
+  "say": [
+   "One end is at 0.",
+   "The other end is at 7.",
+   "The pencil is 7 cm long."
+  ],
+  "answer": "The pencil is 7 cm long."
+ },
+ "warm-3": {
+  "say": [
+   "Gets more means add.",
+   "4 + 5 = 9.",
+   "30 + 20 = 50.",
+   "34 + 25 = 59."
+  ],
+  "answer": "Ali has 59 stickers now."
+ },
+ "pre-0": {
+  "say": [
+   "Add 3 each time.",
+   "18 + 3 = 21.",
+   "12, 15, 18, 21."
+  ],
+  "answer": "The numbers are 12, 15, 18, 21."
+ },
+ "pre-1": {
+  "say": [
+   "5 groups of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 × 3 = 15."
+ },
+ "pre-2": {
+  "say": [
+   "Each circle is 1 group of 3.",
+   "Count the circles.",
+   "There are 4 groups of 3."
+  ],
+  "answer": "There are 4 groups of 3."
+ },
+ "ido-0": {
+  "say": [
+   "4 × 3 = 12.",
+   "3 × 4 = 12.",
+   "12 ÷ 3 = 4.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "4 × 3 = 12, 3 × 4 = 12, 12 ÷ 3 = 4, and 12 ÷ 4 = 3."
+ },
+ "ido-1": {
+  "say": [
+   "12 groups is 10 and 2.",
+   "10 × 3 = 30.",
+   "2 × 3 = 6.",
+   "30 + 6 = 36."
+  ],
+  "answer": "12 × 3 = 36."
+ },
+ "wedo-0": {
+  "say": [
+   "Add 3 each time.",
+   "3, 6, 9, 12, 15, 18.",
+   "21, 24, 27, 30, 33, 36."
+  ],
+  "answer": "The missing numbers are 9, 15, 21, 24, 30, 36."
+ },
+ "wedo-1": {
+  "say": [
+   "7 groups, 3 in each.",
+   "Count in 3s.",
+   "7 × 3 = 21."
+  ],
+  "answer": "There are 21 counters."
+ },
+ "wedo-2": {
+  "say": [
+   "Shade every third number.",
+   "3, 6, 9, 12, 15.",
+   "18, 21, 24, 27, 30."
+  ],
+  "answer": "We shade 3, 6, 9, 12, 15, 18, 21, 24, 27, 30."
+ },
+ "wedo-3": {
+  "say": [
+   "Count in 3s.",
+   "9 × 3 = 27.",
+   "18 ÷ 3 = 6.",
+   "3 × 10 = 30."
+  ],
+  "answer": "9 × 3 = 27, 18 ÷ 3 = 6, and 3 × 10 = 30."
+ },
+ "youdo-0": {
+  "say": [
+   "5 groups, 3 in each.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "5 groups of 3 = 15, so 5 × 3 = 15."
+ },
+ "youdo-1": {
+  "say": [
+   "Add 3 each time.",
+   "0, 3, 6, 9, 12.",
+   "15, 18, 21."
+  ],
+  "answer": "The missing numbers are 9, 12, 18, 21."
+ },
+ "youdo-2": {
+  "say": [
+   "Count in 3s.",
+   "2 × 3 = 6.",
+   "6 × 3 = 18.",
+   "10 × 3 = 30."
+  ],
+  "answer": "2 × 3 = 6, 6 × 3 = 18, and 10 × 3 = 30."
+ },
+ "youdo-3": {
+  "say": [
+   "5 columns of 3.",
+   "5 × 3 = 15.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "5 × 3 = 15 and 15 ÷ 3 = 5."
+ },
+ "youdo-4": {
+  "say": [
+   "15 ÷ 3 = 5.",
+   "3 × 8 = 24.",
+   "0 groups of 3 is 0."
+  ],
+  "answer": "15 ÷ 3 = 5, 3 × 8 = 24, and 0 × 3 = 0."
+ },
+ "youdo-5": {
+  "say": [
+   "6 parts of 3.",
+   "3, 6, 9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "The missing value is 18."
+ },
+ "youdo-6": {
+  "say": [
+   "7 × 3 = 21.",
+   "9 + 9 + 9 = 27.",
+   "27 is more than 21.",
+   "Eva has more."
+  ],
+  "answer": "Mo has 21 and Eva has 27, so Eva has more."
+ },
+ "youdo-7": {
+  "say": [
+   "12 × 3 = 36.",
+   "13 × 3 = 39.",
+   "11 × 3 = 33.",
+   "3 × 15 = 45."
+  ],
+  "answer": "13 × 3 = 39, 11 × 3 = 33, and 3 × 15 = 45."
+ },
+ "exit-0": {
+  "say": [
+   "6 groups of 3.",
+   "6 × 3 = 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "6 × 3 = 18 and 18 ÷ 3 = 6."
+ },
+ "exit-1": {
+  "say": [
+   "12 × 3 = 36.",
+   "2 × 3 = 6.",
+   "36 + 6 = 42.",
+   "14 × 3 = 42."
+  ],
+  "answer": "14 × 3 = 42."
+ }
+}

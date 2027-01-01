@@ -1,0 +1,189 @@
+## warm-0 | Warm-up 1 | picture today: pic | source: guide
+  CARD: 1NumberCount the counters.7
+  GUIDE Introduce: In this box we count the counters.
+  GUIDE Teaching point: A ten frame row is 5, so we count on from 5.
+  GUIDE How to do it: Count the top row: 5.Count on the bottom row: 6, 7.Write 7.
+  GUIDE ELL Students say: Students say: “The top row is *5*. / I count on: 6, 7. | There are [7] counters.”
+  TODAY goal: We count the counters.
+  TODAY steps: Count the top row: 5. | Count on the bottom row: 6, 7. | So there are 7 counters.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-1 | Warm-up 2 | picture today: pic | source: guide
+  CARD: 2ShapeCircle the square.the square (3rd shape)
+  GUIDE Introduce: In this box we find the square.
+  GUIDE Teaching point: A square has 4 straight sides, all the same length.
+  GUIDE How to do it: Look at each shape.Count the sides.4 equal sides: circle the square.
+  GUIDE ELL Students say: Students say: “A square has *4 sides*, / all the same length. | The square is / [the 3rd shape].”
+  TODAY goal: We circle the square.
+  TODAY steps: Look at each shape. | Count the sides. | 4 equal sides: circle the square.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: pv | source: guide
+  CARD: 3CompareCircle the bigger number.191519
+  GUIDE Introduce: In this box we find the bigger number.
+  GUIDE Teaching point: Same tens, so the ones decide: 19 is bigger.
+  GUIDE How to do it: Read 19 and 15.Both have 1 ten. 9 ones is more than 5.Circle 19.
+  GUIDE ELL Students say: Students say: “Both have 1 ten. / 9 ones is *more* than 5. | [19] is greater / than 15.”
+  TODAY goal: We circle the bigger number. Then we circle it.
+  TODAY steps: Read 19 and 15. | Both have 1 ten. 9 ones is more than 5. | Circle 19.
+  TODAY why: Why? Point to the tens.
+
+## warm-3 | Warm-up 4 | picture today: seq | source: guide
+  CARD: 4Count in 10sCount in 10s: 50, 60, 70, 80506080
+  GUIDE Introduce: In this box we count in 10s.
+  GUIDE Teaching point: Counting in 10s adds 1 ten each time.
+  GUIDE How to do it: Read 50, 60.Say the next ten: 70.Check: 80 comes next.
+  GUIDE ELL Students say: Students say: “Counting in 10s / adds *1 ten* each time. | 50, 60, [70].”
+  TODAY goal: We count in 10s: 50, 60, ? , 80.
+  TODAY steps: Find the rule. 50 to 60 is + 10. | Start at 50. | 50 + 10 = 60. | What comes next? Each number is 10 more. 60 + 10 = ? | 60 + 10 = 70. Write 70. | Check: 70 + 10 = 80. It fits. So the numbers are 50, 60, 70, 80.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-0 | Check 5 | picture today: seq | source: guide
+  CARD: 5Count in 2s: 2, 4, 6, 8
+  GUIDE Introduce: In this problem we count in 2s.
+  GUIDE Teaching point: Count in 2s: each step is 2 more.
+  GUIDE How to do it: Say 2, 4, 6.Count on 2 more: 7, 8.Circle 8.
+  GUIDE ELL Students say: Students say: “Count in 2s: / each step is *2 more*. | 2, 4, 6, [8].” Whisper the odd numbers, say the even ones loud.
+  TODAY goal: We count in 2s: 2, 4, 6, ?.
+  TODAY steps: Start at 2. | 2 + 2 = 4. | 4 + 2 = 6. | What comes next? Each number is 2 more. 6 + 2 = ? | 6 + 2 = 8. Write 8. So the numbers are 2, 4, 6, 8.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-1 | Check 6 | picture today: seq | source: guide
+  CARD: 6Count in 5s: 5, 10, 15, 20
+  GUIDE Introduce: In this problem we count in 5s.
+  GUIDE Teaching point: Count in 5s: each step is 5 more.
+  GUIDE How to do it: Say 5, 10, 15.5 more: 20.Circle 20.
+  GUIDE ELL Students say: Students say: “Count in 5s: / each step is *5 more*. | 5, 10, 15, [20].” Show a hand of 5 for each step.
+  TODAY goal: We count in 5s: 5, 10, 15, ?.
+  TODAY steps: Start at 5. | 5 + 5 = 10. | 10 + 5 = 15. | What comes next? Each number is 5 more. 15 + 5 = ? | 15 + 5 = 20. Write 20. So the numbers are 5, 10, 15, 20.
+  TODAY why: Why? Point to one jump of the rule.
+
+## pre-2 | Check 7 | picture today: pic | source: guide
+  CARD: 7How many counters?6
+  GUIDE Introduce: In this problem we count the counters.
+  GUIDE Teaching point: Count a small set in rows.
+  GUIDE How to do it: Touch each counter.Count: 6.Write 6.
+  GUIDE ELL Students say: Students say: “I count *row by row*. / I touch each one once. | There are [6] counters.”
+  TODAY goal: We find: how many counters?
+  TODAY steps: Touch each counter. | Count: 6. | So there are 6 counters.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-0 | I Do 1 | picture today: pic | source: guide
+  CARD: I Do››Make arrays1Circle the rows. Complete the sentences.There are 3 rows of 5.There are 15 in all.Answer: 3 rows of 5. 15 in all.
+  GUIDE Introduce: In this problem we loop the rows of stars.
+  GUIDE Teaching point: Rows go across; each row has the same number.
+  GUIDE How to do it: Loop each row: across.Count the rows: 3.Count 1 row: 5.Count in 5s: 5, 10, 15.
+  GUIDE ELL Students say: Students say: “*Rows* go across. / Each row has 5. | [3] rows of 5. / 5, 10, 15. / [15] in all.”
+  TODAY goal: We circle the rows.
+  TODAY steps: Loop each row: across. | Count the rows: 3. | Count 1 row: 5. | Count in 5s: 5, 10, 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: pic | source: guide
+  CARD: I Do››Make arrays2Circle the columns. Complete the sentences.There are 5 columns of 3.There are 15 in all.Answer: 5 columns of 3. 15 in all.
+  GUIDE Introduce: In this problem we loop the columns.
+  GUIDE Teaching point: Columns go down. The same array: 5 columns of 3 is also 15.
+  GUIDE How to do it: Loop each column: down.Count the columns: 5.Count 1 column: 3.Count all: 15.
+  GUIDE ELL Students say: Students say: “*Columns* go down. / It is the same array. | [5] columns of 3. / [15] in all.” Sweep a hand down each column.
+  TODAY goal: We circle the columns.
+  TODAY steps: Loop each column: down. | Count the columns: 5. | Count 1 column: 3. | Count all: 15.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: pic | source: guide
+  CARD: We Do››Make arrays1Circle each column of apples.4 columnsAnswer: 4 columns (of 3)
+  GUIDE Introduce: In this problem we loop each column of apples.
+  GUIDE Teaching point: Columns go down.
+  GUIDE How to do it: Loop a column: top to bottom.Count the columns: 4.Each column has 3.
+  GUIDE ELL Students say: Students say: “*Columns* go down. | There are [4] columns / of 3.”
+  TODAY goal: We circle each column of apples.
+  TODAY steps: Loop a column: top to bottom. | Count the columns: 4. | Each column has 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: pic | source: guide
+  CARD: We DoMake arrays2Is it an array?YesNoAnswer: No. The rows are not equal (5 and 4).
+  GUIDE Introduce: In this problem we decide if it is an array.
+  GUIDE Teaching point: An array needs equal rows.
+  GUIDE How to do it: Count the top row: 5.Count the bottom row: 4.Not equal: No.
+  GUIDE ELL Students say: Students say: “An *array* needs / equal rows. | 5 and 4 are not equal. / It is [not] an array.”
+  TODAY goal: We decide: is it an array? Then we circle it.
+  TODAY steps: Count the top row: 5. | Count the bottom row: 4. | Not equal: No. Circle No.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | Extra Practice 1 | picture today: words | source: guide
+  CARD: We DoMake arrays32 birds in each tree. 5 trees. Draw the array.10 in allAnswer: 5 rows of 2 (or 2 rows of 5). 10 in all.
+  GUIDE Introduce: In this problem we draw an array for the birds.
+  GUIDE Teaching point: A story can make an array: 5 rows of 2.
+  GUIDE How to do it: Each tree is a row.Draw 2 dots in each row.Draw 5 rows.Count in 2s: 10.
+  GUIDE ELL Students say: Students say: “Each tree is a *row*. / 2 birds in each row. | [5] rows of 2. / 2, 4, 6, 8, 10. / [10] in all.” Act it out: 2 fingers for each tree.
+  TODAY goal: We draw the array.
+  TODAY steps: Each tree is a row. | Draw 2 dots in each row. | Draw 5 rows. | Count in 2s: 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: pic | source: guide
+  CARD: You DoMake arrays1★ Circle each row of candies.3 rowsAnswer: 3 rows (of 4)
+  GUIDE Introduce: In this problem we loop each row of candies.
+  GUIDE Teaching point: ★ Rows go across.
+  GUIDE How to do it: Loop a row: across.Count the rows: 3.
+  GUIDE ELL Students say: Students say: “*Rows* go across. | There are [3] rows.”
+  TODAY goal: We circle each row of candies.
+  TODAY steps: Loop a row: across. | Count the rows: 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★ | picture today: pic | source: guide
+  CARD: You DoMake arrays2★ How many counters?2 rows of 510 in allAnswer: 2 rows of 5. 10 in all.
+  GUIDE Introduce: In this problem we count the rows and the counters.
+  GUIDE Teaching point: ★ Rows, then in all.
+  GUIDE How to do it: Count the rows: 2.Count 1 row: 5.Count in 5s: 5, 10.
+  GUIDE ELL Students say: Students say: “I count the *rows*, / then in all. | [2] rows of 5. / [10] in all.”
+  TODAY goal: We find: how many counters?
+  TODAY steps: Count the rows: 2. | Count 1 row: 5. | Count in 5s: 5, 10.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | You Do 3 ★★ | picture today: pic | source: guide
+  CARD: You DoMake arrays3★★ Circle the array.leftrightAnswer: right (3 equal rows of 3)
+  GUIDE Introduce: In this problem we find the array.
+  GUIDE Teaching point: ★★ Equal rows make an array.
+  GUIDE How to do it: Count each row on the left.Count each row on the right.Circle the one with equal rows.
+  GUIDE ELL Students say: Students say: “*Equal rows* / make an array. | The [right] one / has 3 rows of 3.”
+  TODAY goal: We circle the array. Then we circle it.
+  TODAY steps: Count each row on the left. | Count each row on the right. | Circle the one with equal rows. Circle right.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | Extra Practice 2 ★★ | picture today: count | source: guide
+  CARD: Extra PracticeMake arrays2★★ Complete. Count in 10s.4 rows of 1040 in allAnswer: 4 rows of 10. 40 in all.
+  GUIDE Introduce: In this problem we count 4 rows of 10.
+  GUIDE Teaching point: ★★ Rows of 10: count in 10s.
+  GUIDE How to do it: Count the rows: 4.Each row is 10.Count in 10s: 10, 20, 30, 40.
+  GUIDE ELL Students say: Students say: “Rows of 10: / I count in *10s*. | [4] rows of 10. / 10, 20, 30, 40. / [40] in all.”
+  TODAY goal: We count in 10s.
+  TODAY steps: Count the rows: 4. | Each row is 10. | Count in 10s: 10, 20, 30, 40.
+  TODAY why: Why? Point to the last one we counted.
+
+## youdo-4 | Extra Practice 3 ★★ | picture today: pic | source: guide
+  CARD: Extra PracticeMake arrays3★★ How many columns?6 columns of 2Answer: 6 columns of 2
+  GUIDE Introduce: In this problem we count the columns of cakes.
+  GUIDE Teaching point: ★★ Columns go down.
+  GUIDE How to do it: Loop each column: down.Count the columns: 6.Each column has 2.
+  GUIDE ELL Students say: Students say: “*Columns* go down. | There are [6] columns / of 2.”
+  TODAY goal: We find: how many columns?
+  TODAY steps: Loop each column: down. | Count the columns: 6. | Each column has 2.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-5 | Extra Practice 4 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeMake arrays4★★★ Draw an array. 3 rows of 2.6 in allAnswer: 3 rows of 2 dots. 6 in all.
+  GUIDE Introduce: In this problem we draw our own array.
+  GUIDE Teaching point: ★★★ Make an array from words.
+  GUIDE How to do it: Draw 1 row of 2 dots.Draw 2 more rows of 2.Count: 2, 4, 6.
+  GUIDE ELL Students say: Students say: “Each row has / the *same* number. | 3 rows of 2: / 2, 4, 6. / [6] in all.”
+  TODAY goal: We draw an array.
+  TODAY steps: Draw 1 row of 2 dots. | Draw 2 more rows of 2. | Count: 2, 4, 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: pic | source: guide
+  CARD: 1Complete the sentences.There are 2 rows of 4 .There are 8 in all.
+  GUIDE Introduce: In this problem we read an array in rows.
+  GUIDE Teaching point: Read an array: rows, each row, in all.
+  GUIDE How to do it: Count the rows: 2.Count 1 row: 4.Count all: 8.
+  GUIDE ELL Students say: Students say: “I count the *rows*, / then each row, / then in all. | [2] rows of 4. / [8] in all.” Read aloud.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Count the rows: 2. | Count 1 row: 4. | Count all: 8.
+  TODAY why: Why? Point to the part of the picture that shows it.

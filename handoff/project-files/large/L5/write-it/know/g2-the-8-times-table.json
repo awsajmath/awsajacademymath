@@ -1,0 +1,201 @@
+{
+ "warm-0": {
+  "say": [
+   "7 groups of 2.",
+   "Count in 2s.",
+   "7 × 2 = 14."
+  ],
+  "answer": "7 × 2 = 14."
+ },
+ "warm-1": {
+  "say": [
+   "How many tens make 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
+ },
+ "warm-2": {
+  "say": [
+   "3 groups of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "warm-3": {
+  "say": [
+   "46 is 40, 3 and 3.",
+   "83 − 40 = 43.",
+   "43 − 3 = 40.",
+   "40 − 3 = 37."
+  ],
+  "answer": "83 − 46 = 37."
+ },
+ "pre-0": {
+  "say": [
+   "2 groups of 8.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "2 × 8 = 16."
+ },
+ "pre-1": {
+  "say": [
+   "How many 8s in 16?",
+   "8, 16.",
+   "16 ÷ 8 = 2."
+  ],
+  "answer": "16 ÷ 8 = 2."
+ },
+ "pre-2": {
+  "say": [
+   "4 groups of 4.",
+   "4, 8, 12, 16.",
+   "4 × 4 = 16."
+  ],
+  "answer": "4 × 4 = 16."
+ },
+ "ido-0": {
+  "say": [
+   "Add 8 each time.",
+   "24, 32, 40.",
+   "48, 56, 64."
+  ],
+  "answer": "The missing numbers are 32, 40, 48, 56, 64."
+ },
+ "ido-1": {
+  "say": [
+   "3 × 8 = 24.",
+   "8 × 3 = 24.",
+   "24 ÷ 8 = 3.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "3 × 8 = 24, 8 × 3 = 24, 24 ÷ 8 = 3, and 24 ÷ 3 = 8."
+ },
+ "ido-2": {
+  "say": [
+   "5 × 8 = 40.",
+   "2 more 8s is 16.",
+   "40 + 16 = 56.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "wedo-0": {
+  "say": [
+   "Jump 8 each time.",
+   "7 jumps from 0.",
+   "7 × 8 = 56."
+  ],
+  "answer": "Amir ends at 56."
+ },
+ "wedo-1": {
+  "say": [
+   "Count in 8s.",
+   "6 × 8 = 48.",
+   "7 × 8 = 56.",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "6 × 8 = 48, 7 × 8 = 56, and 72 ÷ 8 = 9."
+ },
+ "wedo-2": {
+  "say": [
+   "5 boats, 8 in each.",
+   "8, 16, 24, 32, 40.",
+   "5 × 8 = 40."
+  ],
+  "answer": "There are 40 people."
+ },
+ "wedo-3": {
+  "say": [
+   "8 × 4 = 32.",
+   "4 × 8 = 32.",
+   "32 is in both tables.",
+   "Kim is right."
+  ],
+  "answer": "Yes, Kim is right, because 32 is in both tables."
+ },
+ "youdo-0": {
+  "say": [
+   "Count back in 8s.",
+   "8 less each time.",
+   "72, 64, 56, 48."
+  ],
+  "answer": "The missing numbers are 72, 64, 56, 48."
+ },
+ "youdo-1": {
+  "say": [
+   "Count in 8s.",
+   "4 × 8 = 32.",
+   "8 × 8 = 64."
+  ],
+  "answer": "4 × 8 = 32 and 8 × 8 = 64."
+ },
+ "youdo-2": {
+  "say": [
+   "4 groups of 8.",
+   "8, 16, 24, 32.",
+   "4 × 8 = 32."
+  ],
+  "answer": "There are 32."
+ },
+ "youdo-3": {
+  "say": [
+   "5 groups of 8 is 40.",
+   "40 ÷ 8 = 5.",
+   "8 × 10 = 80."
+  ],
+  "answer": "40 ÷ 8 = 5 and 8 × 10 = 80."
+ },
+ "youdo-4": {
+  "say": [
+   "8 rows, 4 in each.",
+   "Count in 4s.",
+   "8 × 4 = 32."
+  ],
+  "answer": "Ali plants 32 seeds."
+ },
+ "youdo-5": {
+  "say": [
+   "Count in 8s.",
+   "8, 16, 24, 32, 40, 48.",
+   "Circle b, 48."
+  ],
+  "answer": "48 is in the 8 times table, so the answer is b) 48."
+ },
+ "youdo-6": {
+  "say": [
+   "Check each fact.",
+   "64 ÷ 8 = 8, not 7.",
+   "True, false, true."
+  ],
+  "answer": "9 × 8 = 72 is true, 64 ÷ 8 = 7 is false, and 6 × 8 = 8 × 6 is true."
+ },
+ "youdo-7": {
+  "say": [
+   "5 × 8 = 40.",
+   "8 × 4 = 32.",
+   "40 + 32 = 72.",
+   "72 people altogether."
+  ],
+  "answer": "That is 72 people altogether."
+ },
+ "exit-0": {
+  "say": [
+   "8 × 6 = 6 × 8.",
+   "8 × 6 = 48.",
+   "48 ÷ 8 = 6."
+  ],
+  "answer": "8 × 6 = 48 and 48 ÷ 8 = 6."
+ },
+ "exit-1": {
+  "say": [
+   "10 × 8 = 80.",
+   "9 × 8 is 1 fewer 8.",
+   "80 − 8 = 72.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ }
+}

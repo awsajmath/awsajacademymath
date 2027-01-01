@@ -1,0 +1,189 @@
+## warm-0 | Warm-up 1 | picture today: seq | source: guide
+  CARD: 1CountingCount forwards. 4, 5, 6, 7456
+  GUIDE Introduce: In this box we count forwards.
+  GUIDE Teaching point: Counting forwards, each number is 1 more.
+  GUIDE How to do it: Read 4, 5, 6.Say the next number: 7.Write 7.
+  GUIDE ELL Students say: Students say: “Counting forwards, / each number is *1 more*. | 4, 5, 6, / [7].”
+  TODAY goal: We count forwards.
+  TODAY steps: Start at 4. | 4 + 1 = 5. | 5 + 1 = 6. | What comes next? Each number is 1 more. 6 + 1 = ? | 6 + 1 = 7. Write 7. So 4, 5, 6, 7.
+  TODAY why: Why? Point to one jump of the rule.
+
+## warm-1 | Warm-up 2 | picture today: pic | source: guide
+  CARD: 2CompareCircle the row with more.the top row (6)
+  GUIDE Introduce: In this box we find the row with more.
+  GUIDE Teaching point: The row with counters left over after matching has more.
+  GUIDE How to do it: Match the top and bottom counters 1 to 1.The top row has some left over.Circle the top row.
+  GUIDE ELL Students say: Students say: “I *match* them 1 to 1. / Some are left over. | The [top row] / has more.”
+  TODAY goal: We circle the row with more.
+  TODAY steps: Match the top and bottom counters 1 to 1. | The top row has some left over. | Circle the top row.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## warm-2 | Warm-up 3 | picture today: pv | source: guide
+  CARD: 3CompareCircle the bigger number: 17, 12.17
+  GUIDE Introduce: In this box we find the bigger number.
+  GUIDE Teaching point: 17 and 12 both have 1 ten, so the ones decide: 17 is bigger.
+  GUIDE How to do it: Read 17 and 12.Both have 1 ten. 7 ones is more than 2 ones.Circle 17.
+  GUIDE ELL Students say: Students say: “Both have *1 ten*. / The ones decide. | 7 ones is more / than 2 ones. / [17] is bigger.”
+  TODAY goal: We circle the bigger number: 17, 12.
+  TODAY steps: Read 17 and 12. | Both have 1 ten. 7 ones is more than 2 ones. | Circle 17.
+  TODAY why: Why? Point to the tens.
+
+## warm-3 | Warm-up 4 | picture today: b10 | source: guide
+  CARD: 4Number lineWhat number is the arrow on?010203040506070809010070
+  GUIDE Introduce: In this box we read the number the arrow is on.
+  GUIDE Teaching point: Each mark on this line is 10 more, so we count in 10s.
+  GUIDE How to do it: Count the tens along the line: 10, 20 ... 70.The arrow is on 70.Write 70.
+  GUIDE ELL Students say: Students say: “Each mark is *10 more*. / I count in 10s. | 10, 20, 30, 40, / 50, 60, [70].”
+  TODAY goal: We find: what number is the arrow on?
+  TODAY steps: Count the tens. 10. | 20. | Keep counting: 30, 40, 50, 60, 70. 7 tens. | The number is 70. Write 70.
+  TODAY why: Why? Point to the tens.
+
+## pre-0 | Check 5 | picture today: pic | source: guide
+  CARD: 5The parts are 4 and 2. Find the whole.42
+  GUIDE Introduce: In this problem the parts are 4 and 2. We find the whole.
+  GUIDE Teaching point: The whole is all of it: the biggest number.
+  GUIDE How to do it: Point to the parts: 4 and 2.Count on from 4: 5, 6.Write 6 in the whole.
+  GUIDE ELL Students say: Students say: “The *whole* is all of it. / It is the biggest number. | 4 and 2 make [6]. / The whole is [6].”
+  TODAY goal: We find the whole.
+  TODAY steps: Point to the parts: 4 and 2. | Count on from 4: 5, 6. | Write 6 in the whole.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## pre-1 | Check 6 | picture today: hops | source: guide
+  CARD: 63 red and 1 yellow. 3 + 1 = 4
+  GUIDE Introduce: In this problem we write a sentence for 3 red and 1 yellow.
+  GUIDE Teaching point: Complete a number sentence from a picture.
+  GUIDE How to do it: Count the red: 3.Count on the yellow: 4.Write 4.
+  GUIDE ELL Students say: Students say: “*Add* makes it more. / I count on from 3. | 3 + 1 = [4].”
+  TODAY goal: We find: 3 + 1 = ?
+  TODAY steps: Find 3 on the number line. | Count on 1: 4. So 3 + 1 = 4.
+  TODAY why: Why? Point to the jump of 1.
+
+## pre-2 | Check 7 | picture today: words | source: guide
+  CARD: 76 = 5 + 1. True or false?
+  GUIDE Introduce: In this problem we read 6 = 5 + 1. Is it true?
+  GUIDE Teaching point: = means is equal to; the whole can go first.
+  GUIDE How to do it: Read it: “6 is equal to 5 plus 1.”5 and 1 make 6.Circle True.
+  GUIDE ELL Students say: Students say: “*Equal* means / the same amount. | 5 and 1 make 6. / 6 = 5 + 1 is [true].”
+  TODAY goal: We decide: is it true? 6 = 5 + 1.
+  TODAY steps: Read it: “6 is equal to 5 plus 1.” | 5 and 1 make 6. | Circle True. So it is true: 6 = 5 + 1.
+  TODAY why: 
+
+## ido-0 | I Do 1 | picture today: words | source: guide
+  CARD: I Do››Fact families - addition facts14 + 1 = 5. Swap the parts. Complete.1 + 4 = 5Answer: 1 + 4 = 5
+  GUIDE Introduce: In this problem 4 + 1 = 5. We swap the parts: 1 + 4. The story: 4 on the bus, 1 more gets on.
+  GUIDE Teaching point: Swap the parts: the whole stays the same, because the same counters are still there.
+  GUIDE How to do it: Count the red: 4. Count the yellow: 1. Say 4 + 1 = 5.Swap the parts: count the yellow first.Write 5 in 1 + 4 = ___.Say: “Same parts. Same whole.”
+  GUIDE ELL Students say: Students say: “The parts change places. / The *whole stays* the same. | 4 + 1 = 5. / So 1 + 4 = [5].”
+  TODAY goal: We find: 1 + 4 = ?
+  TODAY steps: Count the red: 4. Count the yellow: 1. Say 4 + 1 = 5. | Swap the parts: count the yellow first. | Write 5 in 1 + 4 = ___. | Say: “Same parts. Same whole.” So 1 + 4 = 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## ido-1 | I Do 2 | picture today: words | source: engine
+  CARD: I Do››Fact families - addition facts2Put the whole first. Complete.8538 = 5 + 3Answer: 8 = 5 + 3 (then say 8 = 3 + 5)
+  GUIDE Introduce: In this problem we put the whole first: 8 = 5 + 3. Then we say all 4 facts.
+  GUIDE Teaching point: The whole can go first. One part-whole model gives 4 facts: a fact family.
+  GUIDE How to do it: Point to the parts: 5 and 3. Point to the whole: 8.Write 8 in ___ = 5 + 3.Swap the parts and say: 8 = 3 + 5.Say all 4 facts: 5 + 3 = 8, 3 + 5 = 8, 8 = 5 + 3, 8 = 3 + 5.
+  GUIDE ELL Students say: Students say: “The *whole* can go first. / 1 model makes 4 facts. | 5 + 3 = 8. / So [8] = 5 + 3, / and 8 = 3 + 5.”
+  TODAY goal: We find: ? = 5 + 3
+  TODAY steps: Find the two parts. | Add the parts to find the whole. | Write the whole first.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-0 | We Do 1 | picture today: words | source: guide
+  CARD: We Do››Fact families - addition facts15 + 4 = 9. Swap the parts. Complete.9544 + 5 = 9Answer: 4 + 5 = 9
+  GUIDE Introduce: In this problem 5 + 4 = 9. We swap the parts: 4 + 5.
+  GUIDE Teaching point: Swap the 2 parts: the whole stays 9 because it is the same counters.
+  GUIDE How to do it: Find the parts: 5 and 4. Find the whole: 9.Swap the parts: 4 + 5.Write 9 in 4 + 5 = ___.
+  GUIDE ELL Students say: Students say: “The parts change places. / The *whole stays* 9. | 5 + 4 = 9. / So 4 + 5 = [9].” Partners say the facts together, then one alone.
+  TODAY goal: We find: 4 + 5 = ?
+  TODAY steps: Find the parts: 5 and 4. Find the whole: 9. | Swap the parts: 4 + 5. | Write 9 in 4 + 5 = ___. So 4 + 5 = 9.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-1 | We Do 2 | picture today: words | source: engine
+  CARD: We DoFact families - addition facts2The whole is first. Complete.106410 = 6 + 4Answer: 10 = 6 + 4 (then say 10 = 4 + 6)
+  GUIDE Introduce: In this problem we read a bar model. The whole is on top.
+  GUIDE Teaching point: Bar model: whole on top, parts below. The whole is first in these facts.
+  GUIDE How to do it: Point to the whole on top: 10.Point to the parts: 6 and 4.Write 4 in 10 = 6 + ___.Swap the parts and say: 10 = 4 + 6.
+  GUIDE ELL Students say: Students say: “The *whole* is on top. / The parts are below. | 10 = 6 + [4]. / 10 = 4 + 6.”
+  TODAY goal: We find: 10 = 6 + ?
+  TODAY steps: Find the whole and the part we know. | Count on from the part to the whole. | Write the missing part. So 10 = 6 + 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-2 | We Do 3 | picture today: words | source: guide
+  CARD: We DoFact families - addition facts3Tiny writes 4 = 9 + 5. Is Tiny right? Circle yes or no.954Yes NoAnswer: No. 9 is the whole. 9 = 5 + 4 (or 9 = 4 + 5)
+  GUIDE Introduce: In this problem we check Tiny: 4 = 9 + 5.
+  GUIDE Teaching point: The whole cannot move into a part: the whole is all of it, so it is the biggest number.
+  GUIDE How to do it: Point to the whole: 9.Is 4 the whole? No. Circle no.Say the right fact: 9 = 5 + 4.
+  GUIDE ELL Students say: Students say: “The *whole* is the biggest. / 9 is the whole, not 4. | Is Tiny right? [No]. / [9] = 5 + 4.”
+  TODAY goal: We decide: is Tiny right?
+  TODAY steps: Point to the whole: 9. | Is 4 the whole? No. Circle no. | Say the right fact: 9 = 5 + 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## wedo-3 | Extra Practice 1 | picture today: words | source: guide
+  CARD: We DoFact families - addition facts4Both parts are 5. Complete the facts.5 + 5 = 10 10 = 5 + 5Answer: 5 + 5 = 10 and 10 = 5 + 5. Only 2 facts
+  GUIDE Introduce: In this problem both parts are 5.
+  GUIDE Teaching point: Doubles give only 2 facts: swapping 5 and 5 makes the same fact.
+  GUIDE How to do it: Count the red: 5. Count the yellow: 5.Write 5 + 5 = 10.Write 10 = 5 + 5.Swap? It looks the same. Stop.
+  GUIDE ELL Students say: Students say: “The parts are the *same*. / Changing places looks the same. | 5 + 5 = [10]. / 10 = 5 + 5. / Only [2] facts.”
+  TODAY goal: We find: 5 + 5 = ? ? = 5 + 5
+  TODAY steps: Count the red: 5. Count the yellow: 5. | Write 5 + 5 = 10. | Write 10 = 5 + 5. | Swap? It looks the same. Stop. So 5 + 5 = 10, 10 = 5 + 5.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-0 | You Do 1 ★ | picture today: words | source: guide
+  CARD: You DoFact families - addition facts1★ 4 + 2 = 6. Swap the parts. Complete.6422 + 4 = 6Answer: 2 + 4 = 6
+  GUIDE Introduce: In this problem we swap the parts 4 and 2.
+  GUIDE Teaching point: Swap the parts: the whole stays 6.
+  GUIDE How to do it: 1. Read 4 + 2 = 6. 2. Find the whole: 6. 3. Swap the parts: 2 + 4. 4. Write 6 in the box.
+  GUIDE ELL Students say: Students say: “The parts change places. / The *whole stays* 6. | 4 + 2 = 6. / So 2 + 4 = [6].”
+  TODAY goal: We find: 2 + 4 = ?
+  TODAY steps: Read 4 + 2 = 6. | Find the whole: 6. | Swap the parts: 2 + 4. | Write 6 in the box. So 2 + 4 = 6.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-1 | You Do 2 ★★ | picture today: words | source: guide
+  CARD: You DoFact families - addition facts2★★ Write 2 facts. The whole is last.3212 + 1 = 31 + 2 = 3Answer: 2 + 1 = 3 and 1 + 2 = 3
+  GUIDE Introduce: In this problem we write 2 facts for a bar model: 3, 2 and 1. The whole is last.
+  GUIDE Teaching point: ★★ Facts from a bar model: whole on top, parts below.
+  GUIDE How to do it: 1. The whole on top is 3. 2. The parts below are 2 and 1. 3. Write 2 + 1 = 3. 4. Swap the parts: 1 + 2 = 3.
+  GUIDE ELL Students say: Students say: “The *whole* is on top. / The parts are below. | 2 + 1 = [3]. / 1 + 2 = [3].” Point: whole on top, parts below.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: The whole on top is 3. | The parts below are 2 and 1. | Write 2 + 1 = 3. | Swap the parts: 1 + 2 = 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-2 | You Do 3 ★★ | picture today: words | source: guide
+  CARD: You DoFact families - addition facts3★★ Write 2 more facts. The whole is first.3213 = 2 + 13 = 1 + 2Answer: 3 = 2 + 1 and 3 = 1 + 2
+  GUIDE Introduce: In this problem we write the other 2 facts for 3, 2 and 1. The whole is first.
+  GUIDE Teaching point: ★★ The same bar model gives 2 more facts with the whole first: 4 facts make the fact family.
+  GUIDE How to do it: 1. The whole is 3. Write it first. 2. Write 3 = 2 + 1. 3. Swap the parts: 3 = 1 + 2. 4. Count all your facts for 3: 4.
+  GUIDE ELL Students say: Students say: “The *whole* can go first. / 4 facts make a family. | [3] = 2 + 1. / [3] = 1 + 2.”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: The whole is 3. Write it first. | Write 3 = 2 + 1. 3. Swap the parts: 3 = 1 + 2. 4. Count all your facts for 3: 4.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## youdo-3 | Extra Practice 2 ★★★ | picture today: words | source: guide
+  CARD: Extra PracticeFact families - addition facts2★★★ Use the cards. Write a fact. Put the whole first.6939 = 6 + 3Answer: 9 = 6 + 3 (or 9 = 3 + 6)
+  GUIDE Introduce: In this problem we use 3 cards: 6, 9 and 3.
+  GUIDE Teaching point: ★★★ Digit cards: find the whole first. It is the biggest number.
+  GUIDE How to do it: 1. Find the biggest card: 9. That is the whole. 2. The parts are 6 and 3. 3. Write the whole first: 9. 4. Write the parts: 9 = 6 + 3.
+  GUIDE ELL Students say: Students say: “The *whole* is the biggest. / 9 is the whole. | 6 and 3 make 9. / [9] = 6 + 3.”
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Find the biggest card: 9. That is the whole. | The parts are 6 and 3. | Write the whole first: 9. | Write the parts: 9 = 6 + 3.
+  TODAY why: Why? Point to the part of the picture that shows it.
+
+## exit-0 | Exit 1 | picture today: chips | source: guide
+  CARD: 1Parts 6 and 1. Whole 7. Put the whole first. Write 2 facts.7 = 6 + 17 = 1 + 6
+  GUIDE Introduce: In this problem we write 2 facts for 6, 1 and 7 with the whole first.
+  GUIDE Teaching point: Put the whole first and swap the parts.
+  GUIDE How to do it: Write 7 = 6 + 1.Swap the parts: 7 = 1 + 6.
+  GUIDE ELL Students say: Students say: “The *whole* goes first. / The parts change places. | [7] = 6 + 1. / [7] = 1 + 6.” Read the question aloud and point to the parts and the whole.
+  TODAY goal: We find the missing numbers.
+  TODAY steps: Write 7 = 6 + 1. | Swap the parts: 7 = 1 + 6.
+  TODAY why: Why? How do we know? The whole goes first. The parts change places.
+
+## exit-1 | Extra Practice 3 | picture today: words | source: guide
+  CARD: Extra PracticeFact families - addition facts3The parts are 3 and 2. The whole is 5. Is 3 = 5 + 2 right? Circle yes or no.Yes NoAnswer: No. 5 is the whole. 5 = 3 + 2
+  GUIDE Introduce: In this problem we check 3 = 5 + 2.
+  GUIDE Teaching point: Keep the whole as the whole and explain the error.
+  GUIDE How to do it: Point to the whole: 5.Is 3 the whole? No. Circle no.
+  GUIDE ELL Students say: Students say: “The *whole* is the biggest. / 5 is the whole, not 3. | Is it right? [No]. / [5] = 3 + 2.”
+  TODAY goal: We decide: is 3 = 5 + 2 right?
+  TODAY steps: Point to the whole: 5. | Is 3 the whole? No. Circle no. So: is 3 = 5 + 2 right? No.
+  TODAY why: 
